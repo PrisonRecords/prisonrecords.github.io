@@ -1,5 +1,9 @@
 # Why did one LaSalle company pay another?
 
+<!-- spanish-editions -->
+**Español:** [Ver esta película, su transcripción y sus fuentes en español](<../es/films/money-fee.md>).
+<!-- /spanish-editions -->
+
 [All films](README.md) · [Archive home](../README.md)
 
 **Runtime:** 0:34 · **Narration:** synthetic (AI-generated).

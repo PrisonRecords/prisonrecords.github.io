@@ -1,5 +1,13 @@
 # Changelog
 
+## December 2, 2026 - Spanish edition: Un día más
+
+- Added Spanish versions of all nine films, preserving the 146 source-linked scenes, with Spanish narration, on-screen text, transcripts, source notes, and downloadable SRT/WebVTT captions.
+- Published the complete 10:59 documentary and two consecutive social-video parts (5:47 and 5:12), with all scenes preserved and part-specific captions. The second part begins at 5:47 in the full-film transcript.
+- Added English/Spanish navigation in the existing GitHub archive and preserved the English editions and original source documents. Synthetic narration and editorial translation are identified.
+- Included reproducible production scripts and file checksums. The production used installed tools with no paid services or promotion.
+- Updated the English Union Parish short with its verified published TikTok link.
+
 ## December 2, 2026 - GitHub-first archive
 
 - Made the repository README the main entry point; added nine film transcripts with sources and captions, eight state indexes, an organization directory, and an evidence PDF catalog.

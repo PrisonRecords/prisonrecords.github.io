@@ -1,5 +1,9 @@
 # Prison stores and welfare funds
 
+<!-- spanish-editions -->
+**Español:** [Ver esta película, su transcripción y sus fuentes en español](<../es/films/money.md>).
+<!-- /spanish-editions -->
+
 [All films](README.md) · [Archive home](../README.md)
 
 **Runtime:** 4:04 · **Narration:** synthetic (AI-generated).

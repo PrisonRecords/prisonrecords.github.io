@@ -1,5 +1,9 @@
 # Who gets paid for one more day?
 
+<!-- spanish-editions -->
+**Español:** [Ver esta película, su transcripción y sus fuentes en español](<../es/films/feature.md>).
+<!-- /spanish-editions -->
+
 [All films](README.md) · [Archive home](../README.md)
 
 **Runtime:** 8:49 · **Narration:** synthetic (AI-generated).

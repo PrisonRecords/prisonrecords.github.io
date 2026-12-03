@@ -1,0 +1,548 @@
+{
+  "checks": {
+    "caption_text_and_timing_match": true,
+    "every_file_under_95_mb": true,
+    "feature_parts_caption_offsets_match": true,
+    "feature_parts_complete_and_source_preserved": true,
+    "feature_parts_receipts_and_hashes_match": true,
+    "full_decode_pass": true,
+    "original_sources_match": true,
+    "post_package_destination_links_resolve": true,
+    "public_scripts_no_absolute_host_paths": true,
+    "rendered_manifest_matches": true,
+    "source_urls_preserved_or_exact_petition_repair": true,
+    "video_receipts_and_asset_hashes_match": true
+  },
+  "checksum_scope": "The files list covers new publication files except this self-referential release.json.",
+  "feature_distribution_parts": {
+    "counting_note": "Distribution parts repeat the complete feature; they are not additional films or unique scenes.",
+    "full_film": "es/media/feature.mp4",
+    "part_2_transcript_offset_seconds": 347.0,
+    "parts": [
+      {
+        "cover": "es/media/feature-part-1.jpg",
+        "mp4": "es/media/feature-part-1.mp4",
+        "part": 1,
+        "seconds": 347.0,
+        "source_end_seconds": 347.0,
+        "source_scene_range": [
+          1,
+          30
+        ],
+        "source_start_seconds": 0.0,
+        "srt": "es/media/feature-part-1.srt",
+        "vtt": "es/media/feature-part-1.vtt"
+      },
+      {
+        "cover": "es/media/feature-part-2.jpg",
+        "mp4": "es/media/feature-part-2.mp4",
+        "part": 2,
+        "seconds": 311.5,
+        "source_end_seconds": 658.5,
+        "source_scene_range": [
+          31,
+          56
+        ],
+        "source_start_seconds": 347.0,
+        "srt": "es/media/feature-part-2.srt",
+        "vtt": "es/media/feature-part-2.vtt"
+      }
+    ],
+    "receipt": "es/source/feature-parts.json",
+    "receipt_sha256": "a84b5b65bcbcf3339bde1583d712b2a99d0f291ceb0ad87b62dec92351ca6ad1",
+    "source_scene_count": 56,
+    "source_seconds": 658.5,
+    "source_video_sha256": "617d39da5c87a9d2e981dccafb2434325c703738b83bc920a02a0d3104539f08"
+  },
+  "files": [
+    {
+      "bytes": 5090,
+      "path": "es/README.md",
+      "sha256": "693b8b3af02e092e16016802cbc6a8ca2f9d14618265e8f5c03a8e3c5d35864e"
+    },
+    {
+      "bytes": 4566,
+      "path": "es/films/ethics-quick.md",
+      "sha256": "767e2f9feadaa120476954cab8d17a91517a223d00f6b852a4a89be4a32c466d"
+    },
+    {
+      "bytes": 10075,
+      "path": "es/films/ethics.md",
+      "sha256": "966f760e3dbd26de203a0e91fe0694620e6f584918f8039382d117cabfd8dbbe"
+    },
+    {
+      "bytes": 43340,
+      "path": "es/films/feature.md",
+      "sha256": "5f3a45a9f17ac736699810211096255a1c34908b5de2deafc6479d04367b3849"
+    },
+    {
+      "bytes": 4628,
+      "path": "es/films/history-quick.md",
+      "sha256": "7d3214048d0e2e60234a5c79f54782e22f02a73254d08c4cb1c382eb54b04b18"
+    },
+    {
+      "bytes": 14239,
+      "path": "es/films/history.md",
+      "sha256": "404a48a6cfd0a0b7226623c4b56bf38e45005baddd76ff2ae511cb63830dbb15"
+    },
+    {
+      "bytes": 5900,
+      "path": "es/films/money-fee.md",
+      "sha256": "e63ec7903d9734fa13c1877e8551f13faf778dd10f8bf4f9e1317e7c65420d5a"
+    },
+    {
+      "bytes": 5474,
+      "path": "es/films/money-quick.md",
+      "sha256": "99a422134639562ac91a1d6b3b4d06365a5254da21fe67226b3ae9df8cb21fe5"
+    },
+    {
+      "bytes": 17542,
+      "path": "es/films/money.md",
+      "sha256": "394a516ca3b82e6c68a3db5779283a5e96c7b4ddcd5d5413142b2be40387457f"
+    },
+    {
+      "bytes": 10024,
+      "path": "es/films/union-quarter.md",
+      "sha256": "a2f9407b9c55b8797f04b9127871976a9e03b562affd4f6de6953ab86b75f6ba"
+    },
+    {
+      "bytes": 412395,
+      "path": "es/media/ethics-quick.jpg",
+      "sha256": "f67ead3410d2316be42a79affbfe19ee95d9a7b331821b36f9918b4a425890be"
+    },
+    {
+      "bytes": 7452536,
+      "path": "es/media/ethics-quick.mp4",
+      "sha256": "334c0a9621cfe07bb58fc83dcd3a471d99ec33380adcb80d6bd4906fa90d2439"
+    },
+    {
+      "bytes": 1112,
+      "path": "es/media/ethics-quick.srt",
+      "sha256": "305c35e6e00f0f50c3736883f43ac03c76e13161f14c3e62ba2bb6fb3548a578"
+    },
+    {
+      "bytes": 1122,
+      "path": "es/media/ethics-quick.vtt",
+      "sha256": "edadaf6d115472f004a01148ce3d9f14906d43e80aac344a61be9f9c53ca6363"
+    },
+    {
+      "bytes": 418128,
+      "path": "es/media/ethics.jpg",
+      "sha256": "948385a89a48f42bb4da3a2bc520247c57ff4e218ced58d03e4dc361245a7ad8"
+    },
+    {
+      "bytes": 18206604,
+      "path": "es/media/ethics.mp4",
+      "sha256": "07deb1c723393ac6205bc3fe443defc56af23475b9e77bdd3cecf21eedacce21"
+    },
+    {
+      "bytes": 3277,
+      "path": "es/media/ethics.srt",
+      "sha256": "6f9cdb42c3da6df3ca911c5827babcf7bf1839971b3844a6d61d8c4887c5cf80"
+    },
+    {
+      "bytes": 3287,
+      "path": "es/media/ethics.vtt",
+      "sha256": "16a72fc0889580340fe5625a944e40525241cc5b4da34b87328d26cd87b48407"
+    },
+    {
+      "bytes": 239646,
+      "path": "es/media/feature-part-1.jpg",
+      "sha256": "80c220a5539ef3a51785a5c5c8e98ad9f9115691315a03c9e495177c74e79ccf"
+    },
+    {
+      "bytes": 27701573,
+      "path": "es/media/feature-part-1.mp4",
+      "sha256": "3cb95ffc654d7a79eb9f6c1a0a09d86f103f486354219f055f151a2791e70755"
+    },
+    {
+      "bytes": 6573,
+      "path": "es/media/feature-part-1.srt",
+      "sha256": "72dfb2fb01e5bed1acc47b20aa8882ff4c9f6f0e5ac17b28067dd4d7821d4a1e"
+    },
+    {
+      "bytes": 6583,
+      "path": "es/media/feature-part-1.vtt",
+      "sha256": "97d3b5a45287e52e287331b8d214b5b0106d045107d64590290bdf255d3595eb"
+    },
+    {
+      "bytes": 216689,
+      "path": "es/media/feature-part-2.jpg",
+      "sha256": "2f0cfd0f8767125f27cc16af0fe197a3dbb89a8cb0dac52698dc29a06c6736ed"
+    },
+    {
+      "bytes": 25299899,
+      "path": "es/media/feature-part-2.mp4",
+      "sha256": "e9845d3660c8f6f32a4af7f7d6d387e02cf75dd8bed2c591a3dd983c3cf9d088"
+    },
+    {
+      "bytes": 5790,
+      "path": "es/media/feature-part-2.srt",
+      "sha256": "84076ec65b2940acb7a2700d4ec968d6ba0d2c1491945d0442a48df105127df3"
+    },
+    {
+      "bytes": 5800,
+      "path": "es/media/feature-part-2.vtt",
+      "sha256": "521b9399920ad51c05030cae7cd32aef50febd304cfa1f548d58dbb980c744a8"
+    },
+    {
+      "bytes": 350631,
+      "path": "es/media/feature.jpg",
+      "sha256": "788bb2b4c1e31b16cefc2d6d4fa61a0cdfb86b7e02219be8613b95d7180521ee"
+    },
+    {
+      "bytes": 51775341,
+      "path": "es/media/feature.mp4",
+      "sha256": "617d39da5c87a9d2e981dccafb2434325c703738b83bc920a02a0d3104539f08"
+    },
+    {
+      "bytes": 12372,
+      "path": "es/media/feature.srt",
+      "sha256": "ad207326c2ff3ea76386bd88c633bd8a8356e7bd59406856796faf0b8def706c"
+    },
+    {
+      "bytes": 12382,
+      "path": "es/media/feature.vtt",
+      "sha256": "263ca0ab94b6bb03decb0f64ead7028e1f03dfc664fbc53e475b4ed7cb3ce6eb"
+    },
+    {
+      "bytes": 372785,
+      "path": "es/media/history-quick.jpg",
+      "sha256": "c7c74f276ef9133c7b10601d8cece81919f58923f1520c4205e854bd252ade61"
+    },
+    {
+      "bytes": 6827197,
+      "path": "es/media/history-quick.mp4",
+      "sha256": "3de59778875b88d4a4d80009864987731e81aac796744f195fe074aaf302570b"
+    },
+    {
+      "bytes": 1058,
+      "path": "es/media/history-quick.srt",
+      "sha256": "4736543f20d44db7b2bad4db4a809464373bccf5ae92c9f9f5fa16dae4c722a9"
+    },
+    {
+      "bytes": 1068,
+      "path": "es/media/history-quick.vtt",
+      "sha256": "18dd62c95cbff3ddd0829f9d9f3f1faa80f509477fd5bfe5e8cca52106861712"
+    },
+    {
+      "bytes": 386146,
+      "path": "es/media/history.jpg",
+      "sha256": "f39f70087b9282bbcdc0df86aabdb81922fe4d9405f0e72eac528823130be70e"
+    },
+    {
+      "bytes": 28669000,
+      "path": "es/media/history.mp4",
+      "sha256": "8e9aaa66f9c190fd7e66ab9d0c22dc8a909517321d84649bb9bab9e6bd464114"
+    },
+    {
+      "bytes": 4863,
+      "path": "es/media/history.srt",
+      "sha256": "8a5aee7e4aa0e698dd43bfa4423ce263e22becbb444813f1ac3b50fb81fef0f3"
+    },
+    {
+      "bytes": 4873,
+      "path": "es/media/history.vtt",
+      "sha256": "9826bf1cae5117b4fe7620df006cd49a5a474bd584c31da452ada8afeaffdb11"
+    },
+    {
+      "bytes": 368558,
+      "path": "es/media/money-fee.jpg",
+      "sha256": "038e5c6cc920e84ab3807c1021ff545aeb1279d66e8531328036636afb19d182"
+    },
+    {
+      "bytes": 5464799,
+      "path": "es/media/money-fee.mp4",
+      "sha256": "40da906f68c912b2e29344bbfa7e770669cdbd3caa4e5cd8fb8476c521bc5d2f"
+    },
+    {
+      "bytes": 832,
+      "path": "es/media/money-fee.srt",
+      "sha256": "dffb4e18354e843c5d53c0c0269bd1da08d9d5a215442f41d1490391b31cbafa"
+    },
+    {
+      "bytes": 842,
+      "path": "es/media/money-fee.vtt",
+      "sha256": "0a1f7a84f99838e976e8ab8f9040e1b10a99a4d5d42cdfb83be14ffb5d4b2442"
+    },
+    {
+      "bytes": 412583,
+      "path": "es/media/money-quick.jpg",
+      "sha256": "fac520de54f20bf890e00be62b1de43429a40007981d9aa0c6c6dd86d6cbfbb3"
+    },
+    {
+      "bytes": 7642306,
+      "path": "es/media/money-quick.mp4",
+      "sha256": "2543c0ad41dd2287519e553be263e1c32f2068ffaa4ef20079d6fbf7346039cd"
+    },
+    {
+      "bytes": 1125,
+      "path": "es/media/money-quick.srt",
+      "sha256": "0b67689c3dd2bb8dbae188657c113ad0bcb520367e0d04f1c2621e333e278300"
+    },
+    {
+      "bytes": 1135,
+      "path": "es/media/money-quick.vtt",
+      "sha256": "71ffb8d5565f91e20a0f8eac471af092d040591a003d2fa45ee9686d9189c539"
+    },
+    {
+      "bytes": 416863,
+      "path": "es/media/money.jpg",
+      "sha256": "6d9cc376a0b54e01e786249b5c7d9867ac7b6df02a02db972bb5a73ee56a425d"
+    },
+    {
+      "bytes": 32616230,
+      "path": "es/media/money.mp4",
+      "sha256": "7432932a6f19d5c78b8da53ff6338782c7cf7927b0e403704dfdfdaa31190cc1"
+    },
+    {
+      "bytes": 5399,
+      "path": "es/media/money.srt",
+      "sha256": "b5071522e7aa390a681236929a7b7dcea1f1126a2e4d58f71ec64f8aeaf1b932"
+    },
+    {
+      "bytes": 5409,
+      "path": "es/media/money.vtt",
+      "sha256": "d818f5fca39bc0eec02b74a81a668a189ef6a0428001a6bcb0abbcd86c3341e5"
+    },
+    {
+      "bytes": 409690,
+      "path": "es/media/union-quarter.jpg",
+      "sha256": "b7ce2879283acd924d991fae982238ebe58c142c05ed880d9fa7a758fc35f9e0"
+    },
+    {
+      "bytes": 7540101,
+      "path": "es/media/union-quarter.mp4",
+      "sha256": "ead4424de5964b29fa9540c9041d93eadcc06d46393bca05233ceae3775417fc"
+    },
+    {
+      "bytes": 1238,
+      "path": "es/media/union-quarter.srt",
+      "sha256": "93790956c211fdbf96a48b8f6bcf5fa9bd98fa2c56d2f4aa1a48240a8b031deb"
+    },
+    {
+      "bytes": 1248,
+      "path": "es/media/union-quarter.vtt",
+      "sha256": "c6e124348e5388973797ded76ffbdc258a908b1990fc69a4465075293fc55563"
+    },
+    {
+      "bytes": 6362,
+      "path": "es/source/feature-parts.json",
+      "sha256": "a84b5b65bcbcf3339bde1583d712b2a99d0f291ceb0ad87b62dec92351ca6ad1"
+    },
+    {
+      "bytes": 168879,
+      "path": "es/source/series.json",
+      "sha256": "b7cc03566e259be02cbe191f817731cd4a221c4201195f571ab81e87c1039951"
+    },
+    {
+      "bytes": 26025,
+      "path": "tools/add_spanish_parts.py",
+      "sha256": "079ddf78d54a5dd97d6465f818a781ae8771fd915248b0602f0267aea36e2fe1"
+    },
+    {
+      "bytes": 30030,
+      "path": "tools/package_spanish.py",
+      "sha256": "832ff212256d94b807fb262b2706b52450a4e7ce39c289368e98654474c71ede"
+    },
+    {
+      "bytes": 29905,
+      "path": "tools/render_spanish.py",
+      "sha256": "7dc964d36c1ee5818fd38d1c42fbea93f298fdf8ac5f2df6efeadce1d8bb8052"
+    },
+    {
+      "bytes": 20876,
+      "path": "tools/render_spanish_chunks.py",
+      "sha256": "974f9c2bec49909815b3d66fbeabe7cad7aa24fe50438e9e280bbf0f47cde342"
+    },
+    {
+      "bytes": 18859,
+      "path": "tools/split_spanish_feature.py",
+      "sha256": "fc3465d1fa2ea60f5db9afb343ee06a9737d0bdafc06dd77f43d49067f4d9e8b"
+    }
+  ],
+  "film_count": 9,
+  "films": [
+    {
+      "english_source_sha256": "33ecc7e2084534178d03d400728473c23df91a6b40837c087526d5d90f73aa34",
+      "key": "feature",
+      "mp4": "es/media/feature.mp4",
+      "render_receipt_sha256": "f0e252d74c5567cc521ace57dd606ad174eaf84e7aab4f55d76d83c68f5ea28c",
+      "scenes": 56,
+      "seconds": 658.5,
+      "timed_json_sha256": "007677a81746e2933f16d88538832a700f3e4de38d636a024502e6d85adee6d6",
+      "title": "¿Quién cobra por un día más?"
+    },
+    {
+      "english_source_sha256": "68d61031958c5928958a40061108fef6e35a9afd5f2198d9fe2b692c81d61472",
+      "key": "money-fee",
+      "mp4": "es/media/money-fee.mp4",
+      "render_receipt_sha256": "0e28459b6c9b5d3fd9b41167682041a7b39e61c298d012968767540b51bd7368",
+      "scenes": 5,
+      "seconds": 39.5,
+      "timed_json_sha256": "b04e858f5caaf17cea567ad6f340effdaa8e2125d41d0d75873d9755344c03ec",
+      "title": "¿Por qué una empresa LaSalle pagó a otra?"
+    },
+    {
+      "english_source_sha256": "42bdd7bca2e1804e95aab41e0e5d863e96e3b116c2d387126b23a1f325e0a8e4",
+      "key": "union-quarter",
+      "mp4": "es/media/union-quarter.mp4",
+      "render_receipt_sha256": "af18ba615117bc34d4248077dd30a89045a8d00f0b11814101cf104bbfe86abe",
+      "scenes": 7,
+      "seconds": 56.5,
+      "timed_json_sha256": "4214b22af3f0f92001f7221a11c3190577fe621bcd7df535f7d44642af15e754",
+      "title": "¿Por qué el 25% de la factura contable?"
+    },
+    {
+      "english_source_sha256": "c928916f79f25f1e77cf350dc3fcdc91a0602d68302efce67427998681ef8e2a",
+      "key": "money-quick",
+      "mp4": "es/media/money-quick.mp4",
+      "render_receipt_sha256": "aed30bf2b6fea4ccd1187158d244a545125d07380161cd7fa6a57c103e906013",
+      "scenes": 5,
+      "seconds": 57.0,
+      "timed_json_sha256": "e2e51d3ed58fd34a0bf4eb60654971238d5801bcc0238eda0da0af23977d9e7c",
+      "title": "Fondos de bienestar en las prisiones de Florida"
+    },
+    {
+      "english_source_sha256": "f9c90659e2fb3ae353f117a832d8e7c4d673c571d8b2ebb57d5ea6c8051897e4",
+      "key": "money",
+      "mp4": "es/media/money.mp4",
+      "render_receipt_sha256": "78a7450578297c4857e3733f098d0d3b2207ac57b19a8122817d33e113988971",
+      "scenes": 23,
+      "seconds": 267.0,
+      "timed_json_sha256": "2aa939d76de174a085f54438ea6cbd760c58375017ea60da6cbf8b88fa02b67e",
+      "title": "Tiendas penitenciarias y fondos de bienestar"
+    },
+    {
+      "english_source_sha256": "b4f366208003039248364d16230ae8a5598606dc1598ed72ee12a94029b1f382",
+      "key": "ethics-quick",
+      "mp4": "es/media/ethics-quick.mp4",
+      "render_receipt_sha256": "51fad90c6e2d1c7e21f70dba6730aac423a45ca25ba6debbbd69c8385c4122ee",
+      "scenes": 6,
+      "seconds": 56.5,
+      "timed_json_sha256": "05d6e02b519ed91f043aa091b5f2bea17108bec90114be7777bbbc957f5a9e2c",
+      "title": "¿Quién firma por Landry?"
+    },
+    {
+      "english_source_sha256": "472ede18bb3f5cb379d88f4de4cccbe57e3855e46d9411ce3c421a828652e1d3",
+      "key": "ethics",
+      "mp4": "es/media/ethics.mp4",
+      "render_receipt_sha256": "3d15a3c9a90a5022200d17b87e1e6e00d3aca63c81421aa83b53be9a7356ce1c",
+      "scenes": 18,
+      "seconds": 164.5,
+      "timed_json_sha256": "1a3e8198462c36b5044f7630a77bf70eb00c04e336c2a19b19a6eda8d1082582",
+      "title": "La Junta de Ética de Luisiana"
+    },
+    {
+      "english_source_sha256": "6d08d29ac9eea145f49a16ca14f6090f7007baee58575a3945c2a48f4d54f2cd",
+      "key": "history-quick",
+      "mp4": "es/media/history-quick.mp4",
+      "render_receipt_sha256": "6746184b0d109e984f8d7510c9f940a1ebb5767f916140169a39e415b70a0337",
+      "scenes": 5,
+      "seconds": 52.5,
+      "timed_json_sha256": "8875938ebc338fcbed2d0c6fa049e001a5e5695b64b4697aefec44c4eb9bd3fe",
+      "title": "Winn y Allen: dos prisiones, dos caminos"
+    },
+    {
+      "english_source_sha256": "33e0c4d03c5163f22df4bb6409296f4dd4ec8e6f465d1ab1df37696b6d86dc54",
+      "key": "history",
+      "mp4": "es/media/history.mp4",
+      "render_receipt_sha256": "180f82761d42742cd8eddfc1a96df42b663e6edbee33897fa8e2bcc2f1141a99",
+      "scenes": 21,
+      "seconds": 243.5,
+      "timed_json_sha256": "1e3ac8e1fc9902e3379e1e13a255d31721cc9910f5c46b769b3021b291ab9cb3",
+      "title": "Historia de la reclusión privada"
+    }
+  ],
+  "language": "es",
+  "no_spend": true,
+  "original_commit": "aeadb9139e58749c427dd107541a26220200d125",
+  "post_package_document_updates": [
+    {
+      "after_sha256": "693b8b3af02e092e16016802cbc6a8ca2f9d14618265e8f5c03a8e3c5d35864e",
+      "before_sha256": "f6302054dff50e14e296641b9150e7ad5122994b48945fb34d5100709f422d02",
+      "path": "es/README.md"
+    },
+    {
+      "after_sha256": "5f3a45a9f17ac736699810211096255a1c34908b5de2deafc6479d04367b3849",
+      "before_sha256": "20a20e83335d05a51505b9a0fe5776511c14175d88c4416c5bbbe72acb8d1ae4",
+      "path": "es/films/feature.md"
+    }
+  ],
+  "production_tools": [
+    "tools/render_spanish.py",
+    "tools/add_spanish_parts.py",
+    "tools/package_spanish.py",
+    "tools/render_spanish_chunks.py",
+    "tools/split_spanish_feature.py"
+  ],
+  "renderer_sha256": "7dc964d36c1ee5818fd38d1c42fbea93f298fdf8ac5f2df6efeadce1d8bb8052",
+  "scene_count": 146,
+  "schema": "one-more-day-spanish-publication/1",
+  "series_manifest_sha256": "b7cc03566e259be02cbe191f817731cd4a221c4201195f571ab81e87c1039951",
+  "series_title": "Un día más",
+  "synthetic_narration": true,
+  "total_seconds": 1595.5,
+  "updated_documents": [
+    {
+      "after_sha256": "695222688a080b07dcdce08c6138a1804537b7da32ae8b66602e9d4d54649473",
+      "before_sha256": "a5abe8fa51d48cd14c2675128a33eb881d4331b39f3348154c97a08afb925c20",
+      "path": "README.md"
+    },
+    {
+      "after_sha256": "100493fd6061525b12ae61f1d63f7d7f4aff1dbae1ec4e6c1d8f99b1d4758f7d",
+      "before_sha256": "f28bf003277b7a934ac348760bfd94cd119b574680fadd9e8ab1f595e68c1af0",
+      "path": "films/README.md"
+    },
+    {
+      "after_sha256": "52676b735d7a5c4f4efc05b0b040196892bbc2d7111b27c4df1ce47886f94391",
+      "before_sha256": "3b1a115c8999252d1496e6e8aa1835c057f171e42b8a1aa8662287d028503cb9",
+      "path": "films/ethics-quick.md"
+    },
+    {
+      "after_sha256": "829da564f560f0aea4f6195c4101eaeb0ac1deafededfb2f88dcddd0b56e05d5",
+      "before_sha256": "96d6b1199216d4f37d96007524d83ccdee7c56921478f2beb26be1361bd17b52",
+      "path": "films/ethics.md"
+    },
+    {
+      "after_sha256": "d736ccb35b227a9117a3549f736434ffb497529bdd95d9ecff22a08841cfdbe0",
+      "before_sha256": "66ba6d011a0bcb83e67f46502ed70de0099d0b79d08a833040ac082d54da5805",
+      "path": "films/feature.md"
+    },
+    {
+      "after_sha256": "c60d201e98ff75b67f4049da59b377b81e3f985d9fdbf19c21c144c1f1c87dcb",
+      "before_sha256": "d8c591ec045d8555916e9e3c657a064cae2e3b13cbafcbb1a8680dd03a7d2756",
+      "path": "films/history-quick.md"
+    },
+    {
+      "after_sha256": "ea344bf8962ccd5da50e46cbf7471a14a5fea214882505c149e581a05426407b",
+      "before_sha256": "328061b8e2ac1883511e12457c4422b186bf3c2109dc70223f0fac5a5a5cf995",
+      "path": "films/history.md"
+    },
+    {
+      "after_sha256": "c3ca6f22d7aa8c5b542ef3fbb85c631adbe1e8ed89780639707fb199a3f4c534",
+      "before_sha256": "e0e64d71a6faa33970912b487f79b5d9760601892031283af68b1875e1e8d241",
+      "path": "films/money-fee.md"
+    },
+    {
+      "after_sha256": "12827d497cf0e83522f83a2c117dbf3b1671210cfea13ccf6b721c298dead59e",
+      "before_sha256": "b67e3aab5c33ce16807664254474fcc466a7518505e8fc85bf6286ec448f726f",
+      "path": "films/money-quick.md"
+    },
+    {
+      "after_sha256": "cc967b8245abf610e5cb2c306d01dddd82ce24c7b90fd99f72d9be0ebc556217",
+      "before_sha256": "4b14d52440833ddf5207a93da95639f5b7f49eceb653474a5bf31bf300016a3a",
+      "path": "films/money.md"
+    },
+    {
+      "after_sha256": "6725ad7eaf641bbf4d866fd0e9dcb7c71ce03993c44f5ba931eca371855024d3",
+      "before_sha256": "a3ec259886c5209116779d3c007e2b8cf41910d9210cfc4cb9e9c7d23b4bf61f",
+      "path": "films/union-quarter.md"
+    }
+  ],
+  "voice": {
+    "language": "es",
+    "name": "ef_dora",
+    "speed": 1.03
+  }
+}

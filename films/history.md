@@ -1,5 +1,9 @@
 # A history of private custody
 
+<!-- spanish-editions -->
+**Español:** [Ver esta película, su transcripción y sus fuentes en español](<../es/films/history.md>).
+<!-- /spanish-editions -->
+
 [All films](README.md) · [Archive home](../README.md)
 
 **Runtime:** 3:47 · **Narration:** synthetic (AI-generated).

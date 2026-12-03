@@ -1,5 +1,9 @@
 # PrisonRecords / One More Day
 
+<!-- spanish-editions -->
+**Español:** [Las nueve películas, con narración y subtítulos en español](es/README.md).
+<!-- /spanish-editions -->
+
 ![PrisonRecords — One More Day](banner.png)
 
 **Public records on prison contracts, payments and family spending across eight states.** This GitHub repository is the primary archive. Watch the films, inspect the supporting documents, and download the underlying records.
@@ -12,7 +16,7 @@
 | --- | --- | --- |
 | One More Day — full investigation | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) | [Transcript & sources](films/feature.md) |
 | LaSalle accounting-fee relationship | [Original MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/money-fee.mp4) | [Court record & qualifications](films/money-fee.md) |
-| Union Parish: 25% accounting authorization | [Original MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/union-quarter.mp4) | [Minutes, calculation & qualifications](films/union-quarter.md) |
+| Union Parish: 25% accounting authorization | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714926800089943317) | [Minutes, calculation & qualifications](films/union-quarter.md) |
 | All nine films | [Film catalog](films/README.md) | [Transcripts and captions](films/README.md) |
 
 <a href="films/money-fee.md"><img src="cover-money-fee.jpg" width="140" alt="LaSalle accounting-fee short"></a>

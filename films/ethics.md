@@ -1,5 +1,9 @@
 # Louisiana’s ethics board
 
+<!-- spanish-editions -->
+**Español:** [Ver esta película, su transcripción y sus fuentes en español](<../es/films/ethics.md>).
+<!-- /spanish-editions -->
+
 [All films](README.md) · [Archive home](../README.md)
 
 **Runtime:** 2:24 · **Narration:** synthetic (AI-generated).
