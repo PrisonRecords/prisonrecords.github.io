@@ -12,6 +12,11 @@ No rows are coded to this state in the current master financial CSV. Source card
 
 ## Published state records and sources
 
+### Terrebonne Parish · Work-release contract and follow-up
+
+[Read the documented contract findings, estimated amounts, and subsequent operation (2008–2016)](../terrebonne-work-release.md).
+
+
 ### State of Louisiana
 
 Record ID: public-card-0029. State; HB10/Act 7
