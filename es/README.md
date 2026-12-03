@@ -8,6 +8,10 @@ Extrae el ZIP completo y abre `map.html`. Las líneas pueden representar contrat
 
 **Las nueve películas, ahora con narración, texto en pantalla y subtítulos en español.** Sigue el dinero, abre los documentos y revisa lo que cada registro demuestra. Los videos y sus fuentes forman parte de este mismo archivo de GitHub.
 
+## Un imperio de prisiones privadas. Ocho gobernadores. Sigue el dinero.
+
+[Ver la nueva edición · 4:51](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/es.mp4) · [Versión de 24 segundos, subtítulos y créditos](../cuts/empire/README.md)
+
 ## Empieza por la nueva película principal
 
 **Una cronología más breve y directa:** 4:27, 24 escenas. Orígenes, leyes, nombres, partidos, votos y pagos entre empresas.

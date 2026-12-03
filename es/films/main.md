@@ -2,7 +2,11 @@
 
 [English version](<../../films/main.md>) · [Archivo](<../../README.md>) · [Ver en TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715074501268098324)
 
-**Nueva edición cronológica:** 4:27 · 24 escenas · narración sintética.
+**[Un imperio de prisiones privadas. Ocho gobernadores. Sigue el dinero.](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/es.mp4)**
+
+Incluye una nueva apertura de 24 segundos. Los tiempos de esta página corresponden a la versión de TikTok. [→ Ver la nueva edición](../../cuts/empire/README.md) · [Créditos / Credits](../../cuts/empire/credits.md)
+
+**Edición fijada en TikTok** 4:27 · 24 escenas · narración sintética.
 
 De los orígenes a las leyes, los aportes de campaña, los votos y los pagos entre empresas. Cada escena nombra sus fuentes y distingue los hechos de lo que sigue sin comprobarse.
 

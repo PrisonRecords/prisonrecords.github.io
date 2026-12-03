@@ -12,6 +12,14 @@
 
 [**Film catalog**](films/README.md) · [**Evidence by state**](records/README.md) · [**Organizations and facilities**](records/organizations.md) · [**TikTok channel**](https://www.tiktok.com/@nomoreprisonforpr)
 
+## One Private Prison Empire. Eight Governors. Follow the Money.
+
+<a href="https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/en.mp4"><img src="cuts/empire/en.jpg" width="245" alt="Eight governors and the LaSalle network"></a>
+
+[Watch in English · 4:58](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/en.mp4) · [Ver en español · 4:51](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/es.mp4) · [24-second cuts, captions and credits](cuts/empire/README.md)
+
+What connects these eight states? Compare the contracts, filings and phone services, then see which four companies gave $5,000 each to Jeff Landry’s campaign.
+
 ## Follow a connection
 
 [![LaSalle Corrections and eight states. Select the map to explore the records.](map-preview.png)](https://prisonrecords.github.io/map.html)

@@ -8,6 +8,8 @@
 
 [Archive home](../README.md) · [TikTok channel](https://www.tiktok.com/@nomoreprisonforpr)
 
+**[One Private Prison Empire. Eight Governors. Follow the Money.](../cuts/empire/README.md)** · New bilingual edition and 24-second shorts. The table below follows the original TikTok timing.
+
 Start with the new chronological main film in English or Spanish. The earlier nine-film series remains available below. Synthetic narration, timestamped transcripts, primary sources and captions accompany the films.
 
 | New main film | Runtime | Video | Sources |
