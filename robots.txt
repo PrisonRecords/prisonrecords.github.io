@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prisonrecords.github.io/sitemap.xml
