@@ -1,0 +1,188 @@
+[
+  {
+    "body": "Act 301 · Jeff Landry, Republican, signed June 11, 2025",
+    "cite": "Act 301 pp. 15–17 · HB 674 history",
+    "date": "2025-06-11",
+    "dur": 10.5,
+    "head": "A gate before investigation",
+    "id": "01",
+    "legal_date": "2025-06-11",
+    "narration_seconds": 10.103625,
+    "narration_text": "Landry signed Republican Representative Beau Beaullieu's ethics law in twenty twenty-five. It requires a two-thirds probable-cause vote before an investigation.",
+    "party": "Republican",
+    "politician": "Beau Beaullieu",
+    "source_id": [
+      "E301",
+      "E301H",
+      "EBEAULLIEU",
+      "CON-LANDRY"
+    ],
+    "speak": "Landry signed Republican Representative Beau Beaullieu's ethics law in twenty twenty-five. It requires a two-thirds probable-cause vote before an investigation.",
+    "start": 0.0,
+    "visual": {
+      "edges": [
+        {
+          "label": "2/3 vote",
+          "status": "documented"
+        },
+        {
+          "label": "Then investigate",
+          "status": "documented"
+        }
+      ],
+      "kind": "oversight",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "file",
+          "label": "Complaint"
+        },
+        {
+          "icon": "vote",
+          "label": "Probable cause"
+        },
+        {
+          "icon": "scales",
+          "label": "Investigation"
+        }
+      ]
+    },
+    "wav": "02fc2cc935aecf74585557af53d2c824.wav"
+  },
+  {
+    "body": "Older 2/3 rule: considering self-initiated matters",
+    "cite": "Act 301 §1141(B)(1)(b) · old/new text",
+    "date": "2025-06-11",
+    "dur": 7.25,
+    "head": "Ten votes on a full board",
+    "id": "02",
+    "legal_date": "2025-06-11",
+    "narration_seconds": 6.848,
+    "narration_text": "That's ten votes on a fifteen-member board. An older two-thirds rule already covered taking up self-initiated matters.",
+    "source_id": [
+      "E301",
+      "E301D",
+      "E591"
+    ],
+    "speak": "That's ten votes on a fifteen-member board. An older two-thirds rule already covered taking up self-initiated matters.",
+    "start": 10.5,
+    "visual": {
+      "caption": "New probable-cause gate before investigation",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "10/15",
+      "nodes": [
+        {
+          "icon": "vote",
+          "label": "Required affirmative votes"
+        }
+      ]
+    },
+    "wav": "1a73b78b677d846503dc0748f5a75917.wav"
+  },
+  {
+    "body": "House 92–1 · Senate 34–2",
+    "cite": "HB 674 final rolls June 3/4, 2025",
+    "date": "2025-06-03/04",
+    "dur": 6.416666666666667,
+    "head": "Both parties passed it",
+    "id": "03",
+    "legal_date": "2025-06-03/04",
+    "narration_seconds": 6.013791666666667,
+    "narration_text": "Democrats and Republicans passed the law: ninety-two to one in the House, thirty-four to two in the Senate.",
+    "roster": [
+      "Aimee Adatto Freeman · Democrat",
+      "Patrick Connick · Republican",
+      "Jay Morris · Republican"
+    ],
+    "roster_title": "The three final NO votes",
+    "source_id": [
+      "E301VH",
+      "E301VS",
+      "EHOUSE",
+      "ESENATE"
+    ],
+    "speak": "Democrats and Republicans passed the law: ninety-two to one in the House, thirty-four to two in the Senate.",
+    "start": 17.75,
+    "visual": {
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "vote",
+          "label": "Final votes"
+        }
+      ]
+    },
+    "wav": "c6f0b6a35db9e5f326b2981a6347ee2e.wav"
+  },
+  {
+    "body": "Conduct as attorney general · consent opinion · civil penalty",
+    "cite": "Board minutes Sept 5, 2025 pp. 7–8",
+    "date": "2025-09-05",
+    "dur": 11.25,
+    "head": "His own case was open",
+    "id": "04",
+    "legal_date": "2025-09-05",
+    "narration_seconds": 10.828458333333334,
+    "narration_text": "Landry's own ethics case was still open. That September, the board unanimously approved a consent opinion finding a violation and a nine-hundred-dollar civil penalty.",
+    "party": "Republican",
+    "politician": "Jeff Landry",
+    "source_id": [
+      "E301H",
+      "EMINUTES"
+    ],
+    "speak": "Landry's own ethics case was still open. That September, the board unanimously approved a consent opinion finding a violation and a nine-hundred-dollar civil penalty.",
+    "start": 24.166666666666668,
+    "visual": {
+      "caption": "Civil penalty · R.S.42:1115.2",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$900",
+      "nodes": [
+        {
+          "icon": "file",
+          "label": "Consent disposition"
+        }
+      ]
+    },
+    "wav": "f9905ea6eadbdf8101489070a137f343.wav"
+  },
+  {
+    "body": "Pending charges dismissed; files closed · causation unproved",
+    "cite": "Act 301 history · Sept. 5 minutes pp. 7–8",
+    "date": "2025-06-11/09-05",
+    "dur": 9.5,
+    "head": "The dates deserve scrutiny",
+    "id": "05",
+    "legal_date": "2025-06-11/09-05",
+    "narration_seconds": 9.109333333333334,
+    "narration_text": "It dismissed the pending charges and closed both files. These dates deserve scrutiny. The records do not establish that the new rule caused his settlement.",
+    "source_id": [
+      "E301H",
+      "EMINUTES"
+    ],
+    "speak": "It dismissed the pending charges and closed both files. These dates deserve scrutiny. The records do not establish that the new rule caused his settlement.",
+    "start": 35.41666666666667,
+    "visual": {
+      "caption": "Parallel chronology; causation not established",
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "June: rule signed"
+        },
+        {
+          "icon": "file",
+          "label": "September: settlement"
+        }
+      ]
+    },
+    "wav": "d63d294e145917af57f66a32b12d9e46.wav"
+  }
+]

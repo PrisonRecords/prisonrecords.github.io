@@ -13,3 +13,7 @@
 | 5/5 | [Florida: welfare money and repairs](05/README.md) | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/en/05/video.mp4) | [1](../../course/en/01/README.md) · [14](../../course/en/14/README.md) |
 
 [Sources](../SOURCES.md) · [Publication](../PUBLICATION.md) · [GitHub](../../README.md)
+
+## Louisiana: seven new parts
+
+[Seven videos in English](../../landry/en/README.md) · [Español](../../landry/es/README.md) · [Two-language course guide](../../WATCH.md). Contract rules, challenges, affiliated companies and ethics oversight, with original records, dates, named decision-makers and claim limits.

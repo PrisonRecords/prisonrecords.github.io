@@ -262,8 +262,8 @@
     },
     {
       "path": "en/README.md",
-      "bytes": 1896,
-      "sha256": "2a2dfec1aeeffb8d7e074ebeb7bb0019d9ea381e0ad3500b230e8d2d10707e15"
+      "bytes": 2211,
+      "sha256": "e7b2c7abc69fcf4f910e3e089cf8283419b6984c06300b5d847039d3e1e7229f"
     },
     {
       "path": "es/01/captions.srt",
@@ -517,8 +517,8 @@
     },
     {
       "path": "es/README.md",
-      "bytes": 1913,
-      "sha256": "ff2198bf964fa3c1af8484132be643a59ebcf6c65ec0363bbfb889941c4b78ab"
+      "bytes": 2241,
+      "sha256": "d5630250f00ee7d0a876cf319cf4c443734926c344423e0906e839f2bf118e61"
     },
     {
       "path": "evidence/fl-cfo-trust-funds-2025.pdf",
@@ -642,8 +642,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1676,
-      "sha256": "2467d0e66bbc95042ccd6b98aefe3eccece16b7f4c4f59a5a39f160a948a2613"
+      "bytes": 1982,
+      "sha256": "8b3f66893f2c1efecc33f53c132d858618dc471745c8316bdba5defe12890da9"
     },
     {
       "path": "script.json",

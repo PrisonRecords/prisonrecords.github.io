@@ -55,3 +55,7 @@ Record ID: atlas-LA-gap. No transfer into a Landry business traced
 - [Landry · 132570 · LaSalle Management Company](<https://eap.ethics.la.gov/CFSearch/LA-132570.pdf#page=320>) — Original pp. 320, 1 in local order
 
 Use stable IDs in [cards.csv](../../cards.csv) and [edges.csv](../../edges.csv) to find related records, or browse the [organization directory](../organizations.md).
+
+## Louisiana: seven new parts
+
+[Seven videos in English](../../landry/en/README.md) · [Español](../../landry/es/README.md) · [Two-language course guide](../../WATCH.md). Contract rules, challenges, affiliated companies and ethics oversight, with original records, dates, named decision-makers and claim limits.

@@ -1,0 +1,175 @@
+[
+  {
+    "body": "Reviewing a complaint and pausing an award are distinct",
+    "cite": "Act 5 pp. 13–14 · R.S.39:1671(F)",
+    "date": "2025-06-11",
+    "dur": 6.958333333333333,
+    "head": "Can you pause the award?",
+    "id": "01",
+    "legal_date": "2025-06-11",
+    "narration_seconds": 6.549333333333333,
+    "narration_text": "How do you stop a disputed contract while officials review it? Louisiana changed that rule in twenty twenty-five.",
+    "source_id": [
+      "CON-ACT5",
+      "CON-1671"
+    ],
+    "speak": "How do you stop a disputed contract while officials review it? Louisiana changed that rule in twenty twenty-five.",
+    "start": 0.0,
+    "visual": {
+      "caption": "Separate actions",
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "file",
+          "label": "File a protest"
+        },
+        {
+          "icon": "shield",
+          "label": "Pause an award"
+        }
+      ]
+    },
+    "wav": "d9df81ad3e874fac35ffc3f163f78c26.wav"
+  },
+  {
+    "body": "Exception: written finding of substantial state interests",
+    "cite": "Act 5 p. 13 · former §1671(F)",
+    "date": "Before June 2025",
+    "dur": 8.458333333333334,
+    "head": "Before: usually a pause",
+    "id": "02",
+    "legal_date": "Before2025-06-11",
+    "narration_seconds": 8.064,
+    "narration_text": "Before, a timely protest usually paused procurement. Officials could override that pause by documenting urgent state interests.",
+    "source_id": [
+      "CON-ACT5"
+    ],
+    "speak": "Before, a timely protest usually paused procurement. Officials could override that pause by documenting urgent state interests.",
+    "start": 6.958333333333333,
+    "visual": {
+      "edges": [
+        {
+          "label": "Exception retained in old rule",
+          "status": "documented"
+        }
+      ],
+      "kind": "timeline",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "file",
+          "label": "Timely protest"
+        },
+        {
+          "icon": "clock",
+          "label": "Default pause"
+        }
+      ]
+    },
+    "wav": "05601746ee27d89f4bd380d3219a4d9e.wav"
+  },
+  {
+    "body": "Act 5 · signed by Jeff Landry, Republican",
+    "cite": "Act 5 pp. 13–14 · LAC 34:V.1603",
+    "date": "2025-06-11",
+    "dur": 9.291666666666666,
+    "head": "Now: security to pause",
+    "id": "03",
+    "legal_date": "2025-06-11",
+    "narration_seconds": 8.896,
+    "narration_text": "Landry signed Republican Beth Mizell's Act Five. Now pausing an awarded contract requires security worth twenty-five percent of its value.",
+    "party": "Republican",
+    "politician": "Beth Mizell",
+    "source_id": [
+      "CON-ACT5",
+      "CON-MIZELL",
+      "CON-LANDRY",
+      "CON-PROTEST-RULE"
+    ],
+    "speak": "Landry signed Republican Beth Mizell's Act Five. Now pausing an awarded contract requires security worth twenty-five percent of its value.",
+    "start": 15.416666666666668,
+    "visual": {
+      "caption": "Maximum award value; estimate if undetermined",
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "metric": "25%",
+      "nodes": [
+        {
+          "icon": "shield",
+          "label": "Award-stay security"
+        }
+      ]
+    },
+    "wav": "cc7c5934bef60e28ecbd5615b77fcb21.wav"
+  },
+  {
+    "body": "$250,000 face security · bond premium can differ",
+    "cite": "Act 5 §1671(F) · arithmetic example",
+    "date": "2025–2026",
+    "dur": 8.041666666666666,
+    "head": "Example: a $1 million award",
+    "id": "04",
+    "legal_date": "2025–2026",
+    "narration_seconds": 7.637333333333333,
+    "narration_text": "For a million-dollar award, that's two hundred fifty thousand dollars in security. A bond can cost less than that face amount.",
+    "source_id": [
+      "CON-ACT5",
+      "CON-PROTEST-RULE"
+    ],
+    "speak": "For a million-dollar award, that's two hundred fifty thousand dollars in security. A bond can cost less than that face amount.",
+    "start": 24.708333333333336,
+    "visual": {
+      "caption": "Example only: 25% of $1 million",
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "metric": "$250,000",
+      "nodes": [
+        {
+          "icon": "shield",
+          "label": "Security"
+        }
+      ]
+    },
+    "wav": "0490c8da220b5de1cb68291d7d67d11e.wav"
+  },
+  {
+    "body": "Act 5 passed House 99–0 · Senate 37–0 · bipartisan",
+    "cite": "Act 5 p. 14 · LAC 34:V.1603 · votes",
+    "date": "2025–2026",
+    "dur": 9.458333333333334,
+    "head": "Return and loss rules apply",
+    "id": "05",
+    "legal_date": "2025–2026",
+    "narration_seconds": 9.07825,
+    "narration_text": "This is not a filing fee. Security comes back after success; proven state losses can follow defeat. The new hurdle is financial backing.",
+    "source_id": [
+      "CON-ACT5",
+      "CON-PROTEST-RULE",
+      "CON-ACT5-HOUSE",
+      "CON-ACT5-SENATE"
+    ],
+    "speak": "This is not a filing fee. Security comes back after success; proven state losses can follow defeat. The new hurdle is financial backing.",
+    "start": 32.75,
+    "visual": {
+      "caption": "Unawarded security must be returned",
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "check",
+          "label": "Success: return"
+        },
+        {
+          "icon": "scales",
+          "label": "Losses: claim + hearing"
+        }
+      ]
+    },
+    "wav": "daa1908d1cfe33331982b6427338d729.wav"
+  }
+]

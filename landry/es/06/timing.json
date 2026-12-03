@@ -1,0 +1,188 @@
+[
+  {
+    "body": "Ley 301 · Jeff Landry, republicano · firmó: 11 jun 2025",
+    "cite": "Ley 301 pp. 15–17 · historial HB 674",
+    "date": "2025-06-11",
+    "dur": 9.791666666666666,
+    "head": "Un paso antes de investigar",
+    "id": "01",
+    "legal_date": "2025-06-11",
+    "narration_seconds": 9.386666666666667,
+    "narration_text": "En dos mil veinticinco, Landry firmó la ley del representante republicano Beau Beaullieu. Exige dos tercios para establecer causa probable antes de investigar.",
+    "party": "Republicano",
+    "politician": "Beau Beaullieu",
+    "source_id": [
+      "E301",
+      "E301H",
+      "EBEAULLIEU",
+      "CON-LANDRY"
+    ],
+    "speak": "En dos mil veinticinco, Landry firmó la ley del representante republicano Beau Beaullieu. Exige dos tercios para establecer causa probable antes de investigar.",
+    "start": 0.0,
+    "visual": {
+      "edges": [
+        {
+          "label": "Voto 2/3",
+          "status": "documented"
+        },
+        {
+          "label": "Luego investigar",
+          "status": "documented"
+        }
+      ],
+      "kind": "oversight",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "file",
+          "label": "Denuncia"
+        },
+        {
+          "icon": "vote",
+          "label": "Causa probable"
+        },
+        {
+          "icon": "scales",
+          "label": "Investigación"
+        }
+      ]
+    },
+    "wav": "c4826d9fa2b4d9292ea0e59811e37d1a.wav"
+  },
+  {
+    "body": "Regla 2/3 anterior: considerar asuntos iniciados por la junta",
+    "cite": "Ley 301 §1141(B)(1)(b) · texto comparado",
+    "date": "2025-06-11",
+    "dur": 9.125,
+    "head": "Diez votos de quince",
+    "id": "02",
+    "legal_date": "2025-06-11",
+    "narration_seconds": 8.725333333333333,
+    "narration_text": "Son diez votos con la junta completa de quince integrantes. Ya existía otra regla de dos tercios para considerar asuntos iniciados por la propia junta.",
+    "source_id": [
+      "E301",
+      "E301D",
+      "E591"
+    ],
+    "speak": "Son diez votos con la junta completa de quince integrantes. Ya existía otra regla de dos tercios para considerar asuntos iniciados por la propia junta.",
+    "start": 9.791666666666666,
+    "visual": {
+      "caption": "Nuevo requisito de causa probable",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "10/15",
+      "nodes": [
+        {
+          "icon": "vote",
+          "label": "Votos afirmativos exigidos"
+        }
+      ]
+    },
+    "wav": "d15d1e2e4c6313f1888d50322a56d832.wav"
+  },
+  {
+    "body": "Cámara 92–1 · Senado 34–2",
+    "cite": "HB 674 votos finales 3/4 junio 2025",
+    "date": "2025-06-03/04",
+    "dur": 6.833333333333333,
+    "head": "Apoyo de ambos partidos",
+    "id": "03",
+    "legal_date": "2025-06-03/04",
+    "narration_seconds": 6.442666666666667,
+    "narration_text": "Demócratas y republicanos aprobaron la ley: noventa y dos a uno en la Cámara; treinta y cuatro a dos en el Senado.",
+    "roster": [
+      "Aimee Adatto Freeman · Demócrata",
+      "Patrick Connick · Republicano",
+      "Jay Morris · Republicano"
+    ],
+    "roster_title": "Los tres votos finales en contra",
+    "source_id": [
+      "E301VH",
+      "E301VS",
+      "EHOUSE",
+      "ESENATE"
+    ],
+    "speak": "Demócratas y republicanos aprobaron la ley: noventa y dos a uno en la Cámara; treinta y cuatro a dos en el Senado.",
+    "start": 18.916666666666664,
+    "visual": {
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "vote",
+          "label": "Votos finales"
+        }
+      ]
+    },
+    "wav": "2d11d906edb5fd5ec016adc494c9ea24.wav"
+  },
+  {
+    "body": "Conducta como fiscal general · acuerdo · multa civil",
+    "cite": "Actas 5 septiembre 2025 pp. 7–8",
+    "date": "2025-09-05",
+    "dur": 9.708333333333334,
+    "head": "Su propio caso seguía abierto",
+    "id": "04",
+    "legal_date": "2025-09-05",
+    "narration_seconds": 9.322666666666667,
+    "narration_text": "El propio caso ético de Landry seguía abierto. En septiembre, la junta aprobó por unanimidad un acuerdo por una infracción y una multa civil de novecientos dólares.",
+    "party": "Republicano",
+    "politician": "Jeff Landry",
+    "source_id": [
+      "E301H",
+      "EMINUTES"
+    ],
+    "speak": "El propio caso ético de Landry seguía abierto. En septiembre, la junta aprobó por unanimidad un acuerdo por una infracción y una multa civil de novecientos dólares.",
+    "start": 25.749999999999996,
+    "visual": {
+      "caption": "Multa civil · R.S.42:1115.2",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$900",
+      "nodes": [
+        {
+          "icon": "file",
+          "label": "Acuerdo aprobado"
+        }
+      ]
+    },
+    "wav": "4399bc9428ef720ba2d9eb530b3f5135.wav"
+  },
+  {
+    "body": "Cargos desestimados; expedientes cerrados · causalidad no probada",
+    "cite": "Historial Ley 301 · actas de septiembre pp. 7–8",
+    "date": "2025-06-11/09-05",
+    "dur": 9.458333333333334,
+    "head": "Las fechas merecen atención",
+    "id": "05",
+    "legal_date": "2025-06-11/09-05",
+    "narration_seconds": 9.066666666666666,
+    "narration_text": "Desestimó los cargos pendientes y cerró ambos expedientes. Las fechas merecen atención. Estos documentos no prueban que la nueva regla causara ese acuerdo.",
+    "source_id": [
+      "E301H",
+      "EMINUTES"
+    ],
+    "speak": "Desestimó los cargos pendientes y cerró ambos expedientes. Las fechas merecen atención. Estos documentos no prueban que la nueva regla causara ese acuerdo.",
+    "start": 35.45833333333333,
+    "visual": {
+      "caption": "Cronología paralela; no causalidad probada",
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Junio: ley firmada"
+        },
+        {
+          "icon": "file",
+          "label": "Septiembre: acuerdo"
+        }
+      ]
+    },
+    "wav": "92b3bf758bbe1841e9f10a3aad5a8b01.wav"
+  }
+]

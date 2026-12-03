@@ -1,0 +1,192 @@
+{
+  "key": "en-landry-01",
+  "language": "en",
+  "part": 1,
+  "total": 7,
+  "module": "The pattern",
+  "title": "Landry’s rule changes: the pattern",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "Follow the rule changes",
+      "body": "Selected Louisiana decisions · 2024–2025",
+      "speak": "Follow the rules Jeff Landry changed. The Republican governor signed measures that widened contracting choices and narrowed specific checks.",
+      "source_id": [
+        "CON-EO25",
+        "CON-ACT5",
+        "E591",
+        "E301",
+        "CON-LANDRY"
+      ],
+      "cite": "JML 25-104 · Act 5 · Acts 591/301",
+      "legal_date": "2024–2025",
+      "date": "2024–2025",
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Jeff Landry"
+          },
+          {
+            "icon": "law",
+            "label": "Signed rules"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      },
+      "politician": "Jeff Landry",
+      "party": "Republican"
+    },
+    {
+      "id": "02",
+      "head": "Contracts: fewer checks",
+      "body": "Higher competition limits · security to pause an award",
+      "speak": "Ordinary purchases could skip competition at higher amounts. Companies challenging an award faced new security requirements to pause it.",
+      "source_id": [
+        "CON-EO24",
+        "CON-EO25",
+        "CON-ACT5"
+      ],
+      "cite": "JML 24-114 /25-104 · Act 5 pp. 11–14",
+      "legal_date": "2025",
+      "date": "2025",
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "contract",
+            "label": "Competition"
+          },
+          {
+            "icon": "shield",
+            "label": "Award pause"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Two distinct contracting controls"
+      }
+    },
+    {
+      "id": "03",
+      "head": "Companies and appointments",
+      "body": "Stronger company separation · outside nomination screen removed",
+      "speak": "Affiliated businesses gained stronger separation against certain claims. Ethics appointments lost a university screening step.",
+      "source_id": [
+        "CON-ACT277",
+        "CON-ACT277-DIGEST",
+        "E591"
+      ],
+      "cite": "Act 277 §§1–2 · Act 591 pp. 1–2",
+      "legal_date": "2024",
+      "date": "2024",
+      "visual": {
+        "kind": "oversight",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "Company claims"
+          },
+          {
+            "icon": "vote",
+            "label": "Ethics appointments"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Two separate legal changes"
+      }
+    },
+    {
+      "id": "04",
+      "head": "An investigation gate",
+      "body": "Act 301: a probable-cause vote before investigation",
+      "speak": "Then came a new probable-cause vote before ethics investigations. Some measures passed with both parties; the votes matter.",
+      "source_id": [
+        "E301",
+        "E301VH",
+        "E301VS",
+        "CON-ACT5-HOUSE",
+        "CON-ACT277-HOUSE"
+      ],
+      "cite": "Act 301 pp. 15–17 · final roll calls",
+      "legal_date": "2025-06-11",
+      "date": "2025-06-11",
+      "visual": {
+        "kind": "oversight",
+        "nodes": [
+          {
+            "icon": "vote",
+            "label": "Required vote"
+          },
+          {
+            "icon": "scales",
+            "label": "Investigation"
+          }
+        ],
+        "layout": "linear",
+        "edges": [
+          {
+            "label": "Before investigation",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "head": "A pattern worth examining",
+      "body": "Seven parts · rules, votes, financial interests",
+      "speak": "These decisions point in a shared direction: more discretion, harder challenges. Seven short lessons show the documents, his financial stake, and what remains unproved.",
+      "source_id": [
+        "CON-ACT5",
+        "CON-ACT277",
+        "E591",
+        "E301",
+        "BEN-02"
+      ],
+      "cite": "Signed rules · Landry 2024 PFD pp. 4,10",
+      "legal_date": "2024–2025",
+      "date": "2024–2025",
+      "visual": {
+        "kind": "question",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Rule changes"
+          },
+          {
+            "icon": "file",
+            "label": "Public records"
+          },
+          {
+            "icon": "money",
+            "label": "Financial stake"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Evidence and analysis are labeled"
+      }
+    }
+  ],
+  "target_seconds": [
+    35,
+    48
+  ],
+  "prerequisites": [
+    3,
+    8,
+    9,
+    16,
+    17
+  ],
+  "finding": "Selected decisions signed in 2024–25 widened contracting and appointment discretion and added or strengthened barriers to some challenges. This is a documented institutional pattern, not a census of Landry’s entire term or a finding of financial motive.",
+  "finding_es": "Decisiones seleccionadas y firmadas en 2024–25 ampliaron la libertad para contratar y nombrar, y reforzaron barreras ante ciertos reclamos. Es un patrón institucional documentado, no un balance de todo el mandato ni una conclusión sobre su motivo económico.",
+  "claim_limits": "The selection is explicit. Do not claim that all, most or the vast majority of Landry’s entire term served him personally, or that these changes generated his income. The acts have distinct scopes and different coalitions. Acts 5 and 277 passed with bipartisan support and zero final nays; Act 591’s final yes votes were all Republican; Act 301 passed with both parties. Ownership and reported personal taxable income are separately established in Part 7. No contract-specific connection from these policies to his income has been established.",
+  "claim_limits_es": "La selección es expresa. No afirmar que todo o la mayoría del mandato lo benefició personalmente, ni que estos cambios generaron sus ingresos. Las leyes tienen alcances y apoyos distintos. Las Leyes 5 y 277 tuvieron apoyo bipartidista y ningún voto final en contra; los votos finales a favor de la Ley 591 fueron republicanos; la Ley 301 recibió apoyo de ambos partidos. La Parte 7 documenta por separado propiedad e ingreso personal gravable declarado. No se ha probado una conexión contractual entre estas políticas y sus ingresos.",
+  "narration_word_count": 95,
+  "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/en/01/README.md"
+}

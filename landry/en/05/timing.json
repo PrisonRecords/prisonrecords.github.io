@@ -1,0 +1,175 @@
+[
+  {
+    "body": "Blake Miguez · Republican · Act 591",
+    "cite": "Act 591 · SB 497 official history",
+    "date": "2024-06-11",
+    "dur": 10.0,
+    "head": "Who chooses the watchdog?",
+    "id": "01",
+    "legal_date": "2024-06-11",
+    "narration_seconds": 9.583916666666667,
+    "narration_text": "Who chooses the ethics watchdog? In twenty twenty-four, Republican Governor Jeff Landry signed Republican Senator Blake Miguez's Act Five Ninety-One.",
+    "party": "Republican",
+    "politician": "Jeff Landry",
+    "source_id": [
+      "E591",
+      "E591H",
+      "EMIGUEZ",
+      "CON-LANDRY"
+    ],
+    "speak": "Who chooses the ethics watchdog? In twenty twenty-four, Republican Governor Jeff Landry signed Republican Senator Blake Miguez's Act Five Ninety-One.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Blake Miguez"
+        },
+        {
+          "icon": "law",
+          "label": "Act 591"
+        }
+      ]
+    },
+    "wav": "eb99b6ba21e32d72edf8208dff547b0e.wav"
+  },
+  {
+    "body": "University presidents’ nomination lists repealed",
+    "cite": "Act 591 pp. 1–2 · R.S.42:1132",
+    "date": "2024-08-01",
+    "dur": 8.625,
+    "head": "The outside screen disappeared",
+    "id": "02",
+    "legal_date": "2024-08-01",
+    "narration_seconds": 8.213333333333333,
+    "narration_text": "It removed the university presidents' candidate lists. The officials making appointments no longer had to choose from that outside shortlist.",
+    "source_id": [
+      "E591",
+      "E591D"
+    ],
+    "speak": "It removed the university presidents' candidate lists. The officials making appointments no longer had to choose from that outside shortlist.",
+    "start": 10.0,
+    "visual": {
+      "caption": "Outside nomination requirement removed",
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "file",
+          "label": "University shortlist"
+        },
+        {
+          "icon": "official",
+          "label": "Appointing officials"
+        }
+      ]
+    },
+    "wav": "945f1ab4b774f245f267f776e0fc2885.wav"
+  },
+  {
+    "body": "Before: 7/11 · after: 9/15 · governor appointment channel",
+    "cite": "Act 591 §§1–2 · added terms Jan 1, 2025",
+    "date": "2025-01-01",
+    "dur": 7.833333333333333,
+    "head": "More seats; same majority status",
+    "id": "03",
+    "legal_date": "2025-01-01",
+    "narration_seconds": 7.424,
+    "narration_text": "The board grew from eleven to fifteen. The governor's appointments went from seven to nine, still requiring Senate confirmation.",
+    "source_id": [
+      "E591",
+      "E591D"
+    ],
+    "speak": "The board grew from eleven to fifteen. The governor's appointments went from seven to nine, still requiring Senate confirmation.",
+    "start": 18.625,
+    "visual": {
+      "caption": "Senate confirmation remains",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "7/11 → 9/15",
+      "nodes": [
+        {
+          "icon": "chair",
+          "label": "Governor-appointed seats"
+        }
+      ]
+    },
+    "wav": "de0e973763773b87d0866850667baf8b.wav"
+  },
+  {
+    "body": "Removing the shortlist widened appointment discretion",
+    "cite": "Act 591 pp. 1–2 · appointment arithmetic",
+    "date": "2024–2025",
+    "dur": 7.875,
+    "head": "More choice, not a larger share",
+    "id": "04",
+    "legal_date": "2024–2025",
+    "narration_seconds": 7.488,
+    "narration_text": "His appointment share did not rise. The change widened his freedom to choose. Choosing someone does not prove control of their vote.",
+    "source_id": [
+      "E591",
+      "E591D"
+    ],
+    "speak": "His appointment share did not rise. The change widened his freedom to choose. Choosing someone does not prove control of their vote.",
+    "start": 26.458333333333332,
+    "visual": {
+      "caption": "Different powers; no control claim",
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Appointment choice"
+        },
+        {
+          "icon": "vote",
+          "label": "Member’s vote"
+        }
+      ]
+    },
+    "wav": "43dba20061334b9829de27b41c5f583b.wav"
+  },
+  {
+    "body": "House 71–26 · Senate 26–12 · final votes",
+    "cite": "SB 497 rolls May 28/30, 2024 · party roster",
+    "date": "2024-05-28/30",
+    "dur": 8.833333333333334,
+    "head": "All yes votes: Republican",
+    "id": "05",
+    "legal_date": "2024-05-28/30",
+    "narration_seconds": 8.426666666666666,
+    "narration_text": "Every final yes vote was Republican. Democrats opposed it; Republican senators Patrick Connick and Jay Morris also voted no.",
+    "roster": [
+      "Patrick Connick · Republican",
+      "Jay Morris · Republican"
+    ],
+    "roster_title": "Republican senators who voted NO",
+    "source_id": [
+      "E591VH",
+      "E591VS",
+      "EHOUSE",
+      "ESENATE",
+      "EADAMS"
+    ],
+    "speak": "Every final yes vote was Republican. Democrats opposed it; Republican senators Patrick Connick and Jay Morris also voted no.",
+    "start": 34.33333333333333,
+    "visual": {
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "vote",
+          "label": "Final votes"
+        }
+      ]
+    },
+    "wav": "8b6db31ce7c776ec752fb0acce3d2ccc.wav"
+  }
+]

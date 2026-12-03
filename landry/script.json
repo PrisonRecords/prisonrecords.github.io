@@ -1,0 +1,2978 @@
+{
+  "schema": "prison-money-course/1",
+  "release_id": "course-landry-20261203",
+  "frozen": true,
+  "as_of": "2026-12-03",
+  "course_title": {
+    "en": "LANDRY: THE RULE CHANGES",
+    "es": "LANDRY: LAS REGLAS"
+  },
+  "total_per_language": 7,
+  "editorial_scope": "Seven lessons on selected 2024–25 Louisiana rule changes and Landry’s disclosed 2024 financial interest and personal taxable income. Public civic education in English and Spanish. Institutional analysis is labeled. Personal motive, quid pro quo, a majority of his entire term and income caused by these policies are not asserted.",
+  "synthetic_narration": true,
+  "sources": {
+    "CON-EO24": {
+      "title": "JML 24-114: Small Purchase Procedures",
+      "url": "https://admin.opportunitylouisiana.gov/wp-content/uploads/2024/09/jml-24-114-small-purchase-procedures.pdf",
+      "date": "2024-07-29",
+      "pages": "§§2–4,6",
+      "claim": "Prior ordinary-purchase no-competition limit was $10,000; small-purchase ceiling $25,000.",
+      "limitations": "Both comparison orders were signed by Landry. Separate from professional, personal, consulting and social-services contracts; artificial division prohibited."
+    },
+    "CON-EO25": {
+      "title": "JML 25-104: Small Purchase Procedures",
+      "url": "https://www.gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Exective-Order-25-104.pdf",
+      "date": "2025-09-16",
+      "pages": "§§2–4,6",
+      "claim": "Raises ordinary supplies/operating-service no-competition amount to $30,000 per transaction; above $30,000 through $60,000 the usual rule requires at least three quotes.",
+      "limitations": "Enumerated exceptions and reasonable-price/file rules remain. PPCS contracts and existing state-contract items excluded. $60,000 is not an unrestricted no-bid amount. Artificial splitting remains prohibited; EO recitals cite alignment with local thresholds."
+    },
+    "CON-ACT5": {
+      "title": "Act 5 of 2025 / SB 151: state procurement",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1426415",
+      "date": "2025-06-11",
+      "pages": "p. 11 §1621; pp. 13–14 §1671(F); pp. 15–17 judicial review",
+      "claim": "Changes consulting competitive-proposal threshold from $75,000 to $150,000 per 12 months; replaces former default protest pause with award-stay security at 25% of maximum/estimated total awarded-contract value.",
+      "limitations": "Separate from ordinary supplies/operating services. The 25% is face security for a stay, not a universal protest filing fee or necessarily a bond premium. Prior pause had a written substantial-state-interest exception. Return and proven-state-loss claim procedures apply. Other Act provisions and due-process mechanisms remain."
+    },
+    "CON-ACT5-HISTORY": {
+      "title": "SB 151 / Act 5 official history",
+      "url": "https://www.legis.la.gov/Legis/BillInfo.aspx?i=248568",
+      "date": "2025-06-11",
+      "pages": "Actions, author and final votes",
+      "claim": "Beth Mizell sponsored SB 151; Landry signed Act 5 June 11, 2025.",
+      "limitations": "Signature date is from the official bill history; the enrolled Act PDF’s blank approval line is not a visible handwritten signature.",
+      "alternate_url": "https://www.legis.la.gov/Legis/BillInfo.aspx?b=SB151&s=25RS&sbi=y"
+    },
+    "CON-FISCAL": {
+      "title": "SB 151 legislative fiscal note",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1422097",
+      "date": "2025-06-04",
+      "pages": "Fiscal explanation of fewer competitive procedures and efficiency",
+      "claim": "Officials describe administrative efficiency and potential negotiating advantages; most savings unquantifiable.",
+      "limitations": "Rationale is not proof of achieved savings. Do not use the note's broad old $50,000 shorthand to replace the Act's general consulting $75,000 threshold; $50,000 specifically concerned DOTD advertising."
+    },
+    "CON-OSP": {
+      "title": "Office of State Procurement: professional contracts",
+      "url": "https://doa.la.gov/doa/osp/agency-resources/professional-contracts/",
+      "date": "2026-12-03",
+      "pages": "Consulting Contracts",
+      "claim": "Guidance applies $150,000 competition threshold per 12 months; gives $449,997/36-month example below annual threshold.",
+      "limitations": "The threshold is not an aggregate three-year contract cap. The example does not demonstrate evasion or an actual payment."
+    },
+    "CON-PROTEST-RULE": {
+      "title": "Louisiana Administrative Code, Title 34, §1603",
+      "url": "https://www.doa.la.gov/media/wykhx02t/34.docx",
+      "date": "2026-01",
+      "pages": "LAC 34:V.1603; promulgation LR 52:36",
+      "claim": "Approved award-stay security instruments, custody, return and proven-state-loss claims after unsuccessful protest.",
+      "limitations": "OSP holds security; not automatic forfeiture. Award or solicitation cancellation and success require return; losses need the defined claim/hearing process; unawarded balance returned. Current official codification, not merely proposed October 2025 rule."
+    },
+    "CON-1671": {
+      "title": "R.S.39:1671 current text",
+      "url": "https://www.legis.la.gov/legis/LawPrint.aspx?d=96118",
+      "date": "2026-12-03",
+      "pages": "§§A, F, G",
+      "claim": "Timely protests and award-stay security rules.",
+      "limitations": "Award protest ordinarily within 14 days; solicitation-specific deadlines differ. No blanket good-faith security waiver in checked text."
+    },
+    "CON-ACT5-HOUSE": {
+      "title": "SB 151 House final roll call",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1421275",
+      "date": "2025-06-03",
+      "pages": "Entire roll call",
+      "claim": "House 99 yeas,0 nays,6 absent; bipartisan approval.",
+      "limitations": "All votes cast supported; not every member voted."
+    },
+    "CON-ACT5-SENATE": {
+      "title": "SB 151 Senate final roll call",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1409225",
+      "date": "2025-04-28",
+      "pages": "Entire roll call",
+      "claim": "Senate 37 yeas,0 nays,2 absent; bipartisan approval.",
+      "limitations": "Absent: Duplessis and Luneau."
+    },
+    "CON-MIZELL": {
+      "title": "Louisiana Senate: Beth Mizell",
+      "url": "https://senate.la.gov/smembers?ID=12",
+      "date": "2026-12-03",
+      "pages": "Member profile",
+      "claim": "Beth Mizell is Republican.",
+      "limitations": ""
+    },
+    "CON-PRESSLY": {
+      "title": "Louisiana Senate: Thomas A. Pressly",
+      "url": "https://senate.la.gov/smembers?ID=38",
+      "date": "2026-12-03",
+      "pages": "Member profile",
+      "claim": "Thomas Pressly is Republican.",
+      "limitations": ""
+    },
+    "CON-LANDRY": {
+      "title": "National Governors Association: Jeff Landry",
+      "url": "https://www.nga.org/governors/louisiana/",
+      "date": "2026-12-03",
+      "pages": "Governor profile",
+      "claim": "Jeff Landry is Republican.",
+      "limitations": ""
+    },
+    "CON-EDWARDS": {
+      "title": "National Governors Association: former Louisiana governors",
+      "url": "https://www.nga.org/former-governors/Louisiana/",
+      "date": "2026-12-03",
+      "pages": "John Bel Edwards",
+      "claim": "John Bel Edwards is a Democrat.",
+      "limitations": ""
+    },
+    "CON-ACT277": {
+      "title": "Act 277 of 2024 / SB 10: affiliated business organizations",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1380724",
+      "date": "2024-05-28",
+      "pages": "pp. 1–2; §§1–3; R.S.12:1705",
+      "claim": "Shared control/owners/staff/offices and properly documented transfers alone cannot erase separate legal personalities of affiliated business organizations; prospective application from August 1,2024.",
+      "limitations": "Traditional veil-piercing grounds, specified insurance-commissioner actions, and other legal consolidation rules remain. This is not blanket LLC immunity or proof of any network's unlawful conduct or gain."
+    },
+    "CON-ACT277-HISTORY": {
+      "title": "SB 10 / Act 277 official history",
+      "url": "https://legis.la.gov/legis/BillInfo.aspx?i=245723",
+      "date": "2024-05-28",
+      "pages": "Sponsor, actions, signature, effective date",
+      "claim": "Republican Thomas Pressly sponsored; Landry signed May 28,2024; effective August 1,2024.",
+      "limitations": ""
+    },
+    "CON-ACT277-DIGEST": {
+      "title": "Act 277 legislative digest",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1384899",
+      "date": "2024",
+      "pages": "Single-business-enterprise discussion",
+      "claim": "Describes replacement of Green v.Champion single-business-enterprise approach with traditional veil-piercing grounds.",
+      "limitations": "Stronger recovery barrier is a mechanism analysis, not a measured litigation outcome."
+    },
+    "CON-VETO2020": {
+      "title": "Governor John Bel Edwards: HB 313 veto letter",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1181945",
+      "date": "2020-06-12",
+      "pages": "Entire letter",
+      "claim": "Edwards vetoed Pressly's similar bill and warned about undercapitalized shell-company networks and unpaid creditors.",
+      "limitations": "The warning is Edwards' stated rationale, not a finding that every affiliated business commits misconduct."
+    },
+    "CON-HB313-HISTORY": {
+      "title": "HB 313 official 2020 history",
+      "url": "https://www.legis.la.gov/Legis/BillInfo.aspx?b=HB313&s=20RS&sbi=y",
+      "date": "2020-06-12",
+      "pages": "Sponsor and veto action",
+      "claim": "Then-Representative Thomas Pressly sponsored the earlier measure; Edwards vetoed it.",
+      "limitations": ""
+    },
+    "CON-ACT277-HOUSE": {
+      "title": "SB 10 House final roll call",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1377994",
+      "date": "2024-05-22",
+      "pages": "Entire roll call",
+      "claim": "House 99 yeas,0 nays,6 absent; bipartisan approval.",
+      "limitations": ""
+    },
+    "CON-ACT277-SENATE": {
+      "title": "SB 10 Senate final roll call",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1358439",
+      "date": "2024-03-26",
+      "pages": "Entire roll call",
+      "claim": "Senate 37 yeas,0 nays,2 absent; bipartisan approval.",
+      "limitations": ""
+    },
+    "E591": {
+      "title": "Act 591 of 2024 / SB 497: Board of Ethics",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1382252",
+      "date": "2024-06-11",
+      "pages": "pp. 1–2; R.S.42:1132,1141",
+      "claim": "Board expanded from 11 to 15. Governor appointments: seven to nine; House: two to three; Senate: two to three. University presidents’ nomination lists repealed; Senate confirmation retained.",
+      "limitations": "The governor’s share decreases from seven of eleven to nine of fifteen; this is not a new majority. The nine-to-eleven en-banc rule concerns members present, not affirmative votes. Added terms start January 1, 2025; the law is effective August 1, 2024. Appointment channels do not prove allegiance."
+    },
+    "E591H": {
+      "title": "SB 497 / Act 591 official history",
+      "url": "https://legis.la.gov/legis/BillInfo.aspx?i=247196",
+      "date": "2024-06-11",
+      "pages": "Sponsor, signature and effective date",
+      "claim": "Blake Miguez sponsored; Landry signed June 11,2024; effective Aug 1,2024.",
+      "limitations": ""
+    },
+    "E591D": {
+      "title": "Act 591 legislative digest",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1384481",
+      "date": "2024",
+      "pages": "Before/after board structure",
+      "claim": "Explains appointment slots and removal of nomination procedure.",
+      "limitations": ""
+    },
+    "E591VH": {
+      "title": "SB 497 House final roll call",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1379275",
+      "date": "2024-05-28",
+      "pages": "Sequence 1444",
+      "claim": "71 Republican yes,26 Democratic no;2 R+6 D absent.",
+      "limitations": "Party join in ethics/roll-calls.json; historical membership source corrected against dated official filing for Roy Daryl Adams."
+    },
+    "E591VS": {
+      "title": "SB 497 Senate concurrence roll call",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1380406",
+      "date": "2024-05-30",
+      "pages": "Sequence 1350",
+      "claim": "26 Republican yes;10 Democratic and 2 Republican no;1 Democrat absent. Republican no:Patrick Connick, Jay Morris.",
+      "limitations": ""
+    },
+    "EMIGUEZ": {
+      "title": "Louisiana Senate: Blake Miguez",
+      "url": "https://senate.la.gov/smembers?ID=22",
+      "date": "2026-12-03",
+      "pages": "Member profile",
+      "claim": "Blake Miguez is Republican.",
+      "limitations": ""
+    },
+    "E301": {
+      "title": "Act 301 of 2025 / HB 674: ethics administration",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1425615",
+      "date": "2025-06-11",
+      "pages": "pp. 15–17 probable-cause gate;20–21 hearing;11–14 disclosure",
+      "claim": "Requires a two-thirds probable-cause determination before investigation; ten affirmative votes on a full board of fifteen.",
+      "limitations": "A two-thirds rule already governed consideration of self-initiated matters. Distinguish consideration, probable cause, investigation, hearing and adjudication. Do not infer an actual blocked case or governor control. Other provisions address due process and reporting."
+    },
+    "E301H": {
+      "title": "HB 674 / Act 301 official history",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?i=248955",
+      "date": "2025-06-11",
+      "pages": "Sponsor, signature and effective date",
+      "claim": "Beau Beaullieu sponsored; Landry signed/effective June 11,2025.",
+      "limitations": ""
+    },
+    "E301D": {
+      "title": "Act 301 legislative digest",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1430215",
+      "date": "2025",
+      "pages": "pp. 3–5",
+      "claim": "Contrasts earlier and enacted investigation procedure.",
+      "limitations": ""
+    },
+    "E301VH": {
+      "title": "HB 674 House concurrence roll call",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1421834",
+      "date": "2025-06-04",
+      "pages": "Sequence 891",
+      "claim": "92 yes=67 R+25 D;1 no=Aimee Adatto Freeman(D);6 R+6 D absent.",
+      "limitations": ""
+    },
+    "E301VS": {
+      "title": "HB 674 Senate final roll call",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1421278",
+      "date": "2025-06-03",
+      "pages": "Sequence 655",
+      "claim": "34 yes=23 R+11 D;2 no=Patrick Connick(R), Jay Morris(R);3 Republicans absent.",
+      "limitations": ""
+    },
+    "EBEAULLIEU": {
+      "title": "Louisiana House: Beau Beaullieu",
+      "url": "https://house.louisiana.gov/H_Reps/members?ID=48",
+      "date": "2026-12-03",
+      "pages": "Member profile",
+      "claim": "Gerald 'Beau' Beaullieu IV is Republican.",
+      "limitations": ""
+    },
+    "EHOUSE": {
+      "title": "Louisiana House historical membership",
+      "url": "https://house.louisiana.gov/H_PDFdocs/HouseMembership_History_CURRENT.pdf",
+      "date": "2026-09-08",
+      "pages": "Member entries cited in ethics/roll-calls.json",
+      "claim": "Party identification for historical House roll calls.",
+      "limitations": "One historical entry retains an Independent label for Roy Daryl Adams. His dated 2023 Secretary of State filing and official profile establish Democrat for the 2024–25 roll calls. In the 2025 House roll, Henry is Chance Henry, Republican, not later member Dana Henry."
+    },
+    "ESENATE": {
+      "title": "Louisiana Senate historical membership",
+      "url": "https://www.senate.la.gov/Documents/SENATORS%201812-2028.pdf",
+      "date": "2026-12-03",
+      "pages": "Member entries; Myersp 76, Seldersp 50",
+      "claim": "Party identification for 2024–25 Senate roll calls.",
+      "limitations": ""
+    },
+    "EADAMS": {
+      "title": "Louisiana Secretary of State:2023 candidate filing",
+      "url": "https://voterportal.sos.la.gov/CandidateInquiry/ParishCandidate/Print?electionDate=10%2F14%2F2023&electionId=325&parishId=20",
+      "date": "2023-08-09",
+      "pages": "Roy Daryl Adams House 62",
+      "claim": "Dated official filing lists Adams as Democrat.",
+      "limitations": ""
+    },
+    "EMINUTES": {
+      "title": "Louisiana Board of Ethics: September 5, 2025 public minutes",
+      "url": "https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/MeetingMinutes/416_09%20Public%20Minutes%20September%202025.pdf",
+      "date": "2025-09-05",
+      "pages": "pp. 7–8, dockets 22-455 and 2023-644",
+      "claim": "The board unanimously adopted a consent opinion regarding Landry’s R.S.42:1115.2 violation, a $900 civil penalty, dismissal of pending adjudicatory charges and closure of both files.",
+      "limitations": "The conduct was from his attorney-general service. The signed consent attachment was not inspected in this pass; the official minutes are primary evidence. A separate advisory opinion on page 8 requires Form 413 within 60 days for qualifying complimentary travel. The minutes do not establish that Act 301 caused the settlement, that favors were traded, a criminal conviction or exoneration."
+    },
+    "BEN-02": {
+      "title": "Jeff Landry: 2024 personal financial disclosure",
+      "url": "https://ethics.la.gov/PFDisclosure/PFD25005721/EthicsDisclosureDownload.pdf",
+      "date": "2025-05-14",
+      "pages": "[4, 10]",
+      "claim": "Page 4 reports a filer’s 100% interest in UST Environmental Services. Page 10 reports UST Environmental Services LLC, filer, Category VI ($200,000 or more) personal taxable income.",
+      "limitations": "2024 disclosure, page 4: filer, 100% interest. Page 10: filer, Category VI ($200,000 or more), with the form defining individual income as taxable income. Do not call this exactly $200,000, company revenue or net profit. The page-60 fund expense comes from the transition and inauguration fund, not the treasury, an election-campaign fund or a prison contract. A bank settlement or owner distribution was not obtained; a salary expense can include wages, costs and fees. Do not add $7,366.14 to at least $200,000: the measures differ and may overlap. Historical Florida record M11000005282 links UST Staffing LLC with UST Environmental Services, LLC. The Florida withdrawal in 2018 does not prove Louisiana dissolution or current Florida registration. Ownership reported for 2024 and the July 2024 expense coincide by year, not proof of ownership on that precise day. No identified state/prison client or policy-to-income link is established. Do not reproduce home addresses, or interpret absence of a UST income entry in the 2025 disclosure as zero income or concealment.",
+      "verification": "Root visually checked the native original’s pages 4 and 10 on December 3, 2026. Original SHA256: 1fdfd359ad1f74d1f9e3e22619fc4071ee70cd0f17b22c15a1af71643719e62d.",
+      "report_year": 2024
+    },
+    "BEN-03": {
+      "title": "Florida official UST Staffing/UST Environmental Services registry",
+      "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=forl-m11000005282-ce9f251f-430f-4fd0-849b-2249b10c7c47&directionType=CurrentList&inquirytype=EntityName&listNameOrder=USTSECURITY+P020001145220&searchNameOrder=USTSTAFFING+M110000052820&searchTerm=US+TREUHAND+GP%2C+L.C.",
+      "date": "2011-10-20",
+      "pages": "M 11000005282",
+      "claim": "Florida's official registry connects UST STAFFING LLC to cross-reference name UST ENVIRONMENTAL SERVICES, LLC, Louisiana origin, and manager Jeff Landry.",
+      "limitations": "This is a historical foreign registration, not proof of current Florida authorization. Florida withdrawal does not establish Louisiana dissolution. Do not treat the two names as independent companies and double count. The Advocate's 2022 reporting corroborates the Louisiana trade-name relationship, but is secondary.",
+      "verification": "Official search-index text read; abbreviated direct open failed."
+    },
+    "BEN-04": {
+      "title": "Jeff Landry transition and inauguration fund: expenditure report",
+      "url": "https://ethics.la.gov/PFDisclosure/GT25000002/EthicsDisclosureDownload.pdf",
+      "date": "2025-02-17",
+      "pages": "60",
+      "claim": "A gubernatorial transition and inauguration fund filed on behalf of Jeff Landry reports a July 2, 2024 expenditure of $7,366.14 to UST STAFFING, described as Salaries Expense.",
+      "limitations": "Call this a reported expenditure. No bank settlement or owner distribution obtained. Use transition and inauguration fund, not campaign fund, state treasury or prison contract. Payroll can include employee wages, pass-through costs and fees; gross expenditure is not established personal profit. Do not claim the payment was compensation for a policy choice.",
+      "verification": "Root visually checked the native original’s page 60, second block, on December 3, 2026. Cover signed February 17, 2025. The anomalous election-date field on the cover is preserved as filed and not used as chronology."
+    }
+  },
+  "films": [
+    {
+      "key": "en-landry-01",
+      "language": "en",
+      "part": 1,
+      "total": 7,
+      "module": "The pattern",
+      "title": "Landry’s rule changes: the pattern",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "Follow the rule changes",
+          "body": "Selected Louisiana decisions · 2024–2025",
+          "speak": "Follow the rules Jeff Landry changed. The Republican governor signed measures that widened contracting choices and narrowed specific checks.",
+          "source_id": [
+            "CON-EO25",
+            "CON-ACT5",
+            "E591",
+            "E301",
+            "CON-LANDRY"
+          ],
+          "cite": "JML 25-104 · Act 5 · Acts 591/301",
+          "legal_date": "2024–2025",
+          "date": "2024–2025",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Jeff Landry"
+              },
+              {
+                "icon": "law",
+                "label": "Signed rules"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "politician": "Jeff Landry",
+          "party": "Republican"
+        },
+        {
+          "id": "02",
+          "head": "Contracts: fewer checks",
+          "body": "Higher competition limits · security to pause an award",
+          "speak": "Ordinary purchases could skip competition at higher amounts. Companies challenging an award faced new security requirements to pause it.",
+          "source_id": [
+            "CON-EO24",
+            "CON-EO25",
+            "CON-ACT5"
+          ],
+          "cite": "JML 24-114 /25-104 · Act 5 pp. 11–14",
+          "legal_date": "2025",
+          "date": "2025",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "contract",
+                "label": "Competition"
+              },
+              {
+                "icon": "shield",
+                "label": "Award pause"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Two distinct contracting controls"
+          }
+        },
+        {
+          "id": "03",
+          "head": "Companies and appointments",
+          "body": "Stronger company separation · outside nomination screen removed",
+          "speak": "Affiliated businesses gained stronger separation against certain claims. Ethics appointments lost a university screening step.",
+          "source_id": [
+            "CON-ACT277",
+            "CON-ACT277-DIGEST",
+            "E591"
+          ],
+          "cite": "Act 277 §§1–2 · Act 591 pp. 1–2",
+          "legal_date": "2024",
+          "date": "2024",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "company",
+                "label": "Company claims"
+              },
+              {
+                "icon": "vote",
+                "label": "Ethics appointments"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Two separate legal changes"
+          }
+        },
+        {
+          "id": "04",
+          "head": "An investigation gate",
+          "body": "Act 301: a probable-cause vote before investigation",
+          "speak": "Then came a new probable-cause vote before ethics investigations. Some measures passed with both parties; the votes matter.",
+          "source_id": [
+            "E301",
+            "E301VH",
+            "E301VS",
+            "CON-ACT5-HOUSE",
+            "CON-ACT277-HOUSE"
+          ],
+          "cite": "Act 301 pp. 15–17 · final roll calls",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Required vote"
+              },
+              {
+                "icon": "scales",
+                "label": "Investigation"
+              }
+            ],
+            "layout": "linear",
+            "edges": [
+              {
+                "label": "Before investigation",
+                "status": "documented"
+              }
+            ]
+          }
+        },
+        {
+          "id": "05",
+          "head": "A pattern worth examining",
+          "body": "Seven parts · rules, votes, financial interests",
+          "speak": "These decisions point in a shared direction: more discretion, harder challenges. Seven short lessons show the documents, his financial stake, and what remains unproved.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-ACT277",
+            "E591",
+            "E301",
+            "BEN-02"
+          ],
+          "cite": "Signed rules · Landry 2024 PFD pp. 4,10",
+          "legal_date": "2024–2025",
+          "date": "2024–2025",
+          "visual": {
+            "kind": "question",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Rule changes"
+              },
+              {
+                "icon": "file",
+                "label": "Public records"
+              },
+              {
+                "icon": "money",
+                "label": "Financial stake"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Evidence and analysis are labeled"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        3,
+        8,
+        9,
+        16,
+        17
+      ],
+      "finding": "Selected decisions signed in 2024–25 widened contracting and appointment discretion and added or strengthened barriers to some challenges. This is a documented institutional pattern, not a census of Landry’s entire term or a finding of financial motive.",
+      "finding_es": "Decisiones seleccionadas y firmadas en 2024–25 ampliaron la libertad para contratar y nombrar, y reforzaron barreras ante ciertos reclamos. Es un patrón institucional documentado, no un balance de todo el mandato ni una conclusión sobre su motivo económico.",
+      "claim_limits": "The selection is explicit. Do not claim that all, most or the vast majority of Landry’s entire term served him personally, or that these changes generated his income. The acts have distinct scopes and different coalitions. Acts 5 and 277 passed with bipartisan support and zero final nays; Act 591’s final yes votes were all Republican; Act 301 passed with both parties. Ownership and reported personal taxable income are separately established in Part 7. No contract-specific connection from these policies to his income has been established.",
+      "claim_limits_es": "La selección es expresa. No afirmar que todo o la mayoría del mandato lo benefició personalmente, ni que estos cambios generaron sus ingresos. Las leyes tienen alcances y apoyos distintos. Las Leyes 5 y 277 tuvieron apoyo bipartidista y ningún voto final en contra; los votos finales a favor de la Ley 591 fueron republicanos; la Ley 301 recibió apoyo de ambos partidos. La Parte 7 documenta por separado propiedad e ingreso personal gravable declarado. No se ha probado una conexión contractual entre estas políticas y sus ingresos.",
+      "narration_word_count": 95,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/en/01/README.md"
+    },
+    {
+      "key": "en-landry-02",
+      "language": "en",
+      "part": 2,
+      "total": 7,
+      "module": "Buying rules",
+      "title": "More money before competition",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "Two different limits",
+          "body": "Ordinary purchases: executive order · consulting: Act 5",
+          "speak": "Louisiana raised two different limits. Republican Governor Jeff Landry changed ordinary purchases by executive order. Consulting changed through a law.",
+          "source_id": [
+            "CON-EO25",
+            "CON-ACT5",
+            "CON-LANDRY"
+          ],
+          "cite": "JML 25-104 · Act 5 p. 11",
+          "legal_date": "2025",
+          "date": "2025",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "store",
+                "label": "Ordinary purchases"
+              },
+              {
+                "icon": "contract",
+                "label": "Consulting"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "politician": "Jeff Landry",
+          "party": "Republican"
+        },
+        {
+          "id": "02",
+          "head": "Ordinary purchases",
+          "body": "No competitive process required · per transaction",
+          "speak": "Ordinary supplies and operating services: ten thousand became thirty thousand dollars per transaction before competition is required.",
+          "source_id": [
+            "CON-EO24",
+            "CON-EO25"
+          ],
+          "cite": "JML 24-114 §4 / JML 25-104 §4",
+          "legal_date": "2025-09-16",
+          "date": "2025-09-16",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "store",
+                "label": "Ordinary purchases"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "$10k → $30k",
+            "caption": "Per transaction · specified ordinary purchases"
+          }
+        },
+        {
+          "id": "03",
+          "head": "Consulting contracts",
+          "body": "Competition threshold · every 12 months",
+          "speak": "Consulting: seventy-five thousand became one hundred fifty thousand dollars per twelve months, under Republican Beth Mizell's Act Five.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-MIZELL",
+            "CON-OSP"
+          ],
+          "cite": "Act 5 p. 11 · R.S.39:1621(A)",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "contract",
+                "label": "Consulting"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "$75k → $150k",
+            "caption": "Per 12 months · not whole multi-year contract"
+          },
+          "politician": "Beth Mizell",
+          "party": "Republican"
+        },
+        {
+          "id": "04",
+          "head": "Why supporters backed it",
+          "body": "Act 5: House 99–0 · Senate 37–0 · bipartisan",
+          "speak": "Both parties passed that law, with no votes against. Officials cited efficiency. Ordinary purchases above thirty and through sixty thousand usually need quotes.",
+          "source_id": [
+            "CON-ACT5-HOUSE",
+            "CON-ACT5-SENATE",
+            "CON-FISCAL",
+            "CON-EO25"
+          ],
+          "cite": "SB 151 final votes · fiscal note · EO §4",
+          "legal_date": "2025",
+          "date": "2025",
+          "visual": {
+            "kind": "vote",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Bipartisan yes"
+              },
+              {
+                "icon": "clock",
+                "label": "Efficiency rationale"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Above $30k through $60k: usually three quotes"
+          }
+        },
+        {
+          "id": "05",
+          "head": "Find the actual recipients",
+          "body": "Higher limits expand discretion; artificial splitting prohibited",
+          "speak": "Higher limits mean more spending can skip competition. The order still forbids artificial splitting. The next check is the actual contracts.",
+          "source_id": [
+            "CON-EO25",
+            "CON-ACT5",
+            "CON-OSP"
+          ],
+          "cite": "JML 25-104 §§4,6 · Act 5 p. 11",
+          "legal_date": "2025",
+          "date": "2025",
+          "visual": {
+            "kind": "question",
+            "nodes": [
+              {
+                "icon": "contract",
+                "label": "Contract"
+              },
+              {
+                "icon": "company",
+                "label": "Recipient"
+              },
+              {
+                "icon": "file",
+                "label": "Payment record"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Next: the new cost of pausing an award"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        3,
+        6
+      ],
+      "finding": "Two separate mechanisms raised the dollar point at which competition is required: ordinary supplies and operating services from $10,000 to $30,000 per transaction in September 2025; consulting from $75,000 to $150,000 per 12 months under Act 5, signed in June 2025.",
+      "finding_es": "Dos mecanismos distintos elevaron el monto que activa la competencia: compras ordinarias de suministros y servicios operativos, de $10.000 a $30.000 por operación en septiembre de 2025; consultorías, de $75.000 a $150.000 por cada 12 meses, bajo la Ley 5 firmada en junio de 2025.",
+      "claim_limits": "Do not merge ordinary supplies and operating services with consulting. The ordinary $30,000 limit is per transaction; above $30,000 through $60,000, the usual rule requires at least three quotes, with enumerated exceptions. $60,000 is not an unrestricted no-bid amount. The order excludes professional/personal/consulting/social-services contracts and existing state-contract items, and forbids artificial division. The consulting $150,000 threshold is per 12 months, not the total of a three-year contract. Efficiency is the stated rationale, not verified savings. Act 5 passed House 99–0 and Senate 37–0 with both parties; the executive order has no legislative roll call. No beneficiary, artificial splitting or corrupt award is established here.",
+      "claim_limits_es": "No mezclar suministros y servicios operativos ordinarios con consultorías. El límite ordinario de $30.000 es por operación; por encima de $30.000 y hasta $60.000, normalmente se exigen al menos tres cotizaciones, con excepciones enumeradas. $60.000 no es un límite general de compras sin competencia. La orden excluye contratos profesionales, personales, de consultoría y de servicios sociales, y artículos ya sujetos a contrato estatal; prohíbe dividir compras artificialmente. En consultorías, $150.000 es por cada 12 meses, no el total de tres años. La eficiencia es la razón declarada, no ahorro verificado. La Ley 5 tuvo votos de ambos partidos: Cámara 99–0 y Senado 37–0. La orden es una acción ejecutiva. Aquí no se prueba un beneficiario concreto, una división artificial ni un contrato corrupto.",
+      "narration_word_count": 99,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/en/02/README.md"
+    },
+    {
+      "key": "en-landry-03",
+      "language": "en",
+      "part": 3,
+      "total": 7,
+      "module": "Challenging awards",
+      "title": "The new hurdle to a pause",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "Can you pause the award?",
+          "body": "Reviewing a complaint and pausing an award are distinct",
+          "speak": "How do you stop a disputed contract while officials review it? Louisiana changed that rule in twenty twenty-five.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-1671"
+          ],
+          "cite": "Act 5 pp. 13–14 · R.S.39:1671(F)",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "File a protest"
+              },
+              {
+                "icon": "shield",
+                "label": "Pause an award"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Separate actions"
+          }
+        },
+        {
+          "id": "02",
+          "head": "Before: usually a pause",
+          "body": "Exception: written finding of substantial state interests",
+          "speak": "Before, a timely protest usually paused procurement. Officials could override that pause by documenting urgent state interests.",
+          "source_id": [
+            "CON-ACT5"
+          ],
+          "cite": "Act 5 p. 13 · former §1671(F)",
+          "legal_date": "Before2025-06-11",
+          "date": "Before June 2025",
+          "visual": {
+            "kind": "timeline",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Timely protest"
+              },
+              {
+                "icon": "clock",
+                "label": "Default pause"
+              }
+            ],
+            "layout": "linear",
+            "edges": [
+              {
+                "label": "Exception retained in old rule",
+                "status": "documented"
+              }
+            ]
+          }
+        },
+        {
+          "id": "03",
+          "head": "Now: security to pause",
+          "body": "Act 5 · signed by Jeff Landry, Republican",
+          "speak": "Landry signed Republican Beth Mizell's Act Five. Now pausing an awarded contract requires security worth twenty-five percent of its value.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-MIZELL",
+            "CON-LANDRY",
+            "CON-PROTEST-RULE"
+          ],
+          "cite": "Act 5 pp. 13–14 · LAC 34:V.1603",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "shield",
+                "label": "Award-stay security"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "25%",
+            "caption": "Maximum award value; estimate if undetermined"
+          },
+          "politician": "Beth Mizell",
+          "party": "Republican"
+        },
+        {
+          "id": "04",
+          "head": "Example: a $1 million award",
+          "body": "$250,000 face security · bond premium can differ",
+          "speak": "For a million-dollar award, that's two hundred fifty thousand dollars in security. A bond can cost less than that face amount.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-PROTEST-RULE"
+          ],
+          "cite": "Act 5 §1671(F) · arithmetic example",
+          "legal_date": "2025–2026",
+          "date": "2025–2026",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "shield",
+                "label": "Security"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "$250,000",
+            "caption": "Example only: 25% of $1 million"
+          }
+        },
+        {
+          "id": "05",
+          "head": "Return and loss rules apply",
+          "body": "Act 5 passed House 99–0 · Senate 37–0 · bipartisan",
+          "speak": "This is not a filing fee. Security comes back after success; proven state losses can follow defeat. The new hurdle is financial backing.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-PROTEST-RULE",
+            "CON-ACT5-HOUSE",
+            "CON-ACT5-SENATE"
+          ],
+          "cite": "Act 5 p. 14 · LAC 34:V.1603 · votes",
+          "legal_date": "2025–2026",
+          "date": "2025–2026",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "check",
+                "label": "Success: return"
+              },
+              {
+                "icon": "scales",
+                "label": "Losses: claim + hearing"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Unawarded security must be returned"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        3,
+        6,
+        15
+      ],
+      "finding": "Act 5 replaced the ordinary default pause after a timely protest, previously subject to a written substantial-state-interest exception, with security for pausing an awarded contract. The security equals 25% of its maximum or estimated total value. This is a financial prerequisite for a stay; effects on actual protest volume are not established.",
+      "finding_es": "La Ley 5 sustituyó la pausa normal tras un reclamo presentado a tiempo, antes sujeta a una excepción escrita por intereses estatales importantes, por una garantía para detener un contrato adjudicado. Equivale al 25% de su valor máximo o estimado. Es un requisito económico para pausar; no se ha medido cuántos reclamos disuadió.",
+      "claim_limits": "The 25% is the security’s face amount for pausing an awarded contract, not a fee to file a protest and not necessarily a bond premium. $1 million/$250,000 is a labeled mathematical example, not an actual contract or cash transfer. Success or cancellation brings return of the security. An unsuccessful protest does not automatically forfeit everything: the agency must claim resulting state expenses and monetary losses through a hearing; unawarded value is returned. The prior pause was not absolute. The implementing rule was promulgated in January 2026; the Act was signed June 11, 2025. Act 5 passed with both parties, 99–0/37–0. No payment to Landry or observed deterred case is established.",
+      "claim_limits_es": "El 25% es el monto garantizado para pausar un contrato adjudicado, no una tarifa para presentar el reclamo ni necesariamente el precio de una fianza. $1 millón/$250.000 es un ejemplo aritmético identificado, no un contrato ni un pago real. El éxito o la cancelación dan lugar a devolución. Perder no implica perder automáticamente toda la garantía: la agencia debe acreditar gastos y pérdidas estatales mediante una audiencia; se devuelve el valor no adjudicado. La pausa anterior tenía una excepción. La regla final se promulgó en enero de 2026; la ley se firmó el 11 de junio de 2025. Hubo apoyo de ambos partidos, 99–0/37–0. No se prueban pagos a Landry ni casos concretos disuadidos.",
+      "narration_word_count": 99,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/en/03/README.md"
+    },
+    {
+      "key": "en-landry-04",
+      "language": "en",
+      "part": 4,
+      "total": 7,
+      "module": "Company liability",
+      "title": "Vetoed before. Signed by Landry.",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "2020: Edwards vetoed it",
+          "body": "Thomas Pressly sponsored the earlier bill",
+          "speak": "Democratic Governor John Bel Edwards vetoed Thomas Pressly's bill in twenty twenty. He warned about shell companies and unpaid creditors.",
+          "source_id": [
+            "CON-VETO2020",
+            "CON-HB313-HISTORY",
+            "CON-EDWARDS"
+          ],
+          "cite": "HB 313 veto letter · June 12, 2020",
+          "legal_date": "2020-06-12",
+          "date": "2020-06-12",
+          "visual": {
+            "kind": "timeline",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "John Bel Edwards"
+              },
+              {
+                "icon": "law",
+                "label": "Veto"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "politician": "John Bel Edwards",
+          "party": "Democrat"
+        },
+        {
+          "id": "02",
+          "head": "2024: Landry signed it",
+          "body": "Thomas Pressly · Republican · Act 277",
+          "speak": "In twenty twenty-four, Republican Senator Thomas Pressly returned with a similar bill. Republican Governor Jeff Landry signed Act Two Seventy-Seven.",
+          "source_id": [
+            "CON-ACT277",
+            "CON-ACT277-HISTORY",
+            "CON-PRESSLY",
+            "CON-LANDRY"
+          ],
+          "cite": "Act 277 · SB 10 history",
+          "legal_date": "2024-05-28",
+          "date": "2024-05-28",
+          "visual": {
+            "kind": "timeline",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Thomas Pressly"
+              },
+              {
+                "icon": "law",
+                "label": "Signed Act 277"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "politician": "Jeff Landry",
+          "party": "Republican"
+        },
+        {
+          "id": "03",
+          "head": "Shared links are not enough",
+          "body": "Specified connections alone cannot erase separate identities",
+          "speak": "Shared owners, staff, offices or properly documented transfers cannot, alone, erase affiliated companies' separate legal identities.",
+          "source_id": [
+            "CON-ACT277"
+          ],
+          "cite": "Act 277 §1 · R.S.12:1705",
+          "legal_date": "2024-08-01",
+          "date": "2024-08-01",
+          "visual": {
+            "kind": "ownership",
+            "nodes": [
+              {
+                "icon": "company",
+                "label": "Company A"
+              },
+              {
+                "icon": "company",
+                "label": "Company B"
+              },
+              {
+                "icon": "company",
+                "label": "Company C"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Schematic affiliated businesses; no actual network"
+          }
+        },
+        {
+          "id": "04",
+          "head": "A stronger recovery barrier",
+          "body": "2024: House 99–0 · Senate 37–0 · bipartisan",
+          "speak": "That strengthens a barrier to recovering money across a company network. Both chambers approved the law with no votes against, including Democrats.",
+          "source_id": [
+            "CON-ACT277",
+            "CON-ACT277-DIGEST",
+            "CON-ACT277-HOUSE",
+            "CON-ACT277-SENATE"
+          ],
+          "cite": "Act 277/digest · SB 10 final votes",
+          "legal_date": "2024",
+          "date": "2024",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "scales",
+                "label": "Recovery claim"
+              },
+              {
+                "icon": "shield",
+                "label": "Separate entities"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Mechanism analysis; no measured case outcome"
+          }
+        },
+        {
+          "id": "05",
+          "head": "Other legal routes remain",
+          "body": "Effective August 1, 2024 · applies going forward",
+          "speak": "Other routes for holding companies responsible remain open. The law applies going forward. Read the exceptions with the rule.",
+          "source_id": [
+            "CON-ACT277"
+          ],
+          "cite": "Act 277 §§1–3 · preserved exceptions",
+          "legal_date": "2024-08-01",
+          "date": "2024-08-01",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Separation rule"
+              },
+              {
+                "icon": "scales",
+                "label": "Other legal grounds"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Next: who chooses the ethics board?"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        12,
+        16
+      ],
+      "finding": "John Bel Edwards, a Democrat, vetoed Thomas Pressly’s similar measure in 2020. Jeff Landry, a Republican, signed Republican Pressly’s Act 277 in 2024 after bipartisan House 99–0 and Senate 37–0 votes. It strengthens separate legal identity across affiliated businesses by excluding listed operational links alone as a sufficient basis to disregard that separation.",
+      "finding_es": "El demócrata John Bel Edwards vetó el proyecto similar de Thomas Pressly en 2020. El republicano Jeff Landry firmó la Ley 277 de Pressly, republicano, en 2024, tras votos bipartidistas de 99–0 en la Cámara y 37–0 en el Senado. Refuerza la separación jurídica de empresas vinculadas: los vínculos operativos enumerados, por sí solos, no bastan para eliminarla.",
+      "claim_limits": "This is not blanket LLC immunity and covers more entity forms than LLCs. Shared control, owners, staff, offices and properly documented transfers alone cannot erase legal identity. Traditional veil-piercing grounds, specified insurance-commissioner actions and other legal consolidation rules remain. The Act applies prospectively from August 1, 2024, including to existing entities. A stronger recovery barrier is analysis of the legal mechanism, not a measured case outcome. The shell-company warning is attributed to Edwards. No actual fraudulent network or policy-linked personal benefit is established. Do not portray Democrats as opposing the 2024 Act: no member voting cast a nay.",
+      "claim_limits_es": "No es inmunidad total de las LLC y abarca más formas empresariales. Compartir control, dueños, personal, oficinas o transferencias bien documentadas, por sí solo, no basta para borrar la identidad jurídica. Siguen vigentes las causas tradicionales para levantar el velo corporativo, determinadas facultades del comisionado de seguros y otras normas de consolidación. Rige hacia adelante desde el 1 de agosto de 2024, incluso para entidades existentes. La barrera al cobro es análisis del mecanismo legal, no un resultado judicial medido. La advertencia sobre empresas vacías se atribuye a Edwards. No se prueba una red fraudulenta ni una ganancia personal ligada a la ley. No presentar a los demócratas como opositores en 2024: ningún voto emitido fue en contra.",
+      "narration_word_count": 97,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/en/04/README.md"
+    },
+    {
+      "key": "en-landry-05",
+      "language": "en",
+      "part": 5,
+      "total": 7,
+      "module": "Ethics appointments",
+      "title": "Who chooses the watchdog?",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "Who chooses the watchdog?",
+          "body": "Blake Miguez · Republican · Act 591",
+          "speak": "Who chooses the ethics watchdog? In twenty twenty-four, Republican Governor Jeff Landry signed Republican Senator Blake Miguez's Act Five Ninety-One.",
+          "source_id": [
+            "E591",
+            "E591H",
+            "EMIGUEZ",
+            "CON-LANDRY"
+          ],
+          "cite": "Act 591 · SB 497 official history",
+          "legal_date": "2024-06-11",
+          "date": "2024-06-11",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Blake Miguez"
+              },
+              {
+                "icon": "law",
+                "label": "Act 591"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "politician": "Jeff Landry",
+          "party": "Republican"
+        },
+        {
+          "id": "02",
+          "head": "The outside screen disappeared",
+          "body": "University presidents’ nomination lists repealed",
+          "speak": "It removed the university presidents' candidate lists. The officials making appointments no longer had to choose from that outside shortlist.",
+          "source_id": [
+            "E591",
+            "E591D"
+          ],
+          "cite": "Act 591 pp. 1–2 · R.S.42:1132",
+          "legal_date": "2024-08-01",
+          "date": "2024-08-01",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "University shortlist"
+              },
+              {
+                "icon": "official",
+                "label": "Appointing officials"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Outside nomination requirement removed"
+          }
+        },
+        {
+          "id": "03",
+          "head": "More seats; same majority status",
+          "body": "Before: 7/11 · after: 9/15 · governor appointment channel",
+          "speak": "The board grew from eleven to fifteen. The governor's appointments went from seven to nine, still requiring Senate confirmation.",
+          "source_id": [
+            "E591",
+            "E591D"
+          ],
+          "cite": "Act 591 §§1–2 · added terms Jan 1, 2025",
+          "legal_date": "2025-01-01",
+          "date": "2025-01-01",
+          "visual": {
+            "kind": "vote",
+            "nodes": [
+              {
+                "icon": "chair",
+                "label": "Governor-appointed seats"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "7/11 → 9/15",
+            "caption": "Senate confirmation remains"
+          }
+        },
+        {
+          "id": "04",
+          "head": "More choice, not a larger share",
+          "body": "Removing the shortlist widened appointment discretion",
+          "speak": "His appointment share did not rise. The change widened his freedom to choose. Choosing someone does not prove control of their vote.",
+          "source_id": [
+            "E591",
+            "E591D"
+          ],
+          "cite": "Act 591 pp. 1–2 · appointment arithmetic",
+          "legal_date": "2024–2025",
+          "date": "2024–2025",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Appointment choice"
+              },
+              {
+                "icon": "vote",
+                "label": "Member’s vote"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Different powers; no control claim"
+          }
+        },
+        {
+          "id": "05",
+          "head": "All yes votes: Republican",
+          "body": "House 71–26 · Senate 26–12 · final votes",
+          "speak": "Every final yes vote was Republican. Democrats opposed it; Republican senators Patrick Connick and Jay Morris also voted no.",
+          "source_id": [
+            "E591VH",
+            "E591VS",
+            "EHOUSE",
+            "ESENATE",
+            "EADAMS"
+          ],
+          "cite": "SB 497 rolls May 28/30, 2024 · party roster",
+          "legal_date": "2024-05-28/30",
+          "date": "2024-05-28/30",
+          "visual": {
+            "kind": "vote",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Final votes"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "roster_title": "Republican senators who voted NO",
+          "roster": [
+            "Patrick Connick · Republican",
+            "Jay Morris · Republican"
+          ]
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        15,
+        17
+      ],
+      "finding": "Act 591 removed university presidents’ nomination lists and expanded the ethics board from 11 to 15. Governor appointments increased from seven to nine, still requiring Senate confirmation; the governor’s share decreased. All final yes votes were Republican. Opposition included Democratic votes and two Republican Senate votes.",
+      "finding_es": "La Ley 591 eliminó las listas de candidatos de rectores universitarios y amplió la junta de ética de 11 a 15. Los nombramientos del gobernador pasaron de siete a nueve, todavía con confirmación del Senado; su proporción bajó. Todos los votos finales a favor fueron republicanos. La oposición incluyó votos demócratas y de dos senadores republicanos.",
+      "claim_limits": "The governor already appointed a majority; seven of eleven to nine of fifteen decreases his share. Removing the university screen, rather than creating a new majority, is the change in discretion. Senate confirmation remains. Appointment does not prove control of votes. Four added terms began January 1, 2025; the law became effective August 1, 2024. The nine-to-eleven en-banc change concerns members present, not affirmative votes. House: 71 Republican yes, 26 Democratic no, two Republicans and six Democrats absent. Senate: 26 Republican yes, ten Democratic and two Republican no, one Democrat absent. Republican senators Patrick Connick and Jay Morris opposed it. Full named rolls are linked. Do not erase absences or claim every Democrat voted.",
+      "claim_limits_es": "El gobernador ya nombraba una mayoría; pasar de siete de once a nueve de quince redujo su proporción. El cambio de libertad para nombrar fue quitar el filtro universitario, no crear una nueva mayoría. Sigue la confirmación del Senado. Nombrar no demuestra controlar los votos. Cuatro cargos nuevos empezaron el 1 de enero de 2025; la ley rige desde el 1 de agosto de 2024. El cambio de nueve a once presentes para sesionar en pleno no equivale a un mínimo de votos afirmativos. Cámara: 71 republicanos a favor, 26 demócratas en contra, dos republicanos y seis demócratas ausentes. Senado: 26 republicanos a favor, diez demócratas y dos republicanos en contra, un demócrata ausente. Patrick Connick y Jay Morris, republicanos, votaron en contra. Se enlazan las listas completas. No borrar ausencias ni afirmar que todos los demócratas votaron.",
+      "narration_word_count": 100,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/en/05/README.md",
+      "vote_summary": {
+        "house": {
+          "yes": {
+            "R": 71,
+            "D": 0
+          },
+          "no": {
+            "R": 0,
+            "D": 26
+          },
+          "absent": {
+            "R": 2,
+            "D": 6
+          }
+        },
+        "senate": {
+          "yes": {
+            "R": 26,
+            "D": 0
+          },
+          "no": {
+            "R": 2,
+            "D": 10
+          },
+          "absent": {
+            "R": 0,
+            "D": 1
+          }
+        },
+        "republican_senate_nays": [
+          "Patrick Connick",
+          "Jay Morris"
+        ],
+        "full_rolls_source": "evidence/ethics-roll-calls.json"
+      }
+    },
+    {
+      "key": "en-landry-06",
+      "language": "en",
+      "part": 6,
+      "total": 7,
+      "module": "Ethics investigations",
+      "title": "The new gate. His open case.",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "A gate before investigation",
+          "body": "Act 301 · Jeff Landry, Republican, signed June 11, 2025",
+          "speak": "Landry signed Republican Representative Beau Beaullieu's ethics law in twenty twenty-five. It requires a two-thirds probable-cause vote before an investigation.",
+          "source_id": [
+            "E301",
+            "E301H",
+            "EBEAULLIEU",
+            "CON-LANDRY"
+          ],
+          "cite": "Act 301 pp. 15–17 · HB 674 history",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Complaint"
+              },
+              {
+                "icon": "vote",
+                "label": "Probable cause"
+              },
+              {
+                "icon": "scales",
+                "label": "Investigation"
+              }
+            ],
+            "layout": "linear",
+            "edges": [
+              {
+                "label": "2/3 vote",
+                "status": "documented"
+              },
+              {
+                "label": "Then investigate",
+                "status": "documented"
+              }
+            ]
+          },
+          "politician": "Beau Beaullieu",
+          "party": "Republican"
+        },
+        {
+          "id": "02",
+          "head": "Ten votes on a full board",
+          "body": "Older 2/3 rule: considering self-initiated matters",
+          "speak": "That's ten votes on a fifteen-member board. An older two-thirds rule already covered taking up self-initiated matters.",
+          "source_id": [
+            "E301",
+            "E301D",
+            "E591"
+          ],
+          "cite": "Act 301 §1141(B)(1)(b) · old/new text",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "vote",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Required affirmative votes"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "10/15",
+            "caption": "New probable-cause gate before investigation"
+          }
+        },
+        {
+          "id": "03",
+          "head": "Both parties passed it",
+          "body": "House 92–1 · Senate 34–2",
+          "speak": "Democrats and Republicans passed the law: ninety-two to one in the House, thirty-four to two in the Senate.",
+          "source_id": [
+            "E301VH",
+            "E301VS",
+            "EHOUSE",
+            "ESENATE"
+          ],
+          "cite": "HB 674 final rolls June 3/4, 2025",
+          "legal_date": "2025-06-03/04",
+          "date": "2025-06-03/04",
+          "visual": {
+            "kind": "vote",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Final votes"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "roster_title": "The three final NO votes",
+          "roster": [
+            "Aimee Adatto Freeman · Democrat",
+            "Patrick Connick · Republican",
+            "Jay Morris · Republican"
+          ]
+        },
+        {
+          "id": "04",
+          "head": "His own case was open",
+          "body": "Conduct as attorney general · consent opinion · civil penalty",
+          "speak": "Landry's own ethics case was still open. That September, the board unanimously approved a consent opinion finding a violation and a nine-hundred-dollar civil penalty.",
+          "source_id": [
+            "E301H",
+            "EMINUTES"
+          ],
+          "cite": "Board minutes Sept 5, 2025 pp. 7–8",
+          "legal_date": "2025-09-05",
+          "date": "2025-09-05",
+          "visual": {
+            "kind": "ledger",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Consent disposition"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "$900",
+            "caption": "Civil penalty · R.S.42:1115.2"
+          },
+          "politician": "Jeff Landry",
+          "party": "Republican"
+        },
+        {
+          "id": "05",
+          "head": "The dates deserve scrutiny",
+          "body": "Pending charges dismissed; files closed · causation unproved",
+          "speak": "It dismissed the pending charges and closed both files. These dates deserve scrutiny. The records do not establish that the new rule caused his settlement.",
+          "source_id": [
+            "E301H",
+            "EMINUTES"
+          ],
+          "cite": "Act 301 history · Sept. 5 minutes pp. 7–8",
+          "legal_date": "2025-06-11/09-05",
+          "date": "2025-06-11/09-05",
+          "visual": {
+            "kind": "timeline",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "June: rule signed"
+              },
+              {
+                "icon": "file",
+                "label": "September: settlement"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Parallel chronology; causation not established"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        15,
+        17
+      ],
+      "finding": "Act 301 added a two-thirds probable-cause vote before investigation while Landry’s own ethics matter remained open. September 5, 2025 minutes document a unanimous consent disposition: a violation, a $900 civil penalty, dismissal of pending adjudicatory charges and closure of both files. The chronology is established; causation is not.",
+      "finding_es": "La Ley 301 añadió una votación de dos tercios para establecer causa probable antes de investigar, mientras el caso de Landry seguía abierto. Las actas del 5 de septiembre de 2025 documentan un acuerdo unánime: infracción, multa civil de $900, desestimación de cargos pendientes y cierre de ambos expedientes. La cronología está probada; la causalidad no.",
+      "claim_limits": "Two-thirds was already required to consider self-initiated matters. The new probable-cause gate precedes investigation; distinguish it from en-banc presence and a public-hearing decision. Ten yes votes are required on a full board of fifteen; appointment does not prove vote control, and no specific blocked investigation is established. Act 301: House 92–1, with 67 Republican and 25 Democratic yes votes and Aimee Adatto Freeman, Democrat, voting no. Senate 34–2, with 23 Republican and eleven Democratic yes votes; Patrick Connick and Jay Morris, Republicans, voted no. Landry’s conduct was from his attorney-general service. The minutes record an R.S.42:1115.2 violation and a $900 civil penalty, not a criminal conviction or exoneration. The signed consent attachment was not inspected; the official minutes are the primary source. The new law’s effect on his settlement is not established. A separate advisory opinion on page 8 retains his Form 413 reporting duty.",
+      "claim_limits_es": "Ya se exigían dos tercios para considerar asuntos iniciados por la junta. El nuevo paso de causa probable precede a la investigación; es distinto de la presencia necesaria para sesionar y de la decisión sobre una audiencia pública. Son diez votos a favor con quince integrantes; nombrar no prueba controlar votos y no se identifica una investigación concreta bloqueada. Ley 301: Cámara 92–1, con 67 republicanos y 25 demócratas a favor; Aimee Adatto Freeman, demócrata, en contra. Senado 34–2, con 23 republicanos y once demócratas a favor; Patrick Connick y Jay Morris, republicanos, en contra. La conducta de Landry corresponde a su etapa de fiscal general. Las actas documentan una infracción de R.S.42:1115.2 y multa civil de $900, no condena penal ni exoneración. No se inspeccionó el acuerdo firmado; la fuente primaria son las actas oficiales. No se demuestra efecto de la nueva ley sobre el acuerdo. Una opinión separada en la página 8 mantiene su deber de informar mediante Form 413.",
+      "narration_word_count": 104,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/en/06/README.md",
+      "vote_summary": {
+        "house": {
+          "yes": {
+            "R": 67,
+            "D": 25
+          },
+          "no": {
+            "R": 0,
+            "D": 1
+          },
+          "absent": {
+            "R": 6,
+            "D": 6
+          }
+        },
+        "senate": {
+          "yes": {
+            "R": 23,
+            "D": 11
+          },
+          "no": {
+            "R": 2,
+            "D": 0
+          },
+          "absent": {
+            "R": 3,
+            "D": 0
+          }
+        },
+        "nays": [
+          "Aimee Adatto Freeman (Democrat)",
+          "Patrick Connick (Republican)",
+          "Jay Morris (Republican)"
+        ],
+        "full_rolls_source": "evidence/ethics-roll-calls.json"
+      }
+    },
+    {
+      "key": "en-landry-07",
+      "language": "en",
+      "part": 7,
+      "total": 7,
+      "module": "Personal interests",
+      "title": "His financial stake is documented",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "His own disclosed company",
+          "body": "2024 financial disclosure · UST Environmental Services",
+          "speak": "Jeff Landry's own disclosure reports a full ownership stake in UST Environmental Services in twenty twenty-four.",
+          "source_id": [
+            "BEN-02",
+            "CON-LANDRY"
+          ],
+          "cite": "2024 PFD p. 4 · filed May 14, 2025",
+          "legal_date": "2024",
+          "date": "2024",
+          "visual": {
+            "kind": "ownership",
+            "nodes": [
+              {
+                "icon": "company",
+                "label": "UST Environmental Services"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "100%",
+            "caption": "Jeff Landry’s reported ownership"
+          },
+          "politician": "Jeff Landry",
+          "party": "Republican"
+        },
+        {
+          "id": "02",
+          "head": "His reported taxable income",
+          "body": "Category VI: $200,000 or more · personal taxable income",
+          "speak": "It also reports at least two hundred thousand dollars in his taxable income from that company.",
+          "source_id": [
+            "BEN-02"
+          ],
+          "cite": "2024 PFD p. 10 · Schedule G · Category VI",
+          "legal_date": "2024",
+          "date": "2024",
+          "visual": {
+            "kind": "ledger",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Personal income disclosure"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "≥$200,000",
+            "caption": "Category floor · not an exact amount"
+          }
+        },
+        {
+          "id": "03",
+          "head": "A separate fund expense",
+          "body": "Transition + inauguration fund · UST Staffing · salaries",
+          "speak": "That July, his transition and inauguration fund reported seven thousand three hundred sixty-six dollars and fourteen cents to UST Staffing for salaries.",
+          "source_id": [
+            "BEN-04"
+          ],
+          "cite": "GT 25000002 p. 60 · Salaries Expense",
+          "legal_date": "2024-07-02",
+          "date": "2024-07-02",
+          "visual": {
+            "kind": "ledger",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Reported fund expense"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "$7,366.14",
+            "caption": "Reported expenditure · not personal payout"
+          }
+        },
+        {
+          "id": "04",
+          "head": "The registry links the names",
+          "body": "Florida historical record · state registration withdrawn in 2018",
+          "speak": "Florida's registry links the two business names. The fund's reported expense is not a second measure of his personal income.",
+          "source_id": [
+            "BEN-03",
+            "BEN-02",
+            "BEN-04"
+          ],
+          "cite": "Florida record M11000005282 · PFD pp. 4, 10 · GT p. 60",
+          "legal_date": "2011–2024",
+          "date": "2011–2024",
+          "visual": {
+            "kind": "ownership",
+            "nodes": [
+              {
+                "icon": "company",
+                "label": "UST Staffing LLC"
+              },
+              {
+                "icon": "company",
+                "label": "UST Environmental Services, LLC"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Historical name cross-reference; not current Florida authority"
+          }
+        },
+        {
+          "id": "05",
+          "head": "The next link needs evidence",
+          "body": "Documented stake and income · policy effect still untraced",
+          "speak": "His financial stake is documented. To show that a rule benefited him, we still need contracts and payments linking it to a later financial gain.",
+          "source_id": [
+            "BEN-02",
+            "BEN-03",
+            "BEN-04",
+            "CON-ACT5",
+            "CON-ACT277",
+            "E591",
+            "E301"
+          ],
+          "cite": "Public disclosures + signed rules · linked sources",
+          "legal_date": "2024–2025",
+          "date": "2024–2025",
+          "visual": {
+            "kind": "question",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Changed rules"
+              },
+              {
+                "icon": "question",
+                "label": "Causal link?"
+              },
+              {
+                "icon": "file",
+                "label": "Contracts + payments"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "No identified prison payment or rule-linked later gain"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        7,
+        8,
+        9,
+        12
+      ],
+      "finding": "Landry’s 2024 personal financial disclosure reports 100% ownership of UST Environmental Services and at least $200,000 in his personal taxable income from UST Environmental Services LLC. A transition and inauguration fund filed on his behalf separately reported a July 2, 2024 salary expense of $7,366.14 to UST STAFFING. A historical official Florida registry links the two names. The financial interest and reported income are established; policy-caused income or a prison payment is not.",
+      "finding_es": "La declaración financiera personal de Landry de 2024 reporta 100% de UST Environmental Services y al menos $200.000 de ingreso personal gravable de UST Environmental Services LLC. Por separado, un fondo de transición e investidura presentado en su nombre reportó un gasto salarial de $7.366,14 a UST STAFFING el 2 de julio de 2024. El registro oficial histórico de Florida vincula los dos nombres. Se prueban el interés económico y los ingresos declarados; no un ingreso causado por las leyes ni un pago carcelario.",
+      "claim_limits": "2024 disclosure, page 4: filer, 100% interest. Page 10: filer, Category VI ($200,000 or more), with the form defining individual income as taxable income. Do not call this exactly $200,000, company revenue or net profit. The page-60 fund expense comes from the transition and inauguration fund, not the treasury, an election-campaign fund or a prison contract. A bank settlement or owner distribution was not obtained; a salary expense can include wages, costs and fees. Do not add $7,366.14 to at least $200,000: the measures differ and may overlap. Historical Florida record M11000005282 links UST Staffing LLC with UST Environmental Services, LLC. The Florida withdrawal in 2018 does not prove Louisiana dissolution or current Florida registration. Ownership reported for 2024 and the July 2024 expense coincide by year, not proof of ownership on that precise day. No identified state/prison client or policy-to-income link is established. Do not reproduce home addresses, or interpret absence of a UST income entry in the 2025 disclosure as zero income or concealment.",
+      "claim_limits_es": "Declaración de 2024, página 4: titular, 100% de participación. Página 10: titular, categoría VI ($200.000 o más); el formulario define ingreso individual como ingreso gravable. No llamarlo exactamente $200.000, facturación empresarial ni ganancia neta. El gasto de la página 60 procede del fondo de transición e investidura, no del tesoro público, de un fondo electoral ni de un contrato carcelario. No se obtuvo liquidación bancaria ni distribución al propietario; el gasto salarial puede incluir sueldos, costos y honorarios. No sumar $7.366,14 a al menos $200.000: son medidas distintas que pueden solaparse. El registro histórico de Florida M11000005282 vincula UST Staffing LLC con UST Environmental Services, LLC. El retiro de Florida en 2018 no prueba disolución en Luisiana ni registro actual en Florida. La propiedad declarada por 2024 y el gasto de julio coinciden por año, no prueban propiedad en ese día exacto. No se identifica cliente estatal/carcelario ni vínculo entre leyes e ingreso. No divulgar domicilios ni interpretar la ausencia de una entrada de UST en 2025 como ingreso cero u ocultamiento.",
+      "narration_word_count": 99,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/en/07/README.md"
+    },
+    {
+      "key": "es-landry-01",
+      "language": "es",
+      "part": 1,
+      "total": 7,
+      "module": "El patrón",
+      "title": "Landry y el cambio de reglas",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "Sigue los cambios",
+          "body": "Decisiones seleccionadas de Luisiana · 2024–2025",
+          "speak": "Sigue las reglas que cambió Jeff Landry. El gobernador republicano firmó medidas que ampliaron decisiones sobre contratos y redujeron controles concretos.",
+          "source_id": [
+            "CON-EO25",
+            "CON-ACT5",
+            "E591",
+            "E301",
+            "CON-LANDRY"
+          ],
+          "cite": "JML 25-104 · Ley 5 · Leyes 591/301",
+          "legal_date": "2024–2025",
+          "date": "2024–2025",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Jeff Landry"
+              },
+              {
+                "icon": "law",
+                "label": "Reglas firmadas"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "politician": "Jeff Landry",
+          "party": "Republicano"
+        },
+        {
+          "id": "02",
+          "head": "Contratos: menos controles",
+          "body": "Límites mayores · garantía para detener una adjudicación",
+          "speak": "Algunas compras pudieron hacerse sin competencia por montos mayores. Frenar un contrato impugnado pasó a exigir una garantía económica.",
+          "source_id": [
+            "CON-EO24",
+            "CON-EO25",
+            "CON-ACT5"
+          ],
+          "cite": "JML 24-114 /25-104 · Ley 5 pp. 11–14",
+          "legal_date": "2025",
+          "date": "2025",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "contract",
+                "label": "Competencia"
+              },
+              {
+                "icon": "shield",
+                "label": "Pausa del contrato"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Dos controles de contratación distintos"
+          }
+        },
+        {
+          "id": "03",
+          "head": "Empresas y nombramientos",
+          "body": "Mayor separación legal · se elimina un filtro externo",
+          "speak": "Las empresas vinculadas ganaron mayor separación ante ciertas demandas. Los nombramientos de ética perdieron un filtro de candidatos universitario.",
+          "source_id": [
+            "CON-ACT277",
+            "CON-ACT277-DIGEST",
+            "E591"
+          ],
+          "cite": "Ley 277 §§1–2 · Ley 591 pp. 1–2",
+          "legal_date": "2024",
+          "date": "2024",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "company",
+                "label": "Demandas"
+              },
+              {
+                "icon": "vote",
+                "label": "Nombramientos"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Dos cambios legales distintos"
+          }
+        },
+        {
+          "id": "04",
+          "head": "Un paso antes de investigar",
+          "body": "Ley 301: votación de causa probable",
+          "speak": "Después llegó una votación de causa probable antes de investigar posibles faltas éticas. Varias medidas recibieron votos de ambos partidos; hay que nombrarlos.",
+          "source_id": [
+            "E301",
+            "E301VH",
+            "E301VS",
+            "CON-ACT5-HOUSE",
+            "CON-ACT277-HOUSE"
+          ],
+          "cite": "Ley 301 pp. 15–17 · votaciones finales",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Votación exigida"
+              },
+              {
+                "icon": "scales",
+                "label": "Investigación"
+              }
+            ],
+            "layout": "linear",
+            "edges": [
+              {
+                "label": "Antes de investigar",
+                "status": "documented"
+              }
+            ]
+          }
+        },
+        {
+          "id": "05",
+          "head": "Un patrón para examinar",
+          "body": "Siete partes · reglas, votos e intereses económicos",
+          "speak": "El patrón: más libertad para decidir y más barreras para reclamar. Siete lecciones muestran las reglas, su interés económico documentado y los límites de la evidencia.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-ACT277",
+            "E591",
+            "E301",
+            "BEN-02"
+          ],
+          "cite": "Leyes firmadas · PFD 2024 pp. 4,10",
+          "legal_date": "2024–2025",
+          "date": "2024–2025",
+          "visual": {
+            "kind": "question",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Reglas"
+              },
+              {
+                "icon": "file",
+                "label": "Documentos"
+              },
+              {
+                "icon": "money",
+                "label": "Interés económico"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Evidencia y análisis identificados"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        3,
+        8,
+        9,
+        16,
+        17
+      ],
+      "finding": "Selected decisions signed in 2024–25 widened contracting and appointment discretion and added or strengthened barriers to some challenges. This is a documented institutional pattern, not a census of Landry’s entire term or a finding of financial motive.",
+      "finding_es": "Decisiones seleccionadas y firmadas en 2024–25 ampliaron la libertad para contratar y nombrar, y reforzaron barreras ante ciertos reclamos. Es un patrón institucional documentado, no un balance de todo el mandato ni una conclusión sobre su motivo económico.",
+      "claim_limits": "The selection is explicit. Do not claim that all, most or the vast majority of Landry’s entire term served him personally, or that these changes generated his income. The acts have distinct scopes and different coalitions. Acts 5 and 277 passed with bipartisan support and zero final nays; Act 591’s final yes votes were all Republican; Act 301 passed with both parties. Ownership and reported personal taxable income are separately established in Part 7. No contract-specific connection from these policies to his income has been established.",
+      "claim_limits_es": "La selección es expresa. No afirmar que todo o la mayoría del mandato lo benefició personalmente, ni que estos cambios generaron sus ingresos. Las leyes tienen alcances y apoyos distintos. Las Leyes 5 y 277 tuvieron apoyo bipartidista y ningún voto final en contra; los votos finales a favor de la Ley 591 fueron republicanos; la Ley 301 recibió apoyo de ambos partidos. La Parte 7 documenta por separado propiedad e ingreso personal gravable declarado. No se ha probado una conexión contractual entre estas políticas y sus ingresos.",
+      "narration_word_count": 108,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/es/01/README.md"
+    },
+    {
+      "key": "es-landry-02",
+      "language": "es",
+      "part": 2,
+      "total": 7,
+      "module": "Compras públicas",
+      "title": "Más dinero sin competencia",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "Dos límites distintos",
+          "body": "Compras: orden ejecutiva · consultorías: Ley 5",
+          "speak": "Luisiana subió dos límites distintos. El gobernador republicano Jeff Landry cambió las compras ordinarias por orden ejecutiva. Las consultorías cambiaron mediante una ley.",
+          "source_id": [
+            "CON-EO25",
+            "CON-ACT5",
+            "CON-LANDRY"
+          ],
+          "cite": "JML 25-104 · Ley 5 p. 11",
+          "legal_date": "2025",
+          "date": "2025",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "store",
+                "label": "Compras ordinarias"
+              },
+              {
+                "icon": "contract",
+                "label": "Consultorías"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "politician": "Jeff Landry",
+          "party": "Republicano"
+        },
+        {
+          "id": "02",
+          "head": "Compras ordinarias",
+          "body": "Sin proceso competitivo obligatorio · por operación",
+          "speak": "Suministros y servicios operativos: el límite sin competencia pasó de diez mil a treinta mil dólares por operación.",
+          "source_id": [
+            "CON-EO24",
+            "CON-EO25"
+          ],
+          "cite": "JML 24-114 §4 / JML 25-104 §4",
+          "legal_date": "2025-09-16",
+          "date": "2025-09-16",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "store",
+                "label": "Compras ordinarias"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "$10 mil → $30 mil",
+            "caption": "Por operación · compras cubiertas por la orden"
+          }
+        },
+        {
+          "id": "03",
+          "head": "Contratos de consultoría",
+          "body": "Límite de competencia · cada 12 meses",
+          "speak": "Consultorías: de setenta y cinco mil a ciento cincuenta mil dólares por cada doce meses, mediante la ley de la republicana Beth Mizell.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-MIZELL",
+            "CON-OSP"
+          ],
+          "cite": "Ley 5 p. 11 · R.S.39:1621(A)",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "contract",
+                "label": "Consultorías"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "$75 mil → $150 mil",
+            "caption": "Cada 12 meses · no el total de varios años"
+          },
+          "politician": "Beth Mizell",
+          "party": "Republicana"
+        },
+        {
+          "id": "04",
+          "head": "La razón de sus defensores",
+          "body": "Ley 5: Cámara 99–0 · Senado 37–0 · ambos partidos",
+          "speak": "Ambos partidos aprobaron esa ley sin votos en contra. La explicación oficial fue la eficiencia. Compras de más de treinta y hasta sesenta mil suelen exigir cotizaciones.",
+          "source_id": [
+            "CON-ACT5-HOUSE",
+            "CON-ACT5-SENATE",
+            "CON-FISCAL",
+            "CON-EO25"
+          ],
+          "cite": "Votos SB 151 · nota fiscal · orden §4",
+          "legal_date": "2025",
+          "date": "2025",
+          "visual": {
+            "kind": "vote",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Apoyo bipartidista"
+              },
+              {
+                "icon": "clock",
+                "label": "Eficiencia alegada"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Más de $30 mil hasta $60 mil: tres cotizaciones usualmente"
+          }
+        },
+        {
+          "id": "05",
+          "head": "¿Quién recibió los contratos?",
+          "body": "Límites mayores · prohibido dividir compras artificialmente",
+          "speak": "Los límites mayores permiten gastar más sin competencia. La orden prohíbe dividir compras artificialmente. Ahora hay que revisar los contratos y sus destinatarios.",
+          "source_id": [
+            "CON-EO25",
+            "CON-ACT5",
+            "CON-OSP"
+          ],
+          "cite": "JML 25-104 §§4,6 · Ley 5 p. 11",
+          "legal_date": "2025",
+          "date": "2025",
+          "visual": {
+            "kind": "question",
+            "nodes": [
+              {
+                "icon": "contract",
+                "label": "Contrato"
+              },
+              {
+                "icon": "company",
+                "label": "Destinatario"
+              },
+              {
+                "icon": "file",
+                "label": "Registro de pago"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Sigue: la garantía para pausar un contrato"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        3,
+        6
+      ],
+      "finding": "Two separate mechanisms raised the dollar point at which competition is required: ordinary supplies and operating services from $10,000 to $30,000 per transaction in September 2025; consulting from $75,000 to $150,000 per 12 months under Act 5, signed in June 2025.",
+      "finding_es": "Dos mecanismos distintos elevaron el monto que activa la competencia: compras ordinarias de suministros y servicios operativos, de $10.000 a $30.000 por operación en septiembre de 2025; consultorías, de $75.000 a $150.000 por cada 12 meses, bajo la Ley 5 firmada en junio de 2025.",
+      "claim_limits": "Do not merge ordinary supplies and operating services with consulting. The ordinary $30,000 limit is per transaction; above $30,000 through $60,000, the usual rule requires at least three quotes, with enumerated exceptions. $60,000 is not an unrestricted no-bid amount. The order excludes professional/personal/consulting/social-services contracts and existing state-contract items, and forbids artificial division. The consulting $150,000 threshold is per 12 months, not the total of a three-year contract. Efficiency is the stated rationale, not verified savings. Act 5 passed House 99–0 and Senate 37–0 with both parties; the executive order has no legislative roll call. No beneficiary, artificial splitting or corrupt award is established here.",
+      "claim_limits_es": "No mezclar suministros y servicios operativos ordinarios con consultorías. El límite ordinario de $30.000 es por operación; por encima de $30.000 y hasta $60.000, normalmente se exigen al menos tres cotizaciones, con excepciones enumeradas. $60.000 no es un límite general de compras sin competencia. La orden excluye contratos profesionales, personales, de consultoría y de servicios sociales, y artículos ya sujetos a contrato estatal; prohíbe dividir compras artificialmente. En consultorías, $150.000 es por cada 12 meses, no el total de tres años. La eficiencia es la razón declarada, no ahorro verificado. La Ley 5 tuvo votos de ambos partidos: Cámara 99–0 y Senado 37–0. La orden es una acción ejecutiva. Aquí no se prueba un beneficiario concreto, una división artificial ni un contrato corrupto.",
+      "narration_word_count": 114,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/es/02/README.md"
+    },
+    {
+      "key": "es-landry-03",
+      "language": "es",
+      "part": 3,
+      "total": 7,
+      "module": "Reclamar contratos",
+      "title": "La nueva barrera para pausar",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "¿Puedes detener el contrato?",
+          "body": "Revisar un reclamo y pausar una adjudicación son actos distintos",
+          "speak": "¿Cómo se detiene un contrato cuestionado mientras lo revisan los funcionarios? Luisiana cambió esa regla en dos mil veinticinco.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-1671"
+          ],
+          "cite": "Ley 5 pp. 13–14 · R.S.39:1671(F)",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Presentar reclamo"
+              },
+              {
+                "icon": "shield",
+                "label": "Pausar adjudicación"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Dos acciones distintas"
+          }
+        },
+        {
+          "id": "02",
+          "head": "Antes: pausa normal",
+          "body": "Excepción: justificación escrita de intereses estatales",
+          "speak": "Antes, un reclamo presentado a tiempo normalmente pausaba el proceso. Los funcionarios podían levantar la pausa justificando por escrito intereses estatales urgentes.",
+          "source_id": [
+            "CON-ACT5"
+          ],
+          "cite": "Ley 5 p. 13 · antiguo §1671(F)",
+          "legal_date": "Antesdel2025-06-11",
+          "date": "Antes de junio de 2025",
+          "visual": {
+            "kind": "timeline",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Reclamo a tiempo"
+              },
+              {
+                "icon": "clock",
+                "label": "Pausa normal"
+              }
+            ],
+            "layout": "linear",
+            "edges": [
+              {
+                "label": "Existía una excepción",
+                "status": "documented"
+              }
+            ]
+          }
+        },
+        {
+          "id": "03",
+          "head": "Ahora: garantía para pausar",
+          "body": "Ley 5 · firmada por Jeff Landry, republicano",
+          "speak": "Landry firmó la ley de la republicana Beth Mizell. Ahora, detener una adjudicación exige una garantía equivalente al veinticinco por ciento del contrato.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-MIZELL",
+            "CON-LANDRY",
+            "CON-PROTEST-RULE"
+          ],
+          "cite": "Ley 5 pp. 13–14 · LAC 34:V.1603",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "shield",
+                "label": "Garantía para pausar"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "25%",
+            "caption": "Valor máximo; estimado si aún no se conoce"
+          },
+          "politician": "Beth Mizell",
+          "party": "Republicana"
+        },
+        {
+          "id": "04",
+          "head": "Ejemplo: contrato de $1 millón",
+          "body": "$250.000 garantizados · el precio de una fianza puede ser menor",
+          "speak": "En un contrato de un millón, son doscientos cincuenta mil dólares de garantía. Una fianza puede costar menos que esa cantidad.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-PROTEST-RULE"
+          ],
+          "cite": "Ley 5 §1671(F) · ejemplo aritmético",
+          "legal_date": "2025–2026",
+          "date": "2025–2026",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "shield",
+                "label": "Garantía"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "$250 mil",
+            "caption": "Solo un ejemplo: 25% de $1 millón"
+          }
+        },
+        {
+          "id": "05",
+          "head": "Devolución y pérdidas",
+          "body": "Ley 5: Cámara 99–0 · Senado 37–0 · ambos partidos",
+          "speak": "No es una tarifa por reclamar. Si ganas, devuelven la garantía. Si pierdes, pueden reclamar pérdidas estatales comprobadas. Para pausar hace falta respaldo económico.",
+          "source_id": [
+            "CON-ACT5",
+            "CON-PROTEST-RULE",
+            "CON-ACT5-HOUSE",
+            "CON-ACT5-SENATE"
+          ],
+          "cite": "Ley 5 p. 14 · LAC 34:V.1603 · votos",
+          "legal_date": "2025–2026",
+          "date": "2025–2026",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "check",
+                "label": "Éxito: devolución"
+              },
+              {
+                "icon": "scales",
+                "label": "Pérdidas: audiencia"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Se devuelve el remanente no adjudicado"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        3,
+        6,
+        15
+      ],
+      "finding": "Act 5 replaced the ordinary default pause after a timely protest, previously subject to a written substantial-state-interest exception, with security for pausing an awarded contract. The security equals 25% of its maximum or estimated total value. This is a financial prerequisite for a stay; effects on actual protest volume are not established.",
+      "finding_es": "La Ley 5 sustituyó la pausa normal tras un reclamo presentado a tiempo, antes sujeta a una excepción escrita por intereses estatales importantes, por una garantía para detener un contrato adjudicado. Equivale al 25% de su valor máximo o estimado. Es un requisito económico para pausar; no se ha medido cuántos reclamos disuadió.",
+      "claim_limits": "The 25% is the security’s face amount for pausing an awarded contract, not a fee to file a protest and not necessarily a bond premium. $1 million/$250,000 is a labeled mathematical example, not an actual contract or cash transfer. Success or cancellation brings return of the security. An unsuccessful protest does not automatically forfeit everything: the agency must claim resulting state expenses and monetary losses through a hearing; unawarded value is returned. The prior pause was not absolute. The implementing rule was promulgated in January 2026; the Act was signed June 11, 2025. Act 5 passed with both parties, 99–0/37–0. No payment to Landry or observed deterred case is established.",
+      "claim_limits_es": "El 25% es el monto garantizado para pausar un contrato adjudicado, no una tarifa para presentar el reclamo ni necesariamente el precio de una fianza. $1 millón/$250.000 es un ejemplo aritmético identificado, no un contrato ni un pago real. El éxito o la cancelación dan lugar a devolución. Perder no implica perder automáticamente toda la garantía: la agencia debe acreditar gastos y pérdidas estatales mediante una audiencia; se devuelve el valor no adjudicado. La pausa anterior tenía una excepción. La regla final se promulgó en enero de 2026; la ley se firmó el 11 de junio de 2025. Hubo apoyo de ambos partidos, 99–0/37–0. No se prueban pagos a Landry ni casos concretos disuadidos.",
+      "narration_word_count": 109,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/es/03/README.md"
+    },
+    {
+      "key": "es-landry-04",
+      "language": "es",
+      "part": 4,
+      "total": 7,
+      "module": "Responsabilidad",
+      "title": "Antes vetada. Landry la firmó.",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "2020: Edwards la vetó",
+          "body": "Thomas Pressly propuso el proyecto anterior",
+          "speak": "En dos mil veinte, el gobernador demócrata John Bel Edwards vetó el proyecto de Thomas Pressly. Advirtió sobre empresas vacías y acreedores sin cobrar.",
+          "source_id": [
+            "CON-VETO2020",
+            "CON-HB313-HISTORY",
+            "CON-EDWARDS"
+          ],
+          "cite": "Carta de veto HB 313 ·12 junio 2020",
+          "legal_date": "2020-06-12",
+          "date": "2020-06-12",
+          "visual": {
+            "kind": "timeline",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "John Bel Edwards"
+              },
+              {
+                "icon": "law",
+                "label": "Veto"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "politician": "John Bel Edwards",
+          "party": "Demócrata"
+        },
+        {
+          "id": "02",
+          "head": "2024: Landry la firmó",
+          "body": "Thomas Pressly · Republicano · Ley 277",
+          "speak": "En dos mil veinticuatro, el senador republicano Thomas Pressly volvió con un proyecto similar. El gobernador republicano Jeff Landry firmó la Ley doscientos setenta y siete.",
+          "source_id": [
+            "CON-ACT277",
+            "CON-ACT277-HISTORY",
+            "CON-PRESSLY",
+            "CON-LANDRY"
+          ],
+          "cite": "Ley 277 · historial SB 10",
+          "legal_date": "2024-05-28",
+          "date": "2024-05-28",
+          "visual": {
+            "kind": "timeline",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Thomas Pressly"
+              },
+              {
+                "icon": "law",
+                "label": "Ley 277 firmada"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "politician": "Jeff Landry",
+          "party": "Republicano"
+        },
+        {
+          "id": "03",
+          "head": "Esos vínculos no bastan",
+          "body": "Los vínculos enumerados no borran por sí solos la separación",
+          "speak": "Compartir dueños, personal, oficinas o transferencias bien documentadas no basta para borrar la separación legal entre empresas vinculadas.",
+          "source_id": [
+            "CON-ACT277"
+          ],
+          "cite": "Ley 277 §1 · R.S.12:1705",
+          "legal_date": "2024-08-01",
+          "date": "2024-08-01",
+          "visual": {
+            "kind": "ownership",
+            "nodes": [
+              {
+                "icon": "company",
+                "label": "Empresa A"
+              },
+              {
+                "icon": "company",
+                "label": "Empresa B"
+              },
+              {
+                "icon": "company",
+                "label": "Empresa C"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Ejemplo esquemático; no es una red identificada"
+          }
+        },
+        {
+          "id": "04",
+          "head": "Más barreras para cobrar",
+          "body": "2024: Cámara 99–0 · Senado 37–0 · ambos partidos",
+          "speak": "Eso refuerza una barrera para cobrarle a toda una red empresarial. Ambas cámaras aprobaron la ley sin votos en contra, con apoyo demócrata.",
+          "source_id": [
+            "CON-ACT277",
+            "CON-ACT277-DIGEST",
+            "CON-ACT277-HOUSE",
+            "CON-ACT277-SENATE"
+          ],
+          "cite": "Ley 277/resumen · votos finales SB 10",
+          "legal_date": "2024",
+          "date": "2024",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "scales",
+                "label": "Reclamo de cobro"
+              },
+              {
+                "icon": "shield",
+                "label": "Entidades separadas"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Análisis del mecanismo; no de un caso medido"
+          }
+        },
+        {
+          "id": "05",
+          "head": "Quedan otras vías legales",
+          "body": "Rige desde el 1 de agosto 2024 · hacia adelante",
+          "speak": "Siguen existiendo otras vías para exigir responsabilidad. La ley rige hacia adelante. Hay que leer las excepciones junto con la regla.",
+          "source_id": [
+            "CON-ACT277"
+          ],
+          "cite": "Ley 277 §§1–3 · excepciones preservadas",
+          "legal_date": "2024-08-01",
+          "date": "2024-08-01",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Regla de separación"
+              },
+              {
+                "icon": "scales",
+                "label": "Otras vías legales"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Sigue: ¿quién elige a la junta de ética?"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        12,
+        16
+      ],
+      "finding": "John Bel Edwards, a Democrat, vetoed Thomas Pressly’s similar measure in 2020. Jeff Landry, a Republican, signed Republican Pressly’s Act 277 in 2024 after bipartisan House 99–0 and Senate 37–0 votes. It strengthens separate legal identity across affiliated businesses by excluding listed operational links alone as a sufficient basis to disregard that separation.",
+      "finding_es": "El demócrata John Bel Edwards vetó el proyecto similar de Thomas Pressly en 2020. El republicano Jeff Landry firmó la Ley 277 de Pressly, republicano, en 2024, tras votos bipartidistas de 99–0 en la Cámara y 37–0 en el Senado. Refuerza la separación jurídica de empresas vinculadas: los vínculos operativos enumerados, por sí solos, no bastan para eliminarla.",
+      "claim_limits": "This is not blanket LLC immunity and covers more entity forms than LLCs. Shared control, owners, staff, offices and properly documented transfers alone cannot erase legal identity. Traditional veil-piercing grounds, specified insurance-commissioner actions and other legal consolidation rules remain. The Act applies prospectively from August 1, 2024, including to existing entities. A stronger recovery barrier is analysis of the legal mechanism, not a measured case outcome. The shell-company warning is attributed to Edwards. No actual fraudulent network or policy-linked personal benefit is established. Do not portray Democrats as opposing the 2024 Act: no member voting cast a nay.",
+      "claim_limits_es": "No es inmunidad total de las LLC y abarca más formas empresariales. Compartir control, dueños, personal, oficinas o transferencias bien documentadas, por sí solo, no basta para borrar la identidad jurídica. Siguen vigentes las causas tradicionales para levantar el velo corporativo, determinadas facultades del comisionado de seguros y otras normas de consolidación. Rige hacia adelante desde el 1 de agosto de 2024, incluso para entidades existentes. La barrera al cobro es análisis del mecanismo legal, no un resultado judicial medido. La advertencia sobre empresas vacías se atribuye a Edwards. No se prueba una red fraudulenta ni una ganancia personal ligada a la ley. No presentar a los demócratas como opositores en 2024: ningún voto emitido fue en contra.",
+      "narration_word_count": 112,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/es/04/README.md"
+    },
+    {
+      "key": "es-landry-05",
+      "language": "es",
+      "part": 5,
+      "total": 7,
+      "module": "Nombramientos éticos",
+      "title": "¿Quién elige al vigilante?",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "¿Quién elige al vigilante?",
+          "body": "Blake Miguez · Republicano · Ley 591",
+          "speak": "¿Quién elige al organismo que vigila la ética? En dos mil veinticuatro, Jeff Landry firmó la ley del senador republicano Blake Miguez.",
+          "source_id": [
+            "E591",
+            "E591H",
+            "EMIGUEZ",
+            "CON-LANDRY"
+          ],
+          "cite": "Ley 591 · historial oficial SB 497",
+          "legal_date": "2024-06-11",
+          "date": "2024-06-11",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Blake Miguez"
+              },
+              {
+                "icon": "law",
+                "label": "Ley 591"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "politician": "Jeff Landry",
+          "party": "Republicano"
+        },
+        {
+          "id": "02",
+          "head": "Desaparece el filtro externo",
+          "body": "Se eliminan las listas de candidatos universitarios",
+          "speak": "La ley eliminó las listas de candidatos propuestas por rectores universitarios. Quienes nombran a los integrantes dejaron de estar limitados por ese filtro externo.",
+          "source_id": [
+            "E591",
+            "E591D"
+          ],
+          "cite": "Ley 591 pp. 1–2 · R.S.42:1132",
+          "legal_date": "2024-08-01",
+          "date": "2024-08-01",
+          "visual": {
+            "kind": "policy",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Lista universitaria"
+              },
+              {
+                "icon": "official",
+                "label": "Quienes nombran"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Se elimina el requisito de nominación externa"
+          }
+        },
+        {
+          "id": "03",
+          "head": "Más plazas; ya tenía mayoría",
+          "body": "Antes: 7/11 · después: 9/15 · nombrados por el gobernador",
+          "speak": "La junta pasó de once a quince integrantes. Los nombramientos del gobernador pasaron de siete a nueve, todavía sujetos a confirmación del Senado.",
+          "source_id": [
+            "E591",
+            "E591D"
+          ],
+          "cite": "Ley 591 §§1–2 · plazas nuevas enero 1, 2025",
+          "legal_date": "2025-01-01",
+          "date": "2025-01-01",
+          "visual": {
+            "kind": "vote",
+            "nodes": [
+              {
+                "icon": "chair",
+                "label": "Nombramientos del gobernador"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "7/11 → 9/15",
+            "caption": "Sigue la confirmación del Senado"
+          }
+        },
+        {
+          "id": "04",
+          "head": "Más libertad para elegir",
+          "body": "Eliminar la lista amplió la libertad de nombramiento",
+          "speak": "Su proporción no aumentó. Aumentó su libertad para elegir candidatos. Eso no demuestra que pueda ordenar cómo vota cada integrante de la junta.",
+          "source_id": [
+            "E591",
+            "E591D"
+          ],
+          "cite": "Ley 591 pp. 1–2 · proporciones",
+          "legal_date": "2024–2025",
+          "date": "2024–2025",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Elegir integrante"
+              },
+              {
+                "icon": "vote",
+                "label": "Voto del integrante"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Son facultades distintas"
+          }
+        },
+        {
+          "id": "05",
+          "head": "Los síes: republicanos",
+          "body": "Cámara 71–26 · Senado 26–12 · votos finales",
+          "speak": "Todos los votos finales a favor fueron republicanos. Hubo oposición demócrata; también votaron en contra los senadores republicanos Patrick Connick y Jay Morris.",
+          "source_id": [
+            "E591VH",
+            "E591VS",
+            "EHOUSE",
+            "ESENATE",
+            "EADAMS"
+          ],
+          "cite": "SB 497 votos 28/30 mayo 2024 · partidos",
+          "legal_date": "2024-05-28/30",
+          "date": "2024-05-28/30",
+          "visual": {
+            "kind": "vote",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Votos finales"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "roster_title": "Senadores republicanos que votaron NO",
+          "roster": [
+            "Patrick Connick · Republicano",
+            "Jay Morris · Republicano"
+          ]
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        15,
+        17
+      ],
+      "finding": "Act 591 removed university presidents’ nomination lists and expanded the ethics board from 11 to 15. Governor appointments increased from seven to nine, still requiring Senate confirmation; the governor’s share decreased. All final yes votes were Republican. Opposition included Democratic votes and two Republican Senate votes.",
+      "finding_es": "La Ley 591 eliminó las listas de candidatos de rectores universitarios y amplió la junta de ética de 11 a 15. Los nombramientos del gobernador pasaron de siete a nueve, todavía con confirmación del Senado; su proporción bajó. Todos los votos finales a favor fueron republicanos. La oposición incluyó votos demócratas y de dos senadores republicanos.",
+      "claim_limits": "The governor already appointed a majority; seven of eleven to nine of fifteen decreases his share. Removing the university screen, rather than creating a new majority, is the change in discretion. Senate confirmation remains. Appointment does not prove control of votes. Four added terms began January 1, 2025; the law became effective August 1, 2024. The nine-to-eleven en-banc change concerns members present, not affirmative votes. House: 71 Republican yes, 26 Democratic no, two Republicans and six Democrats absent. Senate: 26 Republican yes, ten Democratic and two Republican no, one Democrat absent. Republican senators Patrick Connick and Jay Morris opposed it. Full named rolls are linked. Do not erase absences or claim every Democrat voted.",
+      "claim_limits_es": "El gobernador ya nombraba una mayoría; pasar de siete de once a nueve de quince redujo su proporción. El cambio de libertad para nombrar fue quitar el filtro universitario, no crear una nueva mayoría. Sigue la confirmación del Senado. Nombrar no demuestra controlar los votos. Cuatro cargos nuevos empezaron el 1 de enero de 2025; la ley rige desde el 1 de agosto de 2024. El cambio de nueve a once presentes para sesionar en pleno no equivale a un mínimo de votos afirmativos. Cámara: 71 republicanos a favor, 26 demócratas en contra, dos republicanos y seis demócratas ausentes. Senado: 26 republicanos a favor, diez demócratas y dos republicanos en contra, un demócrata ausente. Patrick Connick y Jay Morris, republicanos, votaron en contra. Se enlazan las listas completas. No borrar ausencias ni afirmar que todos los demócratas votaron.",
+      "narration_word_count": 115,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/es/05/README.md",
+      "vote_summary": {
+        "house": {
+          "yes": {
+            "R": 71,
+            "D": 0
+          },
+          "no": {
+            "R": 0,
+            "D": 26
+          },
+          "absent": {
+            "R": 2,
+            "D": 6
+          }
+        },
+        "senate": {
+          "yes": {
+            "R": 26,
+            "D": 0
+          },
+          "no": {
+            "R": 2,
+            "D": 10
+          },
+          "absent": {
+            "R": 0,
+            "D": 1
+          }
+        },
+        "republican_senate_nays": [
+          "Patrick Connick",
+          "Jay Morris"
+        ],
+        "full_rolls_source": "evidence/ethics-roll-calls.json"
+      }
+    },
+    {
+      "key": "es-landry-06",
+      "language": "es",
+      "part": 6,
+      "total": 7,
+      "module": "Investigar la ética",
+      "title": "La nueva barrera. Su caso abierto.",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "Un paso antes de investigar",
+          "body": "Ley 301 · Jeff Landry, republicano · firmó: 11 jun 2025",
+          "speak": "En dos mil veinticinco, Landry firmó la ley del representante republicano Beau Beaullieu. Exige dos tercios para establecer causa probable antes de investigar.",
+          "source_id": [
+            "E301",
+            "E301H",
+            "EBEAULLIEU",
+            "CON-LANDRY"
+          ],
+          "cite": "Ley 301 pp. 15–17 · historial HB 674",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "oversight",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Denuncia"
+              },
+              {
+                "icon": "vote",
+                "label": "Causa probable"
+              },
+              {
+                "icon": "scales",
+                "label": "Investigación"
+              }
+            ],
+            "layout": "linear",
+            "edges": [
+              {
+                "label": "Voto 2/3",
+                "status": "documented"
+              },
+              {
+                "label": "Luego investigar",
+                "status": "documented"
+              }
+            ]
+          },
+          "politician": "Beau Beaullieu",
+          "party": "Republicano"
+        },
+        {
+          "id": "02",
+          "head": "Diez votos de quince",
+          "body": "Regla 2/3 anterior: considerar asuntos iniciados por la junta",
+          "speak": "Son diez votos con la junta completa de quince integrantes. Ya existía otra regla de dos tercios para considerar asuntos iniciados por la propia junta.",
+          "source_id": [
+            "E301",
+            "E301D",
+            "E591"
+          ],
+          "cite": "Ley 301 §1141(B)(1)(b) · texto comparado",
+          "legal_date": "2025-06-11",
+          "date": "2025-06-11",
+          "visual": {
+            "kind": "vote",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Votos afirmativos exigidos"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "10/15",
+            "caption": "Nuevo requisito de causa probable"
+          }
+        },
+        {
+          "id": "03",
+          "head": "Apoyo de ambos partidos",
+          "body": "Cámara 92–1 · Senado 34–2",
+          "speak": "Demócratas y republicanos aprobaron la ley: noventa y dos a uno en la Cámara; treinta y cuatro a dos en el Senado.",
+          "source_id": [
+            "E301VH",
+            "E301VS",
+            "EHOUSE",
+            "ESENATE"
+          ],
+          "cite": "HB 674 votos finales 3/4 junio 2025",
+          "legal_date": "2025-06-03/04",
+          "date": "2025-06-03/04",
+          "visual": {
+            "kind": "vote",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Votos finales"
+              }
+            ],
+            "layout": "parallel",
+            "edges": []
+          },
+          "roster_title": "Los tres votos finales en contra",
+          "roster": [
+            "Aimee Adatto Freeman · Demócrata",
+            "Patrick Connick · Republicano",
+            "Jay Morris · Republicano"
+          ]
+        },
+        {
+          "id": "04",
+          "head": "Su propio caso seguía abierto",
+          "body": "Conducta como fiscal general · acuerdo · multa civil",
+          "speak": "El propio caso ético de Landry seguía abierto. En septiembre, la junta aprobó por unanimidad un acuerdo por una infracción y una multa civil de novecientos dólares.",
+          "source_id": [
+            "E301H",
+            "EMINUTES"
+          ],
+          "cite": "Actas 5 septiembre 2025 pp. 7–8",
+          "legal_date": "2025-09-05",
+          "date": "2025-09-05",
+          "visual": {
+            "kind": "ledger",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Acuerdo aprobado"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "$900",
+            "caption": "Multa civil · R.S.42:1115.2"
+          },
+          "politician": "Jeff Landry",
+          "party": "Republicano"
+        },
+        {
+          "id": "05",
+          "head": "Las fechas merecen atención",
+          "body": "Cargos desestimados; expedientes cerrados · causalidad no probada",
+          "speak": "Desestimó los cargos pendientes y cerró ambos expedientes. Las fechas merecen atención. Estos documentos no prueban que la nueva regla causara ese acuerdo.",
+          "source_id": [
+            "E301H",
+            "EMINUTES"
+          ],
+          "cite": "Historial Ley 301 · actas de septiembre pp. 7–8",
+          "legal_date": "2025-06-11/09-05",
+          "date": "2025-06-11/09-05",
+          "visual": {
+            "kind": "timeline",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Junio: ley firmada"
+              },
+              {
+                "icon": "file",
+                "label": "Septiembre: acuerdo"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Cronología paralela; no causalidad probada"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        15,
+        17
+      ],
+      "finding": "Act 301 added a two-thirds probable-cause vote before investigation while Landry’s own ethics matter remained open. September 5, 2025 minutes document a unanimous consent disposition: a violation, a $900 civil penalty, dismissal of pending adjudicatory charges and closure of both files. The chronology is established; causation is not.",
+      "finding_es": "La Ley 301 añadió una votación de dos tercios para establecer causa probable antes de investigar, mientras el caso de Landry seguía abierto. Las actas del 5 de septiembre de 2025 documentan un acuerdo unánime: infracción, multa civil de $900, desestimación de cargos pendientes y cierre de ambos expedientes. La cronología está probada; la causalidad no.",
+      "claim_limits": "Two-thirds was already required to consider self-initiated matters. The new probable-cause gate precedes investigation; distinguish it from en-banc presence and a public-hearing decision. Ten yes votes are required on a full board of fifteen; appointment does not prove vote control, and no specific blocked investigation is established. Act 301: House 92–1, with 67 Republican and 25 Democratic yes votes and Aimee Adatto Freeman, Democrat, voting no. Senate 34–2, with 23 Republican and eleven Democratic yes votes; Patrick Connick and Jay Morris, Republicans, voted no. Landry’s conduct was from his attorney-general service. The minutes record an R.S.42:1115.2 violation and a $900 civil penalty, not a criminal conviction or exoneration. The signed consent attachment was not inspected; the official minutes are the primary source. The new law’s effect on his settlement is not established. A separate advisory opinion on page 8 retains his Form 413 reporting duty.",
+      "claim_limits_es": "Ya se exigían dos tercios para considerar asuntos iniciados por la junta. El nuevo paso de causa probable precede a la investigación; es distinto de la presencia necesaria para sesionar y de la decisión sobre una audiencia pública. Son diez votos a favor con quince integrantes; nombrar no prueba controlar votos y no se identifica una investigación concreta bloqueada. Ley 301: Cámara 92–1, con 67 republicanos y 25 demócratas a favor; Aimee Adatto Freeman, demócrata, en contra. Senado 34–2, con 23 republicanos y once demócratas a favor; Patrick Connick y Jay Morris, republicanos, en contra. La conducta de Landry corresponde a su etapa de fiscal general. Las actas documentan una infracción de R.S.42:1115.2 y multa civil de $900, no condena penal ni exoneración. No se inspeccionó el acuerdo firmado; la fuente primaria son las actas oficiales. No se demuestra efecto de la nueva ley sobre el acuerdo. Una opinión separada en la página 8 mantiene su deber de informar mediante Form 413.",
+      "narration_word_count": 120,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/es/06/README.md",
+      "vote_summary": {
+        "house": {
+          "yes": {
+            "R": 67,
+            "D": 25
+          },
+          "no": {
+            "R": 0,
+            "D": 1
+          },
+          "absent": {
+            "R": 6,
+            "D": 6
+          }
+        },
+        "senate": {
+          "yes": {
+            "R": 23,
+            "D": 11
+          },
+          "no": {
+            "R": 2,
+            "D": 0
+          },
+          "absent": {
+            "R": 3,
+            "D": 0
+          }
+        },
+        "nays": [
+          "Aimee Adatto Freeman (Democrat)",
+          "Patrick Connick (Republican)",
+          "Jay Morris (Republican)"
+        ],
+        "full_rolls_source": "evidence/ethics-roll-calls.json"
+      }
+    },
+    {
+      "key": "es-landry-07",
+      "language": "es",
+      "part": 7,
+      "total": 7,
+      "module": "Intereses personales",
+      "title": "Su interés económico está declarado",
+      "scenes": [
+        {
+          "id": "01",
+          "head": "Su propia empresa declarada",
+          "body": "Declaración 2024 · UST Environmental Services",
+          "speak": "La propia declaración de Jeff Landry informa que era dueño del cien por ciento de UST Environmental Services en dos mil veinticuatro.",
+          "source_id": [
+            "BEN-02",
+            "CON-LANDRY"
+          ],
+          "cite": "PFD 2024 p. 4 · presentado 14 mayo 2025",
+          "legal_date": "2024",
+          "date": "2024",
+          "visual": {
+            "kind": "ownership",
+            "nodes": [
+              {
+                "icon": "company",
+                "label": "UST Environmental Services"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "100%",
+            "caption": "Propiedad declarada por Jeff Landry"
+          },
+          "politician": "Jeff Landry",
+          "party": "Republicano"
+        },
+        {
+          "id": "02",
+          "head": "Su ingreso personal declarado",
+          "body": "Categoría VI: $200.000 o más · ingreso personal gravable",
+          "speak": "También declaró al menos doscientos mil dólares de ingreso personal sujeto a impuestos procedente de esa compañía. Esa categoría no da una cifra exacta.",
+          "source_id": [
+            "BEN-02"
+          ],
+          "cite": "PFD 2024 p. 10 · Anexo G · categoría VI",
+          "legal_date": "2024",
+          "date": "2024",
+          "visual": {
+            "kind": "ledger",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Declaración personal"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "≥$200 mil",
+            "caption": "Mínimo de la categoría; no monto exacto"
+          }
+        },
+        {
+          "id": "03",
+          "head": "Un gasto separado del fondo",
+          "body": "Fondo de transición e investidura · UST Staffing · salarios",
+          "speak": "Ese julio, su fondo de transición e investidura reportó siete mil trescientos sesenta y seis dólares con catorce centavos a UST Staffing para salarios.",
+          "source_id": [
+            "BEN-04"
+          ],
+          "cite": "GT 25000002 p. 60 · Salaries Expense",
+          "legal_date": "2024-07-02",
+          "date": "2024-07-02",
+          "visual": {
+            "kind": "ledger",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Gasto declarado del fondo"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "metric": "$7.366,14",
+            "caption": "Gasto reportado; no pago personal demostrado"
+          }
+        },
+        {
+          "id": "04",
+          "head": "El registro vincula los nombres",
+          "body": "Registro histórico de Florida · inscripción retirada en 2018",
+          "speak": "El registro de Florida vincula los dos nombres empresariales. El gasto del fondo no es otra medida de su ingreso personal.",
+          "source_id": [
+            "BEN-03",
+            "BEN-02",
+            "BEN-04"
+          ],
+          "cite": "Registro M11000005282 · PFD pp. 4, 10 · GT p. 60",
+          "legal_date": "2011–2024",
+          "date": "2011–2024",
+          "visual": {
+            "kind": "ownership",
+            "nodes": [
+              {
+                "icon": "company",
+                "label": "UST Staffing LLC"
+              },
+              {
+                "icon": "company",
+                "label": "UST Environmental Services, LLC"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "Vínculo histórico entre nombres; no permiso actual en Florida"
+          }
+        },
+        {
+          "id": "05",
+          "head": "Falta probar ese vínculo",
+          "body": "Interés e ingresos documentados · efecto de las leyes no trazado",
+          "speak": "Su interés económico está documentado. Para demostrar que una regla lo benefició, faltan contratos y pagos que la vinculen con una ganancia posterior.",
+          "source_id": [
+            "BEN-02",
+            "BEN-03",
+            "BEN-04",
+            "CON-ACT5",
+            "CON-ACT277",
+            "E591",
+            "E301"
+          ],
+          "cite": "Declaraciones + leyes firmadas · fuentes enlazadas",
+          "legal_date": "2024–2025",
+          "date": "2024–2025",
+          "visual": {
+            "kind": "question",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Reglas cambiadas"
+              },
+              {
+                "icon": "question",
+                "label": "¿Relación causal?"
+              },
+              {
+                "icon": "file",
+                "label": "Contratos y pagos"
+              }
+            ],
+            "layout": "parallel",
+            "edges": [],
+            "caption": "No se identifica pago carcelario ni ganancia posterior ligada a leyes"
+          }
+        }
+      ],
+      "target_seconds": [
+        35,
+        48
+      ],
+      "prerequisites": [
+        7,
+        8,
+        9,
+        12
+      ],
+      "finding": "Landry’s 2024 personal financial disclosure reports 100% ownership of UST Environmental Services and at least $200,000 in his personal taxable income from UST Environmental Services LLC. A transition and inauguration fund filed on his behalf separately reported a July 2, 2024 salary expense of $7,366.14 to UST STAFFING. A historical official Florida registry links the two names. The financial interest and reported income are established; policy-caused income or a prison payment is not.",
+      "finding_es": "La declaración financiera personal de Landry de 2024 reporta 100% de UST Environmental Services y al menos $200.000 de ingreso personal gravable de UST Environmental Services LLC. Por separado, un fondo de transición e investidura presentado en su nombre reportó un gasto salarial de $7.366,14 a UST STAFFING el 2 de julio de 2024. El registro oficial histórico de Florida vincula los dos nombres. Se prueban el interés económico y los ingresos declarados; no un ingreso causado por las leyes ni un pago carcelario.",
+      "claim_limits": "2024 disclosure, page 4: filer, 100% interest. Page 10: filer, Category VI ($200,000 or more), with the form defining individual income as taxable income. Do not call this exactly $200,000, company revenue or net profit. The page-60 fund expense comes from the transition and inauguration fund, not the treasury, an election-campaign fund or a prison contract. A bank settlement or owner distribution was not obtained; a salary expense can include wages, costs and fees. Do not add $7,366.14 to at least $200,000: the measures differ and may overlap. Historical Florida record M11000005282 links UST Staffing LLC with UST Environmental Services, LLC. The Florida withdrawal in 2018 does not prove Louisiana dissolution or current Florida registration. Ownership reported for 2024 and the July 2024 expense coincide by year, not proof of ownership on that precise day. No identified state/prison client or policy-to-income link is established. Do not reproduce home addresses, or interpret absence of a UST income entry in the 2025 disclosure as zero income or concealment.",
+      "claim_limits_es": "Declaración de 2024, página 4: titular, 100% de participación. Página 10: titular, categoría VI ($200.000 o más); el formulario define ingreso individual como ingreso gravable. No llamarlo exactamente $200.000, facturación empresarial ni ganancia neta. El gasto de la página 60 procede del fondo de transición e investidura, no del tesoro público, de un fondo electoral ni de un contrato carcelario. No se obtuvo liquidación bancaria ni distribución al propietario; el gasto salarial puede incluir sueldos, costos y honorarios. No sumar $7.366,14 a al menos $200.000: son medidas distintas que pueden solaparse. El registro histórico de Florida M11000005282 vincula UST Staffing LLC con UST Environmental Services, LLC. El retiro de Florida en 2018 no prueba disolución en Luisiana ni registro actual en Florida. La propiedad declarada por 2024 y el gasto de julio coinciden por año, no prueban propiedad en ese día exacto. No se identifica cliente estatal/carcelario ni vínculo entre leyes e ingreso. No divulgar domicilios ni interpretar la ausencia de una entrada de UST en 2025 como ingreso cero u ocultamiento.",
+      "narration_word_count": 114,
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/es/07/README.md"
+    }
+  ]
+}

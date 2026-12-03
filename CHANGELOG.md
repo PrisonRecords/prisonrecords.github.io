@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 — Louisiana: seven bilingual parts
+
+Added fourteen new videos with captions, transcripts, original-source links and reviewed evidence on contracting, challenges, affiliated companies and ethics oversight. Organized one course into English and Spanish tracks with three numbered units. Preserved all Foundations and Case Files media and their original manifests, the original extended film, and existing state records including the Terrebonne update.
+
+[English](landry/en/README.md) · [Español](landry/es/README.md) · [Sources](landry/SOURCES.md) · [Publication status](landry/PUBLICATION.md) · [Viewing guide](WATCH.md)
+
 ## December 3, 2026 — Connections map
 
 Explore 17 views, search individual records and inspect sources for each documented link. [Open the map](https://prisonrecords.github.io/map.html) or [download the offline edition and Windows build data](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/map-v1).

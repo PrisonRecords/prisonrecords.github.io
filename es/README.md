@@ -15,3 +15,7 @@ Los documentos originales conservan su idioma. La traducción es editorial, no o
 ## Nuevos casos
 
 [Cinco casos nuevos en español](../cases/es/README.md) · [English](../cases/en/README.md) · [Estado de publicación](../cases/PUBLICATION.md). Cada caso enlaza las partes correspondientes de este curso.
+
+## Luisiana: siete partes nuevas
+
+[Siete videos en español](../landry/es/README.md) · [English](../landry/en/README.md) · [Guía del curso en dos idiomas](../WATCH.md). Contratos, reclamaciones, empresas vinculadas y supervisión ética, con las normas originales, fechas, responsables y límites de cada hallazgo.

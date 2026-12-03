@@ -13,3 +13,7 @@
 | 5/5 | [Florida: bienestar y reparaciones](05/README.md) | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/es/05/video.mp4) | [1](../../course/es/01/README.md) · [14](../../course/es/14/README.md) |
 
 [Fuentes](../SOURCES.md) · [Publicación](../PUBLICATION.md) · [GitHub](../../README.md)
+
+## Luisiana: siete partes nuevas
+
+[Siete videos en español](../../landry/es/README.md) · [English](../../landry/en/README.md) · [Guía del curso en dos idiomas](../../WATCH.md). Contratos, reclamaciones, empresas vinculadas y supervisión ética, con las normas originales, fechas, responsables y límites de cada hallazgo.

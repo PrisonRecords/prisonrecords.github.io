@@ -1,0 +1,184 @@
+{
+  "release_id": "course-landry-20261203",
+  "passed": true,
+  "reviewer": "landry_benefit_audit",
+  "review_date": "2026-12-03",
+  "reviewed_manifest_sha256": "d0c3cdb186b45bb454e5275c7104752b408ac436aafedf3a057f4a948ca55d2e",
+  "reviewed_manifest_frozen": false,
+  "reviewed_films": 14,
+  "reviewed_scenes": 70,
+  "findings": [
+    {
+      "id": "CR-01",
+      "severity": "medium",
+      "status": "resolved",
+      "films": [
+        "en-landry-02",
+        "es-landry-02"
+      ],
+      "scene": "04",
+      "field": "speak",
+      "issue": "Spoken quote-rule scope currently says above $30,000 / larger ordinary purchases without the $60,000 ceiling. On-screen wording is correct but audio alone can imply quote procedure above the small-purchase ceiling.",
+      "requested_en": "Ordinary purchases above thirty and through sixty thousand usually need quotes.",
+      "requested_es": "Compras de más de treinta y hasta sesenta mil suelen exigir cotizaciones.",
+      "evidence": [
+        "CON-EO25 §4(B)",
+        "contracts/evidence/eo-jml-25-104.pdf.txt"
+      ],
+      "resolution": "Both narrations now say more than $30k through $60k, normally/usually quotes; full ordinary/consulting distinction retained."
+    },
+    {
+      "id": "CR-02",
+      "severity": "medium",
+      "status": "resolved",
+      "films": [
+        "en-landry-06",
+        "es-landry-06"
+      ],
+      "scene": "05",
+      "field": "speak",
+      "issue": "The video names the consent violation and civil penalty but omits the simultaneous dismissal of pending charges. Report both parts of the disposition.",
+      "requested_en": "It dismissed the pending charges and closed both files.",
+      "requested_es": "Desestimó los cargos pendientes y cerró ambos expedientes.",
+      "evidence": [
+        "EMINUTES printed pp7–8",
+        "https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/MeetingMinutes/416_09%20Public%20Minutes%20September%202025.pdf"
+      ],
+      "independent_web_ref": "turn584994123view0",
+      "resolution": "Both narrations explicitly dismiss pending charges and close both files, alongside consent violation and $900 civil penalty."
+    },
+    {
+      "id": "CR-03",
+      "severity": "medium",
+      "status": "resolved",
+      "films": [
+        "en-landry-06",
+        "es-landry-06"
+      ],
+      "scene": "04",
+      "field": "body/speak",
+      "issue": "Primary minutes identify conduct in attorney-general capacity; source card should prevent confusion with conduct as governor. Minutes state violation of R.S.42:1115.2 but do not recite the travel facts of the underlying cases. Use ethics-disclosure case unless original charges are added.",
+      "requested_en": "Landry’s own ethics-disclosure case, from his time as attorney general, was still open.",
+      "requested_es": "El caso ético de Landry, de su etapa como fiscal general, seguía abierto.",
+      "evidence": [
+        "EMINUTES printed pp7–8"
+      ],
+      "independent_web_ref": "turn584994123view1",
+      "resolution": "Both narrations say own ethics case; on-screen body expressly identifies conduct as attorney general. Unsupported underlying travel-detail label removed."
+    },
+    {
+      "id": "CR-04",
+      "severity": "medium",
+      "status": "resolved",
+      "films": [
+        "en-landry-07",
+        "es-landry-07"
+      ],
+      "scene": "05",
+      "field": "speak",
+      "issue": "Question about whether these 2024–25 rule changes increased his income can imply that 2025 laws generated the separately reported 2024 income. Avoid that temporal insinuation and name a later receipt as needed evidence.",
+      "requested_en": "His financial stake is documented. To show that a rule benefited him, match it to a later contract and payment.",
+      "requested_es": "Su interés económico está documentado. Para demostrar que una regla lo benefició, hay que vincularla con un contrato y un pago posteriores.",
+      "evidence": [
+        "BEN-02 report year2024",
+        "Act5/Act301 year2025",
+        "No policy-to-income trace established"
+      ],
+      "resolution": "Both closing narrations now require contracts/payments linking a rule to a later financial gain. No implication that2025laws generated reported2024income."
+    },
+    {
+      "id": "CR-05",
+      "severity": "medium",
+      "status": "resolved",
+      "films": [
+        "en-landry-02",
+        "es-landry-02",
+        "en-landry-03",
+        "es-landry-03"
+      ],
+      "field": "sources.CON-ACT5-HISTORY.url",
+      "issue": "Guessed numeric bill-ID URL should be replaced with verified stable bill/session lookup.",
+      "requested_url": "https://www.legis.la.gov/Legis/BillInfo.aspx?b=SB151&s=25RS&sbi=y",
+      "resolution": "Numeric URL corrected to i=248568. Reviewer independently opened it and confirmed2025SB151,Mizell,Act5,signed/effectiveJune11,2025,House99–0andSenate37–0. Webref turn861693959view0."
+    },
+    {
+      "id": "CR-06",
+      "severity": "medium",
+      "status": "resolved",
+      "films": [
+        "en-landry-07",
+        "es-landry-07"
+      ],
+      "scene": "01",
+      "field": "visual",
+      "issue": "Equal-owners rendering is inappropriate for person-to-company 100% ownership and may look like two equal owners. Use a single company icon and 100% metric or a correctly directed ownership relation.",
+      "requested": "Single company icon plus 100% ownership metric.",
+      "resolution": "Both ownership scenes now use one company icon and100%metric; two-owner visual removed."
+    },
+    {
+      "id": "CR-07",
+      "severity": "low",
+      "status": "resolved",
+      "films": [
+        "en-landry-06",
+        "es-landry-06"
+      ],
+      "field": "claim_limits_es",
+      "issue": "The concatenated phrase nodistintodelapresenciaparasesionar... reverses or obscures the intended distinction.",
+      "requested_es": "No confundir el nuevo voto de causa probable con la presencia necesaria para sesionar ni con la decisión posterior sobre una audiencia pública.",
+      "resolution": "Spanish metadata now correctly says the new probable-cause step is distinct from quorum/presence and public-hearing decisions."
+    },
+    {
+      "id": "CR-08",
+      "severity": "low",
+      "status": "resolved",
+      "field": "visible metadata and public documentation prose",
+      "issue": "Numerous missing spaces in body/cite/caption/claim-limit strings reduce readability and can change wrapping (e.g. $250,000face;12months;CategoryVI).",
+      "requested": "Apply readability cleanup before native-font preflight. Avoid applying broad automatic spacing to URLs, IDs or exact entity names.",
+      "resolution": "Public-facing headings,bodies,captions,citations and companion claim-limit prose rewritten with readable spacing. Native-font visual fit remains a separate media check."
+    }
+  ],
+  "scope": [
+    "Read all70 English/Spanish scene narrations, headings, body text and visual captions; reviewed all source entries and substantive claim limits.",
+    "Confirmed ordinary supplies/operating services $10k→$30k per transaction; usual quote band >$30k–$60k; consulting $75k→$150k per12months; no $60k unrestricted/no-bid or aggregate3year claim.",
+    "Confirmed 25% security is for staying awarded contracts, not protest filing fee; example labeled; premium/face amount and return/loss distinctions preserved.",
+    "Confirmed Act277 similarity/veto chronology, legal separation limits, preserved other routes and bipartisan99–0/37–0 passage.",
+    "Confirmed Act59111→15 and7→9 seat counts, governor share does not rise, outside nominating screen removed, Senate confirmation preserved; reviewed roll-call party totals and named no votes.",
+    "Confirmed Act301 new probable-cause gate distinguished from older2/3self-initiated consideration;10/15 arithmetic; bipartisan92–1/34–2 votes; independently opened September5,2025 primary minutes.",
+    "Confirmed 2024PFD≥$200k personal taxable-income floor, not grosscompanyrevenue/exactamount/netprofit; contemporaneous year100%interest; no2025income inference.",
+    "Confirmed GT25000002 transition/inauguration fund scope, July2,2024$7366.14reported salaryexpense, no summation with personalincome; historicalFlorida identityjoin preserved.",
+    "No whole-term majority assertion, no established illicit motive, no paid-vote claim, no assertion of prison-funded personalincome; dates distinguish reportedyear/fileddate/legaldate.",
+    "Spanish narrations convey the same material claims and limits; one Spanish metadata distinction requires correction.",
+    "Native media/audio/layout QA not part of this content pass. Native command ownership remains root.",
+    "Re-read final14films/70scenes after corrections; independently verified corrected Act5bill-ID URL. Final draft English95–104words andSpanish108–120words perfilm; actual spoken duration remains to be measured."
+  ],
+  "initial_reviewed_manifest_sha256": "ddff817da0307ee9b489f55fafd8fe212cb513c0f2967d0eb1b8b8e885498410",
+  "recheck_status": "All eight findings resolved. Read all seventy final scene narrations again, checked corrected scope/disposition/chronology and final source entry. No remaining content blockers.",
+  "film_content_sha256": {
+    "en-landry-01": "1ae6bf172737cbc2e8de94504771f30201336b8cf7bf567d27625939f5812d84",
+    "en-landry-02": "8e7632b7c7eefe8f77514e1693bc5ceb186c43f08e28b7326a3e4747b04350ab",
+    "en-landry-03": "58be4da061daa3c0885e056401bf1d754ef36168973d9ca85af1ebb327d95cdd",
+    "en-landry-04": "7093ff98e082d10f4898ff52361f83f6720ca9840e87db4c815a309f1f2f11b1",
+    "en-landry-05": "c19c06d31803729ff16318eadc4808a8136443a1e11c2c249a3ac7f2444626c8",
+    "en-landry-06": "e79f40d5299a115b4f06cf874cbd826ef56bc874b514850e2cb7b48e4bd5c577",
+    "en-landry-07": "9383460a6f0f039b7c27cc2e5d174c165fb8b2ab201abc5f35833c9204d6efc7",
+    "es-landry-01": "b0aa3df801746192c4471cd1228c71c197df84b9d54c7e0b820b725097854bab",
+    "es-landry-02": "95983bf9674eec8d2c6920e4ce6cf5b9361bba1126ec71df59d15986ad3bdd82",
+    "es-landry-03": "5cb63f883fc35519b64ccfe2c6ff299c57f56c8ed449752d8c48f8257b620236",
+    "es-landry-04": "a6dd488f8c1a448e841481060fa04d4f496a2b2b879842d8b2033c215d729b21",
+    "es-landry-05": "3fc3eab8a8222cc0504452f86e59433bac8278bbf429ec9b14687a47a6d2dad5",
+    "es-landry-06": "34a10cb34e3208ce30b43b8f600a00600b1ff4b5fd74b838b84bc015f135245e",
+    "es-landry-07": "32791279d00236728191ec4f60f2a5e618bb6ad6aeeeb9b08c7d8343f4e75fe0"
+  },
+  "content_before_freeze_sha256": "625ed7c3d244c58c8ac3631854dd2f89513b653ef51bbca0d8a5dece6f0225bb",
+  "freeze_compatibility": "Root may change only frozen:false to frozen:true without another content review. Any film,narration,claim,source or public metadata change must be coordinated and reflected in a new review hash.",
+  "previous_passed_manifest_sha256": "8d7885636fe1176546d91c3dbe69eaee6a065be87e8d67f05c089859f0ee2170",
+  "final_metadata_recheck": "Compared exact prior reviewed draft against final draft. Changes: SpanishPart6scene1date wording; removed unused2025PFDsourceBEN-01; clarified EHOUSEparty-label limitation and EMINUTES title/claim/limitations. All70narrations unchanged. Each change inspected and accepted.",
+  "approved_manifest_sha256": "25acdd30e0e5f7aaea8589efcbd7d5e021f5af3205ecd3b3d7dcc14bb5e70e86",
+  "root_freeze": {
+    "change": "frozen:false to frozen:true only",
+    "draft_sha256": "d0c3cdb186b45bb454e5275c7104752b408ac436aafedf3a057f4a948ca55d2e",
+    "frozen_sha256": "25acdd30e0e5f7aaea8589efcbd7d5e021f5af3205ecd3b3d7dcc14bb5e70e86",
+    "reviewed_narration_unchanged": true
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "key": "es-landry-07",
+  "language": "es",
+  "part": 7,
+  "total": 7,
+  "module": "Intereses personales",
+  "title": "Su interés económico está declarado",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "Su propia empresa declarada",
+      "body": "Declaración 2024 · UST Environmental Services",
+      "speak": "La propia declaración de Jeff Landry informa que era dueño del cien por ciento de UST Environmental Services en dos mil veinticuatro.",
+      "source_id": [
+        "BEN-02",
+        "CON-LANDRY"
+      ],
+      "cite": "PFD 2024 p. 4 · presentado 14 mayo 2025",
+      "legal_date": "2024",
+      "date": "2024",
+      "visual": {
+        "kind": "ownership",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "UST Environmental Services"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "metric": "100%",
+        "caption": "Propiedad declarada por Jeff Landry"
+      },
+      "politician": "Jeff Landry",
+      "party": "Republicano"
+    },
+    {
+      "id": "02",
+      "head": "Su ingreso personal declarado",
+      "body": "Categoría VI: $200.000 o más · ingreso personal gravable",
+      "speak": "También declaró al menos doscientos mil dólares de ingreso personal sujeto a impuestos procedente de esa compañía. Esa categoría no da una cifra exacta.",
+      "source_id": [
+        "BEN-02"
+      ],
+      "cite": "PFD 2024 p. 10 · Anexo G · categoría VI",
+      "legal_date": "2024",
+      "date": "2024",
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "file",
+            "label": "Declaración personal"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "metric": "≥$200 mil",
+        "caption": "Mínimo de la categoría; no monto exacto"
+      }
+    },
+    {
+      "id": "03",
+      "head": "Un gasto separado del fondo",
+      "body": "Fondo de transición e investidura · UST Staffing · salarios",
+      "speak": "Ese julio, su fondo de transición e investidura reportó siete mil trescientos sesenta y seis dólares con catorce centavos a UST Staffing para salarios.",
+      "source_id": [
+        "BEN-04"
+      ],
+      "cite": "GT 25000002 p. 60 · Salaries Expense",
+      "legal_date": "2024-07-02",
+      "date": "2024-07-02",
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "file",
+            "label": "Gasto declarado del fondo"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "metric": "$7.366,14",
+        "caption": "Gasto reportado; no pago personal demostrado"
+      }
+    },
+    {
+      "id": "04",
+      "head": "El registro vincula los nombres",
+      "body": "Registro histórico de Florida · inscripción retirada en 2018",
+      "speak": "El registro de Florida vincula los dos nombres empresariales. El gasto del fondo no es otra medida de su ingreso personal.",
+      "source_id": [
+        "BEN-03",
+        "BEN-02",
+        "BEN-04"
+      ],
+      "cite": "Registro M11000005282 · PFD pp. 4, 10 · GT p. 60",
+      "legal_date": "2011–2024",
+      "date": "2011–2024",
+      "visual": {
+        "kind": "ownership",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "UST Staffing LLC"
+          },
+          {
+            "icon": "company",
+            "label": "UST Environmental Services, LLC"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Vínculo histórico entre nombres; no permiso actual en Florida"
+      }
+    },
+    {
+      "id": "05",
+      "head": "Falta probar ese vínculo",
+      "body": "Interés e ingresos documentados · efecto de las leyes no trazado",
+      "speak": "Su interés económico está documentado. Para demostrar que una regla lo benefició, faltan contratos y pagos que la vinculen con una ganancia posterior.",
+      "source_id": [
+        "BEN-02",
+        "BEN-03",
+        "BEN-04",
+        "CON-ACT5",
+        "CON-ACT277",
+        "E591",
+        "E301"
+      ],
+      "cite": "Declaraciones + leyes firmadas · fuentes enlazadas",
+      "legal_date": "2024–2025",
+      "date": "2024–2025",
+      "visual": {
+        "kind": "question",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Reglas cambiadas"
+          },
+          {
+            "icon": "question",
+            "label": "¿Relación causal?"
+          },
+          {
+            "icon": "file",
+            "label": "Contratos y pagos"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "No se identifica pago carcelario ni ganancia posterior ligada a leyes"
+      }
+    }
+  ],
+  "target_seconds": [
+    35,
+    48
+  ],
+  "prerequisites": [
+    7,
+    8,
+    9,
+    12
+  ],
+  "finding": "Landry’s 2024 personal financial disclosure reports 100% ownership of UST Environmental Services and at least $200,000 in his personal taxable income from UST Environmental Services LLC. A transition and inauguration fund filed on his behalf separately reported a July 2, 2024 salary expense of $7,366.14 to UST STAFFING. A historical official Florida registry links the two names. The financial interest and reported income are established; policy-caused income or a prison payment is not.",
+  "finding_es": "La declaración financiera personal de Landry de 2024 reporta 100% de UST Environmental Services y al menos $200.000 de ingreso personal gravable de UST Environmental Services LLC. Por separado, un fondo de transición e investidura presentado en su nombre reportó un gasto salarial de $7.366,14 a UST STAFFING el 2 de julio de 2024. El registro oficial histórico de Florida vincula los dos nombres. Se prueban el interés económico y los ingresos declarados; no un ingreso causado por las leyes ni un pago carcelario.",
+  "claim_limits": "2024 disclosure, page 4: filer, 100% interest. Page 10: filer, Category VI ($200,000 or more), with the form defining individual income as taxable income. Do not call this exactly $200,000, company revenue or net profit. The page-60 fund expense comes from the transition and inauguration fund, not the treasury, an election-campaign fund or a prison contract. A bank settlement or owner distribution was not obtained; a salary expense can include wages, costs and fees. Do not add $7,366.14 to at least $200,000: the measures differ and may overlap. Historical Florida record M11000005282 links UST Staffing LLC with UST Environmental Services, LLC. The Florida withdrawal in 2018 does not prove Louisiana dissolution or current Florida registration. Ownership reported for 2024 and the July 2024 expense coincide by year, not proof of ownership on that precise day. No identified state/prison client or policy-to-income link is established. Do not reproduce home addresses, or interpret absence of a UST income entry in the 2025 disclosure as zero income or concealment.",
+  "claim_limits_es": "Declaración de 2024, página 4: titular, 100% de participación. Página 10: titular, categoría VI ($200.000 o más); el formulario define ingreso individual como ingreso gravable. No llamarlo exactamente $200.000, facturación empresarial ni ganancia neta. El gasto de la página 60 procede del fondo de transición e investidura, no del tesoro público, de un fondo electoral ni de un contrato carcelario. No se obtuvo liquidación bancaria ni distribución al propietario; el gasto salarial puede incluir sueldos, costos y honorarios. No sumar $7.366,14 a al menos $200.000: son medidas distintas que pueden solaparse. El registro histórico de Florida M11000005282 vincula UST Staffing LLC con UST Environmental Services, LLC. El retiro de Florida en 2018 no prueba disolución en Luisiana ni registro actual en Florida. La propiedad declarada por 2024 y el gasto de julio coinciden por año, no prueban propiedad en ese día exacto. No se identifica cliente estatal/carcelario ni vínculo entre leyes e ingreso. No divulgar domicilios ni interpretar la ausencia de una entrada de UST en 2025 como ingreso cero u ocultamiento.",
+  "narration_word_count": 114,
+  "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/es/07/README.md"
+}

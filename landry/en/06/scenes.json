@@ -1,0 +1,221 @@
+{
+  "key": "en-landry-06",
+  "language": "en",
+  "part": 6,
+  "total": 7,
+  "module": "Ethics investigations",
+  "title": "The new gate. His open case.",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "A gate before investigation",
+      "body": "Act 301 · Jeff Landry, Republican, signed June 11, 2025",
+      "speak": "Landry signed Republican Representative Beau Beaullieu's ethics law in twenty twenty-five. It requires a two-thirds probable-cause vote before an investigation.",
+      "source_id": [
+        "E301",
+        "E301H",
+        "EBEAULLIEU",
+        "CON-LANDRY"
+      ],
+      "cite": "Act 301 pp. 15–17 · HB 674 history",
+      "legal_date": "2025-06-11",
+      "date": "2025-06-11",
+      "visual": {
+        "kind": "oversight",
+        "nodes": [
+          {
+            "icon": "file",
+            "label": "Complaint"
+          },
+          {
+            "icon": "vote",
+            "label": "Probable cause"
+          },
+          {
+            "icon": "scales",
+            "label": "Investigation"
+          }
+        ],
+        "layout": "linear",
+        "edges": [
+          {
+            "label": "2/3 vote",
+            "status": "documented"
+          },
+          {
+            "label": "Then investigate",
+            "status": "documented"
+          }
+        ]
+      },
+      "politician": "Beau Beaullieu",
+      "party": "Republican"
+    },
+    {
+      "id": "02",
+      "head": "Ten votes on a full board",
+      "body": "Older 2/3 rule: considering self-initiated matters",
+      "speak": "That's ten votes on a fifteen-member board. An older two-thirds rule already covered taking up self-initiated matters.",
+      "source_id": [
+        "E301",
+        "E301D",
+        "E591"
+      ],
+      "cite": "Act 301 §1141(B)(1)(b) · old/new text",
+      "legal_date": "2025-06-11",
+      "date": "2025-06-11",
+      "visual": {
+        "kind": "vote",
+        "nodes": [
+          {
+            "icon": "vote",
+            "label": "Required affirmative votes"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "metric": "10/15",
+        "caption": "New probable-cause gate before investigation"
+      }
+    },
+    {
+      "id": "03",
+      "head": "Both parties passed it",
+      "body": "House 92–1 · Senate 34–2",
+      "speak": "Democrats and Republicans passed the law: ninety-two to one in the House, thirty-four to two in the Senate.",
+      "source_id": [
+        "E301VH",
+        "E301VS",
+        "EHOUSE",
+        "ESENATE"
+      ],
+      "cite": "HB 674 final rolls June 3/4, 2025",
+      "legal_date": "2025-06-03/04",
+      "date": "2025-06-03/04",
+      "visual": {
+        "kind": "vote",
+        "nodes": [
+          {
+            "icon": "vote",
+            "label": "Final votes"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      },
+      "roster_title": "The three final NO votes",
+      "roster": [
+        "Aimee Adatto Freeman · Democrat",
+        "Patrick Connick · Republican",
+        "Jay Morris · Republican"
+      ]
+    },
+    {
+      "id": "04",
+      "head": "His own case was open",
+      "body": "Conduct as attorney general · consent opinion · civil penalty",
+      "speak": "Landry's own ethics case was still open. That September, the board unanimously approved a consent opinion finding a violation and a nine-hundred-dollar civil penalty.",
+      "source_id": [
+        "E301H",
+        "EMINUTES"
+      ],
+      "cite": "Board minutes Sept 5, 2025 pp. 7–8",
+      "legal_date": "2025-09-05",
+      "date": "2025-09-05",
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "file",
+            "label": "Consent disposition"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "metric": "$900",
+        "caption": "Civil penalty · R.S.42:1115.2"
+      },
+      "politician": "Jeff Landry",
+      "party": "Republican"
+    },
+    {
+      "id": "05",
+      "head": "The dates deserve scrutiny",
+      "body": "Pending charges dismissed; files closed · causation unproved",
+      "speak": "It dismissed the pending charges and closed both files. These dates deserve scrutiny. The records do not establish that the new rule caused his settlement.",
+      "source_id": [
+        "E301H",
+        "EMINUTES"
+      ],
+      "cite": "Act 301 history · Sept. 5 minutes pp. 7–8",
+      "legal_date": "2025-06-11/09-05",
+      "date": "2025-06-11/09-05",
+      "visual": {
+        "kind": "timeline",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "June: rule signed"
+          },
+          {
+            "icon": "file",
+            "label": "September: settlement"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Parallel chronology; causation not established"
+      }
+    }
+  ],
+  "target_seconds": [
+    35,
+    48
+  ],
+  "prerequisites": [
+    15,
+    17
+  ],
+  "finding": "Act 301 added a two-thirds probable-cause vote before investigation while Landry’s own ethics matter remained open. September 5, 2025 minutes document a unanimous consent disposition: a violation, a $900 civil penalty, dismissal of pending adjudicatory charges and closure of both files. The chronology is established; causation is not.",
+  "finding_es": "La Ley 301 añadió una votación de dos tercios para establecer causa probable antes de investigar, mientras el caso de Landry seguía abierto. Las actas del 5 de septiembre de 2025 documentan un acuerdo unánime: infracción, multa civil de $900, desestimación de cargos pendientes y cierre de ambos expedientes. La cronología está probada; la causalidad no.",
+  "claim_limits": "Two-thirds was already required to consider self-initiated matters. The new probable-cause gate precedes investigation; distinguish it from en-banc presence and a public-hearing decision. Ten yes votes are required on a full board of fifteen; appointment does not prove vote control, and no specific blocked investigation is established. Act 301: House 92–1, with 67 Republican and 25 Democratic yes votes and Aimee Adatto Freeman, Democrat, voting no. Senate 34–2, with 23 Republican and eleven Democratic yes votes; Patrick Connick and Jay Morris, Republicans, voted no. Landry’s conduct was from his attorney-general service. The minutes record an R.S.42:1115.2 violation and a $900 civil penalty, not a criminal conviction or exoneration. The signed consent attachment was not inspected; the official minutes are the primary source. The new law’s effect on his settlement is not established. A separate advisory opinion on page 8 retains his Form 413 reporting duty.",
+  "claim_limits_es": "Ya se exigían dos tercios para considerar asuntos iniciados por la junta. El nuevo paso de causa probable precede a la investigación; es distinto de la presencia necesaria para sesionar y de la decisión sobre una audiencia pública. Son diez votos a favor con quince integrantes; nombrar no prueba controlar votos y no se identifica una investigación concreta bloqueada. Ley 301: Cámara 92–1, con 67 republicanos y 25 demócratas a favor; Aimee Adatto Freeman, demócrata, en contra. Senado 34–2, con 23 republicanos y once demócratas a favor; Patrick Connick y Jay Morris, republicanos, en contra. La conducta de Landry corresponde a su etapa de fiscal general. Las actas documentan una infracción de R.S.42:1115.2 y multa civil de $900, no condena penal ni exoneración. No se inspeccionó el acuerdo firmado; la fuente primaria son las actas oficiales. No se demuestra efecto de la nueva ley sobre el acuerdo. Una opinión separada en la página 8 mantiene su deber de informar mediante Form 413.",
+  "narration_word_count": 104,
+  "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/landry/en/06/README.md",
+  "vote_summary": {
+    "house": {
+      "yes": {
+        "R": 67,
+        "D": 25
+      },
+      "no": {
+        "R": 0,
+        "D": 1
+      },
+      "absent": {
+        "R": 6,
+        "D": 6
+      }
+    },
+    "senate": {
+      "yes": {
+        "R": 23,
+        "D": 11
+      },
+      "no": {
+        "R": 2,
+        "D": 0
+      },
+      "absent": {
+        "R": 3,
+        "D": 0
+      }
+    },
+    "nays": [
+      "Aimee Adatto Freeman (Democrat)",
+      "Patrick Connick (Republican)",
+      "Jay Morris (Republican)"
+    ],
+    "full_rolls_source": "../../evidence/ethics-roll-calls.json"
+  }
+}

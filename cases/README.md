@@ -17,3 +17,7 @@ These cases follow distinct records and jurisdictions. A filing reports an expen
 [Original sources](SOURCES.md) · [Additional state evidence](evidence/README.md) · [Publication status](PUBLICATION.md) · [File checksums](release.json) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr) · [@geethecat on X](https://x.com/geethecat)
 
 Evidence checked December 3, 2026. Original schematic illustrations, synthetic narration and phrase-timed captions. English and editorial Spanish translation. All amounts are U.S. dollars.
+
+## Louisiana: seven new parts
+
+[Seven videos in English](../landry/en/README.md) · [Español](../landry/es/README.md) · [Two-language course guide](../WATCH.md). Contract rules, challenges, affiliated companies and ethics oversight, with original records, dates, named decision-makers and claim limits.

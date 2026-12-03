@@ -15,3 +15,7 @@ The course connects origins, public decisions, contracts, company payments, work
 ## New Case Files
 
 [Five new cases in English](../cases/en/README.md) · [Español](../cases/es/README.md) · [Publication status](../cases/PUBLICATION.md). Each case links to the relevant core lessons.
+
+## Louisiana: seven new parts
+
+[Seven videos in English](../landry/en/README.md) · [Español](../landry/es/README.md) · [Two-language course guide](../WATCH.md). Contract rules, challenges, affiliated companies and ethics oversight, with original records, dates, named decision-makers and claim limits.

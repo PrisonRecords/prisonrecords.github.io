@@ -2,21 +2,25 @@
 
 **Follow the decisions. Follow the money. Check the records.**
 
-Two complete, numbered courses explain how private custody developed, who makes the decisions, where money moves, and what public records establish. Each language has 17 short lessons with original animated diagrams, narration, captions and source notes.
+One course in English and Spanish, organized into three numbered units: learn the system, examine concrete records, then follow Louisiana's changes to contracting and oversight. Both language tracks include captions, transcripts and public sources on GitHub.
 
-[**Start in English — Part 1 of 17**](course/en/01/README.md) · [**Empieza en español — Parte 1 de 17**](course/es/01/README.md)
+## New: Louisiana's rules · Las reglas de Luisiana
 
-[English course](course/en/README.md) · [Curso en español](course/es/README.md) · [TikTok channel](https://www.tiktok.com/@nomoreprisonforpr) · [Publication status](course/PUBLICATION.md)
+[**Start the new English series — Part 1/7**](landry/en/01/README.md) · [**Empieza la nueva serie en español — Parte 1/7**](landry/es/01/README.md)
 
-## New: Case Files · Casos
+Seven short lessons connect purchasing rules, consulting thresholds, contract challenges, affiliated-company liability and ethics oversight. They identify who changed each rule and what the documents establish.
 
-**Five new cases, in English and Spanish.** Follow the promise and the signed orders, disclosed lobbying, a $500 million share buyback, a local welfare-fund transfer and Florida's repair funding.
+| Unit | Parts per language | English track | Recorrido en español | Purpose |
+| --- | --- | --- | --- | --- |
+| 1 · Foundations: Prison Money | 17 | [Part 1](course/en/01/README.md) · [Index](course/en/README.md) | [Parte 1](course/es/01/README.md) · [Índice](course/es/README.md) | How custody became a business, who decides, and where money moves. |
+| 2 · Case Files | 5 | [Case 1](cases/en/01/README.md) · [Index](cases/en/README.md) | [Caso 1](cases/es/01/README.md) · [Índice](cases/es/README.md) | Five specific records: policy reversals, lobbying, a buyback, a local transfer and repair funding. |
+| **3 · Louisiana: rules and accountability** | **7** | [Part 1](landry/en/01/README.md) · [Index](landry/en/README.md) | [Parte 1](landry/es/01/README.md) · [Índice](landry/es/README.md) | New policy changes, named actors and the practical accountability mechanisms. |
 
-[**Watch the new English cases**](cases/en/README.md) · [**Ver los nuevos casos en español**](cases/es/README.md) · [Evidence and connections](cases/README.md) · [New publication status](cases/PUBLICATION.md)
+[Viewing guide and topic map](WATCH.md) · [New source directory](landry/SOURCES.md) · [New publication status](landry/PUBLICATION.md) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr) · [@geethecat on X](https://x.com/geethecat)
 
-The 17-part course below supplies the foundation. Each new case links to its related lessons. [TikTok](https://www.tiktok.com/@nomoreprisonforpr) carries the videos; [@geethecat on X](https://x.com/geethecat) shares the releases and public records.
+The 34 Foundations videos and ten Case Files videos remain available unchanged. The original extended film and earlier editions remain linked below. GitHub is the documentation and video archive; no separate website is needed.
 
-## The course
+## Foundations: 17 short lessons
 
 | Parts | What you will understand |
 | --- | --- |
@@ -38,7 +42,7 @@ Every lesson has a timecoded transcript and links to original documents. The pub
 
 [**Original extended film — preserved publicly**](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) · [Its transcript and sources](films/feature.md)
 
-[Earlier English and bilingual films](films/archive.md) · [Ediciones anteriores en español](es/archive.md). Older materials remain available as an archive; the numbered course is the current starting point.
+[Earlier English and bilingual films](films/archive.md) · [Ediciones anteriores en español](es/archive.md). Older materials remain available as an archive; the two language tracks above are the current starting points.
 
 ## Browse the public record
 

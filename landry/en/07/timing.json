@@ -1,0 +1,173 @@
+[
+  {
+    "body": "2024 financial disclosure · UST Environmental Services",
+    "cite": "2024 PFD p. 4 · filed May 14, 2025",
+    "date": "2024",
+    "dur": 8.041666666666666,
+    "head": "His own disclosed company",
+    "id": "01",
+    "legal_date": "2024",
+    "narration_seconds": 7.6342083333333335,
+    "narration_text": "Jeff Landry's own disclosure reports a full ownership stake in U S T Environmental Services in twenty twenty-four.",
+    "party": "Republican",
+    "politician": "Jeff Landry",
+    "source_id": [
+      "BEN-02",
+      "CON-LANDRY"
+    ],
+    "speak": "Jeff Landry's own disclosure reports a full ownership stake in UST Environmental Services in twenty twenty-four.",
+    "start": 0.0,
+    "visual": {
+      "caption": "Jeff Landry’s reported ownership",
+      "edges": [],
+      "kind": "ownership",
+      "layout": "parallel",
+      "metric": "100%",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "UST Environmental Services"
+        }
+      ]
+    },
+    "wav": "4b5bc61aadd3b54c4ef85634777618fb.wav"
+  },
+  {
+    "body": "Category VI: $200,000 or more · personal taxable income",
+    "cite": "2024 PFD p. 10 · Schedule G · Category VI",
+    "date": "2024",
+    "dur": 5.875,
+    "head": "His reported taxable income",
+    "id": "02",
+    "legal_date": "2024",
+    "narration_seconds": 5.461333333333333,
+    "narration_text": "It also reports at least two hundred thousand dollars in his taxable income from that company.",
+    "source_id": [
+      "BEN-02"
+    ],
+    "speak": "It also reports at least two hundred thousand dollars in his taxable income from that company.",
+    "start": 8.041666666666666,
+    "visual": {
+      "caption": "Category floor · not an exact amount",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "≥$200,000",
+      "nodes": [
+        {
+          "icon": "file",
+          "label": "Personal income disclosure"
+        }
+      ]
+    },
+    "wav": "ed7992c1af28537b670f83d9d1e8c33b.wav"
+  },
+  {
+    "body": "Transition + inauguration fund · UST Staffing · salaries",
+    "cite": "GT 25000002 p. 60 · Salaries Expense",
+    "date": "2024-07-02",
+    "dur": 10.75,
+    "head": "A separate fund expense",
+    "id": "03",
+    "legal_date": "2024-07-02",
+    "narration_seconds": 10.346666666666666,
+    "narration_text": "That July, his transition and inauguration fund reported seven thousand three hundred sixty-six dollars and fourteen cents to U S T Staffing for salaries.",
+    "source_id": [
+      "BEN-04"
+    ],
+    "speak": "That July, his transition and inauguration fund reported seven thousand three hundred sixty-six dollars and fourteen cents to UST Staffing for salaries.",
+    "start": 13.916666666666666,
+    "visual": {
+      "caption": "Reported expenditure · not personal payout",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$7,366.14",
+      "nodes": [
+        {
+          "icon": "file",
+          "label": "Reported fund expense"
+        }
+      ]
+    },
+    "wav": "643fd13599c8f4f8cc25a1512427584b.wav"
+  },
+  {
+    "body": "Florida historical record · state registration withdrawn in 2018",
+    "cite": "Florida record M11000005282 · PFD pp. 4, 10 · GT p. 60",
+    "date": "2011–2024",
+    "dur": 7.958333333333333,
+    "head": "The registry links the names",
+    "id": "04",
+    "legal_date": "2011–2024",
+    "narration_seconds": 7.563541666666667,
+    "narration_text": "Florida's registry links the two business names. The fund's reported expense is not a second measure of his personal income.",
+    "source_id": [
+      "BEN-03",
+      "BEN-02",
+      "BEN-04"
+    ],
+    "speak": "Florida's registry links the two business names. The fund's reported expense is not a second measure of his personal income.",
+    "start": 24.666666666666664,
+    "visual": {
+      "caption": "Historical name cross-reference; not current Florida authority",
+      "edges": [],
+      "kind": "ownership",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "UST Staffing LLC"
+        },
+        {
+          "icon": "company",
+          "label": "UST Environmental Services, LLC"
+        }
+      ]
+    },
+    "wav": "4acb346963644bafb5196c748d98a452.wav"
+  },
+  {
+    "body": "Documented stake and income · policy effect still untraced",
+    "cite": "Public disclosures + signed rules · linked sources",
+    "date": "2024–2025",
+    "dur": 9.333333333333334,
+    "head": "The next link needs evidence",
+    "id": "05",
+    "legal_date": "2024–2025",
+    "narration_seconds": 8.949875,
+    "narration_text": "His financial stake is documented. To show that a rule benefited him, we still need contracts and payments linking it to a later financial gain.",
+    "source_id": [
+      "BEN-02",
+      "BEN-03",
+      "BEN-04",
+      "CON-ACT5",
+      "CON-ACT277",
+      "E591",
+      "E301"
+    ],
+    "speak": "His financial stake is documented. To show that a rule benefited him, we still need contracts and payments linking it to a later financial gain.",
+    "start": 32.625,
+    "visual": {
+      "caption": "No identified prison payment or rule-linked later gain",
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Changed rules"
+        },
+        {
+          "icon": "question",
+          "label": "Causal link?"
+        },
+        {
+          "icon": "file",
+          "label": "Contracts + payments"
+        }
+      ]
+    },
+    "wav": "216bc77e1eef6e634fcf5d094c19ccbd.wav"
+  }
+]
