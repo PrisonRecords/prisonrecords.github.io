@@ -1,0 +1,156 @@
+{
+  "key": "en-case-01",
+  "language": "en",
+  "part": 1,
+  "total": 5,
+  "module": "Promises and influence",
+  "title": "The promise. The repeals.",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "“Drain the swamp”",
+      "body": "Donald Trump · Republican · November 21, 2016",
+      "speak": "Remember “drain the swamp”? In twenty sixteen, Republican Donald Trump promised a five-year wait before executive officials became lobbyists. Lobbyists are paid to influence government decisions.",
+      "cite": "Trump transition video ·2016",
+      "source_id": [
+        "EXP-PROMISE"
+      ],
+      "visual": {
+        "kind": "timeline",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Donald Trump"
+          },
+          {
+            "icon": "law",
+            "label": "Five-year promise"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "head": "A rule, with a narrower scope",
+      "body": "January 28, 2017 · five years · former agency",
+      "speak": "In twenty seventeen, his pledge barred lobbying your former agency for five years.",
+      "cite": "EO13770 ·§1(1)",
+      "source_id": [
+        "EXP-PLEDGE2017"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Former appointee"
+          },
+          {
+            "icon": "law",
+            "label": "Former agency"
+          }
+        ],
+        "caption": "Extra pledge; defined scope and waivers",
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "03",
+      "head": "He canceled his own pledge",
+      "body": "Signed January 19, 2021 · effective noon January 20",
+      "speak": "But he canceled that pledge as he left office in January twenty twenty-one.",
+      "cite": "EO13983 ·§1",
+      "source_id": [
+        "EXP-REPEAL2021"
+      ],
+      "visual": {
+        "kind": "timeline",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Trump"
+          },
+          {
+            "icon": "law",
+            "label": "Pledge revoked"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "04",
+      "head": "2025: two separate rollbacks",
+      "body": "Jan. 20 · ethics + criminal-detention contracts · Biden (D), Trump (R)",
+      "speak": "In January twenty twenty-five, he revoked Democratic President Joe Biden’s ethics pledge, and Biden’s directive to stop renewing Justice Department private criminal-detention contracts.",
+      "cite": "EO14148 · §2(e), §2(q); EO14006 · §2",
+      "source_id": [
+        "EXP-REPEAL2025",
+        "EXP-DOJ2021",
+        "EXP-OGE-PLEDGE"
+      ],
+      "visual": {
+        "kind": "policy",
+        "layout": "parallel",
+        "edges": [],
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Ethics · §2(e)"
+          },
+          {
+            "icon": "law",
+            "label": "Contracts · §2(q)"
+          }
+        ],
+        "caption": "DOJ contracts; not an ICE-wide ban"
+      }
+    },
+    {
+      "id": "05",
+      "head": "Compare promises and decisions",
+      "body": "Extra limits removed. Other conflict laws remain.",
+      "speak": "Other conflict laws still apply. Compare the promise with the signed decisions.",
+      "cite": "18U.S.C.§207 · orders above",
+      "source_id": [
+        "EXP-USC207",
+        "EXP-REPEAL2021",
+        "EXP-REPEAL2025"
+      ],
+      "visual": {
+        "kind": "oversight",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "The promise"
+          },
+          {
+            "icon": "law",
+            "label": "Signed orders"
+          }
+        ],
+        "caption": "Next: what CoreCivic’s lobbying report shows",
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ],
+  "target_seconds": [
+    35,
+    45
+  ],
+  "prerequisites": [
+    3,
+    4,
+    7
+  ],
+  "finding": "The promise, the 2017 pledge, its 2021 repeal, and two separate 2025 policy repeals form a dated record of decisions.",
+  "finding_es": "La promesa, el compromiso de 2017, su revocación de 2021 y dos cambios separados de 2025 forman una secuencia de decisiones documentadas.",
+  "claim_limits": "The 2017 rule covered defined appointees and lobbying of their former agency, with scope and waivers. The 2021 repeal was signed January 19 and effective noon January 20. EO14148 separately revoked the Biden ethics pledge and DOJ private criminal-detention contract nonrenewal directive. This was not an ICE-wide ban. Other conflict statutes remain. These orders do not establish that a company purchased the decisions.",
+  "claim_limits_es": "La regla de 2017 abarcaba cargos definidos y lobby ante su antigua agencia, con condiciones y excepciones. La revocación se firmó el 19 de enero de 2021 y entró en vigor el 20 al mediodía. La orden de 2025 revocó por separado el compromiso ético de Biden y la directiva sobre renovación de contratos de detención penal del Departamento de Justicia. Esa directiva no era una prohibición general para ICE. Siguen vigentes otras leyes sobre conflictos. Las órdenes no demuestran que una empresa comprara las decisiones.",
+  "narration_word_count": 87
+}

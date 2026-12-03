@@ -9,3 +9,7 @@ The current course connects the history, federal policy, state contracts, compan
 [Original extended film, kept public](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) · [Original sources](feature.md) · [Earlier film archive](archive.md)
 
 [Browse evidence by state](../records/README.md) · [Repository home](../README.md)
+
+## New Case Files
+
+[Five new cases in English](../cases/en/README.md) · [Español](../cases/es/README.md) · [Publication status](../cases/PUBLICATION.md). Each case links to the relevant core lessons.

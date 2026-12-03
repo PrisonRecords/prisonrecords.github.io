@@ -1,0 +1,187 @@
+[
+  {
+    "body": "2026 · Seguridad Nacional compró cuatro centros de CoreCivic.",
+    "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+    "dur": 6.458333333333333,
+    "head": "Cuatro centros. ¿Adónde fue el dinero?",
+    "id": "01",
+    "narration_seconds": 6.037333333333334,
+    "narration_text": "El gobierno compró cuatro centros de detención de Core Civic en dos mil veintiséis. ¿Adónde fue ese dinero?",
+    "source_id": [
+      "BUYBACK-Q3"
+    ],
+    "speak": "El gobierno compró cuatro centros de detención de CoreCivic en dos mil veintiséis. ¿Adónde fue ese dinero?",
+    "start": 0.0,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Gobierno"
+        },
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        }
+      ]
+    },
+    "wav": "8bc8798dfa789f74fdceb9f6836f2149.wav"
+  },
+  {
+    "body": "Ventas por unos $2,200 millones, antes de impuestos y costos.",
+    "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+    "dur": 8.375,
+    "head": "$1,600 millones después de gastos",
+    "id": "02",
+    "narration_seconds": 7.978666666666666,
+    "narration_text": "Core Civic reportó ventas por unos dos mil doscientos millones de dólares. Quedaron mil seiscientos millones después de impuestos y costos.",
+    "source_id": [
+      "BUYBACK-Q3"
+    ],
+    "speak": "CoreCivic reportó ventas por unos dos mil doscientos millones de dólares. Quedaron mil seiscientos millones después de impuestos y costos.",
+    "start": 6.458333333333333,
+    "visual": {
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$1,600M netos",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Ventas"
+        },
+        {
+          "icon": "doc",
+          "label": "Impuestos + costos"
+        }
+      ]
+    },
+    "wav": "157441bc272b71c25091ed564fdbe47d.wav"
+  },
+  {
+    "body": "La empresa identifica el dinero de las ventas como fuente.",
+    "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+    "dur": 6.208333333333333,
+    "head": "$500 millones a un intermediario",
+    "id": "03",
+    "narration_seconds": 5.824,
+    "narration_text": "Dice que usó parte de ese dinero para pagar quinientos millones de dólares a un intermediario financiero.",
+    "source_id": [
+      "BUYBACK-Q3"
+    ],
+    "speak": "Dice que usó parte de ese dinero para pagar quinientos millones de dólares a un intermediario financiero.",
+    "start": 14.833333333333332,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        },
+        {
+          "from": 1,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 2
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        },
+        {
+          "icon": "coin",
+          "label": "$500M"
+        },
+        {
+          "icon": "company",
+          "label": "Entidad financiera"
+        }
+      ]
+    },
+    "wav": "eba5679c839e35a3a3f27534a19258df.wav"
+  },
+  {
+    "body": "Acuerdo: 7 de agosto · anuncio: 10 de agosto de 2026.",
+    "cite": "CoreCivic · 8-K Aug. 10; Q3 2026",
+    "dur": 7.75,
+    "head": "Recomprar sus propias acciones",
+    "id": "04",
+    "narration_seconds": 7.36,
+    "narration_text": "El pago financió una recompra de sus propias acciones. El intermediario entregó inicialmente doce punto cuatro millones de acciones.",
+    "source_id": [
+      "BUYBACK-Q3",
+      "BUYBACK-8K"
+    ],
+    "speak": "El pago financió una recompra de sus propias acciones. El intermediario entregó inicialmente doce punto cuatro millones de acciones.",
+    "start": 21.041666666666664,
+    "visual": {
+      "caption": "Entrega de acciones · no otro pago de dinero",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "Entidad financiera"
+        },
+        {
+          "icon": "doc",
+          "label": "Acciones"
+        },
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        }
+      ]
+    },
+    "wav": "812874012aa498b588de8bd7fdc27f86.wav"
+  },
+  {
+    "body": "Curso principal: partes 6–7 · vendedores individuales sin identificar.",
+    "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+    "dur": 9.333333333333334,
+    "head": "CoreCivic siguió operando los cuatro",
+    "id": "05",
+    "narration_seconds": 8.917333333333334,
+    "narration_text": "Core Civic siguió operando los cuatro centros. Los documentos rastrean el pago de la empresa, pero no identifican a los inversionistas que finalmente vendieron.",
+    "source_id": [
+      "BUYBACK-Q3"
+    ],
+    "speak": "CoreCivic siguió operando los cuatro centros. Los documentos rastrean el pago de la empresa, pero no identifican a los inversionistas que finalmente vendieron.",
+    "start": 28.791666666666664,
+    "visual": {
+      "caption": "Continuaron los contratos federales de operación",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Dueño público"
+        },
+        {
+          "icon": "company",
+          "label": "Operador privado"
+        }
+      ]
+    },
+    "wav": "3dfbd70230380293f144e3a420cd1432.wav"
+  }
+]

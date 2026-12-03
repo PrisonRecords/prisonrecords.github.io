@@ -1,0 +1,96 @@
+{
+  "schema": "independent-content-review/v1",
+  "reviewer": "federal_evidence",
+  "reviewed_at_utc": "2026-12-03T18:41:40.815657+00:00",
+  "manifest_filename": "script.json",
+  "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+  "result": "PASS",
+  "blockers": [],
+  "review_scope": "All ten frozen English and Spanish scripts: narration, displayed text, scene claim/source references, visual relationship semantics, findings, and claim limitations. Review used already examined primary sources plus direct rechecks of federal Q3/8-K and selected state texts.",
+  "film_keys": [
+    "en-case-01",
+    "en-case-02",
+    "en-case-03",
+    "en-case-04",
+    "en-case-05",
+    "es-case-01",
+    "es-case-02",
+    "es-case-03",
+    "es-case-04",
+    "es-case-05"
+  ],
+  "scene_count": 50,
+  "source_reference_integrity": {
+    "unresolved_scene_source_ids": []
+  },
+  "case_checks": [
+    {
+      "case": 1,
+      "result": "PASS",
+      "review": "The 2016 promise and narrower 2017 former-agency lobbying pledge are distinguished. The first repeal is dated January 19, 2021, effective noon January 20. The January 20, 2025 order contains two separately identified repeals: section 2(e), ethics pledge; section 2(q), DOJ private criminal-detention contract-renewal directive. The script does not call the original DOJ directive an ICE-wide ban, an immediate termination, or a state-prison ban. Other conflict laws are expressly acknowledged. Spanish preserves this scope."
+    },
+    {
+      "case": 2,
+      "result": "PASS",
+      "review": "The $490,000 figure is CoreCivic reported federal lobbying expenses for Q2 2026, not a donation, bribe, legislator payment, or aggregate including outside-firm fees. The company non-policy-lobbying statement is attributed to the filing. Spending on funding and contract issues is distinguished from proof that lobbying caused a law. Spanish retains these bounds."
+    },
+    {
+      "case": 3,
+      "result": "PASS",
+      "review": "The quarterly SEC filing confirms completed sales of four facilities for approximately $2.2 billion gross and approximately $1.6 billion after taxes and transaction costs. It expressly states that a portion of the net sale proceeds funded the $500 million dealer payment and initial delivery of 12.4 million shares. The August 8-K establishes the agreement/announcement dates; the Q3 filing establishes payment and initial delivery. The 12.4 million shares are initial rather than final settlement. The film identifies continued CoreCivic operations and does not identify ultimate selling investors or claim personal gains. Spanish million/billion quantities and the distinction between cash payment and share delivery are accurate."
+    },
+    {
+      "case": 4,
+      "result": "PASS",
+      "review": "The $190 fee is multiplied by average monthly work-release participants. It is not described as a proven worker wage deduction. The August motion authorizes a welfare-to-operations transfer equal to 25% of the accounting invoice, not 25% of the welfare fund. The three-present vote and named mover/seconder match the reviewed record; party labels are qualified as 2023 election records. Authorization is distinguished from completed transfers and payments in both languages."
+    },
+    {
+      "case": 5,
+      "result": "PASS",
+      "review": "The contractor-operated welfare fund is correctly distinguished from the separate state-operated fund. Receipt sources include net store proceeds, telephone commissions, and maintenance deductions. The law and 2026-27 repair appropriation are distinguished; unanimous bipartisan votes refer to votes cast, with the companion noting nonvoters. The $5 million appropriation is authority rather than proof of paid expenses or profit. The unrelated GEO voucher is not presented as repair-appropriation payment. Spanish retains these distinctions."
+    }
+  ],
+  "high_priority_primary_sources": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-28/pdf/2025-01901.pdf",
+      "locator": "Executive Order 14148, section 2(e) PDF p.1 and section 2(q) PDF p.2"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2021-01-29/pdf/2021-02070.pdf",
+      "locator": "Executive Order 14006, section 2, PDF p.1"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm",
+      "locator": "Q3 2026 Form 10-Q; four facility sales and accelerated share repurchase disclosures; $500 million payment / initial 12.4 million shares"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1070985/000119312526341335/d118761d8k.htm",
+      "locator": "August 2026 Form 8-K, Items 7.01 and 8.01"
+    },
+    {
+      "url": "https://lda.gov/filings/public/filing/1373f614-9cfe-4daf-a6ed-9b1596669c35/print/",
+      "locator": "CoreCivic Q2 2026 LD-2; expenses line 13, issue/agency/lobbyist sections 16-18"
+    },
+    {
+      "url": "https://uppj.org/wp-content/uploads/2026/02/1-20-26-UPDC-Minutes.pdf",
+      "locator": "January 20, 2026 minutes, pp.1-2"
+    },
+    {
+      "url": "https://uppj.org/wp-content/uploads/2026/08/8-11-26-UPDC-Minutes.pdf",
+      "locator": "August 11, 2026 minutes, attendance p.1 and transfer motion p.2"
+    },
+    {
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/945.215",
+      "locator": "Section 945.215(3)(b)-(c)"
+    },
+    {
+      "url": "https://laws.flrules.org/2026/232#page=182",
+      "locator": "FY2026-27 specific appropriation 727; PDF p.182"
+    }
+  ],
+  "scope_limits": [
+    "Content clearance applies only to the exact manifest SHA256 above.",
+    "This is not a review of rendered frames, voice pronunciation, timing, subtitles, encoding, platform uploads, scheduling, or public links.",
+    "No native files, repository files, source documents, or manifest fields were modified."
+  ]
+}

@@ -29,3 +29,7 @@ Cada parte responde una pregunta y muestra sus fuentes. Sigue el orden o elige u
 [Palabras claras](../GLOSSARY.md) · [Fuentes y documentos](../SOURCES.md) · [Estado de publicación](../PUBLICATION.md) · [Archivo principal](../../README.md)
 
 La narración es sintética. Las ilustraciones son diagramas originales; no muestran imágenes reales de los hechos. Los subtítulos se ajustan por frases, no por cada palabra.
+
+## Nuevos casos
+
+[Cinco casos nuevos en español](../../cases/es/README.md) · [English](../../cases/en/README.md) · [Estado de publicación](../../cases/PUBLICATION.md). Cada caso enlaza las partes correspondientes de este curso.

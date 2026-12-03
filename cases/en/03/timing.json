@@ -1,0 +1,187 @@
+[
+  {
+    "body": "2026 · DHS bought four CoreCivic detention centers.",
+    "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+    "dur": 5.833333333333333,
+    "head": "Four buildings. Where did the money go?",
+    "id": "01",
+    "narration_seconds": 5.418666666666667,
+    "narration_text": "The government bought four Core Civic detention centers in twenty twenty-six. Where did that money go?",
+    "source_id": [
+      "BUYBACK-Q3"
+    ],
+    "speak": "The government bought four CoreCivic detention centers in twenty twenty-six. Where did that money go?",
+    "start": 0.0,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "DHS"
+        },
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        }
+      ]
+    },
+    "wav": "a7b3a2e4a432ca6aeeae6e5e62953b1e.wav"
+  },
+  {
+    "body": "About $2.2 billion in gross sale prices.",
+    "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+    "dur": 8.458333333333334,
+    "head": "$1.6 billion after taxes and costs",
+    "id": "02",
+    "narration_seconds": 8.064,
+    "narration_text": "Core Civic reported about two point two billion dollars in sale prices, with one point six billion left after taxes and costs.",
+    "source_id": [
+      "BUYBACK-Q3"
+    ],
+    "speak": "CoreCivic reported about two point two billion dollars in sale prices, with one point six billion left after taxes and costs.",
+    "start": 5.833333333333333,
+    "visual": {
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$1.6B net",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Sale receipts"
+        },
+        {
+          "icon": "doc",
+          "label": "Taxes + costs"
+        }
+      ]
+    },
+    "wav": "ace0f7d5d96faf0a4cea78cd43aad49b.wav"
+  },
+  {
+    "body": "The company explicitly identifies sale proceeds as the source.",
+    "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+    "dur": 5.833333333333333,
+    "head": "$500 million to a financial dealer",
+    "id": "03",
+    "narration_seconds": 5.44,
+    "narration_text": "It says it used part of those proceeds to pay a financial dealer five hundred million dollars.",
+    "source_id": [
+      "BUYBACK-Q3"
+    ],
+    "speak": "It says it used part of those proceeds to pay a financial dealer five hundred million dollars.",
+    "start": 14.291666666666668,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        },
+        {
+          "from": 1,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 2
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        },
+        {
+          "icon": "coin",
+          "label": "$500M"
+        },
+        {
+          "icon": "company",
+          "label": "Financial dealer"
+        }
+      ]
+    },
+    "wav": "52b426e42888b5579ce5c81d7850b0e1.wav"
+  },
+  {
+    "body": "Agreement: August 7 · announced August 10, 2026.",
+    "cite": "CoreCivic · 8-K Aug. 10; Q3 2026",
+    "dur": 7.958333333333333,
+    "head": "Buying back its own shares",
+    "id": "04",
+    "narration_seconds": 7.552,
+    "narration_text": "That payment funded a buyback: the company buying its own shares. The dealer delivered an initial twelve point four million shares.",
+    "source_id": [
+      "BUYBACK-Q3",
+      "BUYBACK-8K"
+    ],
+    "speak": "That payment funded a buyback: the company buying its own shares. The dealer delivered an initial twelve point four million shares.",
+    "start": 20.125,
+    "visual": {
+      "caption": "Share delivery · not another cash payment",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "Dealer"
+        },
+        {
+          "icon": "doc",
+          "label": "Company shares"
+        },
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        }
+      ]
+    },
+    "wav": "cadb55b69f309696be01cba52f763dc7.wav"
+  },
+  {
+    "body": "Core course: Parts 6–7 · individual sellers are not identified.",
+    "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+    "dur": 9.125,
+    "head": "The company still ran all four",
+    "id": "05",
+    "narration_seconds": 8.725333333333333,
+    "narration_text": "Core Civic kept running all four centers. These filings trace the company payment, but do not identify the investors who ultimately sold.",
+    "source_id": [
+      "BUYBACK-Q3"
+    ],
+    "speak": "CoreCivic kept running all four centers. These filings trace the company payment, but do not identify the investors who ultimately sold.",
+    "start": 28.083333333333332,
+    "visual": {
+      "caption": "Operations continued under federal contracts",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Public owner"
+        },
+        {
+          "icon": "company",
+          "label": "CoreCivic operator"
+        }
+      ]
+    },
+    "wav": "2b03a003b6bf1cac4095aa479c07c809.wav"
+  }
+]

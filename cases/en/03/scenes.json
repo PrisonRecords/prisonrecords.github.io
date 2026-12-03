@@ -1,0 +1,179 @@
+{
+  "key": "en-case-03",
+  "language": "en",
+  "part": 3,
+  "total": 5,
+  "module": "Company cash",
+  "title": "From public purchases to a $500 million buyback",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "Four buildings. Where did the money go?",
+      "body": "2026 · DHS bought four CoreCivic detention centers.",
+      "speak": "The government bought four CoreCivic detention centers in twenty twenty-six. Where did that money go?",
+      "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+      "source_id": [
+        "BUYBACK-Q3"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "DHS"
+          },
+          {
+            "icon": "company",
+            "label": "CoreCivic"
+          }
+        ],
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "head": "$1.6 billion after taxes and costs",
+      "body": "About $2.2 billion in gross sale prices.",
+      "speak": "CoreCivic reported about two point two billion dollars in sale prices, with one point six billion left after taxes and costs.",
+      "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+      "source_id": [
+        "BUYBACK-Q3"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Sale receipts"
+          },
+          {
+            "icon": "doc",
+            "label": "Taxes + costs"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "metric": "$1.6B net"
+      }
+    },
+    {
+      "id": "03",
+      "head": "$500 million to a financial dealer",
+      "body": "The company explicitly identifies sale proceeds as the source.",
+      "speak": "It says it used part of those proceeds to pay a financial dealer five hundred million dollars.",
+      "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+      "source_id": [
+        "BUYBACK-Q3"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "CoreCivic"
+          },
+          {
+            "icon": "coin",
+            "label": "$500M"
+          },
+          {
+            "icon": "company",
+            "label": "Financial dealer"
+          }
+        ],
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "head": "Buying back its own shares",
+      "body": "Agreement: August 7 · announced August 10, 2026.",
+      "speak": "That payment funded a buyback: the company buying its own shares. The dealer delivered an initial twelve point four million shares.",
+      "cite": "CoreCivic · 8-K Aug. 10; Q3 2026",
+      "source_id": [
+        "BUYBACK-Q3",
+        "BUYBACK-8K"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "Dealer"
+          },
+          {
+            "icon": "doc",
+            "label": "Company shares"
+          },
+          {
+            "icon": "company",
+            "label": "CoreCivic"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Share delivery · not another cash payment"
+      }
+    },
+    {
+      "id": "05",
+      "head": "The company still ran all four",
+      "body": "Core course: Parts 6–7 · individual sellers are not identified.",
+      "speak": "CoreCivic kept running all four centers. These filings trace the company payment, but do not identify the investors who ultimately sold.",
+      "cite": "CoreCivic · Q3 2026 · Notes 3, 7",
+      "source_id": [
+        "BUYBACK-Q3"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Public owner"
+          },
+          {
+            "icon": "company",
+            "label": "CoreCivic operator"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Operations continued under federal contracts"
+      }
+    }
+  ],
+  "prerequisites": [
+    6,
+    7
+  ],
+  "finding": "Company filing explicitly links property-sale proceeds to the dealer payment for its own shares.",
+  "claim_limits": "This is a documented company use of proceeds. It is not proof that Trump directed a trade, sold into this buyback, received this payment or gained personally. Do not add gross receipts, accounting gains and buyback spending. The initial share delivery is not a seller roster.",
+  "narration_word_count": 95,
+  "finding_es": "La empresa vincula expresamente los fondos de las ventas de inmuebles con un pago al intermediario para recomprar acciones propias.",
+  "claim_limits_es": "Es un uso documentado del dinero de la empresa. No demuestra que Trump dirigiera una operación, vendiera en esta recompra, recibiera este pago ni obtuviera una ganancia personal. Ventas brutas, ganancias contables y dinero destinado a recompras son cifras distintas. La entrega inicial de acciones no identifica a los vendedores finales."
+}

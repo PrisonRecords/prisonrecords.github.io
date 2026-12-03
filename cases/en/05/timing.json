@@ -1,0 +1,173 @@
+[
+  {
+    "body": "Florida · prisons run by contractors · FY2026–27",
+    "cite": "Florida · §945.215(3); budget 727",
+    "dur": 5.541666666666667,
+    "head": "Who pays for prison repairs?",
+    "id": "01",
+    "narration_seconds": 5.14975,
+    "narration_text": "Who pays for repairs at a contractor-run prison? Florida can use inmate welfare money.",
+    "source_id": [
+      "FLSTAT26",
+      "FLBUD26"
+    ],
+    "speak": "Who pays for repairs at a contractor-run prison? Florida can use inmate welfare money.",
+    "start": 0.0,
+    "visual": {
+      "caption": "A public funding choice",
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "Prison repairs"
+        },
+        {
+          "icon": "coin",
+          "label": "Welfare fund"
+        }
+      ]
+    },
+    "wav": "73f02b994c1b190c58ca59ae38e1839c.wav"
+  },
+  {
+    "body": "Net store income · phone commissions · operator maintenance deductions",
+    "cite": "Florida · §945.215(3)(b)1–2",
+    "dur": 6.333333333333333,
+    "head": "Several sources. One fund.",
+    "id": "02",
+    "narration_seconds": 5.930666666666666,
+    "narration_text": "The fund pools prison-store profits, phone commissions, and maintenance fees deducted from operators.",
+    "source_id": [
+      "FLSTAT26",
+      "FLLAW26"
+    ],
+    "speak": "The fund pools prison-store profits, phone commissions, and maintenance fees deducted from operators.",
+    "start": 5.541666666666667,
+    "visual": {
+      "caption": "Several sources · no single payer traced",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "store",
+          "label": "Store and phone income"
+        },
+        {
+          "icon": "company",
+          "label": "Operator deductions"
+        }
+      ]
+    },
+    "wav": "194d36539eeaa6bf8e33a291b9894ff8.wav"
+  },
+  {
+    "body": "Ron DeSantis (R) · signed May 22 · effective July 1, 2026",
+    "cite": "HB 913 · roll calls; Ch. 2026-111",
+    "dur": 9.416666666666666,
+    "head": "DeSantis signed it",
+    "id": "03",
+    "narration_seconds": 9.002666666666666,
+    "narration_text": "Republican Governor Ron DeSantis signed the law after unanimous, bipartisan votes. It took effect July first, 2026.",
+    "source_id": [
+      "FLLAW26",
+      "FLHB913",
+      "FLHOUSEVOTE",
+      "FLSENATEVOTE",
+      "FLGOV"
+    ],
+    "speak": "Republican Governor Ron DeSantis signed the law after unanimous, bipartisan votes. It took effect July first, 2026.",
+    "start": 11.875,
+    "visual": {
+      "caption": "House / Senate · both parties; no nays",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "105–0 / 34–0",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Ron DeSantis · R"
+        },
+        {
+          "icon": "law",
+          "label": "HB 913"
+        }
+      ]
+    },
+    "wav": "30156bb0bf1e7e69ac648d4a07374307.wav"
+  },
+  {
+    "body": "FY2026–27 budget · item 727 · authorized spending",
+    "cite": "Ch. 2026-232 · PDF p. 182 · 727",
+    "dur": 9.625,
+    "head": "$5 million for repair costs",
+    "id": "04",
+    "narration_seconds": 9.237333333333334,
+    "narration_text": "The 2026 through 27 budget authorizes five million dollars from that fund to reimburse private-prison maintenance and repairs.",
+    "source_id": [
+      "FLBUD26"
+    ],
+    "speak": "The 2026–27 budget authorizes five million dollars from that fund to reimburse private-prison maintenance and repairs.",
+    "start": 21.291666666666664,
+    "visual": {
+      "caption": "Budget authority · not a paid total",
+      "edges": [
+        {
+          "from": 0,
+          "label": "Authorized",
+          "money": false,
+          "status": "authorized",
+          "to": 1
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Welfare trust fund"
+        },
+        {
+          "icon": "company",
+          "label": "Repair reimbursement"
+        }
+      ]
+    },
+    "wav": "82461f20f6f9709102f4f187e87be284.wav"
+  },
+  {
+    "body": "A budget is not proof of completed payments or company profit.",
+    "cite": "Budget scope; proposed accountability test",
+    "dur": 6.208333333333333,
+    "head": "Show what the money bought",
+    "id": "05",
+    "narration_seconds": 5.824,
+    "narration_text": "That budget is not proof all the money was paid. Match each payment to its invoice and completed work.",
+    "source_id": [
+      "FLBUD26",
+      "FLSTAT26"
+    ],
+    "speak": "That budget is not proof all the money was paid. Match each payment to its invoice and completed work.",
+    "start": 30.916666666666664,
+    "visual": {
+      "caption": "Verify the payment and the benefit",
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Payment and invoice"
+        },
+        {
+          "icon": "company",
+          "label": "Work completed"
+        }
+      ]
+    },
+    "wav": "a7ac7dfd4e2fe1d698c9ee298dde3333.wav"
+  }
+]

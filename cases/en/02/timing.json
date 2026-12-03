@@ -1,0 +1,169 @@
+[
+  {
+    "body": "Lobbying = paid work to influence public decisions",
+    "cite": "CoreCivic LD-2 ·Q2 2026",
+    "dur": 4.208333333333333,
+    "head": "Paid influence, on the record",
+    "id": "01",
+    "narration_seconds": 3.799875,
+    "narration_text": "A company can pay people to influence government. That’s lobbying.",
+    "source_id": [
+      "EXP-CORECIVIC-LD2"
+    ],
+    "speak": "A company can pay people to influence government. That’s lobbying.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "flow",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        },
+        {
+          "icon": "worker",
+          "label": "Lobbying work"
+        },
+        {
+          "icon": "law",
+          "label": "Public decisions"
+        }
+      ]
+    },
+    "wav": "23964132b69b0da04a01a622f6f459d1.wav"
+  },
+  {
+    "body": "April–June 2026 · filed July 20 · company’s own report",
+    "cite": "LD-2 ·line13 + official index",
+    "dur": 8.125,
+    "head": "$490,000 reported expenses",
+    "id": "02",
+    "narration_seconds": 7.74225,
+    "narration_text": "From April through June twenty twenty-six, Core Civic reported four hundred ninety thousand dollars in federal lobbying expenses.",
+    "source_id": [
+      "EXP-CORECIVIC-LD2",
+      "EXP-LD2-INDEX"
+    ],
+    "speak": "From April through June twenty twenty-six, CoreCivic reported four hundred ninety thousand dollars in federal lobbying expenses.",
+    "start": 4.208333333333333,
+    "visual": {
+      "caption": "Reported estimate for one quarter",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$490,000",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        },
+        {
+          "icon": "coin",
+          "label": "Lobbying expenses"
+        }
+      ]
+    },
+    "wav": "04ee75815560e9af4954ac1b8e2d3c13.wav"
+  },
+  {
+    "body": "House + Senate · lobbyist named: Jeremy Wiley",
+    "cite": "LD-2 ·BUD/GOV ·lines16–18",
+    "dur": 7.375,
+    "head": "Budgets. Buildings. Contracts.",
+    "id": "03",
+    "narration_seconds": 6.974541666666667,
+    "narration_text": "Its filing names the House and Senate, budget decisions, and private-prison construction, management and acquisition.",
+    "source_id": [
+      "EXP-CORECIVIC-LD2"
+    ],
+    "speak": "Its filing names the House and Senate, budget decisions, and private-prison construction, management and acquisition.",
+    "start": 12.333333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "flow",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "worker",
+          "label": "Jeremy Wiley"
+        },
+        {
+          "icon": "official",
+          "label": "Congress"
+        },
+        {
+          "icon": "bed",
+          "label": "Private facilities"
+        }
+      ]
+    },
+    "wav": "30a7cf0906936849b1b520f3e3fefa6e.wav"
+  },
+  {
+    "body": "It denies lobbying over the basis for incarceration or detention.",
+    "cite": "Company statement in LD-2",
+    "dur": 6.375,
+    "head": "What the company says",
+    "id": "04",
+    "narration_seconds": 5.9595416666666665,
+    "narration_text": "It also says the company does not lobby over the basis for someone’s incarceration or detention.",
+    "source_id": [
+      "EXP-CORECIVIC-LD2"
+    ],
+    "speak": "It also says the company does not lobby over the basis for someone’s incarceration or detention.",
+    "start": 19.708333333333332,
+    "visual": {
+      "caption": "Reported position; not an independent audit",
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "Company statement"
+        },
+        {
+          "icon": "law",
+          "label": "Basis for detention"
+        }
+      ]
+    },
+    "wav": "07b4db460727cfcbfc5b24e59aa325ae.wav"
+  },
+  {
+    "body": "Budget influence and criminal laws are distinct questions.",
+    "cite": "LD-2 ·scope of evidence",
+    "dur": 12.583333333333334,
+    "head": "Influence over the budget",
+    "id": "05",
+    "narration_seconds": 12.202666666666667,
+    "narration_text": "Here’s the distinction: funding and contracts can expand the business without creating a new crime. This filing documents lobbying spending. It does not prove a bribe or that lobbying caused a particular law.",
+    "source_id": [
+      "EXP-CORECIVIC-LD2"
+    ],
+    "speak": "Here’s the distinction: funding and contracts can expand the business without creating a new crime. This filing documents lobbying spending. It does not prove a bribe or that lobbying caused a particular law.",
+    "start": 26.083333333333332,
+    "visual": {
+      "caption": "Do not add client expenses to outside firms’ fees",
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Funding"
+        },
+        {
+          "icon": "bed",
+          "label": "Capacity"
+        },
+        {
+          "icon": "law",
+          "label": "Decision record"
+        }
+      ]
+    },
+    "wav": "5d0bbf202cda3d8c55cac3977e41a236.wav"
+  }
+]

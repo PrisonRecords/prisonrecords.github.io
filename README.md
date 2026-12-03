@@ -8,6 +8,14 @@ Two complete, numbered courses explain how private custody developed, who makes 
 
 [English course](course/en/README.md) · [Curso en español](course/es/README.md) · [TikTok channel](https://www.tiktok.com/@nomoreprisonforpr) · [Publication status](course/PUBLICATION.md)
 
+## New: Case Files · Casos
+
+**Five new cases, in English and Spanish.** Follow the promise and the signed orders, disclosed lobbying, a $500 million share buyback, a local welfare-fund transfer and Florida's repair funding.
+
+[**Watch the new English cases**](cases/en/README.md) · [**Ver los nuevos casos en español**](cases/es/README.md) · [Evidence and connections](cases/README.md) · [New publication status](cases/PUBLICATION.md)
+
+The 17-part course below supplies the foundation. Each new case links to its related lessons. [TikTok](https://www.tiktok.com/@nomoreprisonforpr) carries the videos; [@geethecat on X](https://x.com/geethecat) shares the releases and public records.
+
 ## The course
 
 | Parts | What you will understand |

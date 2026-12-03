@@ -1,0 +1,172 @@
+[
+  {
+    "body": "Union Parish, Luisiana · una transferencia autorizada",
+    "cite": "UPDC · 11 ago 2026 · p. 2",
+    "dur": 4.333333333333333,
+    "head": "¿Bienestar paga contabilidad?",
+    "id": "01",
+    "narration_seconds": 3.9466666666666668,
+    "narration_text": "¿Por qué usar dinero para presos para pagar la contabilidad de una cárcel?",
+    "source_id": [
+      "UPAUG26"
+    ],
+    "speak": "¿Por qué usar dinero para presos para pagar la contabilidad de una cárcel?",
+    "start": 0.0,
+    "visual": {
+      "caption": "Seguir la ruta autorizada",
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Fondo de bienestar"
+        },
+        {
+          "icon": "law",
+          "label": "Factura contable"
+        }
+      ]
+    },
+    "wav": "ed4c6296c1241d761ffb977d848e2194.wav"
+  },
+  {
+    "body": "Kenneth Folden & Company · tarifa contable de trabajo externo",
+    "cite": "UPDC · 20 ene 2026 · pp. 1–2",
+    "dur": 9.708333333333334,
+    "head": "$190 × promedio mensual",
+    "id": "02",
+    "narration_seconds": 9.301333333333334,
+    "narration_text": "En enero de dos mil veintiséis, Union Parish informó esta tarifa de la firma Kenneth Folden: ciento noventa dólares por el promedio mensual de trabajadores presos.",
+    "source_id": [
+      "UPJAN26"
+    ],
+    "speak": "En enero de 2026, Union Parish informó esta tarifa de la firma Kenneth Folden: ciento noventa dólares por el promedio mensual de trabajadores presos.",
+    "start": 4.333333333333333,
+    "visual": {
+      "caption": "Fórmula de la tarifa mensual",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$190 × promedio",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "Kenneth Folden & Company"
+        },
+        {
+          "icon": "worker",
+          "label": "Promedio de participantes"
+        }
+      ]
+    },
+    "wav": "2cdad52dcb9f5a97b76ac9cd35031019.wav"
+  },
+  {
+    "body": "Pilgreen propuso · Hutto secundó · tres presentes votaron a favor",
+    "cite": "UPDC · 11 ago 2026; LA SOS",
+    "dur": 7.083333333333333,
+    "head": "¿Quién aprobó la medida?",
+    "id": "03",
+    "narration_seconds": 6.698666666666667,
+    "narration_text": "Los republicanos Nathan Pilgreen y Glenn Hutto impulsaron la moción. Los tres miembros presentes votaron a favor.",
+    "source_id": [
+      "UPAUG26",
+      "UPPARTY23"
+    ],
+    "speak": "Los republicanos Nathan Pilgreen y Glenn Hutto impulsaron la moción. Los tres miembros presentes votaron a favor.",
+    "start": 14.041666666666668,
+    "visual": {
+      "caption": "Partidos: registros electorales de 2023",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Nathan Pilgreen · R"
+        },
+        {
+          "icon": "official",
+          "label": "Glenn Hutto · R"
+        },
+        {
+          "icon": "official",
+          "label": "Dusty Gates · R"
+        }
+      ]
+    },
+    "wav": "0f18c369a67fd740b0726d5814fe7dcb.wav"
+  },
+  {
+    "body": "Fondo de bienestar → operaciones de UPDC · autorizado cada mes",
+    "cite": "UPDC · 11 ago 2026 · p. 2",
+    "dur": 8.166666666666666,
+    "head": "25% de la factura contable",
+    "id": "04",
+    "narration_seconds": 7.765333333333333,
+    "narration_text": "En agosto autorizaron transferir mensualmente a operaciones el veinticinco por ciento de la factura contable, desde el fondo de bienestar.",
+    "source_id": [
+      "UPAUG26"
+    ],
+    "speak": "En agosto autorizaron transferir mensualmente a operaciones el veinticinco por ciento de la factura contable, desde el fondo de bienestar.",
+    "start": 21.125,
+    "visual": {
+      "caption": "De la factura · transferencia autorizada",
+      "edges": [
+        {
+          "from": 0,
+          "label": "Autorizado",
+          "money": false,
+          "status": "authorized",
+          "to": 1
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Fondo de bienestar"
+        },
+        {
+          "icon": "company",
+          "label": "Operaciones de la cárcel"
+        }
+      ]
+    },
+    "wav": "e009fe49aedb4fc546766a42f9c9fc77.wav"
+  },
+  {
+    "body": "Faltan facturas y comprobantes de transferencias y pagos posteriores.",
+    "cite": "UPDC · ene + ago 2026 · límites",
+    "dur": 5.833333333333333,
+    "head": "Autorizar no demuestra un pago",
+    "id": "05",
+    "narration_seconds": 5.418666666666667,
+    "narration_text": "Las actas no demuestran pagos realizados ni descuentos de ciento noventa dólares de cada sueldo.",
+    "source_id": [
+      "UPJAN26",
+      "UPAUG26"
+    ],
+    "speak": "Las actas no demuestran pagos realizados ni descuentos de ciento noventa dólares de cada sueldo.",
+    "start": 29.291666666666664,
+    "visual": {
+      "caption": "No se prueba un descuento salarial",
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Autorización"
+        },
+        {
+          "icon": "law",
+          "label": "¿Comprobante de pago?"
+        }
+      ]
+    },
+    "wav": "99d1273f3507c69a15532537a2566cc9.wav"
+  }
+]

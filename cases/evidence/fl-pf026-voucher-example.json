@@ -1,0 +1,25 @@
+{
+  "schema": "public-voucher-excerpt/1",
+  "retrieved_on": "2026-12-03",
+  "source_url": "https://facts.fldfs.com/Search/ContractDetail.aspx?AgencyId=700000&ContractId=PF026",
+  "contract": "PF026",
+  "facility": "Blackwater River Correctional Facility",
+  "fiscal_year_display": "2026-2027",
+  "statewide_document": "D7000251620",
+  "agency_document": "V0121310001",
+  "payee_label": "GEO SECURE SERVICES LLC",
+  "amount_usd": "14932.81",
+  "sign": "positive",
+  "voucher_recording_date": "2026-11-23",
+  "fund": "70-20-2-623001",
+  "budget_entity": "70032200",
+  "category": "105236",
+  "scope": "A selected positive entry from the official contract register. The register includes disbursements and accounting adjustments. The displayed date is voucher recording, not payment issue.",
+  "not_established": [
+    "A payment under the $5,000,000 repair appropriation.",
+    "A particular invoice or completed repair.",
+    "Company profit, onward distribution or final beneficial recipient."
+  ],
+  "do_not_add_to_repair_budget": true,
+  "primary_snapshot_sha256": "c443a95143629b4d08cd079f099967737075fd64c8316af4f16dab22163e72ca"
+}

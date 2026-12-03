@@ -1,0 +1,167 @@
+{
+  "key": "en-case-02",
+  "language": "en",
+  "part": 2,
+  "total": 5,
+  "module": "Promises and influence",
+  "title": "What does CoreCivic lobby for?",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "Paid influence, on the record",
+      "body": "Lobbying = paid work to influence public decisions",
+      "speak": "A company can pay people to influence government. That’s lobbying.",
+      "cite": "CoreCivic LD-2 ·Q2 2026",
+      "source_id": [
+        "EXP-CORECIVIC-LD2"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "CoreCivic"
+          },
+          {
+            "icon": "worker",
+            "label": "Lobbying work"
+          },
+          {
+            "icon": "law",
+            "label": "Public decisions"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "head": "$490,000 reported expenses",
+      "body": "April–June 2026 · filed July 20 · company’s own report",
+      "speak": "From April through June twenty twenty-six, CoreCivic reported four hundred ninety thousand dollars in federal lobbying expenses.",
+      "cite": "LD-2 ·line13 + official index",
+      "source_id": [
+        "EXP-CORECIVIC-LD2",
+        "EXP-LD2-INDEX"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "CoreCivic"
+          },
+          {
+            "icon": "coin",
+            "label": "Lobbying expenses"
+          }
+        ],
+        "caption": "Reported estimate for one quarter",
+        "metric": "$490,000",
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "03",
+      "head": "Budgets. Buildings. Contracts.",
+      "body": "House + Senate · lobbyist named: Jeremy Wiley",
+      "speak": "Its filing names the House and Senate, budget decisions, and private-prison construction, management and acquisition.",
+      "cite": "LD-2 ·BUD/GOV ·lines16–18",
+      "source_id": [
+        "EXP-CORECIVIC-LD2"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "worker",
+            "label": "Jeremy Wiley"
+          },
+          {
+            "icon": "official",
+            "label": "Congress"
+          },
+          {
+            "icon": "bed",
+            "label": "Private facilities"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "04",
+      "head": "What the company says",
+      "body": "It denies lobbying over the basis for incarceration or detention.",
+      "speak": "It also says the company does not lobby over the basis for someone’s incarceration or detention.",
+      "cite": "Company statement in LD-2",
+      "source_id": [
+        "EXP-CORECIVIC-LD2"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "Company statement"
+          },
+          {
+            "icon": "law",
+            "label": "Basis for detention"
+          }
+        ],
+        "caption": "Reported position; not an independent audit",
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "05",
+      "head": "Influence over the budget",
+      "body": "Budget influence and criminal laws are distinct questions.",
+      "speak": "Here’s the distinction: funding and contracts can expand the business without creating a new crime. This filing documents lobbying spending. It does not prove a bribe or that lobbying caused a particular law.",
+      "cite": "LD-2 ·scope of evidence",
+      "source_id": [
+        "EXP-CORECIVIC-LD2"
+      ],
+      "visual": {
+        "kind": "oversight",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Funding"
+          },
+          {
+            "icon": "bed",
+            "label": "Capacity"
+          },
+          {
+            "icon": "law",
+            "label": "Decision record"
+          }
+        ],
+        "caption": "Do not add client expenses to outside firms’ fees",
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ],
+  "target_seconds": [
+    35,
+    45
+  ],
+  "prerequisites": [
+    3,
+    4,
+    6,
+    8
+  ],
+  "finding": "CoreCivic reported $490,000 in federal lobbying expenses for Q2 2026 and identified chambers, its lobbyist and issues involving budgets and private facilities.",
+  "finding_es": "CoreCivic declaró $490,000 de gastos de lobby federal para el segundo trimestre de 2026 e identificó las cámaras, su lobista y asuntos de presupuestos y centros privados.",
+  "claim_limits": "This is a company-reported quarterly estimate. It is not a campaign contribution, a payment to a lawmaker, a bribe finding or a measure of lobbying success. The filing states the company does not lobby over the basis for an individual’s incarceration or detention. Named issue areas do not reveal the position taken on every proposal. Outside-firm fees can overlap the company total and must not be added to it.",
+  "claim_limits_es": "Es una estimación trimestral declarada por la empresa. No es una donación electoral, un pago a legisladores, una prueba de soborno ni una medida del éxito del lobby. La empresa declara que no hace lobby sobre las causas legales del encarcelamiento o la detención. Los asuntos enumerados no indican su posición ante cada propuesta. Los honorarios de firmas externas pueden estar incluidos en el total y no deben sumarse de nuevo.",
+  "narration_word_count": 91
+}

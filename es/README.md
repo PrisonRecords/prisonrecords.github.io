@@ -11,3 +11,7 @@ El curso explica el origen del negocio, las decisiones federales, los contratos 
 Los documentos originales conservan su idioma. La traducción es editorial, no oficial. Las cantidades son dólares estadounidenses. La narración es sintética. Los subtítulos siguen frases de la narración; no son una alineación exacta de cada palabra.
 
 [Ediciones anteriores](archive.md) · [Archivo principal](../README.md)
+
+## Nuevos casos
+
+[Cinco casos nuevos en español](../cases/es/README.md) · [English](../cases/en/README.md) · [Estado de publicación](../cases/PUBLICATION.md). Cada caso enlaza las partes correspondientes de este curso.

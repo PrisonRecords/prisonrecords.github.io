@@ -1,0 +1,27 @@
+{
+  "schema": "prison-records-x-publication/1",
+  "channel": "geethecat",
+  "posts": [
+    {
+      "id": "6b11b5213f66c132899d2b94",
+      "status": "sent",
+      "text": "Who gets paid when prison and immigration detention expand?\n\nStart our short, source-linked course. English + Spanish, with the public records on GitHub.\nhttps://www.tiktok.com/@nomoreprisonforpr/video/7715141669611408658\n\n#PrivatePrisons #USPolitics",
+      "sentAt": "2026-12-03T18:29:54.128Z",
+      "externalLink": "https://x.com/2090847156039012352/status/2128557351401636022"
+    },
+    {
+      "id": "6b11b84f37ed7aeaecd12248",
+      "status": "sent",
+      "text": "¿Quién cobra cuando crece la detención?\n\nEmpieza nuestro curso breve en español. Videos con fuentes y documentos públicos en GitHub.\nhttps://www.tiktok.com/@nomoreprisonforpr/video/7715141703031590165\n\n#PrisionesPrivadas #Politica",
+      "sentAt": "2026-12-03T18:43:30.640Z",
+      "externalLink": "https://twitter.com/geethecat/status/2128560776055021643",
+      "label": "Spanish course introduction",
+      "media": {
+        "type": "video",
+        "source": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/be4eed97342fa958fd916a8ad958d792e7ea5ca3/course/es/01/video.mp4",
+        "durationMs": 41500
+      },
+      "synthetic_narration": true
+    }
+  ]
+}

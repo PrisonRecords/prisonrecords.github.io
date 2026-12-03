@@ -1,0 +1,103 @@
+{
+  "schema": "case-encoded-visual-qa/1",
+  "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+  "scope": "Independent assistant visual inspection of actual encoded mid-scene frames; full-resolution scope/name detail frames where specified. Full motion and listening review are not claimed. Unused green contact-sheet tiles are not video frames.",
+  "checks": [
+    {
+      "key": "en-case-01",
+      "sampled_scenes": 5,
+      "detail_scene": "04",
+      "status": "pass",
+      "notes": "All five headers, body text, captions and source labels readable. Separate ethics and DOJ contract actions visible; no ICE-wide-ban implication. Original schematic art and synthetic-voice footer visible.",
+      "image_sha256": "8f3f18894cf0335e8aa86f5f9c9ea825fb8afda7d2c034eaf0102d6d39c75f13",
+      "video_sha256": "b556c425f81df3ad1e61e90059d3ce42353f3bd0eafcbbe11afb18558f1f1760",
+      "seconds": 39.125
+    },
+    {
+      "key": "es-case-01",
+      "sampled_scenes": 5,
+      "status": "pass",
+      "notes": "Spanish headers, source labels and captions fit. Dated pledge revocations and separate DOJ criminal-detention action preserve the English scope. No clipping in five sampled scenes.",
+      "image_sha256": "9ad19632c11d6d86e2028ba9f6df873f0d51a14d2ac5746135e85adc764fadda",
+      "video_sha256": "bc989face5afa50d78250df299c21b9a5651aecfd958c94213a1b449af24ffe1",
+      "seconds": 40.666667
+    },
+    {
+      "key": "en-case-02",
+      "sampled_scenes": 5,
+      "status": "pass",
+      "notes": "All five scenes readable. Q2 date, $490,000 expense estimate, named lobbyist and company qualification visible. No cash arrow to officials or claimed lobbying outcome.",
+      "image_sha256": "2a03fbe4dcee540e3c500d956a043c066ecec9b91bdccecf0f4053c10dd6be6d",
+      "video_sha256": "6eb08285dc34ed2f51395d795bcac6b51f4bd667075f66f31825ea4c539924de",
+      "seconds": 38.666667
+    },
+    {
+      "key": "es-case-02",
+      "sampled_scenes": 5,
+      "status": "pass",
+      "notes": "Reported quarterly expenses, dates, lobbyist name, company statement and no-double-counting note are legible and aligned with English.",
+      "image_sha256": "6bc6e2efafd1cd467f1afe6cf47fa43b8b9665693ad6a258912410d661de97d8",
+      "video_sha256": "b4a2282fe607650adbebaa02ef30d1e3c520b772565c8b3a65e017d5c7827a61",
+      "seconds": 34.5
+    },
+    {
+      "key": "en-case-03",
+      "sampled_scenes": 5,
+      "status": "pass",
+      "notes": "Actual cash route to dealer shown; net receipts distinguished from gross sale prices; share delivery has no cash arrow; continuing operations and unidentified individual sellers visible.",
+      "image_sha256": "e04e3edfe02891d1d997caa2de267f0827e1240716eff7666b9ac9495fb11a9c",
+      "video_sha256": "5ac52a1636549ab490d15331afb4b1cf4379d967b084165fbfabb2c0848a5e5e",
+      "seconds": 37.208333
+    },
+    {
+      "key": "es-case-03",
+      "sampled_scenes": 5,
+      "status": "pass",
+      "notes": "Gross and net amounts use correct Spanish million units. Financial intermediary label fits; company cash and share delivery remain distinct; no personal-profit claim.",
+      "image_sha256": "f594062bbc6fb6cd4527ee53aa581b514c134a46599e94d96d5fc189f683dcb6",
+      "video_sha256": "073f28430048f97a92d8b97257248b92b3fe1577d9220968ea76cef19ae9ae02",
+      "seconds": 38.125
+    },
+    {
+      "key": "en-case-04",
+      "sampled_scenes": 5,
+      "detail_scene": "03",
+      "status": "pass",
+      "notes": "All three officials and R labels readable in full-resolution encoded frame; 2023 party-source date visible. $190 average-count formula, 25% invoice denominator and dashed authorized-transfer route remain clear.",
+      "image_sha256": "b026428e650fe932f306342dd71e78f1d6f7a80f83764351708473c8fea035a5",
+      "video_sha256": "0f28c5b6aa8c9f635ae323b44ab32dd50b83311562ac51fb7c1348081198e4f7",
+      "seconds": 37.791667
+    },
+    {
+      "key": "es-case-04",
+      "sampled_scenes": 5,
+      "status": "pass",
+      "notes": "All three named officials and dated party labels visible; average-count fee and authorized 25% transfer match English; wage deduction is not asserted.",
+      "image_sha256": "a102834de5f24557949699e6bd7f0d45fb5701ad8aea3698b816e442fceee6fe",
+      "video_sha256": "5374f738b806c492afda2f3a9da8531262f36e7a74448e477ec224f8c6691e42",
+      "seconds": 35.125
+    },
+    {
+      "key": "en-case-05",
+      "sampled_scenes": 5,
+      "status": "pass",
+      "notes": "Multiple fund inputs visible, DeSantis R and both-party vote counts readable, $5M repair route marked authorized, final invoice/work distinction clear.",
+      "image_sha256": "2fc7c1e1e5d6e624502dcc51247fbf59c8b6e495015a2b28c1725ded522bb962",
+      "video_sha256": "cdc680a2d539fce45081f82eced1a9fdd0b2a86eda0190fb630b33dbb1fc2d4e",
+      "seconds": 37.125
+    },
+    {
+      "key": "es-case-05",
+      "sampled_scenes": 5,
+      "status": "pass",
+      "notes": "Spanish fund sources, DeSantis R and bipartisan votes fit. $5M authorized repair reimbursement is distinguished from paid amounts and company profit. All five sampled scenes readable.",
+      "image_sha256": "ec49aa95df4ee817534ccdd796002f6d2c11a8cd3af2f3a05a20d45c915d4eac",
+      "video_sha256": "7a4a55a120a248717f25b66fcdafe3c36a637a26b92ab3cddc2caf381cf7a34f",
+      "seconds": 39.208333
+    }
+  ],
+  "status": "pass",
+  "films": 10,
+  "scenes": 50,
+  "open_defects": []
+}

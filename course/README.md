@@ -11,3 +11,7 @@ The course connects origins, public decisions, contracts, company payments, work
 [Original extended film — kept public](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) · [Earlier editions](../films/archive.md) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr) · [Repository home](../README.md)
 
 **Evidence cutoff:** December 3, 2026. Synthetic narration; original explanatory illustrations; English and Spanish captions. All amounts are U.S. dollars.
+
+## New Case Files
+
+[Five new cases in English](../cases/en/README.md) · [Español](../cases/es/README.md) · [Publication status](../cases/PUBLICATION.md). Each case links to the relevant core lessons.

@@ -1,0 +1,169 @@
+{
+  "key": "es-case-04",
+  "language": "es",
+  "part": 4,
+  "total": 5,
+  "module": "Fondos locales",
+  "title": "Union Parish: la factura contable",
+  "topic_id": "union-accounting",
+  "target_seconds": [
+    35,
+    45
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "head": "¿Bienestar paga contabilidad?",
+      "body": "Union Parish, Luisiana · una transferencia autorizada",
+      "speak": "¿Por qué usar dinero para presos para pagar la contabilidad de una cárcel?",
+      "cite": "UPDC · 11 ago 2026 · p. 2",
+      "source_id": [
+        "UPAUG26"
+      ],
+      "visual": {
+        "kind": "question",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Fondo de bienestar"
+          },
+          {
+            "icon": "law",
+            "label": "Factura contable"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Seguir la ruta autorizada"
+      }
+    },
+    {
+      "id": "02",
+      "head": "$190 × promedio mensual",
+      "body": "Kenneth Folden & Company · tarifa contable de trabajo externo",
+      "speak": "En enero de 2026, Union Parish informó esta tarifa de la firma Kenneth Folden: ciento noventa dólares por el promedio mensual de trabajadores presos.",
+      "cite": "UPDC · 20 ene 2026 · pp. 1–2",
+      "source_id": [
+        "UPJAN26"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "Kenneth Folden & Company"
+          },
+          {
+            "icon": "worker",
+            "label": "Promedio de participantes"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "metric": "$190 × promedio",
+        "caption": "Fórmula de la tarifa mensual"
+      }
+    },
+    {
+      "id": "03",
+      "head": "¿Quién aprobó la medida?",
+      "body": "Pilgreen propuso · Hutto secundó · tres presentes votaron a favor",
+      "speak": "Los republicanos Nathan Pilgreen y Glenn Hutto impulsaron la moción. Los tres miembros presentes votaron a favor.",
+      "cite": "UPDC · 11 ago 2026; LA SOS",
+      "source_id": [
+        "UPAUG26",
+        "UPPARTY23"
+      ],
+      "visual": {
+        "kind": "vote",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Nathan Pilgreen · R"
+          },
+          {
+            "icon": "official",
+            "label": "Glenn Hutto · R"
+          },
+          {
+            "icon": "official",
+            "label": "Dusty Gates · R"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Partidos: registros electorales de 2023"
+      }
+    },
+    {
+      "id": "04",
+      "head": "25% de la factura contable",
+      "body": "Fondo de bienestar → operaciones de UPDC · autorizado cada mes",
+      "speak": "En agosto autorizaron transferir mensualmente a operaciones el veinticinco por ciento de la factura contable, desde el fondo de bienestar.",
+      "cite": "UPDC · 11 ago 2026 · p. 2",
+      "source_id": [
+        "UPAUG26"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Fondo de bienestar"
+          },
+          {
+            "icon": "company",
+            "label": "Operaciones de la cárcel"
+          }
+        ],
+        "caption": "De la factura · transferencia autorizada",
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": false,
+            "status": "authorized",
+            "label": "Autorizado"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "head": "Autorizar no demuestra un pago",
+      "body": "Faltan facturas y comprobantes de transferencias y pagos posteriores.",
+      "speak": "Las actas no demuestran pagos realizados ni descuentos de ciento noventa dólares de cada sueldo.",
+      "cite": "UPDC · ene + ago 2026 · límites",
+      "source_id": [
+        "UPJAN26",
+        "UPAUG26"
+      ],
+      "visual": {
+        "kind": "question",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Autorización"
+          },
+          {
+            "icon": "law",
+            "label": "¿Comprobante de pago?"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "No se prueba un descuento salarial"
+      }
+    }
+  ],
+  "prerequisites": [
+    13,
+    14
+  ],
+  "finding": "The January minutes report a monthly accounting-fee formula; the August minutes authorize a welfare-to-operating-fund transfer equal to 25% of that invoice.",
+  "finding_es": "Las actas de enero describen la fórmula mensual de la tarifa contable; las de agosto autorizan transferir del fondo de bienestar a operaciones una cantidad igual al 25% de esa factura.",
+  "claim_limits": "The $190 rate is multiplied by the monthly average participant count. It is not an established worker wage deduction. The transfer is 25% of the accounting invoice, not 25% of all welfare money. The motion was adopted unanimously among three present; two commissioners were absent. Party labels come from 2023 official candidacy filings. These minutes do not establish actual transfers or onward payments to the accounting firm.",
+  "claim_limits_es": "La tarifa de $190 se multiplica por el promedio mensual de participantes. No se ha demostrado un descuento de esa cantidad del sueldo. La transferencia equivale al 25% de la factura contable, no de todo el fondo. Los tres miembros presentes aprobaron la moción; dos estaban ausentes. Los partidos corresponden a registros oficiales de candidaturas de 2023. Las actas no acreditan transferencias realizadas ni pagos posteriores a la firma contable.",
+  "narration_word_count": 89
+}

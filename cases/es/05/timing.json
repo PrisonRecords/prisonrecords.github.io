@@ -1,0 +1,173 @@
+[
+  {
+    "body": "Florida · prisiones operadas por empresas · año fiscal 2026–27",
+    "cite": "Florida · §945.215(3); partida 727",
+    "dur": 7.0,
+    "head": "¿Quién paga las reparaciones?",
+    "id": "01",
+    "narration_seconds": 6.592,
+    "narration_text": "¿Quién paga las reparaciones de una prisión operada por una empresa? Florida puede usar el fondo de bienestar de presos.",
+    "source_id": [
+      "FLSTAT26",
+      "FLBUD26"
+    ],
+    "speak": "¿Quién paga las reparaciones de una prisión operada por una empresa? Florida puede usar el fondo de bienestar de presos.",
+    "start": 0.0,
+    "visual": {
+      "caption": "Una decisión de financiación pública",
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "Reparar la prisión"
+        },
+        {
+          "icon": "coin",
+          "label": "Fondo de bienestar"
+        }
+      ]
+    },
+    "wav": "bd10757c455c76677f672d21413db14c.wav"
+  },
+  {
+    "body": "Ganancias netas de tiendas · comisiones telefónicas · cargos al operador",
+    "cite": "Florida · §945.215(3)(b)1–2",
+    "dur": 7.375,
+    "head": "Varias fuentes. Un fondo.",
+    "id": "02",
+    "narration_seconds": 6.976,
+    "narration_text": "El fondo reúne ganancias netas de tiendas, comisiones telefónicas y cargos de mantenimiento descontados a los operadores.",
+    "source_id": [
+      "FLSTAT26",
+      "FLLAW26"
+    ],
+    "speak": "El fondo reúne ganancias netas de tiendas, comisiones telefónicas y cargos de mantenimiento descontados a los operadores.",
+    "start": 7.0,
+    "visual": {
+      "caption": "Varias fuentes; sin atribuir cada dólar",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "store",
+          "label": "Tiendas y teléfono"
+        },
+        {
+          "icon": "company",
+          "label": "Descuentos al operador"
+        }
+      ]
+    },
+    "wav": "2fbc43045c72566e6871afa0217fa2b0.wav"
+  },
+  {
+    "body": "Ron DeSantis (R) · firmada 22 mayo · vigente desde 1 julio 2026",
+    "cite": "HB 913 · votos; ley 2026-111",
+    "dur": 9.0,
+    "head": "DeSantis firmó la ley",
+    "id": "03",
+    "narration_seconds": 8.618666666666666,
+    "narration_text": "El gobernador republicano Ron DeSantis firmó la ley, aprobada por unanimidad con ambos partidos. Entró en vigor el primero de julio de dos mil veintiséis.",
+    "source_id": [
+      "FLLAW26",
+      "FLHB913",
+      "FLHOUSEVOTE",
+      "FLSENATEVOTE",
+      "FLGOV"
+    ],
+    "speak": "El gobernador republicano Ron DeSantis firmó la ley, aprobada por unanimidad con ambos partidos. Entró en vigor el primero de julio de 2026.",
+    "start": 14.375,
+    "visual": {
+      "caption": "Cámara / Senado · ambos partidos; sin votos en contra",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "105–0 / 34–0",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Ron DeSantis · R"
+        },
+        {
+          "icon": "law",
+          "label": "HB 913"
+        }
+      ]
+    },
+    "wav": "b94ee599dba951ab832eca4d78a842a6.wav"
+  },
+  {
+    "body": "Presupuesto 2026–27 · partida 727 · gasto autorizado",
+    "cite": "Ley 2026-232 · PDF p. 182 · 727",
+    "dur": 8.625,
+    "head": "$5 millones para reparaciones",
+    "id": "04",
+    "narration_seconds": 8.213333333333333,
+    "narration_text": "El presupuesto dos mil veintiséis a veintisiete autoriza cinco millones de dólares de ese fondo para reembolsar mantenimiento y reparaciones.",
+    "source_id": [
+      "FLBUD26"
+    ],
+    "speak": "El presupuesto 2026–27 autoriza cinco millones de dólares de ese fondo para reembolsar mantenimiento y reparaciones.",
+    "start": 23.375,
+    "visual": {
+      "caption": "Presupuesto autorizado · no total pagado",
+      "edges": [
+        {
+          "from": 0,
+          "label": "Autorizado",
+          "money": false,
+          "status": "authorized",
+          "to": 1
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Fondo de bienestar"
+        },
+        {
+          "icon": "company",
+          "label": "Reembolso de reparaciones"
+        }
+      ]
+    },
+    "wav": "a7b4d661833d0fc8204e82520a24c08d.wav"
+  },
+  {
+    "body": "Un presupuesto no prueba pagos realizados ni ganancias de la empresa.",
+    "cite": "Alcance del presupuesto; control propuesto",
+    "dur": 7.208333333333333,
+    "head": "¿Qué compró ese dinero?",
+    "id": "05",
+    "narration_seconds": 6.8053333333333335,
+    "narration_text": "Autorizar un presupuesto no demuestra que se pagó todo. Hay que vincular cada pago a su factura y al trabajo realizado.",
+    "source_id": [
+      "FLBUD26",
+      "FLSTAT26"
+    ],
+    "speak": "Autorizar un presupuesto no demuestra que se pagó todo. Hay que vincular cada pago a su factura y al trabajo realizado.",
+    "start": 32.0,
+    "visual": {
+      "caption": "Comprobar el pago y el beneficio",
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Pago y factura"
+        },
+        {
+          "icon": "company",
+          "label": "Trabajo realizado"
+        }
+      ]
+    },
+    "wav": "970f473a9ee7c22dda9c1ae2860fb128.wav"
+  }
+]

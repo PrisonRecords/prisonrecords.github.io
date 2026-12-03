@@ -1,0 +1,3 @@
+# Production notes
+
+This expansion uses the existing offline cartoon, Kokoro narration, Qt animation and FFmpeg encoding pipeline. The manifest is pinned before production. Every video is decoded and checked for dimensions, sound, captions, hashes and visible layout. Graphics are explanatory illustrations, not genuine footage of private transactions. No model, font or third-party executable is bundled. To rerender, use a separate production folder containing script.json and a pipeline subfolder with these scripts, and pass the installed voice, graphics and Qt Python paths explicitly. The rendered files are written under outputs.

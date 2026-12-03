@@ -1,0 +1,159 @@
+[
+  {
+    "body": "Donald Trump · Republican · November 21, 2016",
+    "cite": "Trump transition video ·2016",
+    "dur": 12.916666666666666,
+    "head": "“Drain the swamp”",
+    "id": "01",
+    "narration_seconds": 12.501333333333333,
+    "narration_text": "Remember “drain the swamp”? In twenty sixteen, Republican Donald Trump promised a five-year wait before executive officials became lobbyists. Lobbyists are paid to influence government decisions.",
+    "source_id": [
+      "EXP-PROMISE"
+    ],
+    "speak": "Remember “drain the swamp”? In twenty sixteen, Republican Donald Trump promised a five-year wait before executive officials became lobbyists. Lobbyists are paid to influence government decisions.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Donald Trump"
+        },
+        {
+          "icon": "law",
+          "label": "Five-year promise"
+        }
+      ]
+    },
+    "wav": "537b8149b4e1dd385f3428b5bbf4bd12.wav"
+  },
+  {
+    "body": "January 28, 2017 · five years · former agency",
+    "cite": "EO13770 ·§1(1)",
+    "dur": 5.333333333333333,
+    "head": "A rule, with a narrower scope",
+    "id": "02",
+    "narration_seconds": 4.949333333333334,
+    "narration_text": "In twenty seventeen, his pledge barred lobbying your former agency for five years.",
+    "source_id": [
+      "EXP-PLEDGE2017"
+    ],
+    "speak": "In twenty seventeen, his pledge barred lobbying your former agency for five years.",
+    "start": 12.916666666666666,
+    "visual": {
+      "caption": "Extra pledge; defined scope and waivers",
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Former appointee"
+        },
+        {
+          "icon": "law",
+          "label": "Former agency"
+        }
+      ]
+    },
+    "wav": "2bf371a863074c3897a82a055ec97eab.wav"
+  },
+  {
+    "body": "Signed January 19, 2021 · effective noon January 20",
+    "cite": "EO13983 ·§1",
+    "dur": 4.416666666666667,
+    "head": "He canceled his own pledge",
+    "id": "03",
+    "narration_seconds": 4.013166666666667,
+    "narration_text": "But he canceled that pledge as he left office in January twenty twenty-one.",
+    "source_id": [
+      "EXP-REPEAL2021"
+    ],
+    "speak": "But he canceled that pledge as he left office in January twenty twenty-one.",
+    "start": 18.25,
+    "visual": {
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Trump"
+        },
+        {
+          "icon": "law",
+          "label": "Pledge revoked"
+        }
+      ]
+    },
+    "wav": "40ca5fb9ffee091bd524cbb303dd83a0.wav"
+  },
+  {
+    "body": "Jan. 20 · ethics + criminal-detention contracts · Biden (D), Trump (R)",
+    "cite": "EO14148 · §2(e), §2(q); EO14006 · §2",
+    "dur": 11.625,
+    "head": "2025: two separate rollbacks",
+    "id": "04",
+    "narration_seconds": 11.242666666666667,
+    "narration_text": "In January twenty twenty-five, he revoked Democratic President Joe Biden’s ethics pledge, and Biden’s directive to stop renewing Justice Department private criminal-detention contracts.",
+    "source_id": [
+      "EXP-REPEAL2025",
+      "EXP-DOJ2021",
+      "EXP-OGE-PLEDGE"
+    ],
+    "speak": "In January twenty twenty-five, he revoked Democratic President Joe Biden’s ethics pledge, and Biden’s directive to stop renewing Justice Department private criminal-detention contracts.",
+    "start": 22.666666666666668,
+    "visual": {
+      "caption": "DOJ contracts; not an ICE-wide ban",
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Ethics · §2(e)"
+        },
+        {
+          "icon": "law",
+          "label": "Contracts · §2(q)"
+        }
+      ]
+    },
+    "wav": "dcafd8c9febc6ab4937a0266fc010e32.wav"
+  },
+  {
+    "body": "Extra limits removed. Other conflict laws remain.",
+    "cite": "18U.S.C.§207 · orders above",
+    "dur": 4.833333333333333,
+    "head": "Compare promises and decisions",
+    "id": "05",
+    "narration_seconds": 4.437333333333333,
+    "narration_text": "Other conflict laws still apply. Compare the promise with the signed decisions.",
+    "source_id": [
+      "EXP-USC207",
+      "EXP-REPEAL2021",
+      "EXP-REPEAL2025"
+    ],
+    "speak": "Other conflict laws still apply. Compare the promise with the signed decisions.",
+    "start": 34.29166666666667,
+    "visual": {
+      "caption": "Next: what CoreCivic’s lobbying report shows",
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "The promise"
+        },
+        {
+          "icon": "law",
+          "label": "Signed orders"
+        }
+      ]
+    },
+    "wav": "acd4d822f173885c1902c16a9d635bf3.wav"
+  }
+]

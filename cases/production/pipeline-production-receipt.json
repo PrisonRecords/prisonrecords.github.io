@@ -1,0 +1,1248 @@
+{
+  "all_current_branding_contexts_match_verification": true,
+  "all_current_file_hashes_match_verification": true,
+  "all_current_film_hashes_match_verification": true,
+  "all_faststart": true,
+  "all_full_decode_pass": true,
+  "caption_timing": "Phrase estimates within verified scene narration; not word-aligned.",
+  "course_title": {
+    "en": "CASE FILES · PRISON MONEY",
+    "es": "CASOS · DINERO Y PRISIÓN"
+  },
+  "created_utc": "2026-12-03T18:52:42.424613+00:00",
+  "films": 10,
+  "languages": {
+    "en": {
+      "caption_cues": 79,
+      "films": 5,
+      "mp4_bytes": 13585214,
+      "seconds": 189.916667
+    },
+    "es": {
+      "caption_cues": 89,
+      "films": 5,
+      "mp4_bytes": 13847600,
+      "seconds": 187.625
+    }
+  },
+  "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+  "mp4_bytes": 27432814,
+  "no_spend": true,
+  "original_schematic_art": true,
+  "receipt_manifest_sha256_values": [
+    "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da"
+  ],
+  "release_id": "course-cases-20261203",
+  "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+  "results": [
+    {
+      "artifacts": {
+        "Cover.jpg": {
+          "bytes": 224496,
+          "sha256": "f00691967938f24cfd69cb88284dfa9385a87ffccbb671d65e7b049c3b1aabae"
+        },
+        "Cover.png": {
+          "bytes": 120662,
+          "sha256": "65c17705e0fbcbfbea4b1064774de8bdcfc21705693d2e67bdb9aa3cb81f223f"
+        },
+        "Narration.txt": {
+          "bytes": 671,
+          "sha256": "ea96934296f4a459a942dc6f5e510682207c513d9d63015923d14cba0205a040"
+        },
+        "caption-cues.json": {
+          "bytes": 2289,
+          "sha256": "3d409a2d359a6c663d518694eb41e16adc3b68914e68c1c6999fbb1c576a227a"
+        },
+        "captions.srt": {
+          "bytes": 1228,
+          "sha256": "4dbcc309edc1cec8b65c4048b146f31316a908322984ac0377766e2d535ed152"
+        },
+        "captions.vtt": {
+          "bytes": 1238,
+          "sha256": "8e00b69b1fda9d4fc49616e81db4d5586adbef8bde7c26576ec5203b77ccf4fd"
+        },
+        "decode-check.txt": {
+          "bytes": 6341,
+          "sha256": "802507ecfcffb9ae5e3234370dad5ccd4438630a7847f8a3a03c54095703a0cb"
+        },
+        "encode-receipt.json": {
+          "bytes": 587,
+          "sha256": "a37c7bc84e9b2c0db5c049a1730a3a789c2c671ea5517a14ef129d1c4a299c76"
+        },
+        "encoded-check.base64.txt": {
+          "bytes": 194029,
+          "sha256": "79d238636dc5b1d451fc8691170cfe724f5160d8d5785fde57bb928f20403716"
+        },
+        "encoded-check.jpg": {
+          "bytes": 145520,
+          "sha256": "8f3f18894cf0335e8aa86f5f9c9ea825fb8afda7d2c034eaf0102d6d39c75f13"
+        },
+        "encoded-detail-04.base64.txt": {
+          "bytes": 246769,
+          "sha256": "dfc912d860f35d2cbd49d988cef969b47a7ea43c9f6280cc2a0ee99552858f4d"
+        },
+        "encoded-detail-04.jpg": {
+          "bytes": 185075,
+          "sha256": "b4077d670d2b3f466989b1b3752ef12b3ad4912e539ed19c5019e21b50bd9250"
+        },
+        "graphics-receipt.json": {
+          "bytes": 18134,
+          "sha256": "c21a80f4ea03995b1b551362e1b37694a3a7bb254fb3c855afa3c36802b016a9"
+        },
+        "short.mp4": {
+          "bytes": 2683164,
+          "sha256": "b556c425f81df3ad1e61e90059d3ce42353f3bd0eafcbbe11afb18558f1f1760"
+        },
+        "timed.json": {
+          "bytes": 5049,
+          "sha256": "5da24fb4c0737146d9d14619faacd50ea502115f8ece6087f8077ca8714c4bfa"
+        },
+        "voice-receipt.json": {
+          "bytes": 559,
+          "sha256": "3ad8f51911f266c9bd4ba29a30945e4429fc7b9ca33ff576bb5dbecf62c1a60e"
+        }
+      },
+      "receipt_sha256": "143d8db3c53a97a9f0e0864364d710ab377337b650d9d4f1c58c21cdc2fc8acc",
+      "receipt_uses_current_global_manifest": true,
+      "verification": {
+        "audio_codec": "aac",
+        "audio_hz": 48000,
+        "bytes": 2683164,
+        "caption_cues": 16,
+        "caption_timing": "phrase estimates within verified scene narration",
+        "channels": 2,
+        "course_title": "CASE FILES · PRISON MONEY",
+        "decoded_peak_db": -4.261622,
+        "encoded_contact_sha256": "8f3f18894cf0335e8aa86f5f9c9ea825fb8afda7d2c034eaf0102d6d39c75f13",
+        "encoded_sample_frames": [
+          170,
+          380,
+          496,
+          697,
+          887
+        ],
+        "faststart": true,
+        "film": "en-case-01",
+        "film_sha256": "6f9afd4cef8824492ee7aaa0902d0875238f4e2d9522fee14a4dc10febf7c371",
+        "fps": 24,
+        "full_decode_pass": true,
+        "height": 1920,
+        "language": "en",
+        "lesson": null,
+        "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+        "module": "Promises and influence",
+        "no_spend": true,
+        "original_schematic_art": true,
+        "part": 1,
+        "prerequisites": [
+          3,
+          4,
+          7
+        ],
+        "release_id": "course-cases-20261203",
+        "render_context_sha256": "320a53df768534b9acd9fafb68b266194bcb835d2f8dea20d9c3397bd1e3924c",
+        "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+        "scenes": 5,
+        "schema": "prison-money-course/1",
+        "seconds": 39.125,
+        "srt_sha256": "4dbcc309edc1cec8b65c4048b146f31316a908322984ac0377766e2d535ed152",
+        "synthetic_narration": true,
+        "title": "The promise. The repeals.",
+        "total": 5,
+        "video_codec": "h264",
+        "video_sha256": "b556c425f81df3ad1e61e90059d3ce42353f3bd0eafcbbe11afb18558f1f1760",
+        "voice": {
+          "language": "en-us",
+          "name": "af_heart",
+          "speed": 1.03
+        },
+        "vtt_sha256": "8e00b69b1fda9d4fc49616e81db4d5586adbef8bde7c26576ec5203b77ccf4fd",
+        "width": 1080
+      }
+    },
+    {
+      "artifacts": {
+        "Cover.jpg": {
+          "bytes": 242947,
+          "sha256": "44b29610954fb8ee72d42ae8e39961b7d632ba37b536669c65f8a6e297003feb"
+        },
+        "Cover.png": {
+          "bytes": 127979,
+          "sha256": "5a68d6db4956829fb1a6e3e91bde4bed2440c200b58a00613d2f19ea2caa56c1"
+        },
+        "Narration.txt": {
+          "bytes": 673,
+          "sha256": "803ee0b8bba2db90b0471725f5ef17a4f6b3c7401793bbeec1700a0266ebf2cf"
+        },
+        "caption-cues.json": {
+          "bytes": 2267,
+          "sha256": "0dee4673fa8c47e6dd9da53e36cf1f41a74f87c7e9bd883864aa848fc8ab541b"
+        },
+        "captions.srt": {
+          "bytes": 1225,
+          "sha256": "98f47952fe097bbd4e8019782a997cde7d152329beb370ca56820df31da5a5ad"
+        },
+        "captions.vtt": {
+          "bytes": 1235,
+          "sha256": "abe4362a7f07588fd944f0f04b2a72b238a16842cc6edc83ca0dcfd0a3de652c"
+        },
+        "decode-check.txt": {
+          "bytes": 6341,
+          "sha256": "33a9e75687aa245a043122645aacc1ebd0af032ff1ab953432458326b672705c"
+        },
+        "encode-receipt.json": {
+          "bytes": 587,
+          "sha256": "9a869c70d242ca9f3fc32fe6a4efbbd8c8aeb7559be66d18f217e8cffdd99df2"
+        },
+        "encoded-check.base64.txt": {
+          "bytes": 196901,
+          "sha256": "5d0f662dd658a400bb988c74649a9afdcbdcd9f81ca8e97dd0652cf64c73efd6"
+        },
+        "encoded-check.jpg": {
+          "bytes": 147674,
+          "sha256": "2a03fbe4dcee540e3c500d956a043c066ecec9b91bdccecf0f4053c10dd6be6d"
+        },
+        "graphics-receipt.json": {
+          "bytes": 18790,
+          "sha256": "c98523e4afa942f74a2d6f7618f410eb808f783ed2e0f744d2441e7cc9389e85"
+        },
+        "short.mp4": {
+          "bytes": 2777275,
+          "sha256": "6eb08285dc34ed2f51395d795bcac6b51f4bd667075f66f31825ea4c539924de"
+        },
+        "timed.json": {
+          "bytes": 5252,
+          "sha256": "00df2cea7ae4773dc6b291f8d06874b144ebcd3e9f1796ca1673f97ff6310fd2"
+        },
+        "voice-receipt.json": {
+          "bytes": 560,
+          "sha256": "41ade622249cfca9e3602d8cf8110ad849b73c32ae2e1a6d60022fd01c9f074d"
+        }
+      },
+      "receipt_sha256": "ed6965b1ce802aeef827736c919c26db79b4c7fa9007e940bc489e93ae1be484",
+      "receipt_uses_current_global_manifest": true,
+      "verification": {
+        "audio_codec": "aac",
+        "audio_hz": 48000,
+        "bytes": 2777275,
+        "caption_cues": 16,
+        "caption_timing": "phrase estimates within verified scene narration",
+        "channels": 2,
+        "course_title": "CASE FILES · PRISON MONEY",
+        "decoded_peak_db": -4.38901,
+        "encoded_contact_sha256": "2a03fbe4dcee540e3c500d956a043c066ecec9b91bdccecf0f4053c10dd6be6d",
+        "encoded_sample_frames": [
+          56,
+          208,
+          393,
+          557,
+          792
+        ],
+        "faststart": true,
+        "film": "en-case-02",
+        "film_sha256": "69857b7fc87bb89a0e87f98a995c9fd6880e14ce491bbd9b4c5f397b29efa7d3",
+        "fps": 24,
+        "full_decode_pass": true,
+        "height": 1920,
+        "language": "en",
+        "lesson": null,
+        "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+        "module": "Promises and influence",
+        "no_spend": true,
+        "original_schematic_art": true,
+        "part": 2,
+        "prerequisites": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "release_id": "course-cases-20261203",
+        "render_context_sha256": "320a53df768534b9acd9fafb68b266194bcb835d2f8dea20d9c3397bd1e3924c",
+        "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+        "scenes": 5,
+        "schema": "prison-money-course/1",
+        "seconds": 38.666667,
+        "srt_sha256": "98f47952fe097bbd4e8019782a997cde7d152329beb370ca56820df31da5a5ad",
+        "synthetic_narration": true,
+        "title": "What does CoreCivic lobby for?",
+        "total": 5,
+        "video_codec": "h264",
+        "video_sha256": "6eb08285dc34ed2f51395d795bcac6b51f4bd667075f66f31825ea4c539924de",
+        "voice": {
+          "language": "en-us",
+          "name": "af_heart",
+          "speed": 1.03
+        },
+        "vtt_sha256": "abe4362a7f07588fd944f0f04b2a72b238a16842cc6edc83ca0dcfd0a3de652c",
+        "width": 1080
+      }
+    },
+    {
+      "artifacts": {
+        "Cover.jpg": {
+          "bytes": 238225,
+          "sha256": "b5ce5488dbcce724c18251b83f46da41dffabc1036a5e099ac246aab55e83965"
+        },
+        "Cover.png": {
+          "bytes": 133764,
+          "sha256": "0633d8119df269d9d899b2e053f73a8949ba8f7644a948660cfff0a52175751c"
+        },
+        "Narration.txt": {
+          "bytes": 656,
+          "sha256": "4e62c1dfc4353065ac76d534228d3596375f7a5f0529a7d66af3b2feb918a7ac"
+        },
+        "caption-cues.json": {
+          "bytes": 2345,
+          "sha256": "7ad715064541fbbc3edf29785bdf588b03bd67f162aa365edf6d1a7e0a5e1ffa"
+        },
+        "captions.srt": {
+          "bytes": 1229,
+          "sha256": "2f72532d7371326b0a33283b8a1c276172404bda73b2082c929ace7cccf2f549"
+        },
+        "captions.vtt": {
+          "bytes": 1239,
+          "sha256": "d90829d2e7f22fa49ec0aed15716252d852a1df5fe737cf47abc1b9fd828a3e6"
+        },
+        "decode-check.txt": {
+          "bytes": 6341,
+          "sha256": "4a49cb2d9147eb4e2c43087aabf65fe001aa04ff860ac3bb8ea26f4ffe7f5332"
+        },
+        "encode-receipt.json": {
+          "bytes": 586,
+          "sha256": "20de5ad69493bdb86d236506a17d54fcefa38e5048d8d34a603d5ac215baf673"
+        },
+        "encoded-check.base64.txt": {
+          "bytes": 195637,
+          "sha256": "d7f2400a2dcee6586eb973c5acb402eba5826e8e74ce54d160da45460cc884d8"
+        },
+        "encoded-check.jpg": {
+          "bytes": 146727,
+          "sha256": "e04e3edfe02891d1d997caa2de267f0827e1240716eff7666b9ac9495fb11a9c"
+        },
+        "graphics-receipt.json": {
+          "bytes": 18606,
+          "sha256": "ce2822f8887b6212d2f719762143c4735e41a13df00116cda6fe26289a36d13f"
+        },
+        "short.mp4": {
+          "bytes": 2664065,
+          "sha256": "5ac52a1636549ab490d15331afb4b1cf4379d967b084165fbfabb2c0848a5e5e"
+        },
+        "timed.json": {
+          "bytes": 5470,
+          "sha256": "4059f835dd54c4ad60ff842633b36476dd78ef7dd68e069028e52301985e42a6"
+        },
+        "voice-receipt.json": {
+          "bytes": 559,
+          "sha256": "142edaa35b3bcf122f8ff69cd0a675324192064b6a338b22a9be936aadbe1173"
+        }
+      },
+      "receipt_sha256": "6eb8c60ceb80a9a33dda3b72eb5d0942c62bfb05d224fb2115704c90562ba400",
+      "receipt_uses_current_global_manifest": true,
+      "verification": {
+        "audio_codec": "aac",
+        "audio_hz": 48000,
+        "bytes": 2664065,
+        "caption_cues": 17,
+        "caption_timing": "phrase estimates within verified scene narration",
+        "channels": 2,
+        "course_title": "CASE FILES · PRISON MONEY",
+        "decoded_peak_db": -4.193659,
+        "encoded_contact_sha256": "e04e3edfe02891d1d997caa2de267f0827e1240716eff7666b9ac9495fb11a9c",
+        "encoded_sample_frames": [
+          77,
+          252,
+          420,
+          588,
+          794
+        ],
+        "faststart": true,
+        "film": "en-case-03",
+        "film_sha256": "016693e56dd1e5a9aa011b1320771f81599dc38fa1ca59f787e5ed51ea35ef82",
+        "fps": 24,
+        "full_decode_pass": true,
+        "height": 1920,
+        "language": "en",
+        "lesson": null,
+        "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+        "module": "Company cash",
+        "no_spend": true,
+        "original_schematic_art": true,
+        "part": 3,
+        "prerequisites": [
+          6,
+          7
+        ],
+        "release_id": "course-cases-20261203",
+        "render_context_sha256": "320a53df768534b9acd9fafb68b266194bcb835d2f8dea20d9c3397bd1e3924c",
+        "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+        "scenes": 5,
+        "schema": "prison-money-course/1",
+        "seconds": 37.208333,
+        "srt_sha256": "2f72532d7371326b0a33283b8a1c276172404bda73b2082c929ace7cccf2f549",
+        "synthetic_narration": true,
+        "title": "From public purchases to a $500 million buyback",
+        "total": 5,
+        "video_codec": "h264",
+        "video_sha256": "5ac52a1636549ab490d15331afb4b1cf4379d967b084165fbfabb2c0848a5e5e",
+        "voice": {
+          "language": "en-us",
+          "name": "af_heart",
+          "speed": 1.03
+        },
+        "vtt_sha256": "d90829d2e7f22fa49ec0aed15716252d852a1df5fe737cf47abc1b9fd828a3e6",
+        "width": 1080
+      }
+    },
+    {
+      "artifacts": {
+        "Cover.jpg": {
+          "bytes": 236621,
+          "sha256": "cb69c2d64fd26fd48582fbdbb7b2d92f87c6e2acb4b2f7264a8d02a5394bc0aa"
+        },
+        "Cover.png": {
+          "bytes": 138375,
+          "sha256": "1543d0e2a8fdeb2b0ffc660f56e818804599b3394f1daf44e73a2a68ae1a2e85"
+        },
+        "Narration.txt": {
+          "bytes": 646,
+          "sha256": "0a826aa9afad6057a5fab8e4749244965cacb02dcbfe1befbd09bf89a16a81fb"
+        },
+        "caption-cues.json": {
+          "bytes": 2238,
+          "sha256": "ef2acac3ca3c4c54ad1eefe9e7f7c0faaafa31d885fc23b57eadbaff57a0725d"
+        },
+        "captions.srt": {
+          "bytes": 1195,
+          "sha256": "5c6a1db126cc3a775dbe6d43a800cb933cbf297f23e7fbf9003ad32bc39c6997"
+        },
+        "captions.vtt": {
+          "bytes": 1205,
+          "sha256": "37fcb7c7d9fd8f6204ae2a196e8bc0cdf200e1121892465f600114206e52d421"
+        },
+        "decode-check.txt": {
+          "bytes": 6341,
+          "sha256": "7cf527b9a7d0898f863c5262abbd5ae2d0e3eefbd82eee50c06af9d94e9b80fe"
+        },
+        "encode-receipt.json": {
+          "bytes": 588,
+          "sha256": "b4c2056ae672414af2a54c32f4272744f716bf23e8a950d42ac5059f302585ec"
+        },
+        "encoded-check.base64.txt": {
+          "bytes": 199889,
+          "sha256": "80a96af8927a9eb89fe3488434c028bd722d335e9d04862314c7e500a54051fc"
+        },
+        "encoded-check.jpg": {
+          "bytes": 149914,
+          "sha256": "b026428e650fe932f306342dd71e78f1d6f7a80f83764351708473c8fea035a5"
+        },
+        "encoded-detail-03.base64.txt": {
+          "bytes": 260477,
+          "sha256": "4e3a9ea623ddfe7ca4bbc6131990104b840e074c8370445b159ba679652ad15a"
+        },
+        "encoded-detail-03.jpg": {
+          "bytes": 195357,
+          "sha256": "fc3bdf60f9c21c1859f205e95355fc0d949ccd449e176752be3f68ba17226bef"
+        },
+        "graphics-receipt.json": {
+          "bytes": 18726,
+          "sha256": "dd38d4ffa94d96c48672ef5f1e19cc97d813b0fce60c56c4cf9d0415fe1f31e0"
+        },
+        "short.mp4": {
+          "bytes": 2709283,
+          "sha256": "0f28c5b6aa8c9f635ae323b44ab32dd50b83311562ac51fb7c1348081198e4f7"
+        },
+        "timed.json": {
+          "bytes": 5293,
+          "sha256": "910b429b96445533fd8f33100ebd8eb0fabe2ff67bdb94e313405582f1cdf9ab"
+        },
+        "voice-receipt.json": {
+          "bytes": 559,
+          "sha256": "71833ca9ac38f0eba58f75e6eb0e82100a64950525903f3c52ad72a8930a7e76"
+        }
+      },
+      "receipt_sha256": "7f53dd09cc70d289015ccaa330b12f4682fe5923f4960a8a625408a80abc4dab",
+      "receipt_uses_current_global_manifest": true,
+      "verification": {
+        "audio_codec": "aac",
+        "audio_hz": 48000,
+        "bytes": 2709283,
+        "caption_cues": 16,
+        "caption_timing": "phrase estimates within verified scene narration",
+        "channels": 2,
+        "course_title": "CASE FILES · PRISON MONEY",
+        "decoded_peak_db": -3.612453,
+        "encoded_contact_sha256": "b026428e650fe932f306342dd71e78f1d6f7a80f83764351708473c8fea035a5",
+        "encoded_sample_frames": [
+          55,
+          236,
+          481,
+          659,
+          826
+        ],
+        "faststart": true,
+        "film": "en-case-04",
+        "film_sha256": "6cb144d212f2029ca0a79a2969a0aa34028e7247dc8f34ac4eff7a0c53390dae",
+        "fps": 24,
+        "full_decode_pass": true,
+        "height": 1920,
+        "language": "en",
+        "lesson": null,
+        "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+        "module": "Local funds",
+        "no_spend": true,
+        "original_schematic_art": true,
+        "part": 4,
+        "prerequisites": [
+          13,
+          14
+        ],
+        "release_id": "course-cases-20261203",
+        "render_context_sha256": "320a53df768534b9acd9fafb68b266194bcb835d2f8dea20d9c3397bd1e3924c",
+        "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+        "scenes": 5,
+        "schema": "prison-money-course/1",
+        "seconds": 37.791667,
+        "srt_sha256": "5c6a1db126cc3a775dbe6d43a800cb933cbf297f23e7fbf9003ad32bc39c6997",
+        "synthetic_narration": true,
+        "title": "Union Parish: the accounting bill",
+        "total": 5,
+        "video_codec": "h264",
+        "video_sha256": "0f28c5b6aa8c9f635ae323b44ab32dd50b83311562ac51fb7c1348081198e4f7",
+        "voice": {
+          "language": "en-us",
+          "name": "af_heart",
+          "speed": 1.03
+        },
+        "vtt_sha256": "37fcb7c7d9fd8f6204ae2a196e8bc0cdf200e1121892465f600114206e52d421",
+        "width": 1080
+      }
+    },
+    {
+      "artifacts": {
+        "Cover.jpg": {
+          "bytes": 251929,
+          "sha256": "299306039e950e91edf07fd9855db445c13be105e89419e04f8013b6eb65e293"
+        },
+        "Cover.png": {
+          "bytes": 155153,
+          "sha256": "fac0c05fef2c3e7755cbe163bf501238dd2e5ac6aaa00c6f9990efc12c3ddd54"
+        },
+        "Narration.txt": {
+          "bytes": 580,
+          "sha256": "ef874996737fb26c24479415b1aaf981316b012f013033a3fc91aacdc22cb11f"
+        },
+        "caption-cues.json": {
+          "bytes": 1960,
+          "sha256": "1490636d141c2638c2408e3c16c967d787c974b2d070e5f54f5673b8e633c243"
+        },
+        "captions.srt": {
+          "bytes": 1052,
+          "sha256": "18c62608a43c92aa636a075e73876643668bafde1b2343c9b5f5fba5e39c3654"
+        },
+        "captions.vtt": {
+          "bytes": 1062,
+          "sha256": "738406c844ee4f3560aea224197ea91be045ffe210676a63c358ff1835fa11ec"
+        },
+        "decode-check.txt": {
+          "bytes": 6341,
+          "sha256": "85e8a76389f8f248e72c555044619aa761224cb68a19acc636d4a0a8703dea9c"
+        },
+        "encode-receipt.json": {
+          "bytes": 588,
+          "sha256": "1ed2ae8675602a08e1783d4f0b34da06507c039ed65bd9cf8710efe8e0b2dc68"
+        },
+        "encoded-check.base64.txt": {
+          "bytes": 202573,
+          "sha256": "e7c464242c5d6e5fdc226f7bec8843690af712708203a27de1f17fa20b9f7659"
+        },
+        "encoded-check.jpg": {
+          "bytes": 151927,
+          "sha256": "2fc7c1e1e5d6e624502dcc51247fbf59c8b6e495015a2b28c1725ded522bb962"
+        },
+        "graphics-receipt.json": {
+          "bytes": 17807,
+          "sha256": "6c281c14eafa78c3419287d0b48991dde59918ac8abc35c28bd165976e3cdc39"
+        },
+        "short.mp4": {
+          "bytes": 2751427,
+          "sha256": "cdc680a2d539fce45081f82eced1a9fdd0b2a86eda0190fb630b33dbb1fc2d4e"
+        },
+        "timed.json": {
+          "bytes": 5225,
+          "sha256": "4efdfac1fe378f24b4e80df578e99af5d3b517e26902fa55c6507856c5a8be84"
+        },
+        "voice-receipt.json": {
+          "bytes": 548,
+          "sha256": "9d7cc55cb4180c4b42fa1f740112a50e5f94f398a7b4275502e4a2e7a6fda951"
+        }
+      },
+      "receipt_sha256": "d9a10cfab1387cfff5c78acb22472bb8fe4b469518bf39575e1d72db766c9e1f",
+      "receipt_uses_current_global_manifest": true,
+      "verification": {
+        "audio_codec": "aac",
+        "audio_hz": 48000,
+        "bytes": 2751427,
+        "caption_cues": 14,
+        "caption_timing": "phrase estimates within verified scene narration",
+        "channels": 2,
+        "course_title": "CASE FILES · PRISON MONEY",
+        "decoded_peak_db": -4.009527,
+        "encoded_contact_sha256": "2fc7c1e1e5d6e624502dcc51247fbf59c8b6e495015a2b28c1725ded522bb962",
+        "encoded_sample_frames": [
+          73,
+          217,
+          409,
+          638,
+          824
+        ],
+        "faststart": true,
+        "film": "en-case-05",
+        "film_sha256": "46b3068404417a08b5383b575d4a3a00f746964e5e389009873b6c3d78716702",
+        "fps": 24,
+        "full_decode_pass": true,
+        "height": 1920,
+        "language": "en",
+        "lesson": null,
+        "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+        "module": "State funds",
+        "no_spend": true,
+        "original_schematic_art": true,
+        "part": 5,
+        "prerequisites": [
+          1,
+          14
+        ],
+        "release_id": "course-cases-20261203",
+        "render_context_sha256": "320a53df768534b9acd9fafb68b266194bcb835d2f8dea20d9c3397bd1e3924c",
+        "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+        "scenes": 5,
+        "schema": "prison-money-course/1",
+        "seconds": 37.125,
+        "srt_sha256": "18c62608a43c92aa636a075e73876643668bafde1b2343c9b5f5fba5e39c3654",
+        "synthetic_narration": true,
+        "title": "Florida: welfare money and repairs",
+        "total": 5,
+        "video_codec": "h264",
+        "video_sha256": "cdc680a2d539fce45081f82eced1a9fdd0b2a86eda0190fb630b33dbb1fc2d4e",
+        "voice": {
+          "language": "en-us",
+          "name": "af_heart",
+          "speed": 1.03
+        },
+        "vtt_sha256": "738406c844ee4f3560aea224197ea91be045ffe210676a63c358ff1835fa11ec",
+        "width": 1080
+      }
+    },
+    {
+      "artifacts": {
+        "Cover.jpg": {
+          "bytes": 231706,
+          "sha256": "95745376883c3493eae5ff9117bbfc4446d2a5cbe937d6cb7344fb7e8fa23806"
+        },
+        "Cover.png": {
+          "bytes": 122385,
+          "sha256": "5a492183fa72abbd8b4ea73072a41606cdee1d08df3d540e90a1a96d80f5c2fa"
+        },
+        "Narration.txt": {
+          "bytes": 734,
+          "sha256": "b5ca7a5d29c2cf66c0873e7a0fa012f21a3a0a5ec6bfa62d9695b9988e143061"
+        },
+        "caption-cues.json": {
+          "bytes": 2870,
+          "sha256": "a794fe034bcdf7baa7b834146031bb3bdd79a29124e3d33f590dded00f1a2ae7"
+        },
+        "captions.srt": {
+          "bytes": 1481,
+          "sha256": "40cee8bf1e09a1356dfbb8886b1ba3a19da6f0f93e601d7ed8d9df99e807fa50"
+        },
+        "captions.vtt": {
+          "bytes": 1491,
+          "sha256": "652931ea14bdf62b10501ab2c6a25837657b1ec2a236081c200dd828b34713f9"
+        },
+        "decode-check.txt": {
+          "bytes": 6341,
+          "sha256": "53ee52354aeb5b893f95cfbc49c7ca39881aeefb64949f3317f548896642724e"
+        },
+        "encode-receipt.json": {
+          "bytes": 587,
+          "sha256": "28394eb495a61ecd81c3af5f1092bed1641fafbff609142a057f81e7f7033a02"
+        },
+        "encoded-check.base64.txt": {
+          "bytes": 192957,
+          "sha256": "9d437476cc931abe12cc2e7b050f56796e54c8c756d1fd38f9330b92547a7caf"
+        },
+        "encoded-check.jpg": {
+          "bytes": 144716,
+          "sha256": "9ad19632c11d6d86e2028ba9f6df873f0d51a14d2ac5746135e85adc764fadda"
+        },
+        "encoded-detail-04.base64.txt": {
+          "bytes": 248325,
+          "sha256": "ca86a77cfdf8c991f84459105a2834050264885c679bf7df75f3afe32c0f2bcc"
+        },
+        "encoded-detail-04.jpg": {
+          "bytes": 186241,
+          "sha256": "9caf0e77cbcf36a1603d5fc3b7f33419e15c31a6e68a84246bb6b5e762d1d830"
+        },
+        "graphics-receipt.json": {
+          "bytes": 19582,
+          "sha256": "33297dc10f100d7600d778c8707b5e5336a0fb1a859ec5afd747a9482a8b4b8d"
+        },
+        "short.mp4": {
+          "bytes": 2854808,
+          "sha256": "bc989face5afa50d78250df299c21b9a5651aecfd958c94213a1b449af24ffe1"
+        },
+        "timed.json": {
+          "bytes": 5224,
+          "sha256": "015e7e004db0b0e7f507a429adfbd1e727e58c73b8bbafd94c6d1cf08e38eee9"
+        },
+        "voice-receipt.json": {
+          "bytes": 555,
+          "sha256": "6b110e1bf298809c884e8d647098eba647b6519f89022b200d7faa35d538fbca"
+        }
+      },
+      "receipt_sha256": "c4649347d3ec0845525bf8bb8cb432de8c608e80ad00ecca106ab80eabd4428e",
+      "receipt_uses_current_global_manifest": true,
+      "verification": {
+        "audio_codec": "aac",
+        "audio_hz": 48000,
+        "bytes": 2854808,
+        "caption_cues": 21,
+        "caption_timing": "phrase estimates within verified scene narration",
+        "channels": 2,
+        "course_title": "CASOS · DINERO Y PRISIÓN",
+        "decoded_peak_db": -3.900613,
+        "encoded_contact_sha256": "9ad19632c11d6d86e2028ba9f6df873f0d51a14d2ac5746135e85adc764fadda",
+        "encoded_sample_frames": [
+          160,
+          369,
+          489,
+          700,
+          913
+        ],
+        "faststart": true,
+        "film": "es-case-01",
+        "film_sha256": "c87b4d5501acb50c1a4cbeb4424e123d661edf9bbd453ace611009cd46cef68d",
+        "fps": 24,
+        "full_decode_pass": true,
+        "height": 1920,
+        "language": "es",
+        "lesson": null,
+        "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+        "module": "Promesas e influencia",
+        "no_spend": true,
+        "original_schematic_art": true,
+        "part": 1,
+        "prerequisites": [
+          3,
+          4,
+          7
+        ],
+        "release_id": "course-cases-20261203",
+        "render_context_sha256": "c53d090d4c04528d71861bb4f78359d99ec79b2ed08ae86f88f98b7b443fa84d",
+        "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+        "scenes": 5,
+        "schema": "prison-money-course/1",
+        "seconds": 40.666667,
+        "srt_sha256": "40cee8bf1e09a1356dfbb8886b1ba3a19da6f0f93e601d7ed8d9df99e807fa50",
+        "synthetic_narration": true,
+        "title": "La promesa y las órdenes",
+        "total": 5,
+        "video_codec": "h264",
+        "video_sha256": "bc989face5afa50d78250df299c21b9a5651aecfd958c94213a1b449af24ffe1",
+        "voice": {
+          "language": "es",
+          "name": "ef_dora",
+          "speed": 1.03
+        },
+        "vtt_sha256": "652931ea14bdf62b10501ab2c6a25837657b1ec2a236081c200dd828b34713f9",
+        "width": 1080
+      }
+    },
+    {
+      "artifacts": {
+        "Cover.jpg": {
+          "bytes": 250536,
+          "sha256": "e2909e6f464249a713c49ef3ef177f28b56f2fd9d57697575235eb639e35d371"
+        },
+        "Cover.png": {
+          "bytes": 130338,
+          "sha256": "f553c27121c3611a951e6d1ca395fed2239b70a25170fb1d152bb918301fc771"
+        },
+        "Narration.txt": {
+          "bytes": 635,
+          "sha256": "a6d42867739453fe361147f89fbe8e11c8f7ac95911541f76654cb281131a7a1"
+        },
+        "caption-cues.json": {
+          "bytes": 2456,
+          "sha256": "542e7ded6a9a1d7492f054b3cc125569d360ea8b77d978a159ba37bc594afba9"
+        },
+        "captions.srt": {
+          "bytes": 1260,
+          "sha256": "61fda1104add60f800d96f6fdd6015928435683db8f5ccff8c1c1489d5127f27"
+        },
+        "captions.vtt": {
+          "bytes": 1270,
+          "sha256": "e9a121506af1a4f87376a3f6a830c50a539a731ba578e29cf5043594220e256c"
+        },
+        "decode-check.txt": {
+          "bytes": 6341,
+          "sha256": "fdde84a2790f612607f77b045c53ee11d581e780bc724536a550c8c49703f6fa"
+        },
+        "encode-receipt.json": {
+          "bytes": 588,
+          "sha256": "e8569a70ab0a4622f851c3cb2f2b26c7de9d29b8f35253577f0c450cc6bda616"
+        },
+        "encoded-check.base64.txt": {
+          "bytes": 196341,
+          "sha256": "aaeb6e130ab51354a3a5a2436ac4a4fc3b19c6ea7ad4c1814a4d571c45cb2bb5"
+        },
+        "encoded-check.jpg": {
+          "bytes": 147253,
+          "sha256": "6bc6e2efafd1cd467f1afe6cf47fa43b8b9665693ad6a258912410d661de97d8"
+        },
+        "graphics-receipt.json": {
+          "bytes": 19332,
+          "sha256": "4e3d11fea5e3cb38c55567c2dcc15e7658d92b8f8c7d3c08e8d55f7a2d071226"
+        },
+        "short.mp4": {
+          "bytes": 2526264,
+          "sha256": "b4a2282fe607650adbebaa02ef30d1e3c520b772565c8b3a65e017d5c7827a61"
+        },
+        "timed.json": {
+          "bytes": 5237,
+          "sha256": "2ea27d7fa178dcd27b2ffe1278e2af136faad9a6136ccecabcc30522aef082a5"
+        },
+        "voice-receipt.json": {
+          "bytes": 542,
+          "sha256": "c5293d943807c1c642f7147741d555e99038ee9c4df3c89f55ddd36a08487b6e"
+        }
+      },
+      "receipt_sha256": "c9297cb4edafb55beff219ff112eaf13ea0de729bd5bc763389cf37b315a2b3c",
+      "receipt_uses_current_global_manifest": true,
+      "verification": {
+        "audio_codec": "aac",
+        "audio_hz": 48000,
+        "bytes": 2526264,
+        "caption_cues": 18,
+        "caption_timing": "phrase estimates within verified scene narration",
+        "channels": 2,
+        "course_title": "CASOS · DINERO Y PRISIÓN",
+        "decoded_peak_db": -3.827699,
+        "encoded_contact_sha256": "6bc6e2efafd1cd467f1afe6cf47fa43b8b9665693ad6a258912410d661de97d8",
+        "encoded_sample_frames": [
+          65,
+          214,
+          377,
+          518,
+          715
+        ],
+        "faststart": true,
+        "film": "es-case-02",
+        "film_sha256": "33d7d79680f4c93dd15d9c4a2b6d20c59d8392543892940b785729d2cea819c3",
+        "fps": 24,
+        "full_decode_pass": true,
+        "height": 1920,
+        "language": "es",
+        "lesson": null,
+        "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+        "module": "Promesas e influencia",
+        "no_spend": true,
+        "original_schematic_art": true,
+        "part": 2,
+        "prerequisites": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "release_id": "course-cases-20261203",
+        "render_context_sha256": "c53d090d4c04528d71861bb4f78359d99ec79b2ed08ae86f88f98b7b443fa84d",
+        "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+        "scenes": 5,
+        "schema": "prison-money-course/1",
+        "seconds": 34.5,
+        "srt_sha256": "61fda1104add60f800d96f6fdd6015928435683db8f5ccff8c1c1489d5127f27",
+        "synthetic_narration": true,
+        "title": "¿Para qué hace lobby CoreCivic?",
+        "total": 5,
+        "video_codec": "h264",
+        "video_sha256": "b4a2282fe607650adbebaa02ef30d1e3c520b772565c8b3a65e017d5c7827a61",
+        "voice": {
+          "language": "es",
+          "name": "ef_dora",
+          "speed": 1.03
+        },
+        "vtt_sha256": "e9a121506af1a4f87376a3f6a830c50a539a731ba578e29cf5043594220e256c",
+        "width": 1080
+      }
+    },
+    {
+      "artifacts": {
+        "Cover.jpg": {
+          "bytes": 249717,
+          "sha256": "b1230f86ad43f3dd39319fbca44f16af929833084e4c40963ecc21ffd554a96e"
+        },
+        "Cover.png": {
+          "bytes": 136793,
+          "sha256": "8559269348298f0b6c084a37ede82033c55ee649f7a41c6a2f5f2042edc06e1f"
+        },
+        "Narration.txt": {
+          "bytes": 727,
+          "sha256": "78eeea20bca694ab87f061cf2216e86356006e5d1cb424c6a608525ca1f2ae65"
+        },
+        "caption-cues.json": {
+          "bytes": 2527,
+          "sha256": "039ca2da8ddfbd73295bb6e84149dd41162d30fe01bdb3f4a70e57de2aacc46d"
+        },
+        "captions.srt": {
+          "bytes": 1333,
+          "sha256": "a88d051d0a5f57fb7e0d2c6261f349a951ae348d4123fd03f9b675fd05c30fa5"
+        },
+        "captions.vtt": {
+          "bytes": 1343,
+          "sha256": "f06f7c7b6f0f88dedc31d378cad1f80bcb8bd43a5c2e7efb38d933bfc3bde96f"
+        },
+        "decode-check.txt": {
+          "bytes": 6338,
+          "sha256": "9e01ef066cf1ec73aa393254701592e34f5f63b5ea092e51b9209bc44e50a861"
+        },
+        "encode-receipt.json": {
+          "bytes": 588,
+          "sha256": "9f6a99fd173d20bae9907788dd5cc7c44fcd19c57b6ad38ab179cfdea94a5328"
+        },
+        "encoded-check.base64.txt": {
+          "bytes": 198037,
+          "sha256": "c967b7ab6e30d313c980052db1334353fede32cbc280042b70d08140e74fbf4a"
+        },
+        "encoded-check.jpg": {
+          "bytes": 148526,
+          "sha256": "f594062bbc6fb6cd4527ee53aa581b514c134a46599e94d96d5fc189f683dcb6"
+        },
+        "graphics-receipt.json": {
+          "bytes": 19042,
+          "sha256": "3741a9fb455cfa715ba82558a99d7fc178baf96999e26ea4363d9adce71e6f00"
+        },
+        "short.mp4": {
+          "bytes": 2880706,
+          "sha256": "073f28430048f97a92d8b97257248b92b3fe1577d9220968ea76cef19ae9ae02"
+        },
+        "timed.json": {
+          "bytes": 5687,
+          "sha256": "e2d1dd75233f40d0d7b18713ef912d9d38051a4f9221acd4843e20a21695de8a"
+        },
+        "voice-receipt.json": {
+          "bytes": 544,
+          "sha256": "4d3a8654a7d7550ee7a876cda4ac8a0f56f22e7ac490dce3ce6b0a8776b4606b"
+        }
+      },
+      "receipt_sha256": "8b46f7cf1a55c7485e6453f5ea60a0a069a5d97745a57f3691ffd1ac9120557c",
+      "receipt_uses_current_global_manifest": true,
+      "verification": {
+        "audio_codec": "aac",
+        "audio_hz": 48000,
+        "bytes": 2880706,
+        "caption_cues": 18,
+        "caption_timing": "phrase estimates within verified scene narration",
+        "channels": 2,
+        "course_title": "CASOS · DINERO Y PRISIÓN",
+        "decoded_peak_db": -3.573894,
+        "encoded_contact_sha256": "f594062bbc6fb6cd4527ee53aa581b514c134a46599e94d96d5fc189f683dcb6",
+        "encoded_sample_frames": [
+          85,
+          266,
+          438,
+          607,
+          814
+        ],
+        "faststart": true,
+        "film": "es-case-03",
+        "film_sha256": "5291ac109a1defefb49f3b38e1a4574be2909fbb7b0d1c80d28d9ca111e0ae6a",
+        "fps": 24,
+        "full_decode_pass": true,
+        "height": 1920,
+        "language": "es",
+        "lesson": null,
+        "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+        "module": "Dinero de la empresa",
+        "no_spend": true,
+        "original_schematic_art": true,
+        "part": 3,
+        "prerequisites": [
+          6,
+          7
+        ],
+        "release_id": "course-cases-20261203",
+        "render_context_sha256": "c53d090d4c04528d71861bb4f78359d99ec79b2ed08ae86f88f98b7b443fa84d",
+        "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+        "scenes": 5,
+        "schema": "prison-money-course/1",
+        "seconds": 38.125,
+        "srt_sha256": "a88d051d0a5f57fb7e0d2c6261f349a951ae348d4123fd03f9b675fd05c30fa5",
+        "synthetic_narration": true,
+        "title": "De compras públicas a una recompra de $500 millones",
+        "total": 5,
+        "video_codec": "h264",
+        "video_sha256": "073f28430048f97a92d8b97257248b92b3fe1577d9220968ea76cef19ae9ae02",
+        "voice": {
+          "language": "es",
+          "name": "ef_dora",
+          "speed": 1.03
+        },
+        "vtt_sha256": "f06f7c7b6f0f88dedc31d378cad1f80bcb8bd43a5c2e7efb38d933bfc3bde96f",
+        "width": 1080
+      }
+    },
+    {
+      "artifacts": {
+        "Cover.jpg": {
+          "bytes": 256936,
+          "sha256": "9e1563104ce473063afe123ebb045c09a5a50dd59ebbc01289766cd8ee6fe36b"
+        },
+        "Cover.png": {
+          "bytes": 145387,
+          "sha256": "92cb87ddae091b2bde25222a85ba1aae4b7429dcf14da7da514b256b9db80d89"
+        },
+        "Narration.txt": {
+          "bytes": 632,
+          "sha256": "edc0f4123e9c39cab7098e172fd598ff78fc075965d8fba2c20eb778d268acc0"
+        },
+        "caption-cues.json": {
+          "bytes": 2241,
+          "sha256": "051c87dc991e6fc5ead89d557d9688433aa3edf770fc9dd5562d319434fb8ecd"
+        },
+        "captions.srt": {
+          "bytes": 1181,
+          "sha256": "778a51191089d99b6c3eeffabc21071e91e22b55eb5fe49e416e88eeaa87f551"
+        },
+        "captions.vtt": {
+          "bytes": 1191,
+          "sha256": "32dcc78db41286a83d81a85cc972e9cddacc48f87efd37aeafa7fbfb25c2f820"
+        },
+        "decode-check.txt": {
+          "bytes": 6341,
+          "sha256": "695346037ee9e5818f3303efdeb3534468f058d7a8fcfe7e8ca83f8843600f31"
+        },
+        "encode-receipt.json": {
+          "bytes": 588,
+          "sha256": "a3128e5687cdaf5514753cf226c3ec8047443039445fa03d9a9e4b3f080602bf"
+        },
+        "encoded-check.base64.txt": {
+          "bytes": 203721,
+          "sha256": "8af6086b1343c4c32659990e6f6d2fdd88efa22d9e035359d48d60219f5be08c"
+        },
+        "encoded-check.jpg": {
+          "bytes": 152788,
+          "sha256": "a102834de5f24557949699e6bd7f0d45fb5701ad8aea3698b816e442fceee6fe"
+        },
+        "encoded-detail-03.base64.txt": {
+          "bytes": 255457,
+          "sha256": "e7d25885ffd4c03c369c219116f756fece3561b235360cf11922158a2240f914"
+        },
+        "encoded-detail-03.jpg": {
+          "bytes": 191590,
+          "sha256": "d4d24acc0863af92504eb8a13569cab0348a1a41710894f209957c0e7010e1de"
+        },
+        "graphics-receipt.json": {
+          "bytes": 18774,
+          "sha256": "2af4d762639aa7e813d811f9e6291cc27791956703deb5ad1fee02a4a73fab79"
+        },
+        "short.mp4": {
+          "bytes": 2634841,
+          "sha256": "5374f738b806c492afda2f3a9da8531262f36e7a74448e477ec224f8c6691e42"
+        },
+        "timed.json": {
+          "bytes": 5403,
+          "sha256": "9172844a6d317b162fd62ae2134b3441357c8a547f476f5240bcbb2ad1317457"
+        },
+        "voice-receipt.json": {
+          "bytes": 544,
+          "sha256": "2d5835abde1e08918875bf38fad736888b3db845f7d8230a5db89101984b33c0"
+        }
+      },
+      "receipt_sha256": "441c0657aa4755fb4ba4f0aa31eb47dd634466efd3c01eb944abb3985a7fae17",
+      "receipt_uses_current_global_manifest": true,
+      "verification": {
+        "audio_codec": "aac",
+        "audio_hz": 48000,
+        "bytes": 2634841,
+        "caption_cues": 16,
+        "caption_timing": "phrase estimates within verified scene narration",
+        "channels": 2,
+        "course_title": "CASOS · DINERO Y PRISIÓN",
+        "decoded_peak_db": -3.675724,
+        "encoded_contact_sha256": "a102834de5f24557949699e6bd7f0d45fb5701ad8aea3698b816e442fceee6fe",
+        "encoded_sample_frames": [
+          57,
+          232,
+          430,
+          615,
+          780
+        ],
+        "faststart": true,
+        "film": "es-case-04",
+        "film_sha256": "0c563742d4d6d744497e42f78bb02cc82321a0932e181b56e4a68c56f166edaa",
+        "fps": 24,
+        "full_decode_pass": true,
+        "height": 1920,
+        "language": "es",
+        "lesson": null,
+        "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+        "module": "Fondos locales",
+        "no_spend": true,
+        "original_schematic_art": true,
+        "part": 4,
+        "prerequisites": [
+          13,
+          14
+        ],
+        "release_id": "course-cases-20261203",
+        "render_context_sha256": "c53d090d4c04528d71861bb4f78359d99ec79b2ed08ae86f88f98b7b443fa84d",
+        "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+        "scenes": 5,
+        "schema": "prison-money-course/1",
+        "seconds": 35.125,
+        "srt_sha256": "778a51191089d99b6c3eeffabc21071e91e22b55eb5fe49e416e88eeaa87f551",
+        "synthetic_narration": true,
+        "title": "Union Parish: la factura contable",
+        "total": 5,
+        "video_codec": "h264",
+        "video_sha256": "5374f738b806c492afda2f3a9da8531262f36e7a74448e477ec224f8c6691e42",
+        "voice": {
+          "language": "es",
+          "name": "ef_dora",
+          "speed": 1.03
+        },
+        "vtt_sha256": "32dcc78db41286a83d81a85cc972e9cddacc48f87efd37aeafa7fbfb25c2f820",
+        "width": 1080
+      }
+    },
+    {
+      "artifacts": {
+        "Cover.jpg": {
+          "bytes": 276201,
+          "sha256": "fafb1fad9e83049af1cfd4008a234f146dc38959f1464ce8c9d4821d950673fc"
+        },
+        "Cover.png": {
+          "bytes": 163911,
+          "sha256": "49bac47a01fe0287fbe08b3b1d20330dc0d898d83f6b866d1b148b1a30392918"
+        },
+        "Narration.txt": {
+          "bytes": 682,
+          "sha256": "96d85551ff879f9eeb28a1aca8e69041a02f5eb69a0b67b0af0dc54829b97182"
+        },
+        "caption-cues.json": {
+          "bytes": 2252,
+          "sha256": "950b74b10cfba8b6838bc3d0a2ee39449256767d343b13938fa0913736e7f996"
+        },
+        "captions.srt": {
+          "bytes": 1231,
+          "sha256": "64678eeefdf012245b597b375ded503e33bbcbbacdd0f3ae7c88df7680127ad5"
+        },
+        "captions.vtt": {
+          "bytes": 1241,
+          "sha256": "068ad5295ff6b851dd6aa02a1f79aee7b2f54f940f98592bd63241e0c3017973"
+        },
+        "decode-check.txt": {
+          "bytes": 6341,
+          "sha256": "1846fce43d3da32ece3636ef900b3bc5ba650bf620a4802d5e52610c5321052a"
+        },
+        "encode-receipt.json": {
+          "bytes": 587,
+          "sha256": "25c44afa2d4ea3f50cb635d9c2ab718e125f7a1d5ea6b644b62f132e4a9863b5"
+        },
+        "encoded-check.base64.txt": {
+          "bytes": 203893,
+          "sha256": "c616316fe2891de7156c0abd2b6563804be673a65b5bfb7037b8d797d1bac5bd"
+        },
+        "encoded-check.jpg": {
+          "bytes": 152917,
+          "sha256": "ec49aa95df4ee817534ccdd796002f6d2c11a8cd3af2f3a05a20d45c915d4eac"
+        },
+        "graphics-receipt.json": {
+          "bytes": 18543,
+          "sha256": "2d8064feb06444af67a9b72b8d7140c4bafedd8681c18c6def79be1b92da521c"
+        },
+        "short.mp4": {
+          "bytes": 2950981,
+          "sha256": "7a4a55a120a248717f25b66fcdafe3c36a637a26b92ab3cddc2caf381cf7a34f"
+        },
+        "timed.json": {
+          "bytes": 5469,
+          "sha256": "a35de1f269e8b8ec76688189f38f12fecf93875614b999032c00d2f57b8e10e2"
+        },
+        "voice-receipt.json": {
+          "bytes": 556,
+          "sha256": "97e7df563c53542c3555039a1f0b7a761b28966cbfcb4a478c6a3265686c0fdd"
+        }
+      },
+      "receipt_sha256": "1f61a0d6596673fe1d9b09316b3737511889d13b29aaee0f31cbdd112e7d8f97",
+      "receipt_uses_current_global_manifest": true,
+      "verification": {
+        "audio_codec": "aac",
+        "audio_hz": 48000,
+        "bytes": 2950981,
+        "caption_cues": 16,
+        "caption_timing": "phrase estimates within verified scene narration",
+        "channels": 2,
+        "course_title": "CASOS · DINERO Y PRISIÓN",
+        "decoded_peak_db": -3.756563,
+        "encoded_contact_sha256": "ec49aa95df4ee817534ccdd796002f6d2c11a8cd3af2f3a05a20d45c915d4eac",
+        "encoded_sample_frames": [
+          92,
+          265,
+          464,
+          675,
+          863
+        ],
+        "faststart": true,
+        "film": "es-case-05",
+        "film_sha256": "1cd19260829910bebe281512c9d98cd41d6b5ba2f6af4c7de13fa5001d62f275",
+        "fps": 24,
+        "full_decode_pass": true,
+        "height": 1920,
+        "language": "es",
+        "lesson": null,
+        "manifest_sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da",
+        "module": "Fondos estatales",
+        "no_spend": true,
+        "original_schematic_art": true,
+        "part": 5,
+        "prerequisites": [
+          1,
+          14
+        ],
+        "release_id": "course-cases-20261203",
+        "render_context_sha256": "c53d090d4c04528d71861bb4f78359d99ec79b2ed08ae86f88f98b7b443fa84d",
+        "renderer_sha256": "32596de20bc191b8ec4333490b87786c15f7dd8620e1ce0c3029e41f68235f66",
+        "scenes": 5,
+        "schema": "prison-money-course/1",
+        "seconds": 39.208333,
+        "srt_sha256": "64678eeefdf012245b597b375ded503e33bbcbbacdd0f3ae7c88df7680127ad5",
+        "synthetic_narration": true,
+        "title": "Florida: bienestar y reparaciones",
+        "total": 5,
+        "video_codec": "h264",
+        "video_sha256": "7a4a55a120a248717f25b66fcdafe3c36a637a26b92ab3cddc2caf381cf7a34f",
+        "voice": {
+          "language": "es",
+          "name": "ef_dora",
+          "speed": 1.03
+        },
+        "vtt_sha256": "068ad5295ff6b851dd6aa02a1f79aee7b2f54f940f98592bd63241e0c3017973",
+        "width": 1080
+      }
+    }
+  ],
+  "rosters": [],
+  "scenes": 50,
+  "schema": "prison-money-course-production/1",
+  "seconds_max": 40.666667,
+  "seconds_min": 34.5,
+  "sources": 25,
+  "status": "complete",
+  "synthetic_narration": true,
+  "total_per_language": 5,
+  "unchanged_film_receipts_reused": 0,
+  "verification_reuse_rule": "Existing full decodes are reused only when the current film content hash, series branding context, renderer hash, and current artifact hashes match the original verification receipt. Original manifest provenance is retained."
+}

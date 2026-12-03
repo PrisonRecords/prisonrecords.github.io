@@ -1,0 +1,172 @@
+[
+  {
+    "body": "Union Parish, Louisiana · an authorized transfer",
+    "cite": "UPDC · Aug 11, 2026 · p. 2",
+    "dur": 3.25,
+    "head": "Welfare pays for accounting?",
+    "id": "01",
+    "narration_seconds": 2.8481666666666667,
+    "narration_text": "Why would inmate welfare money cover a jail’s bookkeeping?",
+    "source_id": [
+      "UPAUG26"
+    ],
+    "speak": "Why would inmate welfare money cover a jail’s bookkeeping?",
+    "start": 0.0,
+    "visual": {
+      "caption": "Follow the authorized route",
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Inmate welfare"
+        },
+        {
+          "icon": "law",
+          "label": "Accounting bill"
+        }
+      ]
+    },
+    "wav": "e68d448e3cefa68a4d59b19f8d947c1e.wav"
+  },
+  {
+    "body": "Kenneth Folden & Company · stated work-release accounting rate",
+    "cite": "UPDC · Jan 20, 2026 · pp. 1–2",
+    "dur": 11.958333333333334,
+    "head": "$190 × monthly headcount",
+    "id": "02",
+    "narration_seconds": 11.541333333333334,
+    "narration_text": "Union Parish’s January 2026 minutes give Kenneth Folden and Company’s work-release accounting fee: one hundred ninety dollars times the average monthly participant count.",
+    "source_id": [
+      "UPJAN26"
+    ],
+    "speak": "Union Parish’s January 2026 minutes give Kenneth Folden and Company’s work-release accounting fee: one hundred ninety dollars times the average monthly participant count.",
+    "start": 3.25,
+    "visual": {
+      "caption": "Reported monthly fee formula",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$190 × average",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "Kenneth Folden & Company"
+        },
+        {
+          "icon": "worker",
+          "label": "Average participants"
+        }
+      ]
+    },
+    "wav": "8d1b85dbc4b48146c574cce4e3a82616.wav"
+  },
+  {
+    "body": "Pilgreen moved · Hutto seconded · three present approved unanimously",
+    "cite": "UPDC · Aug 11, 2026; LA SOS",
+    "dur": 8.791666666666666,
+    "head": "Who approved the transfer?",
+    "id": "03",
+    "narration_seconds": 8.384,
+    "narration_text": "Republicans Nathan Pilgreen and Glenn Hutto moved and seconded the August transfer. The three commissioners present approved unanimously.",
+    "source_id": [
+      "UPAUG26",
+      "UPPARTY23"
+    ],
+    "speak": "Republicans Nathan Pilgreen and Glenn Hutto moved and seconded the August transfer. The three commissioners present approved unanimously.",
+    "start": 15.208333333333334,
+    "visual": {
+      "caption": "Party labels: 2023 election filings",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Nathan Pilgreen · R"
+        },
+        {
+          "icon": "official",
+          "label": "Glenn Hutto · R"
+        },
+        {
+          "icon": "official",
+          "label": "Dusty Gates · R"
+        }
+      ]
+    },
+    "wav": "4c2e2a363f1abe70847a5a6a15b9e072.wav"
+  },
+  {
+    "body": "Inmate Welfare → UPDC operating fund · monthly authorization",
+    "cite": "UPDC · Aug 11, 2026 · p. 2",
+    "dur": 6.291666666666667,
+    "head": "25% of the accounting bill",
+    "id": "04",
+    "narration_seconds": 5.906875,
+    "narration_text": "Inmate welfare would transfer a quarter of the accounting invoice into jail operations every month.",
+    "source_id": [
+      "UPAUG26"
+    ],
+    "speak": "Inmate welfare would transfer a quarter of the accounting invoice into jail operations every month.",
+    "start": 24.0,
+    "visual": {
+      "caption": "Of the invoice · transfer authorized",
+      "edges": [
+        {
+          "from": 0,
+          "label": "Authorized",
+          "money": false,
+          "status": "authorized",
+          "to": 1
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Inmate welfare"
+        },
+        {
+          "icon": "company",
+          "label": "Jail operations"
+        }
+      ]
+    },
+    "wav": "03959fba490ec402ebc9d1b86f5b674a.wav"
+  },
+  {
+    "body": "Invoices, completed transfers and onward payments remain unverified.",
+    "cite": "UPDC · Jan + Aug 2026 · limits",
+    "dur": 7.5,
+    "head": "Authorization is not payment",
+    "id": "05",
+    "narration_seconds": 7.10125,
+    "narration_text": "That is authorization. These minutes do not prove payments or one-hundred-ninety-dollar deductions from workers’ wages.",
+    "source_id": [
+      "UPJAN26",
+      "UPAUG26"
+    ],
+    "speak": "That is authorization. These minutes do not prove payments or one-hundred-ninety-dollar deductions from workers’ wages.",
+    "start": 30.291666666666668,
+    "visual": {
+      "caption": "No wage deduction established",
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Authorization"
+        },
+        {
+          "icon": "law",
+          "label": "Payment proof?"
+        }
+      ]
+    },
+    "wav": "f572fc91e2050c2697c8a24816d3741d.wav"
+  }
+]

@@ -29,3 +29,7 @@ Each lesson answers one question and shows its sources. Follow the order or choo
 [Plain-language glossary](../GLOSSARY.md) · [Sources and documents](../SOURCES.md) · [Publication status](../PUBLICATION.md) · [Repository home](../../README.md)
 
 Narration is synthetic. Original illustrations are schematic, not footage of the events. Captions follow phrases rather than exact word-level alignment.
+
+## New Case Files
+
+[Five new cases in English](../../cases/en/README.md) · [Español](../../cases/es/README.md) · [Publication status](../../cases/PUBLICATION.md). Each case links to the relevant core lessons.

@@ -1,0 +1,170 @@
+{
+  "key": "es-case-05",
+  "language": "es",
+  "part": 5,
+  "total": 5,
+  "module": "Fondos estatales",
+  "title": "Florida: bienestar y reparaciones",
+  "topic_id": "florida-welfare-repairs",
+  "target_seconds": [
+    35,
+    45
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "head": "¿Quién paga las reparaciones?",
+      "body": "Florida · prisiones operadas por empresas · año fiscal 2026–27",
+      "speak": "¿Quién paga las reparaciones de una prisión operada por una empresa? Florida puede usar el fondo de bienestar de presos.",
+      "cite": "Florida · §945.215(3); partida 727",
+      "source_id": [
+        "FLSTAT26",
+        "FLBUD26"
+      ],
+      "visual": {
+        "kind": "question",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "Reparar la prisión"
+          },
+          {
+            "icon": "coin",
+            "label": "Fondo de bienestar"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Una decisión de financiación pública"
+      }
+    },
+    {
+      "id": "02",
+      "head": "Varias fuentes. Un fondo.",
+      "body": "Ganancias netas de tiendas · comisiones telefónicas · cargos al operador",
+      "speak": "El fondo reúne ganancias netas de tiendas, comisiones telefónicas y cargos de mantenimiento descontados a los operadores.",
+      "cite": "Florida · §945.215(3)(b)1–2",
+      "source_id": [
+        "FLSTAT26",
+        "FLLAW26"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "store",
+            "label": "Tiendas y teléfono"
+          },
+          {
+            "icon": "company",
+            "label": "Descuentos al operador"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Varias fuentes; sin atribuir cada dólar"
+      }
+    },
+    {
+      "id": "03",
+      "head": "DeSantis firmó la ley",
+      "body": "Ron DeSantis (R) · firmada 22 mayo · vigente desde 1 julio 2026",
+      "speak": "El gobernador republicano Ron DeSantis firmó la ley, aprobada por unanimidad con ambos partidos. Entró en vigor el primero de julio de 2026.",
+      "cite": "HB 913 · votos; ley 2026-111",
+      "source_id": [
+        "FLLAW26",
+        "FLHB913",
+        "FLHOUSEVOTE",
+        "FLSENATEVOTE",
+        "FLGOV"
+      ],
+      "visual": {
+        "kind": "vote",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Ron DeSantis · R"
+          },
+          {
+            "icon": "law",
+            "label": "HB 913"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "metric": "105–0 / 34–0",
+        "caption": "Cámara / Senado · ambos partidos; sin votos en contra"
+      }
+    },
+    {
+      "id": "04",
+      "head": "$5 millones para reparaciones",
+      "body": "Presupuesto 2026–27 · partida 727 · gasto autorizado",
+      "speak": "El presupuesto 2026–27 autoriza cinco millones de dólares de ese fondo para reembolsar mantenimiento y reparaciones.",
+      "cite": "Ley 2026-232 · PDF p. 182 · 727",
+      "source_id": [
+        "FLBUD26"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Fondo de bienestar"
+          },
+          {
+            "icon": "company",
+            "label": "Reembolso de reparaciones"
+          }
+        ],
+        "caption": "Presupuesto autorizado · no total pagado",
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": false,
+            "status": "authorized",
+            "label": "Autorizado"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "head": "¿Qué compró ese dinero?",
+      "body": "Un presupuesto no prueba pagos realizados ni ganancias de la empresa.",
+      "speak": "Autorizar un presupuesto no demuestra que se pagó todo. Hay que vincular cada pago a su factura y al trabajo realizado.",
+      "cite": "Alcance del presupuesto; control propuesto",
+      "source_id": [
+        "FLBUD26",
+        "FLSTAT26"
+      ],
+      "visual": {
+        "kind": "oversight",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Pago y factura"
+          },
+          {
+            "icon": "company",
+            "label": "Trabajo realizado"
+          }
+        ],
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Comprobar el pago y el beneficio"
+      }
+    }
+  ],
+  "prerequisites": [
+    1,
+    14
+  ],
+  "finding": "Florida’s contractor-operated welfare fund combines several receipt sources. The 2026 law defines its uses, and FY2026–27 budget item 727 appropriates $5 million for private-prison repair reimbursement.",
+  "finding_es": "El fondo de bienestar de las prisiones operadas por contratistas en Florida reúne varias fuentes. La ley de 2026 define sus usos y la partida 727 del presupuesto 2026–27 autoriza $5 millones para reembolsar reparaciones de prisiones privadas.",
+  "claim_limits": "The 2026 law also limits spending to reintegration and environmental improvements. It passed 105–0 in the House and 34–0 in the Senate, with members of both parties voting yes; 12 House and 5 Senate members did not vote. The repair appropriation is authority, not proof of full payment or company profit. The pooled fund does not trace a particular family’s purchase to a particular reimbursement. The separate GEO voucher in the evidence companion is not classified as a payment against this repair appropriation.",
+  "claim_limits_es": "La ley de 2026 también limita los usos a reinserción y mejoras ambientales. Se aprobó 105–0 en la Cámara y 34–0 en el Senado, con votos de ambos partidos; 12 representantes y 5 senadores no votaron. La partida autoriza gasto: no demuestra que se pagara todo ni ganancias empresariales. Un fondo común no permite atribuir una compra familiar concreta a un reembolso. El comprobante separado de GEO del anexo no está clasificado como pago de esta partida de reparaciones.",
+  "narration_word_count": 97
+}
