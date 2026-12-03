@@ -10,6 +10,10 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/landry/es/01/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt) · [Transcripción](transcript.txt)
 
+[Ver en TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715213068430560513)
+
+[Ver publicación en X](https://twitter.com/geethecat/status/2128620351512793508)
+
 ## Cómo encaja
 
 Fundamentos: [Parte 3](../../../course/es/03/README.md) · [Parte 8](../../../course/es/08/README.md) · [Parte 9](../../../course/es/09/README.md) · [Parte 16](../../../course/es/16/README.md) · [Parte 17](../../../course/es/17/README.md)

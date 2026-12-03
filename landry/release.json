@@ -39,8 +39,8 @@
     },
     {
       "path": "en/01/README.md",
-      "bytes": 5159,
-      "sha256": "eaed516176b6402c8a9fde0c8f1527334beb8d5006e9d866e56b9cea575458c2"
+      "bytes": 5324,
+      "sha256": "e4ecde05ca4a5b51d2bb416cbd2e7ac824408195d60c755665e7cc378c0332b0"
     },
     {
       "path": "en/01/scenes.json",
@@ -94,8 +94,8 @@
     },
     {
       "path": "en/02/README.md",
-      "bytes": 4889,
-      "sha256": "c41839823dd82c33a04081a4bd544ea69a935e10f9a917a796fda854e16253ce"
+      "bytes": 4953,
+      "sha256": "206dd5987cf0f74d9873dc04c5d7863ed20c0198faeeb2219c1d15a3202f01e0"
     },
     {
       "path": "en/02/scenes.json",
@@ -149,8 +149,8 @@
     },
     {
       "path": "en/03/README.md",
-      "bytes": 4411,
-      "sha256": "aebf2c14d59cdf3cbb2b95a625a8ab98230f501ad29c9a5b61728ef3d2c5a579"
+      "bytes": 4525,
+      "sha256": "d51068dc54dbdcd65b5bd0f5b623db642118e79ec46b28cabdf7ee4af6b315a5"
     },
     {
       "path": "en/03/scenes.json",
@@ -204,8 +204,8 @@
     },
     {
       "path": "en/04/README.md",
-      "bytes": 4870,
-      "sha256": "7fc8e8f45f22700704ffa1415f4020abe30157a8e227e544dfb4c3083deb044b"
+      "bytes": 4934,
+      "sha256": "77563dd27fb69a28b860747f7fc54660d99b0e5685d8d92739d42a34845147b7"
     },
     {
       "path": "en/04/scenes.json",
@@ -259,8 +259,8 @@
     },
     {
       "path": "en/05/README.md",
-      "bytes": 4997,
-      "sha256": "02e9866776dc01ddd5af62a1f5d9ab66206a0076dea5bd281e5963ad3e99b53e"
+      "bytes": 5061,
+      "sha256": "e8bff0d7140d6095bed228d8875d955441d1a8cde0634cd34af0ca3ea3a8fdc5"
     },
     {
       "path": "en/05/scenes.json",
@@ -314,8 +314,8 @@
     },
     {
       "path": "en/06/README.md",
-      "bytes": 5536,
-      "sha256": "2f3668bbf3da1a27c6da84588c43437e00904ed948412dedcd5de8702ed2941a"
+      "bytes": 5600,
+      "sha256": "7862a749a7822620e8c1ab4610bb16c54da13724dde7ca52bc0535eaf10b8ffd"
     },
     {
       "path": "en/06/scenes.json",
@@ -369,8 +369,8 @@
     },
     {
       "path": "en/07/README.md",
-      "bytes": 5551,
-      "sha256": "59af9dcc2355e31d421ce488d539c1a20d8adb688c27f58a24a0a1469843a508"
+      "bytes": 5615,
+      "sha256": "1cac031df72fe516fee9bc983bc07eb7e83be889ae47dabe6f8f006f021ada9a"
     },
     {
       "path": "en/07/scenes.json",
@@ -399,8 +399,8 @@
     },
     {
       "path": "en/README.md",
-      "bytes": 2370,
-      "sha256": "a9e4b0f6c7303aff2a77bd5f4127e4657c27845cbc2c86d260e37bd1cfa2457d"
+      "bytes": 2520,
+      "sha256": "71f9a648ef54d1d0da689ab9914432e5e6b81067d59b3cba92d8dcc95fe49abb"
     },
     {
       "path": "es/01/captions.srt",
@@ -429,8 +429,8 @@
     },
     {
       "path": "es/01/README.md",
-      "bytes": 5235,
-      "sha256": "2abfeb274fea56140a44aafe698286fc0bed3acd0368c074064e526d5d15059f"
+      "bytes": 5404,
+      "sha256": "eaeccfc2bf94a01bb63e1a0ee00fc18f84f0abce90a5c95fdd781065dc29ef89"
     },
     {
       "path": "es/01/scenes.json",
@@ -484,8 +484,8 @@
     },
     {
       "path": "es/02/README.md",
-      "bytes": 5060,
-      "sha256": "2fa46aa4c157004c0654d9a2c9a4a297b615baf13be8d2266347de90f0519609"
+      "bytes": 5125,
+      "sha256": "80d5453b6bb457f453250889a87656307d93ba799cdb7d778f38d261d9004d0a"
     },
     {
       "path": "es/02/scenes.json",
@@ -539,8 +539,8 @@
     },
     {
       "path": "es/03/README.md",
-      "bytes": 4550,
-      "sha256": "aa0d22f65158a4807bbfaebf411d852f74e008073e5dda1a2dc1146c5adb411e"
+      "bytes": 4666,
+      "sha256": "0c598703cd1333a3eb971111ff238a825ba6440a6b3ce75e96447f386c74c09a"
     },
     {
       "path": "es/03/scenes.json",
@@ -594,8 +594,8 @@
     },
     {
       "path": "es/04/README.md",
-      "bytes": 5019,
-      "sha256": "30577b7f5b8600fd7ea81a3ad53687b184e8c338de9e66f1c9a5a5cfe2081c3f"
+      "bytes": 5084,
+      "sha256": "9a7da6602a1c9e962e2b3c6df3598394e28b5d669e82efd292f81ccbb94815bb"
     },
     {
       "path": "es/04/scenes.json",
@@ -649,8 +649,8 @@
     },
     {
       "path": "es/05/README.md",
-      "bytes": 5221,
-      "sha256": "c90c9669b3ef8c5c85dce228f258368934a79d10f38cda6726a9ccdbb715785b"
+      "bytes": 5286,
+      "sha256": "ebdb52e80296999d6fc1dec83e09f94d78ee27375a865c5aa75c9aa5dd20bf45"
     },
     {
       "path": "es/05/scenes.json",
@@ -704,8 +704,8 @@
     },
     {
       "path": "es/06/README.md",
-      "bytes": 5674,
-      "sha256": "2ffc0cda24158438fe2df93a2a3933f5bbd04502dbf692a9192a01fc25773314"
+      "bytes": 5739,
+      "sha256": "3095cf2e5b6050889de7bffdc71878a076eec73d4a097632c925982e6be65be7"
     },
     {
       "path": "es/06/scenes.json",
@@ -759,8 +759,8 @@
     },
     {
       "path": "es/07/README.md",
-      "bytes": 5779,
-      "sha256": "2536a30a61192481492e71abc0dce316a9123074c96d716cb1850b72cfe13baa"
+      "bytes": 5844,
+      "sha256": "299d2722f7c14064be3d223af11c56ae3cea196f1214844c5add282102128183"
     },
     {
       "path": "es/07/scenes.json",
@@ -789,8 +789,8 @@
     },
     {
       "path": "es/README.md",
-      "bytes": 2379,
-      "sha256": "08868333981e35c5c408d0e60f1dcd259a79393c3f76a7d40571773c33a5f521"
+      "bytes": 2525,
+      "sha256": "308ba39fef21babeb1880d1984f3661a4900a3aa6afed1287a3e8e07c67d1436"
     },
     {
       "path": "evidence/act-277-2024.pdf",
@@ -969,13 +969,13 @@
     },
     {
       "path": "publication.json",
-      "bytes": 126,
-      "sha256": "cd0b653029b8679793130f7309ff3d3b9e72a26dbee3fbac09673948ec470ab3"
+      "bytes": 3738,
+      "sha256": "7e40219da0898f8b874557e0b79da523e87cabf3b2929ae0bcee03941e177ea7"
     },
     {
       "path": "PUBLICATION.md",
-      "bytes": 2025,
-      "sha256": "0dd29ed92cf400856ce3f5024da5eb05a6bb3926f9c8a2e77b356505cedb802a"
+      "bytes": 2365,
+      "sha256": "d1de5297d87af2f6689a29cfc384097f32027d38339ee7b15a0ab0cca617db1a"
     },
     {
       "path": "README.md",
@@ -994,8 +994,8 @@
     },
     {
       "path": "x-publication.json",
-      "bytes": 97,
-      "sha256": "fe1cf1733f94264b6b77416d737ddcd22bcffb9c46d87ad5e280946069cca02f"
+      "bytes": 2235,
+      "sha256": "03a60ee1d5f4b449457ba460ffe01d6247dc633449a069438f7e23721c25cfff"
     }
   ]
 }

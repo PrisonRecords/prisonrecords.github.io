@@ -10,6 +10,10 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/landry/en/01/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt) · [Transcript](transcript.txt)
 
+[Watch on TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715211533453626630)
+
+[View X post](https://x.com/2090847156039012352/status/2128620207245533239)
+
 ## How this connects
 
 Foundations: [Part 3](../../../course/en/03/README.md) · [Part 8](../../../course/en/08/README.md) · [Part 9](../../../course/en/09/README.md) · [Part 16](../../../course/en/16/README.md) · [Part 17](../../../course/en/17/README.md)

@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/landry/es/04/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt) · [Transcripción](transcript.txt)
 
+Programado en TikTok: **2026-12-10T20:00:00** (America/Denver).
+
 ## Cómo encaja
 
 Fundamentos: [Parte 12](../../../course/es/12/README.md) · [Parte 16](../../../course/es/16/README.md)

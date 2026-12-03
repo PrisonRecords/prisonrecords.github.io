@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/landry/en/05/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt) · [Transcript](transcript.txt)
 
+Scheduled on TikTok: **2026-12-11T14:00:00** (America/Denver).
+
 ## How this connects
 
 Foundations: [Part 15](../../../course/en/15/README.md) · [Part 17](../../../course/en/17/README.md)
