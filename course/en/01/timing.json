@@ -1,0 +1,158 @@
+[
+  {
+    "body": "Public decisions created markets in custody.",
+    "cite": "National Archives; NPS",
+    "dur": 5.458333333333333,
+    "head": "A business built over time",
+    "id": "01",
+    "narration_seconds": 5.077333333333334,
+    "narration_text": "Private custody did not start with today’s president. Its roots go back generations.",
+    "source_id": [
+      "XIII",
+      "NPS"
+    ],
+    "speak": "Private custody did not start with today’s president. Its roots go back generations.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Public decisions"
+        },
+        {
+          "icon": "company",
+          "label": "Private business"
+        }
+      ]
+    },
+    "wav": "aa04329dc9df301ebc7090ea601c949f.wav"
+  },
+  {
+    "body": "Slavery abolished; punishment after conviction excepted.",
+    "cite": "13 th Amendment; NPS",
+    "dur": 7.625,
+    "head": "1865: the exception",
+    "id": "02",
+    "narration_seconds": 7.232,
+    "narration_text": "The Thirteenth Amendment left a punishment exception. After the Civil War, states leased prisoners’ forced labor to businesses.",
+    "source_id": [
+      "XIII",
+      "NPS"
+    ],
+    "speak": "The Thirteenth Amendment left a punishment exception. After the Civil War, states leased prisoners’ forced labor to businesses.",
+    "start": 5.458333333333333,
+    "visual": {
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Punishment exception"
+        },
+        {
+          "icon": "person",
+          "label": "Forced labor"
+        }
+      ]
+    },
+    "wav": "6654889d18260339f0264d2ac750ee49.wav"
+  },
+  {
+    "body": "CCA, now CoreCivic · Houston immigration facility",
+    "cite": "CoreCivic 2017 report · PDF 6",
+    "dur": 7.125,
+    "head": "1984: private detention",
+    "id": "03",
+    "narration_seconds": 6.72,
+    "narration_text": "By 1984, CCA, now Core Civic, had a federal immigration detention contract in Houston.",
+    "source_id": [
+      "CCA84"
+    ],
+    "speak": "By 1984, CCA, now CoreCivic, had a federal immigration detention contract in Houston.",
+    "start": 13.083333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Federal contract"
+        },
+        {
+          "icon": "company",
+          "label": "CCA / CoreCivic"
+        }
+      ]
+    },
+    "wav": "653068ac25df33315a447740d7d8e59f.wav"
+  },
+  {
+    "body": "Buddy Roemer · Democrat at the time",
+    "cite": "Act 360; House history",
+    "dur": 8.166666666666666,
+    "head": "1989: Louisiana contracts",
+    "id": "04",
+    "narration_seconds": 7.785125,
+    "narration_text": "Louisiana authorized private prison contracts in 1989, during Democratic Governor Buddy Roemer’s administration.",
+    "source_id": [
+      "ACT360",
+      "LA_CONTRACTS",
+      "ROEMER"
+    ],
+    "speak": "Louisiana authorized private prison contracts in 1989, during Democratic Governor Buddy Roemer’s administration.",
+    "start": 20.208333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Act 360 · 1989"
+        },
+        {
+          "icon": "company",
+          "label": "Private contracts"
+        }
+      ]
+    },
+    "wav": "be626c841cb3614019b2de19ede9076c.wav"
+  },
+  {
+    "body": "Bill Clinton · Democrat · bipartisan crime bill",
+    "cite": "1994 Act · §§20101–20103",
+    "dur": 10.166666666666666,
+    "head": "1994: more prison capacity",
+    "id": "05",
+    "narration_seconds": 9.749333333333333,
+    "narration_text": "Democrat Bill Clinton’s 1994 crime law funded prison construction. The business grew through public choices, across decades and parties.",
+    "source_id": [
+      "CRIME94",
+      "CLINTON94"
+    ],
+    "speak": "Democrat Bill Clinton’s 1994 crime law funded prison construction. The business grew through public choices, across decades and parties.",
+    "start": 28.375,
+    "visual": {
+      "caption": "Construction grants were not limited to private prisons.",
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Bill Clinton · D"
+        },
+        {
+          "icon": "bed",
+          "label": "Prison construction"
+        }
+      ]
+    },
+    "wav": "d3bac3119086b77030e0bf8601b09fe0.wav"
+  }
+]

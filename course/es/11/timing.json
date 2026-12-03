@@ -1,0 +1,180 @@
+[
+  {
+    "body": "Regina Barrow · demócrata · 29 de febrero de 2024",
+    "cite": "Enmienda 360 · Feb 29, 2024",
+    "dur": 7.125,
+    "head": "Se propuso una excepción",
+    "id": "01",
+    "narration_seconds": 6.741333333333333,
+    "narration_text": "La senadora demócrata Regina Barrow propuso una excepción a la nueva prohibición de libertad condicional en Luisiana.",
+    "source_id": [
+      "AMEND360",
+      "PARTIES"
+    ],
+    "speak": "La senadora demócrata Regina Barrow propuso una excepción a la nueva prohibición de libertad condicional en Luisiana.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Regina Barrow · D"
+        },
+        {
+          "icon": "law",
+          "label": "Enmienda 360"
+        }
+      ]
+    },
+    "wav": "a81f66edfd533006f69108c80fd22867.wav"
+  },
+  {
+    "body": "Ciertas víctimas de abuso presas por actos de defensa propia",
+    "cite": "Enmienda 360 · texto",
+    "dur": 8.541666666666666,
+    "head": "¿A quién cubría?",
+    "id": "02",
+    "narration_seconds": 8.128,
+    "narration_text": "Cubría a ciertas víctimas de abuso encarceladas por hechos derivados de defenderse de su agresor. Cumplir los requisitos no garantizaba salir.",
+    "source_id": [
+      "AMEND360"
+    ],
+    "speak": "Cubría a ciertas víctimas de abuso encarceladas por hechos derivados de defenderse de su agresor. Cumplir los requisitos no garantizaba salir.",
+    "start": 7.125,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "person",
+          "label": "Víctimas que calificaran"
+        },
+        {
+          "icon": "law",
+          "label": "Acceso a libertad condicional"
+        }
+      ]
+    },
+    "wav": "91e0f89d278c03dc3f20363318b2cb24.wav"
+  },
+  {
+    "body": "Sus nombres aparecen aquí y en el registro de fuentes.",
+    "cite": "Votación oficial 71; Directorio del Senado",
+    "dur": 8.0,
+    "head": "26 republicanos votaron NO",
+    "id": "03",
+    "min_duration": 8,
+    "narration_seconds": 6.762666666666667,
+    "narration_text": "Veintiséis senadores republicanos votaron no. Estos son sus nombres. La enmienda perdió, trece votos contra veintiséis.",
+    "roster": [
+      "Cameron Henry",
+      "Mark Abraham",
+      "Robert Allain III",
+      "Adam Bass",
+      "Stewart Cathey Jr.",
+      "Heather Cloud",
+      "Patrick Connick",
+      "Jean-Paul Coussan",
+      "Rick Edmonds",
+      "Mike Fesi",
+      "Franklin Foil",
+      "Bob Hensgens",
+      "Caleb Kleinpeter"
+    ],
+    "roster_title": "Votaron NO · Republicanos",
+    "source_id": [
+      "VOTE360",
+      "PARTIES"
+    ],
+    "speak": "Veintiséis senadores republicanos votaron no. Estos son sus nombres. La enmienda perdió, trece votos contra veintiséis.",
+    "start": 15.666666666666666,
+    "visual": {
+      "caption": "Sus nombres aparecen aquí y en el registro de fuentes.",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "13 SÍ / 26 NO",
+      "nodes": []
+    },
+    "wav": "2f197a4b962e56c325c358d699235839.wav"
+  },
+  {
+    "body": "Los 26 votos en contra fueron republicanos.",
+    "cite": "Votación oficial 71; Directorio del Senado",
+    "dur": 8.0,
+    "head": "Los demás votos en contra",
+    "id": "04",
+    "min_duration": 8,
+    "narration_seconds": 5.269333333333333,
+    "narration_text": "Los once demócratas votaron sí. Se sumaron los republicanos Valarie Hodges y Beth Mizell.",
+    "roster": [
+      "Eddie Lambert",
+      "Patrick McMath",
+      "Blake Miguez",
+      "Gregory Miller",
+      "Jay Morris",
+      "Bob Owen",
+      "Thomas Pressly",
+      "Mike Reese",
+      "Alan Seabaugh",
+      "Jeremy Stine",
+      "Kirk Talbot",
+      "Bill Wheat",
+      "Glen Womack"
+    ],
+    "roster_title": "Votaron NO · Republicanos",
+    "source_id": [
+      "VOTE360",
+      "PARTIES"
+    ],
+    "speak": "Los once demócratas votaron sí. Se sumaron los republicanos Valarie Hodges y Beth Mizell.",
+    "start": 23.666666666666664,
+    "visual": {
+      "caption": "Los 26 votos en contra fueron republicanos.",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "11 D + 2 R votaron SÍ",
+      "nodes": []
+    },
+    "wav": "ab243f63af6bcf0d4f8d344e372d99fe.wav"
+  },
+  {
+    "body": "SÍ: Hodges (R), Mizell (R) y los once demócratas",
+    "cite": "Votación oficial 71 · Feb 29, 2024",
+    "dur": 7.25,
+    "head": "Nombres, partidos y votos",
+    "id": "05",
+    "narration_seconds": 6.848,
+    "narration_text": "Es una votación registrada; no significa que todos los republicanos votaran igual. La lista completa está en GitHub.",
+    "source_id": [
+      "VOTE360",
+      "PARTIES"
+    ],
+    "speak": "Es una votación registrada; no significa que todos los republicanos votaran igual. La lista completa está en GitHub.",
+    "start": 31.666666666666664,
+    "visual": {
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Barrow · D"
+        },
+        {
+          "icon": "official",
+          "label": "Hodges · R"
+        },
+        {
+          "icon": "official",
+          "label": "Mizell · R"
+        }
+      ]
+    },
+    "wav": "a8e32f4f7198427b25db55c957c616fb.wav"
+  }
+]

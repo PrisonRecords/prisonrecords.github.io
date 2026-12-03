@@ -1,0 +1,174 @@
+[
+  {
+    "body": "The prison shop is another money stream.",
+    "cite": "LLA 2016 · printed p 12",
+    "dur": 6.375,
+    "head": "Earn outside. Spend inside.",
+    "id": "01",
+    "narration_seconds": 5.982,
+    "narration_text": "Earn a paycheck outside prison. Then buy from the prison shop. The money can flow back to the program.",
+    "source_id": [
+      "TWP16"
+    ],
+    "speak": "Earn a paycheck outside prison. Then buy from the prison shop. The money can flow back to the program.",
+    "start": 0.0,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "worker",
+          "label": "Earned wages"
+        },
+        {
+          "icon": "store",
+          "label": "Commissary shop"
+        }
+      ]
+    },
+    "wav": "b45abde3329a6285cae741878f5b2c87.wav"
+  },
+  {
+    "body": "Louisiana work release · calendar 2015",
+    "cite": "LLA 2016 · Exhibit 7",
+    "dur": 8.5,
+    "head": "$4.1 million at the shop",
+    "id": "02",
+    "narration_seconds": 8.085333333333333,
+    "narration_text": "Louisiana’s audit of 2015 work-release programs recorded four point one million dollars in commissary purchases.",
+    "source_id": [
+      "TWP16",
+      "TWP16_SUMMARY"
+    ],
+    "speak": "Louisiana’s audit of 2015 work-release programs recorded four point one million dollars in commissary purchases.",
+    "start": 6.375,
+    "visual": {
+      "caption": "Receipts, not profit · CY 2015",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$4.1million",
+      "nodes": [
+        {
+          "icon": "worker",
+          "label": "Workers’ earnings"
+        },
+        {
+          "icon": "store",
+          "label": "Commissary sales"
+        }
+      ]
+    },
+    "wav": "20595595133e05ebc93d5e4ae46a02bc.wav"
+  },
+  {
+    "body": "According to Corrections management",
+    "cite": "LLA 2016 · printed pp 11–12",
+    "dur": 7.833333333333333,
+    "head": "Shop profits supported costs",
+    "id": "03",
+    "narration_seconds": 7.424,
+    "narration_text": "Corrections officials told auditors that shop profits helped pay operating costs. Workers had already paid room and board.",
+    "source_id": [
+      "TWP16"
+    ],
+    "speak": "Corrections officials told auditors that shop profits helped pay operating costs. Workers had already paid room and board.",
+    "start": 14.875,
+    "visual": {
+      "caption": "Agency explanation recorded in audit",
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "store",
+          "label": "Shop profits"
+        },
+        {
+          "icon": "bed",
+          "label": "Operating expenses"
+        }
+      ]
+    },
+    "wav": "504d38cb4f0d997d032356d908ee00e4.wav"
+  },
+  {
+    "body": "55% had savings below $1,000 · FY 2015 releases",
+    "cite": "LLA 2016 · printed p 12",
+    "dur": 6.125,
+    "head": "Many left with little saved",
+    "id": "04",
+    "narration_seconds": 5.738666666666667,
+    "narration_text": "Among people released that fiscal year, fifty-five percent had savings below one thousand dollars.",
+    "source_id": [
+      "TWP16"
+    ],
+    "speak": "Among people released that fiscal year, fifty-five percent had savings below one thousand dollars.",
+    "start": 22.708333333333332,
+    "visual": {
+      "caption": "FY 2015 release cohort; different denominator from sales total",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "55%",
+      "nodes": [
+        {
+          "icon": "worker",
+          "label": "2,718 released"
+        },
+        {
+          "icon": "family",
+          "label": "1,482 below $1,000"
+        }
+      ]
+    },
+    "wav": "4dd67c169db15bd77cfead0be351af3d.wav"
+  },
+  {
+    "body": "Sales totals do not reveal markups or food-service quality.",
+    "cite": "LLA 2016 · scope and findings",
+    "dur": 7.083333333333333,
+    "head": "Prices need their own proof",
+    "id": "05",
+    "narration_seconds": 6.677333333333333,
+    "narration_text": "Those are receipts from public and private programs. Prices, food quality and owner profits need their own records.",
+    "source_id": [
+      "TWP16"
+    ],
+    "speak": "Those are receipts from public and private programs. Prices, food quality and owner profits need their own records.",
+    "start": 28.833333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "store",
+          "label": "Actual prices?"
+        },
+        {
+          "icon": "law",
+          "label": "Contract and invoices"
+        }
+      ]
+    },
+    "wav": "c34895567f0512c3cf5f0669627a44a5.wav"
+  }
+]

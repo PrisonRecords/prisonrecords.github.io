@@ -1,0 +1,168 @@
+[
+  {
+    "body": "Louisiana ethics-board changes · 2024–2025",
+    "cite": "Acts 591 and 301",
+    "dur": 6.083333333333333,
+    "head": "Who chooses the watchdog?",
+    "id": "01",
+    "narration_seconds": 5.696,
+    "narration_text": "The people being watched can help choose the watchdog. Louisiana changed that system in two steps.",
+    "source_id": [
+      "ETHICS24",
+      "ETHICS25"
+    ],
+    "speak": "The people being watched can help choose the watchdog. Louisiana changed that system in two steps.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Public officials"
+        },
+        {
+          "icon": "law",
+          "label": "Ethics board"
+        }
+      ]
+    },
+    "wav": "3d637d5f605ec3136f336bbde13dbca5.wav"
+  },
+  {
+    "body": "Blake Miguez (R) bill / Jeff Landry (R) signature",
+    "cite": "Act 591; SB 497 history",
+    "dur": 9.75,
+    "head": "2024: outside list removed",
+    "id": "02",
+    "narration_seconds": 9.365333333333334,
+    "narration_text": "Republican Blake Miguez’s law, signed by Republican Governor Jeff Landry, removed university presidents’ nomination list for ethics-board appointments.",
+    "source_id": [
+      "ETHICS24",
+      "ETHICS24_HISTORY",
+      "MIGUEZ",
+      "LANDRY"
+    ],
+    "speak": "Republican Blake Miguez’s law, signed by Republican Governor Jeff Landry, removed university presidents’ nomination list for ethics-board appointments.",
+    "start": 6.083333333333333,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Miguez · R"
+        },
+        {
+          "icon": "official",
+          "label": "Landry · R"
+        },
+        {
+          "icon": "law",
+          "label": "Nomination rules"
+        }
+      ]
+    },
+    "wav": "35ca254851ebd29e259d81a1514cfd7f.wav"
+  },
+  {
+    "body": "The governor already had a majority before.",
+    "cite": "Act 591 · resumedigest",
+    "dur": 7.291666666666667,
+    "head": "15 seats. 9 governor picks.",
+    "id": "03",
+    "narration_seconds": 6.890666666666666,
+    "narration_text": "The board grew to fifteen seats, including nine governor-appointed members. The governor already had a majority before.",
+    "source_id": [
+      "ETHICS24"
+    ],
+    "speak": "The board grew to fifteen seats, including nine governor-appointed members. The governor already had a majority before.",
+    "start": 15.833333333333332,
+    "visual": {
+      "caption": "The governor already had a majority before.",
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "metric": "9 /15",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "9 governor appointments"
+        },
+        {
+          "icon": "law",
+          "label": "15 total seats"
+        }
+      ]
+    },
+    "wav": "6394c694e4d9b5968cba0bbd3b117b95.wav"
+  },
+  {
+    "body": "Beau Beaullieu (R) bill / Landry (R) signature",
+    "cite": "Act 301 · pp 15–16; HB 674 history",
+    "dur": 8.25,
+    "head": "2025: ten YES votes needed",
+    "id": "04",
+    "narration_seconds": 7.8293333333333335,
+    "narration_text": "Republican Beau Beaullieu’s 2025 law, also signed by Landry, required two-thirds approval to investigate.",
+    "source_id": [
+      "ETHICS25",
+      "ETHICS25_HISTORY",
+      "BEAULLIEU"
+    ],
+    "speak": "Republican Beau Beaullieu’s 2025 law, also signed by Landry, required two-thirds approval to investigate.",
+    "start": 23.125,
+    "visual": {
+      "caption": "Beau Beaullieu (R) bill / Landry (R) signature",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "10 /15 YES",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Beaullieu · R"
+        },
+        {
+          "icon": "law",
+          "label": "Investigation vote"
+        }
+      ]
+    },
+    "wav": "54ad95ec3f3baa17317fd7313a5e7737.wav"
+  },
+  {
+    "body": "Full 15-member board · appointment ≠ guaranteed vote",
+    "cite": "Act 301 · pp 15–16",
+    "dur": 7.875,
+    "head": "Six NO votes can stop it",
+    "id": "05",
+    "narration_seconds": 7.466666666666667,
+    "narration_text": "On a full board, six no votes can block an investigation. Appointments do not prove how anyone voted in a particular case.",
+    "source_id": [
+      "ETHICS25"
+    ],
+    "speak": "On a full board, six no votes can block an investigation. Appointments do not prove how anyone voted in a particular case.",
+    "start": 31.375,
+    "visual": {
+      "caption": "Blocking minority arithmetic; no claimedvote rigging",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "6 NO",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "6 NO votes"
+        },
+        {
+          "icon": "law",
+          "label": "Investigation blocked"
+        }
+      ]
+    },
+    "wav": "4fd9489093ebec9d3d5f93785ca622bf.wav"
+  }
+]

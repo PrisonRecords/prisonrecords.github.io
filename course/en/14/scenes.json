@@ -1,0 +1,163 @@
+{
+  "key": "en-14",
+  "language": "en",
+  "part": 14,
+  "total": 17,
+  "module": "Money inside",
+  "title": "A paycheck spent inside",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "Earn outside. Spend inside.",
+      "body": "The prison shop is another money stream.",
+      "speak": "Earn a paycheck outside prison. Then buy from the prison shop. The money can flow back to the program.",
+      "cite": "LLA 2016 · printed p 12",
+      "source_id": [
+        "TWP16"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "worker",
+            "label": "Earned wages"
+          },
+          {
+            "icon": "store",
+            "label": "Commissary shop"
+          }
+        ],
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "head": "$4.1 million at the shop",
+      "body": "Louisiana work release · calendar 2015",
+      "speak": "Louisiana’s audit of 2015 work-release programs recorded four point one million dollars in commissary purchases.",
+      "cite": "LLA 2016 · Exhibit 7",
+      "source_id": [
+        "TWP16",
+        "TWP16_SUMMARY"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "worker",
+            "label": "Workers’ earnings"
+          },
+          {
+            "icon": "store",
+            "label": "Commissary sales"
+          }
+        ],
+        "metric": "$4.1million",
+        "caption": "Receipts, not profit · CY 2015",
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "03",
+      "head": "Shop profits supported costs",
+      "body": "According to Corrections management",
+      "speak": "Corrections officials told auditors that shop profits helped pay operating costs. Workers had already paid room and board.",
+      "cite": "LLA 2016 · printed pp 11–12",
+      "source_id": [
+        "TWP16"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "store",
+            "label": "Shop profits"
+          },
+          {
+            "icon": "bed",
+            "label": "Operating expenses"
+          }
+        ],
+        "caption": "Agency explanation recorded in audit",
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "head": "Many left with little saved",
+      "body": "55% had savings below $1,000 · FY 2015 releases",
+      "speak": "Among people released that fiscal year, fifty-five percent had savings below one thousand dollars.",
+      "cite": "LLA 2016 · printed p 12",
+      "source_id": [
+        "TWP16"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "worker",
+            "label": "2,718 released"
+          },
+          {
+            "icon": "family",
+            "label": "1,482 below $1,000"
+          }
+        ],
+        "metric": "55%",
+        "caption": "FY 2015 release cohort; different denominator from sales total",
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "05",
+      "head": "Prices need their own proof",
+      "body": "Sales totals do not reveal markups or food-service quality.",
+      "speak": "Those are receipts from public and private programs. Prices, food quality and owner profits need their own records.",
+      "cite": "LLA 2016 · scope and findings",
+      "source_id": [
+        "TWP16"
+      ],
+      "visual": {
+        "kind": "question",
+        "nodes": [
+          {
+            "icon": "store",
+            "label": "Actual prices?"
+          },
+          {
+            "icon": "law",
+            "label": "Contract and invoices"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ],
+  "finding": "Auditor documentedcommissary purchases, agency-statedoperating-costuseofprofits, andlowrelease-savingscohort.",
+  "claim_limits": "No family-fundedpurchaseamountclaimed;thesecommissarypurchasescamefromearnings. No fooddeprivationcausation orcommonvendorownership claim. CYsalesandFYreleasesdonotformindividualmatchedcohort. DatedRichwoodvendorlistbelongsincompanion only.",
+  "companion_sources": [
+    "RICHWOOD_VENDORS24"
+  ],
+  "narration_word_count": 83
+}

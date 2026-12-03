@@ -1,0 +1,165 @@
+{
+  "key": "en-08",
+  "language": "en",
+  "part": 8,
+  "total": 17,
+  "module": "State power",
+  "title": "CoreCivic’s link to a governor",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "The same company, state work",
+      "body": "Tennessee · Governor Bill Lee · Republican",
+      "speak": "CoreCivic’s business reaches state governments, too. Take Tennessee’s Republican Governor Bill Lee.",
+      "cite": "CoreCivic South Central announcement; TN records",
+      "source_id": [
+        "TN-COMPANY",
+        "TN-AWARD",
+        "TN-PARTY"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "CoreCivic"
+          },
+          {
+            "icon": "official",
+            "label": "Tennessee · Bill Lee R"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "head": "$49,000 in PAC contributions",
+      "body": "Selected Lee campaign records · 2018 and 2022 elections",
+      "speak": "Records for his twenty eighteen and twenty twenty-two campaigns list forty-nine thousand dollars from CoreCivic’s political action committee.",
+      "cite": "Tennessee campaign filings · selected rows",
+      "source_id": [
+        "TN-CAMPAIGN"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "CoreCivic PAC"
+          },
+          {
+            "icon": "coin",
+            "label": "$49,000"
+          },
+          {
+            "icon": "official",
+            "label": "Lee’s campaign"
+          }
+        ],
+        "metric": "$49,000",
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          }
+        ],
+        "caption": "Lee campaign receipts · 2018 + 2022"
+      }
+    },
+    {
+      "id": "03",
+      "head": "A three-year prison contract",
+      "body": "South Central · July 2025–June 2028 · budget $168,067,000",
+      "speak": "In May twenty twenty-five, Tennessee approved a three-year CoreCivic prison contract budgeted at about one hundred sixty-eight million dollars.",
+      "cite": "State Building Commission · May 8, 2025 · pp 5–6",
+      "source_id": [
+        "TN-AWARD"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Tennessee"
+          },
+          {
+            "icon": "law",
+            "label": "Three-year contract"
+          },
+          {
+            "icon": "company",
+            "label": "CoreCivic"
+          }
+        ],
+        "metric": "$168.067M budget",
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Approved budget · three-year award"
+      }
+    },
+    {
+      "id": "04",
+      "head": "Who approved the award?",
+      "body": "Only one proposal. Commission approved. Bill Lee was absent.",
+      "speak": "Only CoreCivic submitted a proposal. Lee was absent; the State Building Commission approved the award.",
+      "cite": "Commission minutes · p 1 and pp 5–6",
+      "source_id": [
+        "TN-AWARD"
+      ],
+      "visual": {
+        "kind": "vote",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "State Building Commission"
+          },
+          {
+            "icon": "law",
+            "label": "Approved award"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "05",
+      "head": "A documented connection",
+      "body": "Campaign receipts and a contract are distinct records.",
+      "speak": "These are campaign contributions and a public contract, not proof the donations bought the deal.",
+      "cite": "Campaign records; Commission minutes",
+      "source_id": [
+        "TN-CAMPAIGN",
+        "TN-AWARD"
+      ],
+      "visual": {
+        "kind": "question",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Campaign receipts"
+          },
+          {
+            "icon": "law",
+            "label": "Public contract"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ]
+}

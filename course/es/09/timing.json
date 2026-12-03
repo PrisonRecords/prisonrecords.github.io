@@ -1,0 +1,179 @@
+[
+  {
+    "body": "Campaña de Jeff Landry · 24 de mayo de 2023",
+    "cite": "Informe de Landry 122217",
+    "dur": 7.458333333333333,
+    "head": "$20,000 en un solo día",
+    "id": "01",
+    "narration_seconds": 7.04,
+    "narration_text": "Cuatro empresas. Cinco mil dólares cada una. Un día. La campaña del republicano Jeff Landry declaró veinte mil dólares.",
+    "source_id": [
+      "GIFTS23",
+      "LANDRY"
+    ],
+    "speak": "Cuatro empresas. Cinco mil dólares cada una. Un día. La campaña del republicano Jeff Landry declaró veinte mil dólares.",
+    "start": 0.0,
+    "visual": {
+      "caption": "Aportes declarados a la campaña · 24 de mayo de 2023",
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "ledger",
+      "layout": "linear",
+      "metric": "$20,000",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "4 donantes"
+        },
+        {
+          "icon": "official",
+          "label": "Campaña de Landry"
+        }
+      ]
+    },
+    "wav": "eb06493e22003b2d95cad9eb021f3860.wav"
+  },
+  {
+    "body": "Correct Solutions LLC · LaSalle Correctional Center LLC",
+    "cite": "Informe 122217 · PDF 127, 324",
+    "dur": 4.666666666666667,
+    "head": "Donantes 1 y 2",
+    "id": "02",
+    "narration_seconds": 4.245333333333333,
+    "narration_text": "Entre los donantes estaban Correct Solutions y La Salle Correctional Center.",
+    "source_id": [
+      "GIFTS23"
+    ],
+    "speak": "Entre los donantes estaban Correct Solutions y LaSalle Correctional Center.",
+    "start": 7.458333333333333,
+    "visual": {
+      "caption": "Correct Solutions LLC · LaSalle Correctional Center LLC",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$5,000 cada una",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "Correct Solutions LLC"
+        },
+        {
+          "icon": "company",
+          "label": "LaSalle Correctional Center LLC"
+        }
+      ]
+    },
+    "wav": "f9af20d2341827bcb6fbdbcb62f3f599.wav"
+  },
+  {
+    "body": "Richwood Correctional Center LLC · Winn Correctional Center LLC",
+    "cite": "Informe 122217 · PDF 457, 577",
+    "dur": 8.0,
+    "head": "Donantes 3 y 4",
+    "id": "03",
+    "narration_seconds": 7.616,
+    "narration_text": "Richwood Correctional Center y Winn Correctional Center también dieron cinco mil cada una, el veinticuatro de mayo de dos mil veintitrés.",
+    "source_id": [
+      "GIFTS23"
+    ],
+    "speak": "Richwood Correctional Center y Winn Correctional Center también dieron cinco mil cada una, el veinticuatro de mayo de 2023.",
+    "start": 12.125,
+    "visual": {
+      "caption": "Richwood Correctional Center LLC · Winn Correctional Center LLC",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$5,000 cada una",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "Richwood Correctional Center LLC"
+        },
+        {
+          "icon": "company",
+          "label": "Winn Correctional Center LLC"
+        }
+      ]
+    },
+    "wav": "d7bf0f516f05700ded9a472a9d27ae0e.wav"
+  },
+  {
+    "body": "Declaración de Correct Solutions ante un regulador en 2013",
+    "cite": "Declaración Tennessee 2013 · PDF 8",
+    "dur": 5.958333333333333,
+    "head": "Un vínculo documentado",
+    "id": "04",
+    "narration_seconds": 5.568,
+    "narration_text": "Según su declaración ante un regulador, los dueños de La Salle Management crearon Correct Solutions.",
+    "source_id": [
+      "CS13"
+    ],
+    "speak": "Según su declaración ante un regulador, los dueños de LaSalle Management crearon Correct Solutions.",
+    "start": 20.125,
+    "visual": {
+      "caption": "Vínculo histórico de creación; no es una transferencia de dinero",
+      "edges": [
+        {
+          "from": 0,
+          "label": "crearon",
+          "money": false,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "ownership",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "Dueños de LaSalle Management"
+        },
+        {
+          "icon": "company",
+          "label": "Correct Solutions"
+        }
+      ]
+    },
+    "wav": "31a29a730fc9c02bff8bf6e328b44b7f.wav"
+  },
+  {
+    "body": "Los aportes no prueban un pago personal.",
+    "cite": "Informe de campaña; Acts 6–7",
+    "dur": 7.041666666666667,
+    "head": "Dinero para la campaña",
+    "id": "05",
+    "narration_seconds": 6.656,
+    "narration_text": "Son aportes de campaña. No prueban pagos personales ni que una donación comprara una ley. Sigue: las reglas de salida.",
+    "source_id": [
+      "GIFTS23",
+      "ACT6",
+      "ACT7"
+    ],
+    "speak": "Son aportes de campaña. No prueban pagos personales ni que una donación comprara una ley. Sigue: las reglas de salida.",
+    "start": 26.083333333333332,
+    "visual": {
+      "caption": "Registros separados; no prueban una compra de votos",
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Campaña"
+        },
+        {
+          "icon": "law",
+          "label": "Decisiones públicas"
+        }
+      ]
+    },
+    "wav": "05c9698539a39e343b082dae87a18519.wav"
+  }
+]

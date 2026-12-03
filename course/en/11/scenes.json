@@ -1,0 +1,166 @@
+{
+  "key": "en-11",
+  "language": "en",
+  "part": 11,
+  "total": 17,
+  "module": "State power",
+  "title": "Who voted against the exception?",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "An exception was proposed",
+      "body": "Regina Barrow · Democrat · February 29, 2024",
+      "speak": "Democratic Senator Regina Barrow proposed an exception to Louisiana’s new parole ban.",
+      "cite": "Amendment 360 · Feb 29, 2024",
+      "source_id": [
+        "AMEND360",
+        "PARTIES"
+      ],
+      "visual": {
+        "kind": "vote",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Regina Barrow · D"
+          },
+          {
+            "icon": "law",
+            "label": "Amendment 360"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "head": "What did it cover?",
+      "body": "Certain abuse survivors imprisoned after self-defense",
+      "speak": "It covered certain abuse survivors imprisoned for offenses arising from self-defense against their abusers. Eligibility would not guarantee release.",
+      "cite": "Amendment 360 · text",
+      "source_id": [
+        "AMEND360"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "person",
+            "label": "Qualifying survivors"
+          },
+          {
+            "icon": "law",
+            "label": "Parole eligibility"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "03",
+      "head": "26 Republicans voted NO",
+      "body": "Full names appear here and in the source record.",
+      "speak": "Twenty-six Republican senators voted no. These are their names. The amendment failed, thirteen votes to twenty-six.",
+      "cite": "Official roll call 71; Senate directory",
+      "source_id": [
+        "VOTE360",
+        "PARTIES"
+      ],
+      "visual": {
+        "kind": "vote",
+        "nodes": [],
+        "metric": "13 YES /26 NO",
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Full names appear here and in the source record."
+      },
+      "roster": [
+        "Cameron Henry",
+        "Mark Abraham",
+        "Robert Allain III",
+        "Adam Bass",
+        "Stewart Cathey Jr.",
+        "Heather Cloud",
+        "Patrick Connick",
+        "Jean-Paul Coussan",
+        "Rick Edmonds",
+        "Mike Fesi",
+        "Franklin Foil",
+        "Bob Hensgens",
+        "Caleb Kleinpeter"
+      ],
+      "roster_title": "Voted NO · Republican",
+      "min_duration": 8
+    },
+    {
+      "id": "04",
+      "head": "The remaining NO votes",
+      "body": "All 26 opposition votes were Republican.",
+      "speak": "All eleven Democrats voted yes. Republicans Valarie Hodges and Beth Mizell joined them.",
+      "cite": "Official roll call 71; Senate directory",
+      "source_id": [
+        "VOTE360",
+        "PARTIES"
+      ],
+      "visual": {
+        "kind": "vote",
+        "nodes": [],
+        "metric": "11 D +2 R voted YES",
+        "layout": "parallel",
+        "edges": [],
+        "caption": "All 26 opposition votes were Republican."
+      },
+      "roster": [
+        "Eddie Lambert",
+        "Patrick McMath",
+        "Blake Miguez",
+        "Gregory Miller",
+        "Jay Morris",
+        "Bob Owen",
+        "Thomas Pressly",
+        "Mike Reese",
+        "Alan Seabaugh",
+        "Jeremy Stine",
+        "Kirk Talbot",
+        "Bill Wheat",
+        "Glen Womack"
+      ],
+      "roster_title": "Voted NO · Republican",
+      "min_duration": 8
+    },
+    {
+      "id": "05",
+      "head": "Names. Parties. Their votes.",
+      "body": "YES: Valarie Hodges (R), Beth Mizell (R), all 11 Democrats",
+      "speak": "This is an actual recorded vote—not a claim that every Republican took the same side. The complete roll call is on GitHub.",
+      "cite": "Official roll call 71 · Feb 29, 2024",
+      "source_id": [
+        "VOTE360",
+        "PARTIES"
+      ],
+      "visual": {
+        "kind": "vote",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Barrow · D"
+          },
+          {
+            "icon": "official",
+            "label": "Hodges · R"
+          },
+          {
+            "icon": "official",
+            "label": "Mizell · R"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ],
+  "finding": "13–26rejection ofBarrowamendment360, all26naysRepublican,11Democrats+2Republicansyes.",
+  "claim_limits": "This is a parole-eligibility amendment, not an automatic-release vote or the separate2021SB16phaseout. No party-wide collective accusation.",
+  "narration_word_count": 82
+}

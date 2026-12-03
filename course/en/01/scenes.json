@@ -1,0 +1,144 @@
+{
+  "key": "en-01",
+  "language": "en",
+  "part": 1,
+  "total": 17,
+  "module": "Origins and decisions",
+  "title": "How custody became a business",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "A business built over time",
+      "body": "Public decisions created markets in custody.",
+      "speak": "Private custody did not start with today’s president. Its roots go back generations.",
+      "cite": "National Archives; NPS",
+      "source_id": [
+        "XIII",
+        "NPS"
+      ],
+      "visual": {
+        "kind": "timeline",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Public decisions"
+          },
+          {
+            "icon": "company",
+            "label": "Private business"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "head": "1865: the exception",
+      "body": "Slavery abolished; punishment after conviction excepted.",
+      "speak": "The Thirteenth Amendment left a punishment exception. After the Civil War, states leased prisoners’ forced labor to businesses.",
+      "cite": "13 th Amendment; NPS",
+      "source_id": [
+        "XIII",
+        "NPS"
+      ],
+      "visual": {
+        "kind": "timeline",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Punishment exception"
+          },
+          {
+            "icon": "person",
+            "label": "Forced labor"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "03",
+      "head": "1984: private detention",
+      "body": "CCA, now CoreCivic · Houston immigration facility",
+      "speak": "By 1984, CCA, now CoreCivic, had a federal immigration detention contract in Houston.",
+      "cite": "CoreCivic 2017 report · PDF 6",
+      "source_id": [
+        "CCA84"
+      ],
+      "visual": {
+        "kind": "timeline",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Federal contract"
+          },
+          {
+            "icon": "company",
+            "label": "CCA / CoreCivic"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "04",
+      "head": "1989: Louisiana contracts",
+      "body": "Buddy Roemer · Democrat at the time",
+      "speak": "Louisiana authorized private prison contracts in 1989, during Democratic Governor Buddy Roemer’s administration.",
+      "cite": "Act 360; House history",
+      "source_id": [
+        "ACT360",
+        "LA_CONTRACTS",
+        "ROEMER"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Act 360 · 1989"
+          },
+          {
+            "icon": "company",
+            "label": "Private contracts"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "05",
+      "head": "1994: more prison capacity",
+      "body": "Bill Clinton · Democrat · bipartisan crime bill",
+      "speak": "Democrat Bill Clinton’s 1994 crime law funded prison construction. The business grew through public choices, across decades and parties.",
+      "cite": "1994 Act · §§20101–20103",
+      "source_id": [
+        "CRIME94",
+        "CLINTON94"
+      ],
+      "visual": {
+        "kind": "timeline",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Bill Clinton · D"
+          },
+          {
+            "icon": "bed",
+            "label": "Prison construction"
+          }
+        ],
+        "caption": "Construction grants were not limited to private prisons.",
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ],
+  "finding": "A historically bounded sequence of policy decisions, not a claim of one continuous corporation or conspiracy.",
+  "claim_limits": "Convict leasing existed before1865. Federal immigration detention and criminal punishment are distinct systems. Roemer was a Democrat in1989. The1994 grants were not exclusively private-prison funding.",
+  "narration_word_count": 76
+}

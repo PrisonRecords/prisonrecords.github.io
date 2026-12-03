@@ -1,0 +1,175 @@
+[
+  {
+    "body": "Georgia · Irwin detention operator",
+    "cite": "Barahona · Doc 81 · pp 12–15",
+    "dur": 7.5,
+    "head": "Follow an actual fee",
+    "id": "01",
+    "narration_seconds": 7.104,
+    "narration_text": "Here is a money route the court record actually shows. Start with Georgia’s Irwin detention operator, La Salle Southeast.",
+    "source_id": [
+      "FEE25"
+    ],
+    "speak": "Here is a money route the court record actually shows. Start with Georgia’s Irwin detention operator, LaSalle Southeast.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "flow",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "bed",
+          "label": "Irwin, Georgia"
+        },
+        {
+          "icon": "company",
+          "label": "LaSalle Southeast LLC"
+        }
+      ]
+    },
+    "wav": "222236262841d70d5077f808b5236007.wav"
+  },
+  {
+    "body": "Accounting and support fee",
+    "cite": "Barahona · Doc 81 · pp 14–15",
+    "dur": 7.666666666666667,
+    "head": "Operator pays management",
+    "id": "02",
+    "narration_seconds": 7.274666666666667,
+    "narration_text": "It paid La Salle Management for accounting and support. Management handled bills and payroll using the operator’s funds.",
+    "source_id": [
+      "FEE25"
+    ],
+    "speak": "It paid LaSalle Management for accounting and support. Management handled bills and payroll using the operator’s funds.",
+    "start": 7.5,
+    "visual": {
+      "caption": "Documented fee route · amount not disclosed",
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        },
+        {
+          "from": 1,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 2
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "LaSalle Southeast LLC"
+        },
+        {
+          "icon": "coin",
+          "label": "Service fee"
+        },
+        {
+          "icon": "company",
+          "label": "LaSalle Management"
+        }
+      ]
+    },
+    "wav": "d6c2d0b1b1e3ae4da2c622885283ab24.wav"
+  },
+  {
+    "body": "Two legal owners · equal shares",
+    "cite": "Barahona · Doc 81 · pp 12–13",
+    "dur": 10.458333333333334,
+    "head": "Who owns management?",
+    "id": "03",
+    "narration_seconds": 10.048,
+    "narration_text": "The management company had two equal owners: McConnell Southeast Corrections L L C and P. H. Temple Family Interests, a limited partnership.",
+    "source_id": [
+      "FEE25"
+    ],
+    "speak": "The management company had two equal owners: McConnell Southeast Corrections LLC and P. H. Temple Family Interests, a limited partnership.",
+    "start": 15.166666666666668,
+    "visual": {
+      "caption": "Ownership links are not cash transfers",
+      "edges": [],
+      "kind": "ownership",
+      "layout": "equal-owners",
+      "metric": "50% each",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "McConnell Southeast Corrections LLC"
+        },
+        {
+          "icon": "company",
+          "label": "P. H. Temple Family Interests LP"
+        }
+      ]
+    },
+    "wav": "afe6eac03c0c9b0001fa627410f06a42.wav"
+  },
+  {
+    "body": "Fee amount and owner payouts are absent here.",
+    "cite": "Barahona · Doc 81",
+    "dur": 5.958333333333333,
+    "head": "Where the trail stops",
+    "id": "04",
+    "narration_seconds": 5.546666666666667,
+    "narration_text": "The ruling does not disclose the fee amount or final owner payouts. Those need separate records.",
+    "source_id": [
+      "FEE25"
+    ],
+    "speak": "The ruling does not disclose the fee amount or final owner payouts. Those need separate records.",
+    "start": 25.625,
+    "visual": {
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Fee amount?"
+        },
+        {
+          "icon": "family",
+          "label": "Owner payouts?"
+        }
+      ]
+    },
+    "wav": "2f43ee1fe2d59a0a04e2365c1ab0a510.wav"
+  },
+  {
+    "body": "Georgia fee ≠ Louisiana daily-payment total",
+    "cite": "Barahona; Louisiana fiscal note",
+    "dur": 7.416666666666667,
+    "head": "Keep the money routes clear",
+    "id": "05",
+    "narration_seconds": 7.018666666666666,
+    "narration_text": "Do not add the same dollar twice. This Georgia fee is not a proven continuation of Louisiana’s daily payments.",
+    "source_id": [
+      "FEE25",
+      "COST24"
+    ],
+    "speak": "Do not add the same dollar twice. This Georgia fee is not a proven continuation of Louisiana’s daily payments.",
+    "start": 31.583333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Separate payment routes"
+        },
+        {
+          "icon": "law",
+          "label": "Separate records"
+        }
+      ]
+    },
+    "wav": "9c9d1c5a615fc06c23b716f64be0c160.wav"
+  }
+]

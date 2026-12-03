@@ -1,0 +1,152 @@
+{
+  "key": "en-16",
+  "language": "en",
+  "part": 16,
+  "total": 17,
+  "module": "Accountability",
+  "title": "Vetoed in 2020. Law in 2024.",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "Two companies. Shared owners.",
+      "body": "When can they share legal responsibility?",
+      "speak": "Related companies may share owners, offices and bookkeeping. When can a court treat them as one?",
+      "cite": "Act 277; Edwards veto",
+      "source_id": [
+        "ACT277",
+        "VETO20"
+      ],
+      "visual": {
+        "kind": "ownership",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "Company A"
+          },
+          {
+            "icon": "company",
+            "label": "Company B"
+          }
+        ],
+        "caption": "Illustration, not an allegation about named companies",
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "head": "2020: Edwards said NO",
+      "body": "Thomas Pressly (R) bill / John Bel Edwards (D) veto",
+      "speak": "In 2020, Republican Thomas Pressly proposed limiting that. Democratic Governor John Bel Edwards vetoed it, warning about shell companies escaping debts.",
+      "cite": "HB 313; June 12, 2020 veto",
+      "source_id": [
+        "HB313",
+        "VETO20",
+        "PRESSLY",
+        "EDWARDS"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Pressly · R"
+          },
+          {
+            "icon": "official",
+            "label": "Edwards · D"
+          },
+          {
+            "icon": "law",
+            "label": "Veto"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "03",
+      "head": "2024: Pressly brought it back",
+      "body": "SB 10 passed 99–0 House / 37–0 Senate",
+      "speak": "Pressly returned in 2024. Both chambers passed it unanimously. Republican Governor Jeff Landry signed it.",
+      "cite": "SB 10 history · May 28, 2024",
+      "source_id": [
+        "SB10",
+        "PRESSLY",
+        "LANDRY"
+      ],
+      "visual": {
+        "kind": "vote",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Pressly · R"
+          },
+          {
+            "icon": "official",
+            "label": "Landry · R"
+          }
+        ],
+        "metric": "99–0 /37–0",
+        "caption": "Bipartisan passage; no opposition votes",
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "04",
+      "head": "What Act 277 changed",
+      "body": "Shared-business features alone are not enough.",
+      "speak": "Act 277 says those shared-business features alone cannot erase separate legal identities.",
+      "cite": "Act 277 · §1",
+      "source_id": [
+        "ACT277"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "Separate legal entity"
+          },
+          {
+            "icon": "company",
+            "label": "Separate legal entity"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "05",
+      "head": "A stronger corporate wall",
+      "body": "Prospective from August 1, 2024; other claims remain.",
+      "speak": "Other liability routes remain. This change protects corporate separation; no record here proves a particular company purchased the law.",
+      "cite": "Act 277 · §§1–2",
+      "source_id": [
+        "ACT277",
+        "SB10"
+      ],
+      "visual": {
+        "kind": "oversight",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Aug 1, 2024 forward"
+          },
+          {
+            "icon": "company",
+            "label": "Corporate separation"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ],
+  "finding": "SameRepublicanauthor2020/2024;Democraticveto;Republicansignature;unanimous2024passage;nine-factorstatutorylimitation.",
+  "claim_limits": "Prospective application. Notgeneralimmunity,notspecificprisonlaw,andnotproofofcorruptmotive. Mooreunderlyingevents2015notgovernedmerelybecausetrial2025. Presslyfirmclients/campaigndonorsnotusedwithoutstrongerdirectlink.",
+  "narration_word_count": 83
+}

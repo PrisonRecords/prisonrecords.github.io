@@ -1,0 +1,931 @@
+{
+  "schema": "prison-money-publication-captions/1",
+  "prepared_at": "2026-12-03",
+  "status": "Release metadata; see publication.json for delivery status.",
+  "frozen_manifest_sha256": "8e657eff0801706158d21802d03824a3fa89263e236a0e2d83262d4f6a0de0eb",
+  "playlist_names": {
+    "en": "Prison Money: English",
+    "es": "Prisión y dinero: Español"
+  },
+  "suggested_bio": "Prison money · EN/ES\nhttps://github.com/PrisonRecords/prisonrecords.github.io",
+  "bio_character_count": 77,
+  "github_org_url": "https://github.com/PrisonRecords",
+  "tag_selection": {
+    "basis": "Five relevant educational, documentary, justice and episode-specific tags per caption. No claims of current trend rank or view counts.",
+    "paid_promotion": false,
+    "unrelated_trends": false,
+    "fyp_tags": false
+  },
+  "guidance_sources": [
+    {
+      "title": "TikTok: 5 tips for TikTok creators",
+      "url": "https://newsroom.tiktok.com/5-tips-for-tiktok-creators?lang=en",
+      "checked": "2026-12-03",
+      "used_for": "Relevant hashtags and useful caption context; more hashtags do not guarantee broader reach."
+    },
+    {
+      "title": "TikTok: How TikTok recommends content",
+      "url": "https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content",
+      "checked": "2026-12-03",
+      "used_for": "Hashtags are one content signal; viewer interactions also affect recommendations."
+    },
+    {
+      "title": "TikTok for Business: Grow with TikTok FAQ",
+      "url": "https://www.tiktok.com/business/library/GrowwithTikTok_FAQ_ENG2.pdf",
+      "checked": "2026-12-03",
+      "used_for": "Five relevant hashtags is a published business recommendation, not a guarantee or a universal platform limit."
+    }
+  ],
+  "captions": [
+    {
+      "key": "en-01",
+      "language": "en",
+      "part": 1,
+      "total": 17,
+      "title": "How custody became a business",
+      "first_line": "Part 1/17",
+      "finding": "How did custody become a business? The history runs from forced prison labor to modern contracts—and public choices across parties.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/01/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#HistoryTok",
+        "#CriminalJustice",
+        "#PrisonHistory",
+        "#PrivatePrisons"
+      ],
+      "caption": "Part 1/17\nHow did custody become a business? The history runs from forced prison labor to modern contracts—and public choices across parties.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/01/README.md\nAI narration.\n#LearnOnTikTok #HistoryTok #CriminalJustice #PrisonHistory #PrivatePrisons",
+      "character_count": 330,
+      "source_ids": [
+        "ACT360",
+        "CCA84",
+        "CLINTON94",
+        "CRIME94",
+        "LA_CONTRACTS",
+        "NPS",
+        "ROEMER",
+        "XIII"
+      ]
+    },
+    {
+      "key": "es-01",
+      "language": "es",
+      "part": 1,
+      "total": 17,
+      "title": "Cómo el encierro se volvió negocio",
+      "first_line": "Parte 1/17",
+      "finding": "¿Cómo se volvió negocio el encierro? La historia va del trabajo forzado en prisión a contratos modernos y decisiones públicas de distintos partidos.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/01/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Historia",
+        "#Justicia",
+        "#TrabajoForzado",
+        "#PrisionesPrivadas"
+      ],
+      "caption": "Parte 1/17\n¿Cómo se volvió negocio el encierro? La historia va del trabajo forzado en prisión a contratos modernos y decisiones públicas de distintos partidos.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/01/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Historia #Justicia #TrabajoForzado #PrisionesPrivadas",
+      "character_count": 352,
+      "source_ids": [
+        "ACT360",
+        "CCA84",
+        "CLINTON94",
+        "CRIME94",
+        "LA_CONTRACTS",
+        "NPS",
+        "ROEMER",
+        "XIII"
+      ]
+    },
+    {
+      "key": "en-02",
+      "language": "en",
+      "part": 2,
+      "total": 17,
+      "title": "Who holds the keys?",
+      "first_line": "Part 2/17",
+      "finding": "Who holds the keys? Lawmakers, prosecutors, judges and prison officials make different decisions. ICE detention is a separate civil process.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/02/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Civics",
+        "#CriminalJustice",
+        "#Immigration",
+        "#LegalEducation"
+      ],
+      "caption": "Part 2/17\nWho holds the keys? Lawmakers, prosecutors, judges and prison officials make different decisions. ICE detention is a separate civil process.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/02/README.md\nAI narration.\n#LearnOnTikTok #Civics #CriminalJustice #Immigration #LegalEducation",
+      "character_count": 333,
+      "source_ids": [
+        "PROCESS-COURTS",
+        "PROCESS-DA",
+        "PROCESS-ICE",
+        "PROCESS-PLACEMENT"
+      ]
+    },
+    {
+      "key": "es-02",
+      "language": "es",
+      "part": 2,
+      "total": 17,
+      "title": "¿Quién tiene las llaves?",
+      "first_line": "Parte 2/17",
+      "finding": "¿Quién tiene las llaves? Legisladores, fiscales, jueces y autoridades penitenciarias toman decisiones distintas. La detención de ICE es un proceso civil separado.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/02/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Educacion",
+        "#Justicia",
+        "#Inmigracion",
+        "#Derecho"
+      ],
+      "caption": "Parte 2/17\n¿Quién tiene las llaves? Legisladores, fiscales, jueces y autoridades penitenciarias toman decisiones distintas. La detención de ICE es un proceso civil separado.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/02/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Educacion #Justicia #Inmigracion #Derecho",
+      "character_count": 354,
+      "source_ids": [
+        "PROCESS-COURTS",
+        "PROCESS-DA",
+        "PROCESS-ICE",
+        "PROCESS-PLACEMENT"
+      ]
+    },
+    {
+      "key": "en-03",
+      "language": "en",
+      "part": 3,
+      "total": 17,
+      "title": "Who approved the money?",
+      "first_line": "Part 3/17",
+      "finding": "July 2025: $45 billion for detention capacity through 2029. On the whole bill, all 218 House yes votes were Republican; every Democrat voted no. Funding authority is not money already paid to companies.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/03/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Documentary",
+        "#Immigration",
+        "#GovernmentSpending",
+        "#ICE"
+      ],
+      "caption": "Part 3/17\nJuly 2025: $45 billion for detention capacity through 2029. On the whole bill, all 218 House yes votes were Republican; every Democrat voted no. Funding authority is not money already paid to companies.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/03/README.md\nAI narration.\n#LearnOnTikTok #Documentary #Immigration #GovernmentSpending #ICE",
+      "character_count": 392,
+      "source_ids": [
+        "FED-EO",
+        "FED-HOUSE",
+        "FED-LAW",
+        "FED-SENATE"
+      ]
+    },
+    {
+      "key": "es-03",
+      "language": "es",
+      "part": 3,
+      "total": 17,
+      "title": "¿Quién aprobó el dinero?",
+      "first_line": "Parte 3/17",
+      "finding": "Julio de 2025: $45 mil millones para detención hasta 2029. En la ley completa, los 218 votos a favor de la Cámara fueron republicanos; todos los demócratas votaron no. Autorizar fondos no significa que ya se pagaron a empresas.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/03/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Documental",
+        "#Inmigracion",
+        "#GastoPublico",
+        "#ICE"
+      ],
+      "caption": "Parte 3/17\nJulio de 2025: $45 mil millones para detención hasta 2029. En la ley completa, los 218 votos a favor de la Cámara fueron republicanos; todos los demócratas votaron no. Autorizar fondos no significa que ya se pagaron a empresas.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/03/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Documental #Inmigracion #GastoPublico #ICE",
+      "character_count": 420,
+      "source_ids": [
+        "FED-EO",
+        "FED-HOUSE",
+        "FED-LAW",
+        "FED-SENATE"
+      ]
+    },
+    {
+      "key": "en-04",
+      "language": "en",
+      "part": 4,
+      "total": 17,
+      "title": "A company, a president, $500,000",
+      "first_line": "Part 4/17",
+      "finding": "CoreCivic gave $500,000 to the Trump-Vance inaugural committee on December 19, 2024. Political support and federal business are documented; a purchased deal is not.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/04/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Documentary",
+        "#FollowTheMoney",
+        "#CoreCivic",
+        "#PoliticalMoney"
+      ],
+      "caption": "Part 4/17\nCoreCivic gave $500,000 to the Trump-Vance inaugural committee on December 19, 2024. Political support and federal business are documented; a purchased deal is not.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/04/README.md\nAI narration.\n#LearnOnTikTok #Documentary #FollowTheMoney #CoreCivic #PoliticalMoney",
+      "character_count": 359,
+      "source_ids": [
+        "FED-INAUG",
+        "FED-INAUG-COMPANY",
+        "FED-SEC"
+      ]
+    },
+    {
+      "key": "es-04",
+      "language": "es",
+      "part": 4,
+      "total": 17,
+      "title": "Una empresa, un presidente, $500,000",
+      "first_line": "Parte 4/17",
+      "finding": "CoreCivic dio $500,000 al comité de investidura Trump-Vance el 19 de diciembre de 2024. Hay apoyo político y negocios federales documentados; no se prueba un acuerdo comprado.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/04/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Documental",
+        "#SigueElDinero",
+        "#CoreCivic",
+        "#DineroYPolitica"
+      ],
+      "caption": "Parte 4/17\nCoreCivic dio $500,000 al comité de investidura Trump-Vance el 19 de diciembre de 2024. Hay apoyo político y negocios federales documentados; no se prueba un acuerdo comprado.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/04/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Documental #SigueElDinero #CoreCivic #DineroYPolitica",
+      "character_count": 379,
+      "source_ids": [
+        "FED-INAUG",
+        "FED-INAUG-COMPANY",
+        "FED-SEC"
+      ]
+    },
+    {
+      "key": "en-05",
+      "language": "en",
+      "part": 5,
+      "total": 17,
+      "title": "Empty beds. Real payments.",
+      "first_line": "Part 5/17",
+      "finding": "Empty beds, real cost. GAO estimated about $5 million a month for unused California City capacity in October 2025–April 2026. Estimated cost is not company profit.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/05/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Documentary",
+        "#GovernmentSpending",
+        "#ICE",
+        "#CoreCivic"
+      ],
+      "caption": "Part 5/17\nEmpty beds, real cost. GAO estimated about $5 million a month for unused California City capacity in October 2025–April 2026. Estimated cost is not company profit.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/05/README.md\nAI narration.\n#LearnOnTikTok #Documentary #GovernmentSpending #ICE #CoreCivic",
+      "character_count": 351,
+      "source_ids": [
+        "FED-GAO",
+        "FED-SEC"
+      ]
+    },
+    {
+      "key": "es-05",
+      "language": "es",
+      "part": 5,
+      "total": 17,
+      "title": "Camas vacías. Pagos reales.",
+      "first_line": "Parte 5/17",
+      "finding": "Camas vacías, costo real. GAO estimó unos $5 millones al mes por capacidad sin usar en California City, de octubre de 2025 a abril de 2026. Costo estimado no es ganancia empresarial.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/05/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Documental",
+        "#GastoPublico",
+        "#ICE",
+        "#CoreCivic"
+      ],
+      "caption": "Parte 5/17\nCamas vacías, costo real. GAO estimó unos $5 millones al mes por capacidad sin usar en California City, de octubre de 2025 a abril de 2026. Costo estimado no es ganancia empresarial.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/05/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Documental #GastoPublico #ICE #CoreCivic",
+      "character_count": 373,
+      "source_ids": [
+        "FED-GAO",
+        "FED-SEC"
+      ]
+    },
+    {
+      "key": "en-06",
+      "language": "en",
+      "part": 6,
+      "total": 17,
+      "title": "The public bought it. The company runs it.",
+      "first_line": "Part 6/17",
+      "finding": "The government bought four CoreCivic facilities in 2026; the company kept operating them. It reported about $1.77 billion in accounting gains before income tax. Follow the sale and the service contract.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/06/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Documentary",
+        "#FollowTheMoney",
+        "#CoreCivic",
+        "#GovernmentContracts"
+      ],
+      "caption": "Part 6/17\nThe government bought four CoreCivic facilities in 2026; the company kept operating them. It reported about $1.77 billion in accounting gains before income tax. Follow the sale and the service contract.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/06/README.md\nAI narration.\n#LearnOnTikTok #Documentary #FollowTheMoney #CoreCivic #GovernmentContracts",
+      "character_count": 402,
+      "source_ids": [
+        "FED-SEC"
+      ]
+    },
+    {
+      "key": "es-06",
+      "language": "es",
+      "part": 6,
+      "total": 17,
+      "title": "El gobierno compró. La empresa administra.",
+      "first_line": "Parte 6/17",
+      "finding": "El gobierno compró cuatro centros de CoreCivic en 2026; la empresa siguió operándolos. Declaró unos $1,770 millones de ganancia contable antes de impuestos. Hay que seguir la venta y el contrato de operación.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/06/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Documental",
+        "#SigueElDinero",
+        "#CoreCivic",
+        "#ContratosPublicos"
+      ],
+      "caption": "Parte 6/17\nEl gobierno compró cuatro centros de CoreCivic en 2026; la empresa siguió operándolos. Declaró unos $1,770 millones de ganancia contable antes de impuestos. Hay que seguir la venta y el contrato de operación.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/06/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Documental #SigueElDinero #CoreCivic #ContratosPublicos",
+      "character_count": 414,
+      "source_ids": [
+        "FED-SEC"
+      ]
+    },
+    {
+      "key": "en-07",
+      "language": "en",
+      "part": 7,
+      "total": 17,
+      "title": "Trump’s disclosed CoreCivic investment",
+      "first_line": "Part 7/17",
+      "finding": "Trump’s June 2026 disclosure lists a $15,001–$50,000 CoreCivic purchase. It documents a financial link, not his exact profit or policy motive. Trump Organization says outside managers choose the investments.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/07/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Documentary",
+        "#FinancialDisclosure",
+        "#CoreCivic",
+        "#Trump"
+      ],
+      "caption": "Part 7/17\nTrump’s June 2026 disclosure lists a $15,001–$50,000 CoreCivic purchase. It documents a financial link, not his exact profit or policy motive. Trump Organization says outside managers choose the investments.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/07/README.md\nAI narration.\n#LearnOnTikTok #Documentary #FinancialDisclosure #CoreCivic #Trump",
+      "character_count": 398,
+      "source_ids": [
+        "FED-ANNUAL",
+        "FED-PTR",
+        "FED-RESPONSE",
+        "FED-SEC"
+      ]
+    },
+    {
+      "key": "es-07",
+      "language": "es",
+      "part": 7,
+      "total": 17,
+      "title": "La inversión de Trump en CoreCivic",
+      "first_line": "Parte 7/17",
+      "finding": "La declaración de Trump de junio de 2026 registra una compra de CoreCivic de $15,001–$50,000. Prueba un vínculo financiero, no su ganancia exacta ni el motivo de su política. Trump Organization dice que deciden gestores externos.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/07/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Documental",
+        "#Transparencia",
+        "#CoreCivic",
+        "#Trump"
+      ],
+      "caption": "Parte 7/17\nLa declaración de Trump de junio de 2026 registra una compra de CoreCivic de $15,001–$50,000. Prueba un vínculo financiero, no su ganancia exacta ni el motivo de su política. Trump Organization dice que deciden gestores externos.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/07/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Documental #Transparencia #CoreCivic #Trump",
+      "character_count": 423,
+      "source_ids": [
+        "FED-ANNUAL",
+        "FED-PTR",
+        "FED-RESPONSE",
+        "FED-SEC"
+      ]
+    },
+    {
+      "key": "en-08",
+      "language": "en",
+      "part": 8,
+      "total": 17,
+      "title": "CoreCivic’s link to a governor",
+      "first_line": "Part 8/17",
+      "finding": "Republican Bill Lee’s 2018 and 2022 campaign records list $49,000 from CoreCivic’s PAC. Tennessee approved a roughly $168 million contract in 2025; Lee was absent from that vote. These records do not prove a purchased award.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/08/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Documentary",
+        "#Tennessee",
+        "#CoreCivic",
+        "#CampaignFinance"
+      ],
+      "caption": "Part 8/17\nRepublican Bill Lee’s 2018 and 2022 campaign records list $49,000 from CoreCivic’s PAC. Tennessee approved a roughly $168 million contract in 2025; Lee was absent from that vote. These records do not prove a purchased award.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/08/README.md\nAI narration.\n#LearnOnTikTok #Documentary #Tennessee #CoreCivic #CampaignFinance",
+      "character_count": 415,
+      "source_ids": [
+        "TN-AWARD",
+        "TN-CAMPAIGN",
+        "TN-COMPANY",
+        "TN-PARTY"
+      ]
+    },
+    {
+      "key": "es-08",
+      "language": "es",
+      "part": 8,
+      "total": 17,
+      "title": "CoreCivic y un gobernador",
+      "first_line": "Parte 8/17",
+      "finding": "Las campañas del republicano Bill Lee de 2018 y 2022 registran $49,000 del comité político de CoreCivic. Tennessee aprobó un contrato de unos $168 millones en 2025; Lee no estuvo en esa votación. No se prueba que se comprara el contrato.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/08/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Documental",
+        "#Tennessee",
+        "#CoreCivic",
+        "#FinanciacionElectoral"
+      ],
+      "caption": "Parte 8/17\nLas campañas del republicano Bill Lee de 2018 y 2022 registran $49,000 del comité político de CoreCivic. Tennessee aprobó un contrato de unos $168 millones en 2025; Lee no estuvo en esa votación. No se prueba que se comprara el contrato.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/08/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Documental #Tennessee #CoreCivic #FinanciacionElectoral",
+      "character_count": 443,
+      "source_ids": [
+        "TN-AWARD",
+        "TN-CAMPAIGN",
+        "TN-COMPANY",
+        "TN-PARTY"
+      ]
+    },
+    {
+      "key": "en-09",
+      "language": "en",
+      "part": 9,
+      "total": 17,
+      "title": "Four donors. One day.",
+      "first_line": "Part 9/17",
+      "finding": "Four companies, $5,000 each, one day. Republican Jeff Landry’s campaign reported contributions dated May 24, 2023 totaling $20,000. These are campaign contributions—not documented personal payments or proof of a bought law.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/09/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Documentary",
+        "#Louisiana",
+        "#CampaignFinance",
+        "#JeffLandry"
+      ],
+      "caption": "Part 9/17\nFour companies, $5,000 each, one day. Republican Jeff Landry’s campaign reported contributions dated May 24, 2023 totaling $20,000. These are campaign contributions—not documented personal payments or proof of a bought law.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/09/README.md\nAI narration.\n#LearnOnTikTok #Documentary #Louisiana #CampaignFinance #JeffLandry",
+      "character_count": 415,
+      "source_ids": [
+        "ACT6",
+        "ACT7",
+        "CS13",
+        "GIFTS23",
+        "LANDRY"
+      ]
+    },
+    {
+      "key": "es-09",
+      "language": "es",
+      "part": 9,
+      "total": 17,
+      "title": "Cuatro donantes. Un solo día.",
+      "first_line": "Parte 9/17",
+      "finding": "Cuatro empresas, $5,000 cada una, un día. La campaña del republicano Jeff Landry registró aportes del 24 de mayo de 2023 por $20,000. Son aportes de campaña; no pagos personales documentados ni prueba de una ley comprada.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/09/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Documental",
+        "#Luisiana",
+        "#FinanciacionElectoral",
+        "#JeffLandry"
+      ],
+      "caption": "Parte 9/17\nCuatro empresas, $5,000 cada una, un día. La campaña del republicano Jeff Landry registró aportes del 24 de mayo de 2023 por $20,000. Son aportes de campaña; no pagos personales documentados ni prueba de una ley comprada.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/09/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Documental #Luisiana #FinanciacionElectoral #JeffLandry",
+      "character_count": 427,
+      "source_ids": [
+        "ACT6",
+        "ACT7",
+        "CS13",
+        "GIFTS23",
+        "LANDRY"
+      ]
+    },
+    {
+      "key": "en-10",
+      "language": "en",
+      "part": 10,
+      "total": 17,
+      "title": "Why am I still here?",
+      "first_line": "Part 10/17",
+      "finding": "More time inside can mean higher public cost. Republican Villio’s release bills, signed by Republican Landry in 2024, cover offenses from August 1, 2024. Exceptions and extra qualifying credits remain.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/10/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#CriminalJustice",
+        "#Louisiana",
+        "#Parole",
+        "#PrisonReform"
+      ],
+      "caption": "Part 10/17\nMore time inside can mean higher public cost. Republican Villio’s release bills, signed by Republican Landry in 2024, cover offenses from August 1, 2024. Exceptions and extra qualifying credits remain.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/10/README.md\nAI narration.\n#LearnOnTikTok #CriminalJustice #Louisiana #Parole #PrisonReform",
+      "character_count": 391,
+      "source_ids": [
+        "ACT6",
+        "ACT7",
+        "COST24",
+        "GOODTIME_CURRENT",
+        "LANDRY",
+        "PAROLE_CURRENT",
+        "SIGN2024",
+        "VILLIO"
+      ]
+    },
+    {
+      "key": "es-10",
+      "language": "es",
+      "part": 10,
+      "total": 17,
+      "title": "¿Por qué sigo aquí?",
+      "first_line": "Parte 10/17",
+      "finding": "Más encierro puede aumentar el gasto público. Las leyes de salida de la republicana Villio, firmadas por el republicano Landry en 2024, cubren delitos desde el 1 de agosto de 2024. Quedan excepciones y créditos adicionales.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/10/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Justicia",
+        "#Luisiana",
+        "#LibertadCondicional",
+        "#ReformaPenitenciaria"
+      ],
+      "caption": "Parte 10/17\nMás encierro puede aumentar el gasto público. Las leyes de salida de la republicana Villio, firmadas por el republicano Landry en 2024, cubren delitos desde el 1 de agosto de 2024. Quedan excepciones y créditos adicionales.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/10/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Justicia #Luisiana #LibertadCondicional #ReformaPenitenciaria",
+      "character_count": 436,
+      "source_ids": [
+        "ACT6",
+        "ACT7",
+        "COST24",
+        "GOODTIME_CURRENT",
+        "LANDRY",
+        "PAROLE_CURRENT",
+        "SIGN2024",
+        "VILLIO"
+      ]
+    },
+    {
+      "key": "en-11",
+      "language": "en",
+      "part": 11,
+      "total": 17,
+      "title": "Who voted against the exception?",
+      "first_line": "Part 11/17",
+      "finding": "Who rejected Barrow’s abuse-survivor parole exception on February 29, 2024? 26 Republicans voted no; 11 Democrats and Republicans Hodges and Mizell voted yes. Eligibility would not guarantee release. Full names in the source.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/11/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#CriminalJustice",
+        "#Louisiana",
+        "#Parole",
+        "#VotingRecord"
+      ],
+      "caption": "Part 11/17\nWho rejected Barrow’s abuse-survivor parole exception on February 29, 2024? 26 Republicans voted no; 11 Democrats and Republicans Hodges and Mizell voted yes. Eligibility would not guarantee release. Full names in the source.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/11/README.md\nAI narration.\n#LearnOnTikTok #CriminalJustice #Louisiana #Parole #VotingRecord",
+      "character_count": 415,
+      "source_ids": [
+        "AMEND360",
+        "PARTIES",
+        "VOTE360"
+      ]
+    },
+    {
+      "key": "es-11",
+      "language": "es",
+      "part": 11,
+      "total": 17,
+      "title": "¿Quién rechazó la excepción?",
+      "first_line": "Parte 11/17",
+      "finding": "¿Quién rechazó la excepción de Barrow para ciertas víctimas de abuso el 29 de febrero de 2024? 26 republicanos votaron no; 11 demócratas y las republicanas Hodges y Mizell, sí. Ser elegible no garantizaba salir. Lista completa en la fuente.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/11/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Justicia",
+        "#Luisiana",
+        "#LibertadCondicional",
+        "#Votaciones"
+      ],
+      "caption": "Parte 11/17\n¿Quién rechazó la excepción de Barrow para ciertas víctimas de abuso el 29 de febrero de 2024? 26 republicanos votaron no; 11 demócratas y las republicanas Hodges y Mizell, sí. Ser elegible no garantizaba salir. Lista completa en la fuente.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/11/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Justicia #Luisiana #LibertadCondicional #Votaciones",
+      "character_count": 443,
+      "source_ids": [
+        "AMEND360",
+        "PARTIES",
+        "VOTE360"
+      ]
+    },
+    {
+      "key": "en-12",
+      "language": "en",
+      "part": 12,
+      "total": 17,
+      "title": "One fee. Two owners.",
+      "first_line": "Part 12/17",
+      "finding": "One fee, two owners. A 2025 court order describes LaSalle Southeast paying LaSalle Management for accounting and support. It identifies Management’s equal owners, but not the fee total or final owner payouts.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/12/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Documentary",
+        "#FollowTheMoney",
+        "#LaSalle",
+        "#CorporateOwnership"
+      ],
+      "caption": "Part 12/17\nOne fee, two owners. A 2025 court order describes LaSalle Southeast paying LaSalle Management for accounting and support. It identifies Management’s equal owners, but not the fee total or final owner payouts.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/12/README.md\nAI narration.\n#LearnOnTikTok #Documentary #FollowTheMoney #LaSalle #CorporateOwnership",
+      "character_count": 406,
+      "source_ids": [
+        "COST24",
+        "FEE25"
+      ]
+    },
+    {
+      "key": "es-12",
+      "language": "es",
+      "part": 12,
+      "total": 17,
+      "title": "Un cobro. Dos dueños.",
+      "first_line": "Parte 12/17",
+      "finding": "Un cobro, dos dueños. Una resolución de 2025 describe pagos de LaSalle Southeast a LaSalle Management por contabilidad y apoyo. Identifica dueños por partes iguales, pero no el total cobrado ni el reparto final.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/12/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Documental",
+        "#SigueElDinero",
+        "#LaSalle",
+        "#Empresas"
+      ],
+      "caption": "Parte 12/17\nUn cobro, dos dueños. Una resolución de 2025 describe pagos de LaSalle Southeast a LaSalle Management por contabilidad y apoyo. Identifica dueños por partes iguales, pero no el total cobrado ni el reparto final.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/12/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Documental #SigueElDinero #LaSalle #Empresas",
+      "character_count": 407,
+      "source_ids": [
+        "COST24",
+        "FEE25"
+      ]
+    },
+    {
+      "key": "en-13",
+      "language": "en",
+      "part": 13,
+      "total": 17,
+      "title": "Work. Earn. Pay to stay.",
+      "first_line": "Part 13/17",
+      "finding": "Work, earn, pay to stay. Louisiana’s room-and-board deduction cap rose to 64% of gross pay in 2015. About $35.5 million was deducted across sheriff and private work-release programs. A cap is not every worker’s actual rate.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/13/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#CriminalJustice",
+        "#Louisiana",
+        "#WorkRelease",
+        "#PrisonLabor"
+      ],
+      "caption": "Part 13/17\nWork, earn, pay to stay. Louisiana’s room-and-board deduction cap rose to 64% of gross pay in 2015. About $35.5 million was deducted across sheriff and private work-release programs. A cap is not every worker’s actual rate.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/13/README.md\nAI narration.\n#LearnOnTikTok #CriminalJustice #Louisiana #WorkRelease #PrisonLabor",
+      "character_count": 417,
+      "source_ids": [
+        "TWP16",
+        "TWP16_SUMMARY",
+        "WORK_RELEASE_LAW"
+      ]
+    },
+    {
+      "key": "es-13",
+      "language": "es",
+      "part": 13,
+      "total": 17,
+      "title": "Trabaja. Cobra. Paga por estar.",
+      "first_line": "Parte 13/17",
+      "finding": "Trabajar, cobrar, pagar por estar. El límite por comida y alojamiento subió al 64% del sueldo bruto en Luisiana en 2015. Se descontaron unos $35.5 millones en programas públicos y privados. El límite no es la tasa real de cada persona.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/13/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Justicia",
+        "#Luisiana",
+        "#TrabajoPenitenciario",
+        "#Salarios"
+      ],
+      "caption": "Parte 13/17\nTrabajar, cobrar, pagar por estar. El límite por comida y alojamiento subió al 64% del sueldo bruto en Luisiana en 2015. Se descontaron unos $35.5 millones en programas públicos y privados. El límite no es la tasa real de cada persona.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/13/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Justicia #Luisiana #TrabajoPenitenciario #Salarios",
+      "character_count": 437,
+      "source_ids": [
+        "TWP16",
+        "TWP16_SUMMARY",
+        "WORK_RELEASE_LAW"
+      ]
+    },
+    {
+      "key": "en-14",
+      "language": "en",
+      "part": 14,
+      "total": 17,
+      "title": "A paycheck spent inside",
+      "first_line": "Part 14/17",
+      "finding": "$4.1 million spent in prison shops in 2015 work-release programs. Officials said shop profits helped fund operations. The sales total does not show price markups or owners’ final profits.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/14/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Documentary",
+        "#PrisonLabor",
+        "#Commissary",
+        "#Louisiana"
+      ],
+      "caption": "Part 14/17\n$4.1 million spent in prison shops in 2015 work-release programs. Officials said shop profits helped fund operations. The sales total does not show price markups or owners’ final profits.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/14/README.md\nAI narration.\n#LearnOnTikTok #Documentary #PrisonLabor #Commissary #Louisiana",
+      "character_count": 376,
+      "source_ids": [
+        "TWP16",
+        "TWP16_SUMMARY"
+      ]
+    },
+    {
+      "key": "es-14",
+      "language": "es",
+      "part": 14,
+      "total": 17,
+      "title": "Un sueldo gastado adentro",
+      "first_line": "Parte 14/17",
+      "finding": "$4.1 millones gastados en tiendas internas de programas de trabajo en 2015. Funcionarios dijeron que sus ganancias ayudaban a pagar gastos. El total vendido no revela sobreprecios ni ganancias finales de los dueños.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/14/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Documental",
+        "#TrabajoPenitenciario",
+        "#TiendasPenitenciarias",
+        "#Luisiana"
+      ],
+      "caption": "Parte 14/17\n$4.1 millones gastados en tiendas internas de programas de trabajo en 2015. Funcionarios dijeron que sus ganancias ayudaban a pagar gastos. El total vendido no revela sobreprecios ni ganancias finales de los dueños.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/14/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Documental #TrabajoPenitenciario #TiendasPenitenciarias #Luisiana",
+      "character_count": 432,
+      "source_ids": [
+        "TWP16",
+        "TWP16_SUMMARY"
+      ]
+    },
+    {
+      "key": "en-15",
+      "language": "en",
+      "part": 15,
+      "total": 17,
+      "title": "Who checks the prison?",
+      "first_line": "Part 15/17",
+      "finding": "Richwood’s record includes 2019 officer convictions and separate 2025 jury findings in Erie Moore’s civil case. The findings name LaSalle Management and Richwood—not CoreCivic or every LaSalle company.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/15/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#HumanRights",
+        "#CriminalJustice",
+        "#Richwood",
+        "#PrisonAccountability"
+      ],
+      "caption": "Part 15/17\nRichwood’s record includes 2019 officer convictions and separate 2025 jury findings in Erie Moore’s civil case. The findings name LaSalle Management and Richwood—not CoreCivic or every LaSalle company.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/15/README.md\nAI narration.\n#LearnOnTikTok #HumanRights #CriminalJustice #Richwood #PrisonAccountability",
+      "character_count": 403,
+      "source_ids": [
+        "DOJ_RICHWOOD19",
+        "MOORE26"
+      ]
+    },
+    {
+      "key": "es-15",
+      "language": "es",
+      "part": 15,
+      "total": 17,
+      "title": "¿Quién vigila la prisión?",
+      "first_line": "Parte 15/17",
+      "finding": "Los documentos de Richwood incluyen condenas de exagentes en 2019 y conclusiones de un jurado de 2025 en el caso civil de Erie Moore. Nombran a LaSalle Management y Richwood; no a CoreCivic ni a toda empresa LaSalle.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/15/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#DerechosHumanos",
+        "#Justicia",
+        "#Richwood",
+        "#RendicionDeCuentas"
+      ],
+      "caption": "Parte 15/17\nLos documentos de Richwood incluyen condenas de exagentes en 2019 y conclusiones de un jurado de 2025 en el caso civil de Erie Moore. Nombran a LaSalle Management y Richwood; no a CoreCivic ni a toda empresa LaSalle.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/15/README.md\nVoz generada con IA.\n#AprendeEnTikTok #DerechosHumanos #Justicia #Richwood #RendicionDeCuentas",
+      "character_count": 423,
+      "source_ids": [
+        "DOJ_RICHWOOD19",
+        "MOORE26"
+      ]
+    },
+    {
+      "key": "en-16",
+      "language": "en",
+      "part": 16,
+      "total": 17,
+      "title": "Vetoed in 2020. Law in 2024.",
+      "first_line": "Part 16/17",
+      "finding": "Pressly (R) proposed it; Edwards (D) vetoed it in 2020. In 2024, both chambers passed it unanimously and Landry (R) signed Act 277. Shared business features alone cannot erase separate company identities; other liability routes remain.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/16/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Documentary",
+        "#Louisiana",
+        "#CorporateLaw",
+        "#Act277"
+      ],
+      "caption": "Part 16/17\nPressly (R) proposed it; Edwards (D) vetoed it in 2020. In 2024, both chambers passed it unanimously and Landry (R) signed Act 277. Shared business features alone cannot erase separate company identities; other liability routes remain.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/16/README.md\nAI narration.\n#LearnOnTikTok #Documentary #Louisiana #CorporateLaw #Act277",
+      "character_count": 421,
+      "source_ids": [
+        "ACT277",
+        "EDWARDS",
+        "HB313",
+        "LANDRY",
+        "PRESSLY",
+        "SB10",
+        "VETO20"
+      ]
+    },
+    {
+      "key": "es-16",
+      "language": "es",
+      "part": 16,
+      "total": 17,
+      "title": "Veto en 2020. Ley en 2024.",
+      "first_line": "Parte 16/17",
+      "finding": "Pressly, republicano, la propuso; Edwards, demócrata, la vetó en 2020. En 2024, ambas cámaras la aprobaron por unanimidad y Landry, republicano, firmó la Ley 277. Compartir funciones por sí solo no elimina la separación empresarial; quedan otras vías de responsabilidad.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/16/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Documental",
+        "#Luisiana",
+        "#DerechoEmpresarial",
+        "#Ley277"
+      ],
+      "caption": "Parte 16/17\nPressly, republicano, la propuso; Edwards, demócrata, la vetó en 2020. En 2024, ambas cámaras la aprobaron por unanimidad y Landry, republicano, firmó la Ley 277. Compartir funciones por sí solo no elimina la separación empresarial; quedan otras vías de responsabilidad.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/16/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Documental #Luisiana #DerechoEmpresarial #Ley277",
+      "character_count": 470,
+      "source_ids": [
+        "ACT277",
+        "EDWARDS",
+        "HB313",
+        "LANDRY",
+        "PRESSLY",
+        "SB10",
+        "VETO20"
+      ]
+    },
+    {
+      "key": "en-17",
+      "language": "en",
+      "part": 17,
+      "total": 17,
+      "title": "The watchdog’s rules changed",
+      "first_line": "Part 17/17",
+      "finding": "Louisiana changed ethics appointments in 2024 and investigation approval in 2025. On a full 15-member board, six no votes can block the required two-thirds. The rule does not prove how members voted in a specific case.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/17/README.md",
+      "synthetic_narration_label": "AI narration.",
+      "hashtags": [
+        "#LearnOnTikTok",
+        "#Civics",
+        "#Louisiana",
+        "#GovernmentEthics",
+        "#Accountability"
+      ],
+      "caption": "Part 17/17\nLouisiana changed ethics appointments in 2024 and investigation approval in 2025. On a full 15-member board, six no votes can block the required two-thirds. The rule does not prove how members voted in a specific case.\n\nSources: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/en/17/README.md\nAI narration.\n#LearnOnTikTok #Civics #Louisiana #GovernmentEthics #Accountability",
+      "character_count": 411,
+      "source_ids": [
+        "BEAULLIEU",
+        "ETHICS24",
+        "ETHICS24_HISTORY",
+        "ETHICS25",
+        "ETHICS25_HISTORY",
+        "LANDRY",
+        "MIGUEZ"
+      ]
+    },
+    {
+      "key": "es-17",
+      "language": "es",
+      "part": 17,
+      "total": 17,
+      "title": "Cambiaron las reglas del vigilante",
+      "first_line": "Parte 17/17",
+      "finding": "Luisiana cambió los nombramientos de ética en 2024 y la aprobación para investigar en 2025. Con 15 miembros, seis votos en contra impiden reunir los dos tercios necesarios. La regla no prueba cómo votaron en un caso concreto.",
+      "source_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/17/README.md",
+      "synthetic_narration_label": "Voz generada con IA.",
+      "hashtags": [
+        "#AprendeEnTikTok",
+        "#Educacion",
+        "#Luisiana",
+        "#EticaPublica",
+        "#Transparencia"
+      ],
+      "caption": "Parte 17/17\nLuisiana cambió los nombramientos de ética en 2024 y la aprobación para investigar en 2025. Con 15 miembros, seis votos en contra impiden reunir los dos tercios necesarios. La regla no prueba cómo votaron en un caso concreto.\n\nFuentes: https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/course/es/17/README.md\nVoz generada con IA.\n#AprendeEnTikTok #Educacion #Luisiana #EticaPublica #Transparencia",
+      "character_count": 425,
+      "source_ids": [
+        "BEAULLIEU",
+        "ETHICS24",
+        "ETHICS24_HISTORY",
+        "ETHICS25",
+        "ETHICS25_HISTORY",
+        "LANDRY",
+        "MIGUEZ"
+      ]
+    }
+  ],
+  "actual_bio": "Prison money · EN/ES\nhttps://github.com/PrisonRecords/prisonrecords.github.io",
+  "bio_status": "saved_and_verified_by_root",
+  "github_repository_url": "https://github.com/PrisonRecords/prisonrecords.github.io",
+  "final_manifest_sha256": "8e657eff0801706158d21802d03824a3fa89263e236a0e2d83262d4f6a0de0eb"
+}

@@ -1,0 +1,221 @@
+[
+  {
+    "body": "President’s order. Congress’s funding. Separate decisions.",
+    "cite": "EO 14165 §5; PL 119-21 §90003",
+    "dur": 4.583333333333333,
+    "head": "Follow the decisions",
+    "id": "01",
+    "narration_seconds": 4.181333333333333,
+    "narration_text": "Who funds more immigration detention? Start with the decisions at the top.",
+    "source_id": [
+      "FED-EO",
+      "FED-LAW"
+    ],
+    "speak": "Who funds more immigration detention? Start with the decisions at the top.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "flow",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "President"
+        },
+        {
+          "icon": "law",
+          "label": "Congress"
+        },
+        {
+          "icon": "bed",
+          "label": "Detention"
+        }
+      ]
+    },
+    "wav": "3ad9b8c60c19125c332831881f109b32.wav"
+  },
+  {
+    "body": "Donald Trump · Republican · January 20, 2025",
+    "cite": "January 20, 2025 · EO 14165 §5",
+    "dur": 5.833333333333333,
+    "head": "Trump’s detention order",
+    "id": "02",
+    "narration_seconds": 5.418666666666667,
+    "narration_text": "Republican President Donald Trump ordered detention to the fullest extent allowed by law.",
+    "source_id": [
+      "FED-EO"
+    ],
+    "speak": "Republican President Donald Trump ordered detention to the fullest extent allowed by law.",
+    "start": 4.583333333333333,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": false,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "policy",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Donald Trump · R"
+        },
+        {
+          "icon": "law",
+          "label": "Detention order"
+        }
+      ]
+    },
+    "wav": "c1d90e1276460064847dd02c711759e7.wav"
+  },
+  {
+    "body": "Detention capacity · available through September 2029",
+    "cite": "PL 119-21 §90003(a)",
+    "dur": 7.833333333333333,
+    "head": "$45 billion authorized",
+    "id": "03",
+    "narration_seconds": 7.424166666666666,
+    "narration_text": "In July twenty twenty-five, Congress provided forty-five billion dollars for detention capacity through twenty twenty-nine.",
+    "source_id": [
+      "FED-LAW"
+    ],
+    "speak": "In July twenty twenty-five, Congress provided forty-five billion dollars for detention capacity through twenty twenty-nine.",
+    "start": 10.416666666666666,
+    "visual": {
+      "caption": "Detention capacity · through 2029",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$45B",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Congress"
+        },
+        {
+          "icon": "coin",
+          "label": "ICE capacity"
+        }
+      ]
+    },
+    "wav": "226edb4362e1b0b6c4b07ae373c9819c.wav"
+  },
+  {
+    "body": "House: 218 R yes · 212 D + 2 R no",
+    "cite": "House roll 190 · July 3, 2025",
+    "dur": 6.208333333333333,
+    "head": "Final vote on the whole bill",
+    "id": "04",
+    "narration_seconds": 5.802666666666667,
+    "narration_text": "On the full bill, all two hundred eighteen House yes votes were Republican. Every Democrat voted no.",
+    "source_id": [
+      "FED-HOUSE"
+    ],
+    "speak": "On the full bill, all two hundred eighteen House yes votes were Republican. Every Democrat voted no.",
+    "start": 18.25,
+    "visual": {
+      "caption": "House · final vote on whole bill",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "218–214",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "218 R yes"
+        },
+        {
+          "icon": "official",
+          "label": "212 D + 2 R no"
+        }
+      ]
+    },
+    "wav": "117100654f1f3279607a579dca81c186.wav"
+  },
+  {
+    "body": "Whole-bill vote: Senate tied 50–50; JD Vance (R) voted yes.",
+    "cite": "Senate roll 372 · July 1; law July 4, 2025",
+    "dur": 6.208333333333333,
+    "head": "The deciding vote",
+    "id": "05",
+    "narration_seconds": 5.802666666666667,
+    "narration_text": "The Senate tied. Republican Vice President J. D. Vance voted yes. Trump signed the bill.",
+    "source_id": [
+      "FED-SENATE",
+      "FED-LAW"
+    ],
+    "speak": "The Senate tied. Republican Vice President J. D. Vance voted yes. Trump signed the bill.",
+    "start": 24.458333333333332,
+    "visual": {
+      "caption": "Senate tie · Vance voted YES",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "50–50 + VP",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "JD Vance · R"
+        },
+        {
+          "icon": "law",
+          "label": "Bill passed"
+        }
+      ]
+    },
+    "wav": "3712abdcf10f35fceeb450871acb7b06.wav"
+  },
+  {
+    "body": "Not all of this money has reached prison companies.",
+    "cite": "PL 119-21 §90003(a)",
+    "dur": 5.791666666666667,
+    "head": "Funding is the first step",
+    "id": "06",
+    "narration_seconds": 5.37175,
+    "narration_text": "That is spending authority, not forty-five billion dollars already paid to prison companies.",
+    "source_id": [
+      "FED-LAW"
+    ],
+    "speak": "That is spending authority, not forty-five billion dollars already paid to prison companies.",
+    "start": 30.666666666666664,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": false,
+          "status": "documented",
+          "to": 1
+        },
+        {
+          "from": 1,
+          "label": "",
+          "money": false,
+          "status": "documented",
+          "to": 2
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Authorized"
+        },
+        {
+          "icon": "law",
+          "label": "Contracts"
+        },
+        {
+          "icon": "company",
+          "label": "Payments"
+        }
+      ]
+    },
+    "wav": "fce9337e230ed7d2a730ee15e31a8b27.wav"
+  }
+]

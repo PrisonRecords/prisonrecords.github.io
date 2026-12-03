@@ -1,0 +1,155 @@
+[
+  {
+    "body": "Richwood · documented cases",
+    "cite": "DOJ 2019; MooreDoc 756",
+    "dur": 8.25,
+    "head": "People are not budget lines",
+    "id": "01",
+    "narration_seconds": 7.850666666666666,
+    "narration_text": "People inside are not just budget lines. At Richwood, the records include criminal convictions and a civil jury’s findings.",
+    "source_id": [
+      "DOJ_RICHWOOD19",
+      "MOORE26"
+    ],
+    "speak": "People inside are not just budget lines. At Richwood, the records include criminal convictions and a civil jury’s findings.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "person",
+          "label": "People in custody"
+        },
+        {
+          "icon": "law",
+          "label": "Independent review"
+        }
+      ]
+    },
+    "wav": "04b7cf5de5df1e0e113a34a100e5fd92.wav"
+  },
+  {
+    "body": "Two former officers sentenced · May 2019",
+    "cite": "DOJ · May 15, 2019",
+    "dur": 7.416666666666667,
+    "head": "A cover-up was admitted",
+    "id": "02",
+    "narration_seconds": 7.018666666666666,
+    "narration_text": "In 2019, two former officers were sentenced after admitting they falsified reports to cover abuse.",
+    "source_id": [
+      "DOJ_RICHWOOD19"
+    ],
+    "speak": "In 2019, two former officers were sentenced after admitting they falsified reports to cover abuse.",
+    "start": 8.25,
+    "visual": {
+      "caption": "Demario Shaffer; David Parker · separate criminal case",
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Former officers"
+        },
+        {
+          "icon": "law",
+          "label": "Guilty pleas"
+        }
+      ]
+    },
+    "wav": "f238c0db9b0f9440fbe7f2b27ec47ec4.wav"
+  },
+  {
+    "body": "2015 events · jury trial October 2025",
+    "cite": "Moore · Doc 756 · pp 1–2",
+    "dur": 11.0,
+    "head": "A different case: Erie Moore",
+    "id": "03",
+    "narration_seconds": 10.602666666666666,
+    "narration_text": "In a different case over Erie Moore’s death, a 2025 jury found La Salle Management and Richwood Correctional Center operated as one integrated enterprise.",
+    "source_id": [
+      "MOORE26"
+    ],
+    "speak": "In a different case over Erie Moore’s death, a 2025 jury found LaSalle Management and Richwood Correctional Center operated as one integrated enterprise.",
+    "start": 15.666666666666668,
+    "visual": {
+      "caption": "Case-specific jury finding; not all LaSalle entities",
+      "edges": [],
+      "kind": "ownership",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "LaSalle Management"
+        },
+        {
+          "icon": "company",
+          "label": "Richwood Correctional Center"
+        }
+      ]
+    },
+    "wav": "0f55b10fad6d964c1262cf7693cfc7f7.wav"
+  },
+  {
+    "body": "Court order summarized the jury’s findings.",
+    "cite": "Moore · Doc 756 · p 2 item 3",
+    "dur": 7.708333333333333,
+    "head": "Negligence contributed to death",
+    "id": "04",
+    "narration_seconds": 7.317333333333333,
+    "narration_text": "It found employee negligence contributed to his death. A June 2026 court order records those findings.",
+    "source_id": [
+      "MOORE26"
+    ],
+    "speak": "It found employee negligence contributed to his death. A June 2026 court order records those findings.",
+    "start": 26.666666666666668,
+    "visual": {
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "person",
+          "label": "Erie Moore"
+        },
+        {
+          "icon": "law",
+          "label": "Jury findings"
+        }
+      ]
+    },
+    "wav": "2a04543b5a21bd7ba066692e531cebd0.wav"
+  },
+  {
+    "body": "Check findings, appeals, remedies and follow-up.",
+    "cite": "Moore · Doc 756 · pp 1–3",
+    "dur": 7.416666666666667,
+    "head": "Contracts need consequences",
+    "id": "05",
+    "narration_seconds": 6.99675,
+    "narration_text": "That ruling was not against Core Civic or every La Salle company. Independent checks and real consequences matter.",
+    "source_id": [
+      "MOORE26"
+    ],
+    "speak": "That ruling was not against CoreCivic or every LaSalle company. Independent checks and real consequences matter.",
+    "start": 34.375,
+    "visual": {
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Independent checks"
+        },
+        {
+          "icon": "person",
+          "label": "Human rights"
+        }
+      ]
+    },
+    "wav": "27e84ce63aaea4bdf56e0378109e8dd8.wav"
+  }
+]

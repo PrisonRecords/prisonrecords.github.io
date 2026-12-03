@@ -1,0 +1,157 @@
+{
+  "key": "en-10",
+  "language": "en",
+  "part": 10,
+  "total": 17,
+  "module": "State power",
+  "title": "Why am I still here?",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "The law changes the clock",
+      "body": "Louisiana · 2024 criminal-law changes",
+      "speak": "Lawmakers can change how long people remain locked up—even without changing the sentence a judge announces.",
+      "cite": "Acts 6–7; HB 9 fiscal note",
+      "source_id": [
+        "ACT6",
+        "ACT7",
+        "COST24"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Release rules"
+          },
+          {
+            "icon": "person",
+            "label": "Time in custody"
+          }
+        ],
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": false,
+            "label": "",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "head": "Who changed the rules?",
+      "body": "Debbie Villio · R / Jeff Landry · R",
+      "speak": "Republican Debbie Villio sponsored parole restrictions and a fifteen-percent ordinary good-time cap. Republican Governor Jeff Landry signed them.",
+      "cite": "Acts 6–7; March 5, 2024",
+      "source_id": [
+        "ACT6",
+        "ACT7",
+        "VILLIO",
+        "LANDRY",
+        "SIGN2024"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Debbie Villio · R"
+          },
+          {
+            "icon": "official",
+            "label": "Jeff Landry · R"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "03",
+      "head": "Offense date matters",
+      "body": "Covered offenses from August 1, 2024",
+      "speak": "They cover offenses committed from August first, 2024. Exceptions and additional qualifying program credits remain.",
+      "cite": "R.S.15:574.22;15:571.3.1",
+      "source_id": [
+        "PAROLE_CURRENT",
+        "GOODTIME_CURRENT"
+      ],
+      "visual": {
+        "kind": "timeline",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Aug 1, 2024"
+          },
+          {
+            "icon": "person",
+            "label": "Covered offenses"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "04",
+      "head": "Longer custody costs money",
+      "body": "The fiscal office projected higher state spending.",
+      "speak": "Louisiana’s fiscal office expected longer confinement and higher costs. It used twenty-six dollars and thirty-nine cents per local-custody day.",
+      "cite": "HB 9 fiscal note · March 1, 2024 · p 1",
+      "source_id": [
+        "COST24"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "State budget"
+          },
+          {
+            "icon": "bed",
+            "label": "Local custody"
+          }
+        ],
+        "metric": "$26.39 / day",
+        "caption": "Historical fiscal-note rate · not profit",
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "05",
+      "head": "Another year: about $9,600",
+      "body": "Per person · $26.39 × 365 · 2024 estimate",
+      "speak": "That is about ninety-six hundred dollars for another year per person: taxpayer cost, not an owner’s profit.",
+      "cite": "HB 9 fiscal note · p 1",
+      "source_id": [
+        "COST24"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Public spending"
+          },
+          {
+            "icon": "bed",
+            "label": "365 more days"
+          }
+        ],
+        "metric": "≈ $9,600 / year",
+        "caption": "A cost illustration, not an actual individual release forecast",
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ],
+  "finding": "Named2024laws restrict release pathways; official fiscal note explicitly predicts longer custody and higher expenditures.",
+  "claim_limits": "Eligibility is not actual release. Fifteen-percent cap is ordinary good time and does not erase additional qualifying credits. $26.39 is a dated fiscal estimate and not a universal/current tariff or profit measure.",
+  "narration_word_count": 85
+}

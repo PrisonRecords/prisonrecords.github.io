@@ -1,0 +1,161 @@
+{
+  "key": "en-12",
+  "language": "en",
+  "part": 12,
+  "total": 17,
+  "module": "Money inside",
+  "title": "One fee. Two owners.",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "Follow an actual fee",
+      "body": "Georgia · Irwin detention operator",
+      "speak": "Here is a money route the court record actually shows. Start with Georgia’s Irwin detention operator, LaSalle Southeast.",
+      "cite": "Barahona · Doc 81 · pp 12–15",
+      "source_id": [
+        "FEE25"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "bed",
+            "label": "Irwin, Georgia"
+          },
+          {
+            "icon": "company",
+            "label": "LaSalle Southeast LLC"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "head": "Operator pays management",
+      "body": "Accounting and support fee",
+      "speak": "It paid LaSalle Management for accounting and support. Management handled bills and payroll using the operator’s funds.",
+      "cite": "Barahona · Doc 81 · pp 14–15",
+      "source_id": [
+        "FEE25"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "LaSalle Southeast LLC"
+          },
+          {
+            "icon": "coin",
+            "label": "Service fee"
+          },
+          {
+            "icon": "company",
+            "label": "LaSalle Management"
+          }
+        ],
+        "caption": "Documented fee route · amount not disclosed",
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "head": "Who owns management?",
+      "body": "Two legal owners · equal shares",
+      "speak": "The management company had two equal owners: McConnell Southeast Corrections LLC and P. H. Temple Family Interests, a limited partnership.",
+      "cite": "Barahona · Doc 81 · pp 12–13",
+      "source_id": [
+        "FEE25"
+      ],
+      "visual": {
+        "kind": "ownership",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "McConnell Southeast Corrections LLC"
+          },
+          {
+            "icon": "company",
+            "label": "P. H. Temple Family Interests LP"
+          }
+        ],
+        "metric": "50% each",
+        "caption": "Ownership links are not cash transfers",
+        "layout": "equal-owners",
+        "edges": []
+      }
+    },
+    {
+      "id": "04",
+      "head": "Where the trail stops",
+      "body": "Fee amount and owner payouts are absent here.",
+      "speak": "The ruling does not disclose the fee amount or final owner payouts. Those need separate records.",
+      "cite": "Barahona · Doc 81",
+      "source_id": [
+        "FEE25"
+      ],
+      "visual": {
+        "kind": "question",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Fee amount?"
+          },
+          {
+            "icon": "family",
+            "label": "Owner payouts?"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "05",
+      "head": "Keep the money routes clear",
+      "body": "Georgia fee ≠ Louisiana daily-payment total",
+      "speak": "Do not add the same dollar twice. This Georgia fee is not a proven continuation of Louisiana’s daily payments.",
+      "cite": "Barahona; Louisiana fiscal note",
+      "source_id": [
+        "FEE25",
+        "COST24"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Separate payment routes"
+          },
+          {
+            "icon": "law",
+            "label": "Separate records"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ],
+  "finding": "A court-described accounting/support fee plus separately established equal legal ownership.",
+  "claim_limits": "Personal-jurisdiction order, not liability judgment. LaSalle Management is not shown as parent ofLaSalleSoutheast. No fee total, owner distribution, Louisiana-to-Georgia cash trace, or CoreCivic ownership link.",
+  "narration_word_count": 90
+}

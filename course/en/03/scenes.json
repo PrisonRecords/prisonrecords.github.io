@@ -1,0 +1,199 @@
+{
+  "key": "en-03",
+  "language": "en",
+  "part": 3,
+  "total": 17,
+  "module": "Federal money",
+  "title": "Who approved the money?",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "Follow the decisions",
+      "body": "President’s order. Congress’s funding. Separate decisions.",
+      "speak": "Who funds more immigration detention? Start with the decisions at the top.",
+      "cite": "EO 14165 §5; PL 119-21 §90003",
+      "source_id": [
+        "FED-EO",
+        "FED-LAW"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "President"
+          },
+          {
+            "icon": "law",
+            "label": "Congress"
+          },
+          {
+            "icon": "bed",
+            "label": "Detention"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "head": "Trump’s detention order",
+      "body": "Donald Trump · Republican · January 20, 2025",
+      "speak": "Republican President Donald Trump ordered detention to the fullest extent allowed by law.",
+      "cite": "January 20, 2025 · EO 14165 §5",
+      "source_id": [
+        "FED-EO"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Donald Trump · R"
+          },
+          {
+            "icon": "law",
+            "label": "Detention order"
+          }
+        ],
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": false,
+            "label": "",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "head": "$45 billion authorized",
+      "body": "Detention capacity · available through September 2029",
+      "speak": "In July twenty twenty-five, Congress provided forty-five billion dollars for detention capacity through twenty twenty-nine.",
+      "cite": "PL 119-21 §90003(a)",
+      "source_id": [
+        "FED-LAW"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Congress"
+          },
+          {
+            "icon": "coin",
+            "label": "ICE capacity"
+          }
+        ],
+        "metric": "$45B",
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Detention capacity · through 2029"
+      }
+    },
+    {
+      "id": "04",
+      "head": "Final vote on the whole bill",
+      "body": "House: 218 R yes · 212 D + 2 R no",
+      "speak": "On the full bill, all two hundred eighteen House yes votes were Republican. Every Democrat voted no.",
+      "cite": "House roll 190 · July 3, 2025",
+      "source_id": [
+        "FED-HOUSE"
+      ],
+      "visual": {
+        "kind": "vote",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "218 R yes"
+          },
+          {
+            "icon": "official",
+            "label": "212 D + 2 R no"
+          }
+        ],
+        "metric": "218–214",
+        "layout": "parallel",
+        "edges": [],
+        "caption": "House · final vote on whole bill"
+      }
+    },
+    {
+      "id": "05",
+      "head": "The deciding vote",
+      "body": "Whole-bill vote: Senate tied 50–50; JD Vance (R) voted yes.",
+      "speak": "The Senate tied. Republican Vice President J. D. Vance voted yes. Trump signed the bill.",
+      "cite": "Senate roll 372 · July 1; law July 4, 2025",
+      "source_id": [
+        "FED-SENATE",
+        "FED-LAW"
+      ],
+      "visual": {
+        "kind": "vote",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "JD Vance · R"
+          },
+          {
+            "icon": "law",
+            "label": "Bill passed"
+          }
+        ],
+        "metric": "50–50 + VP",
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Senate tie · Vance voted YES"
+      }
+    },
+    {
+      "id": "06",
+      "head": "Funding is the first step",
+      "body": "Not all of this money has reached prison companies.",
+      "speak": "That is spending authority, not forty-five billion dollars already paid to prison companies.",
+      "cite": "PL 119-21 §90003(a)",
+      "source_id": [
+        "FED-LAW"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Authorized"
+          },
+          {
+            "icon": "law",
+            "label": "Contracts"
+          },
+          {
+            "icon": "company",
+            "label": "Payments"
+          }
+        ],
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": false,
+            "label": "",
+            "status": "documented"
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "money": false,
+            "label": "",
+            "status": "documented"
+          }
+        ]
+      }
+    }
+  ]
+}

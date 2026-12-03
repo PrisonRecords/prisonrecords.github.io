@@ -1,0 +1,171 @@
+[
+  {
+    "body": "Louisiana · 2024 criminal-law changes",
+    "cite": "Acts 6–7; HB 9 fiscal note",
+    "dur": 7.0,
+    "head": "The law changes the clock",
+    "id": "01",
+    "narration_seconds": 6.613333333333333,
+    "narration_text": "Lawmakers can change how long people remain locked up—even without changing the sentence a judge announces.",
+    "source_id": [
+      "ACT6",
+      "ACT7",
+      "COST24"
+    ],
+    "speak": "Lawmakers can change how long people remain locked up—even without changing the sentence a judge announces.",
+    "start": 0.0,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": false,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "policy",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Release rules"
+        },
+        {
+          "icon": "person",
+          "label": "Time in custody"
+        }
+      ]
+    },
+    "wav": "ba09028c2b76e330ca94e78dc3b691ea.wav"
+  },
+  {
+    "body": "Debbie Villio · R / Jeff Landry · R",
+    "cite": "Acts 6–7; March 5, 2024",
+    "dur": 9.541666666666666,
+    "head": "Who changed the rules?",
+    "id": "02",
+    "narration_seconds": 9.161541666666666,
+    "narration_text": "Republican Debbie Villio sponsored parole restrictions and a fifteen-percent ordinary good-time cap. Republican Governor Jeff Landry signed them.",
+    "source_id": [
+      "ACT6",
+      "ACT7",
+      "VILLIO",
+      "LANDRY",
+      "SIGN2024"
+    ],
+    "speak": "Republican Debbie Villio sponsored parole restrictions and a fifteen-percent ordinary good-time cap. Republican Governor Jeff Landry signed them.",
+    "start": 7.0,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Debbie Villio · R"
+        },
+        {
+          "icon": "official",
+          "label": "Jeff Landry · R"
+        }
+      ]
+    },
+    "wav": "b5bbbcee97af308e9f1becd80882a1bb.wav"
+  },
+  {
+    "body": "Covered offenses from August 1, 2024",
+    "cite": "R.S.15:574.22;15:571.3.1",
+    "dur": 8.458333333333334,
+    "head": "Offense date matters",
+    "id": "03",
+    "narration_seconds": 8.074541666666667,
+    "narration_text": "They cover offenses committed from August first, 2024. Exceptions and additional qualifying program credits remain.",
+    "source_id": [
+      "PAROLE_CURRENT",
+      "GOODTIME_CURRENT"
+    ],
+    "speak": "They cover offenses committed from August first, 2024. Exceptions and additional qualifying program credits remain.",
+    "start": 16.541666666666664,
+    "visual": {
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Aug 1, 2024"
+        },
+        {
+          "icon": "person",
+          "label": "Covered offenses"
+        }
+      ]
+    },
+    "wav": "e27e867441996a1ceaaf866ce1054b40.wav"
+  },
+  {
+    "body": "The fiscal office projected higher state spending.",
+    "cite": "HB 9 fiscal note · March 1, 2024 · p 1",
+    "dur": 9.75,
+    "head": "Longer custody costs money",
+    "id": "04",
+    "narration_seconds": 9.359541666666667,
+    "narration_text": "Louisiana’s fiscal office expected longer confinement and higher costs. It used twenty-six dollars and thirty-nine cents per local-custody day.",
+    "source_id": [
+      "COST24"
+    ],
+    "speak": "Louisiana’s fiscal office expected longer confinement and higher costs. It used twenty-six dollars and thirty-nine cents per local-custody day.",
+    "start": 25.0,
+    "visual": {
+      "caption": "Historical fiscal-note rate · not profit",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$26.39 / day",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "State budget"
+        },
+        {
+          "icon": "bed",
+          "label": "Local custody"
+        }
+      ]
+    },
+    "wav": "736f441fae55468de17d701f2645f764.wav"
+  },
+  {
+    "body": "Per person · $26.39 × 365 · 2024 estimate",
+    "cite": "HB 9 fiscal note · p 1",
+    "dur": 6.75,
+    "head": "Another year: about $9,600",
+    "id": "05",
+    "narration_seconds": 6.344166666666666,
+    "narration_text": "That is about ninety-six hundred dollars for another year per person: taxpayer cost, not an owner’s profit.",
+    "source_id": [
+      "COST24"
+    ],
+    "speak": "That is about ninety-six hundred dollars for another year per person: taxpayer cost, not an owner’s profit.",
+    "start": 34.75,
+    "visual": {
+      "caption": "A cost illustration, not an actual individual release forecast",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "≈ $9,600 / year",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Public spending"
+        },
+        {
+          "icon": "bed",
+          "label": "365 more days"
+        }
+      ]
+    },
+    "wav": "be82906370f89373ccb519ee6b5a2aea.wav"
+  }
+]

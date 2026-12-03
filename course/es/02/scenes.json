@@ -1,0 +1,179 @@
+{
+  "key": "es-02",
+  "language": "es",
+  "part": 2,
+  "total": 17,
+  "module": "Origen y decisiones",
+  "title": "¿Quién tiene las llaves?",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "¿QUIÉN TIENE LAS LLAVES?",
+      "body": "Varias decisiones. Distintas autoridades.",
+      "speak": "¿Quién decide cuánto tiempo pasa alguien encerrado? Sigamos las decisiones, una por una.",
+      "cite": "Tribunales de EE. UU. · Causas penales",
+      "source_id": [
+        "PROCESS-COURTS"
+      ],
+      "visual": {
+        "kind": "question",
+        "nodes": [
+          {
+            "icon": "person",
+            "label": "Una persona"
+          },
+          {
+            "icon": "law",
+            "label": "Las reglas"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "head": "LAS REGLAS Y LA ACUSACIÓN",
+      "body": "Los legisladores hacen leyes. Los fiscales acusan.",
+      "speak": "Los legisladores fijan las reglas. Los fiscales deciden los cargos. La defensa representa a la persona acusada.",
+      "cite": "Tribunales de EE. UU.; C.Cr.P. 61 de Luisiana",
+      "source_id": [
+        "PROCESS-COURTS",
+        "PROCESS-DA"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Legisladores"
+          },
+          {
+            "icon": "official",
+            "label": "Fiscal"
+          },
+          {
+            "icon": "official",
+            "label": "Defensa"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "03",
+      "head": "LA CONDENA",
+      "body": "El juez aplica la ley al caso.",
+      "speak": "Tras declararse culpable o ser condenado en juicio, el juez impone una pena dentro de la ley.",
+      "cite": "Tribunales de EE. UU. · Sentencias",
+      "source_id": [
+        "PROCESS-COURTS"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Juez"
+          },
+          {
+            "icon": "law",
+            "label": "Condena"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "04",
+      "head": "EL LUGAR DE ENCIERRO",
+      "body": "Prisión federal: Oficina Federal de Prisiones",
+      "speak": "En los casos de prisión federal, la Oficina Federal de Prisiones decide dónde se cumple esa condena.",
+      "cite": "18 U.S.C. 3621(b)",
+      "source_id": [
+        "PROCESS-PLACEMENT"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Prisiones federales"
+          },
+          {
+            "icon": "bed",
+            "label": "Destino"
+          }
+        ],
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": false,
+            "label": "elige",
+            "status": "documented"
+          }
+        ],
+        "layout": "linear"
+      }
+    },
+    {
+      "id": "05",
+      "head": "OTRO PROCESO LEGAL",
+      "body": "La detención de ICE corresponde a procesos migratorios.",
+      "speak": "La detención migratoria es un proceso civil separado. Por sí misma, no es una condena penal.",
+      "cite": "GAO-25-107580 · Apéndice I",
+      "source_id": [
+        "PROCESS-ICE"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "ICE"
+          },
+          {
+            "icon": "law",
+            "label": "Caso migratorio"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "06",
+      "head": "SIGUE CADA DECISIÓN",
+      "body": "Poder, pagos y motivos requieren pruebas distintas.",
+      "speak": "Un contrato penitenciario no es una sentencia. Para saber quién se benefició, conecta cada decisión con sus documentos.",
+      "cite": "Tribunales; GAO; 18 U.S.C. 3621",
+      "source_id": [
+        "PROCESS-COURTS",
+        "PROCESS-PLACEMENT",
+        "PROCESS-ICE"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "law",
+            "label": "Decisión"
+          },
+          {
+            "icon": "law",
+            "label": "Documento"
+          },
+          {
+            "icon": "coin",
+            "label": "Pago"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ]
+}

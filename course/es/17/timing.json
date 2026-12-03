@@ -1,0 +1,168 @@
+[
+  {
+    "body": "Junta de Ética de Luisiana · cambios de 2024–2025",
+    "cite": "Acts 591 and 301",
+    "dur": 5.708333333333333,
+    "head": "¿Quién elige al vigilante?",
+    "id": "01",
+    "narration_seconds": 5.290666666666667,
+    "narration_text": "Los vigilados pueden ayudar a elegir al vigilante. Luisiana cambió ese sistema en dos pasos.",
+    "source_id": [
+      "ETHICS24",
+      "ETHICS25"
+    ],
+    "speak": "Los vigilados pueden ayudar a elegir al vigilante. Luisiana cambió ese sistema en dos pasos.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Funcionarios públicos"
+        },
+        {
+          "icon": "law",
+          "label": "Junta de Ética"
+        }
+      ]
+    },
+    "wav": "439d820b74f0ad3e777634df891fb19c.wav"
+  },
+  {
+    "body": "Proyecto: Miguez (R) / firma: Jeff Landry (R)",
+    "cite": "Act 591; Historial SB 497",
+    "dur": 9.375,
+    "head": "2024: eliminaron la lista",
+    "id": "02",
+    "narration_seconds": 8.96,
+    "narration_text": "La ley del republicano Blake Miguez, firmada por el gobernador republicano Jeff Landry, eliminó la lista de candidatos propuesta por rectores universitarios.",
+    "source_id": [
+      "ETHICS24",
+      "ETHICS24_HISTORY",
+      "MIGUEZ",
+      "LANDRY"
+    ],
+    "speak": "La ley del republicano Blake Miguez, firmada por el gobernador republicano Jeff Landry, eliminó la lista de candidatos propuesta por rectores universitarios.",
+    "start": 5.708333333333333,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Miguez · R"
+        },
+        {
+          "icon": "official",
+          "label": "Landry · R"
+        },
+        {
+          "icon": "law",
+          "label": "Reglas de nombramiento"
+        }
+      ]
+    },
+    "wav": "935f7755f0ed1f4d95e451e89e02e2a1.wav"
+  },
+  {
+    "body": "El gobernador ya nombraba una mayoría antes.",
+    "cite": "Act 591 · resumedigest",
+    "dur": 6.666666666666667,
+    "head": "15 puestos. 9 del gobernador.",
+    "id": "03",
+    "narration_seconds": 6.250666666666667,
+    "narration_text": "La junta pasó a quince puestos, nueve nombrados por el gobernador. El gobernador ya tenía una mayoría antes.",
+    "source_id": [
+      "ETHICS24"
+    ],
+    "speak": "La junta pasó a quince puestos, nueve nombrados por el gobernador. El gobernador ya tenía una mayoría antes.",
+    "start": 15.083333333333332,
+    "visual": {
+      "caption": "El gobernador ya nombraba una mayoría antes.",
+      "edges": [],
+      "kind": "oversight",
+      "layout": "parallel",
+      "metric": "9 /15",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "9 nombramientos del gobernador"
+        },
+        {
+          "icon": "law",
+          "label": "15 puestos en total"
+        }
+      ]
+    },
+    "wav": "10b9de54e2db28974b84584c47d048e7.wav"
+  },
+  {
+    "body": "Proyecto: Beaullieu (R) / firma: Landry (R)",
+    "cite": "Act 301 · pp 15–16; Historial HB 674",
+    "dur": 7.375,
+    "head": "2025: se necesitan 10 SÍ",
+    "id": "04",
+    "narration_seconds": 6.954666666666666,
+    "narration_text": "La ley de dos mil veinticinco del republicano Beau Beaullieu, también firmada por Landry, exigió dos tercios para investigar.",
+    "source_id": [
+      "ETHICS25",
+      "ETHICS25_HISTORY",
+      "BEAULLIEU"
+    ],
+    "speak": "La ley de 2025 del republicano Beau Beaullieu, también firmada por Landry, exigió dos tercios para investigar.",
+    "start": 21.75,
+    "visual": {
+      "caption": "Proyecto: Beaullieu (R) / firma: Landry (R)",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "10 de 15 SÍ",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Beaullieu · R"
+        },
+        {
+          "icon": "law",
+          "label": "Votación para investigar"
+        }
+      ]
+    },
+    "wav": "9e4c169b381d3bbfb7a84e1cfac80c62.wav"
+  },
+  {
+    "body": "Con 15 miembros; un nombramiento no garantiza un voto.",
+    "cite": "Act 301 · pp 15–16",
+    "dur": 8.708333333333334,
+    "head": "Seis votos en contra bastan",
+    "id": "05",
+    "narration_seconds": 8.32,
+    "narration_text": "Con la junta completa, seis votos en contra pueden frenar una investigación. Los nombramientos no prueban cómo votó alguien en un caso concreto.",
+    "source_id": [
+      "ETHICS25"
+    ],
+    "speak": "Con la junta completa, seis votos en contra pueden frenar una investigación. Los nombramientos no prueban cómo votó alguien en un caso concreto.",
+    "start": 29.125,
+    "visual": {
+      "caption": "Cálculo de votos necesarios; no prueba de votos manipulados",
+      "edges": [],
+      "kind": "vote",
+      "layout": "parallel",
+      "metric": "6 NO",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "6 votos NO"
+        },
+        {
+          "icon": "law",
+          "label": "Investigación bloqueada"
+        }
+      ]
+    },
+    "wav": "622df0dc84de40c3e2441a9eeed9ae4e.wav"
+  }
+]

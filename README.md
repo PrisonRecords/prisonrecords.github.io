@@ -1,60 +1,36 @@
-# PrisonRecords / One More Day
+# PrisonRecords · Prison Money
 
-[**Explore the map**](https://prisonrecords.github.io/map.html) · [Download offline ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v1/Legal-Map-Offline.zip) · [Build the Windows app](desktop/BUILD.md) · [Watch on TikTok](https://www.tiktok.com/@nomoreprisonforpr)
+**Follow the decisions. Follow the money. Check the records.**
 
-<!-- spanish-editions -->
-**Español:** [La nueva película principal y la serie completa, con narración y subtítulos en español](es/README.md).
-<!-- /spanish-editions -->
+Two complete, numbered courses explain how private custody developed, who makes the decisions, where money moves, and what public records establish. Each language has 17 short lessons with original animated diagrams, narration, captions and source notes.
 
-![PrisonRecords — One More Day](banner.png)
+[**Start in English — Part 1 of 17**](course/en/01/README.md) · [**Empieza en español — Parte 1 de 17**](course/es/01/README.md)
 
-**Public records on prison contracts, payments and family spending across eight states.** This GitHub repository is the primary archive. Watch the films, inspect the supporting documents, and download the underlying records.
+[English course](course/en/README.md) · [Curso en español](course/es/README.md) · [TikTok channel](https://www.tiktok.com/@nomoreprisonforpr) · [Publication status](course/PUBLICATION.md)
 
-[**Film catalog**](films/README.md) · [**Evidence by state**](records/README.md) · [**Organizations and facilities**](records/organizations.md) · [**TikTok channel**](https://www.tiktok.com/@nomoreprisonforpr)
+## The course
 
-## One Private Prison Empire. Eight Governors. Follow the Money.
+| Parts | What you will understand |
+| --- | --- |
+| 1–2 | How custody became a business; who decides charges, sentences and placement. |
+| 3–7 | Trump’s detention policy, congressional votes, CoreCivic’s inaugural donation, paid empty capacity, federal property purchases and Trump’s disclosed investment. |
+| 8–11 | Tennessee’s contract, contributions to governors’ campaigns, Louisiana’s release rules and the named vote on an abuse-survivor exception. |
+| 12–14 | Payments between related companies, two legal owners, work-release pay deductions and prison-shop spending. |
+| 15–17 | Documented abuse findings, corporate separation and changes to the ethics watchdog. |
 
-<a href="https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/en.mp4"><img src="cuts/empire/en.jpg" width="245" alt="Eight governors and the LaSalle network"></a>
+The course uses dates and records to distinguish company receipts, public costs, accounting gains, campaign contributions and personal investments. CoreCivic and LaSalle are separate company networks. A connection is identified for what its source actually proves.
 
-| TikTok | Full investigation · Investigación completa | 24 s |
-| --- | --- | --- |
-| English | [Watch · 4:58](https://www.tiktok.com/@nomoreprisonforpr/video/7715080012579310869) | [Short](https://www.tiktok.com/@nomoreprisonforpr/video/7715080206964280584) |
-| Español | [Ver · 4:51](https://www.tiktok.com/@nomoreprisonforpr/video/7715080018329718037) | [Resumen](https://www.tiktok.com/@nomoreprisonforpr/video/7715080129357024564) |
+## Open the evidence
 
-[Watch in English · 4:58](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/en.mp4) · [Ver en español · 4:51](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/es.mp4) · [24-second cuts, captions and credits](cuts/empire/README.md)
+[Course source directory](course/SOURCES.md) · [Federal records and votes](course/evidence/federal-sources-en.md) · [State claims and all 39 Louisiana votes](course/evidence/state-sources-en.md) · [Guía de fuentes en español](course/evidence/state-sources-es.md)
 
-What connects these eight states? Compare the contracts, filings and phone services, then see which four companies gave $5,000 each to Jeff Landry’s campaign.
+Every lesson has a timecoded transcript and links to original documents. The public archive includes selected document excerpts, source locations, complete vote tables, bilingual claim notes and SHA-256 file checksums.
 
-## Follow a connection
+## Earlier editions
 
-[![LaSalle Corrections and eight states. Select the map to explore the records.](map-preview.png)](https://prisonrecords.github.io/map.html)
+[**Original extended film — preserved publicly**](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) · [Its transcript and sources](films/feature.md)
 
-Choose a state, then open **Evidence for this link** to see what connects the records. A contract, a corporate filing and a payment each tell a different story. The governors view identifies officeholders. A line alone does not establish personal involvement or financial benefit.
-
-- **Use it offline.** [Download the map](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v1/Legal-Map-Offline.zip), extract the whole ZIP and open `map.html`. Search 457 records and follow connections to the evidence. External publishers and TikTok require internet access.
-- **Rebuild it.** Extract the [versioned source](https://github.com/PrisonRecords/prisonrecords.github.io/archive/refs/tags/map-v1.zip) and run `python tools/build_map.py Legal-Map-Offline.zip` from its root with Python 3.10 or later.
-- **Edit the desktop map.** Follow the [Windows build guide](desktop/BUILD.md) with the [matching data and checksums](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/map-v1).
-
-## Watch the investigation
-
-**Earlier TikTok editions** · [English · 4:34](https://www.tiktok.com/@nomoreprisonforpr/video/7715074480942419252) · [Español · 4:27](https://www.tiktok.com/@nomoreprisonforpr/video/7715074501268098324)
-
-**Transcripts and sources** · [English · 4:34](films/main.md) · [Español · 4:27](es/films/main.md). Names, parties, votes and company payments, in date order.
-
-[Full named vote](cuts/main-20261202/vote-record.md) · [Company and contribution records](cuts/main-20261202/money-records.json)
-
-| Film | Watch | Evidence |
-| --- | --- | --- |
-| Earlier extended investigation | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) | [Transcript & sources](films/feature.md) |
-| LaSalle accounting-fee relationship | [Original MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/money-fee.mp4) | [Court record & qualifications](films/money-fee.md) |
-| Union Parish: 25% accounting authorization | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714926800089943317) | [Minutes, calculation & qualifications](films/union-quarter.md) |
-| First six TikToks | [Original eight-state series](films/README.md#original-eight-state-series) | [State records](records/README.md) |
-| Published TikToks | [Film catalog](films/README.md) | [Sources and available transcripts](films/README.md) |
-
-<a href="films/money-fee.md"><img src="cover-money-fee.jpg" width="140" alt="LaSalle accounting-fee short"></a>
-<a href="films/union-quarter.md"><img src="cover-union-quarter.jpg" width="140" alt="Union Parish accounting authorization short"></a>
-<a href="films/money-quick.md"><img src="cover-money-quick.jpg" width="140" alt="Florida welfare short"></a>
-<a href="films/history-quick.md"><img src="cover-history-quick.jpg" width="140" alt="Winn and Allen short"></a>
+[Earlier English and bilingual films](films/archive.md) · [Ediciones anteriores en español](es/archive.md). Older materials remain available as an archive; the numbered course is the current starting point.
 
 ## Browse the public record
 

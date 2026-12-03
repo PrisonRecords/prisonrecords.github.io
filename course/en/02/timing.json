@@ -1,0 +1,201 @@
+[
+  {
+    "body": "Several decisions. Different officials.",
+    "cite": "U.S. Courts · Criminal Cases",
+    "dur": 5.083333333333333,
+    "head": "WHO HOLDS THE KEYS?",
+    "id": "01",
+    "narration_seconds": 4.672,
+    "narration_text": "Who decides how long someone stays locked up? Follow the decisions, one at a time.",
+    "source_id": [
+      "PROCESS-COURTS"
+    ],
+    "speak": "Who decides how long someone stays locked up? Follow the decisions, one at a time.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "person",
+          "label": "A person"
+        },
+        {
+          "icon": "law",
+          "label": "The rules"
+        }
+      ]
+    },
+    "wav": "6c17a764982f6318c5df256547448251.wav"
+  },
+  {
+    "body": "Lawmakers write rules. Prosecutors choose charges.",
+    "cite": "U.S. Courts; Louisiana C.Cr.P. 61",
+    "dur": 6.25,
+    "head": "THE RULES AND THE CHARGE",
+    "id": "02",
+    "narration_seconds": 5.841833333333334,
+    "narration_text": "Lawmakers set the rules. Prosecutors choose charges. Defense lawyers represent the accused.",
+    "source_id": [
+      "PROCESS-COURTS",
+      "PROCESS-DA"
+    ],
+    "speak": "Lawmakers set the rules. Prosecutors choose charges. Defense lawyers represent the accused.",
+    "start": 5.083333333333333,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Lawmakers"
+        },
+        {
+          "icon": "official",
+          "label": "Prosecutor"
+        },
+        {
+          "icon": "official",
+          "label": "Defense"
+        }
+      ]
+    },
+    "wav": "4b568aa9531d6b9d939db22d4951dc99.wav"
+  },
+  {
+    "body": "A judge applies the law to the case.",
+    "cite": "U.S. Courts · Sentencing",
+    "dur": 5.208333333333333,
+    "head": "THE SENTENCE",
+    "id": "03",
+    "narration_seconds": 4.8213333333333335,
+    "narration_text": "After a guilty plea or conviction, a judge imposes a sentence within the law.",
+    "source_id": [
+      "PROCESS-COURTS"
+    ],
+    "speak": "After a guilty plea or conviction, a judge imposes a sentence within the law.",
+    "start": 11.333333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Judge"
+        },
+        {
+          "icon": "law",
+          "label": "Sentence"
+        }
+      ]
+    },
+    "wav": "2f2461deac3b8437d1aa2cabde300d1e.wav"
+  },
+  {
+    "body": "Federal prison placement: Bureau of Prisons",
+    "cite": "18 U.S.C. 3621(b)",
+    "dur": 5.708333333333333,
+    "head": "WHERE THE PERSON GOES",
+    "id": "04",
+    "narration_seconds": 5.312,
+    "narration_text": "In federal prison cases, the Bureau of Prisons decides where the person serves that sentence.",
+    "source_id": [
+      "PROCESS-PLACEMENT"
+    ],
+    "speak": "In federal prison cases, the Bureau of Prisons decides where the person serves that sentence.",
+    "start": 16.541666666666664,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "selects",
+          "money": false,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Bureau of Prisons"
+        },
+        {
+          "icon": "bed",
+          "label": "Placement"
+        }
+      ]
+    },
+    "wav": "40281a090c5c35810048be7384eec882.wav"
+  },
+  {
+    "body": "ICE detention concerns immigration proceedings.",
+    "cite": "GAO-25-107580 · Appendix I",
+    "dur": 5.75,
+    "head": "A DIFFERENT LEGAL PROCESS",
+    "id": "05",
+    "narration_seconds": 5.332583333333333,
+    "narration_text": "Immigration detention is a separate civil process. It is not itself a criminal sentence.",
+    "source_id": [
+      "PROCESS-ICE"
+    ],
+    "speak": "Immigration detention is a separate civil process. It is not itself a criminal sentence.",
+    "start": 22.249999999999996,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "ICE"
+        },
+        {
+          "icon": "law",
+          "label": "Immigration case"
+        }
+      ]
+    },
+    "wav": "7280b83e5ecfb896cbffe850cab8a270.wav"
+  },
+  {
+    "body": "Power, payment and motive need separate proof.",
+    "cite": "U.S. Courts; GAO; 18 U.S.C. 3621",
+    "dur": 7.0,
+    "head": "TRACE EACH DECISION",
+    "id": "06",
+    "narration_seconds": 6.592,
+    "narration_text": "A prison contract is not a sentencing order. To show who benefited, connect each decision to its own records.",
+    "source_id": [
+      "PROCESS-COURTS",
+      "PROCESS-PLACEMENT",
+      "PROCESS-ICE"
+    ],
+    "speak": "A prison contract is not a sentencing order. To show who benefited, connect each decision to its own records.",
+    "start": 27.999999999999996,
+    "visual": {
+      "edges": [],
+      "kind": "flow",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Decision"
+        },
+        {
+          "icon": "law",
+          "label": "Record"
+        },
+        {
+          "icon": "coin",
+          "label": "Payment"
+        }
+      ]
+    },
+    "wav": "2882c9349f74852d035c2ef23be86b6d.wav"
+  }
+]

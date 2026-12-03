@@ -1,0 +1,175 @@
+[
+  {
+    "body": "Georgia · operador del centro de detención de Irwin",
+    "cite": "Barahona · Doc 81 · pp 12–15",
+    "dur": 8.416666666666666,
+    "head": "Sigue un pago real",
+    "id": "01",
+    "narration_seconds": 8.021333333333333,
+    "narration_text": "Esta ruta del dinero sí aparece en un expediente judicial. Empieza con La Salle Southeast, operador del centro de detención de Irwin, en Georgia.",
+    "source_id": [
+      "FEE25"
+    ],
+    "speak": "Esta ruta del dinero sí aparece en un expediente judicial. Empieza con LaSalle Southeast, operador del centro de detención de Irwin, en Georgia.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "flow",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "bed",
+          "label": "Irwin, Georgia"
+        },
+        {
+          "icon": "company",
+          "label": "LaSalle Southeast LLC"
+        }
+      ]
+    },
+    "wav": "4d4d75926ccd90f60f3bf8cf996b86c8.wav"
+  },
+  {
+    "body": "Cobro por contabilidad y servicios de apoyo",
+    "cite": "Barahona · Doc 81 · pp 14–15",
+    "dur": 7.541666666666667,
+    "head": "El operador paga por gestión",
+    "id": "02",
+    "narration_seconds": 7.125333333333334,
+    "narration_text": "Pagaba a La Salle Management por contabilidad y apoyo. Management tramitaba facturas y nóminas con los fondos del operador.",
+    "source_id": [
+      "FEE25"
+    ],
+    "speak": "Pagaba a LaSalle Management por contabilidad y apoyo. Management tramitaba facturas y nóminas con los fondos del operador.",
+    "start": 8.416666666666666,
+    "visual": {
+      "caption": "Ruta de pago documentada; el importe no figura",
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        },
+        {
+          "from": 1,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 2
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "LaSalle Southeast LLC"
+        },
+        {
+          "icon": "coin",
+          "label": "Cobro por servicios"
+        },
+        {
+          "icon": "company",
+          "label": "LaSalle Management"
+        }
+      ]
+    },
+    "wav": "c6bda85a893e9b83d20171d46d8c8af9.wav"
+  },
+  {
+    "body": "Dos propietarios legales · partes iguales",
+    "cite": "Barahona · Doc 81 · pp 12–13",
+    "dur": 8.75,
+    "head": "¿Quién posee Management?",
+    "id": "03",
+    "narration_seconds": 8.341333333333333,
+    "narration_text": "Management tenía dos dueños por partes iguales: McConnell Southeast Corrections ele ele ce y la sociedad P. H. Temple Family Interests.",
+    "source_id": [
+      "FEE25"
+    ],
+    "speak": "Management tenía dos dueños por partes iguales: McConnell Southeast Corrections LLC y la sociedad P. H. Temple Family Interests.",
+    "start": 15.958333333333332,
+    "visual": {
+      "caption": "La propiedad no es una transferencia de dinero",
+      "edges": [],
+      "kind": "ownership",
+      "layout": "equal-owners",
+      "metric": "50% cada uno",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "McConnell Southeast Corrections LLC"
+        },
+        {
+          "icon": "company",
+          "label": "P. H. Temple Family Interests LP"
+        }
+      ]
+    },
+    "wav": "75cce3bbae3b6c32cd9e4e58d13638a4.wav"
+  },
+  {
+    "body": "No figuran el importe del cobro ni los pagos a los dueños.",
+    "cite": "Barahona · Doc 81",
+    "dur": 6.375,
+    "head": "Aquí se pierde el rastro",
+    "id": "04",
+    "narration_seconds": 5.973333333333334,
+    "narration_text": "La resolución no revela cuánto cobraba ni los pagos finales a los dueños. Eso requiere otros documentos.",
+    "source_id": [
+      "FEE25"
+    ],
+    "speak": "La resolución no revela cuánto cobraba ni los pagos finales a los dueños. Eso requiere otros documentos.",
+    "start": 24.708333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "¿Cuánto cobró?"
+        },
+        {
+          "icon": "family",
+          "label": "¿Qué recibieron los dueños?"
+        }
+      ]
+    },
+    "wav": "43ac3cdb76817d166f1dfb4c6a74284a.wav"
+  },
+  {
+    "body": "El pago de Georgia no es el pago diario de Luisiana.",
+    "cite": "Barahona; Louisiana fiscal note",
+    "dur": 6.875,
+    "head": "No cuentes un dólar dos veces",
+    "id": "05",
+    "narration_seconds": 6.464,
+    "narration_text": "No cuentes el mismo dólar dos veces. No está probado que este cobro de Georgia venga de los pagos diarios de Luisiana.",
+    "source_id": [
+      "FEE25",
+      "COST24"
+    ],
+    "speak": "No cuentes el mismo dólar dos veces. No está probado que este cobro de Georgia venga de los pagos diarios de Luisiana.",
+    "start": 31.083333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Rutas de pago distintas"
+        },
+        {
+          "icon": "law",
+          "label": "Documentos distintos"
+        }
+      ]
+    },
+    "wav": "49d6d2b55416b2bb78be4798f9d93d51.wav"
+  }
+]

@@ -1,0 +1,1894 @@
+{
+  "schema": "prison-money-course-release/1",
+  "as_of": "2026-12-03",
+  "approved_script_sha256": "8e657eff0801706158d21802d03824a3fa89263e236a0e2d83262d4f6a0de0eb",
+  "films": 34,
+  "parts_per_language": 17,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 60,
+      "sha256": "ecb77440644f6c435e61aa1cc49a2ad1f1a8600a78e47ea28d39f674761aca60"
+    },
+    {
+      "path": "archive.json",
+      "bytes": 2604,
+      "sha256": "16239b69ba8398bc6774751c1d6d47ed9b9393c71af698441f7d0dd31cc37766"
+    },
+    {
+      "path": "ARCHIVE.md",
+      "bytes": 2650,
+      "sha256": "e205c33cabca26433c750430b2a26543d11eb61ecf7bab7b81b6642a0df976da"
+    },
+    {
+      "path": "en/01/captions.srt",
+      "bytes": 1118,
+      "sha256": "70bac647bbb85daadf4d72fbb5066926310f86fbbd697218e25345022b1b7782"
+    },
+    {
+      "path": "en/01/captions.vtt",
+      "bytes": 1128,
+      "sha256": "f3833516e36841ceaf02765d5acae59b64dcb0a0279e85e2ca018e1b6ea530ff"
+    },
+    {
+      "path": "en/01/contact.jpg",
+      "bytes": 137759,
+      "sha256": "39a62bedcef6223043cf69da236f3732699d95c4a5e6aa079e70866cfee0eecd"
+    },
+    {
+      "path": "en/01/cover.jpg",
+      "bytes": 226343,
+      "sha256": "6319a9ed175561c2072729760c2a0aee663452306d2598d8c710084fd9af62f7"
+    },
+    {
+      "path": "en/01/narration.txt",
+      "bytes": 603,
+      "sha256": "2fd426eb230a9a0ed9d5ac2c5243be56a3841746d258d2454be695569ddaf5cb"
+    },
+    {
+      "path": "en/01/README.md",
+      "bytes": 5344,
+      "sha256": "3bfb31be830ca6e3b6d609564d0b325af76c89efaa376ccae953cd525016ec65"
+    },
+    {
+      "path": "en/01/scenes.json",
+      "bytes": 4110,
+      "sha256": "fff2212100d101a4a6fc49287dd7e9b172afbe9eed55e3cb9afb8331e402688e"
+    },
+    {
+      "path": "en/01/timing.json",
+      "bytes": 4692,
+      "sha256": "bcaa59c0cd0b044fa970ca13c8ae8053ca9e7f38459b3fe73a46e98d4928709b"
+    },
+    {
+      "path": "en/01/verification.json",
+      "bytes": 1380,
+      "sha256": "b111486dd4dead51f8a1c71e6ac78ae31029d628fa06b05cb6e2e50922dc8518"
+    },
+    {
+      "path": "en/01/video.mp4",
+      "bytes": 2625780,
+      "sha256": "f9f4891f62ace37c20870c40c6d998268c6cb30efdb35100ac7dbf4eee2bf68b"
+    },
+    {
+      "path": "en/02/captions.srt",
+      "bytes": 1221,
+      "sha256": "4b5fc531937269953d64fe48ee477831682adf9d3e70be6009b62564d8897fef"
+    },
+    {
+      "path": "en/02/captions.vtt",
+      "bytes": 1231,
+      "sha256": "1742aa595206bfb37aa06f5bc6244adab73c9f359c862839b57bb5bf09a6cc7a"
+    },
+    {
+      "path": "en/02/contact.jpg",
+      "bytes": 148043,
+      "sha256": "7ec0dae9037666110548de4414105f44730fda93af195371ed9a7029187fdb3d"
+    },
+    {
+      "path": "en/02/cover.jpg",
+      "bytes": 212359,
+      "sha256": "a494cdd11f9e8bcd35a1fd1f305a8d6fa06981f4a355c448dd7e94445107799a"
+    },
+    {
+      "path": "en/02/narration.txt",
+      "bytes": 585,
+      "sha256": "eeb57c6dc0e68c3837719496d8b09690887de9966dd0279146e98a07b3323c25"
+    },
+    {
+      "path": "en/02/README.md",
+      "bytes": 4119,
+      "sha256": "43319cc0d780f6c76fd610766ee0cd8ebdcb96182b4297113535ad274fc50a6f"
+    },
+    {
+      "path": "en/02/scenes.json",
+      "bytes": 4439,
+      "sha256": "36f9b205e43b358e0c3c06b5d4f85b1a0507ba75a9afa1d93870d51f59de84f2"
+    },
+    {
+      "path": "en/02/timing.json",
+      "bytes": 5499,
+      "sha256": "b8d910535a32e8d732ace07fa1c6caf8356bf924b01d3992b148c8f7f267845e"
+    },
+    {
+      "path": "en/02/verification.json",
+      "bytes": 1374,
+      "sha256": "9629bb26f603475d5ea986631df54f253b551e3f30d23193954ad0f520b1bfd8"
+    },
+    {
+      "path": "en/02/video.mp4",
+      "bytes": 2261583,
+      "sha256": "37279493d9eefa94d90f01971c3c0ead8dc7cce0dc27db3780dfc54c31e6fa39"
+    },
+    {
+      "path": "en/03/captions.srt",
+      "bytes": 1209,
+      "sha256": "f775dd46e723d7cf008f3e7303baba9898516539988f8c3abe1cb4e395ea07c1"
+    },
+    {
+      "path": "en/03/captions.vtt",
+      "bytes": 1219,
+      "sha256": "84beefa22801bf13a3eb464f7ccf70d9555101c4ccc335a47a7a6d4b3f5f6997"
+    },
+    {
+      "path": "en/03/contact.jpg",
+      "bytes": 153456,
+      "sha256": "4eaadb69549b9313dbe70b8f334b04ebd24f56b127fafdb11a433c6afa7d33b9"
+    },
+    {
+      "path": "en/03/cover.jpg",
+      "bytes": 217666,
+      "sha256": "8c0c1f70174aa8ebbcf8c9a70f843af763bfacce141490db334016837202d1b2"
+    },
+    {
+      "path": "en/03/narration.txt",
+      "bytes": 615,
+      "sha256": "c51742ea4d067a6b1011b92d313568d1e4f0309cca83b6195a165f0e57707fcd"
+    },
+    {
+      "path": "en/03/README.md",
+      "bytes": 5304,
+      "sha256": "09905d4ab48ec406cd73d5bd676375eb7ab2628b4deca3b0243c971de7dff8e4"
+    },
+    {
+      "path": "en/03/scenes.json",
+      "bytes": 5058,
+      "sha256": "0a0592955ac9c44c683f82d649ededa2eb68bbe4f97afa8fa3f7f4ffa69ea526"
+    },
+    {
+      "path": "en/03/timing.json",
+      "bytes": 6160,
+      "sha256": "26aa4def0abd9b68588a5ebaeecb4c83ae66c00c8e371e019a605056e261ab41"
+    },
+    {
+      "path": "en/03/verification.json",
+      "bytes": 1383,
+      "sha256": "eb957e133e032be844768c5533bd79b94a6f520d50ad31aeec822d17df9eb99f"
+    },
+    {
+      "path": "en/03/video.mp4",
+      "bytes": 2397222,
+      "sha256": "f0a245144993e63bee4dff387c88be4f4a4fc485c3cdb1d891370a95d202826d"
+    },
+    {
+      "path": "en/04/captions.srt",
+      "bytes": 1041,
+      "sha256": "c03be50cf93f8c7b2dacdd4e688465b2967765e6c69b268667e57b103e243a7b"
+    },
+    {
+      "path": "en/04/captions.vtt",
+      "bytes": 1051,
+      "sha256": "b1773af7ca73b0c410efac7b1b2afa728939490137c7d7c872ea52dae44c184e"
+    },
+    {
+      "path": "en/04/contact.jpg",
+      "bytes": 137326,
+      "sha256": "cef913daff1f5982455fe789671d708cf27480c66386129814a7c450123ed90e"
+    },
+    {
+      "path": "en/04/cover.jpg",
+      "bytes": 234718,
+      "sha256": "ad199f3a798b6ae3e2fcce27db3b71a11c2352ee70b48ab08b064208d73755ab"
+    },
+    {
+      "path": "en/04/narration.txt",
+      "bytes": 567,
+      "sha256": "bfa8cd92a454a114559bdd827284feb0a13c4ddc2df406c380e50f0b02aa4a24"
+    },
+    {
+      "path": "en/04/README.md",
+      "bytes": 4128,
+      "sha256": "534f24f71b25cbe14f8cd3cb847c1abd8fb3de1682b7804f52d995b9081a45c3"
+    },
+    {
+      "path": "en/04/scenes.json",
+      "bytes": 4462,
+      "sha256": "6f1f7f451d18ddbc264cbf80aed7d673527db649d5bf5475c935ae52ad36848c"
+    },
+    {
+      "path": "en/04/timing.json",
+      "bytes": 5351,
+      "sha256": "9205ef3ab22f93e37f93259f66071323d9b059b1ef5593b2c08491415ae359fe"
+    },
+    {
+      "path": "en/04/verification.json",
+      "bytes": 1383,
+      "sha256": "10a3e406253dc68dda20a2ccdae4e148a3360d61c17780c90c9ce52a9198c652"
+    },
+    {
+      "path": "en/04/video.mp4",
+      "bytes": 2097318,
+      "sha256": "529e0147301551d6f710e205f8d2191323d6df3f650e74e33889e2cfc0bbfcee"
+    },
+    {
+      "path": "en/05/captions.srt",
+      "bytes": 1038,
+      "sha256": "f5570d17b622d5b5c5a45977947357b876ad106d499662182284bbbb494b6318"
+    },
+    {
+      "path": "en/05/captions.vtt",
+      "bytes": 1048,
+      "sha256": "d6a04fad593600280940d074e8cba7e04c5ac54d591751beac7ea3e44e67fae8"
+    },
+    {
+      "path": "en/05/contact.jpg",
+      "bytes": 131595,
+      "sha256": "c00f81a7efa9a856b3e7382bb69442f1a6813fa957034bb9dd840ad79e5b6896"
+    },
+    {
+      "path": "en/05/cover.jpg",
+      "bytes": 213206,
+      "sha256": "997e7e50c3d76edbfe8c45e11cec100b7ab7d06f05e80ce99ea678cad9b55a5a"
+    },
+    {
+      "path": "en/05/narration.txt",
+      "bytes": 558,
+      "sha256": "e6f00bae4ab3b9338aee3ae4ce381876424dbe14e4f002f21bd2f3e857907d55"
+    },
+    {
+      "path": "en/05/README.md",
+      "bytes": 3471,
+      "sha256": "6b53fca25c1df4085c4661feb90d81a919be0bf566f04395ad15db9c3aa5c0d3"
+    },
+    {
+      "path": "en/05/scenes.json",
+      "bytes": 3776,
+      "sha256": "179b4152467274efe4a48671ffdff0f53b11696dcea3bda12de8c331aca6a09b"
+    },
+    {
+      "path": "en/05/timing.json",
+      "bytes": 4754,
+      "sha256": "ac5feeebf8ba358963ac1fdca9e6f0dd4fd16b1a3a74d4d46fe7a87aac2c6529"
+    },
+    {
+      "path": "en/05/verification.json",
+      "bytes": 1376,
+      "sha256": "69777f2d86253a17736cb1a079d7ee86b771bb8a83fe4df0d343b935f9c3da4b"
+    },
+    {
+      "path": "en/05/video.mp4",
+      "bytes": 2161510,
+      "sha256": "3110af14d18e2c7aa11e07247eaddfecf9c2cb988df765a956ca19e88a0d234d"
+    },
+    {
+      "path": "en/06/captions.srt",
+      "bytes": 1070,
+      "sha256": "5d9d387f4d4b1193c4019185571f6ba613e4ffd30be10a3927d48a3ec6eed275"
+    },
+    {
+      "path": "en/06/captions.vtt",
+      "bytes": 1080,
+      "sha256": "c1c597f7e9380417824c496ecd80fa7e73082af84d847f4e17ad4737167c0ea7"
+    },
+    {
+      "path": "en/06/contact.jpg",
+      "bytes": 136707,
+      "sha256": "dad4fbeea44ee84390bf7be39f12782d6cc2d3466c9c5fb80ff1448e6ef00752"
+    },
+    {
+      "path": "en/06/cover.jpg",
+      "bytes": 228130,
+      "sha256": "46f146a4e4a3fdf62f419e4f9002bc5e13dffc8c7ae0cf88bb2e32e55bbf741c"
+    },
+    {
+      "path": "en/06/narration.txt",
+      "bytes": 606,
+      "sha256": "8735d31326e93657d5d35b2c479c06e7d7720ab9ee327cbbd63d5941abe4f1a6"
+    },
+    {
+      "path": "en/06/README.md",
+      "bytes": 3598,
+      "sha256": "124bceed2eb9f670e4cb54110daa3509078aec14e5adafcc439cff6b4cdfe001"
+    },
+    {
+      "path": "en/06/scenes.json",
+      "bytes": 4257,
+      "sha256": "da14bafa66aed1a0f5e1458e10009a061e72266d81ef0af20803777bf2d41230"
+    },
+    {
+      "path": "en/06/timing.json",
+      "bytes": 5158,
+      "sha256": "98f4a43e85807d415ea743c08de133ebce9f0e7eeccc08db85c23cc7145cbb44"
+    },
+    {
+      "path": "en/06/verification.json",
+      "bytes": 1393,
+      "sha256": "a54a4f40785b08f35a2536e398ae9d46b5f174d7b78455e8a32ef13f8a704819"
+    },
+    {
+      "path": "en/06/video.mp4",
+      "bytes": 2349910,
+      "sha256": "b074732ce41e84dd397988e0957058c192ac6541629182991a4d1541989daa06"
+    },
+    {
+      "path": "en/07/captions.srt",
+      "bytes": 1065,
+      "sha256": "e23d45d252eace85a0cd7ffab529a0f4080989600ddbb832508fc53e9c0faf8f"
+    },
+    {
+      "path": "en/07/captions.vtt",
+      "bytes": 1075,
+      "sha256": "30d26223f07487a5a3115df15584a4548f2eb56682a2e63c68f7174af18cbfb3"
+    },
+    {
+      "path": "en/07/contact.jpg",
+      "bytes": 137891,
+      "sha256": "24a57fc76c10b589c73fdb7a962e7b90b20c444d1918b83c60c853dbe344d600"
+    },
+    {
+      "path": "en/07/cover.jpg",
+      "bytes": 222872,
+      "sha256": "79d274ae1a6253052832990d8b6a9a9b0dbad142885c6cbb482b11b69216cb7f"
+    },
+    {
+      "path": "en/07/narration.txt",
+      "bytes": 599,
+      "sha256": "03874d70d1563221df5b095fea6dd13b5bee8d14645a8cf24d4d396d78a01577"
+    },
+    {
+      "path": "en/07/README.md",
+      "bytes": 5660,
+      "sha256": "0943005db2e73df25f7f9088853d3cc0ac7f178cc0ca3e1b2d15d35dd04774eb"
+    },
+    {
+      "path": "en/07/scenes.json",
+      "bytes": 4014,
+      "sha256": "d576e53ac7c5b61bc3c98eb9ae2f3201dcf1d28906761e0c4b3f1e6481d6e964"
+    },
+    {
+      "path": "en/07/timing.json",
+      "bytes": 4937,
+      "sha256": "da24ae08ef3275ecfb4e67d2e67ee7512ab7e964f52876da74a32bcd6dbff0f0"
+    },
+    {
+      "path": "en/07/verification.json",
+      "bytes": 1391,
+      "sha256": "8ea2ce3544dc3ed7bbffcbad9d391d337c867727a97364f6dff753f24976fc9d"
+    },
+    {
+      "path": "en/07/video.mp4",
+      "bytes": 2433267,
+      "sha256": "2c93752a1fdb218a1b3f548a006cbbc8a93fd3691b65485251703d867eff5477"
+    },
+    {
+      "path": "en/08/captions.srt",
+      "bytes": 1229,
+      "sha256": "d64b9fd982f8c8793ba8a73722dcf2f030cf208fed404566f73412f772457a65"
+    },
+    {
+      "path": "en/08/captions.vtt",
+      "bytes": 1239,
+      "sha256": "e408af25dec888a94094f9c75f1cb45b726f8edf4cd5ea9c8b027335e8cfb84a"
+    },
+    {
+      "path": "en/08/contact.jpg",
+      "bytes": 142305,
+      "sha256": "5a14cf8ec9e6a9e91f71e1a9ed7508b3f766a478c3a482df2fd592f38bb03fca"
+    },
+    {
+      "path": "en/08/cover.jpg",
+      "bytes": 222608,
+      "sha256": "d00633fa3a70e76cba5d6d5dcd538227fba6533f9e09b0c985b43210dc0e8fd4"
+    },
+    {
+      "path": "en/08/narration.txt",
+      "bytes": 641,
+      "sha256": "b9cb6641e131041f1fded7a36d34c25cc950965b8c5423417e722247ddd2fb12"
+    },
+    {
+      "path": "en/08/README.md",
+      "bytes": 6156,
+      "sha256": "02b663a5ef834a0ae2e69c11946b94f749cdc1fea537e269d170f6aec0d3345a"
+    },
+    {
+      "path": "en/08/scenes.json",
+      "bytes": 4478,
+      "sha256": "ae682468fd7484ac7a8766108570b430cfe48c56f1906455dd8f7777be3803a3"
+    },
+    {
+      "path": "en/08/timing.json",
+      "bytes": 5449,
+      "sha256": "64b5c9df584166bd6e753177b09014e074213f2a7be583c8c538041c395b9d3f"
+    },
+    {
+      "path": "en/08/verification.json",
+      "bytes": 1383,
+      "sha256": "4fd8d56e87b5db89df0f58201381139db0734739756664b0f665f46576d03c9c"
+    },
+    {
+      "path": "en/08/video.mp4",
+      "bytes": 2587132,
+      "sha256": "1fddae79cc5644cf0b2123a7f268a2854e94c3165acc7736f742b716ccf7d6cd"
+    },
+    {
+      "path": "en/09/captions.srt",
+      "bytes": 1056,
+      "sha256": "636405b170fafcc2d8b4568a78a9071f61877b187f891ac8c3269634aece572d"
+    },
+    {
+      "path": "en/09/captions.vtt",
+      "bytes": 1066,
+      "sha256": "834d0844d693242ef7c5dade3156154056b0e5597216cbc5f33ee74f97c86216"
+    },
+    {
+      "path": "en/09/contact.jpg",
+      "bytes": 139554,
+      "sha256": "f63b8dd190890de13293c83ca176599d6a5728442dc0c1940f23b5dcce4477ac"
+    },
+    {
+      "path": "en/09/cover.jpg",
+      "bytes": 224277,
+      "sha256": "69b0f64a451dda9ce024d1a937e7db5bf13c6496738a713c89db085bc9f1e3e3"
+    },
+    {
+      "path": "en/09/narration.txt",
+      "bytes": 571,
+      "sha256": "7e6ec61f97d7c58bd73e748ad3966b6ae95bed001becf1a1e28c77e48c9cb403"
+    },
+    {
+      "path": "en/09/README.md",
+      "bytes": 4303,
+      "sha256": "b3cc3abc86557fec4536e229b594524ea0695c15f28c050fb7e604b61ebdecfa"
+    },
+    {
+      "path": "en/09/scenes.json",
+      "bytes": 4729,
+      "sha256": "6ba2874fa7dc88f07ff5db96d8c2db4179f0bdef4333de896ef384543c855a3b"
+    },
+    {
+      "path": "en/09/timing.json",
+      "bytes": 5397,
+      "sha256": "d406b4784d29915e479c1144598b4c10b7c2ca27ed1943ed8fae2bd4d30dd0ec"
+    },
+    {
+      "path": "en/09/verification.json",
+      "bytes": 1368,
+      "sha256": "0ce231770567390565b68ffa2088116df56cbb9fa1b2bbc82ff083a433b9e629"
+    },
+    {
+      "path": "en/09/video.mp4",
+      "bytes": 2398607,
+      "sha256": "93980265c0f411d09f5f55cc5e847934820f5e2aa2f5c4e36d58a03ad2de1a32"
+    },
+    {
+      "path": "en/10/captions.srt",
+      "bytes": 1265,
+      "sha256": "dbeae13ea90ee2c7124d62d787b50baae4f657651bf6c44a19f756c43a0115e4"
+    },
+    {
+      "path": "en/10/captions.vtt",
+      "bytes": 1275,
+      "sha256": "0b038fee1f0457d4d3b3ce48df2b5fcef25eb80e96b54f47067ed28ef55a8bb1"
+    },
+    {
+      "path": "en/10/contact.jpg",
+      "bytes": 133350,
+      "sha256": "710183b6ad0ef168c7421ad7b7b3a421fbbafd4e0663c494b80d0079b4339892"
+    },
+    {
+      "path": "en/10/cover.jpg",
+      "bytes": 217706,
+      "sha256": "758d5e59fea3aa089c17a0518a4151413ed7e6bfe47d31b862f82d6794704ba7"
+    },
+    {
+      "path": "en/10/narration.txt",
+      "bytes": 665,
+      "sha256": "f46b46f6868d21f43836afd78d4ad1164222ab647c56a57d1539d4c4a738b5a5"
+    },
+    {
+      "path": "en/10/README.md",
+      "bytes": 4992,
+      "sha256": "2f79fdb5cbbd4d70706793270afc10f9a99f7e95a531717745c414691884b0df"
+    },
+    {
+      "path": "en/10/scenes.json",
+      "bytes": 4500,
+      "sha256": "ef784a8e80437d11a018aa09eebd17c6a67e745f54f2a7ebff8787e89892ebbf"
+    },
+    {
+      "path": "en/10/timing.json",
+      "bytes": 5107,
+      "sha256": "c388ea3fc5db265beda9e32979f5a1b912e0ce0501743845af924b525af1f70f"
+    },
+    {
+      "path": "en/10/verification.json",
+      "bytes": 1367,
+      "sha256": "08a2837ba1e8964b38833af8e609554846e3ce541cda4858f02082f00e34dc54"
+    },
+    {
+      "path": "en/10/video.mp4",
+      "bytes": 2684465,
+      "sha256": "6ec648e786fd58372b94205c1d1d7927a5defa1a8aabaca39a9fb8ab17593fcd"
+    },
+    {
+      "path": "en/11/captions.srt",
+      "bytes": 1165,
+      "sha256": "94ba1269ba7a00e2599476abba15cfbababc3d8d568ed55c11516c1d48011c23"
+    },
+    {
+      "path": "en/11/captions.vtt",
+      "bytes": 1175,
+      "sha256": "e9ed55d264a8b71cbadb0d07dc14ca7ba6143c034260bf1e86d7e767041ae8b7"
+    },
+    {
+      "path": "en/11/contact.jpg",
+      "bytes": 141260,
+      "sha256": "c207b7d9aafe3594f79868f6a3fe04ed5a8ccc33bed9a63c63a4e1f8dc0280f8"
+    },
+    {
+      "path": "en/11/cover.jpg",
+      "bytes": 227683,
+      "sha256": "0581c7c3252f59523cc75b30c6452f8e9e2f9406c911728cc912fcde0137b5dd"
+    },
+    {
+      "path": "en/11/narration.txt",
+      "bytes": 615,
+      "sha256": "7e5d3b41df99fc18b3a19bbb45d399be89568837aa142c52ede95cc3ed1747e7"
+    },
+    {
+      "path": "en/11/README.md",
+      "bytes": 4477,
+      "sha256": "0b39e3440089d6133765518184b9b95cf739a6678ea16b8bbe11ab2b38916005"
+    },
+    {
+      "path": "en/11/scenes.json",
+      "bytes": 4718,
+      "sha256": "c0ccd91593ea351824f085449b9fa0791d07de1ce8c9d8aa237984802871db61"
+    },
+    {
+      "path": "en/11/timing.json",
+      "bytes": 5344,
+      "sha256": "a280338bd526a2563f9d87bda35a04fb4cfeaba6cdf350919842e2342edb11bf"
+    },
+    {
+      "path": "en/11/verification.json",
+      "bytes": 1381,
+      "sha256": "4ee87835dde592f9331d47607e6c78c27ceb795557cb25077e9a741fdf1ea302"
+    },
+    {
+      "path": "en/11/video.mp4",
+      "bytes": 2522581,
+      "sha256": "92e8a84bf5e504fba6722d9ff10f77367036a881d5092481c2b252a853eb77ce"
+    },
+    {
+      "path": "en/12/captions.srt",
+      "bytes": 1193,
+      "sha256": "0318c328fb4c4415c8f72e7692f2b870852fb5e5ab89a2e1ef218b4f83f1bc3f"
+    },
+    {
+      "path": "en/12/captions.vtt",
+      "bytes": 1203,
+      "sha256": "7fdaebfdbcfe8fa065f51e37618c179f9191c54863eb309d2d9b13635683d2b9"
+    },
+    {
+      "path": "en/12/contact.jpg",
+      "bytes": 138328,
+      "sha256": "828e431966af3d44c0159af3c147c956ed78267960011a0cb40962216fb40e03"
+    },
+    {
+      "path": "en/12/cover.jpg",
+      "bytes": 208106,
+      "sha256": "0c62a902d1d765feba48291e7fcce03f06b8f97cb9edffba4d19f56f94fd873f"
+    },
+    {
+      "path": "en/12/narration.txt",
+      "bytes": 631,
+      "sha256": "bec2c71ac074b5d18debb8eab82a96f86e7ee14f6cea2832e44f6e13f6279e47"
+    },
+    {
+      "path": "en/12/README.md",
+      "bytes": 4118,
+      "sha256": "a1a1b52acdc6264bdd880458b1fd5db9f050c6ab4713bc713126ac987c11cc66"
+    },
+    {
+      "path": "en/12/scenes.json",
+      "bytes": 4532,
+      "sha256": "400a1ebf1a236cc41e82db92f1c01e0f2067fd8ece4332e8e7952a6a719d3e93"
+    },
+    {
+      "path": "en/12/timing.json",
+      "bytes": 5153,
+      "sha256": "c97e8cd97fae0e0e1d6ff6454e5233595b71a3a14643a7f793b6ffea54c58fb7"
+    },
+    {
+      "path": "en/12/verification.json",
+      "bytes": 1366,
+      "sha256": "3e64286caf80472deeb4da24950184bd60c1e737abfdc54c0b347490313a6861"
+    },
+    {
+      "path": "en/12/video.mp4",
+      "bytes": 2742465,
+      "sha256": "6dcc50daa3e35b27ff15cdab8ef2dca5dd5ffe840cfb877b3e18080374a0924b"
+    },
+    {
+      "path": "en/13/captions.srt",
+      "bytes": 1195,
+      "sha256": "3de63dad98f1981820187c260a279bebfd7eb5b54f5e6b8ec7cf512fdf97308d"
+    },
+    {
+      "path": "en/13/captions.vtt",
+      "bytes": 1205,
+      "sha256": "850a330d1961dfc4b513b64cd78a6305c7fcfba61680a57917ff68b13ac50357"
+    },
+    {
+      "path": "en/13/contact.jpg",
+      "bytes": 137916,
+      "sha256": "fc8300a4b3bc935e64636451fb3a16bde420781d18468ceadfa94171fd600026"
+    },
+    {
+      "path": "en/13/cover.jpg",
+      "bytes": 222649,
+      "sha256": "e39587bc6769add0329e0bede70f03915576eee63cda335b41aaa12e7726cdb3"
+    },
+    {
+      "path": "en/13/narration.txt",
+      "bytes": 637,
+      "sha256": "56839477ffe729d04a8eb2757f3a1e3b76879627e9d4c5657aaa00a28775eca6"
+    },
+    {
+      "path": "en/13/README.md",
+      "bytes": 4878,
+      "sha256": "f2e1c2353d55ab779cfc394ffd19fc8b843cdcbce6c6aebd71a12870cd6f1d8b"
+    },
+    {
+      "path": "en/13/scenes.json",
+      "bytes": 4553,
+      "sha256": "67505af16c8636e94e0293dcc8294e15733c1e60ae93e1c1a7d477c367e327a7"
+    },
+    {
+      "path": "en/13/timing.json",
+      "bytes": 5149,
+      "sha256": "33f83af87339a8b6fdce03d7f9982cc9baa6eaa64c7fd1eedc2f5bcfbf08d8b5"
+    },
+    {
+      "path": "en/13/verification.json",
+      "bytes": 1371,
+      "sha256": "4e39e2335ebf2dc9bbcc58f68493f67f12f21f0b81302b3477f2fd1c5d0b39f3"
+    },
+    {
+      "path": "en/13/video.mp4",
+      "bytes": 2671181,
+      "sha256": "035bcfdf729fe860e0dff13add8645b2a4bc45a8de67deb6c9ba0e69149ce1a0"
+    },
+    {
+      "path": "en/14/captions.srt",
+      "bytes": 1155,
+      "sha256": "d30d05acf1c70a7d64bd42d9e2dac46266ff3b45507fe25cc594404084fc50a0"
+    },
+    {
+      "path": "en/14/captions.vtt",
+      "bytes": 1165,
+      "sha256": "8e6ef7fc6f6d69de332ab4513127d4309166d2932d85b0b0e501c8afec00565c"
+    },
+    {
+      "path": "en/14/contact.jpg",
+      "bytes": 135952,
+      "sha256": "ceb525b4ea0dfaf5beaf7e83695e9bb911cd140ad148bae941d105c643daddb6"
+    },
+    {
+      "path": "en/14/cover.jpg",
+      "bytes": 215556,
+      "sha256": "0e1fc8ccad5db2ab7b2d772bb187b39b693cd012960ce1d82a608bd28c06f8fe"
+    },
+    {
+      "path": "en/14/narration.txt",
+      "bytes": 596,
+      "sha256": "2f64dbdab58ba86f89c732d183fed20a29a928a21e00eda5fdca6ca6e734998a"
+    },
+    {
+      "path": "en/14/README.md",
+      "bytes": 4298,
+      "sha256": "c12fb1288770221bd752adad2c83d42fac4c81dab507deb837fa968a21a90523"
+    },
+    {
+      "path": "en/14/scenes.json",
+      "bytes": 4608,
+      "sha256": "121b575ebef4a70c8ffc0fd399af891cbd68ee2725a6ad9f68f19e8f0f13df1d"
+    },
+    {
+      "path": "en/14/timing.json",
+      "bytes": 5059,
+      "sha256": "283c9efa2f0b94d4324b718c13a96199e2f4d1c9ed53be9ba4436020ef665da5"
+    },
+    {
+      "path": "en/14/verification.json",
+      "bytes": 1375,
+      "sha256": "3f5f50a7c925aa7faad5606a46246a4eff27dad39fdb21d53ce355d983df4936"
+    },
+    {
+      "path": "en/14/video.mp4",
+      "bytes": 2371757,
+      "sha256": "845d33d7e68073861f1119f3277cdaef1342064466bfda2cf93291222c6d1fe3"
+    },
+    {
+      "path": "en/15/captions.srt",
+      "bytes": 1196,
+      "sha256": "45f864d6bdfb529f2c5654438348d203d75de593e8aef0f42211eb1858a52627"
+    },
+    {
+      "path": "en/15/captions.vtt",
+      "bytes": 1206,
+      "sha256": "6cf2e6e901d951f341077e971f48aef4935f4b5b84fa9ac4835a66d7c55fb2a5"
+    },
+    {
+      "path": "en/15/contact.jpg",
+      "bytes": 137463,
+      "sha256": "a6cb05eb8ca0396a73a82713efd8c85e8898dc010b08b80fe395118fa0fb08fd"
+    },
+    {
+      "path": "en/15/cover.jpg",
+      "bytes": 213291,
+      "sha256": "bfd44017c84117e85d13045fd0d92305ac2398d0601d9fc02be3af75caf45516"
+    },
+    {
+      "path": "en/15/narration.txt",
+      "bytes": 636,
+      "sha256": "3675bd738f0beeb53509d520fac60c0a91ee5c3b381899736c4abf396594f56f"
+    },
+    {
+      "path": "en/15/README.md",
+      "bytes": 4314,
+      "sha256": "af1a4b6da0a8c3fc5bc95b9a2ab4a84a3095ac0ebf34c7861baaa58022fc45f0"
+    },
+    {
+      "path": "en/15/scenes.json",
+      "bytes": 4137,
+      "sha256": "f92f5dfe3be59a38e7d587e9cf652f9fa44f0d590966df120d42c3f1ecdda59e"
+    },
+    {
+      "path": "en/15/timing.json",
+      "bytes": 4800,
+      "sha256": "2ff18af6745da46d770cc9e84da2679b754b19177e36f14321ecf67fe0f1c44d"
+    },
+    {
+      "path": "en/15/verification.json",
+      "bytes": 1375,
+      "sha256": "d305c9fb287bd128f7e05e7b27b598bd9d6ef9af65a3d0e154def35ccdc3210b"
+    },
+    {
+      "path": "en/15/video.mp4",
+      "bytes": 2756476,
+      "sha256": "8af1d313012f321c34816019c0024f9e261c36ddc24c5fc7870c94216a3c193d"
+    },
+    {
+      "path": "en/16/captions.srt",
+      "bytes": 1143,
+      "sha256": "04d87b644edc3d9907aa81b42910c59f21aa8387c007073898580d726934a00d"
+    },
+    {
+      "path": "en/16/captions.vtt",
+      "bytes": 1153,
+      "sha256": "3cf11f417aae11a59080587c4e00192dda8cd67f72665c275a13440b0451516b"
+    },
+    {
+      "path": "en/16/contact.jpg",
+      "bytes": 140165,
+      "sha256": "e52ddb858d815f9aebfb60349258f8c4dcbda5e1db746059994c3f35577933a7"
+    },
+    {
+      "path": "en/16/cover.jpg",
+      "bytes": 249580,
+      "sha256": "07cd528739579921201b6fd2ad16968555422a24a313b9cf0eaecd841ecb01ee"
+    },
+    {
+      "path": "en/16/narration.txt",
+      "bytes": 627,
+      "sha256": "3fb4f8227f0b734e2f372f994d743989d85550e9b05307916216bcc14775deae"
+    },
+    {
+      "path": "en/16/README.md",
+      "bytes": 5179,
+      "sha256": "0d3eaf64650a85526bd2a77f8e591468cd90834525c8c3ee3fc8db3c5b6bf312"
+    },
+    {
+      "path": "en/16/scenes.json",
+      "bytes": 4347,
+      "sha256": "df7ee9afae020cf4a8d2880a1d3fcb548b9102267fda6bd32587c798cdd373c8"
+    },
+    {
+      "path": "en/16/timing.json",
+      "bytes": 4903,
+      "sha256": "b3c9e839e270cc63e412dcd20b551cf8c210586d3b15e2a0b2956f422c31af18"
+    },
+    {
+      "path": "en/16/verification.json",
+      "bytes": 1379,
+      "sha256": "631e3024bfc7dd881afe188d5c1dc7c8f1940cdd6999496248f5e7c36f514643"
+    },
+    {
+      "path": "en/16/video.mp4",
+      "bytes": 2711238,
+      "sha256": "63dbe3e24923c0ba5148e301db53d99f4056fabad5254e1e351120f889ece3d5"
+    },
+    {
+      "path": "en/17/captions.srt",
+      "bytes": 1243,
+      "sha256": "34b0e28df55cdcfcc7283d5c888ef0e36d52371246d50f5a1f204a268df5075e"
+    },
+    {
+      "path": "en/17/captions.vtt",
+      "bytes": 1253,
+      "sha256": "b6e5e214d32b8408ded1a7638a0f8e06cb00b46af5d9c8560a8d634873897b59"
+    },
+    {
+      "path": "en/17/contact.jpg",
+      "bytes": 136731,
+      "sha256": "fec783afe069d21c9d41339f7ddef0a9a895346d79ef6bbbe800ef5794095a2f"
+    },
+    {
+      "path": "en/17/cover.jpg",
+      "bytes": 224090,
+      "sha256": "32d2925d38d5ae54fe1764d11b3e7dcb1bead19e885029eae85c45dd9f517b38"
+    },
+    {
+      "path": "en/17/narration.txt",
+      "bytes": 653,
+      "sha256": "89a84a0af32bbeb3e343e5504b9ff156aa3f0fcfdc5d03c2919f3fb9bd1fd115"
+    },
+    {
+      "path": "en/17/README.md",
+      "bytes": 4985,
+      "sha256": "562c27f2cdc78c040ba5279f75c53e1d266307dcd7f00fa9f62375bbcf331296"
+    },
+    {
+      "path": "en/17/scenes.json",
+      "bytes": 4443,
+      "sha256": "57e72e224e3e97a6765d7e04fbb6f877d85efb9b69b3f0f41ea360d83a2453e9"
+    },
+    {
+      "path": "en/17/timing.json",
+      "bytes": 5117,
+      "sha256": "7c4610c5bfa7fcb5a677df2daf5f6d07a93e42f5800f4ac7f4409f752d289252"
+    },
+    {
+      "path": "en/17/verification.json",
+      "bytes": 1378,
+      "sha256": "99a61ea1470eac69e8e52f2323d6ae1f0dbd31896b805fbdbc377c0db7c25c71"
+    },
+    {
+      "path": "en/17/video.mp4",
+      "bytes": 2540784,
+      "sha256": "bf0ad49128a981b0b94ac872d5ac0b76b417804d3eea7a945da141bf5fe10562"
+    },
+    {
+      "path": "en/README.md",
+      "bytes": 3887,
+      "sha256": "a5b6543d69465026e818921670cf2b77acd23d03d0fb886776ba90dee4f89453"
+    },
+    {
+      "path": "es/01/captions.srt",
+      "bytes": 1258,
+      "sha256": "a636419f73f9e55456a2b4e75a2f8f8b788d0dcc30dcc8d9a9e118d374b8e0b9"
+    },
+    {
+      "path": "es/01/captions.vtt",
+      "bytes": 1268,
+      "sha256": "02df4a62c79feca70ec83327f24259f7b9e4f3363ed9fd403d12a97125b69023"
+    },
+    {
+      "path": "es/01/contact.jpg",
+      "bytes": 143115,
+      "sha256": "e664820e4044a5292039703739a47cbb19216a82e2b36154fc66e5e8e64184f2"
+    },
+    {
+      "path": "es/01/cover.jpg",
+      "bytes": 239734,
+      "sha256": "7daad147bb9d47b2406c494f3453e13a3db85019fd5f69b75c72df8b94a01df9"
+    },
+    {
+      "path": "es/01/narration.txt",
+      "bytes": 674,
+      "sha256": "6da98c8d04ca14e52c1f294b6063ef8514946b14b0c029f84c8b1aff95f970e3"
+    },
+    {
+      "path": "es/01/README.md",
+      "bytes": 5529,
+      "sha256": "2bae9d96e8f1aa4863a04ace8324fc913e384f81469c61808425a37d8be3f52a"
+    },
+    {
+      "path": "es/01/scenes.json",
+      "bytes": 4244,
+      "sha256": "a91dc4d43d9b8ea38b32e83275722ad90d3daa252e6fcce70321a677952e7de1"
+    },
+    {
+      "path": "es/01/timing.json",
+      "bytes": 4988,
+      "sha256": "d1f6c7799a2db64d82d2bf2d26159a3b711e6fa70d7c287f7c049b80546935dd"
+    },
+    {
+      "path": "es/01/verification.json",
+      "bytes": 1378,
+      "sha256": "80d90ca3574bf036ede24d3ac1863c81e9fb89a205b2799911c9d8dce1b5f1e7"
+    },
+    {
+      "path": "es/01/video.mp4",
+      "bytes": 2852285,
+      "sha256": "5f8dfac7bc2c2f47dce7d7e5d08bb46067f5e539ebdeedec688891941a7d21d2"
+    },
+    {
+      "path": "es/02/captions.srt",
+      "bytes": 1294,
+      "sha256": "20945022a328e7b34a960fda7435e7153e7b8cca0c0981a6f47bc5f4a55f3b17"
+    },
+    {
+      "path": "es/02/captions.vtt",
+      "bytes": 1304,
+      "sha256": "8f510b0564e547ce2d4482138310df9e2b0191344c4a05cd570f10dbba3371e0"
+    },
+    {
+      "path": "es/02/contact.jpg",
+      "bytes": 150464,
+      "sha256": "505c027e2f925463666e396039f9486daa32054a8df11a3ad8bd1780cd414a74"
+    },
+    {
+      "path": "es/02/cover.jpg",
+      "bytes": 225562,
+      "sha256": "b856062ea0bd8bb482a11a4fe9c801ec93a6295f33575972c32a16ac67055ea3"
+    },
+    {
+      "path": "es/02/narration.txt",
+      "bytes": 665,
+      "sha256": "6f9c2cbf5803aaff39812530b6b17acb1267936c06c6b0ca67049af25529a604"
+    },
+    {
+      "path": "es/02/README.md",
+      "bytes": 4299,
+      "sha256": "efdc9658d507225a1c51f6cb58d4cf7d5a194f1f77ad95ef35fdb50e60cb7244"
+    },
+    {
+      "path": "es/02/scenes.json",
+      "bytes": 4561,
+      "sha256": "2bd97a772f7944169169ef7e4987de023971b25d0e845789004bd623162be3db"
+    },
+    {
+      "path": "es/02/timing.json",
+      "bytes": 5665,
+      "sha256": "0e125ceb063081512c32855c0aa939e02f8ce96fa1fd90cdc30a4d62cd17fc1b"
+    },
+    {
+      "path": "es/02/verification.json",
+      "bytes": 1382,
+      "sha256": "6d1ab4f38e0640ab3d1dfe917f6042fbc60d36be432c80b181ac07cd5badc570"
+    },
+    {
+      "path": "es/02/video.mp4",
+      "bytes": 2419018,
+      "sha256": "85c44135cfdf48b0a32279e8207126cb32f2279f3c7ad8035c159419459143df"
+    },
+    {
+      "path": "es/03/captions.srt",
+      "bytes": 1325,
+      "sha256": "01b0eba8ed72457e0bc3346e913420b79d686f830ccea88f7c8d8be394b81b1d"
+    },
+    {
+      "path": "es/03/captions.vtt",
+      "bytes": 1335,
+      "sha256": "02df4c2bdd4c8a61c5cb5def395ffb328fb20aaeea305125578e21c04a2a17a2"
+    },
+    {
+      "path": "es/03/contact.jpg",
+      "bytes": 154834,
+      "sha256": "126f40aaca6546c18d28fcc2a353e862b629d46f0e384befe3890cd25ea3192c"
+    },
+    {
+      "path": "es/03/cover.jpg",
+      "bytes": 230934,
+      "sha256": "f9cd0aa190f4e1217ae888272e15461fa053b3e621260a672b66def80aa54c7a"
+    },
+    {
+      "path": "es/03/narration.txt",
+      "bytes": 697,
+      "sha256": "26313da89422a95e04ae53c96ef58b7e3f8b219aaef31bda4a5b9956ed469212"
+    },
+    {
+      "path": "es/03/README.md",
+      "bytes": 5449,
+      "sha256": "5d4b9c9e4161065ebb8a92a22d3fc9bad8745169e96dc903071909cd176334e4"
+    },
+    {
+      "path": "es/03/scenes.json",
+      "bytes": 5172,
+      "sha256": "01a7c4e3d2547272bc1beda9f38ef79f1bab557de9a22e6efcc127c970032abb"
+    },
+    {
+      "path": "es/03/timing.json",
+      "bytes": 6333,
+      "sha256": "d0aa0a9ef04dff419162f321f833b8a993a51fa814a6fbee8fbd87c7924ab394"
+    },
+    {
+      "path": "es/03/verification.json",
+      "bytes": 1378,
+      "sha256": "c4d8caf7121ae59991bb6478dfd0b5ac2da609a3169513c92234ae86370f07df"
+    },
+    {
+      "path": "es/03/video.mp4",
+      "bytes": 2611531,
+      "sha256": "50935ba4de74a168e61792b30b5ed3ae61d379ac98a7453e7c5df34edc219211"
+    },
+    {
+      "path": "es/04/captions.srt",
+      "bytes": 1093,
+      "sha256": "c70e890e8a7ddfd48ba7adeb4e75a86749b262a76f23dd72b070928fa43995ad"
+    },
+    {
+      "path": "es/04/captions.vtt",
+      "bytes": 1103,
+      "sha256": "4a10e652ecb76f825550e7cc9f2389cef3a8ad9b558ec322c3ccb05c6f4ad6ec"
+    },
+    {
+      "path": "es/04/contact.jpg",
+      "bytes": 138457,
+      "sha256": "50f7cea0e6b064e52b4698e6d62ca0d7c4ba11d0bb75f88168729b7792bf4898"
+    },
+    {
+      "path": "es/04/cover.jpg",
+      "bytes": 246681,
+      "sha256": "1fa004db5947439f2cc5704eb7759806d4849b7dfc38bad546a9df316f53198d"
+    },
+    {
+      "path": "es/04/narration.txt",
+      "bytes": 585,
+      "sha256": "0ba384735a12989e472047f10caad92fb401c4ce356e58384dda4b7b3be36707"
+    },
+    {
+      "path": "es/04/README.md",
+      "bytes": 4184,
+      "sha256": "23c3b57e4882294b8a3d1b346b6b180c69610d7ef8ef426afc8a6b3af9146938"
+    },
+    {
+      "path": "es/04/scenes.json",
+      "bytes": 4498,
+      "sha256": "a2c2e4b3f6b502ded76d287ac9b47e7a1640f530676550d3db3d67a136529313"
+    },
+    {
+      "path": "es/04/timing.json",
+      "bytes": 5370,
+      "sha256": "74baecf7860c45fd50c68a131ad63b019411dd7376e4ec959accb033c23988a3"
+    },
+    {
+      "path": "es/04/verification.json",
+      "bytes": 1383,
+      "sha256": "18fc71567231fab046d878aef894efed27e9c22e0ca29cbaa85492744c5ec476"
+    },
+    {
+      "path": "es/04/video.mp4",
+      "bytes": 2127888,
+      "sha256": "2b95d1d4afd0d86dd0fa22cc85cd0d5a1260961b56227b4bd611163e6e46c251"
+    },
+    {
+      "path": "es/05/captions.srt",
+      "bytes": 1128,
+      "sha256": "d10f1860f52b763401f242023eed4351a505b354d37f8c5a90ba7eaafb5dfb11"
+    },
+    {
+      "path": "es/05/captions.vtt",
+      "bytes": 1138,
+      "sha256": "22d91f822a22c76f7397a27d6721d16256dd104ea8fffdb5fb9689c9fb9ae289"
+    },
+    {
+      "path": "es/05/contact.jpg",
+      "bytes": 138510,
+      "sha256": "7ef564d0262b37c3896e2ebf859ebbf9d9d98aa3c342d9e340bab300c848a3f5"
+    },
+    {
+      "path": "es/05/cover.jpg",
+      "bytes": 239295,
+      "sha256": "d81937ef9f01c86ad3bbe91465ae59230fbacee8890ba58f8e364c315897859d"
+    },
+    {
+      "path": "es/05/narration.txt",
+      "bytes": 574,
+      "sha256": "adf5b6a42d8c6d042517d8a354a18627d31d710a0040559c27133b1b5936f603"
+    },
+    {
+      "path": "es/05/README.md",
+      "bytes": 3559,
+      "sha256": "0da3905a839fb3255950cc52a08cf98d9625902d701510a1fa74112f6ff2c7b7"
+    },
+    {
+      "path": "es/05/scenes.json",
+      "bytes": 3834,
+      "sha256": "80dc84d7bd461d54621c67d9c8370a368bcb679c0cae52d3c1a1dd6abfdfc826"
+    },
+    {
+      "path": "es/05/timing.json",
+      "bytes": 4834,
+      "sha256": "a0c52b318ad0d513ac048671b401750ca7e86f6783b21cf4d7a170e7e254e6bd"
+    },
+    {
+      "path": "es/05/verification.json",
+      "bytes": 1375,
+      "sha256": "d51e50b9c71b985709806bedb5fa18705524c2bb80fe92cf9c6f3480e2989547"
+    },
+    {
+      "path": "es/05/video.mp4",
+      "bytes": 2147263,
+      "sha256": "98f610749d509be4aaf8453aea82c75cd61a936454fe165cee1ad35888a54a18"
+    },
+    {
+      "path": "es/06/captions.srt",
+      "bytes": 1144,
+      "sha256": "32099b4f6241b90dd07aabace061809c7dd4cbd17f52c73a89e3d7a09f4c460a"
+    },
+    {
+      "path": "es/06/captions.vtt",
+      "bytes": 1154,
+      "sha256": "ee6ca5c30516871c3ff282ff1a18a8521f4e874574c5b67b4006fe0152904e58"
+    },
+    {
+      "path": "es/06/contact.jpg",
+      "bytes": 143283,
+      "sha256": "6ebc805d058c6f95420f46195ce010435c0888b69973df3708c8405dc394258a"
+    },
+    {
+      "path": "es/06/cover.jpg",
+      "bytes": 234767,
+      "sha256": "dd0bf951c9eaba7b48989fab37a9de8b45c447abe2955250e13254b215dc8575"
+    },
+    {
+      "path": "es/06/narration.txt",
+      "bytes": 643,
+      "sha256": "dc24310e6dcc5038b9ed30a7d11866ab5d15204be58f0046ca47e4bded282817"
+    },
+    {
+      "path": "es/06/README.md",
+      "bytes": 3793,
+      "sha256": "1c13bbb49fd0cb604c35a009803e420f8843ac53bbc557c7c2bfcfc62939b91f"
+    },
+    {
+      "path": "es/06/scenes.json",
+      "bytes": 4390,
+      "sha256": "eab219d5940e41a585c18d4a3544810d623547fb67479428c3db8b2aba1bb6c8"
+    },
+    {
+      "path": "es/06/timing.json",
+      "bytes": 5336,
+      "sha256": "2879efd9d99e157b3df0f86e329763f42e1b3d3416ac5e5ef0ac932f5034daf9"
+    },
+    {
+      "path": "es/06/verification.json",
+      "bytes": 1390,
+      "sha256": "baa4df71693b771f44025abe61fbbecc15eb00d962561b0c9369b5c74a216326"
+    },
+    {
+      "path": "es/06/video.mp4",
+      "bytes": 2435324,
+      "sha256": "a9793a3de30234bfefe444b4ce8ae5c1f7cf04bba2aaa8bb8288317acb45ec95"
+    },
+    {
+      "path": "es/07/captions.srt",
+      "bytes": 1244,
+      "sha256": "203c5307fecc49b856b9b40cef93f664b024f1178345c8b58c96bb017ac5d7de"
+    },
+    {
+      "path": "es/07/captions.vtt",
+      "bytes": 1254,
+      "sha256": "64fc25b83ca06349859fee5dcee3659c798a00795a8a867b9de6aebcbb84988e"
+    },
+    {
+      "path": "es/07/contact.jpg",
+      "bytes": 143151,
+      "sha256": "f587c6f87428c702ea6b07678c560ee9e5baf4b4feb5b9c85b0a7db8a8bb939f"
+    },
+    {
+      "path": "es/07/cover.jpg",
+      "bytes": 219200,
+      "sha256": "c172485d44f982ec2bc046ab30bfbbe6b908bc4eefa240da1d732077f7b559d4"
+    },
+    {
+      "path": "es/07/narration.txt",
+      "bytes": 659,
+      "sha256": "4c77b61c63f976ccfddc4a9f06de99c706b8447e83c5460f0f77e62df5be6928"
+    },
+    {
+      "path": "es/07/README.md",
+      "bytes": 5864,
+      "sha256": "e241b64256116773abb98c0eb9888f3d924ab1840b2630c40fe7a4f557211448"
+    },
+    {
+      "path": "es/07/scenes.json",
+      "bytes": 4116,
+      "sha256": "00bee18d09fffc38617490d65799692810bd80b05a4a29fd9e50c69b9f574959"
+    },
+    {
+      "path": "es/07/timing.json",
+      "bytes": 5155,
+      "sha256": "b92599fc52a26e7c2ac02e8de351fb91657258a184a34a731c19e50b7513b14f"
+    },
+    {
+      "path": "es/07/verification.json",
+      "bytes": 1382,
+      "sha256": "b3984d8bc55d7ce19fdd373fb7af95a67182f76693be7e4a8c741b703ffee351"
+    },
+    {
+      "path": "es/07/video.mp4",
+      "bytes": 2496099,
+      "sha256": "583a03cf946744bffe4a15f5be2d3bf8ec1218055619b18b2a0fcbf9e1af999c"
+    },
+    {
+      "path": "es/08/captions.srt",
+      "bytes": 1317,
+      "sha256": "823f2d32acb4ee32ccc466b35fb15bb593218833f9a84b31bf8aaf5e4ffadfc3"
+    },
+    {
+      "path": "es/08/captions.vtt",
+      "bytes": 1327,
+      "sha256": "5b9107e14e321890f93ea8c954be0d50f2da7bdac3481779b0a77e5457fb204b"
+    },
+    {
+      "path": "es/08/contact.jpg",
+      "bytes": 143651,
+      "sha256": "d03361168d2040218434a955dc5ba5136ef38f1cecd3f559332a63ecc7bed279"
+    },
+    {
+      "path": "es/08/cover.jpg",
+      "bytes": 235367,
+      "sha256": "519ca1e37b44bb80ee7a904072c057b4a93ff29263ad9e0b3fce20120a565830"
+    },
+    {
+      "path": "es/08/narration.txt",
+      "bytes": 684,
+      "sha256": "cc7845646e39d55024307ecb76c045128563714ab04d3cfb4c10173a1bbecbdf"
+    },
+    {
+      "path": "es/08/README.md",
+      "bytes": 6242,
+      "sha256": "5221485d06284310958ee57bdf2992e8551bff97054d9f88bc0c7ec3c8e1a5e6"
+    },
+    {
+      "path": "es/08/scenes.json",
+      "bytes": 4538,
+      "sha256": "b67ae05a7b365cd2b081e7bbcdf6705248aedad3a50a08dda86ad76e0bd0b7a4"
+    },
+    {
+      "path": "es/08/timing.json",
+      "bytes": 5572,
+      "sha256": "d28992908533db0622dc8a53dac2e60d958e7951b9f68bdee91951b97ece3ea0"
+    },
+    {
+      "path": "es/08/verification.json",
+      "bytes": 1371,
+      "sha256": "38f166294a4fe9577c353b91ea14430ee08dc3d8a86517ebbe2f03f372c7037a"
+    },
+    {
+      "path": "es/08/video.mp4",
+      "bytes": 2755482,
+      "sha256": "61ed321241e42e7b30b72bbe74bb535b8170cdb01d3fa34dc5585b5fb3aadd91"
+    },
+    {
+      "path": "es/09/captions.srt",
+      "bytes": 1111,
+      "sha256": "69916116eb878a46c16fccc1e6a2d2a6acfeaccc034d67bcef2838420a3a614f"
+    },
+    {
+      "path": "es/09/captions.vtt",
+      "bytes": 1121,
+      "sha256": "bcff72c5e4087caa78df521036ed4170d3f9846f85534f110cb5cca669c4954b"
+    },
+    {
+      "path": "es/09/contact.jpg",
+      "bytes": 145112,
+      "sha256": "1a487e3207c415370241e5b28b5a5b547fb084170341e280816e8e30eba8830f"
+    },
+    {
+      "path": "es/09/cover.jpg",
+      "bytes": 239931,
+      "sha256": "e70acd7c458efda6c0d309e86c9e82b3ef43d9be26b8aa69b491bc3d507dbce2"
+    },
+    {
+      "path": "es/09/narration.txt",
+      "bytes": 597,
+      "sha256": "198b15e34229a907649bf94ba04d47bad70a53b71c5a7de5ae8ca59c41b922cb"
+    },
+    {
+      "path": "es/09/README.md",
+      "bytes": 4481,
+      "sha256": "db1be08a56b73e5be648dd2d858ab16cd00770f85d379b922ddcb1a3f70aea59"
+    },
+    {
+      "path": "es/09/scenes.json",
+      "bytes": 4840,
+      "sha256": "937dd14274474118b8d425cce61f76ba20630607b50e41bedf5a2928a037b66f"
+    },
+    {
+      "path": "es/09/timing.json",
+      "bytes": 5454,
+      "sha256": "4eaf31e5a9cb0d5113f6cdcfab017ffcba6af2e6cab9237d5ff2faee579834e3"
+    },
+    {
+      "path": "es/09/verification.json",
+      "bytes": 1374,
+      "sha256": "de24f952c59b13a73bc87a2a3a5d82fed7a46cfc3f61a9c3aaca5f9da4b01081"
+    },
+    {
+      "path": "es/09/video.mp4",
+      "bytes": 2365727,
+      "sha256": "75368c697e1dd20e20a3d15d154893b59647cddf751038e81ee583752bbbbf5b"
+    },
+    {
+      "path": "es/10/captions.srt",
+      "bytes": 1359,
+      "sha256": "fcafea8361e088df79e101ec03cc03c810526520a256c4f2ca09f7b65aea6f0c"
+    },
+    {
+      "path": "es/10/captions.vtt",
+      "bytes": 1369,
+      "sha256": "7333bc967759c9b92a1cda0d1fefa51349e3634385f7a746a8c04cb2be4f7b6b"
+    },
+    {
+      "path": "es/10/contact.jpg",
+      "bytes": 136652,
+      "sha256": "35916b3b8233e6d2e7e7caffe480a0fcfb900fa100e414096656ea5aff486b57"
+    },
+    {
+      "path": "es/10/cover.jpg",
+      "bytes": 222329,
+      "sha256": "844237e4e82044066d04639e26dfc2d452fa5694b1e742d82c9f27615b0c51c6"
+    },
+    {
+      "path": "es/10/narration.txt",
+      "bytes": 723,
+      "sha256": "58789f38072cc8989f346a9cef4133e8ef87b1425585f96b5bf2ca96d39fd811"
+    },
+    {
+      "path": "es/10/README.md",
+      "bytes": 5235,
+      "sha256": "2209b91ab8d350f0c67202cfe47642e153d0b18604aa89096ee2f9c7d4844563"
+    },
+    {
+      "path": "es/10/scenes.json",
+      "bytes": 4603,
+      "sha256": "c99460461f9fb36124909873633b85ed918c1fc4e75c7a3888dde4aadbecb1fa"
+    },
+    {
+      "path": "es/10/timing.json",
+      "bytes": 5309,
+      "sha256": "3a1aab9bc8f7b70cc2140eef66079444e5bac195d0ecd78aba714dbfec6dfce5"
+    },
+    {
+      "path": "es/10/verification.json",
+      "bytes": 1370,
+      "sha256": "ec335191cd3b5b23198320e6fcb5fe78673791d95cd2d695fff782fdfccc018f"
+    },
+    {
+      "path": "es/10/video.mp4",
+      "bytes": 2771210,
+      "sha256": "cf00c1e3620c8c01bb97db060acbbdb4d3433ca73d92f81fbd1fab9ea3d4f02c"
+    },
+    {
+      "path": "es/11/captions.srt",
+      "bytes": 1199,
+      "sha256": "cd1fcf4c18e4d3bea9b2cb09394aed3d7f2c31b94bf01c6fc155755bc09248e3"
+    },
+    {
+      "path": "es/11/captions.vtt",
+      "bytes": 1209,
+      "sha256": "27409e5b971ecee3eeef0add2c1a3989061db61be74ececbc72c30812b708c5e"
+    },
+    {
+      "path": "es/11/contact.jpg",
+      "bytes": 143980,
+      "sha256": "d9f253a2463fc8a4582b3abaa1c5d0e06c24a6aa6afa695daa45eaafb9257fb3"
+    },
+    {
+      "path": "es/11/cover.jpg",
+      "bytes": 233027,
+      "sha256": "1231873b74e98c32afb3503541cdd805c31ee679eefbcf4c731b7ab50af92241"
+    },
+    {
+      "path": "es/11/narration.txt",
+      "bytes": 649,
+      "sha256": "3245cca8a8cead7ce6d7b8beca3dd0ffde07c702cec69c216652048fd41657be"
+    },
+    {
+      "path": "es/11/README.md",
+      "bytes": 4655,
+      "sha256": "91351c6bd809d52b3df2162428706bedb6138601d610eb77e60dc87673eb8f2f"
+    },
+    {
+      "path": "es/11/scenes.json",
+      "bytes": 4818,
+      "sha256": "dfb961f31a0d2c58cebfa651ca02b22e01918b6d7a3d8ba5a33b09d8cf5004dd"
+    },
+    {
+      "path": "es/11/timing.json",
+      "bytes": 5466,
+      "sha256": "11e6562f00f79127af92b75100d3f95eee7ae494754c4999a69904c118cc4ab6"
+    },
+    {
+      "path": "es/11/verification.json",
+      "bytes": 1380,
+      "sha256": "640af84fa381789de2e38a3a4fbdd564105ec0b395e7cedfee5b503258bac1c3"
+    },
+    {
+      "path": "es/11/video.mp4",
+      "bytes": 2555778,
+      "sha256": "693235359774de18d93de6061094c6825c069ebc2a97e574c5f59880a73654c9"
+    },
+    {
+      "path": "es/12/captions.srt",
+      "bytes": 1306,
+      "sha256": "c8fa80d207d2730a682ec5dc11e930939ba2c2247ca998d5942eaf8b9b31c4f7"
+    },
+    {
+      "path": "es/12/captions.vtt",
+      "bytes": 1316,
+      "sha256": "b38e335e402997d0486873da7ff26cc30cc8ba21df3934d8b4a789a9330a070a"
+    },
+    {
+      "path": "es/12/contact.jpg",
+      "bytes": 149019,
+      "sha256": "99a4c91a633658ebb1d0db5fb43bde9c2486bbfca3be9e82f065e1e74d9c5549"
+    },
+    {
+      "path": "es/12/cover.jpg",
+      "bytes": 225921,
+      "sha256": "382bdc42f7fdaba568d036158667dac8b97daa051c06694cd1cf711f1f935b9a"
+    },
+    {
+      "path": "es/12/narration.txt",
+      "bytes": 670,
+      "sha256": "4e3adaabc4c644bb149c27d5355cc980c41016c262d81f3865ccad066a011aec"
+    },
+    {
+      "path": "es/12/README.md",
+      "bytes": 4343,
+      "sha256": "1a8de850c773b2aacb3c9e597efcc501538fef18f8aa5babbb7abb44e36c6b49"
+    },
+    {
+      "path": "es/12/scenes.json",
+      "bytes": 4706,
+      "sha256": "680716cdd1fe6e7d0af39fcb95473dd05b4e5c60cb0b5083e4c2701f189f1e62"
+    },
+    {
+      "path": "es/12/timing.json",
+      "bytes": 5375,
+      "sha256": "e4cc8b51a69ce66edc6f0ff600c78e1279e5f5a8bb86a3a90f21fd87a140691e"
+    },
+    {
+      "path": "es/12/verification.json",
+      "bytes": 1370,
+      "sha256": "0de4f254b828cd21af127f22d23278c30ea80dcf5cdf4280024506bd04c759c9"
+    },
+    {
+      "path": "es/12/video.mp4",
+      "bytes": 2785292,
+      "sha256": "a5053bd4b9a08aa24e1a3f785403322c3ad391a9b7da0b30d08186b816c1f246"
+    },
+    {
+      "path": "es/13/captions.srt",
+      "bytes": 1432,
+      "sha256": "11c020990206d45d0ab077ac7a7292c9ad1a354d89a41e07c249a937528ab4f2"
+    },
+    {
+      "path": "es/13/captions.vtt",
+      "bytes": 1442,
+      "sha256": "0c263b93cfabd097ef61de7aec7160ff2f3dcccadd4afae351b93558a2dc1931"
+    },
+    {
+      "path": "es/13/contact.jpg",
+      "bytes": 142737,
+      "sha256": "20d875da112fde57b90b1dd9df51132e91ec613f4668a5374a3587b5d8434262"
+    },
+    {
+      "path": "es/13/cover.jpg",
+      "bytes": 230184,
+      "sha256": "33f4d592ff91d06a3f9f128a983ebe14512b3b630a09aab5e307133e744a5dc8"
+    },
+    {
+      "path": "es/13/narration.txt",
+      "bytes": 729,
+      "sha256": "80749a725d9d92e0a484e2a83899f1618d6c69488cfe0ca4cb6ee1d70d79825c"
+    },
+    {
+      "path": "es/13/README.md",
+      "bytes": 5171,
+      "sha256": "f1d8ec137ae575252b685e3c1fdba64ebf0df9b6b32bc229571abe7d4989e270"
+    },
+    {
+      "path": "es/13/scenes.json",
+      "bytes": 4742,
+      "sha256": "7a60facac7909e05cd09706fe2eef29a255fd48f49a8ca98b12f1e6093086eb4"
+    },
+    {
+      "path": "es/13/timing.json",
+      "bytes": 5355,
+      "sha256": "4ce2003d9d500feb7970ac366f128ddd7598e5d2d47846d5aeb3b5c8c928487e"
+    },
+    {
+      "path": "es/13/verification.json",
+      "bytes": 1379,
+      "sha256": "6c8f0252f1eda65c385f53966521eadd62db5729de15f4cc9a048c4bd4401e09"
+    },
+    {
+      "path": "es/13/video.mp4",
+      "bytes": 2887974,
+      "sha256": "03ea10f5dff7f4fb4deaab472cb1f4fd3c46e97bf9152564b8a17aa772c35194"
+    },
+    {
+      "path": "es/14/captions.srt",
+      "bytes": 1263,
+      "sha256": "3c92e6b6b39110e6c69dc821772b7f49ad33f1ea1e078af7407ee365cf2aa300"
+    },
+    {
+      "path": "es/14/captions.vtt",
+      "bytes": 1273,
+      "sha256": "52ed4f337502d543b2b5dabc774979b46bc604fe872fe458adf25ef5e6fa95e7"
+    },
+    {
+      "path": "es/14/contact.jpg",
+      "bytes": 143559,
+      "sha256": "470237ce348171ab098c7d25348cda24b1e9c6563c13ea1026bbf816e43690fa"
+    },
+    {
+      "path": "es/14/cover.jpg",
+      "bytes": 238171,
+      "sha256": "4ee4d69ddaa7aafd90e24f3b879f2d3da71607387f65736c762c2bd76814be40"
+    },
+    {
+      "path": "es/14/narration.txt",
+      "bytes": 668,
+      "sha256": "28da9ebb79d9a338451422efd0ec49ce90dde06fe50c5520ad69989f6ddddcb6"
+    },
+    {
+      "path": "es/14/README.md",
+      "bytes": 4606,
+      "sha256": "663b91432393bdab463b180db2c8d62cf1c41d6d3dfef3a7498c3cfb3373f4c5"
+    },
+    {
+      "path": "es/14/scenes.json",
+      "bytes": 4805,
+      "sha256": "b5213c88e8405730eba4989e73923328a9870daa16d725ea731aebfe0ff3e099"
+    },
+    {
+      "path": "es/14/timing.json",
+      "bytes": 5401,
+      "sha256": "51589babadcbbef432c1a8f53e32ca44a46e6a1c064db3ee21ae07299d78241d"
+    },
+    {
+      "path": "es/14/verification.json",
+      "bytes": 1369,
+      "sha256": "1e53252d8755f0a005e2784544989f109da094cc93ff356ee84dfa365ffbfb0b"
+    },
+    {
+      "path": "es/14/video.mp4",
+      "bytes": 2600365,
+      "sha256": "5bc3b84694b318b034091288eaead42046685a488eb66ba3e564a9ce5a8a1421"
+    },
+    {
+      "path": "es/15/captions.srt",
+      "bytes": 1336,
+      "sha256": "ca88850c56d6659b486d9d1a4115c644378cb60464602fbc057a4cd57b61da85"
+    },
+    {
+      "path": "es/15/captions.vtt",
+      "bytes": 1346,
+      "sha256": "249efc73219da1576a0870efa91d88138a72c344fba2b7acb460a1bc78ce8354"
+    },
+    {
+      "path": "es/15/contact.jpg",
+      "bytes": 144714,
+      "sha256": "a8bbade4958be61318fd711e1200f621d5413924cb91d818b13d32f11ba02c87"
+    },
+    {
+      "path": "es/15/cover.jpg",
+      "bytes": 229395,
+      "sha256": "b570563609f2e9d481947d89427bdd56123433675f3a93e8a688c467235f88d1"
+    },
+    {
+      "path": "es/15/narration.txt",
+      "bytes": 706,
+      "sha256": "3f6774025a783743ff1804dffae14c68c3c4d1f33404e89e344ca5ac177ce575"
+    },
+    {
+      "path": "es/15/README.md",
+      "bytes": 4489,
+      "sha256": "708de9b7c5a0ea0f726333d82d0ccfa8ae2b996abb6a4230c380d728b3120430"
+    },
+    {
+      "path": "es/15/scenes.json",
+      "bytes": 4263,
+      "sha256": "350b5594d06b7f82b4145305baed7ee7ad817706c5a3e6ea7cbc0613364d83da"
+    },
+    {
+      "path": "es/15/timing.json",
+      "bytes": 5058,
+      "sha256": "c6cae9d42c2b759a3b7c8710e7b4f632e4baec818c3397b8e3e3f4bdd056263f"
+    },
+    {
+      "path": "es/15/verification.json",
+      "bytes": 1374,
+      "sha256": "97073c9dfe1b9c33342c956cad29b3d676c6e75632c7f2835607ac78111e0c12"
+    },
+    {
+      "path": "es/15/video.mp4",
+      "bytes": 2986432,
+      "sha256": "dbf2465cb8c3586eaa53b5431f756c9061776872bddc87b28f095a8f9c94d78e"
+    },
+    {
+      "path": "es/16/captions.srt",
+      "bytes": 1300,
+      "sha256": "d3fc0a0308f10edd2c7f9a7e5db24d047a1602e890146bdef18d7532ecd02586"
+    },
+    {
+      "path": "es/16/captions.vtt",
+      "bytes": 1310,
+      "sha256": "a0436ae54918ca7da818ddac32f319177005c2288ad6742a8dddf11aa39aa558"
+    },
+    {
+      "path": "es/16/contact.jpg",
+      "bytes": 141125,
+      "sha256": "92d57689f7e0e24594db61e678f5ee4a174000a4c25d8b41ef445072bef37784"
+    },
+    {
+      "path": "es/16/cover.jpg",
+      "bytes": 266969,
+      "sha256": "62d7e30bea6f107554d2e33936d193fcb8c9c1ef5dbda1b2c37eaa5e96af5331"
+    },
+    {
+      "path": "es/16/narration.txt",
+      "bytes": 706,
+      "sha256": "54c99f52e3de6022289b9daa0701b2cfdcb26eb36e655ddb7f8e89cb49cd5582"
+    },
+    {
+      "path": "es/16/README.md",
+      "bytes": 5418,
+      "sha256": "91495c38d177ddfe7a0e62b48f31fbe9a3c76d091e1636fe075496e8e4000997"
+    },
+    {
+      "path": "es/16/scenes.json",
+      "bytes": 4479,
+      "sha256": "c2249f5c332e8dd8751ce6781d245cf327c09ac49e9bdb3bae4d11b5b6e97807"
+    },
+    {
+      "path": "es/16/timing.json",
+      "bytes": 5185,
+      "sha256": "7b80561b90079842966059756beaac66840019504caa99983d6aabab7b6d19e6"
+    },
+    {
+      "path": "es/16/verification.json",
+      "bytes": 1374,
+      "sha256": "576b9b361e5e45e2274825b054494ed422d81d062c3fa003c8afc04adf46a897"
+    },
+    {
+      "path": "es/16/video.mp4",
+      "bytes": 2827804,
+      "sha256": "cc7361b70415a58d86d7c1bf25bc8656bc983058c749354b954c3f077a7a2adb"
+    },
+    {
+      "path": "es/17/captions.srt",
+      "bytes": 1263,
+      "sha256": "145c003570c9facf92aa22bbd67b7bd11044bb6c6d2f81ca4bb85140d419335b"
+    },
+    {
+      "path": "es/17/captions.vtt",
+      "bytes": 1273,
+      "sha256": "47825ac1f18f7753e56e1f82cb506be679006936dd7793f901a2daa564c585ae"
+    },
+    {
+      "path": "es/17/contact.jpg",
+      "bytes": 139310,
+      "sha256": "0fdcb0d4f935ae91af4ee9949cf9104029732117ff20c8f190247eb87af56b72"
+    },
+    {
+      "path": "es/17/cover.jpg",
+      "bytes": 226995,
+      "sha256": "c9307292a911c55d05ba63e99b5267ef184b9ae4632f6a2eaa71351f807bd4c3"
+    },
+    {
+      "path": "es/17/narration.txt",
+      "bytes": 677,
+      "sha256": "9c2d5f5c9b3d63d0cf30df37f061c167daafb1b7e0c36acd41a72bfce980dcd2"
+    },
+    {
+      "path": "es/17/README.md",
+      "bytes": 5166,
+      "sha256": "a04126775d4605de6e8735f52e090aa7b7389e06a7d1b64cff3cb5d6c0d357d5"
+    },
+    {
+      "path": "es/17/scenes.json",
+      "bytes": 4532,
+      "sha256": "e9fb3d68dbc6f098d5ba22079912f4dd765d6089002e2c6a5053259155cce37f"
+    },
+    {
+      "path": "es/17/timing.json",
+      "bytes": 5228,
+      "sha256": "5d63cab9d0e90c36452499d4af6bcf53c018207b465e875569097ee70bf531b0"
+    },
+    {
+      "path": "es/17/verification.json",
+      "bytes": 1382,
+      "sha256": "2ad1446ed07912d9907c1b5911d85deddbc72c36bc567055e864aba545b184c6"
+    },
+    {
+      "path": "es/17/video.mp4",
+      "bytes": 2539288,
+      "sha256": "45a6fb1a991e1cff847f617b2e45f39e6e81971822b1587edbcd60c30c50d9f0"
+    },
+    {
+      "path": "es/README.md",
+      "bytes": 4006,
+      "sha256": "bfae6db4bf7a4d5ddf2aea4703d64b79463ccc8d377c945c33a2d3c990152038"
+    },
+    {
+      "path": "evidence/corecivic-inaugural-receipt.pdf",
+      "bytes": 81638,
+      "sha256": "73bd6496569689a896156ff2e9fa9e2cc6215f691519a426841e481d45c329b4"
+    },
+    {
+      "path": "evidence/corecivic-inaugural-receipt.png",
+      "bytes": 79316,
+      "sha256": "802ed635519fb0ade603f68f47290600adbe549e497ca80be63c55263c3a93f9"
+    },
+    {
+      "path": "evidence/excerpt-verification.json",
+      "bytes": 1101,
+      "sha256": "fee1823dd4d05d715e6b7418fde9dc86ee7964f27bd110d497b30143fb6ee458"
+    },
+    {
+      "path": "evidence/federal-source-register.json",
+      "bytes": 13804,
+      "sha256": "70e8ef29dd79b28a3911f8c0d92d7817c79fb3ba2c9f09a72f7b6262f3ef6ea3"
+    },
+    {
+      "path": "evidence/federal-sources-en.md",
+      "bytes": 9794,
+      "sha256": "3de8d6897739d32ea30e8632a26dfb0e09d236d961d67afc2ab5e8b835546be9"
+    },
+    {
+      "path": "evidence/federal-sources-es.md",
+      "bytes": 10204,
+      "sha256": "b85c47d39c3014e4c82a48e2165a2f5321603bef4b3496b0a32c8f68d0d543a5"
+    },
+    {
+      "path": "evidence/federal-votes-en.md",
+      "bytes": 25884,
+      "sha256": "fe76b9d13e8e776e3dfc19c7b99310c44dcbc384711e8a9437149d5c39b36529"
+    },
+    {
+      "path": "evidence/federal-votes-es.md",
+      "bytes": 26244,
+      "sha256": "980e7763463a7610ec17def6e257d61f848371cf0b98a1d2d41010260ca026d2"
+    },
+    {
+      "path": "evidence/federal-votes.json",
+      "bytes": 76260,
+      "sha256": "06b8b0be71e9900b24ea8ee99ea6894bbfd68384b1c22cbcd824c0cf85e188be"
+    },
+    {
+      "path": "evidence/gao-empty-bed-table-excerpt.pdf",
+      "bytes": 123796,
+      "sha256": "2f3109fb7478f5dc1b10e91081e85b293923583d21aaef01a94bc412aa815e2c"
+    },
+    {
+      "path": "evidence/house-2025-roll190.xml",
+      "bytes": 93888,
+      "sha256": "6222452a344969c3d565e60d7d9b492584b9a9d403d56798a7b4901427a28e90"
+    },
+    {
+      "path": "evidence/senate-2025-roll372.xml",
+      "bytes": 28801,
+      "sha256": "b7c0944df3ffefd23575b12c92d405bac12e594b5b002417ff9ee1354ebacc13"
+    },
+    {
+      "path": "evidence/state-claim-matrix.json",
+      "bytes": 74507,
+      "sha256": "e4c002667e27847afe1dc3f2c1f52e8db7870adfefe741361043c2ddceddf9ef"
+    },
+    {
+      "path": "evidence/state-claim-matrix.md",
+      "bytes": 18001,
+      "sha256": "e761fd955148b644e30d9a485b915ad6fd8598eba4f21a5a3de0115bc1d349d3"
+    },
+    {
+      "path": "evidence/state-sources-en.md",
+      "bytes": 23749,
+      "sha256": "e12d02f222ef4a0a18910135438c001157afb9f156caa9f324cd461f28e62c2c"
+    },
+    {
+      "path": "evidence/state-sources-es.md",
+      "bytes": 25745,
+      "sha256": "6324a5d06ee7605dfe58c4448fd8c5e0037b525dbe8536eabbed2ed027d0478c"
+    },
+    {
+      "path": "evidence/tennessee-campaign-selection.json",
+      "bytes": 11405,
+      "sha256": "8b74f9c75b1b4fb24d7206c9afa5202d0c63441e38265d9ddd200a37a8b7bd7f"
+    },
+    {
+      "path": "evidence/tennessee-selection-en.md",
+      "bytes": 3781,
+      "sha256": "40b43edb9daeda89f1fed527663679475956d24d6631298c0564e15ca1a39bb9"
+    },
+    {
+      "path": "evidence/tennessee-selection-es.md",
+      "bytes": 3843,
+      "sha256": "281ac7600dfcbe9b0a136d27e6ef4b7959c1336fe5324f3282184aaca636339f"
+    },
+    {
+      "path": "evidence/trump-annual-2025-corecivic-excerpt.pdf",
+      "bytes": 1256520,
+      "sha256": "b1a7dc86d71b797ab94a23876994c40aa4ba9d8a8b8278fbbd4008f1205005eb"
+    },
+    {
+      "path": "evidence/trump-ptr-20260625-excerpt.pdf",
+      "bytes": 2676000,
+      "sha256": "68b48c8ab48b2a5da3d210fc2b6e3759846f714e90b02aced61145be0a6040be"
+    },
+    {
+      "path": "evidence/work-release-audit-2016.pdf",
+      "bytes": 2032571,
+      "sha256": "44224984c5c95a052be73202d95636ba8105ec55cfb7e52b5269faa27d4fa0aa"
+    },
+    {
+      "path": "GLOSSARY.md",
+      "bytes": 3058,
+      "sha256": "23cef67407a0d83a816a58ad41c18616273f91356b7bcd6cf50e74b887fd5c0f"
+    },
+    {
+      "path": "production/package_course.py",
+      "bytes": 29413,
+      "sha256": "a49b17492f51bafb0e941a29966bf2b2b5255bf2a29e77d96f4e298249ea2b7a"
+    },
+    {
+      "path": "production/README.md",
+      "bytes": 1209,
+      "sha256": "5301e9eb2bce3ec308ccfdcb219cf7aca8f078471f51cbb251b80077f0598152"
+    },
+    {
+      "path": "production/render_course.py",
+      "bytes": 42683,
+      "sha256": "810e31b534868b2424327aef0c24dd043fd9ad879cc1576fae80cde58f4b6677"
+    },
+    {
+      "path": "publication-captions.json",
+      "bytes": 46268,
+      "sha256": "f61ae930cf7b95cf40b819a935b0bd0548a5c8d6502ae9c9feb3f5a14c3ee2d4"
+    },
+    {
+      "path": "publication.json",
+      "bytes": 18,
+      "sha256": "9002af79263f4adf8a53e1c03462303b3516ee520170cea99dd190ceeadefe07"
+    },
+    {
+      "path": "PUBLICATION.md",
+      "bytes": 3053,
+      "sha256": "0427d47ac068fcb88b83076872afc616a520254ef9d284f1e073f6764dd0fffc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1018,
+      "sha256": "c84eb7c85cd3fdad3100c98fb84aa73dcd6475ebf12a5c99b4b1e04e63bdb6b3"
+    },
+    {
+      "path": "script.json",
+      "bytes": 200345,
+      "sha256": "8e657eff0801706158d21802d03824a3fa89263e236a0e2d83262d4f6a0de0eb"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 16704,
+      "sha256": "b67243dd4e7b80d95be553a4342fedb2f64d424ebc6be78af385a4ba0e66329b"
+    }
+  ]
+}

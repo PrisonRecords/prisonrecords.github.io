@@ -1,0 +1,171 @@
+[
+  {
+    "body": "Luisiana · cambios penales de 2024",
+    "cite": "Acts 6–7; Informe fiscal HB 9",
+    "dur": 6.791666666666667,
+    "head": "La ley cambia el reloj",
+    "id": "01",
+    "narration_seconds": 6.4,
+    "narration_text": "Los legisladores pueden cambiar cuánto tiempo permanece alguien preso, sin cambiar la condena que anuncia el juez.",
+    "source_id": [
+      "ACT6",
+      "ACT7",
+      "COST24"
+    ],
+    "speak": "Los legisladores pueden cambiar cuánto tiempo permanece alguien preso, sin cambiar la condena que anuncia el juez.",
+    "start": 0.0,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": false,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "policy",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Reglas de salida"
+        },
+        {
+          "icon": "person",
+          "label": "Tiempo de encierro"
+        }
+      ]
+    },
+    "wav": "d387e17df27b95663395b7aa31cc9caa.wav"
+  },
+  {
+    "body": "Debbie Villio · R / Jeff Landry · R",
+    "cite": "Acts 6–7; March 5, 2024",
+    "dur": 11.666666666666666,
+    "head": "¿Quién cambió las reglas?",
+    "id": "02",
+    "narration_seconds": 11.285333333333334,
+    "narration_text": "La republicana Debbie Villio propuso restringir la libertad condicional y limitar al quince por ciento la reducción ordinaria por buena conducta. El gobernador republicano Jeff Landry firmó.",
+    "source_id": [
+      "ACT6",
+      "ACT7",
+      "VILLIO",
+      "LANDRY",
+      "SIGN2024"
+    ],
+    "speak": "La republicana Debbie Villio propuso restringir la libertad condicional y limitar al quince por ciento la reducción ordinaria por buena conducta. El gobernador republicano Jeff Landry firmó.",
+    "start": 6.791666666666667,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Debbie Villio · R"
+        },
+        {
+          "icon": "official",
+          "label": "Jeff Landry · R"
+        }
+      ]
+    },
+    "wav": "8acaefffdcf622e57d9cd0de5b68e3be.wav"
+  },
+  {
+    "body": "Delitos cubiertos desde el 1 de agosto de 2024",
+    "cite": "R.S.15:574.22;15:571.3.1",
+    "dur": 8.166666666666666,
+    "head": "Importa la fecha del delito",
+    "id": "03",
+    "narration_seconds": 7.765333333333333,
+    "narration_text": "Cubren delitos cometidos desde el primero de agosto de dos mil veinticuatro. Quedan excepciones y reducciones adicionales por programas.",
+    "source_id": [
+      "PAROLE_CURRENT",
+      "GOODTIME_CURRENT"
+    ],
+    "speak": "Cubren delitos cometidos desde el primero de agosto de 2024. Quedan excepciones y reducciones adicionales por programas.",
+    "start": 18.458333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "1 de agosto de 2024"
+        },
+        {
+          "icon": "person",
+          "label": "Delitos cubiertos"
+        }
+      ]
+    },
+    "wav": "2f87777bd00a1e27eba6e1392ca68c23.wav"
+  },
+  {
+    "body": "La oficina fiscal previó más gasto estatal.",
+    "cite": "Informe fiscal HB 9 · March 1, 2024 · p 1",
+    "dur": 8.75,
+    "head": "Más encierro cuesta más",
+    "id": "04",
+    "narration_seconds": 8.341333333333333,
+    "narration_text": "La oficina fiscal de Luisiana previó más encierro y costos. Usó veintiséis dólares con treinta y nueve centavos diarios en cárceles locales.",
+    "source_id": [
+      "COST24"
+    ],
+    "speak": "La oficina fiscal de Luisiana previó más encierro y costos. Usó veintiséis dólares con treinta y nueve centavos diarios en cárceles locales.",
+    "start": 26.625,
+    "visual": {
+      "caption": "Tarifa del cálculo de 2024; no es ganancia",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$26.39 / día",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Presupuesto estatal"
+        },
+        {
+          "icon": "bed",
+          "label": "Custodia local"
+        }
+      ]
+    },
+    "wav": "1bdf41760473994866bf27e1b53a2d3e.wav"
+  },
+  {
+    "body": "Por persona · $26.39 × 365 · cálculo de 2024",
+    "cite": "Informe fiscal HB 9 · p 1",
+    "dur": 6.166666666666667,
+    "head": "Otro año: unos $9,632",
+    "id": "05",
+    "narration_seconds": 5.781333333333333,
+    "narration_text": "Son unos nueve mil seiscientos dólares por otro año por persona: gasto público, no ganancia del dueño.",
+    "source_id": [
+      "COST24"
+    ],
+    "speak": "Son unos nueve mil seiscientos dólares por otro año por persona: gasto público, no ganancia del dueño.",
+    "start": 35.375,
+    "visual": {
+      "caption": "Cálculo de costo, no pronóstico de salida de una persona",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "≈ $9,600 / año",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Gasto público"
+        },
+        {
+          "icon": "bed",
+          "label": "365 días más"
+        }
+      ]
+    },
+    "wav": "9347cda438ee547c710f7f26560fa107.wav"
+  }
+]

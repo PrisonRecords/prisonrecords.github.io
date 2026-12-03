@@ -1,0 +1,161 @@
+{
+  "key": "es-12",
+  "language": "es",
+  "part": 12,
+  "total": 17,
+  "module": "Dinero por dentro",
+  "title": "Un cobro. Dos dueños.",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "Sigue un pago real",
+      "body": "Georgia · operador del centro de detención de Irwin",
+      "speak": "Esta ruta del dinero sí aparece en un expediente judicial. Empieza con LaSalle Southeast, operador del centro de detención de Irwin, en Georgia.",
+      "cite": "Barahona · Doc 81 · pp 12–15",
+      "source_id": [
+        "FEE25"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "bed",
+            "label": "Irwin, Georgia"
+          },
+          {
+            "icon": "company",
+            "label": "LaSalle Southeast LLC"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "02",
+      "head": "El operador paga por gestión",
+      "body": "Cobro por contabilidad y servicios de apoyo",
+      "speak": "Pagaba a LaSalle Management por contabilidad y apoyo. Management tramitaba facturas y nóminas con los fondos del operador.",
+      "cite": "Barahona · Doc 81 · pp 14–15",
+      "source_id": [
+        "FEE25"
+      ],
+      "visual": {
+        "kind": "flow",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "LaSalle Southeast LLC"
+          },
+          {
+            "icon": "coin",
+            "label": "Cobro por servicios"
+          },
+          {
+            "icon": "company",
+            "label": "LaSalle Management"
+          }
+        ],
+        "caption": "Ruta de pago documentada; el importe no figura",
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          },
+          {
+            "from": 1,
+            "to": 2,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "head": "¿Quién posee Management?",
+      "body": "Dos propietarios legales · partes iguales",
+      "speak": "Management tenía dos dueños por partes iguales: McConnell Southeast Corrections LLC y la sociedad P. H. Temple Family Interests.",
+      "cite": "Barahona · Doc 81 · pp 12–13",
+      "source_id": [
+        "FEE25"
+      ],
+      "visual": {
+        "kind": "ownership",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "McConnell Southeast Corrections LLC"
+          },
+          {
+            "icon": "company",
+            "label": "P. H. Temple Family Interests LP"
+          }
+        ],
+        "metric": "50% cada uno",
+        "caption": "La propiedad no es una transferencia de dinero",
+        "layout": "equal-owners",
+        "edges": []
+      }
+    },
+    {
+      "id": "04",
+      "head": "Aquí se pierde el rastro",
+      "body": "No figuran el importe del cobro ni los pagos a los dueños.",
+      "speak": "La resolución no revela cuánto cobraba ni los pagos finales a los dueños. Eso requiere otros documentos.",
+      "cite": "Barahona · Doc 81",
+      "source_id": [
+        "FEE25"
+      ],
+      "visual": {
+        "kind": "question",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "¿Cuánto cobró?"
+          },
+          {
+            "icon": "family",
+            "label": "¿Qué recibieron los dueños?"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    },
+    {
+      "id": "05",
+      "head": "No cuentes un dólar dos veces",
+      "body": "El pago de Georgia no es el pago diario de Luisiana.",
+      "speak": "No cuentes el mismo dólar dos veces. No está probado que este cobro de Georgia venga de los pagos diarios de Luisiana.",
+      "cite": "Barahona; Louisiana fiscal note",
+      "source_id": [
+        "FEE25",
+        "COST24"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "coin",
+            "label": "Rutas de pago distintas"
+          },
+          {
+            "icon": "law",
+            "label": "Documentos distintos"
+          }
+        ],
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ],
+  "finding": "A court-described accounting/support fee plus separately established equal legal ownership.",
+  "claim_limits": "Personal-jurisdiction order, not liability judgment. LaSalle Management is not shown as parent ofLaSalleSoutheast. No fee total, owner distribution, Louisiana-to-Georgia cash trace, or CoreCivic ownership link.",
+  "narration_word_count": 99
+}

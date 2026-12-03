@@ -1,0 +1,179 @@
+[
+  {
+    "body": "Un edificio público puede tener gestión privada.",
+    "cite": "CoreCivic, tercer trimestre 2026 · nota 3",
+    "dur": 5.125,
+    "head": "Lo compró el gobierno",
+    "id": "01",
+    "narration_seconds": 4.736,
+    "narration_text": "El gobierno compró el centro de detención. La empresa privada siguió administrándolo.",
+    "source_id": [
+      "FED-SEC"
+    ],
+    "speak": "El gobierno compró el centro de detención. La empresa privada siguió administrándolo.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "ownership",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Dueño público"
+        },
+        {
+          "icon": "company",
+          "label": "Operador privado"
+        }
+      ]
+    },
+    "wav": "5551b10a8cf68cb323dd403762169bd8.wav"
+  },
+  {
+    "body": "DHS lo compró a CoreCivic el 2 de julio de 2026.",
+    "cite": "CoreCivic, tercer trimestre 2026 · nota 3",
+    "dur": 9.0,
+    "head": "California City: $732.6 M",
+    "id": "02",
+    "narration_seconds": 8.597333333333333,
+    "narration_text": "En julio de dos mil veintiséis, Seguridad Nacional compró California City a Core Civic por setecientos treinta y dos coma seis millones de dólares.",
+    "source_id": [
+      "FED-SEC"
+    ],
+    "speak": "En julio de dos mil veintiséis, Seguridad Nacional compró California City a CoreCivic por setecientos treinta y dos coma seis millones de dólares.",
+    "start": 5.125,
+    "visual": {
+      "caption": "DHS lo compró a CoreCivic el 2 de julio de 2026.",
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        },
+        {
+          "from": 1,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 2
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "metric": "$732.6M",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "DHS"
+        },
+        {
+          "icon": "coin",
+          "label": "$732.6M"
+        },
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        }
+      ]
+    },
+    "wav": "14b33507bff6f7aff0edab0ad63771a0.wav"
+  },
+  {
+    "body": "California City · Otay Mesa · Appleton · Midwest",
+    "cite": "CoreCivic, tercer trimestre 2026 · nota 3",
+    "dur": 8.041666666666666,
+    "head": "Cuatro ventas de una empresa",
+    "id": "03",
+    "narration_seconds": 7.658666666666667,
+    "narration_text": "Por cuatro centros, Core Civic declaró una ganancia contable de unos mil setecientos setenta millones de dólares, antes de impuestos.",
+    "source_id": [
+      "FED-SEC"
+    ],
+    "speak": "Por cuatro centros, CoreCivic declaró una ganancia contable de unos mil setecientos setenta millones de dólares, antes de impuestos.",
+    "start": 14.125,
+    "visual": {
+      "caption": "Ganancia contable · antes de impuestos",
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "metric": "$1,770 millones",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        },
+        {
+          "icon": "coin",
+          "label": "Ganancia por venta"
+        }
+      ]
+    },
+    "wav": "7a125fe2ac4675679f1b8574ff40e07e.wav"
+  },
+  {
+    "body": "CoreCivic seguía operando los cuatro al presentar el informe.",
+    "cite": "CoreCivic, tercer trimestre 2026 · nota 3",
+    "dur": 6.708333333333333,
+    "head": "La gestión sigue cobrando",
+    "id": "04",
+    "narration_seconds": 6.314666666666667,
+    "narration_text": "Además, siguió administrando los cuatro con contratos federales. Cambió el dueño; continuó el negocio de operación.",
+    "source_id": [
+      "FED-SEC"
+    ],
+    "speak": "Además, siguió administrando los cuatro con contratos federales. Cambió el dueño; continuó el negocio de operación.",
+    "start": 22.166666666666664,
+    "visual": {
+      "edges": [],
+      "kind": "ownership",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Dueño federal"
+        },
+        {
+          "icon": "company",
+          "label": "Gestión de CoreCivic"
+        }
+      ]
+    },
+    "wav": "32d0f1e515373c7063f997705537eb28.wav"
+  },
+  {
+    "body": "Compra del edificio + operación · pagos distintos",
+    "cite": "CoreCivic 2026 · contratos de gestión",
+    "dur": 5.166666666666667,
+    "head": "Sigue ambos costos",
+    "id": "05",
+    "narration_seconds": 4.778666666666667,
+    "narration_text": "Comprar el edificio y pagar su operación son gastos distintos. Hay que seguir ambos.",
+    "source_id": [
+      "FED-SEC"
+    ],
+    "speak": "Comprar el edificio y pagar su operación son gastos distintos. Hay que seguir ambos.",
+    "start": 28.874999999999996,
+    "visual": {
+      "edges": [],
+      "kind": "flow",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "coin",
+          "label": "Costo de compra"
+        },
+        {
+          "icon": "bed",
+          "label": "Centro de detención"
+        },
+        {
+          "icon": "coin",
+          "label": "Costo de operación"
+        }
+      ]
+    },
+    "wav": "4f94b8f7041301558856117f670e27c8.wav"
+  }
+]

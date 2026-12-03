@@ -1,0 +1,193 @@
+[
+  {
+    "body": "CoreCivic → comité inaugural Trump-Vance",
+    "cite": "FEC Formulario 13 · 31 julio 2025 · p 65",
+    "dur": 6.0,
+    "head": "Una donación de $500,000",
+    "id": "01",
+    "narration_seconds": 5.589333333333333,
+    "narration_text": "Una empresa de detención dio medio millón de dólares al comité de investidura del presidente entrante.",
+    "source_id": [
+      "FED-INAUG"
+    ],
+    "speak": "Una empresa de detención dio medio millón de dólares al comité de investidura del presidente entrante.",
+    "start": 0.0,
+    "visual": {
+      "caption": "CoreCivic → comité inaugural Trump-Vance",
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        },
+        {
+          "from": 1,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 2
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "metric": "$500,000",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        },
+        {
+          "icon": "coin",
+          "label": "$500,000"
+        },
+        {
+          "icon": "official",
+          "label": "Comité inaugural"
+        }
+      ]
+    },
+    "wav": "6ba6beedf2ab88a02f681dc073cff0d1.wav"
+  },
+  {
+    "body": "19 diciembre 2024 · CoreCivic, Inc.",
+    "cite": "CoreCivic LD-203 · punto 12",
+    "dur": 5.125,
+    "head": "La empresa puso la fecha",
+    "id": "02",
+    "narration_seconds": 4.714666666666667,
+    "narration_text": "Core Civic registró el pago con fecha diecinueve de diciembre de dos mil veinticuatro.",
+    "source_id": [
+      "FED-INAUG-COMPANY"
+    ],
+    "speak": "CoreCivic registró el pago con fecha diecinueve de diciembre de dos mil veinticuatro.",
+    "start": 6.0,
+    "visual": {
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        },
+        {
+          "icon": "law",
+          "label": "Declaración de empresa"
+        }
+      ]
+    },
+    "wav": "6222bd1b702cea212603eb6bacbe54aa.wav"
+  },
+  {
+    "body": "Trump y Vance · republicanos · fondo inaugural",
+    "cite": "FEC Formulario 13 · p 65",
+    "dur": 6.958333333333333,
+    "head": "El comité lo confirmó",
+    "id": "03",
+    "narration_seconds": 6.570666666666667,
+    "narration_text": "El comité Trump-Vance declaró los mismos quinientos mil dólares. Es una sola donación, registrada por ambas partes.",
+    "source_id": [
+      "FED-INAUG"
+    ],
+    "speak": "El comité Trump-Vance declaró los mismos quinientos mil dólares. Es una sola donación, registrada por ambas partes.",
+    "start": 11.125,
+    "visual": {
+      "edges": [],
+      "kind": "ledger",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Declaración del receptor"
+        },
+        {
+          "icon": "official",
+          "label": "Fondo inaugural"
+        }
+      ]
+    },
+    "wav": "918ced1d84e868f5e67195f78b108d56.wav"
+  },
+  {
+    "body": "2026 · ventas de centros + operación continua",
+    "cite": "CoreCivic, tercer trimestre 2026 · nota 3",
+    "dur": 5.541666666666667,
+    "head": "Luego hubo negocios federales",
+    "id": "04",
+    "narration_seconds": 5.141333333333334,
+    "narration_text": "Después, la empresa vendió centros de detención al gobierno de Trump y siguió administrándolos.",
+    "source_id": [
+      "FED-SEC"
+    ],
+    "speak": "Después, la empresa vendió centros de detención al gobierno de Trump y siguió administrándolos.",
+    "start": 18.083333333333332,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 1
+        },
+        {
+          "from": 1,
+          "label": "",
+          "money": true,
+          "status": "documented",
+          "to": 2
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "DHS"
+        },
+        {
+          "icon": "coin",
+          "label": "Venta de inmuebles"
+        },
+        {
+          "icon": "company",
+          "label": "CoreCivic"
+        }
+      ]
+    },
+    "wav": "3a46e066816eab282408f5df0c5ebc09.wav"
+  },
+  {
+    "body": "Apoyo político y contratos federales",
+    "cite": "FEC Formulario 13; SEC nota 3",
+    "dur": 7.208333333333333,
+    "head": "Sigue los dos vínculos",
+    "id": "05",
+    "narration_seconds": 6.8053333333333335,
+    "narration_text": "Hay apoyo político junto a negocios federales. Estos documentos no prueban que la donación comprara esos acuerdos.",
+    "source_id": [
+      "FED-INAUG",
+      "FED-SEC"
+    ],
+    "speak": "Hay apoyo político junto a negocios federales. Estos documentos no prueban que la donación comprara esos acuerdos.",
+    "start": 23.625,
+    "visual": {
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Comité político"
+        },
+        {
+          "icon": "company",
+          "label": "Contratista federal"
+        }
+      ]
+    },
+    "wav": "f5283b7c50d931d39c8294f5f0fbcdb7.wav"
+  }
+]

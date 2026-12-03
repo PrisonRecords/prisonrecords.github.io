@@ -1,0 +1,201 @@
+[
+  {
+    "body": "Varias decisiones. Distintas autoridades.",
+    "cite": "Tribunales de EE. UU. · Causas penales",
+    "dur": 5.333333333333333,
+    "head": "¿QUIÉN TIENE LAS LLAVES?",
+    "id": "01",
+    "narration_seconds": 4.949333333333334,
+    "narration_text": "¿Quién decide cuánto tiempo pasa alguien encerrado? Sigamos las decisiones, una por una.",
+    "source_id": [
+      "PROCESS-COURTS"
+    ],
+    "speak": "¿Quién decide cuánto tiempo pasa alguien encerrado? Sigamos las decisiones, una por una.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "question",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "person",
+          "label": "Una persona"
+        },
+        {
+          "icon": "law",
+          "label": "Las reglas"
+        }
+      ]
+    },
+    "wav": "c3d0d500e0d797770e1964175e224d70.wav"
+  },
+  {
+    "body": "Los legisladores hacen leyes. Los fiscales acusan.",
+    "cite": "Tribunales de EE. UU.; C.Cr.P. 61 de Luisiana",
+    "dur": 6.875,
+    "head": "LAS REGLAS Y LA ACUSACIÓN",
+    "id": "02",
+    "narration_seconds": 6.464,
+    "narration_text": "Los legisladores fijan las reglas. Los fiscales deciden los cargos. La defensa representa a la persona acusada.",
+    "source_id": [
+      "PROCESS-COURTS",
+      "PROCESS-DA"
+    ],
+    "speak": "Los legisladores fijan las reglas. Los fiscales deciden los cargos. La defensa representa a la persona acusada.",
+    "start": 5.333333333333333,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Legisladores"
+        },
+        {
+          "icon": "official",
+          "label": "Fiscal"
+        },
+        {
+          "icon": "official",
+          "label": "Defensa"
+        }
+      ]
+    },
+    "wav": "50de3ff0f7a7ef5d131f396fd3dadea1.wav"
+  },
+  {
+    "body": "El juez aplica la ley al caso.",
+    "cite": "Tribunales de EE. UU. · Sentencias",
+    "dur": 5.666666666666667,
+    "head": "LA CONDENA",
+    "id": "03",
+    "narration_seconds": 5.269333333333333,
+    "narration_text": "Tras declararse culpable o ser condenado en juicio, el juez impone una pena dentro de la ley.",
+    "source_id": [
+      "PROCESS-COURTS"
+    ],
+    "speak": "Tras declararse culpable o ser condenado en juicio, el juez impone una pena dentro de la ley.",
+    "start": 12.208333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Juez"
+        },
+        {
+          "icon": "law",
+          "label": "Condena"
+        }
+      ]
+    },
+    "wav": "9c3db1ed9ba209fbc0e2ec4eed106dc9.wav"
+  },
+  {
+    "body": "Prisión federal: Oficina Federal de Prisiones",
+    "cite": "18 U.S.C. 3621(b)",
+    "dur": 6.125,
+    "head": "EL LUGAR DE ENCIERRO",
+    "id": "04",
+    "narration_seconds": 5.717333333333333,
+    "narration_text": "En los casos de prisión federal, la Oficina Federal de Prisiones decide dónde se cumple esa condena.",
+    "source_id": [
+      "PROCESS-PLACEMENT"
+    ],
+    "speak": "En los casos de prisión federal, la Oficina Federal de Prisiones decide dónde se cumple esa condena.",
+    "start": 17.875,
+    "visual": {
+      "edges": [
+        {
+          "from": 0,
+          "label": "elige",
+          "money": false,
+          "status": "documented",
+          "to": 1
+        }
+      ],
+      "kind": "flow",
+      "layout": "linear",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Prisiones federales"
+        },
+        {
+          "icon": "bed",
+          "label": "Destino"
+        }
+      ]
+    },
+    "wav": "851bed97d27e2ed009f5379cbd6d54d1.wav"
+  },
+  {
+    "body": "La detención de ICE corresponde a procesos migratorios.",
+    "cite": "GAO-25-107580 · Apéndice I",
+    "dur": 5.833333333333333,
+    "head": "OTRO PROCESO LEGAL",
+    "id": "05",
+    "narration_seconds": 5.44,
+    "narration_text": "La detención migratoria es un proceso civil separado. Por sí misma, no es una condena penal.",
+    "source_id": [
+      "PROCESS-ICE"
+    ],
+    "speak": "La detención migratoria es un proceso civil separado. Por sí misma, no es una condena penal.",
+    "start": 24.0,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "ICE"
+        },
+        {
+          "icon": "law",
+          "label": "Caso migratorio"
+        }
+      ]
+    },
+    "wav": "80052258d8ba64587bee70a0d894e073.wav"
+  },
+  {
+    "body": "Poder, pagos y motivos requieren pruebas distintas.",
+    "cite": "Tribunales; GAO; 18 U.S.C. 3621",
+    "dur": 7.375,
+    "head": "SIGUE CADA DECISIÓN",
+    "id": "06",
+    "narration_seconds": 6.976,
+    "narration_text": "Un contrato penitenciario no es una sentencia. Para saber quién se benefició, conecta cada decisión con sus documentos.",
+    "source_id": [
+      "PROCESS-COURTS",
+      "PROCESS-PLACEMENT",
+      "PROCESS-ICE"
+    ],
+    "speak": "Un contrato penitenciario no es una sentencia. Para saber quién se benefició, conecta cada decisión con sus documentos.",
+    "start": 29.833333333333332,
+    "visual": {
+      "edges": [],
+      "kind": "flow",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Decisión"
+        },
+        {
+          "icon": "law",
+          "label": "Documento"
+        },
+        {
+          "icon": "coin",
+          "label": "Pago"
+        }
+      ]
+    },
+    "wav": "5e9a4f07448b84cdf0c4aee92da98cd4.wav"
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "key": "en-09",
+  "language": "en",
+  "part": 9,
+  "total": 17,
+  "module": "State power",
+  "title": "Four donors. One day.",
+  "scenes": [
+    {
+      "id": "01",
+      "head": "$20,000 in one day",
+      "body": "Jeff Landry’s campaign · May 24, 2023",
+      "speak": "Four companies. Five thousand dollars each. One day. Republican Jeff Landry’s campaign reported twenty thousand dollars.",
+      "cite": "Landry report 122217",
+      "source_id": [
+        "GIFTS23",
+        "LANDRY"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "4 donors"
+          },
+          {
+            "icon": "official",
+            "label": "Landry campaign"
+          }
+        ],
+        "metric": "$20,000",
+        "caption": "Reported campaign receipts · May 24, 2023",
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": true,
+            "label": "",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02",
+      "head": "Donors 1 and 2",
+      "body": "Correct Solutions LLC · LaSalle Correctional Center LLC",
+      "speak": "The donors included Correct Solutions and LaSalle Correctional Center.",
+      "cite": "Report 122217 · PDF 127, 324",
+      "source_id": [
+        "GIFTS23"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "Correct Solutions LLC"
+          },
+          {
+            "icon": "company",
+            "label": "LaSalle Correctional Center LLC"
+          }
+        ],
+        "metric": "$5,000 each",
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Correct Solutions LLC · LaSalle Correctional Center LLC"
+      }
+    },
+    {
+      "id": "03",
+      "head": "Donors 3 and 4",
+      "body": "Richwood Correctional Center LLC · Winn Correctional Center LLC",
+      "speak": "Richwood Correctional Center and Winn Correctional Center also gave five thousand each, on May twenty-fourth, 2023.",
+      "cite": "Report 122217 · PDF 457, 577",
+      "source_id": [
+        "GIFTS23"
+      ],
+      "visual": {
+        "kind": "ledger",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "Richwood Correctional Center LLC"
+          },
+          {
+            "icon": "company",
+            "label": "Winn Correctional Center LLC"
+          }
+        ],
+        "metric": "$5,000 each",
+        "layout": "parallel",
+        "edges": [],
+        "caption": "Richwood Correctional Center LLC · Winn Correctional Center LLC"
+      }
+    },
+    {
+      "id": "04",
+      "head": "A documented company link",
+      "body": "Correct Solutions’ own 2013 regulatory filing",
+      "speak": "Correct Solutions’ regulatory filing says LaSalle Management’s owners created the company.",
+      "cite": "Tennessee filing 2013 · PDF 8",
+      "source_id": [
+        "CS13"
+      ],
+      "visual": {
+        "kind": "ownership",
+        "nodes": [
+          {
+            "icon": "company",
+            "label": "LaSalle Management owners"
+          },
+          {
+            "icon": "company",
+            "label": "Correct Solutions"
+          }
+        ],
+        "caption": "Historical creation link · not a cash transfer",
+        "layout": "linear",
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "money": false,
+            "label": "created",
+            "status": "documented"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "head": "Reported campaign support",
+      "body": "Campaign receipts; no personal payout proved.",
+      "speak": "These are campaign contributions. They do not prove personal payments or that a donation bought a law. Next: the release rules.",
+      "cite": "Campaign report; Acts 6–7",
+      "source_id": [
+        "GIFTS23",
+        "ACT6",
+        "ACT7"
+      ],
+      "visual": {
+        "kind": "policy",
+        "nodes": [
+          {
+            "icon": "official",
+            "label": "Campaign"
+          },
+          {
+            "icon": "law",
+            "label": "Policy decisions"
+          }
+        ],
+        "caption": "Separate documented records; no sale-of-vote claim",
+        "layout": "parallel",
+        "edges": []
+      }
+    }
+  ],
+  "finding": "Four exact-name donors reported at$5,000 each, May24,2023, in the amended candidate report.",
+  "claim_limits": "No personal Landry bank deposit; no bribery, quid pro quo or prison-revenue-to-donation trace. Do not count amended and original filings twice.",
+  "narration_word_count": 73
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "body": "Decisiones públicas abrieron mercados para el encierro.",
+    "cite": "Archivos Nacionales; NPS",
+    "dur": 6.083333333333333,
+    "head": "Un negocio de generaciones",
+    "id": "01",
+    "narration_seconds": 5.674666666666667,
+    "narration_text": "El negocio del encierro no nació con el presidente actual. Viene de decisiones de varias generaciones.",
+    "source_id": [
+      "XIII",
+      "NPS"
+    ],
+    "speak": "El negocio del encierro no nació con el presidente actual. Viene de decisiones de varias generaciones.",
+    "start": 0.0,
+    "visual": {
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Decisiones públicas"
+        },
+        {
+          "icon": "company",
+          "label": "Empresas privadas"
+        }
+      ]
+    },
+    "wav": "724935160ea38f41733dd648757963c4.wav"
+  },
+  {
+    "body": "Se abolió la esclavitud, con una excepción tras una condena.",
+    "cite": "13 th Amendment; NPS",
+    "dur": 9.416666666666666,
+    "head": "1865: la excepción",
+    "id": "02",
+    "narration_seconds": 9.024,
+    "narration_text": "La Decimotercera Enmienda dejó una excepción para el castigo tras una condena. Tras la Guerra Civil, estados alquilaron trabajo forzado de presos a empresas.",
+    "source_id": [
+      "XIII",
+      "NPS"
+    ],
+    "speak": "La Decimotercera Enmienda dejó una excepción para el castigo tras una condena. Tras la Guerra Civil, estados alquilaron trabajo forzado de presos a empresas.",
+    "start": 6.083333333333333,
+    "visual": {
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Excepción penal"
+        },
+        {
+          "icon": "person",
+          "label": "Trabajo forzado"
+        }
+      ]
+    },
+    "wav": "ea31a3c8572f66281919ba527f6287f5.wav"
+  },
+  {
+    "body": "CCA, hoy CoreCivic · centro migratorio de Houston",
+    "cite": "Informe CoreCivic 2017 · PDF 6",
+    "dur": 7.666666666666667,
+    "head": "1984: detención privada",
+    "id": "03",
+    "narration_seconds": 7.253333333333333,
+    "narration_text": "En mil novecientos ochenta y cuatro, CCA, hoy Core Civic, ya tenía un contrato federal de detención migratoria en Houston.",
+    "source_id": [
+      "CCA84"
+    ],
+    "speak": "En 1984, CCA, hoy CoreCivic, ya tenía un contrato federal de detención migratoria en Houston.",
+    "start": 15.5,
+    "visual": {
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Contrato federal"
+        },
+        {
+          "icon": "company",
+          "label": "CCA / CoreCivic"
+        }
+      ]
+    },
+    "wav": "6d06ed945a62fdef105f8ebb64abdc44.wav"
+  },
+  {
+    "body": "Buddy Roemer · demócrata en ese momento",
+    "cite": "Act 360; Historia de la Cámara",
+    "dur": 7.958333333333333,
+    "head": "1989: contratos en Luisiana",
+    "id": "04",
+    "narration_seconds": 7.573333333333333,
+    "narration_text": "Luisiana autorizó contratos de prisiones privadas en mil novecientos ochenta y nueve, durante el gobierno del demócrata Buddy Roemer.",
+    "source_id": [
+      "ACT360",
+      "LA_CONTRACTS",
+      "ROEMER"
+    ],
+    "speak": "Luisiana autorizó contratos de prisiones privadas en 1989, durante el gobierno del demócrata Buddy Roemer.",
+    "start": 23.166666666666668,
+    "visual": {
+      "edges": [],
+      "kind": "policy",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "law",
+          "label": "Ley 360 · 1989"
+        },
+        {
+          "icon": "company",
+          "label": "Contratos privados"
+        }
+      ]
+    },
+    "wav": "cdb8df53d3f84a788a9ff7dbe9fc5aac.wav"
+  },
+  {
+    "body": "Bill Clinton · demócrata · ley con apoyo de ambos partidos",
+    "cite": "1994 Act · §§20101–20103",
+    "dur": 10.375,
+    "head": "1994: más capacidad",
+    "id": "05",
+    "narration_seconds": 9.962666666666667,
+    "narration_text": "La ley penal de mil novecientos noventa y cuatro del demócrata Bill Clinton financió construir prisiones. El negocio creció mediante decisiones públicas de distintos partidos.",
+    "source_id": [
+      "CRIME94",
+      "CLINTON94"
+    ],
+    "speak": "La ley penal de 1994 del demócrata Bill Clinton financió construir prisiones. El negocio creció mediante decisiones públicas de distintos partidos.",
+    "start": 31.125,
+    "visual": {
+      "caption": "Los fondos de construcción no eran solo para prisiones privadas.",
+      "edges": [],
+      "kind": "timeline",
+      "layout": "parallel",
+      "nodes": [
+        {
+          "icon": "official",
+          "label": "Bill Clinton · D"
+        },
+        {
+          "icon": "bed",
+          "label": "Construcción de prisiones"
+        }
+      ]
+    },
+    "wav": "066c4e48144021c175158256edcc115c.wav"
+  }
+]
