@@ -1,0 +1,29 @@
+# Films & sources
+
+[Archive home](../README.md) · [TikTok channel](https://www.tiktok.com/@nomoreprisonforpr)
+
+Nine films; synthetic narration, timestamped transcripts, source links and captions. Two new shorts have original MP4 downloads in the repository. The other films link to existing TikTok posts.
+
+| Film | Runtime | Watch | Transcript & sources |
+| --- | --- | --- | --- |
+| Who gets paid for one more day? | 8:49 | [TikTok](<https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153>) | [56 scenes](feature.md) |
+| Why did one LaSalle company pay another? | 0:34 | [Original MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/money-fee.mp4>) | [5 scenes](money-fee.md) |
+| Why 25% of the accounting invoice? | 0:47 | [Original MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/union-quarter.mp4>) | [7 scenes](union-quarter.md) |
+| Florida prison welfare money | 0:50 | [TikTok](<https://www.tiktok.com/@nomoreprisonforpr/video/7714850583101951238>) | [5 scenes](money-quick.md) |
+| Prison stores and welfare funds | 4:04 | [TikTok](<https://www.tiktok.com/@nomoreprisonforpr/video/7714850778162138374>) | [23 scenes](money.md) |
+| Who signs for Landry? | 0:48 | [TikTok](<https://www.tiktok.com/@nomoreprisonforpr/video/7714850800828173569>) | [6 scenes](ethics-quick.md) |
+| Louisiana’s ethics board | 2:24 | [TikTok](<https://www.tiktok.com/@nomoreprisonforpr/video/7714849717527629057>) | [18 scenes](ethics.md) |
+| Winn and Allen | 0:49 | [TikTok](<https://www.tiktok.com/@nomoreprisonforpr/video/7714850622528326918>) | [5 scenes](history-quick.md) |
+| A history of private custody | 3:47 | [TikTok](<https://www.tiktok.com/@nomoreprisonforpr/video/7714851007380901121>) | [21 scenes](history.md) |
+
+## Short films
+
+Select a cover for the transcript, captions and source documents.
+
+<a href="money-fee.md"><img src="../cover-money-fee.jpg" alt="Why did one LaSalle company pay another?" width="135"></a>
+<a href="union-quarter.md"><img src="../cover-union-quarter.jpg" alt="Why 25% of the accounting invoice?" width="135"></a>
+<a href="money-quick.md"><img src="../cover-money-quick.jpg" alt="Florida prison welfare money" width="135"></a>
+<a href="ethics-quick.md"><img src="../cover-ethics-quick.jpg" alt="Who signs for Landry?" width="135"></a>
+<a href="history-quick.md"><img src="../cover-history-quick.jpg" alt="Winn and Allen" width="135"></a>
+
+Check the sources and qualifications: an authorization, reported contribution or relationship is not proof of a completed transfer, personal payment or legal violation.

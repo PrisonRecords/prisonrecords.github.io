@@ -1,50 +1,52 @@
-[![PrisonRecords / One More Day. Open the investigation.](banner.png)](https://prisonrecords.github.io/)
-
 # PrisonRecords / One More Day
 
-Who gets paid for another day in custody? Follow prison contracts, family spending and campaign contributions across Alabama, Arizona, Arkansas, Florida, Georgia, Louisiana, Tennessee and Texas.
+![PrisonRecords — One More Day](banner.png)
 
-- [Search the records](https://prisonrecords.github.io/#records) by name, place or dollar amount. Open a result for related entries and sources.
-- [Watch One More Day](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) or browse [all nine films, transcripts and sources by timestamp](https://prisonrecords.github.io/films.html). [TikTok channel](https://www.tiktok.com/@nomoreprisonforpr)
-- [Read the petition](https://prisonrecords.github.io/petition.html), [jump to the seven demands](https://prisonrecords.github.io/petition.html#demands) or [download the PDF](https://prisonrecords.github.io/Petition.pdf).
+**Public records on prison contracts, payments and family spending across eight states.** This GitHub repository is the primary archive. Watch the films, inspect the supporting documents, and download the underlying records.
 
-## Three films under a minute
+[**Film catalog**](films/README.md) · [**Evidence by state**](records/README.md) · [**Organizations and facilities**](records/organizations.md) · [**TikTok channel**](https://www.tiktok.com/@nomoreprisonforpr)
 
-Select a cover for the video, transcript and original records.
+## Watch the investigation
 
-<a href="https://prisonrecords.github.io/films.html#money-quick"><img src="cover-money-quick.jpg" width="150" alt="Florida prison welfare payments in 50 seconds"></a>
-<a href="https://prisonrecords.github.io/films.html#ethics-quick"><img src="cover-ethics-quick.jpg" width="150" alt="Louisiana ethics disclosures in 48 seconds"></a>
-<a href="https://prisonrecords.github.io/films.html#history-quick"><img src="cover-history-quick.jpg" width="150" alt="Winn and Allen prison contracts in 49 seconds"></a>
+| Film | Watch | Evidence |
+| --- | --- | --- |
+| One More Day — full investigation | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) | [Transcript & sources](films/feature.md) |
+| LaSalle accounting-fee relationship | [Original MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/money-fee.mp4) | [Court record & qualifications](films/money-fee.md) |
+| Union Parish: 25% accounting authorization | [Original MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/union-quarter.mp4) | [Minutes, calculation & qualifications](films/union-quarter.md) |
+| All nine films | [Film catalog](films/README.md) | [Transcripts and captions](films/README.md) |
 
-## Two more shorts to check against the records
+<a href="films/money-fee.md"><img src="cover-money-fee.jpg" width="140" alt="LaSalle accounting-fee short"></a>
+<a href="films/union-quarter.md"><img src="cover-union-quarter.jpg" width="140" alt="Union Parish accounting authorization short"></a>
+<a href="films/money-quick.md"><img src="cover-money-quick.jpg" width="140" alt="Florida welfare short"></a>
+<a href="films/history-quick.md"><img src="cover-history-quick.jpg" width="140" alt="Winn and Allen short"></a>
 
-- [LaSalle accounting-fee relationship](https://prisonrecords.github.io/films.html#money-fee): a court order describes the relationship and ownership, without quantifying the fee or member distributions. The order addresses jurisdiction, not a liability verdict.
-- [Union Parish’s 25% accounting authorization](https://prisonrecords.github.io/films.html#union-quarter): distinguish the authorized welfare share from verified payments. The twenty-person calculation is hypothetical, not an observed invoice or deduction from wages.
+## Browse the public record
 
-Both entries include a video player and a downloadable video. All nine film entries provide narration transcripts, sources by timestamp, and downloadable SRT and VTT captions. The films use identified synthetic narration; check names, amounts and qualifications against the source notes when reusing an excerpt.
+[Alabama](records/states/AL.md) · [Arizona](records/states/AZ.md) · [Arkansas](records/states/AR.md) · [Florida](records/states/FL.md) · [Georgia](records/states/GA.md) · [Louisiana](records/states/LA.md) · [Tennessee](records/states/TN.md) · [Texas](records/states/TX.md)
 
-## Check a case
-
-In Union Parish, Louisiana, officials approved a $320,890.53 transfer from jail welfare to operations. Compare the November commissary entry with the [12-month ledger breakdown](https://prisonrecords.github.io/Union.pdf). The figures match after the usual $1,000 entry. A matching entry is not a bank trace. These summaries do not identify the final bills or payees.
-
-## Download the data
-
-| CSV | How to read it |
+| Archive | Contents |
 | --- | --- |
-| [Financial entries](https://prisonrecords.github.io/ledger.csv) | Check the record type in `basis`, then follow `url` and `locator`. |
-| [Florida welfare entries](https://prisonrecords.github.io/florida.csv) | These rows are already in the financial file. Keep negative adjustments. |
-| [People, places and findings](https://prisonrecords.github.io/cards.csv) | Each entry has an `id`, notes and source fields. |
-| [Connections](https://prisonrecords.github.io/edges.csv) | Match `from` and `to` with entry IDs. Read the relationship label and dates. |
+| [Financial data](ledger.csv) | 4,887 financial entries; inspect the record basis and original locator. |
+| [Florida welfare subset](florida.csv) | 1,036 rows already included in the master financial data. |
+| [Record catalog](cards.csv) | 457 people, places, organizations, records and findings. |
+| [Connections](edges.csv) | 788 source-linked relationships. |
+| [Document excerpts](records/evidence.md) | Ten public PDF excerpts with original source titles and page locators. |
+| [Organization directory](records/organizations.md) | 133 published facility, agency and business entries, linked by stable record ID. |
 
-Import as UTF-8. Treat identifiers as text to preserve leading zeros.
+[Data guide and state-filtered downloads](records/README.md) · [Union Parish monthly comparison (PDF)](Union.pdf) · [Petition (PDF)](Petition.pdf)
 
-Coverage varies by year and jurisdiction. A voucher and a check can describe the same payment. Adding every row will double-count money. Campaign receipts alone cannot establish personal income or a favor. [Read the coverage notes](https://prisonrecords.github.io/#notes).
+## What the records establish — and what they do not
 
-## Updating the archive
+- The March 31, 2025 LaSalle court order addresses personal jurisdiction and describes an accounting-fee relationship. It does not quantify the fee or member distributions and is not a liability verdict.
+- The August 11, 2026 Union Parish motion authorizes a monthly transfer equal to 25% of a work-release accounting invoice. The twenty-participant calculation is hypothetical; actual invoices and execution remain unverified.
+- The November 2024 Union Parish welfare-to-operations authorization is $320,890.53. A matching ledger entry after the usual $1,000 entry is not a bank trace or proof of the final payee.
 
-1. Check the original record. Keep its date, public URL, page or transaction ID, and any correction. Preserve stable IDs.
-2. Update the affected CSVs, search data and pages together. Record material changes in the [changelog](CHANGELOG.md).
-3. Run `python verify.py` from the repository root. Open the updated result and its source before publishing. [Verification script](verify.py)
-4. Review the file list, commit email and diff. GitHub Pages serves the root of `main`. After the build, test the public links and downloads while signed out.
+Do not add every financial row: overlapping vouchers, checks and adjustments may describe the same transaction. Campaign receipts and organizational relationships alone do not establish personal income, a favor or a violation of law. The petition expresses proposed reforms separately from the supporting records.
 
-Search runs in your browser. Shared search links reveal the query. Keep private names, contact details, account numbers, unpublished testimony and identifying file metadata out of submissions and commits.
+## Maintaining the archive
+
+[Changelog](CHANGELOG.md) · [Verification script](verify.py)
+
+Keep original public URLs, page or transaction locators and stable IDs. Record material corrections. Before release, run `python verify.py` and inspect the changed file list and source documents. Do not publish private contact information, account numbers, unpublished testimony or identifying metadata.
+
+Older video captions may still link to the previous GitHub Pages interface. Those links remain available for compatibility; the repository and film platforms are the primary destinations. No separate website, hosting service or domain is required.

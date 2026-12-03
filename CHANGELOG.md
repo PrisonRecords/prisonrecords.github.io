@@ -1,5 +1,11 @@
 # Changelog
 
+## December 2, 2026 - GitHub-first archive
+
+- Made the repository README the main entry point; added nine film transcripts with sources and captions, eight state indexes, an organization directory, and an evidence PDF catalog.
+- Added five exact state-filtered views of the master financial CSV. These are not additional transactions.
+- Preserved the original records, PDF excerpts, videos, and legacy URLs; old pages now link to the primary GitHub archive.
+
 ## December 2, 2026 — prepared update
 
 - Expanded the film index to nine entries, including the corrected [LaSalle accounting-fee short](https://prisonrecords.github.io/films.html#money-fee) and the [Union Parish authorization short](https://prisonrecords.github.io/films.html#union-quarter). The first preserves the court order’s jurisdictional scope and unquantified amounts. The second distinguishes an authorized welfare share and hypothetical calculation from actual payments.
@@ -7,7 +13,7 @@
 - Added downloadable SRT and VTT captions for all nine films. Synthetic narration is identified.
 - Added distinct page descriptions and canonical URLs, richer link previews using `share.png`, a three-page `sitemap.xml`, and `robots.txt`. Added descriptive repository topics.
 - Retained the existing record identifiers, financial-data caveats and original-source links. This update does not establish additional transfers, final payees or payments to owners.
-- These additions are prepared for release. Public deployment and download checks are recorded separately after publication.
+- Published in commit d39ee58. Both original MP4s downloaded from the public repository matched their recorded SHA-256 hashes.
 
 ## December 2, 2026 — initial publication
 
