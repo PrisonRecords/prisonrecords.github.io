@@ -55,12 +55,12 @@ const searchURL=()=>root+'#'+new URLSearchParams({set:sel.value,q:q.value.trim()
 function search(change=true){
  reset();if(change)history.replaceState(null,'',searchURL())
  const text=clean(q.value.trim()),words=text.split(/\s+/);
- if(!text&&sel.value==='all'){el('count').textContent='457 findings and 4,887 financial entries';return}
+ if(!text&&sel.value==='all'){el('count').textContent=d.cards.length.toLocaleString('en-US')+' findings and '+d.ledger.length.toLocaleString('en-US')+' financial entries';return}
  matches=sets[sel.value].filter(r=>words.every(w=>terms.get(r.id).includes(w)))
  if(text){const rank=r=>(r.usd===text?5:0)+(clean(r.name).includes(text)?2:0)+(r.sources?1:0);matches.sort((a,b)=>rank(b)-rank(a))}
  next();if(!matches.length)node(list,'p','Try fewer words or switch to All records. Some vendors appear under shortened names.')
 }
-function read(){
+function read(){if(location.hash==='#notes'){el('notes').parentElement.open=true;el('notes').scrollIntoView();return}
  const params=new URLSearchParams(location.hash.slice(1)),id=params.get('record')
  if(id){reset();q.value='';sel.value='all';el('share').hidden=true;el('count').textContent='Selected record · '+id.slice(0,50);let r=byId.get(id);r?result(r,true):node(list,'p','Record not found. Try a search.')}
  else if(params.has('set')){sel.value=Object.hasOwn(sets,params.get('set'))?params.get('set'):'all';q.value=(params.get('q')||'').slice(0,180);search(false)}
