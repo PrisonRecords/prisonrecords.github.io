@@ -1,0 +1,145 @@
+{
+  "checks": {
+    "all_26_nays_visible": true,
+    "caption_text_and_timing": true,
+    "full_decode": true,
+    "no_spend": true,
+    "original_extended_media_retained": true,
+    "render_manifest_match": true
+  },
+  "checksum_scope": "Files list covers the newly published artifacts and updated indexes, except this release.json.",
+  "files": [
+    {
+      "bytes": 4956,
+      "path": "README.md",
+      "sha256": "41415377b078ed49346ffffc3d2d7c095701653667bef8263b1bf979560d7bb0"
+    },
+    {
+      "bytes": 1501,
+      "path": "cuts/main-20261202/en-render.json",
+      "sha256": "92aedf90f3d63b8a671dff351e73a1bdf963af9fa490357743a6f8e9fe51a2cc"
+    },
+    {
+      "bytes": 208511,
+      "path": "cuts/main-20261202/en.jpg",
+      "sha256": "5f19a977bc11bbfe9169ad7ee2ab5ad4fd5202ff9a9792acd248579994bfa60c"
+    },
+    {
+      "bytes": 15764783,
+      "path": "cuts/main-20261202/en.mp4",
+      "sha256": "40b5a1a3f2010f8926d61d0aa4e2957c2054dfc556a64d46f087e29176a63f24"
+    },
+    {
+      "bytes": 4828,
+      "path": "cuts/main-20261202/en.srt",
+      "sha256": "4d4a05021916aedefa70857c9503786446da0f28177fffb54a2d5a819ed987b9"
+    },
+    {
+      "bytes": 4838,
+      "path": "cuts/main-20261202/en.vtt",
+      "sha256": "e25942ed9b474d3ae0106bcc3367df2acbcff6b1705f754de1f12a06c9684b4d"
+    },
+    {
+      "bytes": 1518,
+      "path": "cuts/main-20261202/es-render.json",
+      "sha256": "1cdf49e4ab249d7930110f429820d85a57d70133335504495e3c76f7596575d7"
+    },
+    {
+      "bytes": 222924,
+      "path": "cuts/main-20261202/es.jpg",
+      "sha256": "67255d46f2fece8b95cf323e067faee78f30a76f118af2c26733fe7443128df4"
+    },
+    {
+      "bytes": 15962997,
+      "path": "cuts/main-20261202/es.mp4",
+      "sha256": "99ecc0128a6a8560815275f41fa794517a210f186dcda422350136ba5f3dc0f4"
+    },
+    {
+      "bytes": 5198,
+      "path": "cuts/main-20261202/es.srt",
+      "sha256": "25b309e68779129f2934b938dee12e39083c19229524ae6704d4331b34ccd6bd"
+    },
+    {
+      "bytes": 5208,
+      "path": "cuts/main-20261202/es.vtt",
+      "sha256": "3e6a061172d07a233bdd9bed12c27c8a6985b6be28a73a65401e5faae58188b8"
+    },
+    {
+      "bytes": 17737,
+      "path": "cuts/main-20261202/money-records.json",
+      "sha256": "8db66d04fdef7f9c2e4d225954a533fad586e7d96b532d0624eb039aef3a8ed5"
+    },
+    {
+      "bytes": 68564,
+      "path": "cuts/main-20261202/script.json",
+      "sha256": "6b5bd780ef9529451bb52f331a533c0c5581718d3ec33202c59523db70db22a6"
+    },
+    {
+      "bytes": 4079,
+      "path": "cuts/main-20261202/vote-record.md",
+      "sha256": "5d52705128941535007d7ac238b2ad08390fa4a820dce6fa36a01e4d65d59975"
+    },
+    {
+      "bytes": 14976,
+      "path": "cuts/main-20261202/votes.json",
+      "sha256": "b29b26899ae19bafdc11a557545f26cd80265c7c0ec412768f491ab77a65f7c4"
+    },
+    {
+      "bytes": 6032,
+      "path": "es/README.md",
+      "sha256": "97aea25db9f736331b8a29413bd196ef66ab3e19a23bfb6d8e1948cd78c91621"
+    },
+    {
+      "bytes": 24421,
+      "path": "es/films/main.md",
+      "sha256": "a4bbe5bf7403630fc92cd9fbf3d7243e189ab70390188b6e2f6a877e0a2b8bc4"
+    },
+    {
+      "bytes": 3233,
+      "path": "films/README.md",
+      "sha256": "d3ba8a9aa35ce8b52967d750cc0cbc79faca5ff60919cc621befe7842b2f4865"
+    },
+    {
+      "bytes": 22605,
+      "path": "films/main.md",
+      "sha256": "098be3287b2f6780becd8d2751311944b609f194c3b6a55986b80af8abb751ae"
+    },
+    {
+      "bytes": 18902,
+      "path": "tools/package_recut.py",
+      "sha256": "15100ace35bb1c7bc7f0c2361cf2c9987a661eadc47b0f90c246d2616c6553f0"
+    },
+    {
+      "bytes": 25572,
+      "path": "tools/render_recut.py",
+      "sha256": "abfcf99ba567ba24e9a112da911c388615ad17aaee8b18a780b1b8707edb2258"
+    }
+  ],
+  "films": {
+    "en": {
+      "mp4": "cuts/main-20261202/en.mp4",
+      "page": "films/main.md",
+      "scenes": 24,
+      "seconds": 273.5,
+      "video_sha256": "40b5a1a3f2010f8926d61d0aa4e2957c2054dfc556a64d46f087e29176a63f24",
+      "voice": "af_heart"
+    },
+    "es": {
+      "mp4": "cuts/main-20261202/es.mp4",
+      "page": "es/films/main.md",
+      "scenes": 24,
+      "seconds": 266.5,
+      "video_sha256": "99ecc0128a6a8560815275f41fa794517a210f186dcda422350136ba5f3dc0f4",
+      "voice": "ef_dora"
+    }
+  },
+  "manifest_sha256": "6b5bd780ef9529451bb52f331a533c0c5581718d3ec33202c59523db70db22a6",
+  "prior_commit": "2e0cbf1ac0ed08e7595a8dae020484db67edfca3",
+  "prior_spanish_release": {
+    "commit": "2e0cbf1ac0ed08e7595a8dae020484db67edfca3",
+    "path": "es/source/release.json",
+    "sha256": "05e3e3ea2fa60ba71e4a7e067ba5572550aadbc38b5a200a530671c551b631c5"
+  },
+  "schema": "one-more-day-recut-publication/1",
+  "source_notes": "Historical party labels; four selected 2023 company contributions total $20,000; three selected 2024–25 LaSalle Management contributions total $17,000. No proved purchased law or final owner payout."
+}

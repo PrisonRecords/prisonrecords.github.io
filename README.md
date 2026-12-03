@@ -1,7 +1,7 @@
 # PrisonRecords / One More Day
 
 <!-- spanish-editions -->
-**Español:** [Las nueve películas, con narración y subtítulos en español](es/README.md).
+**Español:** [La nueva película principal y la serie completa, con narración y subtítulos en español](es/README.md).
 <!-- /spanish-editions -->
 
 ![PrisonRecords — One More Day](banner.png)
@@ -12,9 +12,13 @@
 
 ## Watch the investigation
 
+**Start with the new chronological main film:** [English · 4:34](films/main.md) · [Español · 4:27](es/films/main.md). Names, parties, votes and company payments, in date order.
+
+[Full named vote](cuts/main-20261202/vote-record.md) · [Company and contribution records](cuts/main-20261202/money-records.json)
+
 | Film | Watch | Evidence |
 | --- | --- | --- |
-| One More Day — full investigation | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) | [Transcript & sources](films/feature.md) |
+| Earlier extended investigation | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) | [Transcript & sources](films/feature.md) |
 | LaSalle accounting-fee relationship | [Original MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/money-fee.mp4) | [Court record & qualifications](films/money-fee.md) |
 | Union Parish: 25% accounting authorization | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714926800089943317) | [Minutes, calculation & qualifications](films/union-quarter.md) |
 | All nine films | [Film catalog](films/README.md) | [Transcripts and captions](films/README.md) |

@@ -4,11 +4,17 @@
 
 **Las nueve películas, ahora con narración, texto en pantalla y subtítulos en español.** Sigue el dinero, abre los documentos y revisa lo que cada registro demuestra. Los videos y sus fuentes forman parte de este mismo archivo de GitHub.
 
-## Ver la serie
+## Empieza por la nueva película principal
+
+**Una cronología más breve y directa:** 4:27, 24 escenas. Orígenes, leyes, nombres, partidos, votos y pagos entre empresas.
+
+[Ver el video y sus fuentes](films/main.md) · [Descargar MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/main-20261202/es.mp4>) · [English version](../films/main.md) · [Votación completa](../cuts/main-20261202/vote-record.md)
+
+## Serie anterior e investigaciones complementarias
 
 | Película | Duración | Video | Transcripción y fuentes |
 | --- | --- | --- | --- |
-| ¿Quién cobra por un día más? | 10:59 | [Completa](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/es/media/feature.mp4>) · [Parte 1](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/es/media/feature-part-1.mp4>) · [Parte 2](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/es/media/feature-part-2.mp4>) | [56 escenas](<films/feature.md>) |
+| Edición extensa anterior: ¿Quién cobra por un día más? | 10:59 | [Completa](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/es/media/feature.mp4>) · [Parte 1](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/es/media/feature-part-1.mp4>) · [Parte 2](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/es/media/feature-part-2.mp4>) | [56 escenas](<films/feature.md>) |
 | ¿Por qué una empresa LaSalle pagó a otra? | 0:40 | [Ver / descargar MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/es/media/money-fee.mp4>) | [5 escenas](<films/money-fee.md>) |
 | ¿Por qué el 25% de la factura contable? | 0:57 | [Ver / descargar MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/es/media/union-quarter.mp4>) | [7 escenas](<films/union-quarter.md>) |
 | Fondos de bienestar en las prisiones de Florida | 0:57 | [Ver / descargar MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/es/media/money-quick.mp4>) | [5 escenas](<films/money-quick.md>) |
@@ -42,4 +48,8 @@ Una autorización no prueba que una transferencia se haya ejecutado. Una aportac
 
 [Fuentes originales y documentos](../records/evidence.md) · [Organizaciones y centros](../records/organizations.md) · [Datos financieros](../ledger.csv) · [Petición y propuestas](../Petition.pdf)
 
-[Guion y fuentes de la edición en español](source/series.json) · [Archivos, duraciones y huellas SHA-256](source/release.json) · [Herramienta de producción](../tools/render_spanish.py)
+[Guion y fuentes de la edición en español](source/series.json) · [Registro de la edición anterior y sus SHA-256](<https://github.com/PrisonRecords/prisonrecords.github.io/blob/2e0cbf1ac0ed08e7595a8dae020484db67edfca3/es/source/release.json>) · [Herramienta de producción](../tools/render_spanish.py)
+
+[Guion bilingüe de la nueva edición](../cuts/main-20261202/script.json) · [Archivos y SHA-256 de la nueva edición](../cuts/main-20261202/release.json)
+
+Las huellas de la edición anterior describen los archivos del commit `2e0cbf1ac0ed08e7595a8dae020484db67edfca3`; el índice actual incorpora la nueva película.

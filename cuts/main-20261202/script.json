@@ -1,0 +1,1610 @@
+{
+  "schema": "one-more-day-recut/1",
+  "frozen": true,
+  "release_id": "main-recut-20261202",
+  "editorial_date": "2026-12-02",
+  "sources": {
+    "NPS": {
+      "title": "National Park Service: Alabama prison labor before and after the Civil War",
+      "url": "https://home.nps.gov/articles/000/alabama-penitentiary-prison-labor-before-and-after-the-civil-war-teaching-with-historic-places.htm"
+    },
+    "XIII": {
+      "title": "National Archives: Thirteenth Amendment",
+      "url": "https://www.archives.gov/milestone-documents/13th-amendment"
+    },
+    "CCA84": {
+      "title": "CoreCivic 2017 annual report: 1984 Houston federal immigration agreement",
+      "url": "https://ir.corecivic.com/static-files/097a67c7-bd56-442d-aa48-99f2ac87e3a4#page=6",
+      "page": "PDF 6"
+    },
+    "PAROLE87": {
+      "title": "US Parole Commission history: Sentencing Reform Act and November 1987 cutoff",
+      "url": "https://www.justice.gov/sites/default/files/uspc/legacy/2009/10/07/history.pdf#page=6",
+      "page": "6"
+    },
+    "ACT360": {
+      "title": "Act360 title and date",
+      "url": "https://www.legis.la.gov/legis/Law.aspx?d=96210"
+    },
+    "LA_CONTRACTS": {
+      "title": "Private contracting statute",
+      "url": "https://www.legis.la.gov/legis/Law.aspx?d=96213"
+    },
+    "ROEMER": {
+      "title": "Roemer governorship and party switch",
+      "url": "https://history.house.gov/People/Listing/R/ROEMER,-Charles-Elson-(Buddy),-III-(R000384)/"
+    },
+    "SB16": {
+      "title": "Sb16 bill history",
+      "url": "https://legis.la.gov/legis/BillInfo.aspx?i=239802"
+    },
+    "SB16_TEXT": {
+      "title": "Sb16 original",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1200839"
+    },
+    "VOTE360": {
+      "title": "Barrow amendment360 roll",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1350178"
+    },
+    "AMEND360": {
+      "title": "Barrow amendment360 text",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1350032"
+    },
+    "PARTIES": {
+      "title": "Senate historical parties",
+      "url": "https://www.senate.la.gov/Documents/SENATORS%201812-2028.pdf"
+    },
+    "ACT6": {
+      "title": "Act6",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1353036"
+    },
+    "ACT7": {
+      "title": "Act7",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1353037"
+    },
+    "VILLIO": {
+      "title": "Villio party january2024",
+      "url": "https://house.louisiana.gov/H_Misc/Press_Rel/PDF/2024/01102024HouseCommitteesFINAL.pdf"
+    },
+    "LANDRY": {
+      "title": "Landry party 2023 candidate record",
+      "url": "https://voterportal.sos.la.gov/CandidateInquiry/ParishCandidate/Print?electionDate=10%2F14%2F2023&electionId=325&parishId=27"
+    },
+    "SIGN2024": {
+      "title": "Landry signature march2024",
+      "url": "https://gov.louisiana.gov/news/4439"
+    },
+    "CRIME94": {
+      "title": "1994 Violent Crime Control and Law Enforcement Act, prison grants",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-108/pdf/STATUTE-108-Pg1796.pdf#page=21",
+      "page": "Sections 20101–20103"
+    },
+    "CLINTON94": {
+      "title": "President Clinton: remarks after bipartisan crime-bill passage",
+      "url": "https://clintonwhitehouse6.archives.gov/1994/08/1994-08-21-presidents-remarks-after-crime-bill-passage.html"
+    },
+    "CS13": {
+      "title": "Correct Solutions application to Tennessee regulator, October 9, 2013",
+      "url": "https://tpucdockets.tn.gov/archive/filings/2013/1300135.pdf#page=8",
+      "page": "PDF 8 and 15"
+    },
+    "PITCH14": {
+      "title": "Arkansas Bureau of Legislative Research: Prison Overcrowding Study, November 24, 2014",
+      "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=Assembly%2FMeeting+Attachments%2F%2F500%2FI12854%2FPrison+Overcrowding+Study.pdf",
+      "page": "Printed 6 / PDF 9; October 20, 2014 testimony"
+    },
+    "PARTNER20": {
+      "title": "2020 FR Y-6 public filing: Patrick M. Temple business interests",
+      "url": "https://www.dallasfed.org/-/media/Documents/banking/nic/fry-6/2020/1231/FRY6_1107090_Full_Revised_Public_20201231_1%20of%201.pdf#page=10",
+      "page": "PDF 10"
+    },
+    "GIFTS23": {
+      "title": "Jeff Landry gubernatorial campaign amended report 122217, filed July 29, 2024",
+      "url": "https://eap.ethics.la.gov/cfsearch/LA-122217.pdf",
+      "page": "PDF 127, 324, 457, 577; contribution date May 24, 2023"
+    },
+    "COST24": {
+      "title": "Louisiana Legislative Fiscal Office: HB9 fiscal note",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1351862#page=1",
+      "page": "1"
+    },
+    "ETHICS24": {
+      "title": "Louisiana SB497 / Act591, 2024, by Senator Blake Miguez",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1384481"
+    },
+    "ETHICS24_HISTORY": {
+      "title": "SB497: author, passage, and June 11, 2024 signature",
+      "url": "https://legis.la.gov/legis/BillInfo.aspx?i=247196"
+    },
+    "MIGUEZ": {
+      "title": "Louisiana Senate: Blake Miguez, Republican",
+      "url": "https://senate.la.gov/smembers?ID=22"
+    },
+    "GIFT24": {
+      "title": "Landry campaign report 131397: LaSalle Management contribution August 27, 2024",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-131397.pdf#page=437",
+      "page": "PDF 437"
+    },
+    "FEE25": {
+      "title": "Barahona: March 31, 2025 federal personal-jurisdiction ruling",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-gamd-7_23-cv-00024/pdf/USCOURTS-gamd-7_23-cv-00024-5.pdf#page=12",
+      "page": "12–15"
+    },
+    "APPOINT25": {
+      "title": "Louisiana Senate Journal, June 8, 2025: Billy McConnell appointment",
+      "url": "https://senate.la.gov/Journals/2025/RS/25RS%20-%20SJ%200608%2026.PDF#page=7",
+      "page": "3–4 and 7"
+    },
+    "ETHICS25": {
+      "title": "Louisiana Act301 / HB674, 2025, by Representative Beaullieu",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1425615"
+    },
+    "ETHICS25_HISTORY": {
+      "title": "HB674: author and June 11, 2025 signature",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?i=248955"
+    },
+    "BEAULLIEU": {
+      "title": "Louisiana House: Gerald Beau Beaullieu IV, Republican",
+      "url": "https://house.legis.la.gov/h_reps/members?ID=48"
+    },
+    "ETHICS_RULE": {
+      "title": "Louisiana R.S. 42:1141: ethics investigations",
+      "url": "https://legis.la.gov/Legis/Law.aspx?d=99241&p=y"
+    },
+    "GIFTS25": {
+      "title": "Landry campaign report 132570: November 3, 2025 contributions",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-132570.pdf#page=320",
+      "page": "PDF 320"
+    },
+    "RATE26": {
+      "title": "Louisiana Act530 / HB143, 2026, by Representative Tony Bacala",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1484480"
+    },
+    "RATE26_HISTORY": {
+      "title": "HB143: author, unanimous chamber votes, and May 29, 2026 signature",
+      "url": "https://legis.la.gov/Legis/BillInfo.aspx?i=249786"
+    },
+    "BACALA": {
+      "title": "Louisiana House: Tony Bacala, Republican",
+      "url": "https://house.louisiana.gov/H_Reps/members?ID=59"
+    }
+  },
+  "films": [
+    {
+      "key": "en",
+      "language": "en",
+      "title": "One More Day: How Prison Money Works",
+      "scenes": [
+        {
+          "id": "01",
+          "date": "1865 → 2026",
+          "head": "Who gets paid?",
+          "body": "More time can mean more paid days.",
+          "speak": "Extra custody days can mean extra payments. Here’s how the system developed.",
+          "cite": "Louisiana fiscal office · HB 9, 2024",
+          "source_id": [
+            "COST24"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "",
+          "nodes": [
+            {
+              "icon": "time",
+              "label": "More days"
+            },
+            {
+              "icon": "money",
+              "label": "More payments"
+            }
+          ],
+          "edges": [
+            {
+              "label": "daily rate",
+              "status": "documented"
+            }
+          ],
+          "note": "An incentive under per-day payment arrangements, not a universal contract term or a calculation of profit."
+        },
+        {
+          "id": "02",
+          "date": "1865 + POSTWAR YEARS",
+          "head": "An earlier model",
+          "body": "Businesses paid for forced labor.",
+          "speak": "The Thirteenth Amendment banned slavery except as punishment after conviction. Alabama later leased prisoners’ forced labor to businesses.",
+          "cite": "National Archives · National Park Service",
+          "source_id": [
+            "XIII",
+            "NPS"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "",
+          "nodes": [
+            {
+              "icon": "corporate",
+              "label": "Businesses"
+            },
+            {
+              "icon": "state",
+              "label": "State"
+            }
+          ],
+          "edges": [
+            {
+              "label": "labor lease",
+              "status": "documented"
+            }
+          ],
+          "note": "Historical Alabama example. Modern custody contracts have different legal terms and reverse this payment direction; this is not a claim that one unchanged contract system persisted."
+        },
+        {
+          "id": "03",
+          "date": "1984 → 1987",
+          "head": "The payment reverses",
+          "body": "Government pays for custody.",
+          "speak": "By 1984, CCA contracted for federal immigration detention in Houston. Separately, Republican Ronald Reagan’s 1984 sentencing law ended ordinary federal criminal parole for offenses committed on or after November first, 1987.",
+          "cite": "CoreCivic annual report · US Parole Commission",
+          "source_id": [
+            "CCA84",
+            "PAROLE87"
+          ],
+          "politician": "Ronald Reagan",
+          "party": "Republican",
+          "action": "1984 sentencing reform; 1987 offense cutoff",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "Government"
+            },
+            {
+              "icon": "corporate",
+              "label": "CCA"
+            }
+          ],
+          "edges": [
+            {
+              "label": "custody contract",
+              "status": "documented"
+            }
+          ],
+          "note": "The Houston contract was federal immigration detention. The federal parole change concerned criminal sentences, a separate legal population. These are parallel developments, not proof that one caused the other or that Reagan personally awarded the Houston contract."
+        },
+        {
+          "id": "04",
+          "date": "1989",
+          "head": "Louisiana opens the door",
+          "body": "Private prison contracts authorized.",
+          "speak": "Louisiana authorized private prison contracts in 1989 under Democratic Governor Buddy Roemer.",
+          "cite": "Louisiana Act 360 · US House biography",
+          "source_id": [
+            "ACT360",
+            "LA_CONTRACTS",
+            "ROEMER"
+          ],
+          "politician": "Buddy Roemer",
+          "party": "Democrat in 1989",
+          "action": "Act 360 enacted during his administration",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "Louisiana"
+            },
+            {
+              "icon": "prison",
+              "label": "Private custody"
+            }
+          ],
+          "edges": [
+            {
+              "label": "authorized",
+              "status": "authorized"
+            }
+          ],
+          "note": "Roemer changed to the Republican Party in March 1991. Original sponsor and personal signature were not established. Current contracting provisions include later amendments; the film does not date all current provisions to 1989."
+        },
+        {
+          "id": "05",
+          "date": "1994",
+          "head": "More prison capacity",
+          "body": "Federal grants linked to longer confinement.",
+          "speak": "Democrat Bill Clinton’s 1994 law offered states prison construction grants. One eligibility route required violent offenders to serve at least eighty-five percent of their sentences.",
+          "cite": "1994 crime act · §§20101–20103",
+          "source_id": [
+            "CRIME94",
+            "CLINTON94"
+          ],
+          "politician": "Bill Clinton",
+          "party": "Democrat",
+          "action": "Signed a bill passed with bipartisan support",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "Federal grants"
+            },
+            {
+              "icon": "bed",
+              "label": "Prison capacity"
+            }
+          ],
+          "edges": [
+            {
+              "label": "construction",
+              "status": "authorized"
+            }
+          ],
+          "note": "Other eligibility routes existed. Grants could support publicly operated prisons; the 85% route was not a universal federal rule for all state sentences."
+        },
+        {
+          "id": "06",
+          "date": "2013",
+          "head": "Beyond the prison gate",
+          "body": "Custody and phone services become linked.",
+          "speak": "LaSalle Management’s owners created Correct Solutions, a separate prison-phone company, according to its 2013 regulatory application.",
+          "cite": "Tennessee regulator · 2013 application, p. 8",
+          "source_id": [
+            "CS13"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "",
+          "nodes": [
+            {
+              "icon": "people",
+              "label": "LaSalle owners"
+            },
+            {
+              "icon": "phone",
+              "label": "Correct Solutions"
+            }
+          ],
+          "edges": [
+            {
+              "label": "created",
+              "status": "documented"
+            }
+          ],
+          "note": "The application describes historical creation by LaSalle Management owners. It does not establish every ownership percentage or ownership on every later date."
+        },
+        {
+          "id": "07",
+          "date": "OCTOBER 2014",
+          "head": "Selling more prison beds",
+          "body": "LaSalle sought government contracts.",
+          "speak": "In 2014, LaSalle’s Billy McConnell offered Arkansas lawmakers prison space for up to a thousand people, seeking government business.",
+          "cite": "Arkansas legislature · 2014 study, p. 6",
+          "source_id": [
+            "PITCH14"
+          ],
+          "politician": "Billy McConnell",
+          "party": "",
+          "action": "LaSalle managing director · legislative testimony",
+          "nodes": [
+            {
+              "icon": "corporate",
+              "label": "LaSalle"
+            },
+            {
+              "icon": "state",
+              "label": "Arkansas"
+            }
+          ],
+          "edges": [
+            {
+              "label": "contract pitch",
+              "status": "proposed"
+            }
+          ],
+          "note": "October 20, 2014 testimony summarized November 24. A proposal for government business; not proof of an awarded contract, lobbying for a specific sentencing law, or authorship of that law."
+        },
+        {
+          "id": "08",
+          "date": "2020",
+          "head": "Different names, a link",
+          "body": "LaSalle Management · Correct Solutions · correctional-center LLCs",
+          "speak": "A 2020 filing names Patrick M. Temple as a partner in LaSalle Management, Correct Solutions, and several correctional-center companies.",
+          "cite": "Federal Reserve public filing · PDF p. 10",
+          "source_id": [
+            "PARTNER20"
+          ],
+          "politician": "Patrick M. Temple",
+          "party": "",
+          "action": "Listed as partner in multiple entities",
+          "nodes": [],
+          "edges": [],
+          "note": "The filing lists Correct Solutions LLC, LaSalle Correctional Center LLC, Richwood Correctional Center LLC and Winn Correctional Center LLC, among other entities. Patrick M. Temple is not the same name as cofounder Patrick H. Temple. This is a 2020 snapshot, not proof of control, percentages or unchanged ownership in 2023."
+        },
+        {
+          "id": "09",
+          "date": "MAY 2021",
+          "head": "A phaseout goes nowhere",
+          "body": "SB 16 remained pending in committee.",
+          "speak": "Democrat Karen Carter Peterson proposed phasing out private prison contracts. SB16 stayed in Senate Judiciary B; its published history names no individual blocker.",
+          "cite": "Louisiana SB 16 · official bill history",
+          "source_id": [
+            "SB16",
+            "SB16_TEXT",
+            "PARTIES"
+          ],
+          "politician": "Karen Carter Peterson",
+          "party": "Democrat",
+          "action": "Proposed phaseout · considered May 18",
+          "nodes": [],
+          "edges": [],
+          "note": "Proposed new/renewed contract cutoff January 1, 2022; covered placements ended after January 1, 2029. No recorded rejection vote or named motion was located. This is not the 2024 amendment vote shown next."
+        },
+        {
+          "id": "10",
+          "date": "MAY 24, 2023",
+          "head": "Campaign money arrives",
+          "body": "Correct Solutions · Richwood · Winn · LaSalle Correctional Center",
+          "speak": "Republican Jeff Landry’s campaign reported five thousand dollars each from four businesses in that earlier filing: Correct Solutions, Richwood, Winn, and LaSalle Correctional Center. Twenty thousand total.",
+          "cite": "Campaign report 122217 · pp. 127,324,457,577",
+          "source_id": [
+            "GIFTS23",
+            "PARTNER20",
+            "LANDRY"
+          ],
+          "politician": "Jeff Landry",
+          "party": "Republican",
+          "action": "4 reported campaign gifts × $5,000",
+          "nodes": [
+            {
+              "icon": "corporate",
+              "label": "4 businesses"
+            },
+            {
+              "icon": "money",
+              "label": "Landry campaign"
+            }
+          ],
+          "edges": [
+            {
+              "label": "contributions",
+              "status": "documented"
+            }
+          ],
+          "note": "Each selected entry is dated May 24, 2023 and names an LLC. These are four selected contributions, not all contributions by all potentially related people or entities. Jackson Parish Correctional Center separately reported $5,000; it is excluded from this $20,000 because the campaign entry omits LLC. Historical common-partner context does not establish current ownership or a traced source of contribution funds."
+        },
+        {
+          "id": "11",
+          "date": "FEBRUARY 29, 2024",
+          "head": "Who rejected relief?",
+          "body": "13 yes · 26 no · amendment rejected",
+          "speak": "Democrat Regina Barrow proposed a parole exception for certain abuse survivors imprisoned for acts arising from self-defense. Twenty-six Republican senators rejected it. Their names appear here.",
+          "cite": "HB 9 amendment 360 · official roll call",
+          "source_id": [
+            "AMEND360",
+            "VOTE360",
+            "PARTIES"
+          ],
+          "politician": "Regina Barrow",
+          "party": "Democrat · amendment author",
+          "action": "Proposed parole eligibility; not automatic release",
+          "nodes": [],
+          "edges": [],
+          "note": "The proposal covered a victim of specified domestic/dating abuse offenses incarcerated for an offense arising from self-defense against that perpetrator. It proposed an exception to the new parole bar, not unconditional release. These are the first 13 of all 26 nays, in official roll-call order with familiar public display names.",
+          "vote_names": [
+            "Cameron Henry",
+            "Mark Abraham",
+            "Robert Allain III",
+            "Adam Bass",
+            "Stewart Cathey Jr.",
+            "Heather Cloud",
+            "Patrick Connick",
+            "Jean-Paul Coussan",
+            "Rick Edmonds",
+            "Mike Fesi",
+            "Franklin Foil",
+            "Bob Hensgens",
+            "Caleb Kleinpeter"
+          ],
+          "vote_heading": "VOTED NO · ALL REPUBLICAN · 1/2",
+          "vote_tally": "13 yes · 26 no · rejected"
+        },
+        {
+          "id": "12",
+          "date": "FEBRUARY 29, 2024",
+          "head": "The rest of the no votes",
+          "body": "All 11 Democrats voted yes; 2 Republicans joined.",
+          "speak": "All eleven Democrats supported Barrow’s exception. Republicans Valarie Hodges and Beth Mizell joined them. The other twenty-six Republicans voted no. The amendment failed, thirteen to twenty-six.",
+          "cite": "HB 9 amendment 360 · roll call + party directory",
+          "source_id": [
+            "VOTE360",
+            "AMEND360",
+            "PARTIES"
+          ],
+          "politician": "",
+          "party": "Republican senators · remaining no votes",
+          "action": "Yes: all 11 Democrats + Hodges and Mizell (R)",
+          "nodes": [],
+          "edges": [],
+          "note": "The accompanying full roll-call source file names all 13 yes votes and all 26 no votes, with historical party citations. No members were absent.",
+          "vote_names": [
+            "Eddie Lambert",
+            "Patrick McMath",
+            "Blake Miguez",
+            "Gregory Miller",
+            "Jay Morris",
+            "Bob Owen",
+            "Thomas Pressly",
+            "Mike Reese",
+            "Alan Seabaugh",
+            "Jeremy Stine",
+            "Kirk Talbot",
+            "Bill Wheat",
+            "Glen Womack"
+          ],
+          "vote_heading": "VOTED NO · ALL REPUBLICAN · 2/2",
+          "vote_tally": "All 26 no votes now named"
+        },
+        {
+          "id": "13",
+          "date": "MARCH 5, 2024",
+          "head": "Fewer paths to release",
+          "body": "New parole bar + 15% ordinary good-time cap.",
+          "speak": "Republican Debbie Villio sponsored, and Republican Governor Jeff Landry signed, broad parole restrictions and a fifteen-percent ordinary good-time cap for covered Louisiana offenses committed on or after August first, 2024.",
+          "cite": "Louisiana Acts 6 and 7 · 2024",
+          "source_id": [
+            "ACT6",
+            "ACT7",
+            "VILLIO",
+            "LANDRY",
+            "SIGN2024"
+          ],
+          "politician": "Debbie Villio + Jeff Landry",
+          "party": "Republicans",
+          "action": "Author + governor · Acts 6 and 7",
+          "nodes": [
+            {
+              "icon": "law",
+              "label": "Release rules"
+            },
+            {
+              "icon": "time",
+              "label": "Time in custody"
+            }
+          ],
+          "edges": [
+            {
+              "label": "restrict release",
+              "status": "documented"
+            }
+          ],
+          "note": "Covered offense cutoff August 1, 2024. Act 6 retains enumerated parole exceptions. Act 7 permits additional qualifying credits under R.S. 15:828, so the film does not claim everyone must serve 85%. Official Senate HB 9 roll is 28–11, despite bill-history prose saying 29–11. These Louisiana state-sentence changes do not govern federal immigration detention."
+        },
+        {
+          "id": "14",
+          "date": "2024 FISCAL NOTE",
+          "head": "Why the days matter",
+          "body": "$26.39 × 365 = $9,632.35",
+          "speak": "At the fiscal office’s daily rate, another local jail year costs the state about ninety-six hundred dollars per person—not contractor profit.",
+          "cite": "Louisiana fiscal office · HB 9, p. 1",
+          "source_id": [
+            "COST24"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "State cost at the 2024 rate · not contractor profit",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "State"
+            },
+            {
+              "icon": "prison",
+              "label": "Local authority"
+            }
+          ],
+          "edges": [
+            {
+              "label": "daily payment",
+              "status": "documented"
+            }
+          ],
+          "note": "Arithmetic: $26.39 × 365 = $9,632.35. This estimates state cost, not a particular contractor payment, profit margin, or payment to any owner."
+        },
+        {
+          "id": "15",
+          "date": "JUNE 11, 2024",
+          "head": "The oversight rules change",
+          "body": "Independent nomination shortlist removed.",
+          "speak": "Republican Blake Miguez’s bill, signed by Landry, removed university presidents’ nomination shortlist for ethics-board appointments.",
+          "cite": "Louisiana Act 591 · SB 497",
+          "source_id": [
+            "ETHICS24",
+            "ETHICS24_HISTORY",
+            "MIGUEZ",
+            "LANDRY"
+          ],
+          "politician": "Blake Miguez + Jeff Landry",
+          "party": "Republicans",
+          "action": "Author + governor · ethics appointments",
+          "nodes": [],
+          "edges": [],
+          "note": "The governor already appointed a majority. The law expanded the board from 11 to 15 and gubernatorial seats from 7 to 9; the share declined from 7/11 to 9/15. Senate confirmation remains. Removing the shortlist does not prove control of a particular board decision."
+        },
+        {
+          "id": "16",
+          "date": "AUGUST 27, 2024",
+          "head": "Then another donor",
+          "body": "$5,000 from LaSalle Management.",
+          "speak": "Landry’s campaign reported five thousand dollars from LaSalle Management. These records show campaign funds, not a personal-account deposit.",
+          "cite": "Campaign report 131397 · PDF p.437",
+          "source_id": [
+            "GIFT24"
+          ],
+          "politician": "Jeff Landry",
+          "party": "Republican",
+          "action": "Reported campaign receipt",
+          "nodes": [
+            {
+              "icon": "corporate",
+              "label": "LaSalle Mgmt."
+            },
+            {
+              "icon": "money",
+              "label": "Campaign"
+            }
+          ],
+          "edges": [
+            {
+              "label": "$5,000",
+              "status": "documented"
+            }
+          ],
+          "note": "Contribution date August 27, 2024. This does not establish a quid pro quo or the contributor’s source of funds."
+        },
+        {
+          "id": "17",
+          "date": "MARCH 2025 COURT RECORD",
+          "head": "Where a fee goes",
+          "body": "The operator pays a management company.",
+          "speak": "In Georgia, a court record shows Irwin operator LaSalle Southeast paying LaSalle Management an accounting and support fee.",
+          "cite": "Barahona · federal order, pp. 14–15",
+          "source_id": [
+            "FEE25"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "Georgia operator · distinct from Louisiana per diem",
+          "nodes": [
+            {
+              "icon": "prison",
+              "label": "LaSalle Southeast"
+            },
+            {
+              "icon": "corporate",
+              "label": "LaSalle Mgmt."
+            }
+          ],
+          "edges": [
+            {
+              "label": "management fee",
+              "status": "documented"
+            }
+          ],
+          "note": "The court discussed deposition evidence in a personal-jurisdiction ruling, not a liability finding. This is the Irwin, Georgia company structure. It is not a trace of Louisiana’s $26.39 reimbursement or campaign dollars."
+        },
+        {
+          "id": "18",
+          "date": "SAME 2025 COURT RECORD",
+          "head": "Who owns the payee?",
+          "body": "McConnell Southeast Corrections LLC · 50%\nP. H. Temple Family Interests LP · 50%",
+          "speak": "LaSalle Management’s equal owners: McConnell Southeast Corrections LLC and P. H. Temple Family Interests, a limited partnership. Owner payouts are not disclosed here.",
+          "cite": "Barahona · federal order, pp. 12–15",
+          "source_id": [
+            "FEE25"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "LaSalle Management · two equal legal owners",
+          "nodes": [],
+          "edges": [],
+          "note": "Legal members of LaSalle Management Company LLC each own 50%. Ownership is a relationship, not proof of cash distributions; no payment arrows to owners are drawn."
+        },
+        {
+          "id": "19",
+          "date": "BY JUNE 8, 2025",
+          "head": "An industry seat",
+          "body": "Billy McConnell joins a state commission.",
+          "speak": "Landry appointed LaSalle cofounder Billy McConnell to Louisiana’s law-enforcement commission, giving a prison executive a formal role in state policy.",
+          "cite": "Louisiana Senate Journal · June 8, pp.3–7",
+          "source_id": [
+            "APPOINT25",
+            "CS13",
+            "LANDRY"
+          ],
+          "politician": "Jeff Landry",
+          "party": "Republican",
+          "action": "Appointed LaSalle cofounder Billy McConnell",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "Governor"
+            },
+            {
+              "icon": "chair",
+              "label": "McConnell"
+            }
+          ],
+          "edges": [
+            {
+              "label": "appointment",
+              "status": "documented"
+            }
+          ],
+          "note": "Louisiana Commission on Law Enforcement and Administration of Criminal Justice. This is separate from the ethics board and does not establish that McConnell controlled legislation or particular decisions."
+        },
+        {
+          "id": "20",
+          "date": "JUNE 11, 2025",
+          "head": "A higher barrier to investigate",
+          "body": "Ethics investigation: two-thirds required.",
+          "speak": "Republican Beau Beaullieu’s bill, signed by Landry, required two-thirds ethics-board approval to investigate. A full fifteen-member board needs ten yes votes; six no votes can block investigations.",
+          "cite": "Louisiana Act 301 · R.S. 42:1141",
+          "source_id": [
+            "ETHICS25",
+            "ETHICS25_HISTORY",
+            "ETHICS_RULE",
+            "BEAULLIEU",
+            "LANDRY"
+          ],
+          "politician": "Beau Beaullieu + Jeff Landry",
+          "party": "Republicans",
+          "action": "Author + governor · investigation threshold",
+          "nodes": [],
+          "edges": [],
+          "note": "Illustrative arithmetic for a full 15-member board. Appointment authority does not establish how members voted. The 2025 statute contains other changes; this scene addresses the authorization threshold only."
+        },
+        {
+          "id": "21",
+          "date": "NOVEMBER 3, 2025",
+          "head": "Twelve thousand more",
+          "body": "LaSalle Management: $17,000 across these entries.",
+          "speak": "That November, Landry’s campaign reported twelve thousand dollars more from LaSalle Management. These selected contributions total seventeen thousand dollars across 2024 and 2025.",
+          "cite": "Campaign report 132570 · PDF p.320",
+          "source_id": [
+            "GIFTS25",
+            "GIFT24"
+          ],
+          "politician": "Jeff Landry",
+          "party": "Republican",
+          "action": "$7,000 + $5,000 on November 3",
+          "nodes": [
+            {
+              "icon": "corporate",
+              "label": "LaSalle Mgmt."
+            },
+            {
+              "icon": "money",
+              "label": "Campaign"
+            }
+          ],
+          "edges": [
+            {
+              "label": "$12,000",
+              "status": "documented"
+            }
+          ],
+          "note": "The $17,000 is the three selected LaSalle Management entries, separate from the four 2023 companies’ $20,000. No claim that these are all lifetime gifts. The records do not trace prison revenue into the contributions."
+        },
+        {
+          "id": "22",
+          "date": "MAY 29, 2026",
+          "head": "The daily price rises",
+          "body": "$26.39 → $29.39 beginning July 2027.",
+          "speak": "Republican Tony Bacala’s rate increase passed both chambers unanimously; Landry signed. From July 2027, eligible state payments to local authorities rise three dollars per person daily.",
+          "cite": "Louisiana Act 530 · HB 143 history",
+          "source_id": [
+            "RATE26",
+            "RATE26_HISTORY",
+            "BACALA",
+            "LANDRY"
+          ],
+          "politician": "Tony Bacala + Jeff Landry",
+          "party": "Republicans",
+          "action": "Bipartisan passage · House 97–0 · Senate 36–0",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "State"
+            },
+            {
+              "icon": "prison",
+              "label": "Local authority"
+            }
+          ],
+          "edges": [
+            {
+              "label": "+ $3 per day",
+              "status": "authorized"
+            }
+          ],
+          "note": "The law changes R.S. 15:824(B)(1)(a), with the increased daily amount beginning FY2027–28. It names the sheriff or local governing authority as first recipient, not LaSalle or any owner. Chamber totals represent recorded votes, not every seat."
+        },
+        {
+          "id": "23",
+          "date": "FOLLOW THE INCENTIVE",
+          "head": "Days become payments",
+          "body": "Paid days × contract rate = gross revenue.",
+          "speak": "Under daily rates, longer confinement can increase gross payments. The Georgia management-fee example is a separate money flow.",
+          "cite": "Louisiana fiscal record · Georgia court record",
+          "source_id": [
+            "COST24",
+            "RATE26",
+            "FEE25"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "Different contracts · a documented business mechanism",
+          "nodes": [
+            {
+              "icon": "time",
+              "label": "Paid days"
+            },
+            {
+              "icon": "money",
+              "label": "Gross payments"
+            }
+          ],
+          "edges": [
+            {
+              "label": "daily rate",
+              "status": "documented"
+            }
+          ],
+          "note": "This is a conditional economic mechanism, not proof that a Louisiana law produced a measured payment to the Georgia operator. Contract terms, placement, costs, fees, and occupancy determine actual amounts; revenue is not profit."
+        },
+        {
+          "id": "24",
+          "date": "WHAT THE RECORDS DO NOT SHOW",
+          "head": "The missing final checks",
+          "body": "Fee amounts + owner payouts remain undisclosed.",
+          "speak": "Fee amounts and owner payouts remain undisclosed here. These records neither trace prison revenue into donations nor prove donations bought laws. Sources and votes: GitHub.",
+          "cite": "Primary records and full roll call · GitHub",
+          "source_id": [
+            "FEE25",
+            "GIFTS23",
+            "GIFT24",
+            "GIFTS25",
+            "VOTE360"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "PrisonRecords / prisonrecords.github.io",
+          "nodes": [],
+          "edges": [],
+          "note": "No verified source here establishes that LaSalle or Correct Solutions drafted or lobbied for Louisiana Acts 6/7, that the campaign contributions caused those votes, or that public money went into a politician’s personal account. The records support the chronology, stated business relationships, reported campaign entries, named votes and statutory changes. The public archive contains supporting films on other distinct payment routes."
+        }
+      ]
+    },
+    {
+      "key": "es",
+      "language": "es",
+      "title": "Un día más: cómo funciona el dinero de las prisiones",
+      "scenes": [
+        {
+          "id": "01",
+          "date": "1865 → 2026",
+          "head": "¿Quién cobra?",
+          "body": "Más tiempo puede significar más días pagados.",
+          "speak": "Más días de encierro pueden significar más pagos. Así se fue formando el sistema.",
+          "cite": "Oficina Fiscal de Luisiana · HB9, 2024",
+          "source_id": [
+            "COST24"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "",
+          "nodes": [
+            {
+              "icon": "time",
+              "label": "Más días"
+            },
+            {
+              "icon": "money",
+              "label": "Más pagos"
+            }
+          ],
+          "edges": [
+            {
+              "label": "tarifa diaria",
+              "status": "documented"
+            }
+          ],
+          "note": "Es un incentivo cuando se paga por día; no es una condición de todos los contratos ni un cálculo de ganancias."
+        },
+        {
+          "id": "02",
+          "date": "1865 Y LA POSGUERRA",
+          "head": "Un modelo anterior",
+          "body": "Las empresas pagaban por trabajo forzado.",
+          "speak": "La Decimotercera Enmienda prohibió la esclavitud, salvo como castigo tras una condena. Alabama después arrendó a empresas el trabajo forzado de presos.",
+          "cite": "Archivos Nacionales · Parques Nacionales",
+          "source_id": [
+            "XIII",
+            "NPS"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "",
+          "nodes": [
+            {
+              "icon": "corporate",
+              "label": "Empresas"
+            },
+            {
+              "icon": "state",
+              "label": "Estado"
+            }
+          ],
+          "edges": [
+            {
+              "label": "alquiler de mano de obra",
+              "status": "documented"
+            }
+          ],
+          "note": "Ejemplo histórico de Alabama. Los contratos actuales de custodia tienen condiciones jurídicas distintas y el pago circula en sentido inverso. No se afirma que un mismo sistema contractual haya persistido sin cambios."
+        },
+        {
+          "id": "03",
+          "date": "1984 → 1987",
+          "head": "El pago cambia de sentido",
+          "body": "El gobierno paga por la custodia.",
+          "speak": "En 1984, el gobierno federal contrató a CCA para detención migratoria en Houston. Por separado, la reforma penal de ese año del republicano Ronald Reagan eliminó la libertad condicional federal ordinaria para delitos cometidos desde el primero de noviembre de 1987.",
+          "cite": "Informe de CoreCivic · Comisión de Libertad Condicional",
+          "source_id": [
+            "CCA84",
+            "PAROLE87"
+          ],
+          "politician": "Ronald Reagan",
+          "party": "Republicano",
+          "action": "Reforma de 1984 · delitos desde noviembre de 1987",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "Gobierno"
+            },
+            {
+              "icon": "corporate",
+              "label": "CCA"
+            }
+          ],
+          "edges": [
+            {
+              "label": "contrato de custodia",
+              "status": "documented"
+            }
+          ],
+          "note": "El contrato de Houston era para detención migratoria federal. El cambio de libertad condicional afectaba las condenas penales federales, una población jurídica distinta. Fueron procesos paralelos; no se demuestra que uno causara el otro ni que Reagan adjudicara personalmente el contrato de Houston."
+        },
+        {
+          "id": "04",
+          "date": "1989",
+          "head": "Luisiana abre la puerta",
+          "body": "Autoriza contratos con prisiones privadas.",
+          "speak": "En 1989, Luisiana autorizó contratos carcelarios privados bajo el gobernador demócrata Buddy Roemer.",
+          "cite": "Luisiana · Ley 360 · biografía del Congreso de EE. UU.",
+          "source_id": [
+            "ACT360",
+            "LA_CONTRACTS",
+            "ROEMER"
+          ],
+          "politician": "Buddy Roemer",
+          "party": "Demócrata en 1989",
+          "action": "Ley 360 promulgada durante su gobierno",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "Luisiana"
+            },
+            {
+              "icon": "prison",
+              "label": "Custodia privada"
+            }
+          ],
+          "edges": [
+            {
+              "label": "autorización",
+              "status": "authorized"
+            }
+          ],
+          "note": "Roemer pasó al Partido Republicano en marzo de 1991. No se verificaron el autor original del proyecto ni la firma personal de Roemer. Las disposiciones contractuales vigentes incluyen reformas posteriores; el video no atribuye todas a 1989."
+        },
+        {
+          "id": "05",
+          "date": "1994",
+          "head": "Más capacidad carcelaria",
+          "body": "Fondos federales ligados a más tiempo en prisión.",
+          "speak": "La ley de 1994 del demócrata Bill Clinton ofreció a los estados fondos para construir prisiones. Una vía exigía que los condenados por delitos violentos cumplieran al menos el ochenta y cinco por ciento de su pena.",
+          "cite": "Ley penal de 1994 · secciones 20101–20103",
+          "source_id": [
+            "CRIME94",
+            "CLINTON94"
+          ],
+          "politician": "Bill Clinton",
+          "party": "Demócrata",
+          "action": "Firmó una ley con apoyo de ambos partidos",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "Fondos federales"
+            },
+            {
+              "icon": "bed",
+              "label": "Capacidad carcelaria"
+            }
+          ],
+          "edges": [
+            {
+              "label": "construcción",
+              "status": "authorized"
+            }
+          ],
+          "note": "Existían otras vías para obtener los fondos. Podían financiar prisiones públicas; el requisito del 85% no era una regla federal universal para todas las condenas estatales."
+        },
+        {
+          "id": "06",
+          "date": "2013",
+          "head": "Más allá de la prisión",
+          "body": "Custodia y telefonía: intereses vinculados.",
+          "speak": "Según su solicitud regulatoria de 2013, los dueños de LaSalle Management crearon Correct Solutions, una empresa aparte de telefonía penitenciaria.",
+          "cite": "Regulador de Tennessee · solicitud de 2013, pág. 8",
+          "source_id": [
+            "CS13"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "",
+          "nodes": [
+            {
+              "icon": "people",
+              "label": "Dueños de LaSalle"
+            },
+            {
+              "icon": "phone",
+              "label": "Correct Solutions"
+            }
+          ],
+          "edges": [
+            {
+              "label": "creación",
+              "status": "documented"
+            }
+          ],
+          "note": "La solicitud describe la creación de Correct Solutions por los dueños de LaSalle Management. No establece todos los porcentajes de participación ni quiénes eran propietarios en cada fecha posterior."
+        },
+        {
+          "id": "07",
+          "date": "OCTUBRE DE 2014",
+          "head": "Ofrecer más plazas",
+          "body": "LaSalle buscaba contratos públicos.",
+          "speak": "En 2014, Billy McConnell, de LaSalle, ofreció a legisladores de Arkansas hasta mil plazas penitenciarias, buscando contratos públicos.",
+          "cite": "Legislatura de Arkansas · estudio de 2014, pág. 6",
+          "source_id": [
+            "PITCH14"
+          ],
+          "politician": "Billy McConnell",
+          "party": "",
+          "action": "Director de LaSalle · presentación ante legisladores",
+          "nodes": [
+            {
+              "icon": "corporate",
+              "label": "LaSalle"
+            },
+            {
+              "icon": "state",
+              "label": "Arkansas"
+            }
+          ],
+          "edges": [
+            {
+              "label": "oferta de servicios",
+              "status": "proposed"
+            }
+          ],
+          "note": "Declaración del 20 de octubre de 2014, resumida el 24 de noviembre. Fue una propuesta de contratación pública; no demuestra que se adjudicara un contrato ni que se promoviera o redactara una ley específica de condenas."
+        },
+        {
+          "id": "08",
+          "date": "2020",
+          "head": "Un socio en común",
+          "body": "LaSalle Management · Correct Solutions · empresas de centros penitenciarios",
+          "speak": "Un registro de 2020 identifica a Patrick M. Temple como socio de LaSalle Management, Correct Solutions y varias empresas de centros penitenciarios.",
+          "cite": "Registro público de la Reserva Federal · PDF, pág. 10",
+          "source_id": [
+            "PARTNER20"
+          ],
+          "politician": "Patrick M. Temple",
+          "party": "",
+          "action": "Figura como socio de varias entidades",
+          "nodes": [],
+          "edges": [],
+          "note": "El registro enumera Correct Solutions LLC, LaSalle Correctional Center LLC, Richwood Correctional Center LLC y Winn Correctional Center LLC, entre otras entidades. El registro nombra a Patrick M. Temple; el cofundador figura como Patrick H. Temple. El registro corresponde a 2020; no prueba control, porcentajes ni que la estructura de propiedad siguiera igual en 2023."
+        },
+        {
+          "id": "09",
+          "date": "MAYO DE 2021",
+          "head": "La eliminación no avanza",
+          "body": "SB16 quedó pendiente en comisión.",
+          "speak": "La demócrata Karen Carter Peterson propuso eliminar gradualmente los contratos carcelarios privados. SB16 quedó en la Comisión Judicial B del Senado; su historial publicado no identifica quién lo bloqueó.",
+          "cite": "Luisiana · SB16 · historial legislativo oficial",
+          "source_id": [
+            "SB16",
+            "SB16_TEXT",
+            "PARTIES"
+          ],
+          "politician": "Karen Carter Peterson",
+          "party": "Demócrata",
+          "action": "Eliminación gradual propuesta · tratada el 18 de mayo",
+          "nodes": [],
+          "edges": [],
+          "note": "La propuesta prohibía nuevos contratos o renovaciones desde el 1 de enero de 2022 y ponía fin a los internamientos comprendidos en la propuesta después del 1 de enero de 2029. No se encontró una votación de rechazo ni una moción atribuida a una persona. Este proyecto es distinto de la enmienda votada en 2024 que se muestra después."
+        },
+        {
+          "id": "10",
+          "date": "24 DE MAYO DE 2023",
+          "head": "Llegan aportes de campaña",
+          "body": "Correct Solutions · Richwood · Winn · LaSalle Correctional Center",
+          "speak": "La campaña del republicano Jeff Landry declaró cinco mil dólares de cada una de cuatro empresas del registro anterior: Correct Solutions, Richwood, Winn y LaSalle Correctional Center. Veinte mil en total.",
+          "cite": "Informe 122217 · págs. 127, 324, 457 y 577",
+          "source_id": [
+            "GIFTS23",
+            "PARTNER20",
+            "LANDRY"
+          ],
+          "politician": "Jeff Landry",
+          "party": "Republicano",
+          "action": "4 aportes de campaña declarados × $5,000",
+          "nodes": [
+            {
+              "icon": "corporate",
+              "label": "4 empresas"
+            },
+            {
+              "icon": "money",
+              "label": "Campaña de Landry"
+            }
+          ],
+          "edges": [
+            {
+              "label": "aportes",
+              "status": "documented"
+            }
+          ],
+          "note": "Cada aporte seleccionado está fechado el 24 de mayo de 2023 e identifica una LLC. Son cuatro aportes seleccionados, no todos los aportes de todas las personas o entidades que podrían estar vinculadas. Un aporte adicional de $5,000 figura a nombre de Jackson Parish Correctional Center. Se excluye de estos $20,000 porque la entrada de campaña omite LLC. El socio en común documentado en el pasado no establece la propiedad actual ni el origen de los fondos aportados."
+        },
+        {
+          "id": "11",
+          "date": "29 DE FEBRERO DE 2024",
+          "head": "¿Quién rechazó la excepción?",
+          "body": "13 a favor · 26 en contra · rechazada",
+          "speak": "La demócrata Regina Barrow propuso una excepción de libertad condicional para ciertas víctimas de abuso encarceladas por hechos derivados de defenderse. Veintiséis senadores republicanos la rechazaron. Aquí están sus nombres.",
+          "cite": "HB9 · enmienda 360 · votación nominal oficial",
+          "source_id": [
+            "AMEND360",
+            "VOTE360",
+            "PARTIES"
+          ],
+          "politician": "Regina Barrow",
+          "party": "Demócrata · autora de la enmienda",
+          "action": "Acceso a libertad condicional; sin liberación automática",
+          "nodes": [],
+          "edges": [],
+          "note": "La propuesta cubría a víctimas de determinados delitos de violencia doméstica o de pareja, encarceladas por un delito surgido de defenderse de ese agresor. Planteaba una excepción a la nueva prohibición de libertad condicional, no una liberación incondicional. Aquí aparecen los primeros 13 de los 26 votos en contra, en el orden del registro oficial y con los nombres públicos habituales.",
+          "vote_names": [
+            "Cameron Henry",
+            "Mark Abraham",
+            "Robert Allain III",
+            "Adam Bass",
+            "Stewart Cathey Jr.",
+            "Heather Cloud",
+            "Patrick Connick",
+            "Jean-Paul Coussan",
+            "Rick Edmonds",
+            "Mike Fesi",
+            "Franklin Foil",
+            "Bob Hensgens",
+            "Caleb Kleinpeter"
+          ],
+          "vote_heading": "VOTARON NO · REPUBLICANOS · 1/2",
+          "vote_tally": "13 a favor · 26 en contra · rechazada"
+        },
+        {
+          "id": "12",
+          "date": "29 DE FEBRERO DE 2024",
+          "head": "Los demás votos en contra",
+          "body": "Los 11 demócratas y 2 republicanas votaron a favor.",
+          "speak": "Los once demócratas y las republicanas Valarie Hodges y Beth Mizell apoyaron la excepción. Los otros veintiséis republicanos la rechazaron. Resultado: trece a favor, veintiséis en contra.",
+          "cite": "HB9 · enmienda 360 · votación y partidos",
+          "source_id": [
+            "VOTE360",
+            "AMEND360",
+            "PARTIES"
+          ],
+          "politician": "",
+          "party": "Senadores republicanos · demás votos en contra",
+          "action": "A favor: 11 demócratas + Hodges y Mizell (R)",
+          "nodes": [],
+          "edges": [],
+          "note": "El archivo adjunto con la votación completa identifica los 13 votos a favor y los 26 en contra, con fuentes sobre la afiliación partidaria de la época. No hubo ausentes.",
+          "vote_names": [
+            "Eddie Lambert",
+            "Patrick McMath",
+            "Blake Miguez",
+            "Gregory Miller",
+            "Jay Morris",
+            "Bob Owen",
+            "Thomas Pressly",
+            "Mike Reese",
+            "Alan Seabaugh",
+            "Jeremy Stine",
+            "Kirk Talbot",
+            "Bill Wheat",
+            "Glen Womack"
+          ],
+          "vote_heading": "VOTARON NO · REPUBLICANOS · 2/2",
+          "vote_tally": "Los 26 votos en contra, identificados"
+        },
+        {
+          "id": "13",
+          "date": "5 DE MARZO DE 2024",
+          "head": "Menos vías para salir",
+          "body": "Salida restringida · buena conducta: tope ordinario del 15%.",
+          "speak": "La republicana Debbie Villio propuso y el gobernador republicano Jeff Landry firmó restricciones de libertad condicional y un tope ordinario del quince por ciento a las reducciones por buena conducta, para delitos cubiertos de Luisiana cometidos desde el primero de agosto de 2024.",
+          "cite": "Luisiana · leyes 6 y 7 de 2024",
+          "source_id": [
+            "ACT6",
+            "ACT7",
+            "VILLIO",
+            "LANDRY",
+            "SIGN2024"
+          ],
+          "politician": "Debbie Villio + Jeff Landry",
+          "party": "Republicanos",
+          "action": "Autora y gobernador · leyes 6 y 7",
+          "nodes": [
+            {
+              "icon": "law",
+              "label": "Reglas de salida"
+            },
+            {
+              "icon": "time",
+              "label": "Tiempo en prisión"
+            }
+          ],
+          "edges": [
+            {
+              "label": "restringen la salida",
+              "status": "documented"
+            }
+          ],
+          "note": "Se aplican a los delitos cubiertos cometidos desde el 1 de agosto de 2024. La Ley 6 conserva excepciones expresas de libertad condicional. La Ley 7 permite reducciones adicionales si se cumplen los requisitos de R.S. 15:828; por eso no se afirma que todos deban cumplir el 85%. La votación nominal oficial del Senado sobre HB9 fue 28–11, aunque el texto del historial legislativo dice 29–11. Estos cambios de condenas estatales de Luisiana no rigen la detención migratoria federal."
+        },
+        {
+          "id": "14",
+          "date": "NOTA FISCAL DE 2024",
+          "head": "Por qué cuentan los días",
+          "body": "$26.39 × 365 = $9,632.35",
+          "speak": "Según la oficina fiscal, otro año en cárcel local cuesta al estado unos nueve mil seiscientos dólares por persona. No son ganancias del contratista.",
+          "cite": "Oficina Fiscal de Luisiana · HB9, pág. 1",
+          "source_id": [
+            "COST24"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "Costo estatal a tarifa de 2024; no ganancia empresarial",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "Estado"
+            },
+            {
+              "icon": "prison",
+              "label": "Autoridad local"
+            }
+          ],
+          "edges": [
+            {
+              "label": "pago diario",
+              "status": "documented"
+            }
+          ],
+          "note": "Cálculo: $26.39 × 365 = $9,632.35. Estima el costo para el estado; no un pago a un contratista específico, un margen de ganancia ni un pago a un propietario."
+        },
+        {
+          "id": "15",
+          "date": "11 DE JUNIO DE 2024",
+          "head": "Cambian las reglas de control",
+          "body": "Se elimina la lista independiente de candidatos.",
+          "speak": "La ley del republicano Blake Miguez, firmada por Landry, eliminó la lista propuesta por rectores universitarios para nombramientos de la junta de ética.",
+          "cite": "Luisiana · Ley 591 · SB497",
+          "source_id": [
+            "ETHICS24",
+            "ETHICS24_HISTORY",
+            "MIGUEZ",
+            "LANDRY"
+          ],
+          "politician": "Blake Miguez + Jeff Landry",
+          "party": "Republicanos",
+          "action": "Autor y gobernador · nombramientos de ética",
+          "nodes": [],
+          "edges": [],
+          "note": "El gobernador ya nombraba a la mayoría. La ley amplió la junta de 11 a 15 miembros y los puestos designados por el gobernador de 7 a 9; su proporción bajó de 7/11 a 9/15. Se mantiene la confirmación del Senado. Eliminar la lista no demuestra control sobre una decisión específica de la junta."
+        },
+        {
+          "id": "16",
+          "date": "27 DE AGOSTO DE 2024",
+          "head": "Después, otro donante",
+          "body": "$5,000 de LaSalle Management.",
+          "speak": "La campaña de Landry declaró cinco mil dólares de LaSalle Management: fondos de campaña, no dinero depositado en su cuenta personal.",
+          "cite": "Informe de campaña 131397 · PDF, pág. 437",
+          "source_id": [
+            "GIFT24"
+          ],
+          "politician": "Jeff Landry",
+          "party": "Republicano",
+          "action": "Aporte de campaña declarado",
+          "nodes": [
+            {
+              "icon": "corporate",
+              "label": "LaSalle Mgmt."
+            },
+            {
+              "icon": "money",
+              "label": "Campaña"
+            }
+          ],
+          "edges": [
+            {
+              "label": "$5,000",
+              "status": "documented"
+            }
+          ],
+          "note": "Fecha del aporte: 27 de agosto de 2024. No demuestra un intercambio de favores ni el origen de los fondos del donante."
+        },
+        {
+          "id": "17",
+          "date": "RESOLUCIÓN JUDICIAL · MARZO DE 2025",
+          "head": "¿Adónde va ese pago?",
+          "body": "La operadora paga a una empresa de gestión.",
+          "speak": "Un tribunal de Georgia documentó que LaSalle Southeast, operadora de Irwin, paga a LaSalle Management por contabilidad y apoyo.",
+          "cite": "Barahona · resolución federal, págs. 14–15",
+          "source_id": [
+            "FEE25"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "Operadora en Georgia · pago distinto al de Luisiana",
+          "nodes": [
+            {
+              "icon": "prison",
+              "label": "LaSalle Southeast"
+            },
+            {
+              "icon": "corporate",
+              "label": "LaSalle Mgmt."
+            }
+          ],
+          "edges": [
+            {
+              "label": "pago por gestión",
+              "status": "documented"
+            }
+          ],
+          "note": "El tribunal examinó declaraciones en una resolución sobre jurisdicción personal, no sobre responsabilidad final. Se trata de la estructura empresarial de Irwin, Georgia. No rastrea el reembolso de $26.39 de Luisiana ni los aportes de campaña."
+        },
+        {
+          "id": "18",
+          "date": "MISMA RESOLUCIÓN DE 2025",
+          "head": "¿Quién posee la empresa?",
+          "body": "McConnell Southeast Corrections LLC · 50%\nP. H. Temple Family Interests LP · 50%",
+          "speak": "LaSalle Management pertenece por partes iguales a McConnell Southeast Corrections LLC y P. H. Temple Family Interests, una sociedad en comandita. Aquí no constan pagos a sus propietarios.",
+          "cite": "Barahona · resolución federal, págs. 12–15",
+          "source_id": [
+            "FEE25"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "LaSalle Management · dos entidades propietarias",
+          "nodes": [],
+          "edges": [],
+          "note": "Las dos entidades miembros de LaSalle Management Company LLC poseen un 50% cada una. La propiedad es una relación jurídica; no prueba distribuciones de dinero. No se dibujan flechas de pagos a los propietarios."
+        },
+        {
+          "id": "19",
+          "date": "AL 8 DE JUNIO DE 2025",
+          "head": "Un puesto para la industria",
+          "body": "Billy McConnell entra a una comisión estatal.",
+          "speak": "Landry nombró al cofundador de LaSalle, Billy McConnell, en la comisión de justicia penal de Luisiana: un puesto formal para un ejecutivo penitenciario en la política estatal.",
+          "cite": "Diario del Senado de Luisiana · 8 de junio, págs. 3–7",
+          "source_id": [
+            "APPOINT25",
+            "CS13",
+            "LANDRY"
+          ],
+          "politician": "Jeff Landry",
+          "party": "Republicano",
+          "action": "Nombró al cofundador de LaSalle, Billy McConnell",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "Gobernador"
+            },
+            {
+              "icon": "chair",
+              "label": "McConnell"
+            }
+          ],
+          "edges": [
+            {
+              "label": "nombró",
+              "status": "documented"
+            }
+          ],
+          "note": "Se trata de la Louisiana Commission on Law Enforcement and Administration of Criminal Justice. Es distinta de la junta de ética. El nombramiento no demuestra que McConnell controlara leyes o decisiones específicas."
+        },
+        {
+          "id": "20",
+          "date": "11 DE JUNIO DE 2025",
+          "head": "Más difícil investigar",
+          "body": "Investigar exige el voto favorable de 2/3 de la junta de ética.",
+          "speak": "La ley del republicano Beau Beaullieu, firmada por Landry, exige dos tercios para autorizar investigaciones de ética. Una junta completa de quince necesita diez votos favorables; seis contrarios pueden bloquear.",
+          "cite": "Luisiana · Ley 301 · R.S. 42:1141",
+          "source_id": [
+            "ETHICS25",
+            "ETHICS25_HISTORY",
+            "ETHICS_RULE",
+            "BEAULLIEU",
+            "LANDRY"
+          ],
+          "politician": "Beau Beaullieu + Jeff Landry",
+          "party": "Republicanos",
+          "action": "Autor y gobernador · umbral para investigar",
+          "nodes": [],
+          "edges": [],
+          "note": "Cálculo ilustrativo para una junta completa de 15 miembros. La facultad de nombramiento no demuestra cómo votaron sus integrantes. La ley de 2025 contiene otros cambios; esta escena solo trata el umbral para autorizar una investigación."
+        },
+        {
+          "id": "21",
+          "date": "3 DE NOVIEMBRE DE 2025",
+          "head": "Doce mil dólares más",
+          "body": "LaSalle Management: $17,000 en estos aportes.",
+          "speak": "En noviembre, la campaña de Landry declaró otros doce mil dólares de LaSalle Management: diecisiete mil en los aportes seleccionados de 2024 y 2025.",
+          "cite": "Informe de campaña 132570 · PDF, pág. 320",
+          "source_id": [
+            "GIFTS25",
+            "GIFT24"
+          ],
+          "politician": "Jeff Landry",
+          "party": "Republicano",
+          "action": "$7,000 + $5,000 el 3 de noviembre",
+          "nodes": [
+            {
+              "icon": "corporate",
+              "label": "LaSalle Mgmt."
+            },
+            {
+              "icon": "money",
+              "label": "Campaña"
+            }
+          ],
+          "edges": [
+            {
+              "label": "$12,000",
+              "status": "documented"
+            }
+          ],
+          "note": "Los $17,000 corresponden a los tres aportes seleccionados de LaSalle Management, separados de los $20,000 de las cuatro empresas en 2023. No se afirma que sean todos los aportes realizados a lo largo del tiempo. Los registros no rastrean ingresos penitenciarios hasta estos aportes."
+        },
+        {
+          "id": "22",
+          "date": "29 DE MAYO DE 2026",
+          "head": "Sube la tarifa diaria",
+          "body": "$26.39 → $29.39 desde julio de 2027.",
+          "speak": "El aumento del republicano Tony Bacala pasó ambas cámaras por unanimidad; Landry lo firmó. Desde julio de 2027, los pagos estatales previstos en esta ley a autoridades locales subirán tres dólares diarios por persona.",
+          "cite": "Luisiana · Ley 530 · historial de HB143",
+          "source_id": [
+            "RATE26",
+            "RATE26_HISTORY",
+            "BACALA",
+            "LANDRY"
+          ],
+          "politician": "Tony Bacala + Jeff Landry",
+          "party": "Republicanos",
+          "action": "Ambos partidos · Cámara 97–0 · Senado 36–0",
+          "nodes": [
+            {
+              "icon": "state",
+              "label": "Estado"
+            },
+            {
+              "icon": "prison",
+              "label": "Autoridad local"
+            }
+          ],
+          "edges": [
+            {
+              "label": "+ $3 por día",
+              "status": "authorized"
+            }
+          ],
+          "note": "La ley modifica R.S. 15:824(B)(1)(a); el aumento diario comienza en el año fiscal 2027–28. Identifica al sheriff o a la autoridad local como primer receptor, no a LaSalle ni a un propietario. Los resultados de cada cámara corresponden a los votos registrados, no a todos los escaños."
+        },
+        {
+          "id": "23",
+          "date": "SIGAMOS EL INCENTIVO",
+          "head": "Los días se vuelven pagos",
+          "body": "Días pagados × tarifa = ingreso bruto.",
+          "speak": "Con tarifas diarias, más encierro puede aumentar los pagos brutos. El pago por gestión en Georgia es un flujo distinto.",
+          "cite": "Registro fiscal de Luisiana · resolución de Georgia",
+          "source_id": [
+            "COST24",
+            "RATE26",
+            "FEE25"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "Contratos distintos · mecanismo empresarial documentado",
+          "nodes": [
+            {
+              "icon": "time",
+              "label": "Días pagados"
+            },
+            {
+              "icon": "money",
+              "label": "Pagos brutos"
+            }
+          ],
+          "edges": [
+            {
+              "label": "tarifa diaria",
+              "status": "documented"
+            }
+          ],
+          "note": "Es un mecanismo económico condicionado a los términos del pago; no demuestra que una ley de Luisiana generara un pago medido a la operadora de Georgia. Las condiciones contractuales, las colocaciones, los costos, los pagos por gestión y la ocupación determinan las cantidades reales. Los ingresos no equivalen a ganancias."
+        },
+        {
+          "id": "24",
+          "date": "LO QUE LOS REGISTROS NO MUESTRAN",
+          "head": "Lo que falta conocer",
+          "body": "Aquí no constan montos por gestión ni pagos a los dueños.",
+          "speak": "Aquí no constan montos por gestión ni pagos a propietarios. Tampoco se rastrean ingresos penitenciarios hasta los aportes ni se prueba que compraran leyes. Fuentes y votos: GitHub.",
+          "cite": "Fuentes primarias y votación completa · GitHub",
+          "source_id": [
+            "FEE25",
+            "GIFTS23",
+            "GIFT24",
+            "GIFTS25",
+            "VOTE360"
+          ],
+          "politician": "",
+          "party": "",
+          "action": "PrisonRecords / prisonrecords.github.io",
+          "nodes": [],
+          "edges": [],
+          "note": "Ninguna fuente verificada aquí demuestra que LaSalle o Correct Solutions redactaran o promovieran las leyes 6 y 7 de Luisiana, que los aportes de campaña causaran esas votaciones ni que el dinero público llegara a la cuenta personal de un político. Los registros sustentan la cronología, las relaciones empresariales indicadas, los aportes declarados, los votos identificados y los cambios legales. El archivo público contiene videos sobre otras vías de pago distintas."
+        }
+      ]
+    }
+  ],
+  "scope": "A chronological recut; source-specific relationships, historical party labels and actual vote attribution. Synthetic narration. No new spending.",
+  "excluded_claims": [
+    "No proved bribe or purchased vote.",
+    "No unverified common bank account or traced public dollar into a campaign.",
+    "No inferred LaSalle role in writing Louisiana Acts6/7.",
+    "No statewide uniform 85% rule.",
+    "No owner payout amount inferred from a 50% ownership share."
+  ],
+  "review": {
+    "english_words": 518,
+    "spanish_words": 625,
+    "chronological_scenes": 24,
+    "roll_call_names_per_language": 26,
+    "source_and_party_review": true,
+    "independent_spanish_review": true,
+    "native_font_fit_preflight": "Original48 layouts passed; revised fields are checked by the renderer before encoding.",
+    "visual_revision": "Company names added to scene08 and full legal owner names to scene18 after actual frame review; spoken text unchanged."
+  }
+}

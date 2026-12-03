@@ -1,0 +1,439 @@
+{
+  "act360_1989": {
+    "effective_date": "1989-06-28",
+    "governor": "Buddy Roemer",
+    "governor_party_at_date": "Democrat",
+    "original_bill_number": null,
+    "original_sponsor": null,
+    "qualification": "Use enacted during Roemer administration. Original bill sponsor and personal signature have not been established by the sources checked. Current R.S. 39:1800.4 includes later amendments; do not attribute every current provision to 1989.",
+    "roemer_party_switch_to_republican": "1991-03-11",
+    "signature_document_verified": false,
+    "source_ids": [
+      "act360_title_and_date",
+      "act360_legislative_rationale",
+      "private_contracting_statute",
+      "roemer_governorship_and_party_switch"
+    ]
+  },
+  "acts_2024": [
+    {
+      "act": 6,
+      "bill": "HB9",
+      "bill_history_effective_date": "2024-04-29",
+      "coauthors_as_enacted": [
+        "Mike Johnson (Louisiana state representative)",
+        "Jay Morris"
+      ],
+      "governor_party_at_date": "Republican",
+      "house_final": {
+        "absent": 1,
+        "date": "2024-02-23",
+        "nays": 33,
+        "roll_sequence": 51,
+        "source_id": "hb9_house_final_roll",
+        "yeas": 71
+      },
+      "offense_cutoff": "2024-08-01",
+      "primary_author": "Debbie Villio",
+      "primary_author_party_at_date": "Republican",
+      "record_discrepancy": "Bill-history prose says Senate 29-11. Actual roll-call sheet 1350220 says 28-11; use the roll sheet.",
+      "senate_final": {
+        "absent": 0,
+        "date": "2024-02-29",
+        "motion_by": "Jay Morris",
+        "motion_by_party_at_date": "Republican",
+        "nays": 11,
+        "printed_time": "12:02:18 PM",
+        "roll_sequence": 72,
+        "source_id": "hb9_senate_final_roll",
+        "yeas": 28
+      },
+      "signed_by": "Jeff Landry",
+      "signed_date": "2024-03-05",
+      "source_ids": [
+        "hb9_bill_history",
+        "act6",
+        "hb9_house_final_roll",
+        "hb9_senate_final_roll",
+        "villio_party_january2024",
+        "landry_party_2023_candidate_record",
+        "landry_signature_march2024",
+        "senate_historical_parties"
+      ],
+      "substance": "Broad parole ineligibility for covered offenses committed on/after 2024-08-01, with enumerated exceptions in R.S. 15:574.4(D), (E), (F), (G), (H), (J), and (K)."
+    },
+    {
+      "act": 7,
+      "bill": "HB10",
+      "bill_history_effective_date": "2024-04-29",
+      "coauthors_as_enacted": [
+        "Mike Johnson (Louisiana state representative)",
+        "Mark Wright",
+        "Jay Morris",
+        "Alan Seabaugh"
+      ],
+      "governor_party_at_date": "Republican",
+      "house_final": {
+        "absent": 2,
+        "date": "2024-02-23",
+        "nays": 32,
+        "roll_sequence": 52,
+        "source_id": "hb10_house_final_roll",
+        "yeas": 71
+      },
+      "offense_cutoff": "2024-08-01",
+      "primary_author": "Debbie Villio",
+      "primary_author_party_at_date": "Republican",
+      "qualification": "Do not claim universally that everyone must serve 85%; exclusions and additional-credit provisions apply.",
+      "senate_final": {
+        "absent": 0,
+        "date": "2024-02-29",
+        "motion_by": "Jay Morris",
+        "motion_by_party_at_date": "Republican",
+        "nays": 12,
+        "printed_time": "2:25:29 PM",
+        "roll_sequence": 78,
+        "source_id": "hb10_senate_final_roll",
+        "yeas": 27
+      },
+      "signed_by": "Jeff Landry",
+      "signed_date": "2024-03-05",
+      "source_ids": [
+        "hb10_bill_history",
+        "act7",
+        "hb10_house_final_roll",
+        "hb10_senate_final_roll",
+        "villio_party_january2024",
+        "landry_party_2023_candidate_record",
+        "landry_signature_march2024",
+        "senate_historical_parties"
+      ],
+      "substance": "Caps ordinary good-time reductions at 15% for covered post-cutoff offenses; R.S. 15:571.3.1(C) separately permits additional qualifying diminution under R.S. 15:828."
+    }
+  ],
+  "barrow_amendment360_2024": {
+    "author": {
+      "name": "Regina Barrow",
+      "party_at_vote": "Democrat"
+    },
+    "bill": "HB9 (Act 6), 2024 Second Extraordinary Session",
+    "date": "2024-02-29",
+    "nays": [
+      {
+        "name": "Cameron Henry",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 71,
+        "roll_label": "Mr. President"
+      },
+      {
+        "name": "Mark Abraham",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 10,
+        "roll_label": "Abraham"
+      },
+      {
+        "name": "Robert L. Allain III",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 16,
+        "roll_label": "Allain"
+      },
+      {
+        "name": "Adam Bass",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 25,
+        "roll_label": "Bass"
+      },
+      {
+        "name": "Stewart Cathey Jr.",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 23,
+        "roll_label": "Cathey"
+      },
+      {
+        "name": "Heather Cloud",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 11,
+        "roll_label": "Cloud"
+      },
+      {
+        "name": "Patrick Connick",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 71,
+        "roll_label": "Connick"
+      },
+      {
+        "name": "Jean-Paul Coussan",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 76,
+        "roll_label": "Coussan"
+      },
+      {
+        "name": "Rick Edmonds",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 50,
+        "roll_label": "Edmonds"
+      },
+      {
+        "name": "Michael \"Big Mike\" Fesi Sr.",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 79,
+        "roll_label": "Fesi"
+      },
+      {
+        "name": "Franklin Foil",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 50,
+        "roll_label": "Foil"
+      },
+      {
+        "name": "Bob Hensgens",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 10,
+        "roll_label": "Hensgens"
+      },
+      {
+        "name": "Caleb Seth Kleinpeter",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 50,
+        "roll_label": "Kleinpeter"
+      },
+      {
+        "name": "Eddie J. Lambert",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 13,
+        "roll_label": "Lambert"
+      },
+      {
+        "name": "Patrick McMath",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 142,
+        "roll_label": "McMath"
+      },
+      {
+        "name": "Blake Miguez",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 63,
+        "roll_label": "Miguez"
+      },
+      {
+        "name": "Gregory A. Miller",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 71,
+        "roll_label": "Miller"
+      },
+      {
+        "name": "Jay Morris",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 61,
+        "roll_label": "Morris"
+      },
+      {
+        "name": "Robert \"Bob\" Owen",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 102,
+        "roll_label": "Owen"
+      },
+      {
+        "name": "Thomas A. Pressly IV",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 28,
+        "roll_label": "Pressly"
+      },
+      {
+        "name": "Mike Reese",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 20,
+        "roll_label": "Reese"
+      },
+      {
+        "name": "Alan Seabaugh",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 23,
+        "roll_label": "Seabaugh"
+      },
+      {
+        "name": "Jeremy Stine",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 31,
+        "roll_label": "Stine"
+      },
+      {
+        "name": "Kirk Talbot",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 71,
+        "roll_label": "Talbot"
+      },
+      {
+        "name": "William \"Bill\" Wheat Jr.",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 84,
+        "roll_label": "Wheat"
+      },
+      {
+        "name": "Glen Womack",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 19,
+        "roll_label": "Womack"
+      }
+    ],
+    "party_basis": "Historical 2024-2028 membership entries in the official Senate directory; PDF pages are 1-based. Cameron Henry is identified as Senate president on PDF page 5.",
+    "party_breakdown": {
+      "nays": {
+        "Democrat": 0,
+        "Republican": 26
+      },
+      "yeas": {
+        "Democrat": 11,
+        "Republican": 2
+      }
+    },
+    "printed_time": "11:44:44 AM",
+    "qualification": "The proposal addressed parole eligibility, not automatic release. This is a separate 2024 amendment vote, not a vote on SB16 in 2021.",
+    "result": "Rejected",
+    "roll_sequence": 71,
+    "source_ids": [
+      "barrow_amendment360_text",
+      "barrow_amendment360_roll",
+      "hb9_bill_history",
+      "senate_historical_parties"
+    ],
+    "substance": "Would exempt from the new parole bar an offender who was a victim of an offense under R.S. 14:34.9, 34.9.1, 35.3, or 37.7 and was incarcerated for an offense arising from self-defense against the perpetrator.",
+    "totals": {
+      "absent": 0,
+      "nays": 26,
+      "yeas": 13
+    },
+    "yeas": [
+      {
+        "name": "Regina Barrow",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 50,
+        "roll_label": "Barrow"
+      },
+      {
+        "name": "Gerald Boudreaux",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 76,
+        "roll_label": "Boudreaux"
+      },
+      {
+        "name": "Joseph \"Joe\" Bouie Jr.",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 102,
+        "roll_label": "Bouie"
+      },
+      {
+        "name": "Gary Carter",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 71,
+        "roll_label": "Carter"
+      },
+      {
+        "name": "Royce Duplessis",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 71,
+        "roll_label": "Duplessis"
+      },
+      {
+        "name": "Cleo Fields",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 50,
+        "roll_label": "Fields"
+      },
+      {
+        "name": "Jimmy Harris",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 102,
+        "roll_label": "Harris"
+      },
+      {
+        "name": "Valarie Hodges",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 84,
+        "roll_label": "Hodges"
+      },
+      {
+        "name": "Katrina Jackson-Andrews",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 43,
+        "roll_label": "Jackson-Andrews"
+      },
+      {
+        "name": "Samuel L. \"Sam\" Jenkins Jr.",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 25,
+        "roll_label": "Jenkins"
+      },
+      {
+        "name": "W. Jay Luneau",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 19,
+        "roll_label": "Luneau"
+      },
+      {
+        "name": "Beth Mizell",
+        "party_at_vote": "Republican",
+        "party_source_pdf_page": 142,
+        "roll_label": "Mizell"
+      },
+      {
+        "name": "Edward J. Price",
+        "party_at_vote": "Democrat",
+        "party_source_pdf_page": 13,
+        "roll_label": "Price"
+      }
+    ]
+  },
+  "causation_limit": "Legislation, votes, appointments, contracts, and campaign receipts can establish chronology and documented relationships. These vote sources alone do not establish that contractor contributions caused a vote.",
+  "sb16_2021": {
+    "author": {
+      "name": "Karen Carter Peterson",
+      "party_at_date": "Democrat",
+      "party_source_pdf_page": 102
+    },
+    "committee": "Senate Judiciary B",
+    "considered_date": "2021-05-18",
+    "finding": "Bill history and final Senate session summary establish that SB16 remained pending in committee. They do not identify a rejecting vote, motion, or individual blocker.",
+    "proposed_contract_cutoff": "2022-01-01",
+    "proposed_covered_housing_cutoff": "After 2029-01-01",
+    "published_status": "Pending Senate Judiciary B - Considered 5/18/21",
+    "source_ids": [
+      "sb16_bill_history",
+      "sb16_original",
+      "sb16_hearing_agenda",
+      "sb16_final_session_summary",
+      "sb16_hearing_video",
+      "senate_historical_parties"
+    ],
+    "verified_individual_committee_vote": null,
+    "verified_named_blocker": null
+  },
+  "schema_version": 1,
+  "scope": "Primary-source companion to the chronological main film.",
+  "sources": {
+    "act360_legislative_rationale": "https://www.legis.la.gov/legis/Law.aspx?d=96211",
+    "act360_title_and_date": "https://www.legis.la.gov/legis/Law.aspx?d=96210",
+    "act6": "https://legis.la.gov/legis/ViewDocument.aspx?d=1353036",
+    "act7": "https://legis.la.gov/legis/ViewDocument.aspx?d=1353037",
+    "barrow_amendment360_roll": "https://legis.la.gov/legis/ViewDocument.aspx?d=1350178",
+    "barrow_amendment360_text": "https://legis.la.gov/legis/ViewDocument.aspx?d=1350032",
+    "hb10_bill_history": "https://legis.la.gov/legis/BillInfo.aspx?i=245602",
+    "hb10_house_final_roll": "https://legis.la.gov/legis/ViewDocument.aspx?d=1345821",
+    "hb10_senate_final_roll": "https://legis.la.gov/legis/ViewDocument.aspx?d=1350419",
+    "hb9_bill_history": "https://legis.la.gov/legis/BillInfo.aspx?i=245601",
+    "hb9_house_final_roll": "https://legis.la.gov/legis/ViewDocument.aspx?d=1345753",
+    "hb9_senate_final_roll": "https://legis.la.gov/legis/ViewDocument.aspx?d=1350220",
+    "landry_party_2023_candidate_record": "https://voterportal.sos.la.gov/CandidateInquiry/ParishCandidate/Print?electionDate=10%2F14%2F2023&electionId=325&parishId=27",
+    "landry_signature_march2024": "https://gov.louisiana.gov/news/4439",
+    "private_contracting_statute": "https://www.legis.la.gov/legis/Law.aspx?d=96213",
+    "roemer_governorship_and_party_switch": "https://history.house.gov/People/Listing/R/ROEMER,-Charles-Elson-(Buddy),-III-(R000384)/",
+    "sb16_bill_history": "https://legis.la.gov/legis/BillInfo.aspx?i=239802",
+    "sb16_final_session_summary": "https://senate.la.gov/SessionInfo/Highlights/2021.pdf#page=20",
+    "sb16_fiscal_note": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1225469",
+    "sb16_hearing_agenda": "https://www.legis.la.gov/legis/agenda.aspx?m=21324",
+    "sb16_hearing_video": "https://senate.la.gov/s_video/VideoArchivePlayer?v=senate/2021/05/051821judb",
+    "sb16_original": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1200839",
+    "senate_historical_parties": "https://www.senate.la.gov/Documents/SENATORS%201812-2028.pdf",
+    "villio_party_january2024": "https://house.louisiana.gov/H_Misc/Press_Rel/PDF/2024/01102024HouseCommitteesFINAL.pdf"
+  }
+}
