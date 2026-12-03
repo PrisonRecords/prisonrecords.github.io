@@ -29,6 +29,17 @@ Start with the new chronological main film in English or Spanish. The earlier ni
 | Winn and Allen | 0:49 | [TikTok](<https://www.tiktok.com/@nomoreprisonforpr/video/7714850622528326918>) | [5 scenes](history-quick.md) |
 | A history of private custody | 3:47 | [TikTok](<https://www.tiktok.com/@nomoreprisonforpr/video/7714851007380901121>) | [21 scenes](history.md) |
 
+## Original eight-state series
+
+| Topic | Watch | Related records |
+| --- | --- | --- |
+| Eight governors and the paper trail | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714831260526447924) | [Browse evidence](../records/README.md) |
+| Louisiana · Ruston donors and an appointment | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714832635964460289) | [Browse evidence](../records/states/LA.md) |
+| Florida · Welfare fund payments and repairs | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714833118972120326) | [Browse evidence](../records/states/FL.md) |
+| Georgia · Budget instructions for 200 beds | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714833436057357574) | [Browse evidence](../records/states/GA.md) |
+| Tennessee · Campaign contributions | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714833675099131188) | [Browse evidence](../records/states/TN.md) |
+| Texas · Facility takeovers and campaign filings | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714834240428395828) | [Browse evidence](../records/states/TX.md) |
+
 ## Short films
 
 Select a cover for the transcript, captions and source documents.

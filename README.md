@@ -33,7 +33,8 @@ Choose a state, then open **Evidence for this link** to see what connects the re
 | Earlier extended investigation | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) | [Transcript & sources](films/feature.md) |
 | LaSalle accounting-fee relationship | [Original MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/money-fee.mp4) | [Court record & qualifications](films/money-fee.md) |
 | Union Parish: 25% accounting authorization | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714926800089943317) | [Minutes, calculation & qualifications](films/union-quarter.md) |
-| All nine films | [Film catalog](films/README.md) | [Transcripts and captions](films/README.md) |
+| First six TikToks | [Original eight-state series](films/README.md#original-eight-state-series) | [State records](records/README.md) |
+| All 14 published TikToks | [Film catalog](films/README.md) | [Sources and available transcripts](films/README.md) |
 
 <a href="films/money-fee.md"><img src="cover-money-fee.jpg" width="140" alt="LaSalle accounting-fee short"></a>
 <a href="films/union-quarter.md"><img src="cover-union-quarter.jpg" width="140" alt="Union Parish accounting authorization short"></a>
