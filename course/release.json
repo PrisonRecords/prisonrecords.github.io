@@ -47,8 +47,8 @@
     },
     {
       "path": "en/01/README.md",
-      "bytes": 5419,
-      "sha256": "1e3c5eeff0da8f755b11a399b60b3c31f319069173b23331f48e704115f62528"
+      "bytes": 5432,
+      "sha256": "6a8154e22457acaf31ed50eeaba8f5a4f82add1f6c238078183e6be83296481b"
     },
     {
       "path": "en/01/scenes.json",
@@ -872,8 +872,8 @@
     },
     {
       "path": "en/README.md",
-      "bytes": 3887,
-      "sha256": "a5b6543d69465026e818921670cf2b77acd23d03d0fb886776ba90dee4f89453"
+      "bytes": 3968,
+      "sha256": "a5bd00dc859c87031066ec22b02dda5a979c62e5297813e3731ae74040b8d8d4"
     },
     {
       "path": "es/01/captions.srt",
@@ -902,8 +902,8 @@
     },
     {
       "path": "es/01/README.md",
-      "bytes": 5620,
-      "sha256": "cfe46d98f2f1548c1cacd7d8856026927f98af8b82bee4f2cf967afe4f1ebaee"
+      "bytes": 5615,
+      "sha256": "be14fd4db00977325017c8aab41a20851dedc86b9c58a428f2a81ac27b8ab11f"
     },
     {
       "path": "es/01/scenes.json",
@@ -1727,8 +1727,8 @@
     },
     {
       "path": "es/README.md",
-      "bytes": 4006,
-      "sha256": "bfae6db4bf7a4d5ddf2aea4703d64b79463ccc8d377c945c33a2d3c990152038"
+      "bytes": 4087,
+      "sha256": "782cf858f6c142a37e35403865619aafa1e2c94c3445210bd57d1efea8578f01"
     },
     {
       "path": "evidence/corecivic-inaugural-receipt.pdf",
@@ -1867,13 +1867,13 @@
     },
     {
       "path": "publication.json",
-      "bytes": 6709,
-      "sha256": "10a3e69b6ac2869792040993c74d58a0f3a966de2809c06153b29808473a2789"
+      "bytes": 6981,
+      "sha256": "1017e5748e162468748ca43d7cf890e1b87dfedc73c8933c48734e8c05c41a00"
     },
     {
       "path": "PUBLICATION.md",
-      "bytes": 2473,
-      "sha256": "9b5f8e32de24985fc4cf9771e87e2184cbf2068709c9cd58065c027e91d958d4"
+      "bytes": 2565,
+      "sha256": "05e6942e14113af6a68b48c5a51a9ee017ebfdb9d9ecbb20756406443b3d8cd9"
     },
     {
       "path": "README.md",

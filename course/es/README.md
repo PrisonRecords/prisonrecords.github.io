@@ -8,7 +8,7 @@ Cada parte responde una pregunta y muestra sus fuentes. Sigue el orden o elige u
 
 | Parte | Tema | Sección | Video |
 | --- | --- | --- | --- |
-| 1/17 | [Cómo el encierro se volvió negocio](01/README.md) | Origen y decisiones | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/01/video.mp4) |
+| 1/17 | [Cómo el encierro se volvió negocio](01/README.md) | Origen y decisiones | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/01/video.mp4) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715141703031590165) |
 | 2/17 | [¿Quién tiene las llaves?](02/README.md) | Origen y decisiones | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/02/video.mp4) |
 | 3/17 | [¿Quién aprobó el dinero?](03/README.md) | Dinero federal | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/03/video.mp4) |
 | 4/17 | [Una empresa, un presidente, $500,000](04/README.md) | Dinero federal | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/04/video.mp4) |

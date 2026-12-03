@@ -1,13 +1,13 @@
 # TikTok publication status
 
-**Status last checked:** 2026-12-03 18:10:30 UTC.
+**Status last checked:** 2026-12-03 18:15:02 UTC.
 
 All 34 course videos are available in the GitHub course. This dated snapshot distinguishes confirmed public posts, posts being processed, and scheduled entries. Scheduled times use America/Denver (Mountain time).
 
 | Part | Language | Status | Date / link |
 | --- | --- | --- | --- |
-| 1/17 | en | AWAITING_CONFIRMATION | 2026-12-03T11:00:00 |
-| 1/17 | es | AWAITING_CONFIRMATION | 2026-12-03T11:01:00 |
+| 1/17 | en | PUBLISHED | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715141669611408658) |
+| 1/17 | es | PUBLISHED | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715141703031590165) |
 | 2/17 | en | SCHEDULED | 2026-12-04T10:00:00 |
 | 2/17 | es | SCHEDULED | 2026-12-04T18:00:00 |
 | 3/17 | en | SCHEDULED | 2026-12-05T10:00:00 |

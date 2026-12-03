@@ -10,7 +10,7 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/01/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
-TikTok está procesando esta publicación; todavía no hay un enlace público confirmado.
+[Ver en TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715141703031590165)
 
 ## La explicación y su alcance
 

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03 18:10:30 UTC",
+  "as_of": "2026-12-03 18:15:02 UTC",
   "timezone": "America/Denver",
   "posts": [
     {
@@ -7,16 +7,20 @@
       "language": "en",
       "part": 1,
       "title": "How custody became a business",
-      "status": "AWAITING_CONFIRMATION",
-      "scheduled": "2026-12-03T11:00:00"
+      "status": "PUBLISHED",
+      "scheduled": "2026-12-03T11:00:00",
+      "url": "https://www.tiktok.com/@nomoreprisonforpr/video/7715141669611408658",
+      "verified_by": "TikTok Studio and direct video playback"
     },
     {
       "key": "es-01",
       "language": "es",
       "part": 1,
       "title": "Cómo el encierro se volvió negocio",
-      "status": "AWAITING_CONFIRMATION",
-      "scheduled": "2026-12-03T11:01:00"
+      "status": "PUBLISHED",
+      "scheduled": "2026-12-03T11:01:00",
+      "url": "https://www.tiktok.com/@nomoreprisonforpr/video/7715141703031590165",
+      "verified_by": "TikTok Studio and direct video playback"
     },
     {
       "key": "en-02",

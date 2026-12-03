@@ -8,7 +8,7 @@ Each lesson answers one question and shows its sources. Follow the order or choo
 
 | Part | Lesson | Section | Video |
 | --- | --- | --- | --- |
-| 1/17 | [How custody became a business](01/README.md) | Origins and decisions | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/01/video.mp4) |
+| 1/17 | [How custody became a business](01/README.md) | Origins and decisions | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/01/video.mp4) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715141669611408658) |
 | 2/17 | [Who holds the keys?](02/README.md) | Origins and decisions | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/02/video.mp4) |
 | 3/17 | [Who approved the money?](03/README.md) | Federal money | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/03/video.mp4) |
 | 4/17 | [A company, a president, $500,000](04/README.md) | Federal money | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/04/video.mp4) |

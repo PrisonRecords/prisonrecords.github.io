@@ -10,7 +10,7 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/01/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
-TikTok is processing this post; a public link has not yet been confirmed.
+[Watch on TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715141669611408658)
 
 ## The finding and its scope
 
