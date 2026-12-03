@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/14/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-16T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 The same 2016 audit recorded $4,138,466 in commissary purchases during calendar 2015. These were purchases from work-release earnings, not a measured total of family deposits. According to Corrections management, profits from those sales helped cover operating expenses at local jails or work-release facilities. That explanation is attributed to management; the sales total is not the profit total.

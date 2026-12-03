@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/12/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-14T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 La resolución federal del 31 de marzo de 2025 en Barahona describe que LaSalle Southeast, operadora del centro de detención de Irwin, Georgia, pagaba a LaSalle Management por contabilidad y apoyo. Management gestionaba facturas y nóminas con fondos de la operadora. Ese pago por servicios es una ruta de dinero documentada.

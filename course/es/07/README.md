@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/07/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-09T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 El informe periódico de Trump del 25 de junio de 2026 registra una **compra de CoreCivic Inc. el 13 de abril de 2026, entre 15,001 y 50,000 dólares**. La entrada no identifica si eran acciones o bonos. El importe comprado no es una ganancia. [Informe oficial, p.15, fila 430](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-Periodic-Transaction-Report-0.6.25.26-1.pdf) · [Portada y página pertinente](../../evidence/trump-ptr-20260625-excerpt.pdf)

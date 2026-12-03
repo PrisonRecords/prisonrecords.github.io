@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/17/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-19T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 Republican Senator Blake Miguez’s SB497 became Act 591 when Republican Governor Jeff Landry signed it on June 11, 2024. It removed the university presidents’ nomination shortlist for ethics-board appointments and expanded the board from 11 to 15 members. Governor-appointed seats rose from seven to nine. The governor already had a majority of appointments; the share actually decreased from seven-elevenths to nine-fifteenths. Senate confirmation remained.

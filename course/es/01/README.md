@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/01/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+TikTok está procesando esta publicación; todavía no hay un enlace público confirmado.
+
 ## La explicación y su alcance
 
 La historia reúne varios sistemas distintos. La Decimotercera Enmienda, ratificada en 1865, prohibió la esclavitud y la servidumbre involuntaria, pero conservó una excepción como castigo después de una condena. Tras la Guerra Civil, los estados ampliaron sistemas que cedían a empresas privadas el trabajo forzado de personas encarceladas. Esa práctica también existía antes de 1865.

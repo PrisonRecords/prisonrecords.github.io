@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/09/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-11T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 El informe corregido 122217 de la campaña de Jeff Landry para gobernador, presentado el 29 de julio de 2024, registra cuatro aportes del 24 de mayo de 2023. Correct Solutions LLC, LaSalle Correctional Center LLC, Richwood Correctional Center LLC y Winn Correctional Center LLC dieron $5,000 cada una: $20,000 en total. Landry era el candidato republicano.

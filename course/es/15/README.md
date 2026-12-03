@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/15/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-17T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 El 15 de mayo de 2019, el Departamento de Justicia anunció las sentencias contra los exagentes de Richwood Demario Shaffer y David Parker. Se habían declarado culpables de conspirar para falsificar informes y encubrir abusos. Es un resultado penal documentado, no una acusación presentada como condena.

@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/05/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-07T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 Para **octubre de 2025–abril de 2026**, GAO indicó que California City tenía 2,560 plazas pagadas, ocupación media de 1,353 y 1,207 sin usar. Estimó **5,020,527 dólares mensuales** de costo atribuible a capacidad sin usar, incluida parte de los cargos fijos. Es una estimación de costos, no una factura adicional ni una cifra de ganancias. La reserva puede tener utilidad operativa; su costo requiere revisión. [GAO-27-108665, 19 de noviembre de 2026, tabla 3; p.24 impresa / p.29 del PDF](https://www.gao.gov/assets/gao-27-108665.pdf) · [Páginas originales seleccionadas](../../evidence/gao-empty-bed-table-excerpt.pdf)

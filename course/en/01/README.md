@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/01/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+TikTok is processing this post; a public link has not yet been confirmed.
+
 ## The finding and its scope
 
 The history combines several different systems. The Thirteenth Amendment, ratified in 1865, prohibited slavery and involuntary servitude while retaining an exception for punishment after conviction. After the Civil War, states expanded systems that leased prisoners’ forced labor to private businesses. Convict leasing also existed before 1865.

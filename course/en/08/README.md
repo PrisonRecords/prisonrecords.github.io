@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/08/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-10T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 The selected Tennessee campaign records show **$49,000 from CoreCivic's PAC to Bill Lee's campaigns for the 2018 and 2022 elections**: $23,600 and $25,400. PAC expenditures corroborate the same aggregate; they are not additional donations. The selected individual receipts include **$16,400 from Damon Hininger**, not the $37,650 total across five people. [Selection, amounts and source hashes](../../evidence/tennessee-campaign-selection.json) · [Readable selected transactions](../../evidence/tennessee-selection-en.md) · [Official portal](https://apps.tn.gov/tncamp/public/cesearch.htm)

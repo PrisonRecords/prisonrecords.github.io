@@ -219,6 +219,8 @@ def indexes(repo,prod,m):
         if (p/'video.mp4').exists():
             lines += [f'<a href="{raw}"><img src="cover.jpg" width="260" alt="{html.escape(title,quote=True)}"></a>','',f"[{'Ver / descargar MP4' if es else 'Watch / download MP4'}]({raw}) · [SRT](captions.srt) · [WebVTT](captions.vtt)",'']
         if status.get('url'):lines += [f"[{'Ver en TikTok' if es else 'Watch on TikTok'}]({status['url']})",'']
+        elif status.get('status') in ['PUBLISHING','AWAITING_CONFIRMATION']:
+            lines += [('TikTok está procesando esta publicación; todavía no hay un enlace público confirmado.' if es else 'TikTok is processing this post; a public link has not yet been confirmed.'),'']
         elif status.get('scheduled'):lines += [f"{'Programado en TikTok' if es else 'Scheduled on TikTok'}: **{status['scheduled']}** (America/Denver).",'']
         lines += [f"## {'La explicación y su alcance' if es else 'The finding and its scope'}",'']
         if n in lessons:
@@ -277,7 +279,7 @@ The course connects origins, public decisions, contracts, company payments, work
 
 **Evidence cutoff:** December 3, 2026. Synthetic narration; original explanatory illustrations; English and Spanish captions. All amounts are U.S. dollars.
 ''')
-    lines=['# TikTok publication status','','All 34 course videos are available in the GitHub course. This page distinguishes confirmed public posts from scheduled entries. Times use America/Denver.','','| Part | Language | Status | Date / link |','| --- | --- | --- | --- |']
+    lines=['# TikTok publication status','',f"**Status last checked:** {pub.get('as_of','Not yet checked')}.",'','All 34 course videos are available in the GitHub course. This dated snapshot distinguishes confirmed public posts, posts being processed, and scheduled entries. Scheduled times use America/Denver (Mountain time).','','| Part | Language | Status | Date / link |','| --- | --- | --- | --- |']
     for f in m['films']:
         p=posts.get(f['key'],{});status=p.get('status','GitHub edition ready; TikTok not yet scheduled')
         link=f"[TikTok]({p['url']})" if p.get('url') else p.get('scheduled','—')

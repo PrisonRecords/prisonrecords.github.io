@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/10/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-12T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 La representante republicana Debbie Villio presentó HB9 y HB10 en la sesión penal de Luisiana de 2024. El gobernador republicano Jeff Landry las firmó como leyes 6 y 7 el 5 de marzo de 2024. La fecha decisiva es cuándo ocurrió el delito: el 1 de agosto de 2024. No basta con mirar la fecha de la condena o de la sentencia.

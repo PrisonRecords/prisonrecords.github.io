@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/06/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-08T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 CoreCivic declaró que vendió California City a DHS el **2 de julio de 2026 por 732.6 millones de dólares**, y siguió operándolo bajo contrato con ICE. Sus cuatro ventas inmobiliarias de 2026 muestran medidas distintas:

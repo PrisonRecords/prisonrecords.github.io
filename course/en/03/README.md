@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/03/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-05T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 Republican President Donald Trump signed Executive Order 14165 on January 20, 2025. Section 5 directed detention of people apprehended for immigration violations, to the extent permitted by law, pending removal. Immigration detention is a civil process; it is not itself a criminal sentence. [Order, §5](https://www.govinfo.gov/content/pkg/DCPD-202500132/html/DCPD-202500132.htm)

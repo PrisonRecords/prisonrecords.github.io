@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/02/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-04T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 Las leyes, la acusación, la sentencia y el lugar de encierro corresponden a decisiones distintas. La defensa representa a la persona acusada. En los casos federales, el juez impone la pena y la Oficina Federal de Prisiones designa el lugar de cumplimiento, según la ley. La detención migratoria de ICE es un proceso civil diferente. Ninguna de estas facultades demuestra por sí sola un motivo financiero ni que un funcionario conociera un contrato concreto.

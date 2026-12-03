@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/12/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-14T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 The March 31, 2025 federal order in Barahona describes LaSalle Southeast, the operator of the Irwin detention facility in Georgia, paying LaSalle Management for accounting and support. Management handled bills and payroll using the operator’s funds. A payment for services is one documented money route.

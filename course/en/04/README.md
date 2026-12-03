@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/04/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-06T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 The Trump Vance Inaugural Committee reported a **$500,000 CoreCivic Inc. donation received December 19, 2024**. Its amended FEC filing shows the transaction and the donor's aggregate as the same $500,000, not two donations. CoreCivic's LD-203 also reports it. This was money to the inaugural committee, not a documented payment to Trump's personal account. The donation alone does not prove a purchased official decision. [FEC amended Form 13, July 31, 2025, PDF p.65, transaction F132.147465074](https://docquery.fec.gov/pdf/858/202507319779596858/202507319779596858.pdf) · [Donor's LD-203, item 12](https://lda.gov/filings/public/contribution/5a0d4a72-8d3c-4dd0-acc0-33db21fe6866/print/)

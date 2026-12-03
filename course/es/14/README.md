@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/14/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-16T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 La misma auditoría de 2016 registró $4,138,466 en compras en las tiendas internas durante 2015. Eran compras con ingresos del trabajo fuera de prisión, no un total medido de depósitos familiares. Según la dirección de Correcciones, las ganancias de esas ventas ayudaban a pagar gastos de las cárceles locales o de los programas de trabajo. Esa explicación se atribuye a la dirección; el total vendido no es el total de ganancias.

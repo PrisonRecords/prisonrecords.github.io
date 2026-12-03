@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/17/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-19T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 SB497 del senador republicano Blake Miguez se convirtió en la Ley 591 cuando el gobernador republicano Jeff Landry la firmó el 11 de junio de 2024. Eliminó la lista de candidatos propuesta por presidentes universitarios para nombramientos en la junta de ética y amplió la junta de 11 a 15 miembros. Los puestos nombrados por el gobernador pasaron de siete a nueve. Ya tenía la mayoría de los nombramientos; su proporción bajó de siete de once a nueve de quince. Se mantuvo la confirmación del Senado.

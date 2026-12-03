@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/13/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-15T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 The Louisiana Legislative Auditor’s April 13, 2016 report examined the Transitional Work Program. It covered sheriff-run and private programs together: 38 facilities, including 24 operated by sheriffs and 14 private facilities. The program let eligible incarcerated people work outside the facility and earn wages.

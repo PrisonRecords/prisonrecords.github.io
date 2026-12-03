@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/04/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-06T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 El comité de toma de posesión Trump Vance declaró una **donación de CoreCivic Inc. de 500 mil dólares recibida el 19 de diciembre de 2024**. El importe de la operación y el acumulado del donante son los mismos 500 mil: no son dos donaciones. CoreCivic también la declaró en su LD-203. El dinero fue al comité, no es un pago documentado a la cuenta personal de Trump. La donación sola no prueba una decisión comprada. [FEC, declaración enmendada del 31 de julio de 2025, p.65; operación F132.147465074](https://docquery.fec.gov/pdf/858/202507319779596858/202507319779596858.pdf) · [LD-203, punto 12](https://lda.gov/filings/public/contribution/5a0d4a72-8d3c-4dd0-acc0-33db21fe6866/print/)

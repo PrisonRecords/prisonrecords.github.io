@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/15/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-17T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 On May 15, 2019, the U.S. Department of Justice announced sentences for former Richwood officers Demario Shaffer and David Parker after guilty pleas for conspiring to falsify reports to cover abuse. This is a documented criminal result, not an allegation presented as a conviction.

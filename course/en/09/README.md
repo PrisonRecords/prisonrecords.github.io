@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/09/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-11T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 Jeff Landry’s amended gubernatorial campaign report 122217, filed July 29, 2024, records four contributions dated May 24, 2023. Correct Solutions LLC, LaSalle Correctional Center LLC, Richwood Correctional Center LLC and Winn Correctional Center LLC each gave $5,000: $20,000 in total. Landry was the Republican candidate.

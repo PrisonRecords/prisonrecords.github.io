@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/05/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-07T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 For **October 2025–April 2026**, GAO reported California City's fixed paid capacity as 2,560 beds, average occupancy as 1,353 and unused capacity as 1,207. Its estimated monthly cost allocated to unused capacity was **$5,020,527**, including a share of fixed fees. This is an allocation estimate, not an extra invoice or a profit figure. Reserve capacity can serve operational needs; its cost still requires scrutiny. [GAO-27-108665, November 19, 2026, Table 3, printed p.24 / PDF p.29](https://www.gao.gov/assets/gao-27-108665.pdf) · [Selected original pages](../../evidence/gao-empty-bed-table-excerpt.pdf)

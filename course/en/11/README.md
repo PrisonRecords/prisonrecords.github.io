@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/11/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-13T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 On February 29, 2024, Democratic Senator Regina Barrow proposed Senate floor amendment 360 to HB9. It would preserve a parole-eligibility exception for certain survivors of specified domestic or dating abuse who were imprisoned for offenses arising from self-defense against the perpetrator. It would not guarantee release.

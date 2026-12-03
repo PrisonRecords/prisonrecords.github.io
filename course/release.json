@@ -47,8 +47,8 @@
     },
     {
       "path": "en/01/README.md",
-      "bytes": 5344,
-      "sha256": "3bfb31be830ca6e3b6d609564d0b325af76c89efaa376ccae953cd525016ec65"
+      "bytes": 5419,
+      "sha256": "1e3c5eeff0da8f755b11a399b60b3c31f319069173b23331f48e704115f62528"
     },
     {
       "path": "en/01/scenes.json",
@@ -97,8 +97,8 @@
     },
     {
       "path": "en/02/README.md",
-      "bytes": 4119,
-      "sha256": "43319cc0d780f6c76fd610766ee0cd8ebdcb96182b4297113535ad274fc50a6f"
+      "bytes": 4183,
+      "sha256": "f0f1731e3be15aa6c35d3e28498bef2150f573215c27830a0f49e748b523f243"
     },
     {
       "path": "en/02/scenes.json",
@@ -147,8 +147,8 @@
     },
     {
       "path": "en/03/README.md",
-      "bytes": 5304,
-      "sha256": "09905d4ab48ec406cd73d5bd676375eb7ab2628b4deca3b0243c971de7dff8e4"
+      "bytes": 5368,
+      "sha256": "9369741f8b8270773bd0888444cb5655a39b02b33bf8bdea8719dddd52219f06"
     },
     {
       "path": "en/03/scenes.json",
@@ -197,8 +197,8 @@
     },
     {
       "path": "en/04/README.md",
-      "bytes": 4128,
-      "sha256": "534f24f71b25cbe14f8cd3cb847c1abd8fb3de1682b7804f52d995b9081a45c3"
+      "bytes": 4192,
+      "sha256": "ba0aaede4c2fd926f17eda148b168157f685d5d7674e7b9e852bd7119d865ed6"
     },
     {
       "path": "en/04/scenes.json",
@@ -247,8 +247,8 @@
     },
     {
       "path": "en/05/README.md",
-      "bytes": 3471,
-      "sha256": "6b53fca25c1df4085c4661feb90d81a919be0bf566f04395ad15db9c3aa5c0d3"
+      "bytes": 3535,
+      "sha256": "8757e85f68d0619edc0452537d0eb4fa370f5fc7478568be6d4917a500f6ccc9"
     },
     {
       "path": "en/05/scenes.json",
@@ -297,8 +297,8 @@
     },
     {
       "path": "en/06/README.md",
-      "bytes": 3598,
-      "sha256": "124bceed2eb9f670e4cb54110daa3509078aec14e5adafcc439cff6b4cdfe001"
+      "bytes": 3662,
+      "sha256": "c74ce6d7aa0356f6285e9eb93c6264fe96003d34cc254434b4da08e4500cc11e"
     },
     {
       "path": "en/06/scenes.json",
@@ -347,8 +347,8 @@
     },
     {
       "path": "en/07/README.md",
-      "bytes": 5660,
-      "sha256": "0943005db2e73df25f7f9088853d3cc0ac7f178cc0ca3e1b2d15d35dd04774eb"
+      "bytes": 5724,
+      "sha256": "805d69e6ae99bcc5b013293265adbb1b11281d436f1bb7090cddc2340dfc47e8"
     },
     {
       "path": "en/07/scenes.json",
@@ -397,8 +397,8 @@
     },
     {
       "path": "en/08/README.md",
-      "bytes": 6156,
-      "sha256": "02b663a5ef834a0ae2e69c11946b94f749cdc1fea537e269d170f6aec0d3345a"
+      "bytes": 6220,
+      "sha256": "8c7af8ea7f1124ebc6c6e377ad7ba4780637604b4fe749fed5e7cf5fa75837ac"
     },
     {
       "path": "en/08/scenes.json",
@@ -447,8 +447,8 @@
     },
     {
       "path": "en/09/README.md",
-      "bytes": 4303,
-      "sha256": "b3cc3abc86557fec4536e229b594524ea0695c15f28c050fb7e604b61ebdecfa"
+      "bytes": 4367,
+      "sha256": "c63d0b2277fec86d350906f1e7b86b5b405c6a12508a482579b5e42dbb0873b9"
     },
     {
       "path": "en/09/scenes.json",
@@ -497,8 +497,8 @@
     },
     {
       "path": "en/10/README.md",
-      "bytes": 4992,
-      "sha256": "2f79fdb5cbbd4d70706793270afc10f9a99f7e95a531717745c414691884b0df"
+      "bytes": 5056,
+      "sha256": "aeb456c8b1fd7b93a62c3557a958df26fc7c5d63e5928858c4358b1a62778bff"
     },
     {
       "path": "en/10/scenes.json",
@@ -547,8 +547,8 @@
     },
     {
       "path": "en/11/README.md",
-      "bytes": 4477,
-      "sha256": "0b39e3440089d6133765518184b9b95cf739a6678ea16b8bbe11ab2b38916005"
+      "bytes": 4541,
+      "sha256": "cb979b5e88bcbc54bd65c69e612c90ce2ea08d5759d303c263c72021667a9606"
     },
     {
       "path": "en/11/scenes.json",
@@ -597,8 +597,8 @@
     },
     {
       "path": "en/12/README.md",
-      "bytes": 4118,
-      "sha256": "a1a1b52acdc6264bdd880458b1fd5db9f050c6ab4713bc713126ac987c11cc66"
+      "bytes": 4182,
+      "sha256": "a829eda868cca58af4244ce56bc5aff161b990fea1c904dde5828d8b475335a7"
     },
     {
       "path": "en/12/scenes.json",
@@ -647,8 +647,8 @@
     },
     {
       "path": "en/13/README.md",
-      "bytes": 4878,
-      "sha256": "f2e1c2353d55ab779cfc394ffd19fc8b843cdcbce6c6aebd71a12870cd6f1d8b"
+      "bytes": 4942,
+      "sha256": "bf6b5bd0de02bcbc277232e174a16627e45861843bec7f8dcc3b365d8494c7ed"
     },
     {
       "path": "en/13/scenes.json",
@@ -697,8 +697,8 @@
     },
     {
       "path": "en/14/README.md",
-      "bytes": 4298,
-      "sha256": "c12fb1288770221bd752adad2c83d42fac4c81dab507deb837fa968a21a90523"
+      "bytes": 4362,
+      "sha256": "404690c966aa6cc3ed4ca024397214fddf4af662ebd908f97c4dba36cc9e2d4b"
     },
     {
       "path": "en/14/scenes.json",
@@ -747,8 +747,8 @@
     },
     {
       "path": "en/15/README.md",
-      "bytes": 4314,
-      "sha256": "af1a4b6da0a8c3fc5bc95b9a2ab4a84a3095ac0ebf34c7861baaa58022fc45f0"
+      "bytes": 4378,
+      "sha256": "2c5854fe72a953c022fb8ade8f5f3fc6f86c1935e56af19b3b1217dc6586197b"
     },
     {
       "path": "en/15/scenes.json",
@@ -797,8 +797,8 @@
     },
     {
       "path": "en/16/README.md",
-      "bytes": 5179,
-      "sha256": "0d3eaf64650a85526bd2a77f8e591468cd90834525c8c3ee3fc8db3c5b6bf312"
+      "bytes": 5243,
+      "sha256": "a9db9fb1b19fc4a7405ee9d1225e96251b4866623a5867af96bfc13dcefc9a04"
     },
     {
       "path": "en/16/scenes.json",
@@ -847,8 +847,8 @@
     },
     {
       "path": "en/17/README.md",
-      "bytes": 4985,
-      "sha256": "562c27f2cdc78c040ba5279f75c53e1d266307dcd7f00fa9f62375bbcf331296"
+      "bytes": 5049,
+      "sha256": "03328c0fbc1e7bed1ade39f9c0e4f9af240771dc2cd2583b6d4f5741e97299a2"
     },
     {
       "path": "en/17/scenes.json",
@@ -902,8 +902,8 @@
     },
     {
       "path": "es/01/README.md",
-      "bytes": 5529,
-      "sha256": "2bae9d96e8f1aa4863a04ace8324fc913e384f81469c61808425a37d8be3f52a"
+      "bytes": 5620,
+      "sha256": "cfe46d98f2f1548c1cacd7d8856026927f98af8b82bee4f2cf967afe4f1ebaee"
     },
     {
       "path": "es/01/scenes.json",
@@ -952,8 +952,8 @@
     },
     {
       "path": "es/02/README.md",
-      "bytes": 4299,
-      "sha256": "efdc9658d507225a1c51f6cb58d4cf7d5a194f1f77ad95ef35fdb50e60cb7244"
+      "bytes": 4364,
+      "sha256": "ec44c9a35593030aedf3de96a10ae6bb25c8b71d163228e28d73d8c4d4e8fc7b"
     },
     {
       "path": "es/02/scenes.json",
@@ -1002,8 +1002,8 @@
     },
     {
       "path": "es/03/README.md",
-      "bytes": 5449,
-      "sha256": "5d4b9c9e4161065ebb8a92a22d3fc9bad8745169e96dc903071909cd176334e4"
+      "bytes": 5514,
+      "sha256": "6c1e7a1e3f7f057ab880e82b10c8e50444ef7a4eed30d67f930cc1a70e13e100"
     },
     {
       "path": "es/03/scenes.json",
@@ -1052,8 +1052,8 @@
     },
     {
       "path": "es/04/README.md",
-      "bytes": 4184,
-      "sha256": "23c3b57e4882294b8a3d1b346b6b180c69610d7ef8ef426afc8a6b3af9146938"
+      "bytes": 4249,
+      "sha256": "af18d77d69be1852d7fd41e7ad810367cbfa94f43c76d106f48666a4807f04cb"
     },
     {
       "path": "es/04/scenes.json",
@@ -1102,8 +1102,8 @@
     },
     {
       "path": "es/05/README.md",
-      "bytes": 3559,
-      "sha256": "0da3905a839fb3255950cc52a08cf98d9625902d701510a1fa74112f6ff2c7b7"
+      "bytes": 3624,
+      "sha256": "c3ac07cf0c7cdd3ac103ac9f18b7d7135e96f45d90726609076439f7e79d9273"
     },
     {
       "path": "es/05/scenes.json",
@@ -1152,8 +1152,8 @@
     },
     {
       "path": "es/06/README.md",
-      "bytes": 3793,
-      "sha256": "1c13bbb49fd0cb604c35a009803e420f8843ac53bbc557c7c2bfcfc62939b91f"
+      "bytes": 3858,
+      "sha256": "22eea54208ae96c0fe1f8e6aded3254dc10079750978ae53ca72131aec82bf55"
     },
     {
       "path": "es/06/scenes.json",
@@ -1202,8 +1202,8 @@
     },
     {
       "path": "es/07/README.md",
-      "bytes": 5864,
-      "sha256": "e241b64256116773abb98c0eb9888f3d924ab1840b2630c40fe7a4f557211448"
+      "bytes": 5929,
+      "sha256": "bf18237ae6f3585fa64410dcdf86a4512918202060b9e07c8327395206f521da"
     },
     {
       "path": "es/07/scenes.json",
@@ -1252,8 +1252,8 @@
     },
     {
       "path": "es/08/README.md",
-      "bytes": 6242,
-      "sha256": "5221485d06284310958ee57bdf2992e8551bff97054d9f88bc0c7ec3c8e1a5e6"
+      "bytes": 6307,
+      "sha256": "03ff4d452ec322cf6b1fda9c6c870d983f797866191663ec6a4f02ab06448579"
     },
     {
       "path": "es/08/scenes.json",
@@ -1302,8 +1302,8 @@
     },
     {
       "path": "es/09/README.md",
-      "bytes": 4481,
-      "sha256": "db1be08a56b73e5be648dd2d858ab16cd00770f85d379b922ddcb1a3f70aea59"
+      "bytes": 4546,
+      "sha256": "243d111ccaae065c68a5222e9fe2004d2345eead6aa6302a18eab9bd4bdb3b6f"
     },
     {
       "path": "es/09/scenes.json",
@@ -1352,8 +1352,8 @@
     },
     {
       "path": "es/10/README.md",
-      "bytes": 5235,
-      "sha256": "2209b91ab8d350f0c67202cfe47642e153d0b18604aa89096ee2f9c7d4844563"
+      "bytes": 5300,
+      "sha256": "b180e488edc2589e61aa154be82d0a2cd6f933b3ec303c36bde904c07972298b"
     },
     {
       "path": "es/10/scenes.json",
@@ -1402,8 +1402,8 @@
     },
     {
       "path": "es/11/README.md",
-      "bytes": 4655,
-      "sha256": "91351c6bd809d52b3df2162428706bedb6138601d610eb77e60dc87673eb8f2f"
+      "bytes": 4720,
+      "sha256": "ff5c48a403f9d6074d542a4112c8b06d2a7f161b65eb689086bc19bec2c193a6"
     },
     {
       "path": "es/11/scenes.json",
@@ -1452,8 +1452,8 @@
     },
     {
       "path": "es/12/README.md",
-      "bytes": 4343,
-      "sha256": "1a8de850c773b2aacb3c9e597efcc501538fef18f8aa5babbb7abb44e36c6b49"
+      "bytes": 4408,
+      "sha256": "41005523e2fcc71f77afe886d72039af0ad4125f20aa6c835f1b60c5e2e33aec"
     },
     {
       "path": "es/12/scenes.json",
@@ -1502,8 +1502,8 @@
     },
     {
       "path": "es/13/README.md",
-      "bytes": 5171,
-      "sha256": "f1d8ec137ae575252b685e3c1fdba64ebf0df9b6b32bc229571abe7d4989e270"
+      "bytes": 5236,
+      "sha256": "a9d9020bccab13c6d6b1517b3bed8ef0e19c89a9acdf24fa5dc40736451b5bb9"
     },
     {
       "path": "es/13/scenes.json",
@@ -1552,8 +1552,8 @@
     },
     {
       "path": "es/14/README.md",
-      "bytes": 4606,
-      "sha256": "663b91432393bdab463b180db2c8d62cf1c41d6d3dfef3a7498c3cfb3373f4c5"
+      "bytes": 4671,
+      "sha256": "ebe674bfffd07d138f23dc6b236e6041034357a995b186e07ad9e15a86df959f"
     },
     {
       "path": "es/14/scenes.json",
@@ -1602,8 +1602,8 @@
     },
     {
       "path": "es/15/README.md",
-      "bytes": 4489,
-      "sha256": "708de9b7c5a0ea0f726333d82d0ccfa8ae2b996abb6a4230c380d728b3120430"
+      "bytes": 4554,
+      "sha256": "584e33b6f85f38f4f3d815d2f42af1c5334f29c83bb6e1a6201d5b2435dd330e"
     },
     {
       "path": "es/15/scenes.json",
@@ -1652,8 +1652,8 @@
     },
     {
       "path": "es/16/README.md",
-      "bytes": 5418,
-      "sha256": "91495c38d177ddfe7a0e62b48f31fbe9a3c76d091e1636fe075496e8e4000997"
+      "bytes": 5483,
+      "sha256": "08c52a24badc420c95204969180de52eb84994c683ae5b88f425e31a669b3167"
     },
     {
       "path": "es/16/scenes.json",
@@ -1702,8 +1702,8 @@
     },
     {
       "path": "es/17/README.md",
-      "bytes": 5166,
-      "sha256": "a04126775d4605de6e8735f52e090aa7b7389e06a7d1b64cff3cb5d6c0d357d5"
+      "bytes": 5231,
+      "sha256": "81173198bba3f58692ece4b774dfbac2009ef8ed0ef5ea734a0e2b69e7ed9167"
     },
     {
       "path": "es/17/scenes.json",
@@ -1847,8 +1847,8 @@
     },
     {
       "path": "production/package_course.py",
-      "bytes": 29413,
-      "sha256": "a49b17492f51bafb0e941a29966bf2b2b5255bf2a29e77d96f4e298249ea2b7a"
+      "bytes": 29825,
+      "sha256": "cfb7b0e56719c1cc9b5458b53b38b0612c20007d3f68b2de780934f8591f7179"
     },
     {
       "path": "production/README.md",
@@ -1862,18 +1862,18 @@
     },
     {
       "path": "publication-captions.json",
-      "bytes": 46268,
-      "sha256": "f61ae930cf7b95cf40b819a935b0bd0548a5c8d6502ae9c9feb3f5a14c3ee2d4"
+      "bytes": 46269,
+      "sha256": "5951648f88d989df3657b20d7bf33c9283303fa76a3de57ca6239cb46b265ae6"
     },
     {
       "path": "publication.json",
-      "bytes": 18,
-      "sha256": "9002af79263f4adf8a53e1c03462303b3516ee520170cea99dd190ceeadefe07"
+      "bytes": 6709,
+      "sha256": "10a3e69b6ac2869792040993c74d58a0f3a966de2809c06153b29808473a2789"
     },
     {
       "path": "PUBLICATION.md",
-      "bytes": 3053,
-      "sha256": "0427d47ac068fcb88b83076872afc616a520254ef9d284f1e073f6764dd0fffc"
+      "bytes": 2473,
+      "sha256": "9b5f8e32de24985fc4cf9771e87e2184cbf2068709c9cd58065c027e91d958d4"
     },
     {
       "path": "README.md",

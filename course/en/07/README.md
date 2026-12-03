@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/07/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-09T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 Trump's June 25, 2026 periodic transaction report lists a **CoreCivic Inc. purchase on April 13, 2026, in the $15,001–$50,000 range**. That entry does not identify the instrument as stock or a bond. A transaction range is not profit. [Official report, PDF p.15, row 430](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-Periodic-Transaction-Report-0.6.25.26-1.pdf) · [Cover and relevant page](../../evidence/trump-ptr-20260625-excerpt.pdf)

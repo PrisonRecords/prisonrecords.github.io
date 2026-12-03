@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/11/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-13T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 El 29 de febrero de 2024, la senadora demócrata Regina Barrow propuso la enmienda 360 a HB9. Habría conservado una excepción para solicitar libertad condicional en ciertos casos de supervivientes de violencia doméstica o de pareja encarcelados por delitos derivados de defenderse de su agresor. No habría garantizado su salida.

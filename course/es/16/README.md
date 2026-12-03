@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/16/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-18T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 El republicano Thomas Pressly propuso HB313 en 2020. El gobernador demócrata John Bel Edwards la vetó el 12 de junio de 2020. Su carta advirtió que limitar la doctrina de empresa única podía dificultar que los acreedores cobraran a empresas pantalla o sin capital suficiente. Esa es la razón expresada por el gobernador y se le atribuye a él.

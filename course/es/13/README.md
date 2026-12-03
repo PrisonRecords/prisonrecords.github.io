@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/13/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-15T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 El informe del Auditor Legislativo de Luisiana del 13 de abril de 2016 examinó el Programa de Trabajo de Transición. Incluía programas de alguaciles y de empresas privadas: 38 centros, de los cuales 24 eran de alguaciles y 14 privados. Las personas encarceladas que cumplían los requisitos podían trabajar fuera del centro y ganar un sueldo.

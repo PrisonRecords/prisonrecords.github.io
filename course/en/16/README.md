@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/16/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-18T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 Republican Thomas Pressly proposed HB313 in 2020. Democratic Governor John Bel Edwards vetoed it on June 12, 2020. His letter warned that narrowing the single-business-enterprise doctrine could obstruct recovery from shell or undercapitalized companies. That is the governor’s stated reason, attributed to him.

@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/10/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-12T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 Republican Representative Debbie Villio sponsored HB9 and HB10 in Louisiana’s 2024 crime session. Republican Governor Jeff Landry signed them as Acts 6 and 7 on March 5, 2024. Their relevant cutoff is the date of the offense: August 1, 2024. It is not simply the date of conviction or sentencing.

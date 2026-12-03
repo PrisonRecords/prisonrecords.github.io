@@ -10,6 +10,8 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/en/02/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-04T10:00:00** (America/Denver).
+
 ## The finding and its scope
 
 Law, charging, sentencing and placement are separate decisions. Defense counsel represents the accused. In federal cases, a judge imposes the sentence and the Bureau of Prisons designates the place of imprisonment under applicable law. ICE immigration detention is a separate civil process. These authorities alone establish neither a financial motive nor an official’s knowledge of a particular contract.

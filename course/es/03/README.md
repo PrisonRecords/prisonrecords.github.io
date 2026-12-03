@@ -10,6 +10,8 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/course/es/03/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-05T18:00:00** (America/Denver).
+
 ## La explicación y su alcance
 
 El presidente republicano Donald Trump firmó la Orden Ejecutiva 14165 el 20 de enero de 2025. Su sección 5 ordenó detener a personas aprehendidas por infracciones migratorias, hasta donde permita la ley, mientras esperan la expulsión. La detención migratoria es un proceso civil; no es, por sí misma, una condena penal. [Orden, sección 5](https://www.govinfo.gov/content/pkg/DCPD-202500132/html/DCPD-202500132.htm)
