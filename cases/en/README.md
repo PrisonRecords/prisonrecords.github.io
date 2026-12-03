@@ -6,7 +6,7 @@
 
 | Case | Topic | Video | Core course |
 | --- | --- | --- | --- |
-| 1/5 | [The promise. The repeals.](01/README.md) | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/en/01/video.mp4) | [3](../../course/en/03/README.md) · [4](../../course/en/04/README.md) · [7](../../course/en/07/README.md) |
+| 1/5 | [The promise. The repeals.](01/README.md) | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/en/01/video.mp4) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715155991209250068) · [X](https://x.com/2090847156039012352/status/2128564211861106973) | [3](../../course/en/03/README.md) · [4](../../course/en/04/README.md) · [7](../../course/en/07/README.md) |
 | 2/5 | [What does CoreCivic lobby for?](02/README.md) | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/en/02/video.mp4) | [3](../../course/en/03/README.md) · [4](../../course/en/04/README.md) · [6](../../course/en/06/README.md) · [8](../../course/en/08/README.md) |
 | 3/5 | [From public purchases to a $500 million buyback](03/README.md) | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/en/03/video.mp4) | [6](../../course/en/06/README.md) · [7](../../course/en/07/README.md) |
 | 4/5 | [Union Parish: the accounting bill](04/README.md) | [MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/en/04/video.mp4) | [13](../../course/en/13/README.md) · [14](../../course/en/14/README.md) |

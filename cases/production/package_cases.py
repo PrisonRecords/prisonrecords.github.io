@@ -59,6 +59,7 @@ def build(repo,prod,m):
     pub=read(prod/'publication-status.json') if (prod/'publication-status.json').exists() else {'as_of':m['as_of'],'posts':[]}
     posts={x['key']:x for x in pub['posts']}
     xpub=read(prod/'x-publication.json') if (prod/'x-publication.json').exists() else {'posts':[]}
+    xposts={p['key']:p for p in xpub['posts'] if p.get('key')}
     js(c/'publication.json',clean(pub));js(c/'x-publication.json',clean(xpub))
     sources=['# Case Files: original sources','','[New case index](README.md) · [Main course sources](../course/SOURCES.md)','','These sources support the new dated cases. Source notes distinguish a policy decision, a spending authorization, a reported expense and an actual recorded payment.','','| ID | Record | Date and location | Finding and limits |','| --- | --- | --- | --- |']
     for k,s in m['sources'].items():sources.append(f"| {k} | [{cell(s['title'])}]({s['url']}) | {cell(s.get('date',''))} · {cell(s.get('pages',s.get('page','')))} | {cell(s.get('claim',''))} {cell(s.get('limitations',''))} |")
@@ -90,6 +91,10 @@ def build(repo,prod,m):
         status=posts.get(f['key'],{})
         if status.get('publicUrl'):lines += [f"[{'Ver en TikTok' if es else 'Watch on TikTok'}]({status['publicUrl']})",'']
         elif status.get('scheduled'):lines += [f"{'Programado en TikTok' if es else 'Scheduled on TikTok'}: **{status['scheduled']}** ({status.get('timezone','America/Denver')}).",'']
+        xstatus=xposts.get(f['key'],{})
+        if xstatus.get('externalLink'):lines += [f"[{'Ver en X' if es else 'Watch on X'}]({xstatus['externalLink']})",'']
+        elif xstatus.get('status')=='scheduled' and xstatus.get('dueAt'):
+            lines += [f"{'Programado en X' if es else 'Scheduled on X'}: **{xstatus['dueAt'].replace('T',' ').replace('Z',' UTC')}**.",'']
         lines+=['## '+('Cómo encaja' if es else 'How this connects'),'']
         links=[f"[{'Parte' if es else 'Part'} {part}](../../../course/{f['language']}/{part:02}/README.md)" for part in f.get('prerequisites',[])]
         lines += [' · '.join(links),'',f.get('finding_es',f.get('finding','')) if es else f.get('finding',''),'']
@@ -111,6 +116,8 @@ def build(repo,prod,m):
         for f in films:
             n=f['part'];p=posts.get(f['key'],{});video=f"[MP4]({RAW}cases/{lang}/{n:02}/video.mp4)"
             if p.get('publicUrl'):video+=f" · [TikTok]({p['publicUrl']})"
+            xp=xposts.get(f['key'],{})
+            if xp.get('externalLink'):video+=f" · [X]({xp['externalLink']})"
             related=' · '.join(f"[{z}](../../course/{lang}/{z:02}/README.md)" for z in f.get('prerequisites',[]))
             lines.append(f"| {n}/{f['total']} | [{cell(f['title'])}]({n:02}/README.md) | {video} | {related} |")
         lines+=['',f"[{'Fuentes' if es else 'Sources'}](../SOURCES.md) · [{'Publicación' if es else 'Publication'}](../PUBLICATION.md) · [GitHub](../../README.md)",'']
@@ -139,7 +146,7 @@ Evidence checked December 3, 2026. Original schematic illustrations, synthetic n
     for f in m['films']:
         p=posts.get(f['key'],{});when=f"[Live video]({p['publicUrl']})" if p.get('publicUrl') else p.get('scheduled','Awaiting social release')
         publine.append(f"| {f['part']}/{f['total']} | {f['language']} | {p.get('status','GITHUB_PUBLISHED')} | {when} |")
-    publine+=['','All scheduled times use America/Denver unless an explicit UTC offset is shown.','','## X · @geethecat','','| Post | Status | Time / link |','| --- | --- | --- |']
+    publine+=['','TikTok scheduled times use America/Denver. X timestamps ending in Z are UTC.','','## X · @geethecat','','| Post | Status | Time / link |','| --- | --- | --- |']
     for p in xpub['posts']:publine.append(f"| {cell(p.get('label',p.get('key','Course introduction')))} | {p['status']} | "+(f"[Post]({p['externalLink']})" if p.get('externalLink') else p.get('dueAt',''))+' |')
     publine+=['','Promotion uses relevant topic hashtags and public links. No advertising, paid boost or purchased engagement. Publication is verified by platform status; future reach is unknown.','']
     put(c/'PUBLICATION.md','\n'.join(publine))

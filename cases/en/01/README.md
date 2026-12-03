@@ -10,6 +10,10 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/en/01/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+[Watch on TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715155991209250068)
+
+[Watch on X](https://x.com/2090847156039012352/status/2128564211861106973)
+
 ## How this connects
 
 [Part 3](../../../course/en/03/README.md) · [Part 4](../../../course/en/04/README.md) · [Part 7](../../../course/en/07/README.md)

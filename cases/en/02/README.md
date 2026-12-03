@@ -10,6 +10,10 @@
 
 [Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/en/02/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Scheduled on TikTok: **2026-12-04T14:00:00** (America/Denver).
+
+Scheduled on X: **2026-12-04 21:15:00.000 UTC**.
+
 ## How this connects
 
 [Part 3](../../../course/en/03/README.md) · [Part 4](../../../course/en/04/README.md) · [Part 6](../../../course/en/06/README.md) · [Part 8](../../../course/en/08/README.md)

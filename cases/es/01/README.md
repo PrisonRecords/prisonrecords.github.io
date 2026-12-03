@@ -10,6 +10,10 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/es/01/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+[Ver en TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715156767772003590)
+
+[Ver en X](https://x.com/2090847156039012352/status/2128566765932134817)
+
 ## Cómo encaja
 
 [Parte 3](../../../course/es/03/README.md) · [Parte 4](../../../course/es/04/README.md) · [Parte 7](../../../course/es/07/README.md)

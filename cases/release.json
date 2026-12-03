@@ -37,8 +37,8 @@
     },
     {
       "path": "en/01/README.md",
-      "bytes": 4134,
-      "sha256": "ea2b1fc86e706045d357963192acb4805f87c388ecc729ffbf2e3160d4911b20"
+      "bytes": 4298,
+      "sha256": "f4dee6bc36eb19787b53405e8883d4a78ff279679b905c79d5e70e428d7e01ba"
     },
     {
       "path": "en/01/scenes.json",
@@ -87,8 +87,8 @@
     },
     {
       "path": "en/02/README.md",
-      "bytes": 3749,
-      "sha256": "53643bdb8c7bae1e5e4cf4e6a6bbb4e3b18fb6e3eeb46c52023ccc4208bef308"
+      "bytes": 3863,
+      "sha256": "7a958f6df7d5c89045e607a07ca034c4e3ec544c974b5ed2f53f56116753ddb2"
     },
     {
       "path": "en/02/scenes.json",
@@ -137,8 +137,8 @@
     },
     {
       "path": "en/03/README.md",
-      "bytes": 2625,
-      "sha256": "99e2a9e2be1da66d3032ee7433c4caaa1a5424a2a2a5da06d0506b3abbbdea6a"
+      "bytes": 2739,
+      "sha256": "203de4cc91a1876e05ecdb52b38655cfbd8385c6c9cdef285d71246cd927964e"
     },
     {
       "path": "en/03/scenes.json",
@@ -187,8 +187,8 @@
     },
     {
       "path": "en/04/README.md",
-      "bytes": 3290,
-      "sha256": "255fc0d64ebcc6de655567fe644c10466cc449c79345ac5136ce45701030f00f"
+      "bytes": 3404,
+      "sha256": "3eadfefdd3b3d0cfa59d173b88f9eff59868a89aef43e5012f0b87ee6d22475f"
     },
     {
       "path": "en/04/scenes.json",
@@ -237,8 +237,8 @@
     },
     {
       "path": "en/05/README.md",
-      "bytes": 3846,
-      "sha256": "17d13f5a583b86362ab9defd43dcb881b07a1e757419827647c98f16ebd7be1f"
+      "bytes": 3960,
+      "sha256": "9779f76c245e9143ff317806ac158eda13d57ed0d93b9614d5989046de03ea29"
     },
     {
       "path": "en/05/scenes.json",
@@ -262,8 +262,8 @@
     },
     {
       "path": "en/README.md",
-      "bytes": 1746,
-      "sha256": "aae21050a120e4dd05cc9fde4258a5d6d7af9152e61903e16426aa5c621f03cb"
+      "bytes": 1896,
+      "sha256": "2a2dfec1aeeffb8d7e074ebeb7bb0019d9ea381e0ad3500b230e8d2d10707e15"
     },
     {
       "path": "es/01/captions.srt",
@@ -292,8 +292,8 @@
     },
     {
       "path": "es/01/README.md",
-      "bytes": 4372,
-      "sha256": "1784607f4026705c4de452582b41d0929a769685eba5f5841cde3c5c1b94eee6"
+      "bytes": 4532,
+      "sha256": "2a3e33bdb4c90e7b8604fd3b8e0eb4141d6bd344c03a07cb580cd3e1193dd7d3"
     },
     {
       "path": "es/01/scenes.json",
@@ -342,8 +342,8 @@
     },
     {
       "path": "es/02/README.md",
-      "bytes": 3790,
-      "sha256": "a0d6032b0d8f7cac895635a43509833907e40cd899e30e766b3b63a5f8c42ad1"
+      "bytes": 3906,
+      "sha256": "f45eb44e964d6537ba63471cfe9e381e30c02578b99dc2fab946334d5df6e797"
     },
     {
       "path": "es/02/scenes.json",
@@ -392,8 +392,8 @@
     },
     {
       "path": "es/03/README.md",
-      "bytes": 2857,
-      "sha256": "2e41bd46017c7f1f9e3ce6d5f3d5e5b708ff501ad790c4f13370aeacf55a3cfb"
+      "bytes": 2973,
+      "sha256": "267f178c945f496f9f6fbf6db54163753f8ce60b301b857a312c8f25d1b8fc74"
     },
     {
       "path": "es/03/scenes.json",
@@ -442,8 +442,8 @@
     },
     {
       "path": "es/04/README.md",
-      "bytes": 3365,
-      "sha256": "340463542a7ebad753d00e5b590e89d14d83ba1f898c8525cbd21547fcc9cf5e"
+      "bytes": 3481,
+      "sha256": "fc7076d863b850fae73e0f556bec7ae9fc638386a88654575e4bd205b8cf4ae7"
     },
     {
       "path": "es/04/scenes.json",
@@ -492,8 +492,8 @@
     },
     {
       "path": "es/05/README.md",
-      "bytes": 3986,
-      "sha256": "cef514c1ede073eae4667a6534d203f071d03de0498cd3c6be63914644eecd40"
+      "bytes": 4102,
+      "sha256": "1c27436f3a420ab3142128e933ecaba875524602db0d5e0ea685e8369a62da77"
     },
     {
       "path": "es/05/scenes.json",
@@ -517,8 +517,8 @@
     },
     {
       "path": "es/README.md",
-      "bytes": 1763,
-      "sha256": "f64ff3e7eac7e7ffedbaa308870f6a01c96cba3caa5a85ab2356ecec8eecc4fa"
+      "bytes": 1913,
+      "sha256": "ff2198bf964fa3c1af8484132be643a59ebcf6c65ec0363bbfb889941c4b78ab"
     },
     {
       "path": "evidence/fl-cfo-trust-funds-2025.pdf",
@@ -607,8 +607,8 @@
     },
     {
       "path": "production/package_cases.py",
-      "bytes": 17617,
-      "sha256": "82ccdf6d642477a3124c210eaa85049535c4bf24bbbdea60724ebbde8790eaeb"
+      "bytes": 18170,
+      "sha256": "f2db30f74aaf3198fef86df689f93892124139e29ac35ac7c9411002625d7983"
     },
     {
       "path": "production/pipeline-production-receipt.json",
@@ -632,13 +632,13 @@
     },
     {
       "path": "publication.json",
-      "bytes": 43,
-      "sha256": "d285cc3e9d8d092a3807e51f177f1ebd85ebb4506626abbacc0f22772a957046"
+      "bytes": 7426,
+      "sha256": "4753757586f5a87119500bfcca3d4e6174656e119e460e5204341054b7393889"
     },
     {
       "path": "PUBLICATION.md",
-      "bytes": 1495,
-      "sha256": "5fcbed878ae6633b24783cb8f3a758e9c0880b9d578768934a980b43a2e2d865"
+      "bytes": 2228,
+      "sha256": "e185b9b2cca0a3a3c3929dbb518a993fb735f9ae96976e9b81694e61be32a70d"
     },
     {
       "path": "README.md",
@@ -657,8 +657,8 @@
     },
     {
       "path": "x-publication.json",
-      "bytes": 1348,
-      "sha256": "1b4615b3bb4c6b1bbc74cb2f1222a79bdba970a64640ede0d3356fc1cc5c529c"
+      "bytes": 9724,
+      "sha256": "a568abb5f82802573e317016ad7cf218bac6101049e3187d7317d26f6bd967fd"
     }
   ]
 }

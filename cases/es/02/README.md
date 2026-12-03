@@ -10,6 +10,10 @@
 
 [Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cases/es/02/video.mp4) · [SRT](captions.srt) · [WebVTT](captions.vtt)
 
+Programado en TikTok: **2026-12-04T20:00:00** (America/Denver).
+
+Programado en X: **2026-12-05 03:15:00.000 UTC**.
+
 ## Cómo encaja
 
 [Parte 3](../../../course/es/03/README.md) · [Parte 4](../../../course/es/04/README.md) · [Parte 6](../../../course/es/06/README.md) · [Parte 8](../../../course/es/08/README.md)
