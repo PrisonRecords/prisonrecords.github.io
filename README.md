@@ -1,5 +1,7 @@
 # PrisonRecords / One More Day
 
+[**Explore the map**](https://prisonrecords.github.io/map.html) · [Download offline ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v1/Legal-Map-Offline.zip) · [Build the Windows app](desktop/BUILD.md) · [Watch on TikTok](https://www.tiktok.com/@nomoreprisonforpr)
+
 <!-- spanish-editions -->
 **Español:** [La nueva película principal y la serie completa, con narración y subtítulos en español](es/README.md).
 <!-- /spanish-editions -->
@@ -9,6 +11,16 @@
 **Public records on prison contracts, payments and family spending across eight states.** This GitHub repository is the primary archive. Watch the films, inspect the supporting documents, and download the underlying records.
 
 [**Film catalog**](films/README.md) · [**Evidence by state**](records/README.md) · [**Organizations and facilities**](records/organizations.md) · [**TikTok channel**](https://www.tiktok.com/@nomoreprisonforpr)
+
+## Follow a connection
+
+[![LaSalle Corrections and eight states. Select the map to explore the records.](map-preview.png)](https://prisonrecords.github.io/map.html)
+
+Choose a state, then open **Evidence for this link** to see what connects the records. A contract, a corporate filing and a payment each tell a different story. The governors view identifies officeholders. A line alone does not establish personal involvement or financial benefit.
+
+- **Use it offline.** [Download the map](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v1/Legal-Map-Offline.zip), extract the whole ZIP and open `map.html`. Search 457 records and follow connections to the evidence. External publishers and TikTok require internet access.
+- **Rebuild it.** Extract the [versioned source](https://github.com/PrisonRecords/prisonrecords.github.io/archive/refs/tags/map-v1.zip) and run `python tools/build_map.py Legal-Map-Offline.zip` from its root with Python 3.10 or later.
+- **Edit the desktop map.** Follow the [Windows build guide](desktop/BUILD.md) with the [matching data and checksums](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/map-v1).
 
 ## Watch the investigation
 

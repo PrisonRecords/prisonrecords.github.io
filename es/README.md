@@ -1,5 +1,9 @@
 # Un día más · Serie en español
 
+[Explorar el mapa en inglés](https://prisonrecords.github.io/map.html) · [Descargar el mapa](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v1/Legal-Map-Offline.zip) · [Ver TikTok](https://www.tiktok.com/@nomoreprisonforpr)
+
+Extrae el ZIP completo y abre `map.html`. Las líneas pueden representar contratos, registros de empresas o pagos. Abre cada fuente para comprobar la relación.
+
 [English archive](../README.md) · [Películas en inglés](../films/README.md) · [Canal de TikTok](<https://www.tiktok.com/@nomoreprisonforpr>) · [Documentos por estado](../records/README.md)
 
 **Las nueve películas, ahora con narración, texto en pantalla y subtítulos en español.** Sigue el dinero, abre los documentos y revisa lo que cada registro demuestra. Los videos y sus fuentes forman parte de este mismo archivo de GitHub.

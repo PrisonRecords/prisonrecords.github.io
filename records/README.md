@@ -1,5 +1,7 @@
 # Evidence and data
 
+[**Explore the map**](https://prisonrecords.github.io/map.html) · [Download offline ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v1/Legal-Map-Offline.zip) · [Build the Windows app](../desktop/BUILD.md) · [Watch on TikTok](https://www.tiktok.com/@nomoreprisonforpr)
+
 [Archive home](../README.md) · [Films & sources](../films/README.md)
 
 ## Browse by state

@@ -1,5 +1,9 @@
 # Changelog
 
+## December 3, 2026 — Connections map
+
+Explore 17 views, search individual records and inspect sources for each documented link. [Open the map](https://prisonrecords.github.io/map.html) or [download the offline edition and Windows build data](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/map-v1).
+
 ## December 2, 2026 - Spanish edition: Un día más
 
 - Added Spanish versions of all nine films, preserving the 146 source-linked scenes, with Spanish narration, on-screen text, transcripts, source notes, and downloadable SRT/WebVTT captions.

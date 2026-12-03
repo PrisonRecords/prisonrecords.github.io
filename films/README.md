@@ -1,5 +1,7 @@
 # Films & sources
 
+[**Explore the map**](https://prisonrecords.github.io/map.html) · [Download offline ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v1/Legal-Map-Offline.zip) · [Build the Windows app](../desktop/BUILD.md) · [Watch on TikTok](https://www.tiktok.com/@nomoreprisonforpr)
+
 <!-- spanish-editions -->
 **Español:** [Ver las nueve películas en español](../es/README.md).
 <!-- /spanish-editions -->
