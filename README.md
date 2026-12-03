@@ -24,7 +24,9 @@ Choose a state, then open **Evidence for this link** to see what connects the re
 
 ## Watch the investigation
 
-**Start with the new chronological main film:** [English · 4:34](films/main.md) · [Español · 4:27](es/films/main.md). Names, parties, votes and company payments, in date order.
+**Watch on TikTok** · [English · 4:34](https://www.tiktok.com/@nomoreprisonforpr/video/7715074480942419252) · [Español · 4:27](https://www.tiktok.com/@nomoreprisonforpr/video/7715074501268098324)
+
+**Transcripts and sources** · [English · 4:34](films/main.md) · [Español · 4:27](es/films/main.md). Names, parties, votes and company payments, in date order.
 
 [Full named vote](cuts/main-20261202/vote-record.md) · [Company and contribution records](cuts/main-20261202/money-records.json)
 
@@ -34,7 +36,7 @@ Choose a state, then open **Evidence for this link** to see what connects the re
 | LaSalle accounting-fee relationship | [Original MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/money-fee.mp4) | [Court record & qualifications](films/money-fee.md) |
 | Union Parish: 25% accounting authorization | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7714926800089943317) | [Minutes, calculation & qualifications](films/union-quarter.md) |
 | First six TikToks | [Original eight-state series](films/README.md#original-eight-state-series) | [State records](records/README.md) |
-| All 14 published TikToks | [Film catalog](films/README.md) | [Sources and available transcripts](films/README.md) |
+| Published TikToks | [Film catalog](films/README.md) | [Sources and available transcripts](films/README.md) |
 
 <a href="films/money-fee.md"><img src="cover-money-fee.jpg" width="140" alt="LaSalle accounting-fee short"></a>
 <a href="films/union-quarter.md"><img src="cover-union-quarter.jpg" width="140" alt="Union Parish accounting authorization short"></a>

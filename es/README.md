@@ -12,7 +12,7 @@ Extrae el ZIP completo y abre `map.html`. Las líneas pueden representar contrat
 
 **Una cronología más breve y directa:** 4:27, 24 escenas. Orígenes, leyes, nombres, partidos, votos y pagos entre empresas.
 
-[Ver el video y sus fuentes](films/main.md) · [Descargar MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/main-20261202/es.mp4>) · [English version](../films/main.md) · [Votación completa](../cuts/main-20261202/vote-record.md)
+[Ver en TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715074501268098324) · [Transcripción y fuentes](films/main.md) · [Descargar MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/main-20261202/es.mp4>) · [English version](../films/main.md) · [Votación completa](../cuts/main-20261202/vote-record.md)
 
 ## Serie anterior e investigaciones complementarias
 

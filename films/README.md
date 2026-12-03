@@ -12,8 +12,8 @@ Start with the new chronological main film in English or Spanish. The earlier ni
 
 | New main film | Runtime | Video | Sources |
 | --- | --- | --- | --- |
-| English | 4:34 | [MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/main-20261202/en.mp4>) | [24 scenes, names and votes](main.md) |
-| Español | 4:27 | [MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/main-20261202/es.mp4>) | [24 escenas, nombres y votos](../es/films/main.md) |
+| English | 4:34 | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715074480942419252) · [MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/main-20261202/en.mp4>) | [24 scenes, names and votes](main.md) |
+| Español | 4:27 | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715074501268098324) · [MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/main-20261202/es.mp4>) | [24 escenas, nombres y votos](../es/films/main.md) |
 
 ## Earlier films and supporting investigations
 
