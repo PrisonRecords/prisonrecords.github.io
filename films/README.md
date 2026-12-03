@@ -10,9 +10,14 @@
 
 **[One Private Prison Empire. Eight Governors. Follow the Money.](../cuts/empire/README.md)** · New bilingual edition and 24-second shorts. The table below follows the original TikTok timing.
 
-Start with the new chronological main film in English or Spanish. The earlier nine-film series remains available below. Synthetic narration, timestamped transcripts, primary sources and captions accompany the films.
+| TikTok | Full investigation · Investigación completa | 24 s |
+| --- | --- | --- |
+| English | [Watch · 4:58](https://www.tiktok.com/@nomoreprisonforpr/video/7715080012579310869) | [Short](https://www.tiktok.com/@nomoreprisonforpr/video/7715080206964280584) |
+| Español | [Ver · 4:51](https://www.tiktok.com/@nomoreprisonforpr/video/7715080018329718037) | [Resumen](https://www.tiktok.com/@nomoreprisonforpr/video/7715080129357024564) |
 
-| New main film | Runtime | Video | Sources |
+The previous chronological cut is also available in English and Spanish. The earlier nine-film series remains available below. Synthetic narration, timestamped transcripts, primary sources and captions accompany the films.
+
+| Earlier main film | Runtime | Video | Sources |
 | --- | --- | --- | --- |
 | English | 4:34 | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715074480942419252) · [MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/main-20261202/en.mp4>) | [24 scenes, names and votes](main.md) |
 | Español | 4:27 | [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715074501268098324) · [MP4](<https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/main-20261202/es.mp4>) | [24 escenas, nombres y votos](../es/films/main.md) |

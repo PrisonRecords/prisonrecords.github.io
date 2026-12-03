@@ -16,6 +16,11 @@
 
 <a href="https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/en.mp4"><img src="cuts/empire/en.jpg" width="245" alt="Eight governors and the LaSalle network"></a>
 
+| TikTok | Full investigation · Investigación completa | 24 s |
+| --- | --- | --- |
+| English | [Watch · 4:58](https://www.tiktok.com/@nomoreprisonforpr/video/7715080012579310869) | [Short](https://www.tiktok.com/@nomoreprisonforpr/video/7715080206964280584) |
+| Español | [Ver · 4:51](https://www.tiktok.com/@nomoreprisonforpr/video/7715080018329718037) | [Resumen](https://www.tiktok.com/@nomoreprisonforpr/video/7715080129357024564) |
+
 [Watch in English · 4:58](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/en.mp4) · [Ver en español · 4:51](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/es.mp4) · [24-second cuts, captions and credits](cuts/empire/README.md)
 
 What connects these eight states? Compare the contracts, filings and phone services, then see which four companies gave $5,000 each to Jeff Landry’s campaign.
@@ -32,7 +37,7 @@ Choose a state, then open **Evidence for this link** to see what connects the re
 
 ## Watch the investigation
 
-**Watch on TikTok** · [English · 4:34](https://www.tiktok.com/@nomoreprisonforpr/video/7715074480942419252) · [Español · 4:27](https://www.tiktok.com/@nomoreprisonforpr/video/7715074501268098324)
+**Earlier TikTok editions** · [English · 4:34](https://www.tiktok.com/@nomoreprisonforpr/video/7715074480942419252) · [Español · 4:27](https://www.tiktok.com/@nomoreprisonforpr/video/7715074501268098324)
 
 **Transcripts and sources** · [English · 4:34](films/main.md) · [Español · 4:27](es/films/main.md). Names, parties, votes and company payments, in date order.
 

@@ -4,9 +4,11 @@
 
 **[One Private Prison Empire. Eight Governors. Follow the Money.](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/en.mp4)**
 
-Includes a new 24-second opening. The timestamps below follow the pinned TikTok cut. [→ Watch the new edition](../cuts/empire/README.md) · [Créditos / Credits](../cuts/empire/credits.md)
+Includes a new 24-second opening. Add 24 seconds to the times below for the new edition. [→ Watch the new edition](../cuts/empire/README.md) · [Créditos / Credits](../cuts/empire/credits.md)
 
-**Pinned TikTok edition** 4:34 · 24 scenes · synthetic narration.
+[TikTok · Full film](https://www.tiktok.com/@nomoreprisonforpr/video/7715080012579310869) · [24-second cut](https://www.tiktok.com/@nomoreprisonforpr/video/7715080206964280584)
+
+**Earlier TikTok edition** 4:34 · 24 scenes · synthetic narration.
 
 From the origins to the laws, campaign contributions, named votes and company payments. Each scene links its sources and separates documented facts from the remaining gaps.
 

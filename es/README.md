@@ -10,6 +10,8 @@ Extrae el ZIP completo y abre `map.html`. Las líneas pueden representar contrat
 
 ## Un imperio de prisiones privadas. Ocho gobernadores. Sigue el dinero.
 
+[TikTok · Película completa](https://www.tiktok.com/@nomoreprisonforpr/video/7715080018329718037) · [TikTok · 24 segundos](https://www.tiktok.com/@nomoreprisonforpr/video/7715080129357024564)
+
 [Ver la nueva edición · 4:51](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/cuts/empire/es.mp4) · [Versión de 24 segundos, subtítulos y créditos](../cuts/empire/README.md)
 
 ## Empieza por la nueva película principal
