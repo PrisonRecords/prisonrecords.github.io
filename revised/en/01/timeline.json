@@ -1,0 +1,238 @@
+{
+  "duration": 36.2,
+  "narration": [
+    {
+      "key": "meet",
+      "start": 0.25,
+      "end": 2.502,
+      "text": "Meet a politician and a businessman."
+    },
+    {
+      "key": "bribe",
+      "start": 2.75,
+      "end": 6.206,
+      "text": "Money in exchange for a political favor? That's a bribe."
+    },
+    {
+      "key": "wait",
+      "start": 6.75,
+      "end": 7.607,
+      "text": "But wait..."
+    },
+    {
+      "key": "suits",
+      "start": 7.8,
+      "end": 10.943,
+      "text": "Put on a couple of business suits, add three little letters..."
+    },
+    {
+      "key": "business",
+      "start": 11.5,
+      "end": 12.658,
+      "text": "Now it's business!"
+    },
+    {
+      "key": "labels",
+      "start": 13.0,
+      "end": 15.784,
+      "text": "Audits, fees, contracts, loans, consulting..."
+    },
+    {
+      "key": "wardrobe",
+      "start": 19.1,
+      "end": 21.317,
+      "text": "Oh! Time for another wardrobe change."
+    },
+    {
+      "key": "same",
+      "start": 22.4,
+      "end": 25.318,
+      "text": "Different costumes. Same two people. Same money."
+    },
+    {
+      "key": "always",
+      "start": 27.5,
+      "end": 29.35,
+      "text": "And there's always another costume."
+    },
+    {
+      "key": "question",
+      "start": 31.1,
+      "end": 34.131,
+      "text": "So tell me... is it a bribe, or is it a business?"
+    }
+  ],
+  "events": [
+    [
+      12.85,
+      "WORK RELEASE AUDIT",
+      2500
+    ],
+    [
+      14.02,
+      "FEES",
+      2500
+    ],
+    [
+      15.18,
+      "CONTRACTS",
+      3000
+    ],
+    [
+      16.34,
+      "LOANS",
+      4000
+    ],
+    [
+      17.5,
+      "CONSULTING FEE",
+      3000
+    ],
+    [
+      18.62,
+      "SERVICES",
+      5000
+    ],
+    [
+      22.05,
+      "REIMBURSEMENT",
+      1800
+    ],
+    [
+      22.92,
+      "CONTRACTS",
+      2400
+    ],
+    [
+      23.76,
+      "FEES",
+      900
+    ],
+    [
+      24.54,
+      "SERVICES",
+      1500
+    ],
+    [
+      25.24,
+      "PAYMENTS",
+      3200
+    ],
+    [
+      25.9,
+      "REIMBURSEMENT",
+      1800
+    ],
+    [
+      26.5,
+      "CONTRACTS",
+      2400
+    ],
+    [
+      27.04,
+      "FEES",
+      900
+    ],
+    [
+      27.52,
+      "SERVICES",
+      1500
+    ],
+    [
+      27.98,
+      "PAYMENTS",
+      3200
+    ],
+    [
+      28.42,
+      "REIMBURSEMENT",
+      1800
+    ],
+    [
+      28.84,
+      "CONTRACTS",
+      2400
+    ],
+    [
+      29.24,
+      "FEES",
+      900
+    ],
+    [
+      29.62,
+      "SERVICES",
+      1500
+    ],
+    [
+      29.98,
+      "PAYMENTS",
+      3200
+    ],
+    [
+      30.34,
+      "REIMBURSEMENT",
+      1800
+    ],
+    [
+      30.7,
+      "CONTRACTS",
+      2400
+    ],
+    [
+      31.08,
+      "FEES",
+      900
+    ],
+    [
+      31.48,
+      "SERVICES",
+      1500
+    ],
+    [
+      31.9,
+      "PAYMENTS",
+      3200
+    ],
+    [
+      32.35,
+      "REIMBURSEMENT",
+      1800
+    ],
+    [
+      32.8,
+      "CONTRACTS",
+      2400
+    ],
+    [
+      33.25,
+      "FEES",
+      900
+    ],
+    [
+      33.7,
+      "SERVICES",
+      1500
+    ],
+    [
+      34.2,
+      "PAYMENTS",
+      3200
+    ],
+    [
+      34.7,
+      "REIMBURSEMENT",
+      1800
+    ],
+    [
+      35.2,
+      "CONTRACTS",
+      2400
+    ],
+    [
+      35.7,
+      "FEES",
+      900
+    ]
+  ],
+  "score_note": "Fictional arcade score, not a legal or procurement threshold."
+}

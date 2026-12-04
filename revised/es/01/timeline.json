@@ -1,0 +1,238 @@
+{
+  "duration": 36.2,
+  "narration": [
+    {
+      "key": "meet",
+      "start": 0.25,
+      "end": 1.893,
+      "text": "Un pol\u00edtico y un empresario."
+    },
+    {
+      "key": "bribe",
+      "start": 2.75,
+      "end": 5.843,
+      "text": "\u00bfDinero a cambio de un favor pol\u00edtico? Eso es un soborno."
+    },
+    {
+      "key": "wait",
+      "start": 6.75,
+      "end": 7.606,
+      "text": "Pero espera..."
+    },
+    {
+      "key": "suits",
+      "start": 7.8,
+      "end": 10.038,
+      "text": "Dos trajes de negocios, tres letritas..."
+    },
+    {
+      "key": "business",
+      "start": 11.5,
+      "end": 12.609,
+      "text": "\u00a1Ahora es negocio!"
+    },
+    {
+      "key": "labels",
+      "start": 13,
+      "end": 16.243,
+      "text": "Auditor\u00edas, cuotas, contratos, pr\u00e9stamos, consultor\u00edas..."
+    },
+    {
+      "key": "wardrobe",
+      "start": 19.1,
+      "end": 20.785,
+      "text": "\u00a1Uy! Hora de cambiarse de traje."
+    },
+    {
+      "key": "same",
+      "start": 22.4,
+      "end": 25.643,
+      "text": "Distintos trajes. Las mismas dos personas. El mismo dinero."
+    },
+    {
+      "key": "always",
+      "start": 27.5,
+      "end": 29.079,
+      "text": "Y siempre hay otro disfraz."
+    },
+    {
+      "key": "question",
+      "start": 31.1,
+      "end": 33.041,
+      "text": "Dime... \u00bfes un soborno o es un negocio?"
+    }
+  ],
+  "events": [
+    [
+      12.85,
+      "AUDITOR\u00cdA DE TRABAJO PENITENCIARIO",
+      2500
+    ],
+    [
+      14.02,
+      "CUOTAS",
+      2500
+    ],
+    [
+      15.18,
+      "CONTRATOS",
+      3000
+    ],
+    [
+      16.34,
+      "PR\u00c9STAMOS",
+      4000
+    ],
+    [
+      17.5,
+      "HONORARIOS DE CONSULTOR\u00cdA",
+      3000
+    ],
+    [
+      18.62,
+      "SERVICIOS",
+      5000
+    ],
+    [
+      22.05,
+      "REEMBOLSOS",
+      1800
+    ],
+    [
+      22.92,
+      "CONTRATOS",
+      2400
+    ],
+    [
+      23.76,
+      "CUOTAS",
+      900
+    ],
+    [
+      24.54,
+      "SERVICIOS",
+      1500
+    ],
+    [
+      25.24,
+      "PAGOS",
+      3200
+    ],
+    [
+      25.9,
+      "REEMBOLSOS",
+      1800
+    ],
+    [
+      26.5,
+      "CONTRATOS",
+      2400
+    ],
+    [
+      27.04,
+      "CUOTAS",
+      900
+    ],
+    [
+      27.52,
+      "SERVICIOS",
+      1500
+    ],
+    [
+      27.98,
+      "PAGOS",
+      3200
+    ],
+    [
+      28.42,
+      "REEMBOLSOS",
+      1800
+    ],
+    [
+      28.84,
+      "CONTRATOS",
+      2400
+    ],
+    [
+      29.24,
+      "CUOTAS",
+      900
+    ],
+    [
+      29.62,
+      "SERVICIOS",
+      1500
+    ],
+    [
+      29.98,
+      "PAGOS",
+      3200
+    ],
+    [
+      30.34,
+      "REEMBOLSOS",
+      1800
+    ],
+    [
+      30.7,
+      "CONTRATOS",
+      2400
+    ],
+    [
+      31.08,
+      "CUOTAS",
+      900
+    ],
+    [
+      31.48,
+      "SERVICIOS",
+      1500
+    ],
+    [
+      31.9,
+      "PAGOS",
+      3200
+    ],
+    [
+      32.35,
+      "REEMBOLSOS",
+      1800
+    ],
+    [
+      32.8,
+      "CONTRATOS",
+      2400
+    ],
+    [
+      33.25,
+      "CUOTAS",
+      900
+    ],
+    [
+      33.7,
+      "SERVICIOS",
+      1500
+    ],
+    [
+      34.2,
+      "PAGOS",
+      3200
+    ],
+    [
+      34.7,
+      "REEMBOLSOS",
+      1800
+    ],
+    [
+      35.2,
+      "CONTRATOS",
+      2400
+    ],
+    [
+      35.7,
+      "CUOTAS",
+      900
+    ]
+  ],
+  "score_note": "Fictional arcade score, not a legal or procurement threshold."
+}
