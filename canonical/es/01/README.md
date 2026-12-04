@@ -10,7 +10,7 @@
 
 **00:37** · 1080×1920 · Narración sintética
 
-No social publication recorded / Sin publicación social registrada
+[Live / Publicado](https://www.tiktok.com/@nomoreprisonforpr/video/7715277538855079175)
 
 No social publication recorded / Sin publicación social registrada
 
