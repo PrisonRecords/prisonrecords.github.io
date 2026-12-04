@@ -1,0 +1,252 @@
+{
+  "as_of": "2026-12-03",
+  "scope_en": "Selected three-law audit; not a census of the governor’s term or proof of motive or personal income.",
+  "scope_es": "Auditoría de tres leyes seleccionadas; no es un censo del mandato ni prueba de motivo o ingreso personal.",
+  "governor_party_source": "https://www.nga.org/governors/louisiana/",
+  "laws": [
+    {
+      "id": "2025-act398",
+      "act": 398,
+      "year": 2025,
+      "bill": "HB693",
+      "sponsor": "Mark Wright",
+      "sponsor_party": "Republican",
+      "governor": "Jeff Landry",
+      "governor_party": "Republican",
+      "governor_action": "signed",
+      "signed_date": "2025-06-20",
+      "effective_date": {
+        "date": "2025-06-20",
+        "scope_en": "Section1 provisions discussed here and the other sections specified by Section8(B). Section2 has a different commencement rule tied to Act640 of2024.",
+        "scope_es": "Disposiciones de la Sección1 aquí tratadas y otras señaladas en la Sección8(B). La Sección2 tiene una regla distinta ligada a la Ley640 de2024."
+      },
+      "changes": [
+        {
+          "statute": "R.S.18:1482(B)",
+          "pages": "3",
+          "before_en": "No equivalent express interpretive direction in this section. This does not imply that general strict-construction doctrine did not exist.",
+          "after_en": "Expressly requires narrow, strict interpretation of this chapter, ambiguity in favor of an accused person, and no interpretive deference to the enforcing agency.",
+          "before_es": "Esta sección no contenía la misma instrucción expresa. Eso no niega la existencia previa de doctrinas generales de interpretación estricta.",
+          "after_es": "Exige interpretar este capítulo estrictamente, resolver ambigüedades a favor del acusado y no dar deferencia interpretativa al organismo ejecutor."
+        },
+        {
+          "statute": "R.S.18:1511.4(C)(3)",
+          "pages": "74",
+          "before_en": "No equivalent candidate-specific definition of undue burden.",
+          "after_en": "Inquiry of a candidate over objection qualifies as undue burden if investigators have not exhausted other sources, cannot establish personal knowledge of relevant information, or cannot show uniquely available relevant information.",
+          "before_es": "No existía esta definición específica de carga indebida para candidatos.",
+          "after_es": "Interrogar a un candidato que objeta constituye carga indebida si no se agotaron otras fuentes, no se acredita conocimiento personal relevante o no se demuestra que esa información solo puede obtenerse de él."
+        },
+        {
+          "statute": "R.S.18:1511.4.2;1511.5",
+          "pages": "75–77",
+          "before_en": "Subpoenas and judicial enforcement already existed.",
+          "after_en": "Adds detailed subpoena procedures, balancing information importance against burden and a conference before court enforcement; revises civil-proceeding notice and response procedures. Courts retain compliance and contempt powers.",
+          "before_es": "Ya existían citaciones y mecanismos judiciales de cumplimiento.",
+          "after_es": "Añade reglas detalladas, ponderación de importancia y carga, y una reunión previa a exigir cumplimiento judicial; modifica aviso y respuesta en el procedimiento civil. Los tribunales conservan sus poderes."
+        }
+      ],
+      "purpose_en": "The statute expressly invokes political speech, due process, transparency and corruption prevention.",
+      "purpose_es": "El texto invoca expresión política, debido proceso, transparencia y prevención de corrupción.",
+      "limits_en": "No particular blocked case, legalized personal use of campaign funds or benefit to Landry is established. Voluntary candidate answers remain possible. Do not confuse this Title18 law with the separate Title42 ethics rules.",
+      "limits_es": "No se demuestra un caso bloqueado, legalización del uso personal de fondos ni beneficio para Landry. Siguen siendo posibles respuestas voluntarias. No confundir esta norma del Título18 con reglas éticas del Título42.",
+      "votes": {
+        "house": {
+          "yes": 55,
+          "no": 42,
+          "absent": 8,
+          "yes_party": {
+            "R": 50,
+            "D": 5
+          },
+          "no_party": {
+            "R": 20,
+            "D": 21,
+            "unresolved": 1
+          }
+        },
+        "senate": {
+          "yes": 31,
+          "no": 6,
+          "absent": 2,
+          "yes_party": {
+            "R": 22,
+            "D": 9
+          },
+          "no_party": {
+            "R": 5,
+            "D": 1
+          }
+        }
+      },
+      "history_url": "https://www.legis.la.gov/legis/BillInfo.aspx?b=HB693&s=25rs",
+      "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1426028",
+      "text_file": "sources/act398-2025.pdf",
+      "house_roll_file": "sources/act398-house-vote.pdf",
+      "senate_roll_file": "sources/act398-senate-vote.pdf",
+      "sponsor_party_url": "https://house.louisiana.gov/H_PDFdocs/HouseMembership_History_CURRENT.pdf#page=311"
+    },
+    {
+      "id": "2026-act417",
+      "act": 417,
+      "year": 2026,
+      "bill": "SB292",
+      "sponsor": "Jeremy Stine",
+      "sponsor_party": "Republican",
+      "governor": "Jeff Landry",
+      "governor_party": "Republican",
+      "governor_action": "signed",
+      "signed_date": "2026-05-28",
+      "effective_date": {
+        "date": "2026-05-28",
+        "scope_en": "Entire Act.",
+        "scope_es": "Toda la ley."
+      },
+      "changes": [
+        {
+          "statute": "Old R.S.49:220.24(C)(3),(C)(4),(K)",
+          "pages": "4,7",
+          "before_en": "Specified mandatory complaint-investigation/recommendation, possible-crime reporting/cooperation and credible-fraud/corruption notification duties.",
+          "after_en": "Deletes those specified duties. General investigative authority, prevention and complaint receipt, joint investigations and ethics complaints remain.",
+          "before_es": "Deberes específicos de investigar/recomendar, informar/cooperar ante posibles delitos y avisar ante información creíble de fraude o corrupción.",
+          "after_es": "Elimina esos deberes específicos. Permanecen facultades generales, prevención, recepción de quejas, investigaciones conjuntas y quejas éticas."
+        },
+        {
+          "statute": "R.S.49:220.23",
+          "pages": "2–3",
+          "before_en": "Two-year prior elective/party-office bar; inspector-general credential due within one year; six-month vacancy succession rule.",
+          "after_en": "Removes those rules. Governor appointment with Senate consent, six-year term, majority consent of each legislative chamber for removal, in-service political-office ban and four-year postservice restriction remain.",
+          "before_es": "Restricción por cargo electivo/partidario en los dos años previos; certificación exigida dentro del primer año; sucesión tras vacancia de seis meses.",
+          "after_es": "Elimina esas reglas. Conserva confirmación senatorial, mandato de seis años, aprobación legislativa para remover y restricciones políticas durante y después del cargo."
+        },
+        {
+          "statute": "R.S.49:220.24(B),(D),(F),(N); repeal49:220.26",
+          "pages": "3–7",
+          "before_en": "Broad investigation powers, reporting, agency-response opportunity, judge-approved subpoenas and a 72-hour judicial decision deadline; reserve-investigator provision.",
+          "after_en": "Revises purposes toward efficiency/modernization; relocates/revises reports and agency response; retains subpoenas but removes the 72-hour deadline; adds reasonably necessary professional-service contracting without public bid; repeals reserve-investigator provision.",
+          "before_es": "Facultades amplias, informes, oportunidad de respuesta, citaciones aprobadas judicialmente con decisión en72horas; figura de investigador de reserva.",
+          "after_es": "Reorienta fines hacia eficiencia/modernización; reubica/revisa informes y respuesta; conserva citaciones pero elimina el plazo de72horas; permite servicios profesionales razonablemente necesarios sin licitación; deroga la figura de reserva."
+        }
+      ],
+      "correction_en": "The office had no arrest powers before or after this Act. The prohibition moves to a separate sentence on page7. Annual reporting and prepublication agency response already existed; pages4–5 relocate/revise them. They are not newly created duties.",
+      "correction_es": "La oficina no tenía poder de arresto antes ni después. La prohibición pasa a otra oración en la página7. Ya existían informes anuales y respuesta de la agencia antes de publicar; las páginas4–5 los reubican/revisan. No son deberes nuevos.",
+      "purpose_en": "Eliminating waste, improving efficiency and modernizing operations are stated purposes. Professional standards and core investigative powers remain.",
+      "purpose_es": "Eliminar despilfarro, mejorar eficiencia y modernizar operaciones son fines expresos. Permanecen normas profesionales y facultades básicas.",
+      "limits_en": "No actual stopped referral, improper appointment, favored contract, personal gain or corrupt motive is established. Statutory hotline wording changes do not prove an operational shutdown.",
+      "limits_es": "No se demuestra aviso omitido, nombramiento indebido, contrato favorecido, ganancia personal ni motivo corrupto. Cambiar la redacción sobre una línea de denuncias no demuestra su cierre real.",
+      "votes": {
+        "house": {
+          "yes": 96,
+          "no": 0,
+          "absent": 9,
+          "yes_party": {
+            "R": 66,
+            "D": 29,
+            "unresolved": 1
+          },
+          "no_party": {}
+        },
+        "senate": {
+          "yes": 36,
+          "no": 0,
+          "absent": 3,
+          "yes_party": {
+            "R": 27,
+            "D": 9
+          },
+          "no_party": {}
+        }
+      },
+      "history_url": "https://www.legis.la.gov/legis/BillInfo.aspx?i=250708",
+      "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1478361",
+      "text_file": "sources/act417-2026.pdf",
+      "house_roll_file": "sources/act417-house-vote.pdf",
+      "senate_roll_file": "sources/act417-senate-vote.pdf",
+      "sponsor_party_url": "https://senate.la.gov/smembers?ID=27"
+    },
+    {
+      "id": "2026-act755",
+      "act": 755,
+      "year": 2026,
+      "bill": "SB300",
+      "sponsor": "Beth Mizell",
+      "sponsor_party": "Republican",
+      "governor": "Jeff Landry",
+      "governor_party": "Republican",
+      "governor_action": "signed",
+      "signed_date": "2026-06-02",
+      "effective_date": {
+        "date": "2026-06-02",
+        "scope_en": "Entire Act.",
+        "scope_es": "Toda la ley."
+      },
+      "changes": [
+        {
+          "statute": "R.S.39:1597",
+          "pages": "6",
+          "before_en": "Sole-source list named required supplies, services or major repairs.",
+          "after_en": "Expressly adds consulting and social services. Under regulations, chief procurement officer or designee above procurement-officer level must still determine in writing that only one source can provide the required item/service.",
+          "before_es": "La lista de fuente única señalaba suministros, servicios o reparaciones mayores.",
+          "after_es": "Añade expresamente consultoría y servicios sociales. Bajo reglamentos, el funcionario competente o delegado autorizado aún debe determinar por escrito que solo hay una fuente para la necesidad concreta."
+        },
+        {
+          "statute": "R.S.39:1594(C)(3);39:1600.2;39:1556",
+          "pages": "2,5–6",
+          "before_en": "Local newspaper advertisement for a single budget unit was mandatory; invitation-to-negotiate definition already required competitive sealed replies.",
+          "after_en": "Makes that local advertisement discretionary; adds fiscal-intermediary services to negotiation categories; expressly makes solicitation records public after award subject other legal exemptions. Negotiation still involves competitive replies.",
+          "before_es": "Publicidad local en periódico obligatoria para una sola unidad presupuestaria; negociación ya definida mediante respuestas competitivas selladas.",
+          "after_es": "Vuelve discrecional ese aviso local; añade servicios de intermediario fiscal; declara públicos los registros tras adjudicar, salvo excepciones legales. La negociación sigue incluyendo respuestas competitivas."
+        },
+        {
+          "statute": "R.S.39:1619; IT review provisions;39:1630,1691–1692",
+          "pages": "2–4,8–10",
+          "before_en": "Enumerated social-service definitions and IT support-team requirements; procurement judicial-review provisions.",
+          "after_en": "Adds support staff with specialized training linked to the underlying social-service objectives; removes designated IT team requirements while retaining other approvals; specifies appellate review and new timing rules.",
+          "before_es": "Definiciones específicas de servicios sociales y requisitos de equipos de revisión informática; revisión judicial de compras.",
+          "after_es": "Añade personal de apoyo especializado vinculado al objetivo social; elimina determinados requisitos de equipos informáticos, manteniendo otras aprobaciones; precisa revisión en apelación y plazos."
+        }
+      ],
+      "purpose_en": "Procurement administration and modernization are plausible purposes; the enacted mechanism does not establish actual savings or an improper motive.",
+      "purpose_es": "Administración y modernización de compras son fines plausibles; el mecanismo no demuestra ahorro real ni motivo indebido.",
+      "limits_en": "Not every contract can avoid competition; not every staffing arrangement qualifies as social services. No named beneficiary, related-party award, personal profit or payoff is established. A stronger claim needs justification, award, ownership and payment records.",
+      "limits_es": "No todo contrato puede omitir competencia ni todo personal califica como servicio social. No se prueba beneficiario, contrato relacionado, ganancia personal ni pago indebido. Se necesitan justificación, adjudicación, propiedad y pagos.",
+      "votes": {
+        "house": {
+          "yes": 95,
+          "no": 0,
+          "absent": 10,
+          "yes_party": {
+            "R": 68,
+            "D": 26,
+            "unresolved": 1
+          },
+          "no_party": {}
+        },
+        "senate": {
+          "yes": 34,
+          "no": 0,
+          "absent": 5,
+          "yes_party": {
+            "R": 25,
+            "D": 9
+          },
+          "no_party": {}
+        }
+      },
+      "history_url": "https://legis.la.gov/legis/BillInfo.aspx?i=250734",
+      "text_url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1479404",
+      "text_file": "sources/act755-2026.pdf",
+      "house_roll_file": "sources/act755-house-vote.pdf",
+      "senate_roll_file": "sources/act755-senate-vote.pdf",
+      "sponsor_party_url": "https://senate.la.gov/smembers?ID=12"
+    }
+  ],
+  "counterexample": {
+    "instrument": "Executive Order24-115",
+    "date": "2024-07-29",
+    "url": "https://gov.louisiana.gov/assets/ExecutiveOrders/2024/JML-Executive-Order-115.pdf",
+    "sections": "2–4,7",
+    "en": "Covered line-item appropriations require recipient/related-official information, approval before disbursement, quarterly monitoring, specified payment stops and potential recovery of unspent funds. Section7 exclusions and exceptions to return requirements matter. These are oversight requirements, not proof they were enforced in every case.",
+    "es": "Las asignaciones cubiertas requieren información del receptor y funcionarios relacionados, aprobación previa al desembolso, seguimiento trimestral, suspensión en ciertos supuestos y posible devolución de fondos sin gastar. Importan las exclusiones de la Sección7 y excepciones a la devolución. Son requisitos de control, no prueba de aplicación en cada caso."
+  }
+}

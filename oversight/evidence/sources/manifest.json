@@ -1,0 +1,68 @@
+{
+  "retrieved": "2026-12-03",
+  "documents": [
+    {
+      "file": "sources/act398-2025.pdf",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1426028",
+      "bytes": 401654,
+      "sha256": "0ea0e23b259594b6a2d7bec7c7323b80cc875a0b4fe441174652e9947d45bf9c",
+      "pages": 85
+    },
+    {
+      "file": "sources/act417-2026.pdf",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1478361",
+      "bytes": 82149,
+      "sha256": "54e20ef86cb12a1b310d8d478ea6701cbd07d0d6c76bcb9ee79fd00fece95640",
+      "pages": 8
+    },
+    {
+      "file": "sources/act755-2026.pdf",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1479404",
+      "bytes": 82506,
+      "sha256": "9c6b120facd6a3739ad5ed2ec6ab718bbb94209616488f5e9bc6484ddd06d8c3",
+      "pages": 11
+    },
+    {
+      "file": "sources/act398-house-vote.pdf",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1424367",
+      "bytes": 31218,
+      "sha256": "bd2a1800d42a750e0e71d7e3e4eab3e73246ac3a1c66d1cfa55784191185a4c4",
+      "pages": 1
+    },
+    {
+      "file": "sources/act398-senate-vote.pdf",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1423368",
+      "bytes": 30794,
+      "sha256": "1ec3210a8156c5a12e03636bdfc9978dff508ae2c5435f9deb9610cd3d795a5f",
+      "pages": 1
+    },
+    {
+      "file": "sources/act417-house-vote.pdf",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1471031",
+      "bytes": 30179,
+      "sha256": "1986211c986e5ca589168f39266af02f4c7068d44cd3b1b63b624362cf77b89d",
+      "pages": 1
+    },
+    {
+      "file": "sources/act417-senate-vote.pdf",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1473564",
+      "bytes": 29866,
+      "sha256": "8aee8098911adede6a0b3e02eae13fd7a33ad0de2a3f206c84b21abf414bbb68",
+      "pages": 1
+    },
+    {
+      "file": "sources/act755-house-vote.pdf",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1479334",
+      "bytes": 30728,
+      "sha256": "d6dfe596c9236bf2031368885fb1813cf5006710c2131ee632478f349fa5d56c",
+      "pages": 1
+    },
+    {
+      "file": "sources/act755-senate-vote.pdf",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1478976",
+      "bytes": 30448,
+      "sha256": "a900bb494004dcebbcf14d53944c0ce18d974c3e2f8827abc5bf5632d5d2df43",
+      "pages": 1
+    }
+  ]
+}

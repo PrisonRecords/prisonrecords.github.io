@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 — Oversight and federal power / Supervisión y poder federal
+
+Added twelve bilingual short videos in two three-part units, with captions, transcripts, source ledgers and reviewed public evidence. The five units contain 17, 5, 7, 3 and 3 parts per language. Earlier media, manifests and unit files are preserved byte-for-byte.
+
+[Oversight](oversight/README.md) · [Federal power](power/README.md) · [Course guide](WATCH.md)
+
 ## 2026-12-03 — Louisiana: seven bilingual parts
 
 Added fourteen new videos with captions, transcripts, original-source links and reviewed evidence on contracting, challenges, affiliated companies and ethics oversight. Organized one course into English and Spanish tracks with three numbered units. Preserved all Foundations and Case Files media and their original manifests, the original extended film, and existing state records including the Terrebonne update.

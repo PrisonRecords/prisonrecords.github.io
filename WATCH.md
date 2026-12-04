@@ -4,12 +4,15 @@
 
 ## Two language tracks, one course
 
-Choose English or Español and follow the three units in order. Each unit keeps its own existing episode numbers. If you have already watched Foundations and Case Files, start the new Louisiana unit.
+Choose English or Español and follow the five units in order. Each unit keeps its own existing episode numbers. If you have already watched Foundations and Case Files, continue with Louisiana, then the new oversight and federal-power units.
 
-| Track | Unit 1 · Foundations | Unit 2 · Case Files | Unit 3 · Louisiana |
+| Unit | Parts per language | English | Español |
 | --- | --- | --- | --- |
-| English | [17 lessons](course/en/README.md) | [5 cases](cases/en/README.md) | [7 new parts](landry/en/README.md) |
-| Español | [17 lecciones](course/es/README.md) | [5 casos](cases/es/README.md) | [7 partes nuevas](landry/es/README.md) |
+| 1 · Foundations | 17 | [Index](course/en/README.md) | [Índice](course/es/README.md) |
+| 2 · Case Files | 5 | [Index](cases/en/README.md) | [Índice](cases/es/README.md) |
+| 3 · Louisiana | 7 | [Index](landry/en/README.md) | [Índice](landry/es/README.md) |
+| 4 · NEW · Oversight | 3 | [Index](oversight/en/README.md) | [Índice](oversight/es/README.md) |
+| 5 · NEW · Federal power | 3 | [Index](power/en/README.md) | [Índice](power/es/README.md) |
 
 ## Find the unit you need
 
@@ -33,6 +36,17 @@ Watch each unit in numbered order. Every episode links to the next part, the sam
 | 6/7 | The new gate. His open case. | [English](landry/en/06/README.md) · [Español](landry/es/06/README.md) | [15](course/en/15/README.md) · [17](course/en/17/README.md) |
 | 7/7 | His financial stake is documented | [English](landry/en/07/README.md) · [Español](landry/es/07/README.md) | [7](course/en/07/README.md) · [8](course/en/08/README.md) · [9](course/en/09/README.md) · [12](course/en/12/README.md) |
 
+## New units · Unidades nuevas
+
+| Unit | Part | English | Español |
+| --- | --- | --- | --- |
+| oversight | 1/3 | [How campaign investigations changed](oversight/en/01/README.md) | [Parte 1](oversight/es/01/README.md) |
+| oversight | 2/3 | [The watchdog’s deleted duty](oversight/en/02/README.md) | [Parte 2](oversight/es/02/README.md) |
+| oversight | 3/3 | [The expanded sole-source route](oversight/en/03/README.md) | [Parte 3](oversight/es/03/README.md) |
+| power | 1/3 | [Map the interests before judging the dispute](power/en/01/README.md) | [Parte 1](power/es/01/README.md) |
+| power | 2/3 | [When the president threatened contracts](power/en/02/README.md) | [Parte 2](power/es/02/README.md) |
+| power | 3/3 | [One law, two financial stakes](power/en/03/README.md) | [Parte 3](power/es/03/README.md) |
+
 ## Foundations topic map
 
 | Parts | Topic | English | Español |
@@ -53,4 +67,4 @@ Watch each unit in numbered order. Every episode links to the next part, the sam
 
 [Original extended film — preserved publicly](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) · [Original transcript and sources](films/feature.md) · [Earlier editions](films/archive.md) · [Ediciones anteriores](es/archive.md)
 
-The two language tracks and three units organize the current selection. The original and older media remain available; no old video is replaced by this release.
+The two language tracks and five units organize the current selection. The original and older media remain available; no old video is replaced by this release.

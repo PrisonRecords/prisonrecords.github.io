@@ -1,0 +1,178 @@
+{
+  "FED-FEC-TYPE": {
+    "title": "FEC America PAC, 2024 cycle",
+    "url": "https://www.fec.gov/data/committee/C00879510/?cycle=2024",
+    "date": "2024",
+    "claim": "Independent-expenditure-only committee C00879510.",
+    "limitations": "Committee aggregates are not one donor’s total.",
+    "location": "Committee overview, 2024 cycle"
+  },
+  "FED-FEC-REPORT": {
+    "title": "FEC October quarterly filing",
+    "url": "https://docquery.fec.gov/pdf/929/202410159698270929/202410159698270929.pdf",
+    "date": "2024-10-15",
+    "claim": "Reports Musk contributions and outside spending supporting Trump.",
+    "limitations": "A reported committee contribution is not Trump’s personal income.",
+    "location": "Schedule A, pages 6–8; Schedule E, pages 174–175"
+  },
+  "FED-TESLA": {
+    "title": "Tesla April 30, 2025 Form 10-K/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925042659/tm252787d2_10ka.htm",
+    "date": "2025-04-30",
+    "claim": "Company roles and a dated Tesla beneficial-ownership disclosure.",
+    "limitations": "Ownership table is as of December 31, 2024; it includes options.",
+    "location": "Item 10, director biography; Item 12, ownership table and footnote 1"
+  },
+  "FED-TMTG-TRUST": {
+    "title": "SEC Form 3, trust, signed December 27, 2024",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000147450624000292/xslF345X02/primary_doc.xml",
+    "date": "2024-12-27",
+    "claim": "114,750,000 Trump Media shares held by the trust; Trump sole beneficiary.",
+    "limitations": "Separate family trustee has sole voting and investment power; identity not stated here.",
+    "location": "Event date December 17, 2024; footnote 1"
+  },
+  "FED-OGE": {
+    "title": "Trump annual disclosure released June 13, 2025",
+    "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf",
+    "date": "2025-06-13",
+    "claim": "Trust owns 99% of DJT Holdings LLC and all of its 1% managing-member owner.",
+    "limitations": "Ownership is not a payment; link the official PDF without mirroring incidental personal data.",
+    "location": "PDF page 151; Schedule 1 for Part 2, internal page 3 of 26, lines 31–32"
+  },
+  "FED-OGE-RELEASE": {
+    "title": "OGE announcement, June 13, 2025",
+    "url": "https://extapps2.oge.gov/web/oge.nsf/Resources/Available%2BNow%3A%2BThe%2BPresident%E2%80%99s%2Band%2BVice%2BPresident%E2%80%99s%2Bcertified%2Bannual%2Bfinancial%2Bdisclosure%2Breports",
+    "date": "2025-06-13",
+    "claim": "Official release identifies the relevant disclosure.",
+    "limitations": "Do not substitute the different annual report signed June 2026.",
+    "location": "June 13, 2025 official announcement"
+  },
+  "FED-X-STRUCTURE": {
+    "title": "European Commission decision, official House-hosted copy",
+    "url": "https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/2026-01/ACT_part1.pdf",
+    "date": "2025-03-28",
+    "claim": "X Corp. and X.AI Corp. share ultimate parent X.AI Holdings Corp.",
+    "limitations": "Historical corporate notification in an official retrospective record; not direct parentage between sisters.",
+    "location": "Paragraph 40(a)–(d), corporate notification of May 1, 2025"
+  },
+  "FED-NASA": {
+    "title": "NASA human-lander award, April 16, 2021",
+    "url": "https://www.nasa.gov/news-release/as-artemis-moves-forward-nasa-picks-spacex-to-land-next-americans-on-moon/",
+    "date": "2021-04-16",
+    "claim": "NASA selected SpaceX for a $2.89 billion milestone-based human-lander award.",
+    "limitations": "Total award value is not obligations, outlays, or personal income.",
+    "location": "Release 21-042, April 16, 2021"
+  },
+  "FED-WH-DEPARTURE": {
+    "title": "White House May 30 departure event",
+    "url": "https://www.whitehouse.gov/gallery/president-trump-participates-in-a-press-conference-with-departing-doge-adviser-elon-musk/",
+    "date": "2025-05-30",
+    "claim": "Official departure event for adviser Musk.",
+    "limitations": "This does not establish that he was a formal DOGE administrator.",
+    "location": "Official event description, May 30, 2025"
+  },
+  "FED-DOGE": {
+    "title": "May 30 presidential transcript, DCPD-202500648",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202500648/pdf/DCPD-202500648.pdf",
+    "date": "2025-05-30",
+    "claim": "Contemporaneous presidential transcript identifies White House senior adviser Musk.",
+    "limitations": "Published June 2; event May 30.",
+    "location": "May 30 event; transcript released June 2"
+  },
+  "FED-CBS": {
+    "title": "Original CBS interview reporting",
+    "url": "https://www.cbsnews.com/news/elon-musk-disappointed-by-trump-big-beautiful-bill-doge/",
+    "date": "2025-05-27",
+    "claim": "Original interview source for the stated objection.",
+    "limitations": "Publication date, not necessarily recording date; minimal paraphrase only.",
+    "location": "Original interview report, first published May 27, 2025"
+  },
+  "FED-REUTERS-MAY": {
+    "title": "Reuters May 28 interview report",
+    "url": "https://www.reuters.com/world/us/musk-criticizes-trump-tax-bill-cant-be-both-big-beautiful-2025-05-28/",
+    "date": "2025-05-28",
+    "claim": "Corroborates Musk’s stated deficit objection published May 27.",
+    "limitations": "Statement about motive, not proof of private motive.",
+    "location": "Report dated May 28, 2025"
+  },
+  "FED-TRUMP-JUNE5": {
+    "title": "June 5 presidential transcript, DCPD-202500661",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202500661/pdf/DCPD-202500661.pdf",
+    "date": "2025-06-05",
+    "claim": "Trump attributes the dispute to EV incentives.",
+    "limitations": "Attribution only; this passage does not document the later contract threat.",
+    "location": "Printed page 8; former senior adviser and legislative agenda discussion"
+  },
+  "FED-CONG-RECORD": {
+    "title": "June 5 Congressional Record",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-2025-06-05/pdf/CREC-2025-06-05.pdf",
+    "date": "2025-06-05",
+    "claim": "Rep. Stansbury contemporaneously quotes June 3 criticism and Trump’s June 5 contract threat.",
+    "limitations": "Primary record of a congressional quotation; original posts were not directly readable. Other speech allegations are not adopted.",
+    "location": "Printed pages H2501–H2502; Rep. Melanie Stansbury’s contemporaneous quotation"
+  },
+  "FED-REUTERS-JUNE": {
+    "title": "Reuters June 5 dispute report, updated June 6 UTC",
+    "url": "https://www.reuters.com/world/us/trump-blames-musks-criticism-decision-cut-ev-tax-credits-2025-06-05/",
+    "date": "2025-06-05",
+    "claim": "Independent corroboration of the threat and Musk’s competing explanation.",
+    "limitations": "Secondary reporting used because original social content was inaccessible.",
+    "location": "June 5 events; report updated June 6 UTC"
+  },
+  "FED-REUTERS-TIMELINE": {
+    "title": "Reuters dated timeline, updated July 7",
+    "url": "https://www.reuters.com/business/autos-transportation/disgusting-abomination-crazy-trump-musk-social-media-brawl-2025-06-05/",
+    "date": "2025-07-07",
+    "claim": "Dates June 3 criticism and June 5 escalation.",
+    "limitations": "Updated timeline; original social content inaccessible.",
+    "location": "June 3 and June 5 entries; timeline updated July 7, 2025"
+  },
+  "FED-LAW": {
+    "title": "Public Law 119-21, July 4, 2025",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf",
+    "date": "2025-07-04",
+    "claim": "Sections 70502 and 90003 connect EV-credit termination and ICE detention appropriation in one law.",
+    "limitations": "Appropriation is not an award or outlay. No traced transfer between these provisions is established.",
+    "location": "Section 70502, 139 Stat.250; section 90003, 139 Stat.358–359"
+  },
+  "FED-IRS": {
+    "title": "IRS August 21, 2025 FAQs",
+    "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+    "date": "2025-08-21",
+    "claim": "New clean-vehicle credit unavailable for vehicles acquired after September 30, 2025.",
+    "limitations": "Acquisition cutoff differs from delivery and tax filing date.",
+    "location": "FAQs 1–3, August 21, 2025"
+  },
+  "FED-HOUSE": {
+    "title": "House final roll 190, July 3, 2025",
+    "url": "https://clerk.house.gov/Votes/2025190",
+    "date": "2025-07-03",
+    "claim": "218 Republican yes; 2 Republican no; 212 Democratic no.",
+    "limitations": "Fitzpatrick and Massie were Republican no votes.",
+    "location": "Final roll 190, July 3, 2025"
+  },
+  "FED-SENATE": {
+    "title": "Senate final roll 372, July 1, 2025",
+    "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm",
+    "date": "2025-07-01",
+    "claim": "50–50; Vice President yes. Cassidy and Kennedy yes; Collins, Paul, Tillis no.",
+    "limitations": "All 50 senator yes votes were Republican; three Republicans dissented.",
+    "location": "Passage roll 372, July 1, 2025"
+  },
+  "FED-CXW-AUG": {
+    "title": "CoreCivic second-quarter release, August 6, 2025",
+    "url": "https://ir.corecivic.com/news-releases/news-release-details/corecivic-reports-second-quarter-2025-financial-results",
+    "date": "2025-08-06",
+    "claim": "CoreCivic forecast greater facility use and contract opportunities from new funding and policy.",
+    "limitations": "Company forecast, not an award or receipt. Second-quarter results predate enactment.",
+    "location": "CEO remarks and financial-guidance qualifications, August 6, 2025"
+  },
+  "FED-TRUMP-JUNE6": {
+    "title": "June 6 presidential transcript, DCPD-202500664",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202500664/pdf/DCPD-202500664.pdf",
+    "date": "2025-06-06",
+    "claim": "Asked about the prior day’s contract-cut proposal, Trump said he would consider it, subject to fairness to Musk and the country.",
+    "limitations": "Direct transcript of June 6 remarks, not a direct capture of June 5 social content or proof of any actual cancellation.",
+    "location": "Printed page 1; Former White House Senior Adviser Elon R. Musk"
+  }
+}

@@ -2,9 +2,15 @@
 
 **Follow the decisions. Follow the money. Check the records.**
 
-One course in English and Spanish, organized into three numbered units: learn the system, examine concrete records, then follow Louisiana's changes to contracting and oversight. Both language tracks include captions, transcripts and public sources on GitHub.
+One course in English and Spanish, organized into five numbered units: learn the system, examine concrete records, then follow Louisiana's changes to contracting and oversight. Both language tracks include captions, transcripts and public sources on GitHub.
 
-## New: Louisiana's rules · Las reglas de Luisiana
+## New: oversight and federal power · Nuevo: supervisión y poder federal
+
+[Oversight: English](oversight/en/01/README.md) · [Supervisión: español](oversight/es/01/README.md) · [Federal power: English](power/en/01/README.md) · [Poder federal: español](power/es/01/README.md)
+
+Twelve new short videos connect oversight rules, national policy and documented financial incentives. Follow the sources and the stated limits of each finding.
+
+## Louisiana's rules · Las reglas de Luisiana
 
 [**Start the new English series — Part 1/7**](landry/en/01/README.md) · [**Empieza la nueva serie en español — Parte 1/7**](landry/es/01/README.md)
 
@@ -15,8 +21,10 @@ Seven short lessons connect purchasing rules, consulting thresholds, contract ch
 | 1 · Foundations: Prison Money | 17 | [Part 1](course/en/01/README.md) · [Index](course/en/README.md) | [Parte 1](course/es/01/README.md) · [Índice](course/es/README.md) | How custody became a business, who decides, and where money moves. |
 | 2 · Case Files | 5 | [Case 1](cases/en/01/README.md) · [Index](cases/en/README.md) | [Caso 1](cases/es/01/README.md) · [Índice](cases/es/README.md) | Five specific records: policy reversals, lobbying, a buyback, a local transfer and repair funding. |
 | **3 · Louisiana: rules and accountability** | **7** | [Part 1](landry/en/01/README.md) · [Index](landry/en/README.md) | [Parte 1](landry/es/01/README.md) · [Índice](landry/es/README.md) | New policy changes, named actors and the practical accountability mechanisms. |
+| **4 · NEW / NUEVO: OVERSIGHT & CONTRACTS** | **3** | [Part 1](oversight/en/01/README.md) · [Index](oversight/en/README.md) | [Parte 1](oversight/es/01/README.md) · [Índice](oversight/es/README.md) | [Sources / Fuentes](oversight/SOURCES.md) · [Publication](oversight/PUBLICATION.md) |
+| **5 · NEW / NUEVO: POWER, POLICY & MONEY** | **3** | [Part 1](power/en/01/README.md) · [Index](power/en/README.md) | [Parte 1](power/es/01/README.md) · [Índice](power/es/README.md) | [Sources / Fuentes](power/SOURCES.md) · [Publication](power/PUBLICATION.md) |
 
-[Viewing guide and topic map](WATCH.md) · [New source directory](landry/SOURCES.md) · [New publication status](landry/PUBLICATION.md) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr) · [@geethecat on X](https://x.com/geethecat)
+[Viewing guide and topic map](WATCH.md) · [Louisiana source directory](landry/SOURCES.md) · [Louisiana publication status](landry/PUBLICATION.md) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr) · [@geethecat on X](https://x.com/geethecat)
 
 The 34 Foundations videos and ten Case Files videos remain available unchanged. The original extended film and earlier editions remain linked below. GitHub is the documentation and video archive; no separate website is needed.
 

@@ -1,0 +1,23 @@
+# Sources · Fuentes
+
+[Unit](README.md) · [Evidence copies](evidence/README.md)
+
+| ID | Original record | Date / page | Finding and limits |
+| --- | --- | --- | --- |
+| L398 | [Act 398 of2025 / HB 693 enrolled](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1426028) | 2025-06-20 · pp3,74–77,85 | Adds express strict-construction rule, candidate-objection protections and subpoena procedures; courts retain enforcement. Only Section1 provisions discussed. Section2 has a separate effective-date rule. Due process and speech are stated purposes. No case-specific outcome established. |
+| L398-HISTORY | [HB 693 official history](https://www.legis.la.gov/legis/BillInfo.aspx?b=HB693&s=25rs) | 2025-06-20 · Author; actions | Mark Wright sponsored; signed June 20, 2025. Signing action from official history, not a handwritten signature on enrolled PDF. |
+| L398-HOUSE | [HB 693 final House concurrence roll](https://www.legis.la.gov/legis/ViewDocument.aspx?d=1424367) | 2025-06-10 · Full roll | 55yeas,42nays,8absent; supporters include Republicans and Democrats. Adams affiliation unresolved as of vote. Individual vote is no. |
+| L398-SENATE | [HB 693 final Senate roll](https://www.legis.la.gov/legis/ViewDocument.aspx?d=1423368) | 2025-06-09 · Full roll | 31yeas,6nays,2absent;22R/9D yes;5R/1D no. Party counts are derived by joining official membership sources. |
+| L417 | [Act 417 of2026 / SB 292 enrolled](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1478361) | 2026-05-28 · pp2–7 | Deletes specified referral duties and appointment prerequisites; retains broad investigative authority, court-approved subpoenas and existing no-arrest rule. Annual reporting and agency response existed previously and are relocated/revised. No particular stopped referral or improper appointment established. |
+| L417-HISTORY | [SB 292 official history](https://www.legis.la.gov/legis/BillInfo.aspx?i=250708) | 2026-05-28 · Author; actions | Jeremy Stine sponsored; signed and effective May 28, 2026.  |
+| L417-HOUSE | [SB 292 final House roll](https://www.legis.la.gov/legis/ViewDocument.aspx?d=1471031) | 2026-05-11 · Full roll | 96yeas,0nays,9absent; bipartisan support. 96votes cast yes does not mean every representative voted. |
+| L417-SENATE | [SB 292 final Senate concurrence roll](https://www.legis.la.gov/legis/ViewDocument.aspx?d=1473564) | 2026-05-18 · Full roll | 36yeas,0nays,3absent;27R/9D yes.  |
+| L417-STINE | [Senate official member profile: Jeremy Stine](https://senate.la.gov/smembers?ID=27) | 2026-12-03 · Member affiliation | Republican.  |
+| L755 | [Act 755 of2026 / SB 300 enrolled](https://legis.la.gov/legis/ViewDocument.aspx?d=1479404) | 2026-06-02 · pp2,5–11, especially p6 | Adds consulting/social services to only-source statute, retaining written one-source determination; negotiated procurement still involves competitive replies; post-award records rule subject exemptions. Expanded categories are not an unconditional waiver of competition. No identified related-party award or personal payment. |
+| L755-HISTORY | [SB 300 current official history](https://legis.la.gov/legis/BillInfo.aspx?i=250734) | 2026-06-02 · Author; actions | Beth Mizell sponsored; signed and effective June 2, 2026. www variant returned an obsolete April snapshot in this audit; this non-www page agrees with final Act documents. |
+| L755-HOUSE | [SB 300 House final conference roll](https://legis.la.gov/legis/ViewDocument.aspx?d=1479334) | 2026-05-31 · Full roll | 95yeas,0nays,10absent; bipartisan support.  |
+| L755-SENATE | [SB 300 Senate final conference roll](https://legis.la.gov/legis/ViewDocument.aspx?d=1478976) | 2026-05-29 · Full roll | 34yeas,0nays,5absent;25R/9D yes.  |
+| L755-MIZELL | [Senate official member profile: Beth Mizell](https://senate.la.gov/smembers?ID=12) | 2026-12-03 · Member affiliation | Republican.  |
+| PARTY-HOUSE | [Official historical House membership](https://house.louisiana.gov/H_PDFdocs/HouseMembership_History_CURRENT.pdf) | 2026-12-03 · 2024–2028 entries; p311 Wright | Mark Wright Republican; provides historical affiliations for vote joins. Adams I entry conflicts with a current D committee label; historical timing unresolved. Do not infer current membership from former-member records. |
+| PARTY-SENATE | [Official historical Senate membership](https://senate.la.gov/Documents/SENATORS%201812-2028.pdf) | 2026-06-15 · 2024–2028 entries | Provides party affiliations for Senate roll joins. Miguez internally inconsistent on one page; official profile resolves R. See EVIDENCE.md. |
+| LANDRY | [National Governors Association: Jeff Landry](https://www.nga.org/governors/louisiana/) | 2026-12-03 · Governor profile | Jeff Landry is Republican, in office since January8, 2024.  |

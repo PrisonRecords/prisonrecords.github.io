@@ -1,0 +1,1196 @@
+{
+  "as_of": "2026-12-03",
+  "course_title": {
+    "en": "OVERSIGHT & CONTRACTS",
+    "es": "VIGILANCIA Y CONTRATOS"
+  },
+  "films": [
+    {
+      "claim_limits": "Strict interpretation applies to this campaign-finance chapter. The candidate-inquiry rule applies over objection and has three conditions: exhaust other sources, establish personal knowledge, show uniquely available relevant information. Courts retain enforcement; voluntary answers remain possible. Constitutional rights are an express statutory rationale. Section1 effective June20,2025; Section2 differs. No blocked investigation or legal personal use of funds is established. Adams historical party is unresolved; both-party support is otherwise verified.",
+      "claim_limits_es": "La regla de interpretación se limita a este capítulo. La protección al candidato opera cuando objeta: deben agotarse otras fuentes y acreditarse conocimiento personal e información relevante únicamente obtenible de él. Siguen el cumplimiento judicial y las respuestas voluntarias. La ley invoca derechos constitucionales. Sección1 vigente20jun2025; Sección2 tiene otra fecha. No se prueba caso bloqueado ni uso personal legalizado. Afiliación histórica de Adams pendiente.",
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/oversight/en/01/README.md",
+      "finding": "Act398 adds statutory interpretive and investigative protections in campaign-finance enforcement. It retains court-enforceable subpoenas. Bipartisan support does not establish a case-specific benefit.",
+      "finding_es": "La Ley398 añade protecciones legales en investigaciones del dinero electoral y conserva el poder judicial de exigir cumplimiento. No se demuestra beneficio en un caso concreto.",
+      "key": "en-oversight-01",
+      "language": "en",
+      "module": "New rules",
+      "narration_word_count": 86,
+      "part": 1,
+      "prerequisites": [],
+      "scenes": [
+        {
+          "body": "Act 398 · June 20, 2025",
+          "cite": "HB 693 history · House history p. 311",
+          "date": "2025-06-20",
+          "head": "Campaign money: new rules",
+          "id": "01",
+          "legal_date": "2025-06-20",
+          "party": "Republican",
+          "politician": "Mark Wright / Jeff Landry",
+          "source_id": [
+            "L398-HISTORY",
+            "PARTY-HOUSE",
+            "LANDRY"
+          ],
+          "speak": "Louisiana changed campaign-money investigations. Republican Mark Wright sponsored the law; Governor Jeff Landry signed it in June twenty twenty-five.",
+          "visual": {
+            "edges": [],
+            "kind": "policy",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Mark Wright · R"
+              },
+              {
+                "icon": "law",
+                "label": "Act 398"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Read narrowly · ambiguity favors accused",
+          "cite": "Act 398 p. 3 · R.S.18:1482(B)",
+          "date": "2025-06-20",
+          "head": "Unclear rule?",
+          "id": "02",
+          "legal_date": "2025-06-20",
+          "source_id": [
+            "L398"
+          ],
+          "speak": "It says interpret campaign-finance rules narrowly and resolve unclear wording in the accused person’s favor.",
+          "visual": {
+            "caption": "Applies to this campaign-finance chapter",
+            "edges": [
+              {
+                "label": "Statutory interpretation",
+                "status": "documented"
+              }
+            ],
+            "kind": "policy",
+            "layout": "linear",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Unclear wording"
+              },
+              {
+                "icon": "scales",
+                "label": "Favors accused"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Candidate objects · firsthand knowledge · only available source",
+          "cite": "Act 398 p. 74 · R.S.18:1511.4(C)(3)",
+          "date": "2025-06-20",
+          "head": "First check other sources",
+          "id": "03",
+          "legal_date": "2025-06-20",
+          "source_id": [
+            "L398"
+          ],
+          "speak": "An objecting candidate gets protection unless investigators exhaust other sources and show only that candidate can provide relevant firsthand information.",
+          "visual": {
+            "caption": "New undue-burden rule; voluntary answers remain possible",
+            "edges": [
+              {
+                "label": "Exhaust sources first",
+                "status": "documented"
+              }
+            ],
+            "kind": "policy",
+            "layout": "linear",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Other sources"
+              },
+              {
+                "icon": "person",
+                "label": "Candidate"
+              }
+            ]
+          }
+        },
+        {
+          "body": "House 55–42 · Senate 31–6 · final votes",
+          "cite": "Final rolls · June 9–10, 2025",
+          "date": "2025-06-10",
+          "head": "Who voted yes?",
+          "id": "04",
+          "legal_date": "2025-06-10",
+          "source_id": [
+            "L398-HOUSE",
+            "L398-SENATE",
+            "PARTY-HOUSE",
+            "PARTY-SENATE"
+          ],
+          "speak": "Both parties supplied yes votes: House fifty-five to forty-two; Senate thirty-one to six.",
+          "visual": {
+            "caption": "Republicans and Democrats voted yes; some voted no",
+            "edges": [],
+            "kind": "vote",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Republicans"
+              },
+              {
+                "icon": "vote",
+                "label": "Democrats"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Courts retain enforcement · stated speech and due-process rights",
+          "cite": "Act 398 pp. 3, 75–77 · retained court enforcement",
+          "date": "2025-06-20",
+          "head": "What happened in practice?",
+          "id": "05",
+          "legal_date": "2025-06-20",
+          "source_id": [
+            "L398"
+          ],
+          "speak": "Courts can still enforce subpoenas. The law cites constitutional rights. To show who benefited, we need actual case records.",
+          "visual": {
+            "caption": "Case-specific effect not established",
+            "edges": [],
+            "kind": "question",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "court",
+                "label": "Enforcement remains"
+              },
+              {
+                "icon": "question",
+                "label": "Actual case outcome?"
+              }
+            ]
+          }
+        }
+      ],
+      "target_seconds": [
+        38,
+        48
+      ],
+      "title": "How campaign investigations changed",
+      "total": 3
+    },
+    {
+      "claim_limits": "Deletes old49:220.24(K) and specified C(3)/(4) duties, not all fraud investigations. C(1)/(2), general investigation authority, joint work, ethics complaints and court-approved subpoenas remain. Two-year preappointment elective/party-office bar and one-year credential requirement removed; in-service political-office and four-year postservice restrictions remain. Senate consent and legislative-majority removal approval remain. No-arrest provision is relocated, not a lost prior power. Annual report and response opportunity likewise relocated/revised. No proven stopped referral, improper appointment, corrupt motive or payment.",
+      "claim_limits_es": "Se eliminan antiguo49:220.24(K) y deberes C(3)/(4), no toda investigación. Permanecen C(1)/(2), facultades generales, trabajo conjunto, quejas éticas y órdenes judiciales. Se retiran la espera previa de dos años y la certificación exigida dentro de un año; otras restricciones y confirmación/remoción siguen. No tenía poder de arrestar. Informes y respuesta previa se reubican/revisan. No se prueba un aviso omitido, nombramiento indebido, motivo corrupto ni pago.",
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/oversight/en/02/README.md",
+      "finding": "Act417 deletes specified referral duties and appointment prerequisites while keeping core investigative powers, confirmation/removal safeguards and the existing no-arrest rule. Reporting/response provisions were relocated, not new.",
+      "finding_es": "La Ley417 elimina deberes específicos de aviso y requisitos de nombramiento, pero conserva facultades y garantías. La prohibición de arrestar ya existía; los informes y la respuesta previa se reubicaron.",
+      "key": "en-oversight-02",
+      "language": "en",
+      "module": "New rules",
+      "narration_word_count": 89,
+      "part": 2,
+      "prerequisites": [],
+      "scenes": [
+        {
+          "body": "Act 417 · May 28, 2026",
+          "cite": "SB 292 history · Stine profile",
+          "date": "2026-05-28",
+          "head": "A watchdog’s rules changed",
+          "id": "01",
+          "legal_date": "2026-05-28",
+          "party": "Republican",
+          "politician": "Jeremy Stine / Jeff Landry",
+          "source_id": [
+            "L417",
+            "L417-HISTORY",
+            "L417-STINE",
+            "LANDRY"
+          ],
+          "speak": "Louisiana’s inspector general checks government misconduct. Republican Jeremy Stine sponsored Act four seventeen. Landry signed it in May twenty twenty-six.",
+          "visual": {
+            "edges": [],
+            "kind": "policy",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Jeremy Stine · R"
+              },
+              {
+                "icon": "oversight",
+                "label": "Inspector general"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Before: notify law enforcement · after: duty deleted",
+          "cite": "Act 417 p. 7 · old49:220.24(K)",
+          "date": "2026-05-28",
+          "head": "A duty was deleted",
+          "id": "02",
+          "legal_date": "2026-05-28",
+          "source_id": [
+            "L417"
+          ],
+          "speak": "Before, credible fraud or corruption information triggered a duty to notify law enforcement. That specific duty was deleted.",
+          "visual": {
+            "caption": "General investigation authority remains",
+            "edges": [],
+            "kind": "oversight",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Before: must notify"
+              },
+              {
+                "icon": "law",
+                "label": "After: duty removed"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Two-year prior-office bar removed · credential requirement removed",
+          "cite": "Act 417 p. 2 · R.S.49:220.23",
+          "date": "2026-05-28",
+          "head": "Appointment rules changed",
+          "id": "03",
+          "legal_date": "2026-05-28",
+          "source_id": [
+            "L417"
+          ],
+          "speak": "The law also removed a two-year political-office waiting period before appointment and the required inspector-general credential.",
+          "visual": {
+            "caption": "Senate confirmation and professional standards remain",
+            "edges": [],
+            "kind": "oversight",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "time",
+                "label": "Two-year bar removed"
+              },
+              {
+                "icon": "file",
+                "label": "Credential removed"
+              }
+            ]
+          }
+        },
+        {
+          "body": "House 96–0 · Senate 36–0 · final votes",
+          "cite": "Final rolls · Act 417 pp. 3, 6",
+          "date": "2026-05-28",
+          "head": "Both parties voted yes",
+          "id": "04",
+          "legal_date": "2026-05-28",
+          "source_id": [
+            "L417",
+            "L417-HOUSE",
+            "L417-SENATE",
+            "PARTY-HOUSE",
+            "PARTY-SENATE"
+          ],
+          "speak": "Both parties backed it: House ninety-six to zero, Senate thirty-six to zero. Investigations and court-approved subpoenas remain.",
+          "visual": {
+            "caption": "No opposing final votes; some members absent",
+            "edges": [],
+            "kind": "vote",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Republicans"
+              },
+              {
+                "icon": "vote",
+                "label": "Democrats"
+              }
+            ]
+          }
+        },
+        {
+          "body": "No arrest power before or after · efficiency is stated purpose",
+          "cite": "Act 417 pp. 3–4, 7 · before/after comparison",
+          "date": "2026-05-28",
+          "head": "What changed in practice?",
+          "id": "05",
+          "legal_date": "2026-05-28",
+          "source_id": [
+            "L417"
+          ],
+          "speak": "The office still cannot arrest people. Efficiency is a stated purpose. Did referrals stop? That requires actual records.",
+          "visual": {
+            "caption": "Reports and agency response were relocated, not newly created",
+            "edges": [],
+            "kind": "question",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "shield",
+                "label": "No arrest power"
+              },
+              {
+                "icon": "question",
+                "label": "Actual referrals?"
+              }
+            ]
+          }
+        }
+      ],
+      "target_seconds": [
+        38,
+        48
+      ],
+      "title": "The watchdog’s deleted duty",
+      "total": 3
+    },
+    {
+      "claim_limits": "Sole-source expansion is limited to the named categories and written determination by chief procurement officer or authorized higher-level designee under regulations. It is not a blanket competition waiver. Invitation to negotiate remains a competitive-reply procedure. Support staff must meet the law’s specialized-training/social-objective language. Post-award solicitation records are public subject other legal exemptions; the film does not imply all records unredacted. No contract, related-party benefit, personal profit, or payoff identified by this Act alone.",
+      "claim_limits_es": "La ampliación exige categorías pertinentes y decisión escrita bajo reglamentos por funcionario autorizado: no elimina toda competencia. La invitación a negociar exige respuestas competitivas. Personal de apoyo requiere formación especializada y vínculo con objetivos sociales. Registros de licitación son públicos tras adjudicación salvo excepciones legales. La ley sola no prueba contrato dirigido, beneficio relacionado, ganancia personal ni pago indebido.",
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/oversight/en/03/README.md",
+      "finding": "Act755 expressly adds consulting/social services to a conditional sole-source route. The written one-source determination remains. Negotiation is distinct and can still be competitive. No named beneficiary is traced.",
+      "finding_es": "La Ley755 amplía la fuente única a consultoría y servicios sociales con justificación escrita obligatoria. Negociar sigue siendo otro procedimiento. No se ha trazado un beneficiario concreto.",
+      "key": "en-oversight-03",
+      "language": "en",
+      "module": "New rules",
+      "narration_word_count": 91,
+      "part": 3,
+      "prerequisites": [],
+      "scenes": [
+        {
+          "body": "Act 755 · June 2, 2026",
+          "cite": "SB 300 history · Mizell profile",
+          "date": "2026-06-02",
+          "head": "Who gets a no-competition deal?",
+          "id": "01",
+          "legal_date": "2026-06-02",
+          "party": "Republican",
+          "politician": "Beth Mizell / Jeff Landry",
+          "source_id": [
+            "L755-HISTORY",
+            "L755-MIZELL",
+            "LANDRY"
+          ],
+          "speak": "Who gets a government contract without competition? Republican Beth Mizell sponsored Act seven fifty-five. Landry signed it.",
+          "visual": {
+            "edges": [],
+            "kind": "policy",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Beth Mizell · R"
+              },
+              {
+                "icon": "contract",
+                "label": "Act 755"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Added: consulting + social services · written justification remains",
+          "cite": "Act 755 p. 6 · R.S.39:1597",
+          "date": "2026-06-02",
+          "head": "The sole-source path expanded",
+          "id": "02",
+          "legal_date": "2026-06-02",
+          "source_id": [
+            "L755"
+          ],
+          "speak": "It adds consulting and social services to Louisiana’s sole-source law. Officials must still write down why only one source can provide them.",
+          "visual": {
+            "caption": "Under regulations; authorized official must determine it",
+            "edges": [
+              {
+                "label": "Written finding required",
+                "status": "documented"
+              }
+            ],
+            "kind": "policy",
+            "layout": "linear",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "One-source finding"
+              },
+              {
+                "icon": "contract",
+                "label": "Award may proceed"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Invitation to negotiate still means competitive replies",
+          "cite": "Act 755 pp. 2, 5–6 ·39:1556, 1597",
+          "date": "2026-06-02",
+          "head": "Negotiation is different",
+          "id": "03",
+          "legal_date": "2026-06-02",
+          "source_id": [
+            "L755"
+          ],
+          "speak": "That expands a legal route around competition. Negotiated contracts are different: their definition still calls for competitive replies.",
+          "visual": {
+            "caption": "Two distinct legal procedures",
+            "edges": [],
+            "kind": "policy",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "contract",
+                "label": "Sole source"
+              },
+              {
+                "icon": "people",
+                "label": "Competitive replies"
+              }
+            ]
+          }
+        },
+        {
+          "body": "House 95–0 · Senate 34–0 · final votes",
+          "cite": "Final votes · May 29 and 31, 2026",
+          "date": "2026-06-02",
+          "head": "Who approved it?",
+          "id": "04",
+          "legal_date": "2026-06-02",
+          "source_id": [
+            "L755-HOUSE",
+            "L755-SENATE",
+            "PARTY-HOUSE",
+            "PARTY-SENATE"
+          ],
+          "speak": "Both parties voted yes. Final totals: House ninety-five to zero; Senate thirty-four to zero.",
+          "visual": {
+            "caption": "No opposing final votes; some members absent",
+            "edges": [],
+            "kind": "vote",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Republicans"
+              },
+              {
+                "icon": "vote",
+                "label": "Democrats"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Justification · contract · payments · verified owners",
+          "cite": "Act 755 p. 6 · research steps, not a payment finding",
+          "date": "2026-06-02",
+          "head": "Follow the actual records",
+          "id": "05",
+          "legal_date": "2026-06-02",
+          "source_id": [
+            "L755"
+          ],
+          "speak": "To find who benefited, follow the written justification, contract, actual payments, and verified owners. This law alone proves no payoff.",
+          "visual": {
+            "caption": "Research checklist; no payment flow established",
+            "edges": [],
+            "kind": "question",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Justification"
+              },
+              {
+                "icon": "contract",
+                "label": "Contract + payments"
+              },
+              {
+                "icon": "company",
+                "label": "Verified owners"
+              }
+            ]
+          }
+        }
+      ],
+      "target_seconds": [
+        38,
+        48
+      ],
+      "title": "The expanded sole-source route",
+      "total": 3
+    },
+    {
+      "claim_limits": "Strict interpretation applies to this campaign-finance chapter. The candidate-inquiry rule applies over objection and has three conditions: exhaust other sources, establish personal knowledge, show uniquely available relevant information. Courts retain enforcement; voluntary answers remain possible. Constitutional rights are an express statutory rationale. Section1 effective June20,2025; Section2 differs. No blocked investigation or legal personal use of funds is established. Adams historical party is unresolved; both-party support is otherwise verified.",
+      "claim_limits_es": "La regla de interpretación se limita a este capítulo. La protección al candidato opera cuando objeta: deben agotarse otras fuentes y acreditarse conocimiento personal e información relevante únicamente obtenible de él. Siguen el cumplimiento judicial y las respuestas voluntarias. La ley invoca derechos constitucionales. Sección1 vigente20jun2025; Sección2 tiene otra fecha. No se prueba caso bloqueado ni uso personal legalizado. Afiliación histórica de Adams pendiente.",
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/oversight/es/01/README.md",
+      "finding": "Act398 adds statutory interpretive and investigative protections in campaign-finance enforcement. It retains court-enforceable subpoenas. Bipartisan support does not establish a case-specific benefit.",
+      "finding_es": "La Ley398 añade protecciones legales en investigaciones del dinero electoral y conserva el poder judicial de exigir cumplimiento. No se demuestra beneficio en un caso concreto.",
+      "key": "es-oversight-01",
+      "language": "es",
+      "module": "Nuevas reglas",
+      "narration_word_count": 94,
+      "part": 1,
+      "prerequisites": [],
+      "scenes": [
+        {
+          "body": "Ley 398 · 20 junio 2025",
+          "cite": "Historial HB 693 · directorio p. 311",
+          "date": "2025-06-20",
+          "head": "Dinero electoral: nuevas reglas",
+          "id": "01",
+          "legal_date": "2025-06-20",
+          "party": "Republicano",
+          "politician": "Mark Wright / Jeff Landry",
+          "source_id": [
+            "L398-HISTORY",
+            "PARTY-HOUSE",
+            "LANDRY"
+          ],
+          "speak": "Luisiana cambió cómo investiga el dinero electoral. El republicano Mark Wright propuso la ley. El gobernador Jeff Landry la firmó.",
+          "visual": {
+            "edges": [],
+            "kind": "policy",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Mark Wright · R"
+              },
+              {
+                "icon": "law",
+                "label": "Ley 398"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Lectura estricta · favorece al acusado",
+          "cite": "Ley 398 p. 3 · R.S.18:1482(B)",
+          "date": "2025-06-20",
+          "head": "¿Regla ambigua?",
+          "id": "02",
+          "legal_date": "2025-06-20",
+          "source_id": [
+            "L398"
+          ],
+          "speak": "Ordena interpretar estas reglas estrictamente. Si son ambiguas, debe favorecerse a la persona acusada.",
+          "visual": {
+            "caption": "Solo este capítulo de financiamiento electoral",
+            "edges": [
+              {
+                "label": "Interpretación legal",
+                "status": "documented"
+              }
+            ],
+            "kind": "policy",
+            "layout": "linear",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Regla ambigua"
+              },
+              {
+                "icon": "scales",
+                "label": "Favorece al acusado"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Candidato objeta · conocimiento propio · fuente única",
+          "cite": "Ley 398 p. 74 · R.S.18:1511.4(C)(3)",
+          "date": "2025-06-20",
+          "head": "Primero, otras fuentes",
+          "id": "03",
+          "legal_date": "2025-06-20",
+          "source_id": [
+            "L398"
+          ],
+          "speak": "Para interrogar a un candidato que objeta, hay que agotar otras fuentes y demostrar que conoce información relevante imposible de obtener de otros.",
+          "visual": {
+            "caption": "Protección nueva; puede responder voluntariamente",
+            "edges": [
+              {
+                "label": "Agotarlas primero",
+                "status": "documented"
+              }
+            ],
+            "kind": "policy",
+            "layout": "linear",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Otras fuentes"
+              },
+              {
+                "icon": "person",
+                "label": "Candidato"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Cámara 55–42 · Senado 31–6 · votos finales",
+          "cite": "Votos finales ·9–10 jun 2025",
+          "date": "2025-06-10",
+          "head": "¿Quién votó a favor?",
+          "id": "04",
+          "legal_date": "2025-06-10",
+          "source_id": [
+            "L398-HOUSE",
+            "L398-SENATE",
+            "PARTY-HOUSE",
+            "PARTY-SENATE"
+          ],
+          "speak": "Hubo votos de ambos partidos: Cámara, cincuenta y cinco contra cuarenta y dos; Senado, treinta y uno contra seis.",
+          "visual": {
+            "caption": "Ambos partidos aportaron votos a favor y en contra",
+            "edges": [],
+            "kind": "vote",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Republicanos"
+              },
+              {
+                "icon": "vote",
+                "label": "Demócratas"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Poder judicial vigente · derechos constitucionales",
+          "cite": "Ley 398 pp. 3, 75–77",
+          "date": "2025-06-20",
+          "head": "¿Qué ocurrió después?",
+          "id": "05",
+          "legal_date": "2025-06-20",
+          "source_id": [
+            "L398"
+          ],
+          "speak": "Los tribunales conservan poder para exigir respuestas. La ley invoca derechos constitucionales. El efecto concreto requiere revisar expedientes.",
+          "visual": {
+            "caption": "No se demuestra un caso bloqueado",
+            "edges": [],
+            "kind": "question",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "court",
+                "label": "Control judicial"
+              },
+              {
+                "icon": "question",
+                "label": "¿Efecto concreto?"
+              }
+            ]
+          }
+        }
+      ],
+      "target_seconds": [
+        38,
+        48
+      ],
+      "title": "Nuevas reglas para investigar campañas",
+      "total": 3
+    },
+    {
+      "claim_limits": "Deletes old49:220.24(K) and specified C(3)/(4) duties, not all fraud investigations. C(1)/(2), general investigation authority, joint work, ethics complaints and court-approved subpoenas remain. Two-year preappointment elective/party-office bar and one-year credential requirement removed; in-service political-office and four-year postservice restrictions remain. Senate consent and legislative-majority removal approval remain. No-arrest provision is relocated, not a lost prior power. Annual report and response opportunity likewise relocated/revised. No proven stopped referral, improper appointment, corrupt motive or payment.",
+      "claim_limits_es": "Se eliminan antiguo49:220.24(K) y deberes C(3)/(4), no toda investigación. Permanecen C(1)/(2), facultades generales, trabajo conjunto, quejas éticas y órdenes judiciales. Se retiran la espera previa de dos años y la certificación exigida dentro de un año; otras restricciones y confirmación/remoción siguen. No tenía poder de arrestar. Informes y respuesta previa se reubican/revisan. No se prueba un aviso omitido, nombramiento indebido, motivo corrupto ni pago.",
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/oversight/es/02/README.md",
+      "finding": "Act417 deletes specified referral duties and appointment prerequisites while keeping core investigative powers, confirmation/removal safeguards and the existing no-arrest rule. Reporting/response provisions were relocated, not new.",
+      "finding_es": "La Ley417 elimina deberes específicos de aviso y requisitos de nombramiento, pero conserva facultades y garantías. La prohibición de arrestar ya existía; los informes y la respuesta previa se reubicaron.",
+      "key": "es-oversight-02",
+      "language": "es",
+      "module": "Nuevas reglas",
+      "narration_word_count": 93,
+      "part": 2,
+      "prerequisites": [],
+      "scenes": [
+        {
+          "body": "Ley 417 · 28 mayo 2026",
+          "cite": "Historial SB 292 · perfil Stine",
+          "date": "2026-05-28",
+          "head": "Cambian las reglas del vigilante",
+          "id": "01",
+          "legal_date": "2026-05-28",
+          "party": "Republicano",
+          "politician": "Jeremy Stine / Jeff Landry",
+          "source_id": [
+            "L417",
+            "L417-HISTORY",
+            "L417-STINE",
+            "LANDRY"
+          ],
+          "speak": "El inspector general vigila irregularidades del gobierno. El republicano Jeremy Stine impulsó la Ley cuatrocientos diecisiete. Landry la firmó.",
+          "visual": {
+            "edges": [],
+            "kind": "policy",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Jeremy Stine · R"
+              },
+              {
+                "icon": "oversight",
+                "label": "Inspector general"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Antes: avisar a la policía · después: deber eliminado",
+          "cite": "Ley 417 p. 7 · antiguo49:220.24(K)",
+          "date": "2026-05-28",
+          "head": "Eliminaron un deber",
+          "id": "02",
+          "legal_date": "2026-05-28",
+          "source_id": [
+            "L417"
+          ],
+          "speak": "Antes, información creíble de fraude o corrupción obligaba a avisar a las autoridades policiales. Esa obligación específica fue eliminada.",
+          "visual": {
+            "caption": "Sigue existiendo autoridad para investigar",
+            "edges": [],
+            "kind": "oversight",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "law",
+                "label": "Antes: debe avisar"
+              },
+              {
+                "icon": "law",
+                "label": "Después: se elimina"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Espera política y certificación eliminadas",
+          "cite": "Ley 417 p. 2 · R.S.49:220.23",
+          "date": "2026-05-28",
+          "head": "Menos requisitos",
+          "id": "03",
+          "legal_date": "2026-05-28",
+          "source_id": [
+            "L417"
+          ],
+          "speak": "También quitó la espera de dos años tras un cargo político y la certificación obligatoria del inspector.",
+          "visual": {
+            "caption": "Confirmación senatorial y normas profesionales permanecen",
+            "edges": [],
+            "kind": "oversight",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "time",
+                "label": "Sin espera previa"
+              },
+              {
+                "icon": "file",
+                "label": "Sin certificación"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Cámara 96–0 · Senado 36–0 · votos finales",
+          "cite": "Votos finales ·11y18 may 2026",
+          "date": "2026-05-28",
+          "head": "Ambos partidos la apoyaron",
+          "id": "04",
+          "legal_date": "2026-05-28",
+          "source_id": [
+            "L417-HOUSE",
+            "L417-SENATE",
+            "PARTY-HOUSE",
+            "PARTY-SENATE"
+          ],
+          "speak": "Ambos partidos la apoyaron: Cámara, noventa y seis contra cero; Senado, treinta y seis contra cero.",
+          "visual": {
+            "caption": "Sin votos finales en contra; hubo ausentes",
+            "edges": [],
+            "kind": "vote",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Republicanos"
+              },
+              {
+                "icon": "vote",
+                "label": "Demócratas"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Investigar sigue permitido · arrestar ya estaba prohibido",
+          "cite": "Ley 417 pp. 3–7 · comparación legal",
+          "date": "2026-05-28",
+          "head": "¿Qué ocurrió en la práctica?",
+          "id": "05",
+          "legal_date": "2026-05-28",
+          "source_id": [
+            "L417"
+          ],
+          "speak": "Investigar y exigir documentos judicialmente sigue permitido. Arrestar ya estaba prohibido. La ley busca eficiencia. Saber si dejaron de avisar exige registros.",
+          "visual": {
+            "caption": "Informes y respuesta previa ya existían",
+            "edges": [],
+            "kind": "question",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "court",
+                "label": "Poderes conservados"
+              },
+              {
+                "icon": "question",
+                "label": "¿Avisos reales?"
+              }
+            ]
+          }
+        }
+      ],
+      "target_seconds": [
+        38,
+        48
+      ],
+      "title": "El deber eliminado del vigilante",
+      "total": 3
+    },
+    {
+      "claim_limits": "Sole-source expansion is limited to the named categories and written determination by chief procurement officer or authorized higher-level designee under regulations. It is not a blanket competition waiver. Invitation to negotiate remains a competitive-reply procedure. Support staff must meet the law’s specialized-training/social-objective language. Post-award solicitation records are public subject other legal exemptions; the film does not imply all records unredacted. No contract, related-party benefit, personal profit, or payoff identified by this Act alone.",
+      "claim_limits_es": "La ampliación exige categorías pertinentes y decisión escrita bajo reglamentos por funcionario autorizado: no elimina toda competencia. La invitación a negociar exige respuestas competitivas. Personal de apoyo requiere formación especializada y vínculo con objetivos sociales. Registros de licitación son públicos tras adjudicación salvo excepciones legales. La ley sola no prueba contrato dirigido, beneficio relacionado, ganancia personal ni pago indebido.",
+      "episode_url": "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/oversight/es/03/README.md",
+      "finding": "Act755 expressly adds consulting/social services to a conditional sole-source route. The written one-source determination remains. Negotiation is distinct and can still be competitive. No named beneficiary is traced.",
+      "finding_es": "La Ley755 amplía la fuente única a consultoría y servicios sociales con justificación escrita obligatoria. Negociar sigue siendo otro procedimiento. No se ha trazado un beneficiario concreto.",
+      "key": "es-oversight-03",
+      "language": "es",
+      "module": "Nuevas reglas",
+      "narration_word_count": 94,
+      "part": 3,
+      "prerequisites": [],
+      "scenes": [
+        {
+          "body": "Ley 755 · 2 junio 2026",
+          "cite": "Historial SB 300 · perfil Mizell",
+          "date": "2026-06-02",
+          "head": "¿Contratos sin competencia?",
+          "id": "01",
+          "legal_date": "2026-06-02",
+          "party": "Republicano",
+          "politician": "Beth Mizell / Jeff Landry",
+          "source_id": [
+            "L755-HISTORY",
+            "L755-MIZELL",
+            "LANDRY"
+          ],
+          "speak": "¿Quién puede recibir un contrato sin competencia? La republicana Beth Mizell propuso la Ley setecientos cincuenta y cinco. Landry la firmó.",
+          "visual": {
+            "edges": [],
+            "kind": "policy",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "official",
+                "label": "Beth Mizell · R"
+              },
+              {
+                "icon": "contract",
+                "label": "Ley 755"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Añaden consultoría y servicios sociales · justificación escrita",
+          "cite": "Ley 755 p. 6 · R.S.39:1597",
+          "date": "2026-06-02",
+          "head": "Amplían la fuente única",
+          "id": "02",
+          "legal_date": "2026-06-02",
+          "source_id": [
+            "L755"
+          ],
+          "speak": "Añade consultoría y servicios sociales a la contratación por fuente única. Sigue siendo obligatoria una justificación escrita: solamente hay un proveedor.",
+          "visual": {
+            "caption": "Bajo reglamentos; decisión de funcionario autorizado",
+            "edges": [
+              {
+                "label": "Constancia escrita",
+                "status": "documented"
+              }
+            ],
+            "kind": "policy",
+            "layout": "linear",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Fuente única"
+              },
+              {
+                "icon": "contract",
+                "label": "Puede adjudicarse"
+              }
+            ]
+          }
+        },
+        {
+          "body": "La invitación a negociar exige respuestas competitivas",
+          "cite": "Ley 755 pp. 2, 5–6 ·39:1556, 1597",
+          "date": "2026-06-02",
+          "head": "Negociar es otra vía",
+          "id": "03",
+          "legal_date": "2026-06-02",
+          "source_id": [
+            "L755"
+          ],
+          "speak": "Amplía esa vía excepcional. Negociar es otro procedimiento: su definición todavía exige respuestas competitivas.",
+          "visual": {
+            "caption": "Dos procedimientos legales distintos",
+            "edges": [],
+            "kind": "policy",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "contract",
+                "label": "Fuente única"
+              },
+              {
+                "icon": "people",
+                "label": "Respuestas competitivas"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Cámara 95–0 · Senado 34–0 · votos finales",
+          "cite": "Votos finales · 29 y 31 mayo 2026",
+          "date": "2026-06-02",
+          "head": "¿Quién la aprobó?",
+          "id": "04",
+          "legal_date": "2026-06-02",
+          "source_id": [
+            "L755-HOUSE",
+            "L755-SENATE",
+            "PARTY-HOUSE",
+            "PARTY-SENATE"
+          ],
+          "speak": "Hubo apoyo de ambos partidos. Cámara: noventa y cinco contra cero. Senado: treinta y cuatro contra cero.",
+          "visual": {
+            "caption": "Sin votos finales en contra; hubo ausentes",
+            "edges": [],
+            "kind": "vote",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "vote",
+                "label": "Republicanos"
+              },
+              {
+                "icon": "vote",
+                "label": "Demócratas"
+              }
+            ]
+          }
+        },
+        {
+          "body": "Justificación · contrato · pagos · propietarios",
+          "cite": "Ley 755 p. 6 · pasos de investigación",
+          "date": "2026-06-02",
+          "head": "Sigamos los documentos",
+          "id": "05",
+          "legal_date": "2026-06-02",
+          "source_id": [
+            "L755"
+          ],
+          "speak": "Para saber quién ganó, hacen falta justificación, contrato, pagos reales y propietarios verificados. La ley sola no demuestra un pago indebido.",
+          "visual": {
+            "caption": "Lista de investigación; no flujo probado de dinero",
+            "edges": [],
+            "kind": "question",
+            "layout": "parallel",
+            "nodes": [
+              {
+                "icon": "file",
+                "label": "Justificación"
+              },
+              {
+                "icon": "contract",
+                "label": "Contrato y pagos"
+              },
+              {
+                "icon": "company",
+                "label": "Propietarios"
+              }
+            ]
+          }
+        }
+      ],
+      "target_seconds": [
+        38,
+        48
+      ],
+      "title": "La vía ampliada de fuente única",
+      "total": 3
+    }
+  ],
+  "frozen": true,
+  "frozen_production_manifest_sha256": "19690c50144f54d81be60c04d08bb928f96ce3cc2bfc3e08bd7a69ed975e9e47",
+  "manifest_role": "Public subset of the frozen production manifest; production-only fields are omitted.",
+  "release_id": "course-oversight-20261203",
+  "schema": "prison-money-course/1",
+  "sources": {
+    "L398": {
+      "claim": "Adds express strict-construction rule, candidate-objection protections and subpoena procedures; courts retain enforcement.",
+      "date": "2025-06-20",
+      "limitations": "Only Section1 provisions discussed. Section2 has a separate effective-date rule. Due process and speech are stated purposes. No case-specific outcome established.",
+      "pages": "pp3,74–77,85",
+      "title": "Act 398 of2025 / HB 693 enrolled",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1426028"
+    },
+    "L398-HISTORY": {
+      "claim": "Mark Wright sponsored; signed June 20, 2025.",
+      "date": "2025-06-20",
+      "limitations": "Signing action from official history, not a handwritten signature on enrolled PDF.",
+      "pages": "Author; actions",
+      "title": "HB 693 official history",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?b=HB693&s=25rs"
+    },
+    "L398-HOUSE": {
+      "claim": "55yeas,42nays,8absent; supporters include Republicans and Democrats.",
+      "date": "2025-06-10",
+      "limitations": "Adams affiliation unresolved as of vote. Individual vote is no.",
+      "pages": "Full roll",
+      "title": "HB 693 final House concurrence roll",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1424367"
+    },
+    "L398-SENATE": {
+      "claim": "31yeas,6nays,2absent;22R/9D yes;5R/1D no.",
+      "date": "2025-06-09",
+      "limitations": "Party counts are derived by joining official membership sources.",
+      "pages": "Full roll",
+      "title": "HB 693 final Senate roll",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1423368"
+    },
+    "L417": {
+      "claim": "Deletes specified referral duties and appointment prerequisites; retains broad investigative authority, court-approved subpoenas and existing no-arrest rule.",
+      "date": "2026-05-28",
+      "limitations": "Annual reporting and agency response existed previously and are relocated/revised. No particular stopped referral or improper appointment established.",
+      "pages": "pp2–7",
+      "title": "Act 417 of2026 / SB 292 enrolled",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1478361"
+    },
+    "L417-HISTORY": {
+      "claim": "Jeremy Stine sponsored; signed and effective May 28, 2026.",
+      "date": "2026-05-28",
+      "limitations": "",
+      "pages": "Author; actions",
+      "title": "SB 292 official history",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?i=250708"
+    },
+    "L417-HOUSE": {
+      "claim": "96yeas,0nays,9absent; bipartisan support.",
+      "date": "2026-05-11",
+      "limitations": "96votes cast yes does not mean every representative voted.",
+      "pages": "Full roll",
+      "title": "SB 292 final House roll",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1471031"
+    },
+    "L417-SENATE": {
+      "claim": "36yeas,0nays,3absent;27R/9D yes.",
+      "date": "2026-05-18",
+      "limitations": "",
+      "pages": "Full roll",
+      "title": "SB 292 final Senate concurrence roll",
+      "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1473564"
+    },
+    "L417-STINE": {
+      "claim": "Republican.",
+      "date": "2026-12-03",
+      "limitations": "",
+      "pages": "Member affiliation",
+      "title": "Senate official member profile: Jeremy Stine",
+      "url": "https://senate.la.gov/smembers?ID=27"
+    },
+    "L755": {
+      "claim": "Adds consulting/social services to only-source statute, retaining written one-source determination; negotiated procurement still involves competitive replies; post-award records rule subject exemptions.",
+      "date": "2026-06-02",
+      "limitations": "Expanded categories are not an unconditional waiver of competition. No identified related-party award or personal payment.",
+      "pages": "pp2,5–11, especially p6",
+      "title": "Act 755 of2026 / SB 300 enrolled",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1479404"
+    },
+    "L755-HISTORY": {
+      "claim": "Beth Mizell sponsored; signed and effective June 2, 2026.",
+      "date": "2026-06-02",
+      "limitations": "www variant returned an obsolete April snapshot in this audit; this non-www page agrees with final Act documents.",
+      "pages": "Author; actions",
+      "title": "SB 300 current official history",
+      "url": "https://legis.la.gov/legis/BillInfo.aspx?i=250734"
+    },
+    "L755-HOUSE": {
+      "claim": "95yeas,0nays,10absent; bipartisan support.",
+      "date": "2026-05-31",
+      "limitations": "",
+      "pages": "Full roll",
+      "title": "SB 300 House final conference roll",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1479334"
+    },
+    "L755-MIZELL": {
+      "claim": "Republican.",
+      "date": "2026-12-03",
+      "limitations": "",
+      "pages": "Member affiliation",
+      "title": "Senate official member profile: Beth Mizell",
+      "url": "https://senate.la.gov/smembers?ID=12"
+    },
+    "L755-SENATE": {
+      "claim": "34yeas,0nays,5absent;25R/9D yes.",
+      "date": "2026-05-29",
+      "limitations": "",
+      "pages": "Full roll",
+      "title": "SB 300 Senate final conference roll",
+      "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1478976"
+    },
+    "LANDRY": {
+      "claim": "Jeff Landry is Republican, in office since January8, 2024.",
+      "date": "2026-12-03",
+      "limitations": "",
+      "pages": "Governor profile",
+      "title": "National Governors Association: Jeff Landry",
+      "url": "https://www.nga.org/governors/louisiana/"
+    },
+    "PARTY-HOUSE": {
+      "claim": "Mark Wright Republican; provides historical affiliations for vote joins.",
+      "date": "2026-12-03",
+      "limitations": "Adams I entry conflicts with a current D committee label; historical timing unresolved. Do not infer current membership from former-member records.",
+      "pages": "2024–2028 entries; p311 Wright",
+      "title": "Official historical House membership",
+      "url": "https://house.louisiana.gov/H_PDFdocs/HouseMembership_History_CURRENT.pdf"
+    },
+    "PARTY-SENATE": {
+      "claim": "Provides party affiliations for Senate roll joins.",
+      "date": "2026-06-15",
+      "limitations": "Miguez internally inconsistent on one page; official profile resolves R. See EVIDENCE.md.",
+      "pages": "2024–2028 entries",
+      "title": "Official historical Senate membership",
+      "url": "https://senate.la.gov/Documents/SENATORS%201812-2028.pdf"
+    }
+  },
+  "total_per_language": 3
+}
