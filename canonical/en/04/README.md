@@ -4,15 +4,13 @@
 
 [Previous](../03/README.md) · [Next](../05/README.md)
 
-[![Part 4/10 · The Governor: Jeff Landry](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/04/video.mp4)
+**TikTok:** Scheduled: Dec 4 · 07:30 MT · [Channel](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/04/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
+**[PLAY ON THE WEBSITE](https://prisonrecords.github.io/#part-04)**
+
+[Download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/04/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
 
 **00:50** · 1080×1920 · Synthetic narration
-
-Scheduled / Programado: 2026-12-04T07:30:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Finding
 

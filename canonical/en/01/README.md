@@ -4,15 +4,13 @@
 
 [Next](../02/README.md)
 
-[![Part 1/10 · Every Dollar](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/01/video.mp4)
+**[WATCH ON TIKTOK](https://www.tiktok.com/@nomoreprisonforpr/video/7715277285619666184)**
 
-[Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/01/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
+**[PLAY ON THE WEBSITE](https://prisonrecords.github.io/#part-01)**
+
+[Download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/01/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
 
 **00:36** · 1080×1920 · Synthetic narration
-
-[Live / Publicado](https://www.tiktok.com/@nomoreprisonforpr/video/7715277285619666184)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Finding
 

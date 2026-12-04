@@ -4,15 +4,13 @@
 
 [Anterior](../06/README.md) · [Siguiente](../08/README.md)
 
-[![Parte 7/10 · ICE: Sigue el dinero](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/07/video.mp4)
+**TikTok:** Programado: 4 dic. · 16:01 (Denver) · [Canal](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/07/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcripción](transcript.txt)
+**[REPRODUCIR EN LA PÁGINA](https://prisonrecords.github.io/es.html#part-07)**
+
+[Descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/07/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcripción](transcript.txt)
 
 **00:43** · 1080×1920 · Narración sintética
-
-Scheduled / Programado: 2026-12-04T16:01:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Hallazgo
 

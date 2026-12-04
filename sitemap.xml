@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://prisonrecords.github.io/</loc></url>
-  <url><loc>https://prisonrecords.github.io/films.html</loc></url>
+  <url><loc>https://prisonrecords.github.io/es.html</loc></url>
+  <url><loc>https://prisonrecords.github.io/records-search.html</loc></url>
+  <url><loc>https://prisonrecords.github.io/archive.html</loc></url>
   <url><loc>https://prisonrecords.github.io/petition.html</loc></url>
 </urlset>

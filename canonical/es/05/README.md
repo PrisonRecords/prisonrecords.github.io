@@ -4,15 +4,13 @@
 
 [Anterior](../04/README.md) · [Siguiente](../06/README.md)
 
-[![Parte 5/10 · ¿Quién vigila?](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/05/video.mp4)
+**TikTok:** Programado: 4 dic. · 11:16 (Denver) · [Canal](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/05/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcripción](transcript.txt)
+**[REPRODUCIR EN LA PÁGINA](https://prisonrecords.github.io/es.html#part-05)**
+
+[Descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/05/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcripción](transcript.txt)
 
 **00:42** · 1080×1920 · Narración sintética
-
-Scheduled / Programado: 2026-12-04T11:16:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Hallazgo
 

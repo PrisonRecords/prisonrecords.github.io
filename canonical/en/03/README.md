@@ -4,15 +4,13 @@
 
 [Previous](../02/README.md) · [Next](../04/README.md)
 
-[![Part 3/10 · The Shadow LLC](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/03/video.mp4)
+**TikTok:** Scheduled: Dec 4 · 07:20 MT · [Channel](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/03/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
+**[PLAY ON THE WEBSITE](https://prisonrecords.github.io/#part-03)**
+
+[Download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/03/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
 
 **00:31** · 1080×1920 · Synthetic narration
-
-Scheduled / Programado: 2026-12-04T07:20:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Finding
 

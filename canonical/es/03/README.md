@@ -4,15 +4,13 @@
 
 [Anterior](../02/README.md) · [Siguiente](../04/README.md)
 
-[![Parte 3/10 · La LLC en la sombra](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/03/video.mp4)
+**TikTok:** Programado: 4 dic. · 07:21 (Denver) · [Canal](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/03/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcripción](transcript.txt)
+**[REPRODUCIR EN LA PÁGINA](https://prisonrecords.github.io/es.html#part-03)**
+
+[Descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/03/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcripción](transcript.txt)
 
 **00:30** · 1080×1920 · Narración sintética
-
-Scheduled / Programado: 2026-12-04T07:21:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Hallazgo
 

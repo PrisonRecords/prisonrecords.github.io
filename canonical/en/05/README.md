@@ -4,15 +4,13 @@
 
 [Previous](../04/README.md) · [Next](../06/README.md)
 
-[![Part 5/10 · Who’s Watching?](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/05/video.mp4)
+**TikTok:** Scheduled: Dec 4 · 11:15 MT · [Channel](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/05/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
+**[PLAY ON THE WEBSITE](https://prisonrecords.github.io/#part-05)**
+
+[Download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/05/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
 
 **00:43** · 1080×1920 · Synthetic narration
-
-Scheduled / Programado: 2026-12-04T11:15:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Finding
 

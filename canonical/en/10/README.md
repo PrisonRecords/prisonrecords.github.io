@@ -4,15 +4,13 @@
 
 [Previous](../09/README.md)
 
-[![Part 10/10 · The Whole System: Follow the Money](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/10/video.mp4)
+**TikTok:** Scheduled: Dec 5 · 07:35 MT · [Channel](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/10/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
+**[PLAY ON THE WEBSITE](https://prisonrecords.github.io/#part-10)**
+
+[Download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/10/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
 
 **00:40** · 1080×1920 · Synthetic narration
-
-Scheduled / Programado: 2026-12-05T07:35:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Finding
 

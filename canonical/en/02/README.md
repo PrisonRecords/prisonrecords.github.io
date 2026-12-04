@@ -4,15 +4,13 @@
 
 [Previous](../01/README.md) · [Next](../03/README.md)
 
-[![Part 2/10 · Is It Bribery or Business?](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/02/video.mp4)
+**TikTok:** Scheduled: Dec 4 · 07:00 MT · [Channel](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/02/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
+**[PLAY ON THE WEBSITE](https://prisonrecords.github.io/#part-02)**
+
+[Download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/02/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
 
 **00:23** · 1080×1920 · Synthetic narration
-
-Scheduled / Programado: 2026-12-04T07:00:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Finding
 

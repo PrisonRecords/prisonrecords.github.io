@@ -154,7 +154,7 @@ def verify(root):
                 f"Dangling reference in view {name}")
     pages = {p: Page(p.read_text(encoding="utf-8")) for p in root.rglob("*.html")}
     home = root / "index.html"
-    check_counts(pages[home], data, pages[root / "films.html"])
+    check_counts(pages[root / "archive-home.html"], data, pages[root / "films-archive.html"])
     for file, page in pages.items():
         for ref in set(page.refs):
             check_path(root, pages, file, ref)

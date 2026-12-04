@@ -4,15 +4,13 @@
 
 [Previous](../07/README.md) · [Next](../09/README.md)
 
-[![Part 8/10 · Trump vs. Musk](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/08/video.mp4)
+**TikTok:** Scheduled: Dec 4 · 20:10 MT · [Channel](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Watch / download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/08/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
+**[PLAY ON THE WEBSITE](https://prisonrecords.github.io/#part-08)**
+
+[Download MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/en/08/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
 
 **00:39** · 1080×1920 · Synthetic narration
-
-Scheduled / Programado: 2026-12-04T20:10:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Finding
 

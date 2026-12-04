@@ -4,15 +4,13 @@
 
 [Anterior](../05/README.md) · [Siguiente](../07/README.md)
 
-[![Parte 6/10 · El presidente: Donald Trump](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/06/video.mp4)
+**TikTok:** Programado: 4 dic. · 12:21 (Denver) · [Canal](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/06/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcripción](transcript.txt)
+**[REPRODUCIR EN LA PÁGINA](https://prisonrecords.github.io/es.html#part-06)**
+
+[Descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/06/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcripción](transcript.txt)
 
 **00:44** · 1080×1920 · Narración sintética
-
-Scheduled / Programado: 2026-12-04T12:21:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Hallazgo
 

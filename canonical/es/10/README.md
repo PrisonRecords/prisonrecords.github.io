@@ -4,15 +4,13 @@
 
 [Anterior](../09/README.md)
 
-[![Parte 10/10 · El sistema completo: Sigue el dinero](cover.jpg)](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/10/video.mp4)
+**TikTok:** Programado: 5 dic. · 07:36 (Denver) · [Canal](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Ver / descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/10/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcripción](transcript.txt)
+**[REPRODUCIR EN LA PÁGINA](https://prisonrecords.github.io/es.html#part-10)**
+
+[Descargar MP4](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/canonical/es/10/video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcripción](transcript.txt)
 
 **00:40** · 1080×1920 · Narración sintética
-
-Scheduled / Programado: 2026-12-05T07:36:00 (America/Denver)
-
-No social publication recorded / Sin publicación social registrada
 
 ## Hallazgo
 
