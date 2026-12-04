@@ -1,6 +1,6 @@
 # 3/X · The Governor
 
-**[Watch the film · 7:52](https://prisonrecords.github.io/revised/en/03/video.mp4)** · [Download MP4](video.mp4) · [Transcript](transcript.txt) · [SRT](captions.srt) · [VTT](captions.vtt) · [Previous episode · The LLCs](../02/README.md)
+**[Watch the film · 7:52](https://prisonrecords.github.io/revised/en/03/video.mp4)** · [Download MP4](video.mp4) · [Transcript](transcript.txt) · [SRT](captions.srt) · [VTT](captions.vtt) · [Previous episode · The LLCs](../02/README.md) · [Español](../../es/03/README.md)
 
 **Who got paid, and who changed the rules?** In 2022, [The Advocate reported](https://metrocrime.org/jeff-landry-spent-420000-from-campaign-donors-on-his-own-staffing-company/) that Jeff Landry’s campaigns and political committee had paid his staffing company more than **$420,000** over roughly fifteen years. Follow the company, the governor’s disclosures and Louisiana’s decisions about jail payments and detention contracts.
 
