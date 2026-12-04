@@ -27,7 +27,7 @@ function detail(id){
  if(a?.img){photo(info,id);make(info,'br');link(make(info,'small'),a.credit,a.url)}
  if(c.caption)make(info,'b',c.caption);make(info,'p',c.notes)
  let line=make(info,'div',null,'line');action(line,'Center on this',()=>render(-1,id),'link');
- link(line,'Record', 'index.html#record='+encodeURIComponent(id));link(line,'Search payments','index.html#set=ledger&q='+encodeURIComponent(c.name.split(' (')[0]));
+ link(line,'Record', 'records-search.html#record='+encodeURIComponent(id));link(line,'Search payments','records-search.html#set=ledger&q='+encodeURIComponent(c.name.split(' (')[0]));
  if(c.sources.length){let dd=make(info,'details');make(dd,'summary','Documents · '+c.sources.length);sources(dd,c.sources);dd.open=c.sources.length<=3}
  let ties=related(id);make(info,'h3','Connections · '+ties.length)
  for(let e of ties.sort((a,b)=>Number(edges.includes(b))-Number(edges.includes(a)))){
@@ -37,7 +37,7 @@ function detail(id){
  }
  info.scrollTop=0;
  for(let b of net.querySelectorAll('button')){let on=b.dataset.id===id;b.classList.toggle('current',on);b.setAttribute('aria-pressed',String(on))}
- for(let path of net.querySelectorAll('line')){let e=E.get(path.dataset.id);path.setAttribute('stroke',[e.from,e.to].includes(id)?'#ffd574':'#78acb4')}
+ for(let path of net.querySelectorAll('line')){let e=E.get(path.dataset.id);path.setAttribute('stroke',e.id==='gov26-ust-campaign-link'?'#e16d65':([e.from,e.to].includes(id)?'#ffd574':'#78acb4'));if(e.id.startsWith('gov26-')&&e.id!=='gov26-ust-campaign-link')path.setAttribute('stroke-dasharray','8 6')}
  const hash=new URLSearchParams({view:idx<0?'local':routes[idx],id,center});history.replaceState(null,'','#'+hash)
 }
 function select(id){detail(id);if(innerWidth<=900)info.scrollIntoView({block:'start'})}
@@ -56,7 +56,7 @@ function render(i,anchor,id){
  for(let e of edges){let a=pts[e.from],b=pts[e.to];if(!a||!b)continue;let line=document.createElementNS(svg.namespaceURI,'line');for(let [k,v] of Object.entries({x1:a[0],y1:a[1],x2:b[0],y2:b[1],'stroke-width':3,'vector-effect':'non-scaling-stroke'}))line.setAttribute(k,v);line.dataset.id=e.id;svg.append(line)}
  for(let [key,[cx,cy,caption]]of Object.entries(pts)){
   let c=C.get(key),person=P[key]?.img,b=action(net,null,e=>{if(!stopClick||!e.detail)select(key)},person?'person':'');
-  b.dataset.id=key;b.style.left=(cx-118)+'px';b.style.top=(cy-55)+'px';b.title=c.name+' · '+caption;photo(b,key);
+  b.dataset.id=key;b.dataset.kind=c.kind;b.style.left=(cx-118)+'px';b.style.top=(cy-55)+'px';b.title=c.name+' · '+caption;photo(b,key);
   let title=c.name.replace(' (Trade Name)','');make(b,'span',title.length>48?title.slice(0,46)+'…':title)
   if(!person&&caption&&title.length<36)make(b,'small',caption.length>42?caption.slice(0,40)+'…':caption)
   b.onfocus=()=>{if(b.matches(':focus-visible')){x=stage.clientWidth/2-cx*s;y=stage.clientHeight/2-cy*s;transform()}}

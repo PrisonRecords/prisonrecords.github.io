@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04 — Governor records and map
+
+Added annual UST income categories, individual dated business trees, before/after law comparisons, ethics voting arithmetic and Camp 57 budget/contract records. Online map: 550 cards, 888 edges, 47 views. Financial ledger, published media, publication schedule and evidence-library snapshot unchanged. [Guide](governor.html) · [Data](governor-data.json).
+
 ## 2026-12-03 — Canonical 10-part bilingual course
 
 Added 20 concise films with editable scene manifests, captions, data/source IDs, original cartoon animation, and a versioned evidence library. Earlier media, ledgers, IDs and source-rich releases remain intact. All 64 superseded scheduled clips (52 legacy and 12 refresh) were returned to drafts to prevent competing numbering. Public cleanup is recorded only when verified; the two protected TikTok links remain protected.

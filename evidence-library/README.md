@@ -28,6 +28,10 @@ Topic source bundles: [JSON](topics.json) · [CSV](topics.csv). Bundles are star
 - [Data bundle](library-data.zip), [schemas and counting rules](schema.json), [audit](audit.json), [checksums](FILES.sha256).
 - [Existing interactive map](../map.html), [record index](../records/README.md), [Louisiana](../records/states/LA.md), [Tennessee](../records/states/TN.md).
 
+## December 4 Governor supplement
+
+[Plain-language guide](../governor.html) · [Rule comparisons CSV](../governor-rules.csv) · [Annual UST income CSV](../governor-income.csv) · [Supplement JSON](../governor-data.json). The updated online map uses the root cards and edges CSVs. This evidence-library bundle is the preserved December 3 snapshot, not an extra set of transactions.
+
 ## What the counts mean
 
 The inherited public tables contain 4,887 financial rows, 457 map nodes and 788 connections. Rows include checks, invoices, payment groups, vouchers and adjustments. They cannot be added into one spending or profit total. Florida subset downloads are views of existing IDs, not new events.

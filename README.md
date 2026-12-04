@@ -1,21 +1,21 @@
-# Prison Records · Follow the Money
+# Follow the Money
 
-**[WATCH THE SERIES — ENGLISH](https://prisonrecords.github.io/) · [VER LA SERIE — ESPAÑOL](https://prisonrecords.github.io/es.html)**
+**[Watch in English](https://prisonrecords.github.io/) · [Ver en español](https://prisonrecords.github.io/es.html)**
 
-**[TikTok channel / Canal de TikTok](https://www.tiktok.com/@nomoreprisonforpr)**
+1. [Is it a bribe or a business?](https://prisonrecords.github.io/#part-02)
+2. [The LLCs](https://prisonrecords.github.io/#part-03)
+3. [The governor: companies, income and the rules](https://prisonrecords.github.io/governor.html) — new records; revised video in review.
 
-The website opens with the bribery-or-business video, followed by the LLC case. All ten episodes remain available in either language. Direct TikTok links are shown for confirmed live posts. This repository holds the videos, transcripts and original records.
+**[Open the map](https://prisonrecords.github.io/map.html)** · [Search the records](https://prisonrecords.github.io/records-search.html) · [All videos](WATCH.md)
 
-La página abre con el video sobre soborno o negocio y continúa con el caso de la LLC. Los diez episodios siguen disponibles en ambos idiomas. Los enlaces directos de TikTok aparecen al confirmarse la publicación. Aquí se guardan videos, transcripciones y fuentes.
+## LLC TIME — follow the records
 
-**1/X — START HERE / EMPIEZA AQUÍ:** Is It a Bribe or Is It a Business? / ¿Es un soborno o es un negocio? — [English](https://prisonrecords.github.io/#part-02) · [Español](https://prisonrecords.github.io/es.html#part-02) · [EN notes](revised/en/01/README.md) · [ES notas](revised/es/01/README.md)
+The Advocate reported more than $420,000 in campaign/PAC payments to Landry's own staffing company. His 2020–24 personal disclosures name the same company and report at least $825,000 in income across those five years. The two figures are different measures; the internal allocation remains unresolved.
 
-**2/X · The LLCs / Las LLC** — [English](https://prisonrecords.github.io/#part-03) · [Español](https://prisonrecords.github.io/es.html#part-03) · [EN](revised/en/02/README.md) · [ES](revised/es/02/README.md)
+[Income by year](governor-income.csv) · [What each law changes](governor-rules.csv) · [All new data and sources](governor-data.json)
 
-## Current series / Serie actual
+## Receipts
 
-10 episodes per language · approximately 6½ minutes each language · numbered lessons with source links.
+[Evidence library](evidence-library/README.md) · [Financial ledger](ledger.csv) · [Map cards](cards.csv) · [Connections](edges.csv) · [Earlier archive](ARCHIVE.md) · [Publication status](canonical/PUBLICATION.md) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr)
 
-[Evidence library](evidence-library/README.md) · [Series sources](canonical/SOURCES.md) · [Publication status](canonical/PUBLICATION.md)
-
-[Historical archive / Archivo histórico](ARCHIVE.md) · [Earlier course map](ARCHIVED-WATCH.md)
+The map distinguishes reported money, legal decisions and business relationships. An ownership line is not a payment.

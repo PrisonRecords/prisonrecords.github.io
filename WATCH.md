@@ -12,6 +12,8 @@ La página abre con el video sobre soborno o negocio y continúa con el caso de 
 
 **2/X · The LLCs / Las LLC** — [English](https://prisonrecords.github.io/#part-03) · [Español](https://prisonrecords.github.io/es.html#part-03) · [EN](revised/en/02/README.md) · [ES](revised/es/02/README.md)
 
+**3/X — Governor records:** [English](https://prisonrecords.github.io/governor.html) · [Español](https://prisonrecords.github.io/governor-es.html). Revised video in review; previous films remain available.
+
 | Part | English | Español |
 | --- | --- | --- |
 | 1/X | **Is It a Bribe or Is It a Business?** · [Play here](https://prisonrecords.github.io/#part-02) · [Sources](revised/en/01/README.md) | **¿Soborno o negocio?** · [Ver aquí](https://prisonrecords.github.io/es.html#part-02) · [Fuentes](revised/es/01/README.md) |

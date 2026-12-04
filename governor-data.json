@@ -1,0 +1,762 @@
+{
+  "as_of": "2026-12-04",
+  "income": [
+    {
+      "year": 2020,
+      "minimum": 200000,
+      "maximum": null,
+      "income_type": "Dividends",
+      "filing": "PFD21004604",
+      "page": 12,
+      "source": "https://ethics.la.gov/PFDisclosure/PFD21004604/EthicsDisclosureDownload.pdf#page=12",
+      "card": "gov26-ust-income-2020"
+    },
+    {
+      "year": 2021,
+      "minimum": 200000,
+      "maximum": null,
+      "income_type": "Dividends",
+      "filing": "PFD22005114",
+      "page": 12,
+      "source": "https://ethics.la.gov/PFDisclosure/PFD22005114/EthicsDisclosureDownload.pdf#page=12",
+      "card": "gov26-ust-income-2021"
+    },
+    {
+      "year": 2022,
+      "minimum": 25000,
+      "maximum": 49999,
+      "income_type": "Dividends",
+      "filing": "PFD23010290A1",
+      "page": 10,
+      "source": "https://ethics.la.gov/PFDisclosure/PFD23010290A1/EthicsDisclosureDownload.pdf#page=10",
+      "card": "gov26-ust-income-2022"
+    },
+    {
+      "year": 2023,
+      "minimum": 200000,
+      "maximum": null,
+      "income_type": "Dividends",
+      "filing": "PFD24004358",
+      "page": 11,
+      "source": "https://ethics.la.gov/PFDisclosure/PFD24004358/EthicsDisclosureDownload.pdf#page=11",
+      "card": "gov26-ust-income-2023"
+    },
+    {
+      "year": 2024,
+      "minimum": 200000,
+      "maximum": null,
+      "income_type": "Service Company",
+      "filing": "PFD25005721",
+      "page": 10,
+      "source": "https://ethics.la.gov/PFDisclosure/PFD25005721/EthicsDisclosureDownload.pdf#page=10",
+      "card": "gov26-ust-income-2024"
+    }
+  ],
+  "income_minimum": 825000,
+  "income_2025": {
+    "ownership_percent": 100,
+    "income_schedule_entry": null,
+    "source": "https://ethics.la.gov/PFDisclosure/PFD26005174/EthicsDisclosureDownload.pdf#page=10"
+  },
+  "rules": [
+    {
+      "key": "corporate",
+      "card": "gov26-rule-corporate",
+      "title": "Affiliated-company liability",
+      "who": "Thomas Pressly · Act 277",
+      "when": "May 28, 2024",
+      "before": "Control factors considered",
+      "after": "Common control alone insufficient",
+      "scope": "Liability across related businesses.",
+      "effect": "Shared ownership, offices or other listed control factors alone no longer suffice to disregard separate legal personality. Other grounds remain.",
+      "example": "",
+      "category": "Corporate law",
+      "sources": [
+        {
+          "title": "2020 HB313, Pressly — vetoed",
+          "url": "https://legis.la.gov/Legis/BillInfo.aspx?i=237906",
+          "locator": "",
+          "local": ""
+        },
+        {
+          "title": "Edwards's HB313 veto message",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1181945",
+          "locator": "",
+          "local": ""
+        },
+        {
+          "title": "2024 SB10, Pressly — signed",
+          "url": "https://www.legis.la.gov/Legis/BillInfo.aspx?i=245723",
+          "locator": "",
+          "local": ""
+        },
+        {
+          "title": "Act 277 digest",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1384899",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-corporate"
+    },
+    {
+      "key": "appointments",
+      "card": "gov26-rule-appointments",
+      "title": "Ethics board appointments",
+      "who": "Blake Miguez · Act 591",
+      "when": "June 11, 2024",
+      "before": "11 seats: 7 governor / 4 legislature",
+      "after": "15 seats: 9 governor / 6 legislature",
+      "scope": "Selection of ethics board members.",
+      "effect": "University nomination lists removed. Gubernatorial count rises, share falls from 64% to 60%; Senate confirmation remains.",
+      "example": "",
+      "category": "Oversight",
+      "sources": [
+        {
+          "title": "Act 591, SB497",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1382252",
+          "locator": "",
+          "local": ""
+        },
+        {
+          "title": "Act 591 digest",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1384481",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-appointments"
+    },
+    {
+      "key": "investigation",
+      "card": "gov26-rule-investigation",
+      "title": "Ethics investigation vote",
+      "who": "Beau Beaullieu · Act 301",
+      "when": "2025",
+      "before": "Sworn complaint triggered investigation",
+      "after": "Two-thirds probable-cause vote first",
+      "scope": "Opening an investigation, not deciding guilt.",
+      "effect": "On a full 15-member board, ten votes are needed. Even with six legislative yes votes, at least four gubernatorial appointees must agree. Evidence does not replace the vote; actual membership and recusals must be checked for a particular case.",
+      "example": "6 + 4 = 10 on a full board",
+      "category": "Oversight",
+      "sources": [
+        {
+          "title": "Act 301, HB674",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1425615#page=16",
+          "locator": "",
+          "local": ""
+        },
+        {
+          "title": "R.S. 42:1141 — complaints and investigations",
+          "url": "https://legis.la.gov/Legis/Law.aspx?d=99241",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-investigation"
+    },
+    {
+      "key": "records-liability",
+      "card": "gov26-rule-records-liability",
+      "title": "Public-records custodian liability",
+      "who": "Les Farnum · Act 493",
+      "when": "June 5, 2024",
+      "before": "Personal civil liability possible",
+      "after": "Public body responsible",
+      "scope": "Public-records enforcement.",
+      "effect": "Removes personal exposure for penalties and litigation costs; remedies against the public body remain.",
+      "example": "",
+      "category": "Records",
+      "sources": [
+        {
+          "title": "Act 493 digest",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1386283",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-records-liability"
+    },
+    {
+      "key": "records-resident",
+      "card": "gov26-rule-records-resident",
+      "title": "Governor's office records requests",
+      "who": "Julie Emerson · Act 638",
+      "when": "2024",
+      "before": "Broader request eligibility",
+      "after": "Louisiana residents only",
+      "scope": "Requests for the governor's office records.",
+      "effect": "Narrows who may request or enforce access to those records.",
+      "example": "",
+      "category": "Records",
+      "sources": [
+        {
+          "title": "Act 638",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1382367",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-records-resident"
+    },
+    {
+      "key": "records-security",
+      "card": "gov26-rule-records-security",
+      "title": "Security-related schedules",
+      "who": "Mike Johnson · Act 495",
+      "when": "2024",
+      "before": "Seven-day limit for qualifying security details",
+      "after": "Time limit removed for qualifying details",
+      "scope": "Records containing security details.",
+      "effect": "Longer confidentiality for qualifying safety-related schedule details, not all meetings or fiscal records.",
+      "example": "",
+      "category": "Records",
+      "sources": [
+        {
+          "title": "Act 495",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1382124",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-records-security"
+    },
+    {
+      "key": "contributions",
+      "card": "gov26-rule-contributions",
+      "title": "Major-office campaign contribution",
+      "who": "Mark Wright and coauthors · Act 664",
+      "when": "2024; effective 2025",
+      "before": "$5,000",
+      "after": "$12,000",
+      "scope": "Ordinary per-election contribution ceiling.",
+      "effect": "More campaign money may be contributed under the ordinary limit; campaign receipts are not personal income.",
+      "example": "",
+      "category": "Campaign money",
+      "sources": [
+        {
+          "title": "Act 664",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1382689",
+          "locator": "",
+          "local": ""
+        },
+        {
+          "title": "R.S. 18:1505.2",
+          "url": "https://www.legis.la.gov/Legis/Law.aspx?d=81466",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-contributions"
+    },
+    {
+      "key": "consulting",
+      "card": "gov26-rule-consulting",
+      "title": "Consulting competition threshold",
+      "who": "Beth Mizell · Act 5",
+      "when": "2025",
+      "before": "$75,000 / 12 months",
+      "after": "$150,000 / 12 months",
+      "scope": "Covered state consulting services.",
+      "effect": "More work falls below the competitive-selection threshold. OSP gives up to $449,997 over 36 months subject to a $149,999 maximum per 12 months.",
+      "example": "A $100,000 covered consulting job falls below the new ordinary threshold.",
+      "category": "Procurement",
+      "sources": [
+        {
+          "title": "Act 5 (2025), SB151",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1426415",
+          "locator": "",
+          "local": ""
+        },
+        {
+          "title": "Office of State Procurement — consulting limits",
+          "url": "https://www.doa.la.gov/doa/osp/agency-resources/request-for-proposals-rfp/",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-consulting"
+    },
+    {
+      "key": "purchases",
+      "card": "gov26-rule-purchases",
+      "title": "Ordinary no-competition purchases",
+      "who": "JML 25-104 · Governor",
+      "when": "September 2025",
+      "before": "$10,000",
+      "after": "$30,000",
+      "scope": "Covered state supplies and operating services, per single transaction.",
+      "effect": "A larger job can be awarded without mandatory competitive prices and quote-specific selection records. Other accounting and ethics rules remain.",
+      "example": "$25,000: generally five vendor quotes before; no required competitive process after.",
+      "category": "Procurement",
+      "sources": [
+        {
+          "title": "JML 24-114",
+          "url": "https://gov.louisiana.gov/assets/ExecutiveOrders/2024/JML-Executive-Order-114.pdf",
+          "locator": "sections 2, 4",
+          "local": ""
+        },
+        {
+          "title": "JML 25-104",
+          "url": "https://www.gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Exective-Order-25-104.pdf",
+          "locator": "sections 2, 4",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-purchases"
+    },
+    {
+      "key": "small",
+      "card": "gov26-rule-small",
+      "title": "Small-purchase ceiling",
+      "who": "JML 25-104 · Governor",
+      "when": "September 2025",
+      "before": "$25,000",
+      "after": "$60,000",
+      "scope": "Covered supplies and operating services.",
+      "effect": "Above $30,000 through $60,000, ordinarily three quotes and related selection records. Artificial splitting is prohibited.",
+      "example": "$50,000: generally formal bidding before; generally three quotes after.",
+      "category": "Procurement",
+      "sources": [
+        {
+          "title": "JML 24-114",
+          "url": "https://gov.louisiana.gov/assets/ExecutiveOrders/2024/JML-Executive-Order-114.pdf",
+          "locator": "sections 2, 4",
+          "local": ""
+        },
+        {
+          "title": "JML 25-104",
+          "url": "https://www.gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Exective-Order-25-104.pdf",
+          "locator": "sections 2, 4",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-small"
+    },
+    {
+      "key": "notice",
+      "card": "gov26-rule-notice",
+      "title": "Public bid notice",
+      "who": "Beth Mizell · Act 5",
+      "when": "2025",
+      "before": "10 days",
+      "after": "5 days",
+      "scope": "Public notice for covered bids.",
+      "effect": "Faster processing, less time for competing vendors to prepare.",
+      "example": "",
+      "category": "Procurement",
+      "sources": [
+        {
+          "title": "Act 5 (2025), SB151",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1426415",
+          "locator": "",
+          "local": ""
+        },
+        {
+          "title": "Act 5 digest",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1428673",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-notice"
+    },
+    {
+      "key": "protest",
+      "card": "gov26-rule-protest",
+      "title": "Stay of disputed contract award",
+      "who": "Beth Mizell · Act 5",
+      "when": "2025",
+      "before": "Prior stay procedure",
+      "after": "25% security to obtain stay",
+      "scope": "Staying an awarded contract during protest.",
+      "effect": "Obtaining a pause now has a financial barrier. A protest itself can still be filed.",
+      "example": "For a $1m maximum contract, security is $250,000.",
+      "category": "Procurement",
+      "sources": [
+        {
+          "title": "Act 5 (2025), SB151",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1426415",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-protest"
+    },
+    {
+      "key": "inspector",
+      "card": "gov26-rule-inspector",
+      "title": "Inspector-general duties",
+      "who": "Jeremy Stine · Act 417",
+      "when": "2026",
+      "before": "Mandatory corruption referral duty",
+      "after": "Referral mandate removed",
+      "scope": "Inspector-general statutory duties.",
+      "effect": "Changes required referral pathway; investigative authority remains.",
+      "example": "",
+      "category": "Oversight",
+      "sources": [
+        {
+          "title": "Act 417",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1478361",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-inspector"
+    },
+    {
+      "key": "sole",
+      "card": "gov26-rule-sole",
+      "title": "Conditional noncompetitive contracting",
+      "who": "Beth Mizell · Act 755",
+      "when": "2026",
+      "before": "Supplies/services and major repairs",
+      "after": "Consulting/social services added",
+      "scope": "Noncompetitive award under statutory conditions.",
+      "effect": "Expands eligible categories and removes a local-advertisement requirement. Other conditions remain.",
+      "example": "",
+      "category": "Procurement",
+      "sources": [
+        {
+          "title": "Act 755 digest",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1483195",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-sole"
+    },
+    {
+      "key": "rates",
+      "card": "gov26-rule-rates",
+      "title": "Jail payments per prisoner",
+      "who": "Tony Bacala · Act 530",
+      "when": "May 29, 2026; FY2027–28 rate",
+      "before": "$26.39 / day",
+      "after": "$29.39 / day",
+      "scope": "Local jail housing of state prisoners.",
+      "effect": "$3 more per paid day, with about $17.31m annual fiscal estimate. Not operator profit.",
+      "example": "",
+      "category": "Detention",
+      "sources": [
+        {
+          "title": "Act 530, FY2027–28 per diem",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1484480",
+          "locator": "",
+          "local": ""
+        },
+        {
+          "title": "HB143 history and fiscal note",
+          "url": "https://legis.la.gov/legis/BillInfo.aspx?i=249786",
+          "locator": "",
+          "local": ""
+        }
+      ],
+      "edge": "gov26-signed-rates"
+    }
+  ],
+  "trees": {
+    "landry": {
+      "name": "Jeff Landry",
+      "date": "2022 disclosure",
+      "entities": [
+        [
+          "J. M. Landry + Associates",
+          "100%"
+        ],
+        [
+          "Evergreen Contractors",
+          "100%"
+        ],
+        [
+          "UST Environmental Services",
+          "100%"
+        ],
+        [
+          "W. J. & Associates",
+          "100%"
+        ],
+        [
+          "Law Firm of J. M. Landry",
+          "100%"
+        ],
+        [
+          "Prime Strategic Services",
+          "100%"
+        ],
+        [
+          "Bucks & Ducks",
+          "14%"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD23010290A1/EthicsDisclosureDownload.pdf#page=3",
+      "type": "Business interests"
+    },
+    "pressly": {
+      "name": "Thomas Pressly",
+      "date": "2020 disclosure · historical",
+      "entities": [
+        [
+          "TAP III & TAP IV, LLC",
+          "10% · rental property"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD21007655A1/EthicsDisclosureDownload.pdf",
+      "type": "Historical interest"
+    },
+    "miguez": {
+      "name": "Blake Miguez",
+      "date": "2024 disclosure",
+      "entities": [
+        [
+          "Third Generation Holdings LLC",
+          "Member"
+        ],
+        [
+          "Lady Marie LLC",
+          "Member"
+        ],
+        [
+          "Mr. J.O. LLC",
+          "Member"
+        ],
+        [
+          "Lady Madi LLC",
+          "Member"
+        ],
+        [
+          "Miguez Fuel LLC",
+          "Member"
+        ],
+        [
+          "Mr. Ethan LLC",
+          "Member"
+        ],
+        [
+          "Advanced Oil Products and Filtration LLC",
+          "Member"
+        ],
+        [
+          "Camp 1060 LLC",
+          "Member"
+        ],
+        [
+          "Land 109 LLC",
+          "Member"
+        ],
+        [
+          "Condo 223 LLC",
+          "Member"
+        ],
+        [
+          "Mr. Cade LLC",
+          "Member"
+        ],
+        [
+          "Vermilion Marine Service LLC",
+          "Member"
+        ],
+        [
+          "Tiger Marine Holdings LLC",
+          "Member"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD25002384/EthicsDisclosureDownload.pdf",
+      "type": "LLC interests"
+    },
+    "beaullieu": {
+      "name": "Beau Beaullieu",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "CoSource Financial Group, LLC",
+          "Disclosed position"
+        ],
+        [
+          "Main REP, LLC",
+          "Disclosed position"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26005793/EthicsDisclosureDownload.pdf",
+      "type": "LLC interests"
+    },
+    "johnson": {
+      "name": "Mike Johnson",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "J&S Properties, LLC",
+          "Disclosed business"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26006142/EthicsDisclosureDownload.pdf",
+      "type": "LLC interest"
+    },
+    "stine": {
+      "name": "Jeremy Stine",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "Stine, LLC",
+          "Employment / investment"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26005790/EthicsDisclosureDownload.pdf",
+      "type": "Employment / investment"
+    },
+    "grimley": {
+      "name": "William Grimley",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "Bee Gilded, LLC",
+          "50% owner/partner"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26000928/EthicsDisclosureDownload.pdf"
+    },
+    "crigler": {
+      "name": "John Crigler",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "Marlin Resources LLC",
+          "Royalty interest"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26001340/EthicsDisclosureDownload.pdf"
+    },
+    "danos": {
+      "name": "Dustin Danos",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "Elynn Properties, LLC",
+          "100% owner"
+        ],
+        [
+          "Danos Investment Group, LLC",
+          "20% co-owner"
+        ],
+        [
+          "JNB Operating, LLC",
+          "Employer"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26001719/EthicsDisclosureDownload.pdf"
+    },
+    "fremin": {
+      "name": "Brandon Fremin",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "The Fremin Law Firm, LLC",
+          "100% owner/manager"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26001359/EthicsDisclosureDownload.pdf"
+    },
+    "grand": {
+      "name": "Robert Grand",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "JHG Properties LLC",
+          "Manager, both"
+        ],
+        [
+          "Grand Properties LLC",
+          "Manager, both"
+        ],
+        [
+          "R&D Grand LLC",
+          "Spouse association"
+        ],
+        [
+          "TGNR East Texas II, LLC",
+          "Security listed"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26004611/EthicsDisclosureDownload.pdf"
+    },
+    "nowlin": {
+      "name": "Rickey Nowlin",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "Nowlin Properties, LLC",
+          "100% reported"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26000865/EthicsDisclosureDownload.pdf"
+    },
+    "roberts": {
+      "name": "La Koshia Roberts",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "La Koshia R. Roberts Legal and Consulting LLC",
+          "100% owner"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26004445/EthicsDisclosureDownload.pdf"
+    },
+    "scott": {
+      "name": "Jacqueline Scott",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "Emeritus Estates, LLC",
+          "100% reported"
+        ],
+        [
+          "Cajun Court TV, LLC",
+          "100% reported"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26001361/EthicsDisclosureDownload.pdf"
+    },
+    "whipple": {
+      "name": "Vanessa Whipple",
+      "date": "2025 disclosure",
+      "entities": [
+        [
+          "Morgan Stanley Capital Management, LLC",
+          "Security listed"
+        ]
+      ],
+      "source": "https://ethics.la.gov/PFDisclosure/PFD26001360/EthicsDisclosureDownload.pdf"
+    }
+  },
+  "tree_routes": {
+    "landry": "Governor · Landry — selected 2022 tree",
+    "pressly": "Disclosure · Thomas Pressly (2020)",
+    "miguez": "Disclosure · Blake Miguez (2024)",
+    "beaullieu": "Disclosure · Beau Beaullieu (2025)",
+    "johnson": "Disclosure · Mike Johnson (2025)",
+    "stine": "Disclosure · Jeremy Stine (2025)",
+    "grimley": "Disclosure · William Grimley (2025)",
+    "crigler": "Disclosure · John Crigler (2025)",
+    "danos": "Disclosure · Dustin Danos (2025)",
+    "fremin": "Disclosure · Brandon Fremin (2025)",
+    "grand": "Disclosure · Robert Grand (2025)",
+    "nowlin": "Disclosure · Rickey Nowlin (2025)",
+    "roberts": "Disclosure · La Koshia Roberts (2025)",
+    "scott": "Disclosure · Jacqueline Scott (2025)",
+    "whipple": "Disclosure · Vanessa Whipple (2025)"
+  },
+  "board": {
+    "named": 14,
+    "retrieved": 13,
+    "business_or_income_llc": 8,
+    "security_only": 1,
+    "unresolved": 1
+  },
+  "map_counts": {
+    "cards": 550,
+    "edges": 888,
+    "routes": 47,
+    "ledger": 4887
+  }
+}
