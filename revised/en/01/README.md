@@ -1,5 +1,7 @@
 # Video 1 · Is It a Bribe or Is It a Business?
 
+**[▶ Watch 1/X](https://prisonrecords.github.io/en1/) · [Next · Part 2](https://prisonrecords.github.io/en2/) · [Español · Parte 1](https://prisonrecords.github.io/es1/) · [Español · Parte 2](https://prisonrecords.github.io/es2/)**
+
 [Español](../../es/01/README.md) · [MP4](video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
 
 36.2 s · 1080×1920 · 30 fps

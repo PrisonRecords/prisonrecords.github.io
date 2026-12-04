@@ -2,9 +2,12 @@
 
 **[Watch in English](https://prisonrecords.github.io/) · [Ver en español](https://prisonrecords.github.io/es.html)**
 
-1. [Is it a bribe or a business?](https://prisonrecords.github.io/#part-02)
-2. [The LLCs](https://prisonrecords.github.io/#part-03)
-3. [The governor: companies, income and the rules](https://prisonrecords.github.io/governor.html) — new records; revised video in review.
+| Part / Parte | English | Español |
+|---|---|---|
+| 1/X | [Is It a Bribe or Is It a Business?](https://prisonrecords.github.io/en1/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715308696858791174) | [¿Es un soborno o es un negocio?](https://prisonrecords.github.io/es1/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715314250239020295) |
+| 2/X | [The LLCs](https://prisonrecords.github.io/en2/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715338598093999367) | [Las LLC](https://prisonrecords.github.io/es2/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715338944044354834) |
+
+[The governor: companies, income and the rules](https://prisonrecords.github.io/governor.html) — new records; revised video in review.
 
 **[Open the map](https://prisonrecords.github.io/map.html)** · [Search the records](https://prisonrecords.github.io/records-search.html) · [All videos](WATCH.md)
 

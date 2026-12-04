@@ -1,5 +1,7 @@
 # 2/X · Las LLC
 
+**[▶ Ver 2/X](https://prisonrecords.github.io/es2/) · [Volver · Parte 1](https://prisonrecords.github.io/es1/) · [English · Part 2](https://prisonrecords.github.io/en2/) · [English · Part 1](https://prisonrecords.github.io/en1/)**
+
 [English](../../en/02/README.md) · [YouTube Shorts](https://www.youtube.com/shorts/buGtlEqtZJU) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715338944044354834) · [X](https://x.com/geethecat/status/2128745532453446046) · [MP4](video.mp4) · [Transcripción](transcript.txt) · [SRT](captions.srt) · [VTT](captions.vtt)
 
 El registro público muestra un pago a una empresa. ¿Cuánto recibieron sus dueños? Sigue los contratos y las declaraciones financieras.

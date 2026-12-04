@@ -1,5 +1,11 @@
 # Watch the current series / Ver la serie actual
 
+| Part / Parte | English | Español |
+|---|---|---|
+| 1/X | [Is It a Bribe or Is It a Business?](https://prisonrecords.github.io/en1/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715308696858791174) | [¿Es un soborno o es un negocio?](https://prisonrecords.github.io/es1/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715314250239020295) |
+| 2/X | [The LLCs](https://prisonrecords.github.io/en2/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715338598093999367) | [Las LLC](https://prisonrecords.github.io/es2/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715338944044354834) |
+
+
 **[WATCH THE SERIES — ENGLISH](https://prisonrecords.github.io/) · [VER LA SERIE — ESPAÑOL](https://prisonrecords.github.io/es.html)**
 
 **[TikTok channel / Canal de TikTok](https://www.tiktok.com/@nomoreprisonforpr)**

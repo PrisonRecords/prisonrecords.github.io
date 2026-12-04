@@ -1,5 +1,7 @@
 # Video 1 · ¿Es un soborno o es un negocio?
 
+**[▶ Ver 1/X](https://prisonrecords.github.io/es1/) · [Sigue · Parte 2](https://prisonrecords.github.io/es2/) · [English · Part 1](https://prisonrecords.github.io/en1/) · [English · Part 2](https://prisonrecords.github.io/en2/)**
+
 [English](../../en/01/README.md) · [MP4](video.mp4) · [SRT](captions.srt) · [VTT](captions.vtt) · [Transcript](transcript.txt)
 
 36.2 s · 1080×1920 · 30 fps

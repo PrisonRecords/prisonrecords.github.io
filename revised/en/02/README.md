@@ -1,5 +1,7 @@
 # 2/X · The LLCs
 
+**[▶ Watch 2/X](https://prisonrecords.github.io/en2/) · [Back · Part 1](https://prisonrecords.github.io/en1/) · [Español · Parte 2](https://prisonrecords.github.io/es2/) · [Español · Parte 1](https://prisonrecords.github.io/es1/)**
+
 [Español](../../es/02/README.md) · [YouTube Shorts](https://www.youtube.com/shorts/C6YGJeF7N8M) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715338598093999367) · [X](https://x.com/geethecat/status/2128745526170407182) · [MP4](video.mp4) · [Transcript](transcript.txt) · [SRT](captions.srt) · [VTT](captions.vtt)
 
 A public record shows a payment to a company. How much reached its owners? Follow the contracts and financial disclosures.
