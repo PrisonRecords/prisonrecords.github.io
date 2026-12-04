@@ -5,38 +5,42 @@ Extract the complete ZIP before opening map.html in a modern browser.
 """
 import argparse
 import hashlib
+import json
 import os
 from pathlib import Path
 import re
 import sys
 from tempfile import TemporaryDirectory
-from urllib.parse import unquote, urlsplit
+from urllib.parse import parse_qs, unquote, urlsplit
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(ROOT))
-from verify import Page, read_records, require, verify
+from verify import Page, TABLES, check_path, check_table, read_records, require
 
 
+ONLINE = "https://prisonrecords.github.io/"
 CORE = {
-    "map.html", "map.js", "portraits.js", "records.js", "index.html",
-    "search.js", "films.html", "petition.html", "Petition.pdf", "Union.pdf",
-    "cards.csv", "edges.csv", "ledger.csv", "florida.csv", "mark.png",
+    "map.html", "map.js", "portraits.js", "records.js", "records-search.html",
+    "search.js", "Petition.pdf", "Union.pdf", "mark.png",
+    "governor.html", "governor-es.html", "governor-data.json",
+    "governor-rules.csv", "governor-income.csv",
+    "cards.csv", "edges.csv", "ledger.csv", "florida.csv",
 }
-ASSETS = {".html", ".png", ".jpg", ".js", ".css", ".svg", ".csv", ".pdf",
-          ".srt", ".vtt", ".mp4", ".webp", ".ico"}
-INTRO = """ONE MORE DAY  /  OFFLINE MAP
+INTRO = """PRISONRECORDS  /  OFFLINE MAP  /  SECOND EDITION
 
 Extract the entire ZIP. Keep the files together. Open map.html in a
 modern browser with JavaScript enabled. No server or sign-in is needed.
 
-map.html       Select a view or inspect a person, company or record.
-index.html     Search the financial entries and connected records.
-films.html     View transcripts, captions and source notes.
-petition.html  Read the petition. Petition.pdf is the printable edition.
-Union.pdf      Compare the monthly entries in Union Parish.
-SHA256SUMS     Check the extracted files against their recorded hashes.
+map.html             Explore {cards:,} cards, {edges:,} connections and {routes} views.
+records-search.html  Search the {ledger:,} financial entries and map cards.
+governor.html        Read the Governor records and download the source data.
+governor-es.html     Consultar los documentos del gobernador en español.
+evidence*.pdf        Read selected pages from public records.
+Petition.pdf         Read the printable petition.
+Union.pdf            Compare the monthly entries in Union Parish.
+SHA256SUMS           Check the extracted files against their recorded hashes.
 
 CSV downloads
 Read ledger.csv with identifiers as text. The Florida welfare entries
@@ -45,8 +49,8 @@ The record types include checks, vouchers and invoices. Matching amounts
 may describe one transaction. Connections in the map can describe
 institutional or historical relationships as well as payments.
 
-Internet access is required for external publishers, social media,
-streaming and the latest release. To share a record with someone else,
+Internet access is required for the series, home pages, external publishers,
+social media and the latest release. To share a record with someone else,
 use its link from the online edition. A local file address may reveal
 personal folder names and will only work on your own device.
 
@@ -56,38 +60,101 @@ https://www.tiktok.com/@nomoreprisonforpr
 """
 
 
+def offline_html(text, included):
+    """Keep packaged links local. Only non-packaged navigation goes online."""
+    def rewrite(match):
+        ref = match["ref"]
+        if ref.startswith(ONLINE) and urlsplit(ref).path.removeprefix("/") in included:
+            ref = ref[len(ONLINE):]
+        parts = urlsplit(ref)
+        if parts.scheme or not parts.path:
+            return match[0]
+        path = unquote(parts.path)
+        require(not parts.netloc and "\\" not in path and ".." not in path.split("/")
+                and not path.startswith("//"), f"Unsafe navigation target {ref}")
+        file = path.removeprefix("./").removeprefix("/")
+        if file in included:
+            dest = ref.removeprefix("./").removeprefix("/")
+        else:
+            dest = ONLINE + ref.removeprefix("./").removeprefix("/")
+        return match["start"] + dest + match["quote"]
+
+    return re.sub(r"""(?P<start><a\b[^>]*?\shref\s*=\s*(?P<quote>["']))(?P<ref>[^"']*)(?P=quote)""",
+                  rewrite, text, flags=re.I)
+
+
+def validate(stage):
+    """Run the shared table and path checks without requiring the online film archive."""
+    data = read_records(stage)
+    ids = {key: check_table(stage, key, data[key]) for key in TABLES}
+    for edge in data["edges"]:
+        require({edge["from"], edge["to"]} <= ids["cards"], f"Missing endpoint on {edge['id']}")
+    for name, route in data["routes"].items():
+        require(set(route["points"]) <= ids["cards"] and set(route["links"]) <= ids["edges"],
+                f"Dangling reference in view {name}")
+    pages = {p: Page(p.read_text(encoding="utf-8-sig")) for p in stage.glob("*.html")}
+    for file, page in pages.items():
+        for ref in set(page.refs):
+            link = urlsplit(ref)
+            if link.path == "map.html" and link.fragment.startswith("view="):
+                view = parse_qs(link.fragment).get("view", [""])[0]
+                require(view in data["routes"], f"Unknown map view {view}")
+                ref = link.path
+            check_path(stage, pages, file, ref)
+    for name, scripts in (("map.html", {"records.js", "portraits.js", "map.js"}),
+                          ("records-search.html", {"records.js", "search.js"})):
+        refs = {urlsplit(ref).path.removeprefix("./") for ref in pages[stage / name].refs}
+        require(scripts <= refs, f"Missing scripts on {name}")
+    for key in TABLES:
+        labels = [label for url, label in pages[stage / "records-search.html"].anchors
+                  if urlsplit(url).path == key + ".csv"]
+        require(labels and all(re.findall(r"\d+(?:,\d{3})*", s.replace(",", "")) ==
+                               [str(len(ids[key]))] for s in labels), f"Incorrect {key} count")
+    for obj in data["cards"] + data["edges"] + data["ledger"]:
+        for source in obj.get("sources", [obj]):
+            require(source.get("url") or source.get("local"), f"Blank source on {obj['id']}")
+            if source.get("url"):
+                u = urlsplit(source["url"])
+                require(u.scheme == "https" and u.hostname and not u.username,
+                        f"Invalid public URL on {obj['id']}")
+            if source.get("local"):
+                check_path(stage, pages, stage / "map.html", source["local"])
+    gov = json.loads((stage / "governor-data.json").read_text(encoding="utf-8-sig"))
+    require(gov.get("income") and gov.get("rules"), "Missing Governor data")
+    counts = {k: len(data[k]) for k in (*TABLES, "routes")}
+    print("PASS", ", ".join(f"{n:,} {k}" for k, n in counts.items()))
+    return counts
+
+
 def collect(stage):
-    """Copy only public map files and their declared local dependencies."""
-    pending = CORE.copy()
+    """Use an explicit allowlist so landing pages cannot pull videos into the ZIP."""
+    names = CORE.copy()
     data = read_records(ROOT)
     for obj in data["cards"] + data["edges"] + data["ledger"]:
         for source in obj.get("sources", [obj]):
             if source.get("local"):
-                pending.add(unquote(urlsplit(source["local"]).path))
-    done = set()
-    while pending:
-        name = pending.pop()
-        if name in done:
-            continue
-        require(re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9._-]*", name), f"Review asset path {name}")
+                parts = urlsplit(source["local"])
+                name = unquote(parts.path)
+                require(not parts.scheme and not parts.netloc and
+                        re.fullmatch(r"evidence[0-9]+\.pdf", name), f"Review local excerpt {name}")
+                names.add(name)
+    for name in sorted(names):
         path = ROOT / name
-        require(path.suffix.lower() in ASSETS and path.is_file()
-                and not path.is_symlink() and path.resolve().parent == ROOT,
-                f"Missing or unsupported asset {name}")
+        require(path.is_file() and not path.is_symlink() and path.resolve().parent == ROOT,
+                f"Missing or unsafe asset {name}")
         content = path.read_bytes()
         require(content, f"Empty file {name}")
-        (stage / name).write_bytes(content)
-        done.add(name)
         if name.endswith(".html"):
-            page = Page(content.decode("utf-8-sig"))
-            local = {unquote(urlsplit(ref).path) for ref in page.refs
-                     if not urlsplit(ref).scheme and urlsplit(ref).path}
-            if name == "map.html":
-                require({"records.js", "portraits.js", "map.js"} <= local,
-                        "Map scripts missing from the HTML")
-            pending.update(p.removeprefix("./") for p in local)
-    verify(stage)
-    (stage / "00-START-HERE.txt").write_bytes(INTRO.encode())
+            content = offline_html(content.decode("utf-8-sig"), names).encode()
+        elif name == "search.js":
+            # Preserve local record navigation while copying only public URLs.
+            hook = b"async function copy(u,b){"
+            require(content.count(hook) == 1, "Review changed search sharing code")
+            content = content.replace(hook, hook + (
+                "\n u='" + ONLINE + "records-search.html'+new URL(u).hash;\n").encode())
+        (stage / name).write_bytes(content)
+    counts = validate(stage.resolve())
+    (stage / "00-START-HERE.txt").write_bytes(INTRO.format(**counts).encode())
     sums = "".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n"
                    for p in sorted(stage.iterdir(), key=lambda p: p.name))
     (stage / "SHA256SUMS").write_bytes(sums.encode("ascii"))

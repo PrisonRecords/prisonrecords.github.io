@@ -1,5 +1,9 @@
 # Public evidence library / Biblioteca pública de evidencia
 
+**[Current evidence ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v2/PrisonRecords-Evidence-v2.zip) · [Five new investigations](../INVESTIGATION.md) · [Search all records](https://prisonrecords.github.io/records-search.html)**
+
+The current map contains 581 cards and 923 connections. The tables in this folder preserve the December 3 edition.
+
 Start with the [English course](../canonical/en/README.md) or [curso en español](../canonical/es/README.md). This library preserves the broader evidence even when a short film uses only a few records.
 
 ## 10 topic bundles / 10 temas

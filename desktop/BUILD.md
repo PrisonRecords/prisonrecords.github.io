@@ -2,18 +2,22 @@
 
 The [web archive](https://prisonrecords.github.io/#records) works without an installation. The editable desktop map runs offline on a Windows x64 PC. Its EXE launches Python and Qt from the same folder. Keep the whole folder together.
 
+[Download Windows x64](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v2/Legal-Map-Windows.zip) · [Runtime sources](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v2/Legal-Map-Sources.zip)
+
+Extract the entire Windows ZIP into a writable folder. The launcher is unsigned. The distributed app uses the [Microsoft Visual C++ x64 runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe) on the host. The data archive below is for building your own copy.
+
 ## Requirements
 
 - Standard [CPython 3.14.10](https://www.python.org/downloads/windows/) for Windows x64, with the Python launcher, standard library and pip. Use the regular build with the GIL enabled.
 - .NET Framework 4.8 with the x64 C# compiler. The build was tested with compiler file version 4.8.9221.0.
 - [PySide6-Essentials and shiboken6](native-requirements.txt), both pinned to 6.12.1.
-- The source for this edition and **Legal-Map-data.zip** from the matching [release](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/map-v1). Keep the ZIP intact. No executable from a release is needed.
+- The source for this edition and **Legal-Map-data.zip** from the matching [release](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/map-v2). Keep the ZIP intact. No executable from a release is needed.
 
 ## Build
 
-1. Download the [map-v1 source](https://github.com/PrisonRecords/prisonrecords.github.io/archive/refs/tags/map-v1.zip) and extract it to a short writable path.
-2. Open the extracted `desktop` folder containing `build_native.py`. Save [Legal-Map-data.zip](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v1/Legal-Map-data.zip) in that folder. Leave the data ZIP compressed.
-3. Open PowerShell in that folder. Run `Get-FileHash .\Legal-Map-data.zip -Algorithm SHA256` and compare the result with `30e66b1094af390df65a4a7a05d5f982274d2b8dc4d1d9b38501b7d076c15809`. If it differs, stop and check the download.
+1. Download the [map-v2 source](https://github.com/PrisonRecords/prisonrecords.github.io/archive/refs/tags/map-v2.zip) and extract it to a short writable path.
+2. Open the extracted `desktop` folder containing `build_native.py`. Save [Legal-Map-data.zip](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v2/Legal-Map-data.zip) in that folder. Leave the data ZIP compressed.
+3. Open PowerShell in that folder. Run `Get-FileHash .\Legal-Map-data.zip -Algorithm SHA256` and compare the result with `bc4f10564cea66e7bd07202b15c823b81cca1dc00f920e92b8e517d7647d447d`. If it differs, stop and check the download.
 4. Run the commands below one at a time. Stop on any error. Choose a new output folder. If working from a clone, keep the environment, archive and output outside tracked files.
 
 ```powershell
@@ -22,7 +26,7 @@ py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -B build_native.py Legal-Map-data.zip LegalMap
 ```
 
-The builder verifies the names and SHA-256 hashes of 444 data files. It copies the editor source from this checkout, collects the portable runtime from the environment and compiles `launch.cs`. It renders the editor offscreen and checks that the saved map is unchanged. Expect **457 cards. Qt window ready.** A manifest mismatch means the source and data need checking. Do not bypass the check.
+The builder verifies the names and SHA-256 hashes of 444 data files. It copies the editor source from this checkout, collects the portable runtime from the environment and compiles `launch.cs`. It renders the editor offscreen and checks that the saved map is unchanged. Expect **581 cards. Qt window ready.** A manifest mismatch means the source and data need checking. Do not bypass the check.
 
 ## Test the desktop app
 

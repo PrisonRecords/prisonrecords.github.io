@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent
 FILES = ("editor.py", "canvas.py", "router.py", "comparison.py",
          "register_view.py", "export_diagram.py", "pack_map.py", "launch.cs")
 # SHA-256 of the sorted, compact JSON object mapping data paths to file digests.
-DATA_SHA256 = "8a35a02b6b6f5b066536eb5b8f88a87c7b77789d01f975e305cfea6a5340b22f"
+DATA_SHA256 = "d42e1b6f4ec46d4cb9a3764a07ca48047e388ea8381d141eff12998519dd29e6"
 
 
 def take_data(archive, dest):
