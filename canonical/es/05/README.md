@@ -10,7 +10,7 @@
 
 **00:42** · 1080×1920 · Narración sintética
 
-No social publication recorded / Sin publicación social registrada
+Scheduled / Programado: 2026-12-04T11:16:00 (America/Denver)
 
 No social publication recorded / Sin publicación social registrada
 

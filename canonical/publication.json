@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T19:59:58-07:00",
+  "as_of": "2026-12-03T20:14:21-07:00",
   "posts": [
     {
       "draft": false,
@@ -11,90 +11,106 @@
       "status": "published",
       "timezone": "America/Denver",
       "title": "Every Dollar",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
       "draft": false,
       "key": "en-canon-02",
       "language": "en",
       "part": 2,
-      "scheduled": "2026-12-03T20:00:00",
+      "scheduled": "2026-12-04T07:00:00",
       "status": "scheduled",
       "timezone": "America/Denver",
       "title": "Is It Bribery or Business?",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "en-canon-03",
       "language": "en",
       "part": 3,
-      "status": "draft",
+      "scheduled": "2026-12-04T07:20:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "The Shadow LLC",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "en-canon-04",
       "language": "en",
       "part": 4,
-      "status": "draft",
+      "scheduled": "2026-12-04T07:30:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "The Governor: Jeff Landry",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "en-canon-05",
       "language": "en",
       "part": 5,
-      "status": "draft",
+      "scheduled": "2026-12-04T11:15:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "Who’s Watching?",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "en-canon-06",
       "language": "en",
       "part": 6,
-      "status": "draft",
+      "scheduled": "2026-12-04T12:20:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "The President: Donald Trump",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "en-canon-07",
       "language": "en",
       "part": 7,
-      "status": "draft",
+      "scheduled": "2026-12-04T16:00:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "ICE: Follow the Money",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "en-canon-08",
       "language": "en",
       "part": 8,
-      "status": "draft",
+      "scheduled": "2026-12-04T20:10:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "Trump vs. Musk",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "en-canon-09",
       "language": "en",
       "part": 9,
-      "status": "draft",
+      "scheduled": "2026-12-05T07:15:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "CoreCivic: The Prison Business",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "en-canon-10",
       "language": "en",
       "part": 10,
-      "status": "draft",
+      "scheduled": "2026-12-05T07:35:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "The Whole System: Follow the Money",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
       "draft": false,
@@ -106,90 +122,106 @@
       "status": "published",
       "timezone": "America/Denver",
       "title": "Cada dólar",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
       "draft": false,
       "key": "es-canon-02",
       "language": "es",
       "part": 2,
-      "scheduled": "2026-12-03T20:01:00",
+      "scheduled": "2026-12-04T07:01:00",
       "status": "scheduled",
       "timezone": "America/Denver",
       "title": "¿Soborno o negocio?",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "es-canon-03",
       "language": "es",
       "part": 3,
-      "status": "draft",
+      "scheduled": "2026-12-04T07:21:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "La LLC en la sombra",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "es-canon-04",
       "language": "es",
       "part": 4,
-      "status": "draft",
+      "scheduled": "2026-12-04T07:31:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "El gobernador: Jeff Landry",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "es-canon-05",
       "language": "es",
       "part": 5,
-      "status": "draft",
+      "scheduled": "2026-12-04T11:16:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "¿Quién vigila?",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "es-canon-06",
       "language": "es",
       "part": 6,
-      "status": "draft",
+      "scheduled": "2026-12-04T12:21:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "El presidente: Donald Trump",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "es-canon-07",
       "language": "es",
       "part": 7,
-      "status": "draft",
+      "scheduled": "2026-12-04T16:01:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "ICE: Sigue el dinero",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "es-canon-08",
       "language": "es",
       "part": 8,
-      "status": "draft",
+      "scheduled": "2026-12-04T20:11:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "Trump contra Musk",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "es-canon-09",
       "language": "es",
       "part": 9,
-      "status": "draft",
+      "scheduled": "2026-12-05T07:16:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "CoreCivic: El negocio penitenciario",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     },
     {
-      "draft": true,
+      "draft": false,
       "key": "es-canon-10",
       "language": "es",
       "part": 10,
-      "status": "draft",
+      "scheduled": "2026-12-05T07:36:00",
+      "status": "scheduled",
+      "timezone": "America/Denver",
       "title": "El sistema completo: Sigue el dinero",
-      "updatedAt": "2026-12-03T19:59:58-07:00"
+      "updatedAt": "2026-12-03T20:14:21-07:00"
     }
   ],
   "schema": "prison-refresh-publication/1"

@@ -10,7 +10,7 @@
 
 **00:23** · 1080×1920 · Synthetic narration
 
-Scheduled / Programado: 2026-12-03T20:00:00 (America/Denver)
+Scheduled / Programado: 2026-12-04T07:00:00 (America/Denver)
 
 No social publication recorded / Sin publicación social registrada
 
