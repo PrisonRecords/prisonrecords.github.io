@@ -1,0 +1,121 @@
+{
+  "baseline_commit": "6a39cf96ddd5a092877117df22ffcc87d24efc2e",
+  "canonical_films_indexed": 20,
+  "canonical_manifest_sha256": "917d82be6a4701ea7fe64126fc1a67feaabd06928e611641ced4f104e16af959",
+  "canonical_topics_indexed": 10,
+  "counting_rule": "Document URLs, files, aliases, reported rows and economic events are different denominators. No combined money total.",
+  "earlier_films_indexed": 70,
+  "inventory_completeness": "partial_denominator_unknown",
+  "inventory_status_counts": {},
+  "issues": [
+    {
+      "episode": "canonical/en/01/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/en/02/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/en/03/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/en/04/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/en/05/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/en/06/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/en/07/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/en/08/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/en/09/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/en/10/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/es/01/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/es/02/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/es/03/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/es/04/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/es/05/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/es/06/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/es/07/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/es/08/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/es/09/README.md",
+      "type": "episode_page_absent_in_input"
+    },
+    {
+      "episode": "canonical/es/10/README.md",
+      "type": "episode_page_absent_in_input"
+    }
+  ],
+  "legacy_counts": {
+    "basis": {
+      "Adjustment": 939,
+      "Agency payment group": 76,
+      "Check listed": 16,
+      "Invoice listed": 87,
+      "Repeated invoice row": 1,
+      "State expenditure": 10,
+      "Voucher": 3758
+    },
+    "cards": 457,
+    "cards_without_direct_sources": 66,
+    "edges": 788,
+    "edges_without_direct_sources": 268,
+    "ledger_rows": 4887,
+    "states": {
+      "AL": 88,
+      "AR": 10,
+      "FL": 4697,
+      "GA": 76,
+      "TX": 16
+    }
+  },
+  "new_evidence_verified_by_adapter": false,
+  "public_evidence_files_indexed": 102,
+  "release_id": "canonical-nine-20261203",
+  "schema_version": "1.0",
+  "source_aliases": 7204,
+  "source_documents": 593
+}

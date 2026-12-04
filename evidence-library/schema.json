@@ -1,0 +1,108 @@
+{
+  "id_rules": {
+    "added_records": "Caller-supplied durable IDs; document/event/relationship distinctions require human source review",
+    "alias": "Qualified legacy unit:source key or frozen legacy row identifier; never an unqualified source key",
+    "legacy_record": "legacy-ledger:L#### retained exactly; do not regenerate old IDs from new row order",
+    "source": "SHA-256 prefix of exact document URL without fragment, or source bytes for a local-only excerpt; query retained"
+  },
+  "limitations": [
+    "Same URL is not proof that source content is unchanged; only inventoried file bytes have hashes.",
+    "Source aliases carry claim-specific dates, locators and limits; a shared document does not merge their claims.",
+    "Legacy labels are not automatically classified as money transfers or findings.",
+    "A zero state-coded legacy ledger count does not mean no evidence, contributions or public spending."
+  ],
+  "schema_version": "1.0",
+  "tables": {
+    "coverage": [],
+    "edges": [
+      "edge_id",
+      "effective_date",
+      "from",
+      "label",
+      "legacy_id",
+      "limitations",
+      "money",
+      "reference",
+      "relationship_type",
+      "source_ids",
+      "to",
+      "verification"
+    ],
+    "entities": [
+      "caption",
+      "classification",
+      "entity_id",
+      "kind",
+      "legacy_id",
+      "name",
+      "reference",
+      "source_ids",
+      "state"
+    ],
+    "evidence-files": [
+      "bytes",
+      "coverage_status",
+      "identity_scope",
+      "not_unique_event_count",
+      "repository_file",
+      "sha256"
+    ],
+    "media": [
+      "key",
+      "language",
+      "part",
+      "repository_page",
+      "role",
+      "source_aliases",
+      "title",
+      "unit"
+    ],
+    "records": [
+      "accounting_basis",
+      "amount",
+      "currency",
+      "date",
+      "detail",
+      "exclude_from_totals",
+      "legacy_id",
+      "limitations",
+      "payee_or_subject",
+      "record_id",
+      "record_type",
+      "reference",
+      "source_ids",
+      "state",
+      "verification"
+    ],
+    "source-aliases": [
+      "alias",
+      "claim",
+      "limitations",
+      "locator",
+      "locator_status",
+      "owner",
+      "source_date",
+      "source_id",
+      "title",
+      "url"
+    ],
+    "sources": [
+      "aliases",
+      "identity_basis",
+      "repository_file",
+      "source_id",
+      "titles",
+      "url"
+    ],
+    "topics": [
+      "canonical_pages",
+      "coverage",
+      "part",
+      "source_aliases",
+      "source_ids",
+      "title_en",
+      "title_es",
+      "topic_id"
+    ]
+  }
+}

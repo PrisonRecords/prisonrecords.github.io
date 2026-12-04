@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 — Canonical 10-part bilingual course
+
+Added 20 concise films with editable scene manifests, captions, data/source IDs, original cartoon animation, and a versioned evidence library. Earlier media, ledgers, IDs and source-rich releases remain intact. All 64 superseded scheduled clips (52 legacy and 12 refresh) were returned to drafts to prevent competing numbering. Public cleanup is recorded only when verified; the two protected TikTok links remain protected.
+
+[Course](WATCH.md) · [Evidence library](evidence-library/README.md) · [Publication](canonical/PUBLICATION.md)
+
 ## 2026-12-03 — Oversight and federal power / Supervisión y poder federal
 
 Added twelve bilingual short videos in two three-part units, with captions, transcripts, source ledgers and reviewed public evidence. The five units contain 17, 5, 7, 3 and 3 parts per language. Earlier media, manifests and unit files are preserved byte-for-byte.

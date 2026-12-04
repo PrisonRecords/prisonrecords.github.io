@@ -1,0 +1,446 @@
+{
+  "canonical/script.json": {
+    "bytes": 218489,
+    "sha256": "917d82be6a4701ea7fe64126fc1a67feaabd06928e611641ced4f104e16af959"
+  },
+  "cards.csv": {
+    "bytes": 512156,
+    "sha256": "9b82176e3c9f623f9964d1a10771648fc3dad6adc1a51437e5ecc866fe724352"
+  },
+  "cases/evidence/README.md": {
+    "bytes": 2589,
+    "sha256": "0fd9b77c39d0af7525767e2d492d7b4fa6395db8a0cdaad4d7cfdc22b7cbd443"
+  },
+  "cases/evidence/fl-cfo-trust-funds-2025.pdf": {
+    "bytes": 790036,
+    "sha256": "8e5a926c222c1fce87b597e7094e09b1e464c60bbfe1ff48ee3d622481fec937"
+  },
+  "cases/evidence/fl-hb913-house-vote.pdf": {
+    "bytes": 39217,
+    "sha256": "c7249fcdddefa693165cd83fc05abb3c80ae5c7401f3b01b3489e394106c92e3"
+  },
+  "cases/evidence/fl-hb913-senate-vote.pdf": {
+    "bytes": 93426,
+    "sha256": "140f178f4ddac29e7b9ab1dfa775548b6d1651e8f0403c29d4042767a8262b50"
+  },
+  "cases/evidence/fl-pf026-voucher-example.json": {
+    "bytes": 1136,
+    "sha256": "be6323a1568bc5ee6090c7f29794d537e95cd66cba06d1c95fcd28c5bda8b1a6"
+  },
+  "cases/evidence/florida-2026-111.pdf": {
+    "bytes": 28489,
+    "sha256": "9b0656c1182af791ce9933afc90ed999bc1e84129230b6cb15d8b275ea261db1"
+  },
+  "cases/evidence/florida-2026-232.pdf": {
+    "bytes": 2479864,
+    "sha256": "c1fe143072e5c500fecda3f2665db7f7b1990d90d15e25b9d4e4af52efa69165"
+  },
+  "cases/evidence/state-companion-en.md": {
+    "bytes": 5805,
+    "sha256": "04c5e07783df1a51f46402d323ef637dec5a6cfbb1e93baed1726e458986c9c6"
+  },
+  "cases/evidence/state-companion-es.md": {
+    "bytes": 5982,
+    "sha256": "90aa769e5ba74f6039b91d4e2912a73dd0e922606fe23ca45ad4efc061322864"
+  },
+  "cases/evidence/union-20260120.pdf": {
+    "bytes": 199515,
+    "sha256": "1deccf73f86414921da09818cbf792c4d73c8383b25ef5faed2c015d4e7aada8"
+  },
+  "cases/evidence/union-20260811.pdf": {
+    "bytes": 273114,
+    "sha256": "8b602cd1006b9d60c987a86bdc32adf519be0e7bfd0ee3df3465d14f0f7d14f8"
+  },
+  "cases/evidence/union-20261110.pdf": {
+    "bytes": 228948,
+    "sha256": "438a6785b0b85397a4c221c6f8a7f5ed4c007152731814d59394a24108b93f2f"
+  },
+  "cases/script.json": {
+    "bytes": 84184,
+    "sha256": "15df842e9a7d1ae5240715d7765e1c66077d8bb6398e670f387cbe5af526a8da"
+  },
+  "course/evidence/corecivic-inaugural-receipt.pdf": {
+    "bytes": 81638,
+    "sha256": "73bd6496569689a896156ff2e9fa9e2cc6215f691519a426841e481d45c329b4"
+  },
+  "course/evidence/corecivic-inaugural-receipt.png": {
+    "bytes": 79316,
+    "sha256": "802ed635519fb0ade603f68f47290600adbe549e497ca80be63c55263c3a93f9"
+  },
+  "course/evidence/excerpt-verification.json": {
+    "bytes": 1101,
+    "sha256": "fee1823dd4d05d715e6b7418fde9dc86ee7964f27bd110d497b30143fb6ee458"
+  },
+  "course/evidence/federal-source-register.json": {
+    "bytes": 13804,
+    "sha256": "70e8ef29dd79b28a3911f8c0d92d7817c79fb3ba2c9f09a72f7b6262f3ef6ea3"
+  },
+  "course/evidence/federal-sources-en.md": {
+    "bytes": 9794,
+    "sha256": "3de8d6897739d32ea30e8632a26dfb0e09d236d961d67afc2ab5e8b835546be9"
+  },
+  "course/evidence/federal-sources-es.md": {
+    "bytes": 10204,
+    "sha256": "b85c47d39c3014e4c82a48e2165a2f5321603bef4b3496b0a32c8f68d0d543a5"
+  },
+  "course/evidence/federal-votes-en.md": {
+    "bytes": 25884,
+    "sha256": "fe76b9d13e8e776e3dfc19c7b99310c44dcbc384711e8a9437149d5c39b36529"
+  },
+  "course/evidence/federal-votes-es.md": {
+    "bytes": 26244,
+    "sha256": "980e7763463a7610ec17def6e257d61f848371cf0b98a1d2d41010260ca026d2"
+  },
+  "course/evidence/federal-votes.json": {
+    "bytes": 76260,
+    "sha256": "06b8b0be71e9900b24ea8ee99ea6894bbfd68384b1c22cbcd824c0cf85e188be"
+  },
+  "course/evidence/gao-empty-bed-table-excerpt.pdf": {
+    "bytes": 123796,
+    "sha256": "2f3109fb7478f5dc1b10e91081e85b293923583d21aaef01a94bc412aa815e2c"
+  },
+  "course/evidence/house-2025-roll190.xml": {
+    "bytes": 93888,
+    "sha256": "6222452a344969c3d565e60d7d9b492584b9a9d403d56798a7b4901427a28e90"
+  },
+  "course/evidence/senate-2025-roll372.xml": {
+    "bytes": 28801,
+    "sha256": "b7c0944df3ffefd23575b12c92d405bac12e594b5b002417ff9ee1354ebacc13"
+  },
+  "course/evidence/state-claim-matrix.json": {
+    "bytes": 74507,
+    "sha256": "e4c002667e27847afe1dc3f2c1f52e8db7870adfefe741361043c2ddceddf9ef"
+  },
+  "course/evidence/state-claim-matrix.md": {
+    "bytes": 18001,
+    "sha256": "e761fd955148b644e30d9a485b915ad6fd8598eba4f21a5a3de0115bc1d349d3"
+  },
+  "course/evidence/state-sources-en.md": {
+    "bytes": 23749,
+    "sha256": "e12d02f222ef4a0a18910135438c001157afb9f156caa9f324cd461f28e62c2c"
+  },
+  "course/evidence/state-sources-es.md": {
+    "bytes": 25745,
+    "sha256": "6324a5d06ee7605dfe58c4448fd8c5e0037b525dbe8536eabbed2ed027d0478c"
+  },
+  "course/evidence/tennessee-campaign-selection.json": {
+    "bytes": 11405,
+    "sha256": "8b74f9c75b1b4fb24d7206c9afa5202d0c63441e38265d9ddd200a37a8b7bd7f"
+  },
+  "course/evidence/tennessee-selection-en.md": {
+    "bytes": 3781,
+    "sha256": "40b43edb9daeda89f1fed527663679475956d24d6631298c0564e15ca1a39bb9"
+  },
+  "course/evidence/tennessee-selection-es.md": {
+    "bytes": 3843,
+    "sha256": "281ac7600dfcbe9b0a136d27e6ef4b7959c1336fe5324f3282184aaca636339f"
+  },
+  "course/evidence/trump-annual-2025-corecivic-excerpt.pdf": {
+    "bytes": 1256520,
+    "sha256": "b1a7dc86d71b797ab94a23876994c40aa4ba9d8a8b8278fbbd4008f1205005eb"
+  },
+  "course/evidence/trump-ptr-20260625-excerpt.pdf": {
+    "bytes": 2676000,
+    "sha256": "68b48c8ab48b2a5da3d210fc2b6e3759846f714e90b02aced61145be0a6040be"
+  },
+  "course/evidence/work-release-audit-2016.pdf": {
+    "bytes": 2032571,
+    "sha256": "44224984c5c95a052be73202d95636ba8105ec55cfb7e52b5269faa27d4fa0aa"
+  },
+  "course/script.json": {
+    "bytes": 200345,
+    "sha256": "8e657eff0801706158d21802d03824a3fa89263e236a0e2d83262d4f6a0de0eb"
+  },
+  "edges.csv": {
+    "bytes": 601713,
+    "sha256": "4fbf0353d56fd46c1775e8ba25a3b3f428d1ffed99dd1ec62b0b8d8ffc96f79c"
+  },
+  "evidence01.pdf": {
+    "bytes": 167321,
+    "sha256": "944f8030c95f46b706841d8895afd59f679cd4086851529bad0be5297d691af6"
+  },
+  "evidence02.pdf": {
+    "bytes": 325465,
+    "sha256": "d25fa5f9c9958f863588494f8162d592866ed31b45f75fc141c2fa526b417338"
+  },
+  "evidence03.pdf": {
+    "bytes": 40067,
+    "sha256": "4127b44665bae5faf9ed98a11d3089798fd64e36c83df18986abcae7b3ba0466"
+  },
+  "evidence04.pdf": {
+    "bytes": 133134,
+    "sha256": "2902222550772713975d7f2a503bb737391863e829a4dd3a5d50d771c7104717"
+  },
+  "evidence05.pdf": {
+    "bytes": 499521,
+    "sha256": "4a047c14e1f86ae2d852ebf9fa71028743ec1081a3627b42da802702ad4b69b5"
+  },
+  "evidence06.pdf": {
+    "bytes": 170797,
+    "sha256": "4b5c02b21ad2b0e67217a89ebdfd996f4b258fd916c7ab967b090c8317134260"
+  },
+  "evidence07.pdf": {
+    "bytes": 91314,
+    "sha256": "5b46aae5b656f18ca45e8e69457fa6ffc1cca65c1e14b5030c607670fc44b7f5"
+  },
+  "evidence08.pdf": {
+    "bytes": 66379,
+    "sha256": "8b12b9f91b11613228e8705b7dacc25e6fd89556c080e95507d7daef85b48ecd"
+  },
+  "evidence09.pdf": {
+    "bytes": 67049,
+    "sha256": "1ef8d4c3b48f1d95fbca0f9a2d297b968b69b5d2dff53ff5023b4a820065c961"
+  },
+  "evidence10.pdf": {
+    "bytes": 805591,
+    "sha256": "9b3ecf362e524bc53e1a54e4d3d358ad2ab5defa2e3e458996532c2528f3306e"
+  },
+  "landry/evidence/README.md": {
+    "bytes": 8958,
+    "sha256": "88ec43089592176caa7385f54fe4f80c11fbd167f3a7f8281a0b8ca70a3f41c7"
+  },
+  "landry/evidence/act-277-2024.pdf": {
+    "bytes": 53435,
+    "sha256": "24ccd8f1738b46fa62bb85e7ab75ebc910a5f6aa55ebae6ff81b0b950a5715b7"
+  },
+  "landry/evidence/act-5-2025.pdf": {
+    "bytes": 125297,
+    "sha256": "c4c8e081cf88bedbfabfda6330527ac52ad1861756cc2505a553dc638ddd195d"
+  },
+  "landry/evidence/act301-2025.pdf": {
+    "bytes": 137903,
+    "sha256": "8f027b863fb360f01ceb6a06f8cdd48da23c70833b3cc9376db901e7ca7b0255"
+  },
+  "landry/evidence/act301-digest.pdf": {
+    "bytes": 81449,
+    "sha256": "f2bb8b317ef1d71cfdd8c883b7b8ab6abbd112e8eaf5deb3035cf51ce3075c7d"
+  },
+  "landry/evidence/act591-2024.pdf": {
+    "bytes": 53290,
+    "sha256": "1a50987c6768a76cb27e657d6c911d3475c94a94e98523c0522dbab98c976acf"
+  },
+  "landry/evidence/eo-jml-24-114.pdf": {
+    "bytes": 668097,
+    "sha256": "bae2e09fa2dfb45ecd158c19b0ad347b9b3994ae688817082d1f873d76bfea1c"
+  },
+  "landry/evidence/eo-jml-25-104.pdf": {
+    "bytes": 2474837,
+    "sha256": "2151029802bc590096d1934ccb3145bef34afad800a5fa026511fa04fecb49a8"
+  },
+  "landry/evidence/ethics-minutes-20250905.pdf": {
+    "bytes": 222286,
+    "sha256": "637b149fcd5107c9311fc16fcda63e26d2271eb2818e93ab3907946450ec357e"
+  },
+  "landry/evidence/ethics-roll-calls.json": {
+    "bytes": 84770,
+    "sha256": "6d8678fd748fcbdad93962c278cb4ba3997e9525db39411b32a6e9d0757d5027"
+  },
+  "landry/evidence/hb313-veto-2020.pdf": {
+    "bytes": 540838,
+    "sha256": "0558a056ddff29b64e1f8535b0c26844ac9840a9b73b59e2b00b3488c8694dbb"
+  },
+  "landry/evidence/hb674-house-concur-20250604.pdf": {
+    "bytes": 30954,
+    "sha256": "66cff6c0d38282bd4edb66a008798e5433388772d2bea8cd4e698153a5b7c13f"
+  },
+  "landry/evidence/hb674-senate-final-20250603.pdf": {
+    "bytes": 29936,
+    "sha256": "d4ab08407abcf13b8d24b48f9dc85ec6e84a072a4361cd049a05616ecf8fc15e"
+  },
+  "landry/evidence/house-committees-20240110.pdf": {
+    "bytes": 156665,
+    "sha256": "bdd7c26f5352cee947ba51431b622d959508dcb058ae0b9fd6d6bfad171d49e3"
+  },
+  "landry/evidence/house-membership-history-20260908.pdf": {
+    "bytes": 790468,
+    "sha256": "1b8dc1e60c341f85b9365d748b12257a0f7cec545db9479d02c0b85180fc1084"
+  },
+  "landry/evidence/lac-34-current.docx": {
+    "bytes": 421428,
+    "sha256": "2c26a71c6d3fadbe16dff943d4ffd2130582158853e2851d386b1452432d852d"
+  },
+  "landry/evidence/landry-financial-record-excerpts.pdf": {
+    "bytes": 95752,
+    "sha256": "9a76a107c9c2c493587d6405a045df8316076c6bea137bf4e1be132b1f6333e8"
+  },
+  "landry/evidence/later-law-context.md": {
+    "bytes": 9004,
+    "sha256": "714735833f19789eb5acd87c1d391a61712928e6f7e524e64bd6979166c10a05"
+  },
+  "landry/evidence/protest-rule-excerpt.txt": {
+    "bytes": 5879,
+    "sha256": "3b587a4bb1913f50b0f240ebf5932e153e15045a6de45f585a48bf6c22e9e9a7"
+  },
+  "landry/evidence/sb10-house-2024.pdf": {
+    "bytes": 29871,
+    "sha256": "215b161178b70204e1e5a42a08be4ba6db70798bd8cc205dc0a117bb361b6991"
+  },
+  "landry/evidence/sb10-senate-2024.pdf": {
+    "bytes": 29605,
+    "sha256": "30fd3d8f9d3f783ee75c6fb3ffc1f3847462555c87ac7747baa4c9dc39b55059"
+  },
+  "landry/evidence/sb151-fiscal-note-2025.pdf": {
+    "bytes": 363643,
+    "sha256": "eec5ca3d880faaacfc37d2b2c28ab42c09cee37a3b5bf5794746a6f0259d9dd6"
+  },
+  "landry/evidence/sb151-house-2025.pdf": {
+    "bytes": 30551,
+    "sha256": "cc53ed85fa6d319f37389158b6f337b63aa79873358cef2f5dc83f9409d3d89a"
+  },
+  "landry/evidence/sb151-senate-2025.pdf": {
+    "bytes": 29534,
+    "sha256": "d0e48e8d6ff6c728895927284ec93c940e13f998b3195a87446615f80abb9ebd"
+  },
+  "landry/evidence/sb497-house-final-20240528.pdf": {
+    "bytes": 30732,
+    "sha256": "20758f0aecd7983166de1a9049d9745e893dea6f990c6b36607d29ef1afe06b9"
+  },
+  "landry/evidence/sb497-senate-concur-20240530.pdf": {
+    "bytes": 29579,
+    "sha256": "b0f864c782a1d9fc4c08e513350ad6957c160b9e01c213956bfe2eae23c28896"
+  },
+  "landry/evidence/senate-membership-history.pdf": {
+    "bytes": 460197,
+    "sha256": "62aab78fdd89e3d1ad1d63bb5bf7c916c04ab20e9ea7c331d703f0a91c47dc06"
+  },
+  "landry/evidence/source-public-notes-en.md": {
+    "bytes": 17225,
+    "sha256": "60c48a49dd5c0a38bc2000f15dd4eeaf8b47e87da77c8fcdd95d0e21f8146aaa"
+  },
+  "landry/evidence/source-public-notes-es.md": {
+    "bytes": 18682,
+    "sha256": "2af74319412cba8d4c8c0d583734b9058912d2555b0578cddbd2d301a6fca288"
+  },
+  "landry/script.json": {
+    "bytes": 137053,
+    "sha256": "fb88844114183dcbaaab4c092a32a4b31110078cf9398a2f2537fb8dbe26839b"
+  },
+  "ledger.csv": {
+    "bytes": 1727886,
+    "sha256": "a581d86756c89bcaad10e7d5db5c08625dd7af372e7bf335295a8f1c21da2123"
+  },
+  "oversight/evidence/GUIDE.md": {
+    "bytes": 6969,
+    "sha256": "9794f61ea1adb25622e9abd263c8bd1a1f276e1ff1061677585f394f4580f0cf"
+  },
+  "oversight/evidence/LAWS.md": {
+    "bytes": 14356,
+    "sha256": "89ce81dd05df961eb98e89aafd5c05975d31accc0cd512df725cbcadeb0e233c"
+  },
+  "oversight/evidence/README.md": {
+    "bytes": 5387,
+    "sha256": "0c4c94fec0cd45f58ceb70bdce72091e5709fa9482142d32592fce5bd22784cb"
+  },
+  "oversight/evidence/RESEARCH_REFRESH.md": {
+    "bytes": 1634,
+    "sha256": "b595f4b043b355a5a01d18169e254f02862730d6d2d5a2cd49ac554675de2f5a"
+  },
+  "oversight/evidence/laws.json": {
+    "bytes": 16209,
+    "sha256": "860e7851724b7ef5852620940fafbd643f73ef33677089ae5a07a28694e918ce"
+  },
+  "oversight/evidence/procurement/METHODS_AND_FINDINGS.md": {
+    "bytes": 11755,
+    "sha256": "aaa453161a1f9b80ef87d0625abd9b455c9da850bc2eec59c0008313d4e55b82"
+  },
+  "oversight/evidence/procurement/public_matched_candidates_v2.csv": {
+    "bytes": 5378,
+    "sha256": "4ddc1b4baf7d2cdd33f6f4d138888a4a1559143287abd832651867eee01d24a4"
+  },
+  "oversight/evidence/procurement/public_monthly_screen_v2.csv": {
+    "bytes": 5600,
+    "sha256": "8fe3f51f587a755893f40086f445aefcf4a0880a7622d539f1abaa516e412c09"
+  },
+  "oversight/evidence/sources/act398-2025.pdf": {
+    "bytes": 401654,
+    "sha256": "0ea0e23b259594b6a2d7bec7c7323b80cc875a0b4fe441174652e9947d45bf9c"
+  },
+  "oversight/evidence/sources/act398-house-vote.pdf": {
+    "bytes": 31218,
+    "sha256": "bd2a1800d42a750e0e71d7e3e4eab3e73246ac3a1c66d1cfa55784191185a4c4"
+  },
+  "oversight/evidence/sources/act398-senate-vote.pdf": {
+    "bytes": 30794,
+    "sha256": "1ec3210a8156c5a12e03636bdfc9978dff508ae2c5435f9deb9610cd3d795a5f"
+  },
+  "oversight/evidence/sources/act417-2026.pdf": {
+    "bytes": 82149,
+    "sha256": "54e20ef86cb12a1b310d8d478ea6701cbd07d0d6c76bcb9ee79fd00fece95640"
+  },
+  "oversight/evidence/sources/act417-house-vote.pdf": {
+    "bytes": 30179,
+    "sha256": "1986211c986e5ca589168f39266af02f4c7068d44cd3b1b63b624362cf77b89d"
+  },
+  "oversight/evidence/sources/act417-senate-vote.pdf": {
+    "bytes": 29866,
+    "sha256": "8aee8098911adede6a0b3e02eae13fd7a33ad0de2a3f206c84b21abf414bbb68"
+  },
+  "oversight/evidence/sources/act755-2026.pdf": {
+    "bytes": 82506,
+    "sha256": "9c6b120facd6a3739ad5ed2ec6ab718bbb94209616488f5e9bc6484ddd06d8c3"
+  },
+  "oversight/evidence/sources/act755-house-vote.pdf": {
+    "bytes": 30728,
+    "sha256": "d6dfe596c9236bf2031368885fb1813cf5006710c2131ee632478f349fa5d56c"
+  },
+  "oversight/evidence/sources/act755-senate-vote.pdf": {
+    "bytes": 30448,
+    "sha256": "a900bb494004dcebbcf14d53944c0ce18d974c3e2f8827abc5bf5632d5d2df43"
+  },
+  "oversight/evidence/sources/manifest.json": {
+    "bytes": 2351,
+    "sha256": "4ed15f8529ee034e84c71296a0cfba2c859aa10b86e34ecb1b3fc3f6e7f50b87"
+  },
+  "oversight/evidence/votes-by-party.csv": {
+    "bytes": 88723,
+    "sha256": "700092a7437a857dd50bb01e04c42ed36b9c2c419e94d0fe7fd2af8c4bb35a1c"
+  },
+  "oversight/evidence/votes-by-party.json": {
+    "bytes": 219595,
+    "sha256": "5bf898c12f841e7e8e7648baad6fd161035ac8ac9aeda7256f1b3611465ee597"
+  },
+  "oversight/script.json": {
+    "bytes": 49415,
+    "sha256": "b056bd8561e90515b045fbeacd3763e088469fd628ea52b50a77359a77e5ff0d"
+  },
+  "power/evidence/CHRONOLOGY.md": {
+    "bytes": 6626,
+    "sha256": "9444b75a1c91686dfa8c4b527db7f74046c103ced8e95b06622062d842d3e813"
+  },
+  "power/evidence/EDGES.md": {
+    "bytes": 4089,
+    "sha256": "bb37d53e1ccb56e9b2656724e40ccb29e790017b05b3e85cc34de12600b8fc8e"
+  },
+  "power/evidence/ENTITIES.md": {
+    "bytes": 4880,
+    "sha256": "e9049c1f92079cee2c9cddfcc2f24d42c89d60bf9b6e8ae9dce2238e78a0e15d"
+  },
+  "power/evidence/GUIDE.md": {
+    "bytes": 3048,
+    "sha256": "415b64f25e0b2a8252ae29af07cc31249624f091bfeb9935893a92f990a31503"
+  },
+  "power/evidence/OPEN-QUESTIONS.md": {
+    "bytes": 3201,
+    "sha256": "04a8476ee6626bcd32c0a7f184698f5f6be2af067f36abeccc7394f979eea49f"
+  },
+  "power/evidence/README.md": {
+    "bytes": 2079,
+    "sha256": "bc5860f251a1cb271079288054f9df04e5f2b5ad8e56e11f141e4a705426f254"
+  },
+  "power/evidence/SOURCES.md": {
+    "bytes": 6035,
+    "sha256": "9b1d99c1db19cf958c205f8165dcd78d0044a09b07ed2ca1658db41a43bea736"
+  },
+  "power/evidence/edges.json": {
+    "bytes": 29740,
+    "sha256": "ce595c64648d3c4a38528df420b332e587c68e6b147690e968fe5b5c1f565c9d"
+  },
+  "power/evidence/sources.json": {
+    "bytes": 10393,
+    "sha256": "46f13b13d07cdaf4608fa285311e7402a0823ae62422caba6188039cc2639bca"
+  },
+  "power/script.json": {
+    "bytes": 53308,
+    "sha256": "feba4451a01dc33caacf093883503d63a986dc786bf08e4fa0871b26b1fc8329"
+  }
+}

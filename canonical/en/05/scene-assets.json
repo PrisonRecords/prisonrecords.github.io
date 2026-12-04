@@ -1,0 +1,81 @@
+{
+  "asset_path_basis": "production/outputs/film-key; regenerated from versioned renderer",
+  "assets": {
+    "c000": "f0dc4338e316d767baba41f1b320818e9dcbf281da9413c6313af197f172997f",
+    "c001": "544431031bc9906d1554bc55c589a639f53fcbd7e782cb4ac1db2e92cc6594fb",
+    "c002": "402b26d13bac7eff6b43dbc2359c697e70548c4a1cf2209fcd53edf8310cfa18",
+    "c003": "954b29c0d30e37093782a268bbd50cfe16ddfa8145e73645b53badc5f90f9280",
+    "c004": "d1b127f25da1968a875b1407f567c70e1126573acdc560387fb135cc476720be",
+    "c005": "4fba8837bf730d640c9541773d7b28a0e594a6fa76de58052063e21e82075a7a",
+    "c006": "8074ccc99aa25f75aad86b22df99e0126d66ce7e2818536778f439ab4ea3aff9",
+    "c007": "48d6c416ef4e76cafb7e3adcb236554117dcd7a890dc2acfcb8921afd3a53e0b",
+    "c008": "28ab34398876437471a3f2865cbef7918c7cfa11eae445ebf419af6b4ca554bd",
+    "c009": "ed92b38af0c6e6975c076e8154c707580f3c3323d60f7c7fa33ac569b974b44e",
+    "c010": "962e80c887a11b54c0db70a6fc8e3aac17e0d0043dd8f683f34d01308a34a90a",
+    "c011": "18f6ba4d041a3f0bce1c8da8924871a5238ec4f5206f71df57fde166b9fb1399",
+    "c012": "d6331faa9a96a4e2651bfdf2fd43aa7566029abde5a6dba2b3dbd7392f2995fe",
+    "c013": "c2cbcba0a664ff322ee958a950fc29ed959ae62e09b836329a327f543ba848e1",
+    "c014": "f00b8812377883c96e8a17b068d938f17b9564427009a2ac0efaadb71cdff48b",
+    "c015": "1331d6096dc8d2b3eff4f073f319bb48f5d92e82c179b293d70908dc09fe9993",
+    "c016": "0b5426d39a8aedf02c2f156515a9c33cd328c7caf404cad7d456b6fcb11c22ba",
+    "c017": "49a40dd9bf17b0a78eaa0922424cd5626ab2e4225230ff6aeaec53686a825bdd",
+    "flow-coin": "b2fa486beac8a7edfa23acc94f62f5459408bb2630e5efd22fa3a779a0104f65",
+    "s00-background": "32a28a1ae3dbeefc662fb96b19524ec508bcf1f9706c50bd3d29e07dbe9906ea",
+    "s00-label0": "d1aec3cbc9b8a1c0c06bcad53658a68167b8129f1eccf7b187ee50aa036d1b20",
+    "s00-label1": "b57906d6ede95056a5c67d130a990b6d435c10aa676ef4d9854ff30e0dfcf2fa",
+    "s00-node0": "35fc79246b99a7df44d87a6d4fefabf5d8714ce3a6fba2b695f3a4ce7f4277bf",
+    "s00-node1": "8e0fd340ef86db3f507a44ac55631870c2d28716859f4fc26a1fc196a9ff689e",
+    "s01-background": "4f0f5885263e8c3eb03097c705318077c8c5ddc9a3bc462d1cda791d221a882d",
+    "s01-label0": "5a4a10c738ec528ac94e194c3f480b1d192dc282f90505a2da1968f0b5d23898",
+    "s01-label1": "be4248cde5f1854466a43cf0accaefb3aff52ec28ed1a36f5e21475168030507",
+    "s01-node0": "e7779292cf964816918169d155d0407ec19979276142b2125b6c9a671d153c0e",
+    "s01-node1": "8e0fd340ef86db3f507a44ac55631870c2d28716859f4fc26a1fc196a9ff689e",
+    "s02-background": "ae36bd3a5f56021876dd6ac84f267af7e9b7cbb714f67683306ad4ea16b469f5",
+    "s02-node0": "7a247ea5fab45ce774100f8ca59a3bcc97ae7ec6603ff805629ac47c795345db",
+    "s03-background": "6b0c055ef98a50739e12ee4a032d90cfb6c9ced908d52294db6323e4a7def30a",
+    "s03-label0": "2850d7a5308988f8073b2c2de9ac6acfc3a8631b7f4769a4284655e5705aa04c",
+    "s03-label1": "7260f6978b38762eb54d7d05777997a4f4a6c3a1db3bf0b4da8e7f035e4fafef",
+    "s03-node0": "35fc79246b99a7df44d87a6d4fefabf5d8714ce3a6fba2b695f3a4ce7f4277bf",
+    "s03-node1": "b675609ba78c22ea09b61ee6a336c58f20fe34a251431f8b4ee01923a18b5e3f",
+    "s04-background": "e5aa16ee44d1ebb73770ee457259a4cf69c0febc3370a179e002e0061314739a",
+    "s04-label0": "2182127516f3f74e898840a44d314a848108a6b9989c51e71c0b268e2c050033",
+    "s04-label1": "e4145abe93fa0213c8a6d79e7023addb791a810bcfeccd246261bcf0153371b3",
+    "s04-node0": "18928cde87887fdbd8cfaec654bde093aef6070ad89c20c40e524193911dd421",
+    "s04-node1": "4af4a6d4a7872f6808e98c293c6399c82cd25ac5b9bbc8b95fdb4431ce2cbf77"
+  },
+  "film": "en-canon-05",
+  "scene_timing": [
+    {
+      "dur": 10.375,
+      "id": "05A1",
+      "narration_seconds": 9.962666666666667,
+      "start": 0.0
+    },
+    {
+      "dur": 8.0,
+      "id": "05A2",
+      "narration_seconds": 7.04,
+      "start": 10.375
+    },
+    {
+      "dur": 9.0,
+      "id": "05B",
+      "narration_seconds": 8.314291666666668,
+      "start": 18.375
+    },
+    {
+      "dur": 9.0,
+      "id": "05C1",
+      "narration_seconds": 8.618666666666666,
+      "start": 27.375
+    },
+    {
+      "dur": 7.083333333333333,
+      "id": "05C2",
+      "narration_seconds": 6.698666666666667,
+      "start": 36.375
+    }
+  ],
+  "schema": "canonical-scene-assets/1",
+  "visuals_sha256": "b36b5ec67457603440a6d6d233113ef9342eaf08027a97821f7fbe04e24f8545"
+}

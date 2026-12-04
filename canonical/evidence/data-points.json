@@ -1,0 +1,732 @@
+{
+  "as_of": "2026-12-03",
+  "release_id": "course-canonical-nine-20261203",
+  "manifest_sha256": "917d82be6a4701ea7fe64126fc1a67feaabd06928e611641ced4f104e16af959",
+  "film_count": 20,
+  "episodes_per_language": 10,
+  "data_points": [
+    {
+      "id": "D01-FICTIONAL",
+      "type": "fictional illustration",
+      "source_ids": [
+        "LLA2015"
+      ],
+      "value": "Unnamed adult worker; invented daily routine, no claimed real-person account"
+    },
+    {
+      "id": "D01-CAP64",
+      "type": "historical policy",
+      "value": 64,
+      "unit": "percent gross wages",
+      "period": "From August2015",
+      "source_ids": [
+        "LLA2015"
+      ],
+      "limits": "General policy cap; daily monetary ceiling and approved exceptions; not current policy."
+    },
+    {
+      "id": "D01-EXAMPLE100",
+      "type": "illustrative input",
+      "value": 100,
+      "unit": "USD gross pay",
+      "source_ids": [
+        "LLA2015"
+      ]
+    },
+    {
+      "id": "D01-REMAINDER36",
+      "type": "derived illustration",
+      "value": 36,
+      "unit": "USD before taxes and other deductions",
+      "formula": "100*(1-.64)",
+      "source_ids": [
+        "LLA2015"
+      ]
+    },
+    {
+      "id": "D01-ROOMBOARD355",
+      "type": "reported aggregate",
+      "value": 35523662,
+      "display": "$35.5m",
+      "unit": "USD room-and-board deductions",
+      "period": "CY2015",
+      "source_ids": [
+        "LLA2015"
+      ],
+      "locator": "Exhibit7, printedp11"
+    },
+    {
+      "id": "D01-SHOP41",
+      "type": "reported aggregate",
+      "value": 4138466,
+      "display": "$4.1m",
+      "unit": "USD commissary purchases",
+      "period": "CY2015",
+      "source_ids": [
+        "LLA2015"
+      ],
+      "locator": "Exhibit7, printedp11",
+      "limits": "Sales, not profits; mixed public/private programs"
+    },
+    {
+      "id": "D02-EXCHANGE",
+      "type": "fictional legal illustration",
+      "source_ids": [
+        "US201",
+        "LA1117"
+      ]
+    },
+    {
+      "id": "D02-LABEL",
+      "type": "reasoning",
+      "source_ids": [
+        "US201",
+        "LA1117"
+      ],
+      "value": "A business label alone does not establish legality"
+    },
+    {
+      "id": "D02-RECORDS",
+      "type": "evidence question",
+      "source_ids": [
+        "US201",
+        "LA1117"
+      ],
+      "value": "Ownership, services and actual official exchange must be established"
+    },
+    {
+      "id": "D03-FEE",
+      "value": "LaSalle Southeast pays LaSalle Management a fee for accounting and support",
+      "source_ids": [
+        "BARAHONA81"
+      ],
+      "locator": "p.14",
+      "limits": "Amount and owner distributions not stated.",
+      "type": "described payment relationship"
+    },
+    {
+      "id": "D03-SERVICES",
+      "value": [
+        "bill review",
+        "payment processing",
+        "payroll functions"
+      ],
+      "source_ids": [
+        "BARAHONA81"
+      ],
+      "locator": "pp.14–15,18–19",
+      "limits": "Court describes substantial services; do not label the company a sham.",
+      "type": "court-described services"
+    },
+    {
+      "id": "D03-GAPS",
+      "value": "Fee amount and owner payout not stated",
+      "source_ids": [
+        "BARAHONA81"
+      ],
+      "locator": "pp.12–19",
+      "limits": "An absence in this ruling is not proof that separate records do not exist.",
+      "type": "scope of source"
+    },
+    {
+      "id": "D03-JURISDICTION",
+      "value": "Personal jurisdiction over LaSalle Management",
+      "source_ids": [
+        "BARAHONA81"
+      ],
+      "locator": "pp.18–19",
+      "limits": "Not a judgment that payments were improper.",
+      "type": "court holding"
+    },
+    {
+      "id": "D03-OWNERS",
+      "value": {
+        "McConnell Southeast Corrections LLC": 0.5,
+        "P. H. Temple Family Interests LP": 0.5
+      },
+      "source_ids": [
+        "BARAHONA81"
+      ],
+      "locator": "pp.12–13",
+      "limits": "Ownership is not a payment. Management is not described as Southeast’s member or parent.",
+      "type": "court-described ownership"
+    },
+    {
+      "id": "D04-VETO",
+      "value": "John Bel Edwards (Democrat) vetoed HB 313 on June 12, 2020",
+      "source_ids": [
+        "CON-VETO2020",
+        "CON-HB313-HISTORY",
+        "CON-EDWARDS"
+      ],
+      "locator": "veto letter and official history",
+      "limits": "The 2020 bill and 2024 law are similar measures, not the same legislative instrument.",
+      "type": "official action"
+    },
+    {
+      "id": "D04-ACT277",
+      "value": "Jeff Landry (Republican) signed Act 277 on May 28, 2024",
+      "source_ids": [
+        "CON-ACT277",
+        "CON-ACT277-HISTORY",
+        "CON-LANDRY"
+      ],
+      "locator": "R.S.12:1705, §§1–3",
+      "limits": "Specified shared-business factors alone do not erase legal separation; other legal grounds remain. Effective August 1, 2024; prospective.",
+      "type": "enacted law"
+    },
+    {
+      "id": "D04-CONSULTING",
+      "value": {
+        "old_threshold_usd": 75000,
+        "new_threshold_usd": 150000,
+        "period_months": 12,
+        "below_threshold_operator": "<"
+      },
+      "source_ids": [
+        "CON-ACT5",
+        "CON-ACT5-HISTORY"
+      ],
+      "locator": "p.11, R.S.39:1621",
+      "limits": "Not a blanket exemption; artificial splitting prohibited. Signed/effective June 11, 2025.",
+      "type": "enacted threshold"
+    },
+    {
+      "id": "D04-INTEREST",
+      "value": 100,
+      "source_ids": [
+        "BEN-02"
+      ],
+      "locator": "p.4, Schedule B",
+      "limits": "Reported filer interest for 2024; no ownership on a particular payment date inferred.",
+      "type": "reported interest",
+      "unit": "percent",
+      "period": "2024"
+    },
+    {
+      "id": "D04-INCOME",
+      "value": 200000,
+      "source_ids": [
+        "BEN-02"
+      ],
+      "locator": "p.10, Schedule G, Category VI and footnote",
+      "limits": "Lower bound, not an exact total; personal federal taxable income, not company revenue, net profit or verified cash distribution.",
+      "type": "reported income category",
+      "operator": ">=",
+      "unit": "USD",
+      "period": "2024"
+    },
+    {
+      "id": "D04-EXPENSE",
+      "value": 7366.14,
+      "source_ids": [
+        "BEN-04"
+      ],
+      "locator": "p.60, Schedule B, second entry",
+      "limits": "Reported transition/inauguration fund salary expense to UST STAFFING on July 2, 2024; not established personal profit, a treasury/prison contract or compensation for policy. Do not add to the income category.",
+      "type": "reported fund expenditure",
+      "unit": "USD",
+      "date": "2024-07-02"
+    },
+    {
+      "id": "D04-NAMES",
+      "value": "UST STAFFING LLC / cross-reference UST ENVIRONMENTAL SERVICES, LLC",
+      "source_ids": [
+        "BEN-03"
+      ],
+      "locator": "Florida record M11000005282",
+      "limits": "Historical foreign registration; not current ownership or a proved formal name change.",
+      "type": "historical entity-name linkage"
+    },
+    {
+      "id": "D05-NOMINATION",
+      "value": "University-president nomination-list requirement repealed",
+      "source_ids": [
+        "E591",
+        "E591D"
+      ],
+      "locator": "Act 591 §1; digest p.1",
+      "limits": "Not proof of personal loyalty or a blocked case.",
+      "type": "enacted law"
+    },
+    {
+      "id": "D05-BOARD",
+      "value": {
+        "old_total": 11,
+        "old_governor_selections": 7,
+        "new_total": 15,
+        "new_governor_selections": 9
+      },
+      "source_ids": [
+        "E591",
+        "E591D"
+      ],
+      "locator": "R.S.42:1132",
+      "limits": "Governor already selected a majority; share decreases from 7/11 to 9/15. Senate confirmation remains. New seats begin January 1, 2025.",
+      "type": "appointment structure"
+    },
+    {
+      "id": "D05-CAUSE",
+      "value": {
+        "vote_fraction": "2/3",
+        "full_board_members": 15,
+        "full_board_yes_votes": 10
+      },
+      "source_ids": [
+        "E301"
+      ],
+      "locator": "p.16, R.S.42:1141(B)(1)(b) and (C)(1)(a)",
+      "limits": "Added probable-cause finding before an Ethics Code investigation. Prior two-thirds vote to consider a self-initiated matter already existed. No actual blocked case established.",
+      "type": "enacted investigation trigger"
+    },
+    {
+      "id": "D05-REFERRAL",
+      "value": "Mandatory credible-corruption/fraud notification to law enforcement deleted",
+      "source_ids": [
+        "L417"
+      ],
+      "locator": "p.7, former R.S.49:220.25(K)",
+      "limits": "Deletion of this duty does not forbid voluntary notifications, abolish investigation or prove a particular referral stopped.",
+      "type": "enacted law"
+    },
+    {
+      "id": "D05-RETAINED",
+      "value": [
+        "investigative authority",
+        "court-approved subpoenas",
+        "no-arrest restriction"
+      ],
+      "source_ids": [
+        "L417"
+      ],
+      "locator": "pp.4–7",
+      "limits": "No-arrest restriction is retained/repositioned, not repealed. Annual reporting and agency response are existing duties relocated/revised, not newly created.",
+      "type": "retained safeguards"
+    },
+    {
+      "id": "D05-COUNTEREXAMPLE",
+      "value": "Statewide elected officials may not be compensated for lobbying, consulting or advising",
+      "source_ids": [
+        "ACT787",
+        "ACT787-HISTORY"
+      ],
+      "locator": "Act 787 §1, R.S.42:1111(C)(7)",
+      "limits": "Effective June 8, 2026; do not retroactively apply to 2024 income.",
+      "type": "counterexample"
+    },
+    {
+      "id": "D06-PLEDGE",
+      "claim_en": "2017 pledge: five-year former-agency lobbying restriction for covered appointees.",
+      "claim_es": "Promesa de 2017: restricción de cinco años al cabildeo ante la antigua agencia para funcionarios cubiertos.",
+      "source_ids": [
+        "FED-EO13770"
+      ],
+      "locator": "Section 1, pledge paragraph 1; definitions and waivers in§§2–3",
+      "claim_limit": "Not every government employee; separate statutes continued."
+    },
+    {
+      "id": "D06-REVOKE2021",
+      "claim_en": "Trump ended his 2017 pledge commitments at noon Jan 20, 2021.",
+      "claim_es": "Trump terminó los compromisos de su promesa de 2017 al mediodía del 20 de enero de 2021.",
+      "source_ids": [
+        "FED-EO13983"
+      ],
+      "locator": "Section 1; signedJan 19, effectiveJan 20",
+      "claim_limit": "Other ethics restrictions were not all repealed."
+    },
+    {
+      "id": "D06-REVOKE2025",
+      "claim_en": "Trump revoked Biden EO 13989 and EO 14006 onJan 20, 2025.",
+      "claim_es": "Trump revocó las órdenes 13989 y 14006 de Biden el 20 de enero de 2025.",
+      "source_ids": [
+        "FED-EO14148"
+      ],
+      "locator": "Section 2 list entries",
+      "claim_limit": "Two distinct orders; no all-laws claim."
+    },
+    {
+      "id": "D06-DOJ-SCOPE",
+      "claim_en": "Biden’s directive covered DOJ renewal of private criminal-detention contracts.",
+      "claim_es": "La directiva de Biden abarcaba la renovación de contratos de Justicia para detención penal privada.",
+      "source_ids": [
+        "FED-EO14006"
+      ],
+      "locator": "Section 2",
+      "claim_limit": "Not an ICE-wide or all-government prohibition."
+    },
+    {
+      "id": "D06-INAUGURAL500K",
+      "claim_en": "CoreCivic donated $500,000 to Trump Vance Inaugural Committee onDec 19, 2024.",
+      "claim_es": "CoreCivic donó 500.000 dólares al comité inaugural Trump Vance el 19 de diciembre de 2024.",
+      "source_ids": [
+        "FED-INAUGURAL"
+      ],
+      "locator": "Physicalp 65, Schedule 13-A, F 132.147465074",
+      "claim_limit": "Committee receipt is not Trump personal income.",
+      "values": {
+        "amount_usd": 500000,
+        "date": "2024-12-19",
+        "recipient": "Trump Vance Inaugural Committee, Inc."
+      }
+    },
+    {
+      "id": "D06-HOLDING",
+      "claim_en": "Report for 2025 lists a CoreCivic holding and purchases.",
+      "claim_es": "El informe correspondiente a 2025 registra una inversión en CoreCivic y compras.",
+      "source_ids": [
+        "FED-ANNUAL2025"
+      ],
+      "locator": "Physicalp 84, Part 6 row 218; p 465, Part 7 rows 2490/2493, Investment Account#7",
+      "claim_limit": "Instrument unspecified. Holding/trade bands are not personal profit; income field below $201 does not establish exact positive income.",
+      "values": {
+        "holding_value_band_usd": [
+          15001,
+          50000
+        ],
+        "income_field": "None (or less than $201)",
+        "purchases": [
+          {
+            "date": "2025-01-30",
+            "row": 2490,
+            "band_usd": [
+              1001,
+              15000
+            ]
+          },
+          {
+            "date": "2025-04-08",
+            "row": 2493,
+            "band_usd": [
+              1001,
+              15000
+            ]
+          }
+        ],
+        "report_release_year": 2026
+      }
+    },
+    {
+      "id": "D06-EXTERNAL-MANAGERS",
+      "claim_en": "Trump Organization says independent institutions choose/manage the investments.",
+      "claim_es": "La Organización Trump dice que instituciones independientes eligen y administran las inversiones.",
+      "source_ids": [
+        "FED-MANAGERS"
+      ],
+      "locator": "Spokesperson emailed statement, ReutersMay 15, 2026",
+      "claim_limit": "Attributed organizational response, not an independently established fact about every trade."
+    },
+    {
+      "id": "D07-MIXED",
+      "claim_en": "ICE uses multiple public and private detention facility models.",
+      "claim_es": "ICE usa distintos modelos de centros públicos y privados de detención.",
+      "source_ids": [
+        "FED-GAO2026",
+        "FED-CXW-2025K"
+      ],
+      "locator": "GAOTable 1; CoreCivic 2025 business/customer disclosures",
+      "claim_limit": "Civil immigration detention is legally distinct from criminal punishment; operator overlap does not equate populations."
+    },
+    {
+      "id": "D07-APPROPRIATION",
+      "claim_en": "PubL 119-21 appropriated $45 b for ICE detention capacity throughSep 30, 2029.",
+      "claim_es": "La ley 119-21 asignó 45 mil millones de dólares a capacidad de detención de ICE hasta el 30 de septiembre de 2029.",
+      "source_ids": [
+        "FED-LAW",
+        "FED-HOUSE",
+        "FED-SENATE"
+      ],
+      "locator": "§90003(a); HouseJul 3 roll 190; SenateJul 1 roll 372",
+      "claim_limit": "Appropriation, not an award or all spent. Republican yes votes; Republican dissent existed.",
+      "values": {
+        "appropriation_usd": 45000000000,
+        "available_until": "2029-09-30",
+        "house": {
+          "republican_yes": 218,
+          "republican_no": 2,
+          "democrat_yes": 0,
+          "democrat_no": 212
+        },
+        "senate": {
+          "republican_yes": 50,
+          "republican_no": 3,
+          "democrat_no": 45,
+          "independent_no": 2,
+          "vice_president_tie_break": "JD Vance, Republican, yes"
+        }
+      }
+    },
+    {
+      "id": "D07-UNUSED9733",
+      "claim_en": "GAO found a daily average 9,733 unused fixed beds ICE was required to fund.",
+      "claim_es": "GAO halló un promedio diario de 9.733 camas reservadas sin usar que ICE debía financiar.",
+      "source_ids": [
+        "FED-GAO2026"
+      ],
+      "locator": "Fixed-beds section, printedp 23; HTMLlines 281–284",
+      "claim_limit": "Oct 2025–Apr 2026, across facilities. Not a count of unique people or all unused ICE beds.",
+      "values": {
+        "daily_average_unused_fixed_beds": 9733,
+        "period_start": "2025-10",
+        "period_end": "2026-04",
+        "fixed_beds_april2026": 46688,
+        "facilities_april2026": 64
+      }
+    },
+    {
+      "id": "D07-CALCITY502",
+      "claim_en": "GAO estimated $5,020,527/month allocated to unused California City capacity.",
+      "claim_es": "GAO estimó 5.020.527 dólares mensuales atribuibles a capacidad sin usar en California City.",
+      "source_ids": [
+        "FED-GAO2026"
+      ],
+      "locator": "Table 3 California City row and methodology note",
+      "claim_limit": "Allocation includes fixed operating charges; not a separate empty-bed invoice, net profit, or finding every dollar could be avoided.",
+      "values": {
+        "estimated_monthly_usd": 5020527,
+        "fixed_beds": 2560,
+        "average_population": 1353,
+        "average_unused_fixed_beds": 1207
+      }
+    },
+    {
+      "id": "D07-COSTS-LIMIT",
+      "claim_en": "GAO’s estimate allocates flat fees and per-bed costs to unused capacity.",
+      "claim_es": "La estimación de GAO distribuye tarifas fijas y costos por cama a la capacidad sin usar.",
+      "source_ids": [
+        "FED-GAO2026"
+      ],
+      "locator": "Table 3 notesa–c and estimation method",
+      "claim_limit": "Do not present $5.02 m as pure variable cost or contractor profit."
+    },
+    {
+      "id": "D07-RESERVE-RATIONALE",
+      "claim_en": "ICE says guaranteed capacity helps meet urgent needs with limited alternatives.",
+      "claim_es": "ICE dice que la capacidad garantizada ayuda ante necesidades urgentes y opciones limitadas.",
+      "source_ids": [
+        "FED-GAO2026",
+        "FED-GAO2026-SUMMARY"
+      ],
+      "locator": "Guaranteed-payment discussion and recommendations",
+      "claim_limit": "Attributed rationale; GAO still recommends stronger planning and cost-effectiveness analysis."
+    },
+    {
+      "id": "D08-PAC",
+      "claim_en": "Musk contributed to America PAC; the PAC reported independent Trump-support spending.",
+      "claim_es": "Musk aportó a America PAC; el comité declaró gastos independientes de apoyo a Trump.",
+      "source_ids": [
+        "FED-FEC-TYPE",
+        "FED-FEC-REPORT"
+      ],
+      "locator": "ScheduleA pp 6–8; ScheduleE pp 174–175; committeeC 00879510",
+      "claim_limit": "Independent expenditure is not direct campaign contribution; no total Musk donation amount asserted."
+    },
+    {
+      "id": "D08-ENTITIES",
+      "claim_en": "Dated SEC/OGE records identify Musk company roles and Trump trust/company interests.",
+      "claim_es": "Registros fechados de SEC/OGE identifican cargos empresariales de Musk y participaciones de Trump mediante fideicomiso y empresas.",
+      "source_ids": [
+        "FED-TESLA",
+        "FED-TMTG-TRUST",
+        "FED-OGE"
+      ],
+      "locator": "TeslaApr 30, 2025 Item 10; TrumpForm 3 footnote 1; OGE 2025 Schedule 1 lines 31–32",
+      "claim_limit": "No cross-payment, coordinated scheme, or claim every company is an LLC. Historical records, not a current 2026 organizational chart."
+    },
+    {
+      "id": "D08-STATED-REASONS",
+      "claim_en": "Musk publicly objected to bill spending; Trump blamed EV incentives; Musk disputed that.",
+      "claim_es": "Musk objetó públicamente el gasto; Trump culpó a incentivos eléctricos; Musk lo negó.",
+      "source_ids": [
+        "FED-REUTERS-MAY",
+        "FED-TRUMP-JUNE5",
+        "FED-REUTERS-JUNE"
+      ],
+      "locator": "May 27 interview publication; June 5 DCPD 202500661 p 8; ReutersJune 5",
+      "claim_limit": "Competing stated reasons, not proven private motives; interview publication date, not recording date."
+    },
+    {
+      "id": "D08-THREAT",
+      "claim_en": "Trump publicly threatened Musk-company contracts/subsidies June 5, 2025.",
+      "claim_es": "Trump amenazó públicamente contratos/subsidios de empresas de Musk el 5 de junio de 2025.",
+      "source_ids": [
+        "FED-CONG-RECORD",
+        "FED-REUTERS-JUNE",
+        "FED-TRUMP-JUNE6"
+      ],
+      "locator": "Congressional RecordH 2502 quotation; ReutersJune 5; June 6 DCPD 202500664 p 1",
+      "claim_limit": "Original post unreadable. June 5 is primary record of congressional quotation; June 6 direct response considers cuts only if fair. No actual cancellation proved here."
+    },
+    {
+      "id": "D08-EV-CUTOFF",
+      "claim_en": "§30 D new clean-vehicle credit ended for vehicles acquired afterSep 30, 2025.",
+      "claim_es": "El crédito§30 D para vehículos limpios nuevos terminó para los adquiridos después del 30 de septiembre de 2025.",
+      "source_ids": [
+        "FED-LAW",
+        "FED-IRS"
+      ],
+      "locator": "§70502; IRSFAQ 1–3",
+      "claim_limit": "Acquisition deadline, not necessarily delivery or filing date. No direct EV-savings-to-prison transfer proved.",
+      "values": {
+        "last_acquisition_date": "2025-09-30",
+        "signature_date": "2025-07-04"
+      }
+    },
+    {
+      "id": "D08-DETENTION",
+      "claim_en": "The same July 2025 law provided the $45 b ICE appropriation.",
+      "claim_es": "La misma ley de julio de 2025 incluyó la asignación de 45 mil millones a ICE.",
+      "source_ids": [
+        "FED-LAW"
+      ],
+      "locator": "§90003",
+      "claim_limit": "Different provisions in one law, not proof of a traced cash transfer from vehicle credits."
+    },
+    {
+      "id": "D09-FOUNDING",
+      "claim_en": "CoreCivic traces its founding to 1983 under the CCA name; renamed 2016.",
+      "claim_es": "CoreCivic remonta su fundación a 1983 bajo el nombre CCA; cambió de nombre en 2016.",
+      "source_ids": [
+        "FED-CXW-FOUNDING",
+        "FED-CXW-RENAME",
+        "FED-CXW-2025K"
+      ],
+      "locator": "Company 40 th-anniversary history; 2016 Form 8-K Items 3.03/5.03; 2025 Form 10-K Business",
+      "claim_limit": "Corporate history only; not adoption of promotional claims or a claim the corporate structure never changed."
+    },
+    {
+      "id": "D09-HOUSTON",
+      "claim_en": "A federal immigration detention relationship in Houston existed by 1984.",
+      "claim_es": "Ya existía una relación federal de detención migratoria en Houston en 1984.",
+      "source_ids": [
+        "FED-CXW-2017"
+      ],
+      "locator": "2017 annual report, printedp 6, Houston contract bullet",
+      "claim_limit": "ICE did not exist under that name in 1984; source uses current-agency shorthand retrospectively."
+    },
+    {
+      "id": "D09-ICE-REVENUE",
+      "claim_en": "ICE represented 29% of CoreCivic 2024 revenue and 35% in 2025.",
+      "claim_es": "ICE representó el 29% de los ingresos de CoreCivic en 2024 y el 35% en 2025.",
+      "source_ids": [
+        "FED-CXW-2025K"
+      ],
+      "locator": "Note 2, Concentration of Credit Risks, F-13",
+      "claim_limit": "Total-company revenue share, not profit or ICE-budget share.",
+      "values": {
+        "2024_pct": 29,
+        "2025_pct": 35,
+        "denominator": "CoreCivic total revenue"
+      }
+    },
+    {
+      "id": "D09-FOUR-SALES",
+      "claim_en": "Four 2026 facility gross sale prices totaled $2,205.8 m, about $2.2 b.",
+      "claim_es": "Los precios brutos de cuatro ventas de centros en 2026 sumaron 2.205,8 millones de dólares, unos 2.200 millones.",
+      "source_ids": [
+        "FED-CXW-2026Q3",
+        "FED-GAO2026-SUMMARY"
+      ],
+      "locator": "Q 3, 2026 Form 10-Q Note 3",
+      "claim_limit": "Prices include related assets and differ from net proceeds and accounting gains; no personal official-income inference.",
+      "values": {
+        "sales": [
+          {
+            "date": "2026-07-02",
+            "facility": "California City",
+            "gross_million_usd": 732.6
+          },
+          {
+            "date": "2026-07-02",
+            "facility": "Otay Mesa",
+            "gross_million_usd": 739.2
+          },
+          {
+            "date": "2026-08-04",
+            "facility": "Appleton (formerly Prairie)",
+            "gross_million_usd": 495.6
+          },
+          {
+            "date": "2026-08-04",
+            "facility": "Midwest Regional Reception Center",
+            "gross_million_usd": 238.4
+          }
+        ],
+        "aggregate_gross_million_usd": 2205.8,
+        "approx_net_after_tax_and_expenses_million_usd": 1600,
+        "accounting_gain_after_transaction_costs_million_usd": 1770.7
+      }
+    },
+    {
+      "id": "D09-CONTINUED-OPERATIONS",
+      "claim_en": "CoreCivic held ICE management contracts for the four sold facilities; this does not establish that all four were already housing detainees.",
+      "claim_es": "CoreCivic tenía contratos con ICE para gestionar los cuatro centros vendidos; eso no demuestra que todos alojaran ya a personas detenidas.",
+      "source_ids": [
+        "FED-CXW-2026Q3"
+      ],
+      "locator": "Note 3, paragraph after sale details; MD&A printed pages 24–25, 29 and 32 (Appleton activation and management-contract status)",
+      "claim_limit": "Contract status differs from occupancy or full activation. Appleton had been idle since 2010; the contract commenced August 11, 2026. The filing expected first detainees in Q4 2026 and full activation in Q2 2027. Do not convert those forecasts into confirmed arrivals or completed activation. Not a second payment of the purchase price or proof of personal official income.",
+      "values": {
+        "appleton_contract_start": "2026-08-11",
+        "appleton_first_arrivals_expected": "2026-Q4",
+        "appleton_full_activation_expected": "2027-Q2",
+        "status_as_of_filing": "management contract in place; arrival and activation dates were forecasts"
+      }
+    },
+    {
+      "id": "D07-HQ-COMPANION",
+      "claim_en": "GAO documents headquarters-led acquisitions and proposals sometimes completed afterward.",
+      "claim_es": "GAO documenta adquisiciones dirigidas desde la sede y propuestas que a veces se completaron después.",
+      "source_ids": [
+        "FED-GAO2026"
+      ],
+      "locator": "Oversight section, New bedspace proposals; HTMLlines 364–370",
+      "claim_limit": "All four interviewed field offices said proposals were not always key drivers; one official reported several after HQ initiation. Warehouse acquisitions omitted this standard process; no specific policy requirement was identified. No presidential invoice-direction evidence."
+    },
+    {
+      "id": "D10-BUYBACK",
+      "claim_en": "CoreCivic reports paying $500 million to a share-repurchase dealer using part of the net proceeds of the four facility sales.",
+      "claim_es": "CoreCivic declara un pago de 500 millones de dólares a un intermediario para recomprar acciones, financiado con parte de los fondos netos de las cuatro ventas.",
+      "source_ids": [
+        "FED-CXW-2026Q3"
+      ],
+      "locator": "Note 6, Share Repurchase Program, printed p.14; MD&A printed p.36",
+      "claim_limit": "Company-reported executed payment; not a government payment directly to shareholders. Do not add the payment to gross sale prices. Final settlement remained prospective.",
+      "values": {
+        "reported_payment_usd": 500000000,
+        "asr_announced": "2026-08-10",
+        "final_settlement_expected": "before end of 2027-Q2",
+        "source_of_funding": "portion of four-facility sale net proceeds"
+      }
+    },
+    {
+      "id": "D10-UNNAMED",
+      "claim_en": "The filing does not identify ultimate selling investors or establish a payment to an elected official.",
+      "claim_es": "El documento no identifica a los inversionistas vendedores finales ni demuestra un pago a un funcionario electo.",
+      "source_ids": [
+        "FED-CXW-2026Q3"
+      ],
+      "locator": "Note 6 and MD&A ASR disclosures",
+      "claim_limit": "Bounded statement about this filing, not a claim that all recipient evidence is unavailable everywhere."
+    },
+    {
+      "id": "D10-METHOD",
+      "claim_en": "A documented financial trace links each supported payment to its record and leaves unsupported recipient links unresolved.",
+      "claim_es": "Un rastreo documentado vincula cada pago comprobado con su registro y deja sin resolver los destinatarios no acreditados.",
+      "source_ids": [
+        "FED-CXW-2026Q3"
+      ],
+      "locator": "Editorial synthesis using Note 3 and Note 6",
+      "claim_limit": "Analytical method, not a finding that every episode belongs to one transaction or that a crime occurred."
+    },
+    {
+      "id": "D07-CIVIL",
+      "claim_en": "Immigration detention is civil custody and detention alone does not establish a criminal conviction.",
+      "claim_es": "La detención migratoria es custodia civil; estar detenido no demuestra por sí solo una condena penal.",
+      "source_ids": [
+        "FED-GAO2025-CIVIL"
+      ],
+      "locator": "Appendix I, opening paragraphs",
+      "claim_limit": "No claim that every detained person lacks a criminal record or conviction."
+    }
+  ]
+}

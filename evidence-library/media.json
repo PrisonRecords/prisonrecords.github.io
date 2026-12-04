@@ -1,0 +1,1520 @@
+[
+  {
+    "key": "en-01",
+    "language": "en",
+    "part": 1,
+    "repository_page": "course/en/01/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:ACT360",
+      "course:CCA84",
+      "course:CLINTON94",
+      "course:CRIME94",
+      "course:LA_CONTRACTS",
+      "course:NPS",
+      "course:ROEMER",
+      "course:XIII"
+    ],
+    "title": "How custody became a business",
+    "unit": "course"
+  },
+  {
+    "key": "es-01",
+    "language": "es",
+    "part": 1,
+    "repository_page": "course/es/01/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:ACT360",
+      "course:CCA84",
+      "course:CLINTON94",
+      "course:CRIME94",
+      "course:LA_CONTRACTS",
+      "course:NPS",
+      "course:ROEMER",
+      "course:XIII"
+    ],
+    "title": "Cómo el encierro se volvió negocio",
+    "unit": "course"
+  },
+  {
+    "key": "en-02",
+    "language": "en",
+    "part": 2,
+    "repository_page": "course/en/02/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:PROCESS-COURTS",
+      "course:PROCESS-DA",
+      "course:PROCESS-ICE",
+      "course:PROCESS-PLACEMENT"
+    ],
+    "title": "Who holds the keys?",
+    "unit": "course"
+  },
+  {
+    "key": "es-02",
+    "language": "es",
+    "part": 2,
+    "repository_page": "course/es/02/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:PROCESS-COURTS",
+      "course:PROCESS-DA",
+      "course:PROCESS-ICE",
+      "course:PROCESS-PLACEMENT"
+    ],
+    "title": "¿Quién tiene las llaves?",
+    "unit": "course"
+  },
+  {
+    "key": "en-03",
+    "language": "en",
+    "part": 3,
+    "repository_page": "course/en/03/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:FED-EO",
+      "course:FED-HOUSE",
+      "course:FED-LAW",
+      "course:FED-SENATE"
+    ],
+    "title": "Who approved the money?",
+    "unit": "course"
+  },
+  {
+    "key": "es-03",
+    "language": "es",
+    "part": 3,
+    "repository_page": "course/es/03/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:FED-EO",
+      "course:FED-HOUSE",
+      "course:FED-LAW",
+      "course:FED-SENATE"
+    ],
+    "title": "¿Quién aprobó el dinero?",
+    "unit": "course"
+  },
+  {
+    "key": "en-04",
+    "language": "en",
+    "part": 4,
+    "repository_page": "course/en/04/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:FED-INAUG",
+      "course:FED-INAUG-COMPANY",
+      "course:FED-SEC"
+    ],
+    "title": "A company, a president, $500,000",
+    "unit": "course"
+  },
+  {
+    "key": "es-04",
+    "language": "es",
+    "part": 4,
+    "repository_page": "course/es/04/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:FED-INAUG",
+      "course:FED-INAUG-COMPANY",
+      "course:FED-SEC"
+    ],
+    "title": "Una empresa, un presidente, $500,000",
+    "unit": "course"
+  },
+  {
+    "key": "en-05",
+    "language": "en",
+    "part": 5,
+    "repository_page": "course/en/05/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:FED-GAO",
+      "course:FED-SEC"
+    ],
+    "title": "Empty beds. Real payments.",
+    "unit": "course"
+  },
+  {
+    "key": "es-05",
+    "language": "es",
+    "part": 5,
+    "repository_page": "course/es/05/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:FED-GAO",
+      "course:FED-SEC"
+    ],
+    "title": "Camas vacías. Pagos reales.",
+    "unit": "course"
+  },
+  {
+    "key": "en-06",
+    "language": "en",
+    "part": 6,
+    "repository_page": "course/en/06/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:FED-SEC"
+    ],
+    "title": "The public bought it. The company runs it.",
+    "unit": "course"
+  },
+  {
+    "key": "es-06",
+    "language": "es",
+    "part": 6,
+    "repository_page": "course/es/06/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:FED-SEC"
+    ],
+    "title": "El gobierno compró. La empresa administra.",
+    "unit": "course"
+  },
+  {
+    "key": "en-07",
+    "language": "en",
+    "part": 7,
+    "repository_page": "course/en/07/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:FED-ANNUAL",
+      "course:FED-PTR",
+      "course:FED-RESPONSE",
+      "course:FED-SEC"
+    ],
+    "title": "Trump’s disclosed CoreCivic investment",
+    "unit": "course"
+  },
+  {
+    "key": "es-07",
+    "language": "es",
+    "part": 7,
+    "repository_page": "course/es/07/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:FED-ANNUAL",
+      "course:FED-PTR",
+      "course:FED-RESPONSE",
+      "course:FED-SEC"
+    ],
+    "title": "La inversión de Trump en CoreCivic",
+    "unit": "course"
+  },
+  {
+    "key": "en-08",
+    "language": "en",
+    "part": 8,
+    "repository_page": "course/en/08/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:TN-AWARD",
+      "course:TN-CAMPAIGN",
+      "course:TN-COMPANY",
+      "course:TN-PARTY"
+    ],
+    "title": "CoreCivic’s link to a governor",
+    "unit": "course"
+  },
+  {
+    "key": "es-08",
+    "language": "es",
+    "part": 8,
+    "repository_page": "course/es/08/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:TN-AWARD",
+      "course:TN-CAMPAIGN",
+      "course:TN-COMPANY",
+      "course:TN-PARTY"
+    ],
+    "title": "CoreCivic y un gobernador",
+    "unit": "course"
+  },
+  {
+    "key": "en-09",
+    "language": "en",
+    "part": 9,
+    "repository_page": "course/en/09/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:ACT6",
+      "course:ACT7",
+      "course:CS13",
+      "course:GIFTS23",
+      "course:LANDRY"
+    ],
+    "title": "Four donors. One day.",
+    "unit": "course"
+  },
+  {
+    "key": "es-09",
+    "language": "es",
+    "part": 9,
+    "repository_page": "course/es/09/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:ACT6",
+      "course:ACT7",
+      "course:CS13",
+      "course:GIFTS23",
+      "course:LANDRY"
+    ],
+    "title": "Cuatro donantes. Un solo día.",
+    "unit": "course"
+  },
+  {
+    "key": "en-10",
+    "language": "en",
+    "part": 10,
+    "repository_page": "course/en/10/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:ACT6",
+      "course:ACT7",
+      "course:COST24",
+      "course:GOODTIME_CURRENT",
+      "course:LANDRY",
+      "course:PAROLE_CURRENT",
+      "course:SIGN2024",
+      "course:VILLIO"
+    ],
+    "title": "Why am I still here?",
+    "unit": "course"
+  },
+  {
+    "key": "es-10",
+    "language": "es",
+    "part": 10,
+    "repository_page": "course/es/10/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:ACT6",
+      "course:ACT7",
+      "course:COST24",
+      "course:GOODTIME_CURRENT",
+      "course:LANDRY",
+      "course:PAROLE_CURRENT",
+      "course:SIGN2024",
+      "course:VILLIO"
+    ],
+    "title": "¿Por qué sigo aquí?",
+    "unit": "course"
+  },
+  {
+    "key": "en-11",
+    "language": "en",
+    "part": 11,
+    "repository_page": "course/en/11/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:AMEND360",
+      "course:PARTIES",
+      "course:VOTE360"
+    ],
+    "title": "Who voted against the exception?",
+    "unit": "course"
+  },
+  {
+    "key": "es-11",
+    "language": "es",
+    "part": 11,
+    "repository_page": "course/es/11/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:AMEND360",
+      "course:PARTIES",
+      "course:VOTE360"
+    ],
+    "title": "¿Quién rechazó la excepción?",
+    "unit": "course"
+  },
+  {
+    "key": "en-12",
+    "language": "en",
+    "part": 12,
+    "repository_page": "course/en/12/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:COST24",
+      "course:FEE25"
+    ],
+    "title": "One fee. Two owners.",
+    "unit": "course"
+  },
+  {
+    "key": "es-12",
+    "language": "es",
+    "part": 12,
+    "repository_page": "course/es/12/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:COST24",
+      "course:FEE25"
+    ],
+    "title": "Un cobro. Dos dueños.",
+    "unit": "course"
+  },
+  {
+    "key": "en-13",
+    "language": "en",
+    "part": 13,
+    "repository_page": "course/en/13/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:TWP16",
+      "course:TWP16_SUMMARY",
+      "course:WORK_RELEASE_LAW"
+    ],
+    "title": "Work. Earn. Pay to stay.",
+    "unit": "course"
+  },
+  {
+    "key": "es-13",
+    "language": "es",
+    "part": 13,
+    "repository_page": "course/es/13/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:TWP16",
+      "course:TWP16_SUMMARY",
+      "course:WORK_RELEASE_LAW"
+    ],
+    "title": "Trabaja. Cobra. Paga por estar.",
+    "unit": "course"
+  },
+  {
+    "key": "en-14",
+    "language": "en",
+    "part": 14,
+    "repository_page": "course/en/14/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:TWP16",
+      "course:TWP16_SUMMARY"
+    ],
+    "title": "A paycheck spent inside",
+    "unit": "course"
+  },
+  {
+    "key": "es-14",
+    "language": "es",
+    "part": 14,
+    "repository_page": "course/es/14/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:TWP16",
+      "course:TWP16_SUMMARY"
+    ],
+    "title": "Un sueldo gastado adentro",
+    "unit": "course"
+  },
+  {
+    "key": "en-15",
+    "language": "en",
+    "part": 15,
+    "repository_page": "course/en/15/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:DOJ_RICHWOOD19",
+      "course:MOORE26"
+    ],
+    "title": "Who checks the prison?",
+    "unit": "course"
+  },
+  {
+    "key": "es-15",
+    "language": "es",
+    "part": 15,
+    "repository_page": "course/es/15/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:DOJ_RICHWOOD19",
+      "course:MOORE26"
+    ],
+    "title": "¿Quién vigila la prisión?",
+    "unit": "course"
+  },
+  {
+    "key": "en-16",
+    "language": "en",
+    "part": 16,
+    "repository_page": "course/en/16/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:ACT277",
+      "course:EDWARDS",
+      "course:HB313",
+      "course:LANDRY",
+      "course:PRESSLY",
+      "course:SB10",
+      "course:VETO20"
+    ],
+    "title": "Vetoed in 2020. Law in 2024.",
+    "unit": "course"
+  },
+  {
+    "key": "es-16",
+    "language": "es",
+    "part": 16,
+    "repository_page": "course/es/16/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:ACT277",
+      "course:EDWARDS",
+      "course:HB313",
+      "course:LANDRY",
+      "course:PRESSLY",
+      "course:SB10",
+      "course:VETO20"
+    ],
+    "title": "Veto en 2020. Ley en 2024.",
+    "unit": "course"
+  },
+  {
+    "key": "en-17",
+    "language": "en",
+    "part": 17,
+    "repository_page": "course/en/17/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:BEAULLIEU",
+      "course:ETHICS24",
+      "course:ETHICS24_HISTORY",
+      "course:ETHICS25",
+      "course:ETHICS25_HISTORY",
+      "course:LANDRY",
+      "course:MIGUEZ"
+    ],
+    "title": "The watchdog’s rules changed",
+    "unit": "course"
+  },
+  {
+    "key": "es-17",
+    "language": "es",
+    "part": 17,
+    "repository_page": "course/es/17/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "course:BEAULLIEU",
+      "course:ETHICS24",
+      "course:ETHICS24_HISTORY",
+      "course:ETHICS25",
+      "course:ETHICS25_HISTORY",
+      "course:LANDRY",
+      "course:MIGUEZ"
+    ],
+    "title": "Cambiaron las reglas del vigilante",
+    "unit": "course"
+  },
+  {
+    "key": "en-case-01",
+    "language": "en",
+    "part": 1,
+    "repository_page": "cases/en/01/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "cases:EXP-DOJ2021",
+      "cases:EXP-OGE-PLEDGE",
+      "cases:EXP-PLEDGE2017",
+      "cases:EXP-PROMISE",
+      "cases:EXP-REPEAL2021",
+      "cases:EXP-REPEAL2025",
+      "cases:EXP-USC207"
+    ],
+    "title": "The promise. The repeals.",
+    "unit": "cases"
+  },
+  {
+    "key": "en-case-02",
+    "language": "en",
+    "part": 2,
+    "repository_page": "cases/en/02/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "cases:EXP-CORECIVIC-LD2",
+      "cases:EXP-LD2-INDEX"
+    ],
+    "title": "What does CoreCivic lobby for?",
+    "unit": "cases"
+  },
+  {
+    "key": "en-case-03",
+    "language": "en",
+    "part": 3,
+    "repository_page": "cases/en/03/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "cases:BUYBACK-8K",
+      "cases:BUYBACK-Q3"
+    ],
+    "title": "From public purchases to a $500 million buyback",
+    "unit": "cases"
+  },
+  {
+    "key": "en-case-04",
+    "language": "en",
+    "part": 4,
+    "repository_page": "cases/en/04/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "cases:UPAUG26",
+      "cases:UPJAN26",
+      "cases:UPPARTY23"
+    ],
+    "title": "Union Parish: the accounting bill",
+    "unit": "cases"
+  },
+  {
+    "key": "en-case-05",
+    "language": "en",
+    "part": 5,
+    "repository_page": "cases/en/05/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "cases:FLBUD26",
+      "cases:FLGOV",
+      "cases:FLHB913",
+      "cases:FLHOUSEVOTE",
+      "cases:FLLAW26",
+      "cases:FLSENATEVOTE",
+      "cases:FLSTAT26"
+    ],
+    "title": "Florida: welfare money and repairs",
+    "unit": "cases"
+  },
+  {
+    "key": "es-case-01",
+    "language": "es",
+    "part": 1,
+    "repository_page": "cases/es/01/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "cases:EXP-DOJ2021",
+      "cases:EXP-OGE-PLEDGE",
+      "cases:EXP-PLEDGE2017",
+      "cases:EXP-PROMISE",
+      "cases:EXP-REPEAL2021",
+      "cases:EXP-REPEAL2025",
+      "cases:EXP-USC207"
+    ],
+    "title": "La promesa y las órdenes",
+    "unit": "cases"
+  },
+  {
+    "key": "es-case-02",
+    "language": "es",
+    "part": 2,
+    "repository_page": "cases/es/02/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "cases:EXP-CORECIVIC-LD2",
+      "cases:EXP-LD2-INDEX"
+    ],
+    "title": "¿Para qué hace lobby CoreCivic?",
+    "unit": "cases"
+  },
+  {
+    "key": "es-case-03",
+    "language": "es",
+    "part": 3,
+    "repository_page": "cases/es/03/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "cases:BUYBACK-8K",
+      "cases:BUYBACK-Q3"
+    ],
+    "title": "De compras públicas a una recompra de $500 millones",
+    "unit": "cases"
+  },
+  {
+    "key": "es-case-04",
+    "language": "es",
+    "part": 4,
+    "repository_page": "cases/es/04/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "cases:UPAUG26",
+      "cases:UPJAN26",
+      "cases:UPPARTY23"
+    ],
+    "title": "Union Parish: la factura contable",
+    "unit": "cases"
+  },
+  {
+    "key": "es-case-05",
+    "language": "es",
+    "part": 5,
+    "repository_page": "cases/es/05/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "cases:FLBUD26",
+      "cases:FLGOV",
+      "cases:FLHB913",
+      "cases:FLHOUSEVOTE",
+      "cases:FLLAW26",
+      "cases:FLSENATEVOTE",
+      "cases:FLSTAT26"
+    ],
+    "title": "Florida: bienestar y reparaciones",
+    "unit": "cases"
+  },
+  {
+    "key": "en-landry-01",
+    "language": "en",
+    "part": 1,
+    "repository_page": "landry/en/01/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:BEN-02",
+      "landry:CON-ACT277",
+      "landry:CON-ACT277-DIGEST",
+      "landry:CON-ACT277-HOUSE",
+      "landry:CON-ACT5",
+      "landry:CON-ACT5-HOUSE",
+      "landry:CON-EO24",
+      "landry:CON-EO25",
+      "landry:CON-LANDRY",
+      "landry:E301",
+      "landry:E301VH",
+      "landry:E301VS",
+      "landry:E591"
+    ],
+    "title": "Landry’s rule changes: the pattern",
+    "unit": "landry"
+  },
+  {
+    "key": "en-landry-02",
+    "language": "en",
+    "part": 2,
+    "repository_page": "landry/en/02/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:CON-ACT5",
+      "landry:CON-ACT5-HOUSE",
+      "landry:CON-ACT5-SENATE",
+      "landry:CON-EO24",
+      "landry:CON-EO25",
+      "landry:CON-FISCAL",
+      "landry:CON-LANDRY",
+      "landry:CON-MIZELL",
+      "landry:CON-OSP"
+    ],
+    "title": "More money before competition",
+    "unit": "landry"
+  },
+  {
+    "key": "en-landry-03",
+    "language": "en",
+    "part": 3,
+    "repository_page": "landry/en/03/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:CON-1671",
+      "landry:CON-ACT5",
+      "landry:CON-ACT5-HOUSE",
+      "landry:CON-ACT5-SENATE",
+      "landry:CON-LANDRY",
+      "landry:CON-MIZELL",
+      "landry:CON-PROTEST-RULE"
+    ],
+    "title": "The new hurdle to a pause",
+    "unit": "landry"
+  },
+  {
+    "key": "en-landry-04",
+    "language": "en",
+    "part": 4,
+    "repository_page": "landry/en/04/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:CON-ACT277",
+      "landry:CON-ACT277-DIGEST",
+      "landry:CON-ACT277-HISTORY",
+      "landry:CON-ACT277-HOUSE",
+      "landry:CON-ACT277-SENATE",
+      "landry:CON-EDWARDS",
+      "landry:CON-HB313-HISTORY",
+      "landry:CON-LANDRY",
+      "landry:CON-PRESSLY",
+      "landry:CON-VETO2020"
+    ],
+    "title": "Vetoed before. Signed by Landry.",
+    "unit": "landry"
+  },
+  {
+    "key": "en-landry-05",
+    "language": "en",
+    "part": 5,
+    "repository_page": "landry/en/05/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:CON-LANDRY",
+      "landry:E591",
+      "landry:E591D",
+      "landry:E591H",
+      "landry:E591VH",
+      "landry:E591VS",
+      "landry:EADAMS",
+      "landry:EHOUSE",
+      "landry:EMIGUEZ",
+      "landry:ESENATE"
+    ],
+    "title": "Who chooses the watchdog?",
+    "unit": "landry"
+  },
+  {
+    "key": "en-landry-06",
+    "language": "en",
+    "part": 6,
+    "repository_page": "landry/en/06/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:CON-LANDRY",
+      "landry:E301",
+      "landry:E301D",
+      "landry:E301H",
+      "landry:E301VH",
+      "landry:E301VS",
+      "landry:E591",
+      "landry:EBEAULLIEU",
+      "landry:EHOUSE",
+      "landry:EMINUTES",
+      "landry:ESENATE"
+    ],
+    "title": "The new gate. His open case.",
+    "unit": "landry"
+  },
+  {
+    "key": "en-landry-07",
+    "language": "en",
+    "part": 7,
+    "repository_page": "landry/en/07/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:BEN-02",
+      "landry:BEN-03",
+      "landry:BEN-04",
+      "landry:CON-ACT277",
+      "landry:CON-ACT5",
+      "landry:CON-LANDRY",
+      "landry:E301",
+      "landry:E591"
+    ],
+    "title": "His financial stake is documented",
+    "unit": "landry"
+  },
+  {
+    "key": "es-landry-01",
+    "language": "es",
+    "part": 1,
+    "repository_page": "landry/es/01/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:BEN-02",
+      "landry:CON-ACT277",
+      "landry:CON-ACT277-DIGEST",
+      "landry:CON-ACT277-HOUSE",
+      "landry:CON-ACT5",
+      "landry:CON-ACT5-HOUSE",
+      "landry:CON-EO24",
+      "landry:CON-EO25",
+      "landry:CON-LANDRY",
+      "landry:E301",
+      "landry:E301VH",
+      "landry:E301VS",
+      "landry:E591"
+    ],
+    "title": "Landry y el cambio de reglas",
+    "unit": "landry"
+  },
+  {
+    "key": "es-landry-02",
+    "language": "es",
+    "part": 2,
+    "repository_page": "landry/es/02/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:CON-ACT5",
+      "landry:CON-ACT5-HOUSE",
+      "landry:CON-ACT5-SENATE",
+      "landry:CON-EO24",
+      "landry:CON-EO25",
+      "landry:CON-FISCAL",
+      "landry:CON-LANDRY",
+      "landry:CON-MIZELL",
+      "landry:CON-OSP"
+    ],
+    "title": "Más dinero sin competencia",
+    "unit": "landry"
+  },
+  {
+    "key": "es-landry-03",
+    "language": "es",
+    "part": 3,
+    "repository_page": "landry/es/03/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:CON-1671",
+      "landry:CON-ACT5",
+      "landry:CON-ACT5-HOUSE",
+      "landry:CON-ACT5-SENATE",
+      "landry:CON-LANDRY",
+      "landry:CON-MIZELL",
+      "landry:CON-PROTEST-RULE"
+    ],
+    "title": "La nueva barrera para pausar",
+    "unit": "landry"
+  },
+  {
+    "key": "es-landry-04",
+    "language": "es",
+    "part": 4,
+    "repository_page": "landry/es/04/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:CON-ACT277",
+      "landry:CON-ACT277-DIGEST",
+      "landry:CON-ACT277-HISTORY",
+      "landry:CON-ACT277-HOUSE",
+      "landry:CON-ACT277-SENATE",
+      "landry:CON-EDWARDS",
+      "landry:CON-HB313-HISTORY",
+      "landry:CON-LANDRY",
+      "landry:CON-PRESSLY",
+      "landry:CON-VETO2020"
+    ],
+    "title": "Antes vetada. Landry la firmó.",
+    "unit": "landry"
+  },
+  {
+    "key": "es-landry-05",
+    "language": "es",
+    "part": 5,
+    "repository_page": "landry/es/05/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:CON-LANDRY",
+      "landry:E591",
+      "landry:E591D",
+      "landry:E591H",
+      "landry:E591VH",
+      "landry:E591VS",
+      "landry:EADAMS",
+      "landry:EHOUSE",
+      "landry:EMIGUEZ",
+      "landry:ESENATE"
+    ],
+    "title": "¿Quién elige al vigilante?",
+    "unit": "landry"
+  },
+  {
+    "key": "es-landry-06",
+    "language": "es",
+    "part": 6,
+    "repository_page": "landry/es/06/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:CON-LANDRY",
+      "landry:E301",
+      "landry:E301D",
+      "landry:E301H",
+      "landry:E301VH",
+      "landry:E301VS",
+      "landry:E591",
+      "landry:EBEAULLIEU",
+      "landry:EHOUSE",
+      "landry:EMINUTES",
+      "landry:ESENATE"
+    ],
+    "title": "La nueva barrera. Su caso abierto.",
+    "unit": "landry"
+  },
+  {
+    "key": "es-landry-07",
+    "language": "es",
+    "part": 7,
+    "repository_page": "landry/es/07/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "landry:BEN-02",
+      "landry:BEN-03",
+      "landry:BEN-04",
+      "landry:CON-ACT277",
+      "landry:CON-ACT5",
+      "landry:CON-LANDRY",
+      "landry:E301",
+      "landry:E591"
+    ],
+    "title": "Su interés económico está declarado",
+    "unit": "landry"
+  },
+  {
+    "key": "en-oversight-01",
+    "language": "en",
+    "part": 1,
+    "repository_page": "oversight/en/01/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "oversight:L398",
+      "oversight:L398-HISTORY",
+      "oversight:L398-HOUSE",
+      "oversight:L398-SENATE",
+      "oversight:LANDRY",
+      "oversight:PARTY-HOUSE",
+      "oversight:PARTY-SENATE"
+    ],
+    "title": "How campaign investigations changed",
+    "unit": "oversight"
+  },
+  {
+    "key": "en-oversight-02",
+    "language": "en",
+    "part": 2,
+    "repository_page": "oversight/en/02/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "oversight:L417",
+      "oversight:L417-HISTORY",
+      "oversight:L417-HOUSE",
+      "oversight:L417-SENATE",
+      "oversight:L417-STINE",
+      "oversight:LANDRY",
+      "oversight:PARTY-HOUSE",
+      "oversight:PARTY-SENATE"
+    ],
+    "title": "The watchdog’s deleted duty",
+    "unit": "oversight"
+  },
+  {
+    "key": "en-oversight-03",
+    "language": "en",
+    "part": 3,
+    "repository_page": "oversight/en/03/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "oversight:L755",
+      "oversight:L755-HISTORY",
+      "oversight:L755-HOUSE",
+      "oversight:L755-MIZELL",
+      "oversight:L755-SENATE",
+      "oversight:LANDRY",
+      "oversight:PARTY-HOUSE",
+      "oversight:PARTY-SENATE"
+    ],
+    "title": "The expanded sole-source route",
+    "unit": "oversight"
+  },
+  {
+    "key": "es-oversight-01",
+    "language": "es",
+    "part": 1,
+    "repository_page": "oversight/es/01/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "oversight:L398",
+      "oversight:L398-HISTORY",
+      "oversight:L398-HOUSE",
+      "oversight:L398-SENATE",
+      "oversight:LANDRY",
+      "oversight:PARTY-HOUSE",
+      "oversight:PARTY-SENATE"
+    ],
+    "title": "Nuevas reglas para investigar campañas",
+    "unit": "oversight"
+  },
+  {
+    "key": "es-oversight-02",
+    "language": "es",
+    "part": 2,
+    "repository_page": "oversight/es/02/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "oversight:L417",
+      "oversight:L417-HISTORY",
+      "oversight:L417-HOUSE",
+      "oversight:L417-SENATE",
+      "oversight:L417-STINE",
+      "oversight:LANDRY",
+      "oversight:PARTY-HOUSE",
+      "oversight:PARTY-SENATE"
+    ],
+    "title": "El deber eliminado del vigilante",
+    "unit": "oversight"
+  },
+  {
+    "key": "es-oversight-03",
+    "language": "es",
+    "part": 3,
+    "repository_page": "oversight/es/03/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "oversight:L755",
+      "oversight:L755-HISTORY",
+      "oversight:L755-HOUSE",
+      "oversight:L755-MIZELL",
+      "oversight:L755-SENATE",
+      "oversight:LANDRY",
+      "oversight:PARTY-HOUSE",
+      "oversight:PARTY-SENATE"
+    ],
+    "title": "La vía ampliada de fuente única",
+    "unit": "oversight"
+  },
+  {
+    "key": "en-power-01",
+    "language": "en",
+    "part": 1,
+    "repository_page": "power/en/01/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "power:FED-FEC-REPORT",
+      "power:FED-FEC-TYPE",
+      "power:FED-OGE",
+      "power:FED-TESLA",
+      "power:FED-TMTG-TRUST"
+    ],
+    "title": "Map the interests before judging the dispute",
+    "unit": "power"
+  },
+  {
+    "key": "en-power-02",
+    "language": "en",
+    "part": 2,
+    "repository_page": "power/en/02/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "power:FED-CONG-RECORD",
+      "power:FED-DOGE",
+      "power:FED-NASA",
+      "power:FED-REUTERS-JUNE",
+      "power:FED-REUTERS-MAY",
+      "power:FED-REUTERS-TIMELINE",
+      "power:FED-TRUMP-JUNE5",
+      "power:FED-TRUMP-JUNE6",
+      "power:FED-WH-DEPARTURE"
+    ],
+    "title": "When the president threatened contracts",
+    "unit": "power"
+  },
+  {
+    "key": "en-power-03",
+    "language": "en",
+    "part": 3,
+    "repository_page": "power/en/03/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "power:FED-CXW-AUG",
+      "power:FED-HOUSE",
+      "power:FED-IRS",
+      "power:FED-LAW",
+      "power:FED-SENATE"
+    ],
+    "title": "One law, two financial stakes",
+    "unit": "power"
+  },
+  {
+    "key": "es-power-01",
+    "language": "es",
+    "part": 1,
+    "repository_page": "power/es/01/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "power:FED-FEC-REPORT",
+      "power:FED-FEC-TYPE",
+      "power:FED-OGE",
+      "power:FED-TESLA",
+      "power:FED-TMTG-TRUST"
+    ],
+    "title": "Identificar los intereses en la disputa",
+    "unit": "power"
+  },
+  {
+    "key": "es-power-02",
+    "language": "es",
+    "part": 2,
+    "repository_page": "power/es/02/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "power:FED-CONG-RECORD",
+      "power:FED-DOGE",
+      "power:FED-NASA",
+      "power:FED-REUTERS-JUNE",
+      "power:FED-REUTERS-MAY",
+      "power:FED-REUTERS-TIMELINE",
+      "power:FED-TRUMP-JUNE5",
+      "power:FED-TRUMP-JUNE6",
+      "power:FED-WH-DEPARTURE"
+    ],
+    "title": "Cuando el presidente amenazó contratos",
+    "unit": "power"
+  },
+  {
+    "key": "es-power-03",
+    "language": "es",
+    "part": 3,
+    "repository_page": "power/es/03/README.md",
+    "role": "earlier_source_rich_release",
+    "source_aliases": [
+      "power:FED-CXW-AUG",
+      "power:FED-HOUSE",
+      "power:FED-IRS",
+      "power:FED-LAW",
+      "power:FED-SENATE"
+    ],
+    "title": "Una ley, dos intereses económicos",
+    "unit": "power"
+  },
+  {
+    "key": "en-canon-01",
+    "language": "en",
+    "part": 1,
+    "repository_page": "canonical/en/01/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:LLA2015"
+    ],
+    "title": "Every Dollar",
+    "unit": "canonical"
+  },
+  {
+    "key": "en-canon-02",
+    "language": "en",
+    "part": 2,
+    "repository_page": "canonical/en/02/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:LA1117",
+      "canonical:US201"
+    ],
+    "title": "Is It Bribery or Business?",
+    "unit": "canonical"
+  },
+  {
+    "key": "en-canon-03",
+    "language": "en",
+    "part": 3,
+    "repository_page": "canonical/en/03/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:BARAHONA81"
+    ],
+    "title": "The Shadow LLC",
+    "unit": "canonical"
+  },
+  {
+    "key": "en-canon-04",
+    "language": "en",
+    "part": 4,
+    "repository_page": "canonical/en/04/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:BEN-02",
+      "canonical:BEN-03",
+      "canonical:BEN-04",
+      "canonical:CON-ACT277",
+      "canonical:CON-ACT277-HISTORY",
+      "canonical:CON-ACT277-HOUSE",
+      "canonical:CON-ACT277-SENATE",
+      "canonical:CON-ACT5",
+      "canonical:CON-ACT5-HISTORY",
+      "canonical:CON-ACT5-HOUSE",
+      "canonical:CON-ACT5-SENATE",
+      "canonical:CON-EDWARDS",
+      "canonical:CON-LANDRY",
+      "canonical:CON-MIZELL",
+      "canonical:CON-PRESSLY",
+      "canonical:CON-VETO2020"
+    ],
+    "title": "The Governor: Jeff Landry",
+    "unit": "canonical"
+  },
+  {
+    "key": "en-canon-05",
+    "language": "en",
+    "part": 5,
+    "repository_page": "canonical/en/05/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:CON-LANDRY",
+      "canonical:E301",
+      "canonical:E301H",
+      "canonical:E591",
+      "canonical:E591D",
+      "canonical:E591H",
+      "canonical:EBEAULLIEU",
+      "canonical:EMIGUEZ",
+      "canonical:L417",
+      "canonical:L417-HISTORY",
+      "canonical:L417-STINE"
+    ],
+    "title": "Who’s Watching?",
+    "unit": "canonical"
+  },
+  {
+    "key": "en-canon-06",
+    "language": "en",
+    "part": 6,
+    "repository_page": "canonical/en/06/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:FED-ANNUAL2025",
+      "canonical:FED-EO13770",
+      "canonical:FED-EO13983",
+      "canonical:FED-EO14006",
+      "canonical:FED-EO14148",
+      "canonical:FED-INAUGURAL",
+      "canonical:FED-MANAGERS"
+    ],
+    "title": "The President: Donald Trump",
+    "unit": "canonical"
+  },
+  {
+    "key": "en-canon-07",
+    "language": "en",
+    "part": 7,
+    "repository_page": "canonical/en/07/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:FED-CXW-2025K",
+      "canonical:FED-GAO2025-CIVIL",
+      "canonical:FED-GAO2026",
+      "canonical:FED-GAO2026-SUMMARY",
+      "canonical:FED-HOUSE",
+      "canonical:FED-LAW",
+      "canonical:FED-SENATE"
+    ],
+    "title": "ICE: Follow the Money",
+    "unit": "canonical"
+  },
+  {
+    "key": "en-canon-08",
+    "language": "en",
+    "part": 8,
+    "repository_page": "canonical/en/08/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:FED-CONG-RECORD",
+      "canonical:FED-FEC-REPORT",
+      "canonical:FED-FEC-TYPE",
+      "canonical:FED-IRS",
+      "canonical:FED-LAW",
+      "canonical:FED-OGE",
+      "canonical:FED-REUTERS-JUNE",
+      "canonical:FED-REUTERS-MAY",
+      "canonical:FED-TESLA",
+      "canonical:FED-TMTG-TRUST",
+      "canonical:FED-TRUMP-JUNE5",
+      "canonical:FED-TRUMP-JUNE6"
+    ],
+    "title": "Trump vs. Musk",
+    "unit": "canonical"
+  },
+  {
+    "key": "en-canon-09",
+    "language": "en",
+    "part": 9,
+    "repository_page": "canonical/en/09/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:FED-CXW-2017",
+      "canonical:FED-CXW-2025K",
+      "canonical:FED-CXW-2026Q3",
+      "canonical:FED-CXW-FOUNDING",
+      "canonical:FED-CXW-RENAME",
+      "canonical:FED-GAO2026-SUMMARY"
+    ],
+    "title": "CoreCivic: The Prison Business",
+    "unit": "canonical"
+  },
+  {
+    "key": "en-canon-10",
+    "language": "en",
+    "part": 10,
+    "repository_page": "canonical/en/10/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:FED-CXW-2026Q3"
+    ],
+    "title": "The Whole System: Follow the Money",
+    "unit": "canonical"
+  },
+  {
+    "key": "es-canon-01",
+    "language": "es",
+    "part": 1,
+    "repository_page": "canonical/es/01/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:LLA2015"
+    ],
+    "title": "Cada dólar",
+    "unit": "canonical"
+  },
+  {
+    "key": "es-canon-02",
+    "language": "es",
+    "part": 2,
+    "repository_page": "canonical/es/02/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:LA1117",
+      "canonical:US201"
+    ],
+    "title": "¿Soborno o negocio?",
+    "unit": "canonical"
+  },
+  {
+    "key": "es-canon-03",
+    "language": "es",
+    "part": 3,
+    "repository_page": "canonical/es/03/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:BARAHONA81"
+    ],
+    "title": "La LLC en la sombra",
+    "unit": "canonical"
+  },
+  {
+    "key": "es-canon-04",
+    "language": "es",
+    "part": 4,
+    "repository_page": "canonical/es/04/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:BEN-02",
+      "canonical:BEN-03",
+      "canonical:BEN-04",
+      "canonical:CON-ACT277",
+      "canonical:CON-ACT277-HISTORY",
+      "canonical:CON-ACT277-HOUSE",
+      "canonical:CON-ACT277-SENATE",
+      "canonical:CON-ACT5",
+      "canonical:CON-ACT5-HISTORY",
+      "canonical:CON-ACT5-HOUSE",
+      "canonical:CON-ACT5-SENATE",
+      "canonical:CON-EDWARDS",
+      "canonical:CON-LANDRY",
+      "canonical:CON-MIZELL",
+      "canonical:CON-PRESSLY",
+      "canonical:CON-VETO2020"
+    ],
+    "title": "El gobernador: Jeff Landry",
+    "unit": "canonical"
+  },
+  {
+    "key": "es-canon-05",
+    "language": "es",
+    "part": 5,
+    "repository_page": "canonical/es/05/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:CON-LANDRY",
+      "canonical:E301",
+      "canonical:E301H",
+      "canonical:E591",
+      "canonical:E591D",
+      "canonical:E591H",
+      "canonical:EBEAULLIEU",
+      "canonical:EMIGUEZ",
+      "canonical:L417",
+      "canonical:L417-HISTORY",
+      "canonical:L417-STINE"
+    ],
+    "title": "¿Quién vigila?",
+    "unit": "canonical"
+  },
+  {
+    "key": "es-canon-06",
+    "language": "es",
+    "part": 6,
+    "repository_page": "canonical/es/06/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:FED-ANNUAL2025",
+      "canonical:FED-EO13770",
+      "canonical:FED-EO13983",
+      "canonical:FED-EO14006",
+      "canonical:FED-EO14148",
+      "canonical:FED-INAUGURAL",
+      "canonical:FED-MANAGERS"
+    ],
+    "title": "El presidente: Donald Trump",
+    "unit": "canonical"
+  },
+  {
+    "key": "es-canon-07",
+    "language": "es",
+    "part": 7,
+    "repository_page": "canonical/es/07/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:FED-CXW-2025K",
+      "canonical:FED-GAO2025-CIVIL",
+      "canonical:FED-GAO2026",
+      "canonical:FED-GAO2026-SUMMARY",
+      "canonical:FED-HOUSE",
+      "canonical:FED-LAW",
+      "canonical:FED-SENATE"
+    ],
+    "title": "ICE: Sigue el dinero",
+    "unit": "canonical"
+  },
+  {
+    "key": "es-canon-08",
+    "language": "es",
+    "part": 8,
+    "repository_page": "canonical/es/08/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:FED-CONG-RECORD",
+      "canonical:FED-FEC-REPORT",
+      "canonical:FED-FEC-TYPE",
+      "canonical:FED-IRS",
+      "canonical:FED-LAW",
+      "canonical:FED-OGE",
+      "canonical:FED-REUTERS-JUNE",
+      "canonical:FED-REUTERS-MAY",
+      "canonical:FED-TESLA",
+      "canonical:FED-TMTG-TRUST",
+      "canonical:FED-TRUMP-JUNE5",
+      "canonical:FED-TRUMP-JUNE6"
+    ],
+    "title": "Trump contra Musk",
+    "unit": "canonical"
+  },
+  {
+    "key": "es-canon-09",
+    "language": "es",
+    "part": 9,
+    "repository_page": "canonical/es/09/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:FED-CXW-2017",
+      "canonical:FED-CXW-2025K",
+      "canonical:FED-CXW-2026Q3",
+      "canonical:FED-CXW-FOUNDING",
+      "canonical:FED-CXW-RENAME",
+      "canonical:FED-GAO2026-SUMMARY"
+    ],
+    "title": "CoreCivic: El negocio penitenciario",
+    "unit": "canonical"
+  },
+  {
+    "key": "es-canon-10",
+    "language": "es",
+    "part": 10,
+    "repository_page": "canonical/es/10/README.md",
+    "role": "canonical",
+    "source_aliases": [
+      "canonical:FED-CXW-2026Q3"
+    ],
+    "title": "El sistema completo: Sigue el dinero",
+    "unit": "canonical"
+  }
+]

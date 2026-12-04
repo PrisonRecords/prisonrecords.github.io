@@ -1,3 +1,37 @@
+# Watch the 10-part course / Mira el curso de 10 partes
+
+[TikTok](https://www.tiktok.com/@nomoreprisonforpr) · [X: Gee the Cat](https://x.com/geethecat) · [Evidence library](evidence-library/README.md) · [Publication status](canonical/PUBLICATION.md)
+
+10 short lessons, in English and Spanish, follow the worker’s paycheck, company records, elected officials, oversight and detention contracts. The films separate recorded payments, ownership, policy, and questions the evidence has not answered. GitHub is the source hub.
+
+10 lecciones breves, en inglés y español, conectan sueldos, registros empresariales, funcionarios electos, vigilancia y contratos de detención. GitHub reúne los videos y las pruebas.
+
+| Part | English | Español |
+| --- | --- | --- |
+| 1/10 | [Every Dollar](canonical/en/01/README.md) | [Cada dólar](canonical/es/01/README.md) |
+| 2/10 | [Is It Bribery or Business?](canonical/en/02/README.md) | [¿Soborno o negocio?](canonical/es/02/README.md) |
+| 3/10 | [The Shadow LLC](canonical/en/03/README.md) | [La LLC en la sombra](canonical/es/03/README.md) |
+| 4/10 | [The Governor: Jeff Landry](canonical/en/04/README.md) | [El gobernador: Jeff Landry](canonical/es/04/README.md) |
+| 5/10 | [Who’s Watching?](canonical/en/05/README.md) | [¿Quién vigila?](canonical/es/05/README.md) |
+| 6/10 | [The President: Donald Trump](canonical/en/06/README.md) | [El presidente: Donald Trump](canonical/es/06/README.md) |
+| 7/10 | [ICE: Follow the Money](canonical/en/07/README.md) | [ICE: Sigue el dinero](canonical/es/07/README.md) |
+| 8/10 | [Trump vs. Musk](canonical/en/08/README.md) | [Trump contra Musk](canonical/es/08/README.md) |
+| 9/10 | [CoreCivic: The Prison Business](canonical/en/09/README.md) | [CoreCivic: El negocio penitenciario](canonical/es/09/README.md) |
+| 10/10 | [The Whole System: Follow the Money](canonical/en/10/README.md) | [El sistema completo: Sigue el dinero](canonical/es/10/README.md) |
+
+Each lesson includes MP4, captions, transcript, source locators and evidence limits. The publication page distinguishes live posts from queued or blocked delivery.
+
+Protected earlier videos remain available: [original](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) · [shared link](https://vt.tiktok.com/ZSsbTBwos/) ([resolved post](https://www.tiktok.com/@nomoreprisonforpr/video/7715141703031590165)).
+
+## Earlier releases / Versiones anteriores
+
+These source-rich releases are preserved for reference. The 10-part series above is the current starting point. Older social posts are tracked separately; this index does not claim they were removed.
+
+[Foundations](course/README.md) · [Case files](cases/README.md) · [Louisiana](landry/README.md) · [Oversight](oversight/README.md) · [Federal power](power/README.md)
+
+<details>
+<summary>Archived course maps and source links</summary>
+
 # Watch · Ver
 
 [Main archive](README.md) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr) · [X](https://x.com/geethecat)
@@ -68,3 +102,5 @@ Watch each unit in numbered order. Every episode links to the next part, the sam
 [Original extended film — preserved publicly](https://www.tiktok.com/@nomoreprisonforpr/video/7714850219514449153) · [Original transcript and sources](films/feature.md) · [Earlier editions](films/archive.md) · [Ediciones anteriores](es/archive.md)
 
 The two language tracks and five units organize the current selection. The original and older media remain available; no old video is replaced by this release.
+
+</details>

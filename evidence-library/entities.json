@@ -1,0 +1,6368 @@
+[
+  {
+    "caption": "Eight states · Public records",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0001",
+    "kind": "Note",
+    "legacy_id": "public-card-0001",
+    "name": "PRISON FOR MONEY",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Earlier review + Nov 2026 Petition Packet · 22 claims · 198 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0002",
+    "kind": "Note",
+    "legacy_id": "public-card-0002",
+    "name": "INVESTIGATION BRIEF — What the Evidence Supports",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "How to read tags, caveats & epistemic rules",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0003",
+    "kind": "Note",
+    "legacy_id": "public-card-0003",
+    "name": "READ FIRST — Evidence & Status Key",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "38,264 postings · 30 repeats ($162.7K) · 791 labels",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0004",
+    "kind": "Note",
+    "legacy_id": "public-card-0004",
+    "name": "Financial Perimeter — Do Not Add Overlapping Ledgers",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Named relationships only",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0005",
+    "kind": "Note",
+    "legacy_id": "public-card-0005",
+    "name": "LaSalle Ownership / Management Chain",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Wooten / Moore / Gilbert distinctions",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0006",
+    "kind": "Note",
+    "legacy_id": "public-card-0006",
+    "name": "Trade Name vs Legal Entity — Keep Separate",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Possible OCR artifact",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0007",
+    "kind": "Note",
+    "legacy_id": "public-card-0007",
+    "name": "Holden — Not a Separately Identified Firm",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "No enumerated ownership census",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0008",
+    "kind": "Note",
+    "legacy_id": "public-card-0008",
+    "name": "Corporate-Register Limits (791 Labels)",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Sheriff; FY2025 audit control 72251880 · 2 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0009",
+    "kind": "Organization",
+    "legacy_id": "public-card-0009",
+    "name": "Winn Parish Sheriff / Winn Correctional Center",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-0846759f68fada2b3d659174",
+      "src-50864fb50b929eec7a44635d"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Sheriff; FY2025 control 72251916 · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0010",
+    "kind": "Organization",
+    "legacy_id": "public-card-0010",
+    "name": "Jackson Parish Sheriff / Correctional Center",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3e8d13348a9912a626a94599"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Police Jury / detention; FY2023-25 audits · 6 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0011",
+    "kind": "Organization",
+    "legacy_id": "public-card-0011",
+    "name": "Union Parish Police Jury / UPDC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c692a2576c2b445d63063916",
+      "src-bd4248ea9f3fc53ea32da4be",
+      "src-790bd9a95d9e939609ae9ed2",
+      "src-d72639d452ed5ec21e381683",
+      "src-7d5c0a50edbbd83acec52e44",
+      "src-96a042b82ee06e84b89471c9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Sheriff; controls 72241048 / 72250032 · 6 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0012",
+    "kind": "Organization",
+    "legacy_id": "public-card-0012",
+    "name": "Catahoula Parish Sheriff / Correctional Center",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-53a4aead40e6919012876439",
+      "src-aee5992b06e2a3475c9a1ac7",
+      "src-b4870093c8cdecc8916ad176",
+      "src-584b7be3dfd5c0bb8544ccf2",
+      "src-1365986fd6d8aa6fb1b1cb67",
+      "src-b1938fe864148b6b9369346c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Parish; C-96652 petitioner",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0013",
+    "kind": "Organization",
+    "legacy_id": "public-card-0013",
+    "name": "Natchitoches Parish Government",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Sheriff; C-96652 defendant · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0014",
+    "kind": "Organization",
+    "legacy_id": "public-card-0014",
+    "name": "Natchitoches Parish Sheriff (Wright)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-de858987436999aec4ccaba5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Parish sheriff; FY2023-25 audits · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0015",
+    "kind": "Organization",
+    "legacy_id": "public-card-0015",
+    "name": "St. Tammany Parish Sheriff",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-62d84d3594182bdf45d39fbc"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Parish sheriff; FY2024-25 · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0016",
+    "kind": "Organization",
+    "legacy_id": "public-card-0016",
+    "name": "Caddo Parish Sheriff",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b69aa3fdb538db6753209e46"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Parish sheriff; CY2010-25 · 2 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0017",
+    "kind": "Organization",
+    "legacy_id": "public-card-0017",
+    "name": "LaSalle Parish Sheriff / LaSalle Parish",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-4cf136dc8c11b837f0427158",
+      "src-e0669443332af3a788e55c7f"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Parish sheriff; 2008/2013 audit · 2 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0018",
+    "kind": "Organization",
+    "legacy_id": "public-card-0018",
+    "name": "Terrebonne Parish Sheriff",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bf80bc3197d20574dcb79cce",
+      "src-b99f3409f60e36ffa18c5213"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Parish police jury; FY2023-25 · 3 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0019",
+    "kind": "Organization",
+    "legacy_id": "public-card-0019",
+    "name": "Allen Parish Police Jury / Sheriff",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-18a7ff01ae7d8916f9bc63a6",
+      "src-db702a2208da88408d14a8bc",
+      "src-859fe17c2de35661053e1a8e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Parish; FY2023-25 · 3 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0020",
+    "kind": "Organization",
+    "legacy_id": "public-card-0020",
+    "name": "Evangeline Parish",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-91d0921e3b95614b9798088e",
+      "src-3df741ee96e16e84151fdf4f",
+      "src-95881d786aa2d25689e1b7b5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Public agency; FY2021-25 · 6 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0021",
+    "kind": "Organization",
+    "legacy_id": "public-card-0021",
+    "name": "Jackson Parish E-911",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-8dbdd432e1ac290a31a28624",
+      "src-5a1f0ffc0f0e8a89cc5289b3",
+      "src-3a170c86314cf7ec4f97f30d",
+      "src-4bef36488504405197fd6e36",
+      "src-29840913ff17df82f51768eb",
+      "src-11e0c607dbbac54115a54773"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "County; purchasing job 220159",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0022",
+    "kind": "Organization",
+    "legacy_id": "public-card-0022",
+    "name": "Harris County, Texas",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Arizona facility corporation; Oct 29 2025 packet · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0023",
+    "kind": "Organization",
+    "legacy_id": "public-card-0023",
+    "name": "San Luis Facility Development Corp.",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7fb8d945da2a5d1fa7f6ce9a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "State agency · 4 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0024",
+    "kind": "Organization",
+    "legacy_id": "public-card-0024",
+    "name": "Texas Department of Criminal Justice (TDCJ)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7e33b12a93ca789d7466ea20",
+      "src-d33d0f48ec07afcd9552c67e",
+      "src-49da5c74ddbce9c1ffa7826a",
+      "src-4ac124d2ab9c948bd9744e1d"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "State agency; Nov 17 2026 JLBC packet · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0025",
+    "kind": "Organization",
+    "legacy_id": "public-card-0025",
+    "name": "Arizona Dept. of Corrections (ADCRR)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6ce3f839632232bccd985926"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "State agency; FY2026 HB68 · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0026",
+    "kind": "Organization",
+    "legacy_id": "public-card-0026",
+    "name": "Georgia Dept. of Corrections",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-5d93780393bc3ae49883287b"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "State corrections / public ledger",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0027",
+    "kind": "Organization",
+    "legacy_id": "public-card-0027",
+    "name": "Louisiana DPSC / Louisiana Checkbook",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Federal agency",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0028",
+    "kind": "Organization",
+    "legacy_id": "public-card-0028",
+    "name": "U.S. Immigration and Customs Enforcement (ICE)",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "State; HB10/Act 7",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0029",
+    "kind": "Organization",
+    "legacy_id": "public-card-0029",
+    "name": "State of Louisiana",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "State",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0030",
+    "kind": "Organization",
+    "legacy_id": "public-card-0030",
+    "name": "State of Texas",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "State",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0031",
+    "kind": "Organization",
+    "legacy_id": "public-card-0031",
+    "name": "State of Arizona",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "State",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0032",
+    "kind": "Organization",
+    "legacy_id": "public-card-0032",
+    "name": "State of Georgia",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Named co-defendant / management company",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0033",
+    "kind": "Organization",
+    "legacy_id": "public-card-0033",
+    "name": "LaSalle Management Company LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ea4efda5852f731663dfd3c5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Winn operator / management & accounting",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0034",
+    "kind": "Organization",
+    "legacy_id": "public-card-0034",
+    "name": "LaSalle Corrections VI LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ea4efda5852f731663dfd3c5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Moore co-defendant · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0035",
+    "kind": "Organization",
+    "legacy_id": "public-card-0035",
+    "name": "Richwood Correctional Center LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-dea8629f5e734f2e97194bc1",
+      "src-12359018678c139330b57bd9",
+      "src-ea4efda5852f731663dfd3c5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Gilbert co-defendant",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0036",
+    "kind": "Organization",
+    "legacy_id": "public-card-0036",
+    "name": "LaSalle Correctional Center LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-12359018678c139330b57bd9",
+      "src-ea4efda5852f731663dfd3c5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "LaSalle affiliate (per pleading)",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0037",
+    "kind": "Organization",
+    "legacy_id": "public-card-0037",
+    "name": "Natchitoches Solutions LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ea4efda5852f731663dfd3c5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Reported Aug 2025 formation",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0038",
+    "kind": "Organization",
+    "legacy_id": "public-card-0038",
+    "name": "ICE 47 Processing Center LLC",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "dba LaSalle Southwest Corrections",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0039",
+    "kind": "Organization",
+    "legacy_id": "public-card-0039",
+    "name": "Southwestern Correctional LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ea4efda5852f731663dfd3c5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Texas affiliate / trade name",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0040",
+    "kind": "Organization",
+    "legacy_id": "public-card-0040",
+    "name": "LaSalle Southwest Corrections",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ea4efda5852f731663dfd3c5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Management/shared-services affiliate",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0041",
+    "kind": "Organization",
+    "legacy_id": "public-card-0041",
+    "name": "LaSalle Southeast",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ea4efda5852f731663dfd3c5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Ruston, Louisiana · eight jurisdictions",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0042",
+    "kind": "Organization",
+    "legacy_id": "public-card-0042",
+    "name": "LaSalle Corrections (Trade Name)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ea4efda5852f731663dfd3c5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Named equal member of LaSalle Management",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0043",
+    "kind": "Organization",
+    "legacy_id": "public-card-0043",
+    "name": "McConnell Southeast Corrections LLC",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "External federal-contract parent record",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0044",
+    "kind": "Organization",
+    "legacy_id": "public-card-0044",
+    "name": "McConnell Southeast Holdings, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-eac61a4510975590a18a175b"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Named equal member of LaSalle Management",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0045",
+    "kind": "Organization",
+    "legacy_id": "public-card-0045",
+    "name": "P.H. Temple Family Interests LP",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Commissary / food-service affiliate (reported)",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0046",
+    "kind": "Organization",
+    "legacy_id": "public-card-0046",
+    "name": "Correct Commissary LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-5de22ebb425d3cd3a8bf9c00"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Reported Correct affiliate / campaign donor",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0047",
+    "kind": "Organization",
+    "legacy_id": "public-card-0047",
+    "name": "CorrectMed",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Sister company to Correct Commissary",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0048",
+    "kind": "Organization",
+    "legacy_id": "public-card-0048",
+    "name": "Correct Solutions Group",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-5de22ebb425d3cd3a8bf9c00"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "National private operator",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0049",
+    "kind": "Organization",
+    "legacy_id": "public-card-0049",
+    "name": "CoreCivic",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-2f527c755ce04b23e87651c4"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "National private operator",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0050",
+    "kind": "Organization",
+    "legacy_id": "public-card-0050",
+    "name": "GEO Group",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-241f24a672bd4abeb26d3655",
+      "src-736c0764a128be6fa89651e7",
+      "src-8123fc775b60f3013796602e",
+      "src-c116247868d798574b03c611"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Private operator; Texas transition",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0051",
+    "kind": "Organization",
+    "legacy_id": "public-card-0051",
+    "name": "Management & Training Corporation (MTC)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-aae31ac5d4ff1f023bdf26c6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Accounting / assurance firm",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0052",
+    "kind": "Organization",
+    "legacy_id": "public-card-0052",
+    "name": "Kenneth D. Folden & Co., CPAs, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Accounting firm (reported)",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0053",
+    "kind": "Organization",
+    "legacy_id": "public-card-0053",
+    "name": "Maxwell",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Audit firm (2019 Union budget)",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0054",
+    "kind": "Organization",
+    "legacy_id": "public-card-0054",
+    "name": "Bosch and Statum",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "TWP supplier since Feb 2016",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0055",
+    "kind": "Organization",
+    "legacy_id": "public-card-0055",
+    "name": "LEO (TWP Supplier)",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "2015 managing partner · June 2025 LCLE appointee · 2 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0056",
+    "kind": "Person",
+    "legacy_id": "public-card-0056",
+    "name": "Billy McConnell",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e512bf84f503305ed9c43399",
+      "src-dbbe28b67aee5c8e536800a1",
+      "src-125c5c157e939adf2e0e109e",
+      "src-2d4449cb6f914f001461515a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "CPA / Folden & Co.",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0057",
+    "kind": "Person",
+    "legacy_id": "public-card-0057",
+    "name": "Kenneth D. Folden",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Caddo sheriff candidate (2023-24)",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0058",
+    "kind": "Person",
+    "legacy_id": "public-card-0058",
+    "name": "Henry Lee Whitehorn Sr.",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-a5a2575ad99ca9bd844dc08d",
+      "src-1e56f4dd85d0df9d5acf8699"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Louisiana Lt. Governor",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0059",
+    "kind": "Person",
+    "legacy_id": "public-card-0059",
+    "name": "Billy Nungesser",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-89ba849f219861ebcfbafc56",
+      "src-ed504d22af8e7e83f060590a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Louisiana · $44,500 across nine reported entries",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0060",
+    "kind": "Person",
+    "legacy_id": "public-card-0060",
+    "name": "Jeff Landry",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56",
+      "src-d978549edea7d692ca36e682",
+      "src-30beb17590f3ccdc3b96bb45",
+      "src-125c5c157e939adf2e0e109e",
+      "src-d6ab75d1ac44e25684708374"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Natchitoches Parish Sheriff (C-96652)",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0061",
+    "kind": "Person",
+    "legacy_id": "public-card-0061",
+    "name": "Sheriff Wright",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-2ab98af875c60f7ba2c29058",
+      "src-18cb25761d8332adc7c17736"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "W.D. La. · Doc.756 · Jun 17 2026 · 2 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0062",
+    "kind": "Event",
+    "legacy_id": "public-card-0062",
+    "name": "Moore v. LaSalle Corrections — 3:16-cv-01007",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-9340a294df853ab01874deb4",
+      "src-dbbe28b67aee5c8e536800a1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "W.D. La. · Doc.105 · Sep 28 2026 · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0063",
+    "kind": "Event",
+    "legacy_id": "public-card-0063",
+    "name": "Gilbert v. Harris County — 1:25-cv-00421",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-8745ef8b7c62acd642206d36"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "M.D. Ga. · Doc.86 · Mar 31 2025 · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0064",
+    "kind": "Event",
+    "legacy_id": "public-card-0064",
+    "name": "Wooten v. LaSalle Management — 7:22-cv-00148",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-1ed1cc1bdf887989cf5167f8"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Jurisdictional order · Doc.81 · Mar 31 2025 · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0065",
+    "kind": "Event",
+    "legacy_id": "public-card-0065",
+    "name": "Barahona v. LaSalle Management — 7:23-cv-00024",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-0474f9199e476f20bf11772f"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "10th JDC · petition Aug 13 / answer Oct 14 2026 · 2 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0066",
+    "kind": "Event",
+    "legacy_id": "public-card-0066",
+    "name": "Natchitoches Parish Government v. Wright — C-96652",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-181fec069b4f9dd5513d5e6c",
+      "src-af5f34fd345ef4fc523381e7"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Oct 29 2025 agenda packet · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0067",
+    "kind": "Event",
+    "legacy_id": "public-card-0067",
+    "name": "San Luis 3rd Amendment / Forbearance",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7fb8d945da2a5d1fa7f6ce9a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Legistar 23-2592 / 26-1789 / 26-1795 / 26-3086 / 26-7696",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0068",
+    "kind": "Event",
+    "legacy_id": "public-card-0068",
+    "name": "Harris County Purchasing Actions (2023–27)",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Sept 1 2025",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0069",
+    "kind": "Event",
+    "legacy_id": "public-card-0069",
+    "name": "Texas TDCJ Transition — 7 Facilities (Sep 2025)",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "FY2027 healthcare-line packet · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0070",
+    "kind": "Event",
+    "legacy_id": "public-card-0070",
+    "name": "Arizona JLBC — Nov 17, 2026 Packet",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6ce3f839632232bccd985926"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "15% ordinary good-time cap · ≥$5M FY2026 projected · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0071",
+    "kind": "Event",
+    "legacy_id": "public-card-0071",
+    "name": "Louisiana HB10 / Act 7 (2024) & ≥$5M Fiscal Note",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-cb67dc34af16bc2f9785bb16"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "FY2026 conference document · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0072",
+    "kind": "Event",
+    "legacy_id": "public-card-0072",
+    "name": "Georgia HB68 (FY2026 Conference)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-5d93780393bc3ae49883287b"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "LA-117316 / LA-120518 / LA-121329 · 3 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0073",
+    "kind": "Event",
+    "legacy_id": "public-card-0073",
+    "name": "Caddo Campaign Filings ($15,000 · 6 Observations)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-110f10e1b5078ef719ada93d",
+      "src-e8ae0e2fc09dec2c6fba389f",
+      "src-9b6328fe8cb39db73c9fbd1f",
+      "src-eeac20ea1207db4e860fa75c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Primary reports recovered · 2021–25",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0074",
+    "kind": "Event",
+    "legacy_id": "public-card-0074",
+    "name": "Landry · nine reported receipts",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "AUDITED · control 72251880 · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0075",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0075",
+    "name": "$64,986,367 / $1,118,700 — Winn FY2025",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-0846759f68fada2b3d659174",
+      "src-e0645c0698c7782841e51c79"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · FY2020-26 partial",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0076",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0076",
+    "name": "$321,380,214.37 — State LLC Ledger (FY2020–26)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-91a413b2e6358ac6e1c0bfbd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · included in LLC total",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0077",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0077",
+    "name": "$111,904,885.73 — 9 Named Institutions (Subset)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-91a413b2e6358ac6e1c0bfbd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · included in LLC total",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0078",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0078",
+    "name": "$209,475,328.64 — 5 Other Agency Accounts (Subset)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-91a413b2e6358ac6e1c0bfbd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · upstream",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0079",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0079",
+    "name": "$1,180,659,873.13 — State Adult-Housing Account",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-91a413b2e6358ac6e1c0bfbd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · subset",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0080",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0080",
+    "name": "$992,032,611.01 — 63 Parish Recipients",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-91a413b2e6358ac6e1c0bfbd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · residual",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0081",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0081",
+    "name": "$188,627,262.12 — Housing Remainder",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-91a413b2e6358ac6e1c0bfbd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "SEPARATE PERIOD · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0082",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0082",
+    "name": "$55,160,360 — 2015 Work-Release Revenue (LLA)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-4bd75011e6ef74d54810ad08"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · subset",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0083",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0083",
+    "name": "$45,448,763.84 — 193 LLC Campaign-Name Subset",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-91a413b2e6358ac6e1c0bfbd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "AUDITED · control 72251916 · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0084",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0084",
+    "name": "$145,679 — Jackson Receivable",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3e8d13348a9912a626a94599",
+      "src-e0645c0698c7782841e51c79"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "COURT · Moore Doc.756 · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0085",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0085",
+    "name": "$42.75M Verdict / Remittitur (Moore)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-9340a294df853ab01874deb4"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "REPORTED LEAD",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0086",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0086",
+    "name": "$949,000/month — ICE 47 (Reported Lead)",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "COURT + AUDIT · C-96652 / control 72251906 · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0087",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0087",
+    "name": "102 Beds / $26.39/day / $1,485,757 — Natchitoches",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-de858987436999aec4ccaba5",
+      "src-181fec069b4f9dd5513d5e6c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "PROPOSED · Oct 29 2025 packet",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0088",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0088",
+    "name": "$40K/mo & $20/$5 per Day — San Luis Proposed",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "SEC 10-K · FY2025",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0089",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0089",
+    "name": "$110.19 Rev / $84.49 Exp / $25.70 Income/Day",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-2f527c755ce04b23e87651c4"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "SEC 10-K · FY2025",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0090",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0090",
+    "name": "Per-Diem Occupancy & Minimum Guarantees",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c116247868d798574b03c611"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY · Union 2024-25 · 6 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0091",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0091",
+    "name": "$320,890.53 / $85,338 / $138,546 — Union Welfare",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-45d26f37933e7442ad22a97a",
+      "src-dcbde7885432e85be5acccc3",
+      "src-790bd9a95d9e939609ae9ed2",
+      "src-d72639d452ed5ec21e381683",
+      "src-2735ebb99b15ad2cae2bb918",
+      "src-3aa7ef2fd38048c820f93046",
+      "src-e0645c0698c7782841e51c79"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY / REPORTED · Union 2019-25 · 5 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0092",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0092",
+    "name": "$1.51 / $1.75 per Meal — Union Food & Commissary",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-731836c0e21643e6dabdc460",
+      "src-7604239437fa5fdd5c28c75e",
+      "src-ce82b968a1406087560905dc",
+      "src-c4558f25a383853cb9c68578",
+      "src-17e179f9cff0a3b3f5cc039b",
+      "src-e0645c0698c7782841e51c79"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY · Catahoula FY2024-25 · 2 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0093",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0093",
+    "name": "$1,234,720 / $1,386,000 / $1,996,907 — Catahoula",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-53a4aead40e6919012876439",
+      "src-aee5992b06e2a3475c9a1ac7",
+      "src-e0645c0698c7782841e51c79"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY · St. Tammany FY2023-25",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0094",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0094",
+    "name": "Subsidies $2.258M → $502K (Counter-Evidence)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e0645c0698c7782841e51c79"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY · Caddo FY2024-25",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0095",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0095",
+    "name": "$2,689,919 / $3,043,422 — Caddo Reimbursements",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e0645c0698c7782841e51c79"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Primary reports recovered · 2021–25",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0096",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0096",
+    "name": "Landry · $44,500 across four filings",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · LaSalle Parish CY2010-25",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0097",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0097",
+    "name": "$548,751,563 / $548,722,056 — LaSalle ICE/GEO",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · Evangeline FY2023-25",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0098",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0098",
+    "name": "$124,534,932 — Evangeline Custodial",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · Winn FY2019-25",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0099",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0099",
+    "name": "$370,698,480 / $5,579,681 — Winn FY2019–25",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY · Terrebonne 2013 audit · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0100",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0100",
+    "name": "$350,000 Inmate Labor (Terrebonne 2013 Audit)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bf80bc3197d20574dcb79cce"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY · Natchitoches 2008-09",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0101",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0101",
+    "name": "$30,450 — Natchitoches 2008–09 Meals Not Provided",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY · Allen FY2023-25",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0102",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0102",
+    "name": "No Payments — Allen Profit Sharing",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY ACTIONS · Harris County",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0103",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0103",
+    "name": "$16.125M → $38.45M (2.38× Renewal)",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY BUDGET · Texas · 2 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0104",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0104",
+    "name": "$99.45M → $8.94M (−91% Contract Prison Line)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-49da5c74ddbce9c1ffa7826a",
+      "src-7e33b12a93ca789d7466ea20"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY PACKET · Arizona",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0105",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0105",
+    "name": "$451.39M / $46.31M — AZ Healthcare",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY CONFERENCE · Georgia",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0106",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0106",
+    "name": "$6.39M / $13.65M — GA Private Beds & CPI",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "AGGREGATE · campaign screen",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0107",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0107",
+    "name": "1,691 / 285 / 2.82% — Corporate Campaign Screen",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "PRIMARY / LIMITS",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0108",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0108",
+    "name": "Accounting / Assurance Relationships (64 Offices)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-a5c7991f61477dc1ce2717b5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Audit source index",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0109",
+    "kind": "Note",
+    "legacy_id": "public-card-0109",
+    "name": "Louisiana Legislative Auditor (LLA)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e0645c0698c7782841e51c79"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "File-stamped pleading · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0110",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0110",
+    "name": "Natchitoches Petition (Aug 13, 2026)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-181fec069b4f9dd5513d5e6c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "File-stamped pleading · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0111",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0111",
+    "name": "Natchitoches Answer & Demand (Oct 14, 2026)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-af5f34fd345ef4fc523381e7"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Former Louisiana governor / reported recipient",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0112",
+    "kind": "Person",
+    "legacy_id": "public-card-0112",
+    "name": "Bobby Jindal",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-5c98b3e6c93dcc5f9c6a52b3",
+      "src-b207422e4337106fdf26067c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Reported 2019 Union selection (3–2)",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0113",
+    "kind": "Organization",
+    "legacy_id": "public-card-0113",
+    "name": "Tiger (2019 Union Food-Service Lead)",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "1844–1901 leasing; 64.3% Black LA custody (3.8× BJS) · 2 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0114",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0114",
+    "name": "HISTORY & DEMOGRAPHICS — Convict Leasing to 2025",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-051e7d6ba1ed2401cf30f20b",
+      "src-10c34c4fa87cdbcf351d5be2"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Multi-administration per-diem lineage ($21→$24.39→$26.39→$29.39)",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0115",
+    "kind": "Event",
+    "legacy_id": "public-card-0115",
+    "name": "STATE POLICY — 1994 ($21) → 2017 JRI → 2019 Act 245",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Documented role and public appointment · 1 PDF",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0116",
+    "kind": "Event",
+    "legacy_id": "public-card-0116",
+    "name": "McCONNELL — 2015 Managing Partner + 2025 LCLE Seat",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e512bf84f503305ed9c43399"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "545 raw campaign rows · 0 matches in 389,406 DPSC rows",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0117",
+    "kind": "Note",
+    "legacy_id": "public-card-0117",
+    "name": "ZONE 8 · PERIPHERAL BUSINESS LANE (NO PRISON PAYMENT FOUND)",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Control issues and provider transition",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0118",
+    "kind": "Note",
+    "legacy_id": "public-card-0118",
+    "name": "ASSURANCE / ASSUMPTION — Controls & Transitions",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "$1,216,843.27 forgiveness on six records",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0119",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0119",
+    "name": "PPP — $1,545,773.59 Selected Principal (11 Loans)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-0fd4cca953904eb84d6578fa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Disclosed investment; no correctional funding",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0120",
+    "kind": "Note",
+    "legacy_id": "public-card-0120",
+    "name": "MONTANA — BJL / Rocky Mountain Investment",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Times-Picayune (May 14, 2012) · incentive context",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0121",
+    "kind": "Note",
+    "legacy_id": "public-card-0121",
+    "name": "OCCUPANCY QUOTE — 'Prisons Are Like Nursing Homes'",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-a4f5078dff5c5d6c0fce2862"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "13th Amend. / La. Art. I §3 · failed 39%–61%",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0122",
+    "kind": "Event",
+    "legacy_id": "public-card-0122",
+    "name": "CONSTITUTION — Punishment Exception & 2022 Amend. 7",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-4d761857ffbe3b23071b6fe4"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "−29.3% from FY2013 to FY2023",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0123",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0123",
+    "name": "LLA 2024 — Sheriff Housing Payments Fell $54.39M (−29.3%)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-23bbb3fe8545e0fe141c1a33"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Sponsor Rep. Tony Bacala · Senate 36–0 · eff. FY2027–28",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0124",
+    "kind": "Event",
+    "legacy_id": "public-card-0124",
+    "name": "ACT 530 (2026, HB 143) — $26.39 → $29.39/day (+$17.31M)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fb122fece200c238b24800e2"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Official board record",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0125",
+    "kind": "Note",
+    "legacy_id": "public-card-0125",
+    "name": "Louisiana Ethics Docket 24-582",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-a2d552fab31855d518ca0bb8"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Public campaign filing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0126",
+    "kind": "Organization",
+    "legacy_id": "public-card-0126",
+    "name": "LJD Farms",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-f957f4a73fed44b9fc83ccbb"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Public criminal-justice commission",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0127",
+    "kind": "Organization",
+    "legacy_id": "public-card-0127",
+    "name": "Louisiana Commission on Law Enforcement (LCLE)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-125c5c157e939adf2e0e109e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Decedent in Moore v. LaSalle",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0128",
+    "kind": "Person",
+    "legacy_id": "public-card-0128",
+    "name": "Erie Moore Sr.",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Quoted on occupancy incentives (2012)",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0129",
+    "kind": "Person",
+    "legacy_id": "public-card-0129",
+    "name": "Clay McConnell",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7109439996a6627c0e1ef601"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Campaign treasurer / business-name lane",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0130",
+    "kind": "Person",
+    "legacy_id": "public-card-0130",
+    "name": "Benjamin Landry",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Political accounting / tax-service label",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0131",
+    "kind": "Organization",
+    "legacy_id": "public-card-0131",
+    "name": "B.L. Landry LLC",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Disclosed business interest; staffing lane",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0132",
+    "kind": "Organization",
+    "legacy_id": "public-card-0132",
+    "name": "UST Environmental Services LLC / UST Staffing",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Montana foreign file E1181656",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0133",
+    "kind": "Organization",
+    "legacy_id": "public-card-0133",
+    "name": "BJL Family Investments LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Montana file C1211872",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0134",
+    "kind": "Organization",
+    "legacy_id": "public-card-0134",
+    "name": "Rocky Mountain Holdings LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Public trustee labor; no private farm established · 3 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0135",
+    "kind": "Organization",
+    "legacy_id": "public-card-0135",
+    "name": "Assumption Parish Sheriff — Trustee Labor",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-4004e4646044557c599b1b76",
+      "src-259ae93e8097fbe5d0f017d2",
+      "src-37f7c1d69c1fd6f857c21f49",
+      "src-47657f86b5b1cce3746f04c1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Decoupling liberty from institutional revenue",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0136",
+    "kind": "Note",
+    "legacy_id": "public-card-0136",
+    "name": "PETITION FOR REFORM — Six Structural Demands",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "1994–2026 statutes, governors, ledgers & 64 audits",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0137",
+    "kind": "Note",
+    "legacy_id": "public-card-0137",
+    "name": "ZONE 2 · STATE LEDGERS, POLICY & 64-PARISH AUDITS",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Statewide 64-parish audit archive · 11 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0138",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0138",
+    "name": "LA Sheriff Audits FY2025: Acadia – DeSoto",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7113c9dda60e8d0a4e802887",
+      "src-eebfcd49cf03632be975c17e",
+      "src-ae83fa256e0e6ce7c3bc804b",
+      "src-87b8af681e61b334cf33a5d5",
+      "src-1ed0b285b3999f0d13e1a712",
+      "src-b13804cd0ca8bc5bf8f7741d",
+      "src-a1a118adf23972ca3f16c93e",
+      "src-13f0c21d97da6312720ef071",
+      "src-8ed6cd45919f8fd766c7575d",
+      "src-6f9efe3f61666f2804aaebd3",
+      "src-7e4728a344af5ccad990bb68"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Statewide 64-parish audit archive · 11 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0139",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0139",
+    "name": "LA Sheriff Audits FY2025: East Baton Rouge – Lafourche",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-74c6659698d028dc76c03068",
+      "src-0fb8e7887e6823a8e90e1832",
+      "src-2d4fc31f781773c49836575d",
+      "src-ca2c1e2774fd03f9d0b70969",
+      "src-c3a69d0af6a782a63aef5a5a",
+      "src-913adfb7573d07ebd5847ea5",
+      "src-11bd6d80c4f534126b4f4e2b",
+      "src-c33b770141bb6baf017cd1db",
+      "src-465c520ef8e0882affc6af3f",
+      "src-149351ec379694ff7951896a",
+      "src-f635feaacc7967ff62b12df2"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Statewide 64-parish audit archive · 11 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0140",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0140",
+    "name": "LA Sheriff Audits FY2025: Lincoln – Richland",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-54981db63c3e5f17c2f62a8e",
+      "src-cb15a30069c6086f9d67e542",
+      "src-a47f39ff7119cd8c45dd7035",
+      "src-788faf98068fe927599d47e5",
+      "src-4527daad33b282d196328434",
+      "src-e462b4852e7ab93761a300d8",
+      "src-6ad7a2cf6a9dc7291c3b2dab",
+      "src-1b3ad87d6e17cf71363ecac9",
+      "src-c1baed7e83db07fafd0b7e0a",
+      "src-fd5dc2f2738e883764ce66c1",
+      "src-214fcaf0e47b98de8786a544"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Statewide 64-parish audit archive · 11 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0141",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0141",
+    "name": "LA Sheriff Audits FY2025: Sabine – Tensas",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-9836747cfff1807d46062eb4",
+      "src-ac498ea5fff7171df2687fab",
+      "src-2c014467234797244d81a892",
+      "src-602a9bc338f844620d8fba20",
+      "src-84efa787b051a68bc7bf8ca3",
+      "src-b9d3beefae10a61447944ed7",
+      "src-798eff59a1a6ba648e7d422c",
+      "src-6ec09a81128866b8cdc85bdf",
+      "src-9229ed28813b81b06c04358d",
+      "src-e89cffa9bf27b06a12706211",
+      "src-99606077a97ad129558f40b5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Statewide 64-parish audit archive · 7 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0142",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0142",
+    "name": "LA Sheriff Audits FY2025: Vermilion – West Feliciana",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-99d1f7926266b05918a63d56",
+      "src-7a687f4c57b0955e390d8b55",
+      "src-20ef947a26c7f022c279b215",
+      "src-981d5b04ff34fd97b3beed60",
+      "src-2594df0e5d186ef5ca22c5eb",
+      "src-01a6ac2cf3af21d06ba997ec",
+      "src-9c703e60391240773d82e735"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "LaSalle chain, Billy McConnell, Temple & Correct affiliates",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0143",
+    "kind": "Note",
+    "legacy_id": "public-card-0143",
+    "name": "ZONE 3 · CORPORATE ARCHITECTURE & LEADERSHIP",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Named equal member of LaSalle Management",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0144",
+    "kind": "Person",
+    "legacy_id": "public-card-0144",
+    "name": "P.H. Temple",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7109439996a6627c0e1ef601"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Orders, jury verdict, testimony & contested pleadings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0145",
+    "kind": "Note",
+    "legacy_id": "public-card-0145",
+    "name": "ZONE 4 · FEDERAL & STATE COURT CASES",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "11 spotlight parishes · audited PDFs & counter-evidence",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0146",
+    "kind": "Note",
+    "legacy_id": "public-card-0146",
+    "name": "ZONE 5 · LOUISIANA PARISH CASE STUDIES",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "LaSalle Economic Development District · 11 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0147",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0147",
+    "name": "LaSalle EDD Audited Reports (2006–2015)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e28adac54cc0de8c3c751c6d",
+      "src-a651a26a7f9939970620bb34",
+      "src-10571fa84c38af1cae4d136e",
+      "src-c77f9b0fbf780fcd36ec7476",
+      "src-05a811ef9d6eefbeb26b9f82",
+      "src-962378c4e83f8520c1392bf1",
+      "src-805922a99799ce5ec828568e",
+      "src-fa34b5760bf0a50e8b658d11",
+      "src-6abe2942052e8a44a45336ff",
+      "src-8414a33bfcf27798c7b651e5",
+      "src-a81ca6047311ba991e092941"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "LaSalle Economic Development District · 10 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0148",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0148",
+    "name": "LaSalle EDD Audited Reports (2016–2025)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-2fd68d80f1daebe86b20596d",
+      "src-c701eeb3fe550f46b57cb1e8",
+      "src-dc47ddabe705bfce99817534",
+      "src-0b9f5956397f213e54875974",
+      "src-e6173dd3d3350249b6f0c81c",
+      "src-9b3b33f42bfa2c1e0a6b2b57",
+      "src-ccf7d2400dffde346bb6a8ca",
+      "src-ae3ea70277a0bac1f84d1038",
+      "src-2f8dcaeb34f66390cab00e6f",
+      "src-01fc0ebf45d23222bdb24d94"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "FY2022–FY2025 audits · River Corrections receivables · 4 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0149",
+    "kind": "Organization",
+    "legacy_id": "public-card-0149",
+    "name": "Concordia Parish Sheriff — River Corrections",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-991c346c5fd5fd1d47afdc02",
+      "src-36184c116fc221fbf4e1545d",
+      "src-3d0def7347adac3b009fd285",
+      "src-e57aa9c51727b64cfa52d9cc"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "60 Union PDFs · TWP · CPA oversight · political disclosures",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0150",
+    "kind": "Note",
+    "legacy_id": "public-card-0150",
+    "name": "ZONE 6 · UNION PARISH, ACCOUNTING & CAMPAIGN FILINGS",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Historical UPDC AUP & UPPJ audits · 7 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0151",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0151",
+    "name": "Union Audits & Budgets (2002, 2014–2019)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fbc05bf65c2100a559a3211d",
+      "src-b7d6d932fa8a8040cc49b944",
+      "src-289833b5e5ea8e116e0ae80d",
+      "src-1dd858d03f7fefad4e1b732a",
+      "src-304d148d8e2bcbf8ab10ca93",
+      "src-6d8559b17421b399ffcdd94c",
+      "src-86bf47fa8a84d4054b0d8685"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Commissary RFP & welfare transfers · 11 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0152",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0152",
+    "name": "Union Detention & Finance Minutes (2018–2024)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-db1de6b8051fc5dc5e33a3a4",
+      "src-731836c0e21643e6dabdc460",
+      "src-af8ae6de2403076070397268",
+      "src-d23c044c69b47ce56830fbdb",
+      "src-8b11c58f27e94ff71ee5682f",
+      "src-7604239437fa5fdd5c28c75e",
+      "src-5eadc3313233c66ffea8451c",
+      "src-178a044c46c7033928d94d6b",
+      "src-3d91026d991a8043f64a481b",
+      "src-45d26f37933e7442ad22a97a",
+      "src-dcbde7885432e85be5acccc3"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Food-service selection & TWP fees · 11 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0153",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0153",
+    "name": "Union Detention & Finance Minutes (2025–2026)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-5bb39b5922bde6bee2cbb848",
+      "src-ce82b968a1406087560905dc",
+      "src-0f8a5c9a48a6bfe3e6e7d3e2",
+      "src-677a1f5f59de7918adcfbee5",
+      "src-c4558f25a383853cb9c68578",
+      "src-c6a9302e1181a0fc596f193f",
+      "src-17e179f9cff0a3b3f5cc039b",
+      "src-e0543909e20f70dcfd8117f9",
+      "src-be4aeac4feaccfab72ffa678",
+      "src-2735ebb99b15ad2cae2bb918",
+      "src-3aa7ef2fd38048c820f93046"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Complete 12-month UPPJ ledger · 12 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0154",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0154",
+    "name": "Union Monthly Rev/Exp Ledger — 2024 (Jan–Dec)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7394cc316aac30a55adae530",
+      "src-c8efe8eafe1461e0094e670e",
+      "src-0952d56a428791f4b7d02159",
+      "src-07b982c09f814ca18b56f64b",
+      "src-35cd8b50dea5c01d303918b3",
+      "src-78a5fb6aacd7b9774f360024",
+      "src-6655f3a741dab68eebd7af38",
+      "src-0c1463541dc8b0fb4984fb20",
+      "src-23e2f68875b5e5962471f2dc",
+      "src-eee101fbd7123a8037d71b9f",
+      "src-0b2215f353326c4ee41544de",
+      "src-65722f961b4ce39978aac59a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Complete 12-month UPPJ ledger · 12 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0155",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0155",
+    "name": "Union Monthly Rev/Exp Ledger — 2025 (Jan–Dec)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-cb6170c33ce58663dc8cfdbd",
+      "src-dd514a2f31783c3fd6abd1b2",
+      "src-194f1a6ba6a06df40a6694da",
+      "src-fa6722bd5f425bcfe434d028",
+      "src-b77d219f1cbadfbe65f9c767",
+      "src-69ef3e51c22e2c01b4186580",
+      "src-548d180f8ed70cd2988f7c04",
+      "src-e0dfd5ef6f6b1416e9d339f0",
+      "src-cb2722f76a508310498a5e0f",
+      "src-1de2aae97fdc782fc66918d0",
+      "src-9b9887d736848314743b392d",
+      "src-3cc84c878d41369c50361acd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2026 monthly UPPJ ledger (incl. Oct 2026) · 9 PDFs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0156",
+    "kind": "Evidence",
+    "legacy_id": "public-card-0156",
+    "name": "Union Monthly Rev/Exp Ledger — 2026 (Jan–Oct)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-85a19fac03d1ab7ceca255f9",
+      "src-5e6e5a7d5f24db3fff0a6b0b",
+      "src-5e2041d095874447b258fcb1",
+      "src-7bcc2712765f334684a06902",
+      "src-226824970cd8f0f20f38a4dd",
+      "src-40e83eb13fc343f4ae320d4c",
+      "src-9558e3834e36c80c48af252a",
+      "src-a3e0e4a08fe29bf585a185e3",
+      "src-397db4d34a8e2f0d4d0d0216"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "TX, AZ, GA contracts · CoreCivic, GEO, MTC & ICE",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0157",
+    "kind": "Note",
+    "legacy_id": "public-card-0157",
+    "name": "ZONE 7 · INTERSTATE & NATIONAL BENCHMARKS",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Earlier review & Full Investigation · routes & evidence tests",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0158",
+    "kind": "Note",
+    "legacy_id": "public-card-0158",
+    "name": "FIVE MECHANISMS (M1–M5) — How Money Moves",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Earlier review · withdrawn claims & counter-evidence",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0159",
+    "kind": "Note",
+    "legacy_id": "public-card-0159",
+    "name": "EVIDENCE CORRECTIONS & RETRACTIONS (12 Items)",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Earlier review · 4 priority record sets + 19 open tests",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0160",
+    "kind": "Note",
+    "legacy_id": "public-card-0160",
+    "name": "CLOSURE REGISTER (H1–H19) — Decisive Next Records",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Louisiana Governor (2016–2024) · 2017 JRI & 2019 Act 245",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0161",
+    "kind": "Person",
+    "legacy_id": "public-card-0161",
+    "name": "John Bel Edwards",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-8e8f0a70836db05422231c8f",
+      "src-16f4fa19e60f096dba1d1272",
+      "src-9132a8be5c142470bb1c39ba"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "70% state / 75% sheriff deduction caps vs R.S. 15:711",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0162",
+    "kind": "Event",
+    "legacy_id": "public-card-0162",
+    "name": "Act 106 (2008) & Work-Release Law (R.S. 15:711 / 1199)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-19c3fbf50a2abeaba4026840"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "11 → 15 members (gubernatorial 7 → 9) · Jan 2025 appts",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0163",
+    "kind": "Event",
+    "legacy_id": "public-card-0163",
+    "name": "Act 591 (2024, SB 497) — Board of Ethics Expansion",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3693f81b0ee3bbaf344ccc7c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Assumption Sheriff (2000–2016) · LLA (2021–)",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0164",
+    "kind": "Person",
+    "legacy_id": "public-card-0164",
+    "name": "Michael J. Waguespack",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-22e5388497945a9f8c1e2120",
+      "src-6655897cc05a42f88b80f468"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Proposed Jul 2025–Jun 2029 · CorrectPay channel",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0165",
+    "kind": "Event",
+    "legacy_id": "public-card-0165",
+    "name": "Caddo Solicitation 2025-002 (Commissary & Banking)",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3a2b50408467cddb2f612ef7"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "OSHA (26 workers) & H-2B certifications · separate lane",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:public-card-0166",
+    "kind": "Organization",
+    "legacy_id": "public-card-0166",
+    "name": "Prime Staffing / Prime Resources & Labor Counter-Evidence",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Interstate contracts and accounts",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-interstate",
+    "kind": "Note",
+    "legacy_id": "mc-interstate",
+    "name": "Billy McConnell & LaSalle",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "32 checks · 3 transfer votes",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-TX",
+    "kind": "Note",
+    "legacy_id": "mc-TX",
+    "name": "Texas",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "$1,701,871 · 32 registered checks",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-tx-checks",
+    "kind": "Evidence",
+    "legacy_id": "mc-tx-checks",
+    "name": "Jefferson County → VI",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b1944aaa08e61244d95fb59a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1,058,879.85 approved · 2025",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-tx-votes",
+    "kind": "Evidence",
+    "legacy_id": "mc-tx-votes",
+    "name": "Three Jefferson County votes",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ec8e3b7443f5166ab416efc4",
+      "src-8c57f07f198a8c914e236def",
+      "src-9b35701cbb421839be4b3421",
+      "src-368fedaac16b8d32f0915ca1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Billy McConnell signed · October 2023",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-tx-authority",
+    "kind": "Evidence",
+    "legacy_id": "mc-tx-authority",
+    "name": "Jefferson County bid",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-07ee1e8b503c925aaba2a0c0",
+      "src-1566f52dcd7a4829482ecc6e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "LaSalle Corrections VI · Beaumont",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-tx-lease",
+    "kind": "Evidence",
+    "legacy_id": "mc-tx-lease",
+    "name": "Who gets jail revenue?",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-1566f52dcd7a4829482ecc6e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "6 repeated names · 14 of 16 sites",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-tx-ledgers",
+    "kind": "Evidence",
+    "legacy_id": "mc-tx-ledgers",
+    "name": "Accountants across state lines",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-07ee1e8b503c925aaba2a0c0"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "San Luis fees and sale offer",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-AZ",
+    "kind": "Note",
+    "legacy_id": "mc-AZ",
+    "name": "Arizona",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Operator bids to buy the facility",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-az-offer",
+    "kind": "Evidence",
+    "legacy_id": "mc-az-offer",
+    "name": "San Luis purchase offer",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-51a805f54c511bbfa427a47e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Costs + 6% · another 5% is conditional",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-az-fees",
+    "kind": "Evidence",
+    "legacy_id": "mc-az-fees",
+    "name": "Trustee → LaSalle West",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7fb8d945da2a5d1fa7f6ce9a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Billy McConnell named for formal notices",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-az-role",
+    "kind": "Evidence",
+    "legacy_id": "mc-az-role",
+    "name": "Who represented San Luis?",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7fb8d945da2a5d1fa7f6ce9a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "100 guaranteed beds · $140 per day in year one",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-az-ice",
+    "kind": "Evidence",
+    "legacy_id": "mc-az-ice",
+    "name": "ICE → San Luis",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7fb8d945da2a5d1fa7f6ce9a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$37,453 vendor payment reported",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-az-hvac",
+    "kind": "Evidence",
+    "legacy_id": "mc-az-hvac",
+    "name": "San Luis kitchen repair",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bdae5fffd5071e3ce96583d8",
+      "src-51a805f54c511bbfa427a47e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Irwin billing and property",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-GA",
+    "kind": "Note",
+    "legacy_id": "mc-GA",
+    "name": "Georgia",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Who received the ICE wire?",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-ga-wire",
+    "kind": "Evidence",
+    "legacy_id": "mc-ga-wire",
+    "name": "Irwin property LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-48dc6379fcaf5a8fe098347c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Two separate fee relationships",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-ga-account",
+    "kind": "Evidence",
+    "legacy_id": "mc-ga-account",
+    "name": "Irwin operating account",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-48dc6379fcaf5a8fe098347c",
+      "src-0474f9199e476f20bf11772f"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "William K. McConnell named",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-ga-leadership",
+    "kind": "Evidence",
+    "legacy_id": "mc-ga-leadership",
+    "name": "Ruston accounting office",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-0474f9199e476f20bf11772f"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$66,981,000 sought and denied",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-ga-claim",
+    "kind": "Evidence",
+    "legacy_id": "mc-ga-claim",
+    "name": "Irwin termination claim",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-48dc6379fcaf5a8fe098347c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Overflow beds in Texas",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-AR",
+    "kind": "Note",
+    "legacy_id": "mc-AR",
+    "name": "Arkansas",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "$28 a day offered for 1,000 places",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-ar-pitch",
+    "kind": "Evidence",
+    "legacy_id": "mc-ar-pitch",
+    "name": "Billy McConnell in Little Rock",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c0fa402e8532cfe3fcf8c450",
+      "src-9b3a60302aa3a7b67ca1133d",
+      "src-7109439996a6627c0e1ef601"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$24,034,248 · vendor entries",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-ar-bowie",
+    "kind": "Evidence",
+    "legacy_id": "mc-ar-bowie",
+    "name": "Arkansas beds in Bowie County",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c981d9b75a0acba6d6cd01b7",
+      "src-21f2b97192836d8d5e81f03f",
+      "src-132f34071ef277c1451a46b5",
+      "src-300d281db8ff1b8b5153a6ed",
+      "src-7c6450c88690efa99d0aaa25",
+      "src-44e12be8485f9e30f0e23c4d",
+      "src-340df721f21153dd606e4088",
+      "src-aa8096432df5982cb849669b",
+      "src-733f0b1a95b812f611cf5034",
+      "src-f0fdc8e73654bcb8b8b9877a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "An omitted page named the parent",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-ar-bistate",
+    "kind": "Evidence",
+    "legacy_id": "mc-ar-bistate",
+    "name": "Bi-State jail guarantee",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-43351caf3d17d11ed84f97b7"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$163 million plan stalled",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-ar-drew",
+    "kind": "Evidence",
+    "legacy_id": "mc-ar-drew",
+    "name": "Bradley and Drew counties",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-515b52fced418a0275d85e56",
+      "src-816efe6ebe4c3a6d211aacc5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Calling fees and FCC review",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-AL",
+    "kind": "Note",
+    "legacy_id": "mc-AL",
+    "name": "Alabama + federal",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Member of the phone company in 2021",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-al-fcc",
+    "kind": "Evidence",
+    "legacy_id": "mc-al-fcc",
+    "name": "McConnell Southeast Holdings",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-925b4ea4e39ca2fece0c555d"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "One kiosk for calls and commissary",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-al-csg",
+    "kind": "Evidence",
+    "legacy_id": "mc-al-csg",
+    "name": "Correct Solutions, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-61b38379c50b26ab87e49aa7",
+      "src-925b4ea4e39ca2fece0c555d"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Alabama tariff identifies a split",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-al-tariff",
+    "kind": "Evidence",
+    "legacy_id": "mc-al-tariff",
+    "name": "Voice and software charges",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-810b36c480298d3b1dd6474c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Jefferson  /  LaSalle  /  Parker",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-roster-Stephens",
+    "kind": "Person",
+    "legacy_id": "mc-roster-Stephens",
+    "name": "Donny Stephens",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-07ee1e8b503c925aaba2a0c0"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Rolling Plains  /  Winn",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-roster-LaGrandier",
+    "kind": "Person",
+    "legacy_id": "mc-roster-LaGrandier",
+    "name": "Hanna LaGrandier",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-07ee1e8b503c925aaba2a0c0"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Fort Worth  /  Prairieland  /  River",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-roster-Neal",
+    "kind": "Person",
+    "legacy_id": "mc-roster-Neal",
+    "name": "Loyce Neal",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-07ee1e8b503c925aaba2a0c0"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Irwin  /  Limestone",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-roster-Norman",
+    "kind": "Person",
+    "legacy_id": "mc-roster-Norman",
+    "name": "Sheila Norman",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-07ee1e8b503c925aaba2a0c0"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Jackson Parish  /  West Texas",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-roster-Coleman",
+    "kind": "Person",
+    "legacy_id": "mc-roster-Coleman",
+    "name": "Sophia Coleman",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-07ee1e8b503c925aaba2a0c0"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Richwood  /  San Luis Regional",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-roster-Black",
+    "kind": "Person",
+    "legacy_id": "mc-roster-Black",
+    "name": "Stacy Black",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-07ee1e8b503c925aaba2a0c0"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2012 ownership lead · transcription only",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:mc-al-interests",
+    "kind": "Evidence",
+    "legacy_id": "mc-al-interests",
+    "name": "Wesley McConnell",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-40ec944034d930d3fc500215"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Three filings reconcile · March 2025",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-fec-trace",
+    "kind": "Evidence",
+    "legacy_id": "r-fec-trace",
+    "name": "Winn’s $10,000 contribution",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ce4deb574cc56280506d6321",
+      "src-456750cf06f3f2cf1a66379b",
+      "src-7126162c080c7a34df129cb8"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "County totals vs. bed guarantee",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-ga-scale",
+    "kind": "Evidence",
+    "legacy_id": "r-ga-scale",
+    "name": "Irwin county books",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-8c1a5dd252690f92415483a3",
+      "src-48dc6379fcaf5a8fe098347c",
+      "src-fbc85673f7bc1bb541c31098"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Two McConnells, separate stakes",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-la-delhi",
+    "kind": "Evidence",
+    "legacy_id": "r-la-delhi",
+    "name": "Delhi Bancshares",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c06e89dc1e3d9f12306a1f42",
+      "src-6a468b1c46a8646ab8340b46",
+      "src-f235471900dd8a00ea4d613f",
+      "src-e04650354e7e2c89ba43888b",
+      "src-ef6fd75ef981109f841cf648"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Management and phone vendor overlap",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-la-temple",
+    "kind": "Evidence",
+    "legacy_id": "r-la-temple",
+    "name": "Temple and Clay McConnell",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c06e89dc1e3d9f12306a1f42"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Patrick M. Temple in three firms",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-ga-partner",
+    "kind": "Evidence",
+    "legacy_id": "r-ga-partner",
+    "name": "Irwin common partner",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e04650354e7e2c89ba43888b",
+      "src-6eda6cab7b6b736041dcc858",
+      "src-48dc6379fcaf5a8fe098347c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Keener · corroborated name variant",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-identity",
+    "kind": "Evidence",
+    "legacy_id": "r-identity",
+    "name": "Billy / William K. McConnell",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-07ee1e8b503c925aaba2a0c0",
+      "src-2d4449cb6f914f001461515a",
+      "src-4f28ea39acc408e99b788ee9",
+      "src-7fb8d945da2a5d1fa7f6ce9a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Two LLC names · one venue ruling",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-leonard",
+    "kind": "Evidence",
+    "legacy_id": "r-leonard",
+    "name": "Who ran Winn?",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-efa758f888481e5703d08d42"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "LaSalle owners, per the company",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-ruston-origin",
+    "kind": "Evidence",
+    "legacy_id": "r-ruston-origin",
+    "name": "Who started Correct Solutions?",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bd11c001a93ced52d61848f9",
+      "src-0474f9199e476f20bf11772f"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "William McConnell listed as agent",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-ruston-commissary",
+    "kind": "Evidence",
+    "legacy_id": "r-ruston-commissary",
+    "name": "Correct Commissary at Suite 200",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-d351ca57738cdc7d6c5c973c",
+      "src-bd11c001a93ced52d61848f9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2026 report names three members",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-ruston-owners",
+    "kind": "Evidence",
+    "legacy_id": "r-ruston-owners",
+    "name": "The phone company at 182",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-19c1cb77281487c709754d1f",
+      "src-bd11c001a93ced52d61848f9",
+      "src-925b4ea4e39ca2fece0c555d"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Texas file 0803069145 · Winn unresolved",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-rtx-vi",
+    "kind": "Evidence",
+    "legacy_id": "r-rtx-vi",
+    "name": "Which LaSalle VI?",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-af3c7f2b871a2ce2cbfbf50d",
+      "src-1566f52dcd7a4829482ecc6e",
+      "src-1cb79a8a22b0715c6f898fb9",
+      "src-07ee1e8b503c925aaba2a0c0"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$534,770 assessed · equipment, 2025",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-rtx-equipment",
+    "kind": "Evidence",
+    "legacy_id": "r-rtx-equipment",
+    "name": "Rolling Plains → Ruston",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c5be2913eb38c4cf2cd7ceb3",
+      "src-af3c7f2b871a2ce2cbfbf50d",
+      "src-07ee1e8b503c925aaba2a0c0"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Ruston, Louisiana",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-office",
+    "kind": "Note",
+    "legacy_id": "r-office",
+    "name": "192 Bastille Lane · Suite 200",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-0474f9199e476f20bf11772f",
+      "src-bd11c001a93ced52d61848f9",
+      "src-d351ca57738cdc7d6c5c973c",
+      "src-ce4deb574cc56280506d6321",
+      "src-7fb8d945da2a5d1fa7f6ce9a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2025 donor · Ruston",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-donor",
+    "kind": "Organization",
+    "legacy_id": "r-donor",
+    "name": "Winn Correctional Center, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ce4deb574cc56280506d6321",
+      "src-456750cf06f3f2cf1a66379b",
+      "src-7126162c080c7a34df129cb8",
+      "src-efa758f888481e5703d08d42"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Joint fundraising · C00776708",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-victory",
+    "kind": "Organization",
+    "legacy_id": "r-victory",
+    "name": "Higgins Victory Committee",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ce4deb574cc56280506d6321"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Candidate committee · C00617662",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-higgins",
+    "kind": "Organization",
+    "legacy_id": "r-higgins",
+    "name": "Captain Higgins for Congress",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-456750cf06f3f2cf1a66379b"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "C00652305",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-pac",
+    "kind": "Organization",
+    "legacy_id": "r-pac",
+    "name": "Redemption PAC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7126162c080c7a34df129cb8"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Property company · Georgia",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-property",
+    "kind": "Organization",
+    "legacy_id": "r-property",
+    "name": "CGL/LaSalle Irwin Properties, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-48dc6379fcaf5a8fe098347c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Arizona operator · Louisiana LLC",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-west",
+    "kind": "Organization",
+    "legacy_id": "r-west",
+    "name": "LaSalle Corrections West, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7fb8d945da2a5d1fa7f6ce9a",
+      "src-51a805f54c511bbfa427a47e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Jefferson County operator",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-vtx",
+    "kind": "Organization",
+    "legacy_id": "r-vtx",
+    "name": "LaSalle Corrections VI · Texas",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-af3c7f2b871a2ce2cbfbf50d",
+      "src-1566f52dcd7a4829482ecc6e",
+      "src-1cb79a8a22b0715c6f898fb9",
+      "src-07ee1e8b503c925aaba2a0c0",
+      "src-b1944aaa08e61244d95fb59a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2012 formation record",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-kpl",
+    "kind": "Organization",
+    "legacy_id": "r-kpl",
+    "name": "KPL, LLC · phone filing",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bd11c001a93ced52d61848f9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2017 registry copy",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-kpl2",
+    "kind": "Organization",
+    "legacy_id": "r-kpl2",
+    "name": "KPL LLC · commissary filing",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-d351ca57738cdc7d6c5c973c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Separate business interest",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-pay",
+    "kind": "Organization",
+    "legacy_id": "r-pay",
+    "name": "Correct Pay 2, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c06e89dc1e3d9f12306a1f42",
+      "src-6a468b1c46a8646ab8340b46",
+      "src-f235471900dd8a00ea4d613f",
+      "src-e04650354e7e2c89ba43888b",
+      "src-ef6fd75ef981109f841cf648"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Interest reported in bank filing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-mcpt",
+    "kind": "Organization",
+    "legacy_id": "r-mcpt",
+    "name": "MCPT, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c06e89dc1e3d9f12306a1f42",
+      "src-6a468b1c46a8646ab8340b46",
+      "src-f235471900dd8a00ea4d613f",
+      "src-e04650354e7e2c89ba43888b",
+      "src-ef6fd75ef981109f841cf648"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Business roles in bank filings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-clay",
+    "kind": "Person",
+    "legacy_id": "r-clay",
+    "name": "Clay McConnell",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c06e89dc1e3d9f12306a1f42",
+      "src-ce4deb574cc56280506d6321",
+      "src-456750cf06f3f2cf1a66379b",
+      "src-7126162c080c7a34df129cb8",
+      "src-7109439996a6627c0e1ef601"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Business roles in bank filings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-pt",
+    "kind": "Person",
+    "legacy_id": "r-pt",
+    "name": "Patrick M. Temple",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c06e89dc1e3d9f12306a1f42",
+      "src-bd11c001a93ced52d61848f9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Business roles in bank filings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-keener",
+    "kind": "Person",
+    "legacy_id": "r-keener",
+    "name": "William Keener McConnell",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c06e89dc1e3d9f12306a1f42",
+      "src-6a468b1c46a8646ab8340b46",
+      "src-f235471900dd8a00ea4d613f",
+      "src-e04650354e7e2c89ba43888b",
+      "src-ef6fd75ef981109f841cf648",
+      "src-6eda6cab7b6b736041dcc858"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Business roles in bank filings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-wes",
+    "kind": "Person",
+    "legacy_id": "r-wes",
+    "name": "Wesley William McConnell",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c06e89dc1e3d9f12306a1f42",
+      "src-6a468b1c46a8646ab8340b46",
+      "src-f235471900dd8a00ea4d613f",
+      "src-e04650354e7e2c89ba43888b",
+      "src-ef6fd75ef981109f841cf648"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member · phone company",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-wmc",
+    "kind": "Organization",
+    "legacy_id": "r-wmc",
+    "name": "WMC Enterprises, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6eda6cab7b6b736041dcc858",
+      "src-bd11c001a93ced52d61848f9",
+      "src-d351ca57738cdc7d6c5c973c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Manager · commissary",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-wmw",
+    "kind": "Organization",
+    "legacy_id": "r-wmw",
+    "name": "WMW Investment Group, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6eda6cab7b6b736041dcc858",
+      "src-bd11c001a93ced52d61848f9",
+      "src-d351ca57738cdc7d6c5c973c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Listed by Delhi Bancshares",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-jack",
+    "kind": "Organization",
+    "legacy_id": "r-jack",
+    "name": "Jackson Parish Correctional Center, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6eda6cab7b6b736041dcc858"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Listed by Delhi Bancshares",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-cat",
+    "kind": "Organization",
+    "legacy_id": "r-cat",
+    "name": "Catahoula Correctional Center, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6eda6cab7b6b736041dcc858"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Listed by Delhi Bancshares",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-river",
+    "kind": "Organization",
+    "legacy_id": "r-river",
+    "name": "River Correctional Center, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6eda6cab7b6b736041dcc858"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Memo · $1,667",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-memo0",
+    "kind": "Evidence",
+    "legacy_id": "r-memo0",
+    "name": "Leslie Horvath · FEC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ce4deb574cc56280506d6321",
+      "src-456750cf06f3f2cf1a66379b",
+      "src-7126162c080c7a34df129cb8"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Memo · $1,667",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-memo1",
+    "kind": "Evidence",
+    "legacy_id": "r-memo1",
+    "name": "Patrick Temple · FEC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ce4deb574cc56280506d6321",
+      "src-456750cf06f3f2cf1a66379b",
+      "src-7126162c080c7a34df129cb8"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Memo · $1,667",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-memo2",
+    "kind": "Evidence",
+    "legacy_id": "r-memo2",
+    "name": "Clay McConnell · FEC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ce4deb574cc56280506d6321",
+      "src-456750cf06f3f2cf1a66379b",
+      "src-7126162c080c7a34df129cb8"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Memo · $1,667",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-memo3",
+    "kind": "Evidence",
+    "legacy_id": "r-memo3",
+    "name": "Kelsey Phillips · FEC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ce4deb574cc56280506d6321",
+      "src-456750cf06f3f2cf1a66379b",
+      "src-7126162c080c7a34df129cb8"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Memo · $1,666",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-memo4",
+    "kind": "Evidence",
+    "legacy_id": "r-memo4",
+    "name": "Wesley McConnell · FEC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ce4deb574cc56280506d6321",
+      "src-456750cf06f3f2cf1a66379b",
+      "src-7126162c080c7a34df129cb8"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Memo · $1,666",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:r-memo5",
+    "kind": "Evidence",
+    "legacy_id": "r-memo5",
+    "name": "Melissa Merritt · FEC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ce4deb574cc56280506d6321",
+      "src-456750cf06f3f2cf1a66379b",
+      "src-7126162c080c7a34df129cb8"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "8 states · December 2026",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-review",
+    "kind": "Note",
+    "legacy_id": "gov-review",
+    "name": "Governors",
+    "reference": "../cards.csv",
+    "source_ids": [],
+    "state": ""
+  },
+  {
+    "caption": "Texas · $75,000 reported on both sides",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-TX",
+    "kind": "Person",
+    "legacy_id": "gov-TX",
+    "name": "Greg Abbott",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7ece8ab97227a42f514330dc",
+      "src-6838fd792c157cd67e90ebb5",
+      "src-1566f52dcd7a4829482ecc6e",
+      "src-5b3194737948278e2404ea23",
+      "src-871513ddfc9ce1a585ee8d9c",
+      "src-c7b1b5272ba30c256a526439",
+      "src-0d3eb821b84b3bef42b6e702",
+      "src-2e2de8e0fafd914ae4016aa4"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Arizona · $1,000 from a CoreCivic vice president",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-AZ",
+    "kind": "Person",
+    "legacy_id": "gov-AZ",
+    "name": "Katie Hobbs",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-9920d2d70a5f9b6e54b0ddf5",
+      "src-d75470f8822c3936a3fd10c7",
+      "src-6ef83c3c1c7ba3e7bc26c501",
+      "src-7ded1405b0f3f7726520dcaf",
+      "src-d7a92cb4dbd5c7a9fbddceb5",
+      "src-ee179de453d46df8f4c4ebaf",
+      "src-c03e631b584a9da67409d5c5",
+      "src-a5df1301dcbeab355042a98d",
+      "src-e22591f1935b45b4b850a3cc",
+      "src-51a805f54c511bbfa427a47e",
+      "src-36b6eee3efe8e3d621f98c5d"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Georgia · $19,100 from CoreCivic LLC + $7,000 from GEO PAC",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-GA",
+    "kind": "Person",
+    "legacy_id": "gov-GA",
+    "name": "Brian P. Kemp",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-a13c1ded008613b74b63a278",
+      "src-b84a9b036a25e5d2fe627f29",
+      "src-35742775ee63fabb4a342fd1",
+      "src-844b21ca35f2b8301d56749a",
+      "src-8859d4edcc670648864a7a63",
+      "src-5b4492f63be69d6bdbf97325",
+      "src-48dc6379fcaf5a8fe098347c",
+      "src-071109cd2cffbe197d9a7db2",
+      "src-b2321f88f62c46e26b2ad2b3",
+      "src-94abb67ffe962ba7105f4c65"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Arkansas · $50,280 · principal also a state appointee",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-AR",
+    "kind": "Person",
+    "legacy_id": "gov-AR",
+    "name": "Sarah Huckabee Sanders",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bdfdcf4932d83123fb83a5ec",
+      "src-7d863d33c532bede2cf8e6a6",
+      "src-21f2b97192836d8d5e81f03f",
+      "src-beb66f49aab731845ce13036",
+      "src-ad4eb4628e1cfb19647d007f",
+      "src-1e48e5099b9bdabfe9decd81",
+      "src-c7f6c468b43532094111e1b3"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Alabama · $12,500 reported to committee 26544",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-AL",
+    "kind": "Person",
+    "legacy_id": "gov-AL",
+    "name": "Kay Ivey",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-241f24a672bd4abeb26d3655",
+      "src-736c0764a128be6fa89651e7",
+      "src-70dd4ed310d97ba638b2cd44",
+      "src-375d637450b40121773b108e",
+      "src-8123fc775b60f3013796602e",
+      "src-1652b7c9f257a1606760082c",
+      "src-237af57a828dcdb4d6e6d65e",
+      "src-359e62fae6a74fed6a361c8c",
+      "src-374e3915013ae1f5c4df1eed",
+      "src-b0fd9ca2dc8664acb4990694",
+      "src-94e4bd0f0423db16a3f5c024"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Florida · GEO chairman on federal filing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-FL",
+    "kind": "Person",
+    "legacy_id": "gov-FL",
+    "name": "Ron DeSantis",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fa52f03af0bbb847c9e14bc6",
+      "src-237af57a828dcdb4d6e6d65e",
+      "src-98e4c93d8989b89e25314a0a",
+      "src-7ecab594f7e5c7219825038f",
+      "src-62d06bc4401b2133cd7e1d2c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Tennessee · $49,000 PAC plus $37,650 individual",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-TN",
+    "kind": "Person",
+    "legacy_id": "gov-TN",
+    "name": "Bill Lee",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b7b17d4c4fb768c42adf1fb9",
+      "src-237af57a828dcdb4d6e6d65e",
+      "src-43f13c3875781df6a0ac61ec",
+      "src-c36e055b0fdd3db7dd55c96a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Campaign committee",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-TX-committee",
+    "kind": "Organization",
+    "legacy_id": "gov-TX-committee",
+    "name": "Texans for Greg Abbott",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7ece8ab97227a42f514330dc",
+      "src-6838fd792c157cd67e90ebb5",
+      "src-1566f52dcd7a4829482ecc6e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Named donor",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-TX0",
+    "kind": "Organization",
+    "legacy_id": "gov-TX0",
+    "name": "The GEO Group, Inc. PAC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7ece8ab97227a42f514330dc",
+      "src-6838fd792c157cd67e90ebb5",
+      "src-1566f52dcd7a4829482ecc6e",
+      "src-e500001b888cc43fcfa647aa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Named donor",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-TX1",
+    "kind": "Organization",
+    "legacy_id": "gov-TX1",
+    "name": "Corrections Corporation of America PAC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7ece8ab97227a42f514330dc",
+      "src-6838fd792c157cd67e90ebb5",
+      "src-1566f52dcd7a4829482ecc6e",
+      "src-e500001b888cc43fcfa647aa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Campaign committee",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-AL-committee",
+    "kind": "Organization",
+    "legacy_id": "gov-AL-committee",
+    "name": "Kay Ivey campaign · 26544",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-241f24a672bd4abeb26d3655",
+      "src-736c0764a128be6fa89651e7",
+      "src-70dd4ed310d97ba638b2cd44",
+      "src-375d637450b40121773b108e",
+      "src-8123fc775b60f3013796602e",
+      "src-1652b7c9f257a1606760082c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Named donor",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-AL1",
+    "kind": "Organization",
+    "legacy_id": "gov-AL1",
+    "name": "CoreCivic of Tennessee, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-241f24a672bd4abeb26d3655",
+      "src-736c0764a128be6fa89651e7",
+      "src-70dd4ed310d97ba638b2cd44",
+      "src-375d637450b40121773b108e",
+      "src-8123fc775b60f3013796602e",
+      "src-1652b7c9f257a1606760082c",
+      "src-a13c1ded008613b74b63a278",
+      "src-fd04fc6ad3aa42ec58d2766e",
+      "src-cbdda7bcd2bb367b46c954d1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Personal gifts to Kemp campaign",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:gov-lee",
+    "kind": "Person",
+    "legacy_id": "gov-lee",
+    "name": "Joe Lee · CGL donor",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-a13c1ded008613b74b63a278",
+      "src-b84a9b036a25e5d2fe627f29"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "10 filer interests · 1 spouse interest",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-business",
+    "kind": "Evidence",
+    "legacy_id": "atlas-LA-business",
+    "name": "Louisiana · Business interests",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$44,500 across nine reported entries",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-campaign",
+    "kind": "Evidence",
+    "legacy_id": "atlas-LA-campaign",
+    "name": "Louisiana · Campaign money",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ea7daf31b7161060ad995857",
+      "src-12359018678c139330b57bd9",
+      "src-6561567836e94203319c16f1",
+      "src-1e2cc66a03340993f495eda3"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "McConnell’s 2025 commission seat",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-decisions",
+    "kind": "Evidence",
+    "legacy_id": "atlas-LA-decisions",
+    "name": "Louisiana · Official decisions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c407bc42fb198f4309440cdf"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "No transfer into a Landry business traced",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-gap",
+    "kind": "Evidence",
+    "legacy_id": "atlas-LA-gap",
+    "name": "Louisiana · Unresolved questions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56",
+      "src-1e2cc66a03340993f495eda3"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Filer · 100%",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-interests0",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-interests0",
+    "name": "JM Landry & Associates Inc",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Spouse · 20%",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-interests1",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-interests1",
+    "name": "Regal Developers LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Filer · 100%",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-interests2",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-interests2",
+    "name": "Evergreen Contractors",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Filer · 25%",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-interests3",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-interests3",
+    "name": "JD Productions LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Filer · 100%",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-interests4",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-interests4",
+    "name": "WJ & Associates LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Filer · 100%",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-interests5",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-interests5",
+    "name": "The Law Firm of J.M. Landry",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Filer · 14.29%",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-interests6",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-interests6",
+    "name": "Bucks and Ducks LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Filer · 100%",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-interests8",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-interests8",
+    "name": "Prime Strategic Services LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7631671daf43c098872dee56"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$19,500 · 2021–25",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-donors0",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-donors0",
+    "name": "LaSalle Management Company",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ea7daf31b7161060ad995857",
+      "src-6561567836e94203319c16f1",
+      "src-1e2cc66a03340993f495eda3"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$5,000 · 2023",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-donors1",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-donors1",
+    "name": "Correct Solutions LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-12359018678c139330b57bd9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$5,000 · 2023",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-donors2",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-donors2",
+    "name": "Jackson Parish Correctional Center",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-12359018678c139330b57bd9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$5,000 · 2023",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-LA-donors5",
+    "kind": "Organization",
+    "legacy_id": "atlas-LA-donors5",
+    "name": "Winn Correctional Center LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-12359018678c139330b57bd9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "14 LLCs and three other interests",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-business",
+    "kind": "Evidence",
+    "legacy_id": "atlas-GA-business",
+    "name": "Georgia · Business interests",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$19,100 from CoreCivic LLC + $7,000 from GEO PAC",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-campaign",
+    "kind": "Evidence",
+    "legacy_id": "atlas-GA-campaign",
+    "name": "Georgia · Campaign money",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fd04fc6ad3aa42ec58d2766e",
+      "src-a13c1ded008613b74b63a278",
+      "src-cbdda7bcd2bb367b46c954d1",
+      "src-15b314736a46e64207a60683"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Immigration holds and quarterly jail reports",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-decisions",
+    "kind": "Evidence",
+    "legacy_id": "atlas-GA-decisions",
+    "name": "Georgia · Official decisions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-31a7ff7b06aa14e2a89945e0",
+      "src-48dc6379fcaf5a8fe098347c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Compare renewals, refunds and jail counts",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-gap",
+    "kind": "Evidence",
+    "legacy_id": "atlas-GA-gap",
+    "name": "Georgia · Unresolved questions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-15b314736a46e64207a60683",
+      "src-fd04fc6ad3aa42ec58d2766e",
+      "src-31a7ff7b06aa14e2a89945e0",
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests0",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests0",
+    "name": "BGBC, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Owner - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests1",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests1",
+    "name": "BKPI, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member/owner - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests2",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests2",
+    "name": "CAIG Columbia SAS",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests3",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests3",
+    "name": "CAIG, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests4",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests4",
+    "name": "COAG South America, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member manager - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests5",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests5",
+    "name": "Devore-Kemp Properties, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests6",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests6",
+    "name": "ERW & Company, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Stockholder - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests7",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests7",
+    "name": "First Madison Bank & Trust",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests8",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests8",
+    "name": "Georgia Ag-Processors, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests9",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests9",
+    "name": "GHA Utilities, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Owner - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests10",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests10",
+    "name": "Kemp Properties, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member manager - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests11",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests11",
+    "name": "Lewis & Kemp Properties, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Stockholder - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests12",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests12",
+    "name": "Orderite, Inc.",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member manager - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests13",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests13",
+    "name": "Plantation Partners, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member manager - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests14",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests14",
+    "name": "S. C. Partners, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member manager - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests15",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests15",
+    "name": "Shelter Rock Partners, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Member manager - 2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-interests16",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-interests16",
+    "name": "Specialty Stone, LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-35742775ee63fabb4a342fd1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$7,000 in 2019",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-donors1",
+    "kind": "Organization",
+    "legacy_id": "atlas-GA-donors1",
+    "name": "The Geo Group PAC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fd04fc6ad3aa42ec58d2766e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "American Funds household holding",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AZ-business",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AZ-business",
+    "name": "Arizona · Business interests",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-a7fed6cca4bd02ea28a64ff4"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1,000 from a CoreCivic vice president",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AZ-campaign",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AZ-campaign",
+    "name": "Arizona · Campaign money",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-81f67a65b2591a01198f5d9b",
+      "src-15b314736a46e64207a60683"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Two vetoes affecting immigration enforcement",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AZ-decisions",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AZ-decisions",
+    "name": "Arizona · Official decisions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-285596cfdcc4a116cf6ffa4e",
+      "src-62c4bf5c65bb7788833c1676",
+      "src-51a805f54c511bbfa427a47e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Examine state renewals separately from San Luis",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AZ-gap",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AZ-gap",
+    "name": "Arizona · Unresolved questions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-15b314736a46e64207a60683",
+      "src-81f67a65b2591a01198f5d9b",
+      "src-51a805f54c511bbfa427a47e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Household fund - 2024",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AZ-interests0",
+    "kind": "Organization",
+    "legacy_id": "atlas-AZ-interests0",
+    "name": "American Funds",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-a7fed6cca4bd02ea28a64ff4"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Multi-state comparison · see linked records",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AZ-donors0",
+    "kind": "Person",
+    "legacy_id": "atlas-AZ-donors0",
+    "name": "Brad Regens",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-81f67a65b2591a01198f5d9b",
+      "src-e72da17fea23852fd2c1ba3e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2011 to 2015 · a blind trust appears",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TX-business",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TX-business",
+    "name": "Texas · Business interests",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6838fd792c157cd67e90ebb5",
+      "src-deb526247fa3c419769c8f7f"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$75,000 reported on both sides",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TX-campaign",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TX-campaign",
+    "name": "Texas · Campaign money",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7ece8ab97227a42f514330dc",
+      "src-e500001b888cc43fcfa647aa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Seven facilities returned to state control",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TX-decisions",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TX-decisions",
+    "name": "Texas · Official decisions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7c3999daef0ebef61ba98440",
+      "src-abc9aa7e69b2f84929514256",
+      "src-1566f52dcd7a4829482ecc6e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Which interests survived after 2015?",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TX-gap",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TX-gap",
+    "name": "Texas · Unresolved questions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6838fd792c157cd67e90ebb5",
+      "src-7ece8ab97227a42f514330dc"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Beneficiary · 2015",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TX-interests0",
+    "kind": "Organization",
+    "legacy_id": "atlas-TX-interests0",
+    "name": "Abbott Blind Trust",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6838fd792c157cd67e90ebb5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Advisory board · 2015",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TX-interests1",
+    "kind": "Organization",
+    "legacy_id": "atlas-TX-interests1",
+    "name": "Darrell K Royal Research Fund for Alzheimer’s Disease",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-6838fd792c157cd67e90ebb5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Employer field reads CoreCircle",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TX-personal",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TX-personal",
+    "name": "Damon Hininger · Texas receipt",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7ece8ab97227a42f514330dc",
+      "src-e500001b888cc43fcfa647aa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Consulting roles · federal filing, 2017",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-business",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AR-business",
+    "name": "Arkansas · Business interests",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7d863d33c532bede2cf8e6a6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$50,280 · principal also a state appointee",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-campaign",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AR-campaign",
+    "name": "Arkansas · Campaign money",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bdfdcf4932d83123fb83a5ec",
+      "src-aa69aeec3bc436f227473a16",
+      "src-63b7414133d594c572bad697",
+      "src-88f5e8f2afac7bfad146a878"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Act 659 · 100% or 85% for listed felonies",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-decisions",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AR-decisions",
+    "name": "Arkansas · Official decisions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-24e393c4a1f6fe1cdfa070e0",
+      "src-21f2b97192836d8d5e81f03f"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2017 asset brackets conflict on the form",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-gap",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AR-gap",
+    "name": "Arkansas · Unresolved questions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7d863d33c532bede2cf8e6a6",
+      "src-aa69aeec3bc436f227473a16"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Partner · February 2016–January 2017",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-interests0",
+    "kind": "Organization",
+    "legacy_id": "atlas-AR-interests0",
+    "name": "Second Street Strategies",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7d863d33c532bede2cf8e6a6",
+      "src-bdfdcf4932d83123fb83a5ec"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Former executive · consulting income",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-interests1",
+    "kind": "Organization",
+    "legacy_id": "atlas-AR-interests1",
+    "name": "Tsamoutales Strategies",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7d863d33c532bede2cf8e6a6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Spouse · compensation and partnership share",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-interests2",
+    "kind": "Organization",
+    "legacy_id": "atlas-AR-interests2",
+    "name": "The Wickers Group",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7d863d33c532bede2cf8e6a6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Former executive director · compensation",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-interests3",
+    "kind": "Organization",
+    "legacy_id": "atlas-AR-interests3",
+    "name": "American Principles PAC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7d863d33c532bede2cf8e6a6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Campaign manager · compensation",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-interests4",
+    "kind": "Organization",
+    "legacy_id": "atlas-AR-interests4",
+    "name": "Huckabee for President",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7d863d33c532bede2cf8e6a6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Campaign vendor · $50,280 reported",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-vendors0",
+    "kind": "Organization",
+    "legacy_id": "atlas-AR-vendors0",
+    "name": "Caldwell Consulting",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bdfdcf4932d83123fb83a5ec",
+      "src-aa69aeec3bc436f227473a16",
+      "src-63b7414133d594c572bad697",
+      "src-88f5e8f2afac7bfad146a878"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Campaign accounting vendor · $20,000",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-vendors1",
+    "kind": "Organization",
+    "legacy_id": "atlas-AR-vendors1",
+    "name": "Back Porch Business Solutions LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bdfdcf4932d83123fb83a5ec",
+      "src-aa69aeec3bc436f227473a16"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Blind trust and public boards",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AL-business",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AL-business",
+    "name": "Alabama · Business interests",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-375d637450b40121773b108e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$12,500 reported to committee 26544",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AL-campaign",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AL-campaign",
+    "name": "Alabama · Campaign money",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-241f24a672bd4abeb26d3655",
+      "src-736c0764a128be6fa89651e7",
+      "src-8123fc775b60f3013796602e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Two signed leases terminated",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AL-decisions",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AL-decisions",
+    "name": "Alabama · Official decisions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ded77038da71e83e2175e7de",
+      "src-70dd4ed310d97ba638b2cd44",
+      "src-93c8e7fa6fd304e61f6fb06c",
+      "src-1652b7c9f257a1606760082c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Costs before termination",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AL-gap",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AL-gap",
+    "name": "Alabama · Unresolved questions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-375d637450b40121773b108e",
+      "src-1652b7c9f257a1606760082c"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2016 income source",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AL-interests0",
+    "kind": "Organization",
+    "legacy_id": "atlas-AL-interests0",
+    "name": "The Kay E. Ivey Blind Trust",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-375d637450b40121773b108e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Public service in 2016",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AL-interests1",
+    "kind": "Organization",
+    "legacy_id": "atlas-AL-interests1",
+    "name": "Alabama Corrections Institution Finance Authority",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-375d637450b40121773b108e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Public oversight in 2016",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AL-interests2",
+    "kind": "Organization",
+    "legacy_id": "atlas-AL-interests2",
+    "name": "Corrections Capital Outlay Oversight Commission",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-375d637450b40121773b108e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "County telecom services",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-state",
+    "kind": "Note",
+    "legacy_id": "atlas-TN-state",
+    "name": "Tennessee",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bd11c001a93ced52d61848f9",
+      "src-0474f9199e476f20bf11772f",
+      "src-0e35ca7d79943d925d8831f3",
+      "src-e3890148c662cd85054073e5",
+      "src-eaf273284cf0c770e01ecce7",
+      "src-e4b7565d81b5f8636195b94b"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Lee Company and a blind trust",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-business",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TN-business",
+    "name": "Tennessee · Business interests",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b7b17d4c4fb768c42adf1fb9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$49,000 PAC plus $37,650 individual",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-campaign",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TN-campaign",
+    "name": "Tennessee · Campaign money",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e72da17fea23852fd2c1ba3e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "South Central contract continued",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-decisions",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TN-decisions",
+    "name": "Tennessee · Official decisions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-46a9b69e82787428e26f53e4",
+      "src-5c570635f74cbeeabae2647e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Contract signers and prices",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-gap",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TN-gap",
+    "name": "Tennessee · Unresolved questions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-5c570635f74cbeeabae2647e",
+      "src-e72da17fea23852fd2c1ba3e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Investment",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-interests0",
+    "kind": "Organization",
+    "legacy_id": "atlas-TN-interests0",
+    "name": "Lee Company",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b7b17d4c4fb768c42adf1fb9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Blind trust and income",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-interests1",
+    "kind": "Organization",
+    "legacy_id": "atlas-TN-interests1",
+    "name": "The Joseph Trust",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b7b17d4c4fb768c42adf1fb9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Investment",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-interests2",
+    "kind": "Organization",
+    "legacy_id": "atlas-TN-interests2",
+    "name": "NB Crossroads Private Markets Fund VI LP",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b7b17d4c4fb768c42adf1fb9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Investment",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-interests3",
+    "kind": "Organization",
+    "legacy_id": "atlas-TN-interests3",
+    "name": "Carlyle Tactical Private Credit Fund",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b7b17d4c4fb768c42adf1fb9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Income source",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-interests4",
+    "kind": "Organization",
+    "legacy_id": "atlas-TN-interests4",
+    "name": "Harper Collins Christian Publishing",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b7b17d4c4fb768c42adf1fb9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$49,000 | 2018-2022",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-donors0",
+    "kind": "Organization",
+    "legacy_id": "atlas-TN-donors0",
+    "name": "CoreCivic, Inc. PAC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e72da17fea23852fd2c1ba3e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$16,400 | 2017-2020",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-donors1",
+    "kind": "Person",
+    "legacy_id": "atlas-TN-donors1",
+    "name": "Damon Hininger",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e72da17fea23852fd2c1ba3e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$8,000 | 2018",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-donors2",
+    "kind": "Person",
+    "legacy_id": "atlas-TN-donors2",
+    "name": "Thomas C. Alsup II",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e72da17fea23852fd2c1ba3e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$7,500 | 2021-2022",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-donors3",
+    "kind": "Person",
+    "legacy_id": "atlas-TN-donors3",
+    "name": "Patrick Swindle",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e72da17fea23852fd2c1ba3e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$5,250 | 2018-2022",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-donors4",
+    "kind": "Person",
+    "legacy_id": "atlas-TN-donors4",
+    "name": "Anthony Grande",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e72da17fea23852fd2c1ba3e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Corporate registration",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-state",
+    "kind": "Note",
+    "legacy_id": "atlas-FL-state",
+    "name": "Florida",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-19c1cb77281487c709754d1f",
+      "src-bd11c001a93ced52d61848f9",
+      "src-925b4ea4e39ca2fece0c555d"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Accounts and X Corp. income",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-business",
+    "kind": "Evidence",
+    "legacy_id": "atlas-FL-business",
+    "name": "Florida · Business interests",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fa52f03af0bbb847c9e14bc6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "GEO chairman on federal filing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-campaign",
+    "kind": "Evidence",
+    "legacy_id": "atlas-FL-campaign",
+    "name": "Florida · Campaign money",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7f05ee67a71f5a0e93f39246",
+      "src-59b07874aa01ed503eb720b1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Private facility oversight transferred",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-decisions",
+    "kind": "Evidence",
+    "legacy_id": "atlas-FL-decisions",
+    "name": "Florida · Official decisions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-8f4397aedd8110ef8ada8bbe",
+      "src-dd0df1e2b11fd1ac5d556b6f"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Facility reports due September 1",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-gap",
+    "kind": "Evidence",
+    "legacy_id": "atlas-FL-gap",
+    "name": "Florida · Unresolved questions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-a45e50e473559105f9f35274"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2025 income",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-interests0",
+    "kind": "Organization",
+    "legacy_id": "atlas-FL-interests0",
+    "name": "X Corp.",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fa52f03af0bbb847c9e14bc6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Checking and savings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-interests1",
+    "kind": "Organization",
+    "legacy_id": "atlas-FL-interests1",
+    "name": "USAA",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fa52f03af0bbb847c9e14bc6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Savings account",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-interests2",
+    "kind": "Organization",
+    "legacy_id": "atlas-FL-interests2",
+    "name": "IBKR",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fa52f03af0bbb847c9e14bc6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Retirement investment",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-interests3",
+    "kind": "Organization",
+    "legacy_id": "atlas-FL-interests3",
+    "name": "FRS Retirement Date Fund 2045",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fa52f03af0bbb847c9e14bc6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Retirement investment",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-interests4",
+    "kind": "Organization",
+    "legacy_id": "atlas-FL-interests4",
+    "name": "Thrift Savings Plan",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fa52f03af0bbb847c9e14bc6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Creditor",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-interests5",
+    "kind": "Organization",
+    "legacy_id": "atlas-FL-interests5",
+    "name": "Mohela/Navient",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-fa52f03af0bbb847c9e14bc6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$3,600 gross | 2023",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-donors0",
+    "kind": "Person",
+    "legacy_id": "atlas-FL-donors0",
+    "name": "George Zoley",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7f05ee67a71f5a0e93f39246",
+      "src-59b07874aa01ed503eb720b1",
+      "src-c1648bfb357c1e35c376b6e0"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Operator payments & bed policy",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-GA-accounts",
+    "kind": "Evidence",
+    "legacy_id": "atlas-GA-accounts",
+    "name": "Georgia · Contracts & accounts",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b42e6cd1a1efc36728c56e10",
+      "src-17f33560b4b0f2e75ccc5e90",
+      "src-1f15248da5031b519154cc76",
+      "src-bfb4d886eaad1f1667e7136f",
+      "src-1342b88997d4d7f9a9e12393"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$762,138,685.57 reported",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-GA-1",
+    "kind": "Evidence",
+    "legacy_id": "case-GA-1",
+    "name": "Georgia payments to CoreCivic",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b42e6cd1a1efc36728c56e10"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$211,279,037.81 reported",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-GA-2",
+    "kind": "Evidence",
+    "legacy_id": "case-GA-2",
+    "name": "Georgia payments to GEO",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b42e6cd1a1efc36728c56e10",
+      "src-17f33560b4b0f2e75ccc5e90"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$4,282,155.28 in FY2024",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-GA-3",
+    "kind": "Evidence",
+    "legacy_id": "case-GA-3",
+    "name": "CoreCivic buildings entry",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b42e6cd1a1efc36728c56e10"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1,372,595.67 in FY2025",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-GA-4",
+    "kind": "Evidence",
+    "legacy_id": "case-GA-4",
+    "name": "Securus Technologies Inc",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b42e6cd1a1efc36728c56e10"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$4,290 and $1,050",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-GA-5",
+    "kind": "Evidence",
+    "legacy_id": "case-GA-5",
+    "name": "Irwin County jail subsidies",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b42e6cd1a1efc36728c56e10"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$3,214,920 kept for beds",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-GA-6",
+    "kind": "Evidence",
+    "legacy_id": "case-GA-6",
+    "name": "Georgia bed funding directive",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-1f15248da5031b519154cc76",
+      "src-bfb4d886eaad1f1667e7136f",
+      "src-17f33560b4b0f2e75ccc5e90"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1,055,658 combined",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-GA-7",
+    "kind": "Evidence",
+    "legacy_id": "case-GA-7",
+    "name": "Jenkins and Riverbend tier adjustment",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-1f15248da5031b519154cc76",
+      "src-bfb4d886eaad1f1667e7136f",
+      "src-17f33560b4b0f2e75ccc5e90"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "905 more listed people than beds",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-GA-8",
+    "kind": "Evidence",
+    "legacy_id": "case-GA-8",
+    "name": "Georgia design beds and assignments",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-1342b88997d4d7f9a9e12393",
+      "src-17f33560b4b0f2e75ccc5e90",
+      "src-bfb4d886eaad1f1667e7136f"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Coffee, Wheeler and Jenkins",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-GA-9",
+    "kind": "Evidence",
+    "legacy_id": "case-GA-9",
+    "name": "Georgia option to buy three prisons",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-17f33560b4b0f2e75ccc5e90"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Trustee reserve & store profits",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AZ-accounts",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AZ-accounts",
+    "name": "Arizona · Contracts & accounts",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-51a805f54c511bbfa427a47e",
+      "src-1fc6ddbf303fe259d26c8ca0",
+      "src-2450a74bb08e33a286dd4d0e",
+      "src-1324994ab075bc140fd40320",
+      "src-3238a3281d785482d85a7ee9",
+      "src-506e42ba6704a051467eb9ec",
+      "src-15b314736a46e64207a60683"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1.4m specified transfer",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AZ-1",
+    "kind": "Evidence",
+    "legacy_id": "case-AZ-1",
+    "name": "San Luis trustee reserve",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-51a805f54c511bbfa427a47e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Federal motion · Oct 2026",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AZ-2",
+    "kind": "Evidence",
+    "legacy_id": "case-AZ-2",
+    "name": "San Luis receivership petition",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-1fc6ddbf303fe259d26c8ca0",
+      "src-51a805f54c511bbfa427a47e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$500,000 yearly transfer rule",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AZ-3",
+    "kind": "Evidence",
+    "legacy_id": "case-AZ-3",
+    "name": "Arizona store proceeds",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-2450a74bb08e33a286dd4d0e"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$4,299,400 from store fund",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AZ-4",
+    "kind": "Evidence",
+    "legacy_id": "case-AZ-4",
+    "name": "Arizona operating budget",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-1324994ab075bc140fd40320",
+      "src-3238a3281d785482d85a7ee9"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Over $56,000 outside policy",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AZ-5",
+    "kind": "Evidence",
+    "legacy_id": "case-AZ-5",
+    "name": "Arizona store audit · FY2010",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-506e42ba6704a051467eb9ec"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$80.83 daily base rate",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AZ-6",
+    "kind": "Evidence",
+    "legacy_id": "case-AZ-6",
+    "name": "Red Rock · Arizona beds",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3238a3281d785482d85a7ee9",
+      "src-1324994ab075bc140fd40320",
+      "src-15b314736a46e64207a60683"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$88.62 daily base rate",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AZ-7",
+    "kind": "Evidence",
+    "legacy_id": "case-AZ-7",
+    "name": "La Palma · Arizona beds",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3238a3281d785482d85a7ee9",
+      "src-1324994ab075bc140fd40320",
+      "src-15b314736a46e64207a60683"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Willacy · trust fund terms",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TX-accounts",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TX-accounts",
+    "name": "Texas · Contracts & accounts",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bb7b8bd3e0708139144846d6",
+      "src-34ab6e839a680471d7b0c15b",
+      "src-c9e47b71f8fc2cfce2ac2aa9",
+      "src-82392e425abdc9679a3c938a",
+      "src-120c43ea6aa3a52b6aaefdf1",
+      "src-a7fc633dd4367fa60d0b7b5f",
+      "src-8360d504a5d883fb494604dd",
+      "src-0aed5d1200ddfab209955ab1",
+      "src-af4c662caccfbbef0f6c40c6",
+      "src-c6f8085cf274a08ec59b860b",
+      "src-0dbc24d1d31cff0af0f54247",
+      "src-161cf3a17ce81793795b1330"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$9,137,771.07 · 16 checks",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TX-1",
+    "kind": "Evidence",
+    "legacy_id": "case-TX-1",
+    "name": "Hidalgo checks to LaSalle Hidalgo Management",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bb7b8bd3e0708139144846d6",
+      "src-34ab6e839a680471d7b0c15b",
+      "src-c9e47b71f8fc2cfce2ac2aa9",
+      "src-82392e425abdc9679a3c938a",
+      "src-120c43ea6aa3a52b6aaefdf1",
+      "src-a7fc633dd4367fa60d0b7b5f",
+      "src-8360d504a5d883fb494604dd",
+      "src-0aed5d1200ddfab209955ab1",
+      "src-af4c662caccfbbef0f6c40c6",
+      "src-c6f8085cf274a08ec59b860b",
+      "src-0dbc24d1d31cff0af0f54247",
+      "src-161cf3a17ce81793795b1330"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Willacy bid · three prices",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TX-2",
+    "kind": "Evidence",
+    "legacy_id": "case-TX-2",
+    "name": "LaSalle Hidalgo Management LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-161cf3a17ce81793795b1330"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "25% · two county names",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TX-3",
+    "kind": "Evidence",
+    "legacy_id": "case-TX-3",
+    "name": "Willacy commissary fund destination",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-161cf3a17ce81793795b1330"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "80% or 82% · $1 transfer",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TX-4",
+    "kind": "Evidence",
+    "legacy_id": "case-TX-4",
+    "name": "Willacy calls and transfer fees",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-161cf3a17ce81793795b1330"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Outside agencies pay county",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TX-5",
+    "kind": "Evidence",
+    "legacy_id": "case-TX-5",
+    "name": "Hidalgo County billing authority",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-161cf3a17ce81793795b1330"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "One of four checks fits",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TX-6",
+    "kind": "Evidence",
+    "legacy_id": "case-TX-6",
+    "name": "Testing the Willacy daily rate",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-bb7b8bd3e0708139144846d6",
+      "src-161cf3a17ce81793795b1330"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Bowie · $24m in vendor entries",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AR-accounts",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AR-accounts",
+    "name": "Arkansas · Contracts & accounts",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c981d9b75a0acba6d6cd01b7"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$24,034,248 reported",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AR-1",
+    "kind": "Evidence",
+    "legacy_id": "case-AR-1",
+    "name": "Arkansas DOC to Southwestern Correctional",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c981d9b75a0acba6d6cd01b7"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$522,220 across two years",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AR-2",
+    "kind": "Evidence",
+    "legacy_id": "case-AR-2",
+    "name": "Bowie expenses outside the beds line",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c981d9b75a0acba6d6cd01b7"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1,978,960 in FY2016",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AR-3",
+    "kind": "Evidence",
+    "legacy_id": "case-AR-3",
+    "name": "Bowie expenses booked to inmate care",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c981d9b75a0acba6d6cd01b7"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "FY2022–26 unresolved",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AR-4",
+    "kind": "Evidence",
+    "legacy_id": "case-AR-4",
+    "name": "Later Arkansas vendor search",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c981d9b75a0acba6d6cd01b7"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Construction · repeated entries",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-AL-accounts",
+    "kind": "Evidence",
+    "legacy_id": "atlas-AL-accounts",
+    "name": "Alabama · Contracts & accounts",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-8924055d672f5e80fad81150",
+      "src-e3890148c662cd85054073e5",
+      "src-090c02bd07acb2647c950bc4",
+      "src-c8c13c9a84f8c57f32a65c40",
+      "src-bc4d6f6a92911a0850a092e3",
+      "src-654665154a96b0ecae8def04",
+      "src-5930f2d6031b27bc4256c1d8",
+      "src-8004cd0b9f2e5e2461bee9a0",
+      "src-2824b356a9af27406a851813",
+      "src-e72f622d201893607a7c5551",
+      "src-fafe3083b71330f8aaed20dc",
+      "src-f3276871d927ee09d748f0e6",
+      "src-ec5a50f1cb3638828fc6f7a5",
+      "src-003019dbb14aa400b0b0f6fa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Provider still listed · 2026",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-1",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-1",
+    "name": "Alabama Public Service Commission",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-8924055d672f5e80fad81150",
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$28,852,840.39 repeated",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-2",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-2",
+    "name": "Alabama Acquisition Fund",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-090c02bd07acb2647c950bc4",
+      "src-c8c13c9a84f8c57f32a65c40"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "53 monthly invoice groups",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-3",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-3",
+    "name": "Caddell Construction Co., (DE) LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-c8c13c9a84f8c57f32a65c40",
+      "src-bc4d6f6a92911a0850a092e3",
+      "src-654665154a96b0ecae8def04",
+      "src-090c02bd07acb2647c950bc4",
+      "src-5930f2d6031b27bc4256c1d8",
+      "src-8004cd0b9f2e5e2461bee9a0",
+      "src-2824b356a9af27406a851813",
+      "src-e72f622d201893607a7c5551",
+      "src-fafe3083b71330f8aaed20dc",
+      "src-f3276871d927ee09d748f0e6"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$250,318.82 listed twice",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-4",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-4",
+    "name": "Bhate Geosciences Corporation",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-090c02bd07acb2647c950bc4"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "About $14.2M withheld offset",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-5",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-5",
+    "name": "Alabama Corrections Institution Finance Authority",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ec5a50f1cb3638828fc6f7a5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$190.19M principal · 4.86%",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-6",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-6",
+    "name": "Series 2026 corrections revenue bond",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-003019dbb14aa400b0b0f6fa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$52,500 · financial adviser",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-7",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-7",
+    "name": "PFM",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-003019dbb14aa400b0b0f6fa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$4,000 · trustee acceptance fee",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-8",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-8",
+    "name": "Regions Bank",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-003019dbb14aa400b0b0f6fa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$95,095 · facility fee",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-9",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-9",
+    "name": "Regions Capital Advantage, Inc.",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-003019dbb14aa400b0b0f6fa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$45,000 · bond counsel",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-10",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-10",
+    "name": "Maynard Nexsen PC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-003019dbb14aa400b0b0f6fa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$30,000 · disclosure counsel",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-11",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-11",
+    "name": "Balch and Bingham",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-003019dbb14aa400b0b0f6fa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$45,000 · lender’s counsel",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-AL-12",
+    "kind": "Evidence",
+    "legacy_id": "case-AL-12",
+    "name": "Chapman and Cutler LLP",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-003019dbb14aa400b0b0f6fa"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "County phone services",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-TN-accounts",
+    "kind": "Evidence",
+    "legacy_id": "atlas-TN-accounts",
+    "name": "Tennessee · Contracts & accounts",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-0e35ca7d79943d925d8831f3",
+      "src-e3890148c662cd85054073e5",
+      "src-eaf273284cf0c770e01ecce7",
+      "src-e4b7565d81b5f8636195b94b"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "20% proposed tablet share",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TN-1",
+    "kind": "Evidence",
+    "legacy_id": "case-TN-1",
+    "name": "Henry County Sheriff’s Office",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-0e35ca7d79943d925d8831f3",
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$3 or $5.95 funding fee",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TN-2",
+    "kind": "Evidence",
+    "legacy_id": "case-TN-2",
+    "name": "Henry County trust deposits",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-0e35ca7d79943d925d8831f3"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "County confirms phone channel",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TN-3",
+    "kind": "Evidence",
+    "legacy_id": "case-TN-3",
+    "name": "Montgomery County Jail",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-eaf273284cf0c770e01ecce7",
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "County confirms phone channel",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TN-4",
+    "kind": "Evidence",
+    "legacy_id": "case-TN-4",
+    "name": "Sullivan County Detention Center",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e4b7565d81b5f8636195b94b",
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "10 listings in nine counties",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-TN-5",
+    "kind": "Evidence",
+    "legacy_id": "case-TN-5",
+    "name": "Tennessee phone and account sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Welfare fund & repair costs",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:atlas-FL-accounts",
+    "kind": "Evidence",
+    "legacy_id": "atlas-FL-accounts",
+    "name": "Florida · Contracts & accounts",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-44cc14655be6ee1ee9bb2bb1",
+      "src-d0d82a289d3d787b59a6f375",
+      "src-575e9474a5d20ed119b25a99",
+      "src-7fe34a7423db691a4110e993",
+      "src-2463ec61e7f42c1a3e6614c3",
+      "src-e474c641601747b8aa8a4f22",
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53",
+      "src-efc28a2ade3564eabb791ecd",
+      "src-649b0c059c82a7a836a34dea",
+      "src-9de88603ffc2ab5c18ef6b26",
+      "src-ed2ad1a2b74c917b1a549bd2",
+      "src-088d70b4cd4560fffac271e1",
+      "src-f6060467480fc76a91fd2a56",
+      "src-4219249f1ddb2e42659aad12",
+      "src-4a88167c34886aa32425e504",
+      "src-8f5e4ad5c0b44f04979b7554",
+      "src-8f9138b8e2655354775386be",
+      "src-602d7b739fce139cd299513b",
+      "src-7429c45816bf82959cbcb712",
+      "src-2172f08bf1b1be27a4ac896a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$10,745,323 authorized",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-1",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-1",
+    "name": "Florida contractor inmate welfare trust",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-44cc14655be6ee1ee9bb2bb1",
+      "src-d0d82a289d3d787b59a6f375",
+      "src-575e9474a5d20ed119b25a99"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$8,893,851 over three budgets",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-2",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-2",
+    "name": "Continuum of Care in Florida",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-44cc14655be6ee1ee9bb2bb1",
+      "src-7fe34a7423db691a4110e993",
+      "src-d0d82a289d3d787b59a6f375",
+      "src-2463ec61e7f42c1a3e6614c3",
+      "src-e474c641601747b8aa8a4f22"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Sponsored two GEO requests",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-3",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-3",
+    "name": "Corey Simon",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-2463ec61e7f42c1a3e6614c3",
+      "src-7fe34a7423db691a4110e993"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Named lobbyist for project",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-4",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-4",
+    "name": "Ronald L. Book PA",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-2463ec61e7f42c1a3e6614c3",
+      "src-7fe34a7423db691a4110e993"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Three facilities, five locations",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-5",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-5",
+    "name": "Florida program staffing",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7fe34a7423db691a4110e993",
+      "src-2463ec61e7f42c1a3e6614c3",
+      "src-44cc14655be6ee1ee9bb2bb1"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1.5M to $5M authority",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-6",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-6",
+    "name": "Florida private prison repairs",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-575e9474a5d20ed119b25a99",
+      "src-44cc14655be6ee1ee9bb2bb1",
+      "src-d0d82a289d3d787b59a6f375",
+      "src-e474c641601747b8aa8a4f22"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$27.65m · private payee labels",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-7",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-7",
+    "name": "Florida welfare · named payees",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$4,279,664.57 · FY2025–26",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-8",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-8",
+    "name": "GEO Secure Services LLC · Florida deposits",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-efc28a2ade3564eabb791ecd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$2,087,216.55 · 15 lines",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-9",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-9",
+    "name": "GEO maintenance and repair deposits",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-efc28a2ade3564eabb791ecd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$2,746,050.94 · two warrants",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-10",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-10",
+    "name": "Lake City welfare warrants",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-efc28a2ade3564eabb791ecd"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$5,834,268.84 net",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-11",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-11",
+    "name": "Blackwater River · GEO Secure Services · PF026",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-649b0c059c82a7a836a34dea",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$6,788,766.77 net",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-12",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-12",
+    "name": "South Bay · GEO Secure Services · PF077",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-9de88603ffc2ab5c18ef6b26",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$631,192.31 net",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-13",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-13",
+    "name": "Moore Haven · GEO Secure Services · PF09B",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-ed2ad1a2b74c917b1a549bd2",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$4,145,592.95 net",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-14",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-14",
+    "name": "Moore Haven · GEO Secure Services · PF153",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-088d70b4cd4560fffac271e1",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$49,604 · three paired dates",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-15",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-15",
+    "name": "Blackwater and Moore Haven reserve deductions",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-649b0c059c82a7a836a34dea",
+      "src-088d70b4cd4560fffac271e1",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "14 reserve entries net zero",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-16",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-16",
+    "name": "South Bay welfare adjustments",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-9de88603ffc2ab5c18ef6b26",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$20,833.33 monthly reserve",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-17",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-17",
+    "name": "Gadsden contract PF023",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-f6060467480fc76a91fd2a56",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$16,417.00 monthly reserve",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-18",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-18",
+    "name": "Bay contract PF154",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-4219249f1ddb2e42659aad12",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$31,400.00 monthly reserve",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-19",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-19",
+    "name": "Graceville contract PF155",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-4a88167c34886aa32425e504",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$6,970.04 monthly reserve",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-20",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-20",
+    "name": "Lake City contract PF076",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-8f5e4ad5c0b44f04979b7554",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$2,600,000 to CoreCivic of Tennessee",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-21",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-21",
+    "name": "Lake City welfare voucher",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e474c641601747b8aa8a4f22",
+      "src-8f5e4ad5c0b44f04979b7554",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "Exhibit lists $195,231.71",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-22",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-22",
+    "name": "Lake City amendment 31",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-8f5e4ad5c0b44f04979b7554",
+      "src-e474c641601747b8aa8a4f22"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$6,721,407.50 operating in FY2025",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-23",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-23",
+    "name": "Florida trust disbursements",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-b9d083726fe2538a2301df53",
+      "src-8f9138b8e2655354775386be"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$6,467,150.35 by posting date",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-24",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-24",
+    "name": "Florida voucher timing test",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-602d7b739fce139cd299513b",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$843,253.07 to two vendor names",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-25",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-25",
+    "name": "Florida repair vouchers",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-602d7b739fce139cd299513b",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$106,426 · 2003 and 2004",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-26",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-26",
+    "name": "Gadsden commissary losses",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7429c45816bf82959cbcb712",
+      "src-2172f08bf1b1be27a4ac896a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$2,848,395 receipt–cost gap",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-27",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-27",
+    "name": "Gadsden maintenance allowance",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7429c45816bf82959cbcb712",
+      "src-2172f08bf1b1be27a4ac896a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$987,617 welfare spending",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-28",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-28",
+    "name": "Five Florida private prison programs",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7429c45816bf82959cbcb712",
+      "src-2172f08bf1b1be27a4ac896a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$34,672.91 · reported in 2007",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-29",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-29",
+    "name": "GEO welfare repayment agreement",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-7429c45816bf82959cbcb712",
+      "src-2172f08bf1b1be27a4ac896a"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$97.64 on 90% of beds",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:case-FL-30",
+    "kind": "Evidence",
+    "legacy_id": "case-FL-30",
+    "name": "Lake City minimum occupancy rate",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-8f5e4ad5c0b44f04979b7554"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "37 listings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-LA",
+    "kind": "Evidence",
+    "legacy_id": "sites-LA",
+    "name": "Louisiana · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "28 listings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-TX",
+    "kind": "Evidence",
+    "legacy_id": "sites-TX",
+    "name": "Texas · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "17 listings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-AR",
+    "kind": "Evidence",
+    "legacy_id": "sites-AR",
+    "name": "Arkansas · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "15 listings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-GA",
+    "kind": "Evidence",
+    "legacy_id": "sites-GA",
+    "name": "Georgia · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "10 listings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-TN",
+    "kind": "Evidence",
+    "legacy_id": "sites-TN",
+    "name": "Tennessee · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "2 listings",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-MS",
+    "kind": "Evidence",
+    "legacy_id": "sites-MS",
+    "name": "Mississippi · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "1 listing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-AZ",
+    "kind": "Evidence",
+    "legacy_id": "sites-AZ",
+    "name": "Arizona · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "1 listing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-CO",
+    "kind": "Evidence",
+    "legacy_id": "sites-CO",
+    "name": "Colorado · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "1 listing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-KS",
+    "kind": "Evidence",
+    "legacy_id": "sites-KS",
+    "name": "Kansas · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "1 listing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-MO",
+    "kind": "Evidence",
+    "legacy_id": "sites-MO",
+    "name": "Missouri · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "1 listing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-OK",
+    "kind": "Evidence",
+    "legacy_id": "sites-OK",
+    "name": "Oklahoma · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "1 listing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-UT",
+    "kind": "Evidence",
+    "legacy_id": "sites-UT",
+    "name": "Utah · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "1 listing",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:sites-VI",
+    "kind": "Evidence",
+    "legacy_id": "sites-VI",
+    "name": "U.S. Virgin Islands · Correct Solutions sites",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-e3890148c662cd85054073e5"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$17,421,242.87",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-payees0",
+    "kind": "Evidence",
+    "legacy_id": "welfare-payees0",
+    "name": "FL · GEO Secure Services LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1,729,909.38",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-payees1",
+    "kind": "Evidence",
+    "legacy_id": "welfare-payees1",
+    "name": "FL · Corrections Department",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$55,791.41",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-payees2",
+    "kind": "Evidence",
+    "legacy_id": "welfare-payees2",
+    "name": "FL · Welfare fund itself",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1,464,098.17",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-payees3",
+    "kind": "Evidence",
+    "legacy_id": "welfare-payees3",
+    "name": "FL · GEO Corrections & Detention",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$4,424,056.12",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-payees4",
+    "kind": "Evidence",
+    "legacy_id": "welfare-payees4",
+    "name": "FL · Management & Training",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1,414,246.29",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-payees5",
+    "kind": "Evidence",
+    "legacy_id": "welfare-payees5",
+    "name": "FL · Corrections Corp. of America",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$2,922,539.81",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-payees6",
+    "kind": "Evidence",
+    "legacy_id": "welfare-payees6",
+    "name": "FL · CoreCivic of Tennessee LLC",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$6,639,083.58",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-contracts0",
+    "kind": "Evidence",
+    "legacy_id": "welfare-contracts0",
+    "name": "FL · Blackwater River · PF026",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$7,673,677.42",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-contracts1",
+    "kind": "Evidence",
+    "legacy_id": "welfare-contracts1",
+    "name": "FL · South Bay · PF077",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$931,532.28",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-contracts2",
+    "kind": "Evidence",
+    "legacy_id": "welfare-contracts2",
+    "name": "FL · Moore Haven · PF09B",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$4,901,747.43",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-contracts3",
+    "kind": "Evidence",
+    "legacy_id": "welfare-contracts3",
+    "name": "FL · Moore Haven · PF153",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$2,487,268.27",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-contracts4",
+    "kind": "Evidence",
+    "legacy_id": "welfare-contracts4",
+    "name": "FL · Gadsden · PF023",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$4,517,458.10",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-contracts5",
+    "kind": "Evidence",
+    "legacy_id": "welfare-contracts5",
+    "name": "FL · Lake City · PF076",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$736,538.43",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-contracts6",
+    "kind": "Evidence",
+    "legacy_id": "welfare-contracts6",
+    "name": "FL · Bay · PF154",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  },
+  {
+    "caption": "$1,544,578.54",
+    "classification": "legacy_map_node",
+    "entity_id": "legacy-card:welfare-contracts7",
+    "kind": "Evidence",
+    "legacy_id": "welfare-contracts7",
+    "name": "FL · Graceville · PF155",
+    "reference": "../cards.csv",
+    "source_ids": [
+      "src-3700c491256effab2ed02f52",
+      "src-b9d083726fe2538a2301df53"
+    ],
+    "state": ""
+  }
+]

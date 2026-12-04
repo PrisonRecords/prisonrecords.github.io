@@ -1,0 +1,23 @@
+# Reviewed public evidence · Evidencia pública revisada
+
+[Sources](../SOURCES.md) · [Unit](../README.md)
+
+| File | Description | Source | SHA-256 |
+| --- | --- | --- | --- |
+| [Bilingual 10-part course guide](COURSE_GUIDE_EN_ES.md) | Editorial extraction and source crosswalk; consult cited original records. | Editorial extraction / Extracción editorial | a70ccfcf7682539e866b1ae097b1fa0bb6267e60009fcf5c5406d9d8e4c544c4 |
+| [Editorial decisions and correction record](EDITORIAL_CHANGELOG.md) | Editorial extraction and source crosswalk; consult cited original records. | Editorial extraction / Extracción editorial | d25f5c947ba7ca7fb89dafa54ba9b0f0cada0783a564e80a3649520816a4f75e |
+| [Federal evidence, definitions and limits / Evidencia federal](FEDERAL_EN_ES.md) | Editorial extraction and source crosswalk; consult cited original records. | Editorial extraction / Extracción editorial | 186218fe3c37dac1d67b751c9bce60d609bf4dbdd1a0ff72d39bb49a5c297e5f |
+| [Louisiana source companion (English)](LOUISIANA_EN.md) | Editorial extraction and source crosswalk; consult cited original records. | Editorial extraction / Extracción editorial | dcea1dd54dbcfd7999225fc637f8a6c302a5018bbe0aca0978e6529bb96fdaf4 |
+| [Fuentes y límites de las afirmaciones sobre Luisiana](LOUISIANA_ES.md) | Editorial extraction and source crosswalk; consult cited original records. | Editorial extraction / Extracción editorial | e73e9ae91838af27eec736811738cf228777e5f9153acf8e40e22408c3f15185 |
+| [56 manifest data points and source locators](data-points.json) | Editorial extraction and source crosswalk; consult cited original records. | Editorial extraction / Extracción editorial | 1c341f9c6e19c9fbd8bb5edd93dcf240906469e3053c7e218a0893d70da1ff6a |
+| [Louisiana claim-to-source table](louisiana-claims.csv) | Editorial extraction and source crosswalk; consult cited original records. | Editorial extraction / Extracción editorial | 3801c83bc66e99d77e69a5b6e0f3d6e4b3d98e5bb94d8048b1e0a1cfa5481657 |
+| [Before-and-after editorial scene review; prior text is superseded](scene-review-diff.json) | Editorial extraction and source crosswalk; consult cited original records. | Editorial extraction / Extracción editorial | 21f806dd2c24d909a21dd5c7f7cd029a0e932abb7f0a5d565b220afd30c4378f |
+| [Governor John Bel Edwards: HB 313 veto letter](sources/2020-HB313-veto.pdf) | Primary public record; exact reviewed bytes. | [Original](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1181945) | 0558a056ddff29b64e1f8535b0c26844ac9840a9b73b59e2b00b3488c8694dbb |
+| [Act 277 of 2024 / SB 10: affiliated business organizations](sources/2024-Act277.pdf) | Primary public record; exact reviewed bytes. | [Original](https://legis.la.gov/legis/ViewDocument.aspx?d=1380724) | 24ccd8f1738b46fa62bb85e7ab75ebc910a5f6aa55ebae6ff81b0b950a5715b7 |
+| [Act 591 legislative digest](sources/2024-Act591-digest.pdf) | Primary public record; exact reviewed bytes. | [Original](https://www.legis.la.gov/legis/ViewDocument.aspx?d=1384481) | 341b425a36881e8d82b567605ff0899e4f9f0b084a546bed81ce1a175725582e |
+| [Act 591 of 2024 / SB 497: Board of Ethics](sources/2024-Act591.pdf) | Primary public record; exact reviewed bytes. | [Original](https://legis.la.gov/legis/ViewDocument.aspx?d=1382252) | 1a50987c6768a76cb27e657d6c911d3475c94a94e98523c0522dbab98c976acf |
+| [Act 301 of 2025 / HB 674: ethics administration](sources/2025-Act301.pdf) | Primary public record; exact reviewed bytes. | [Original](https://www.legis.la.gov/legis/ViewDocument.aspx?d=1425615) | 8f027b863fb360f01ceb6a06f8cdd48da23c70833b3cc9376db901e7ca7b0255 |
+| [Act 5 of 2025 / SB 151: state procurement](sources/2025-Act5.pdf) | Primary public record; exact reviewed bytes. | [Original](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1426415) | c4c8e081cf88bedbfabfda6330527ac52ad1861756cc2505a553dc638ddd195d |
+| [Act 417 of 2026 / SB 292 enrolled](sources/2026-Act417.pdf) | Primary public record; exact reviewed bytes. | [Original](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1478361) | 54e20ef86cb12a1b310d8d478ea6701cbd07d0d6c76bcb9ee79fd00fece95640 |
+| [Act 787 of 2026 / HB 210](sources/2026-Act787.pdf) | Primary public record; exact reviewed bytes. | [Original](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1481224) | 360d3abcddc1dff2dcbb762a3cdbb21071c93862abd54dd2050334eb2e5d89b5 |
+| [Louisiana Legislative Auditor: Transitional Work Program, report 40140066](sources/lla-2015-work-release.pdf) | Primary public record; exact reviewed bytes. | [Original](https://app.lla.state.la.us/PublicReports.nsf/87D9DDAEC96EFE3A86257F94007293F3/$FILE/0000E78F.pdf) | 44224984c5c95a052be73202d95636ba8105ec55cfb7e52b5269faa27d4fa0aa |

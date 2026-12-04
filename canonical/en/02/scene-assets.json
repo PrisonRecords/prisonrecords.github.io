@@ -1,0 +1,70 @@
+{
+  "asset_path_basis": "production/outputs/film-key; regenerated from versioned renderer",
+  "assets": {
+    "c000": "10cb34311573fab66c8ed9604de00db3fd602dd13ec9d4d062a5dd79c6e86572",
+    "c001": "4af4b3eeba76ef9fe3ba29b024546cc2df6f6a988ac99c51fee4cebc1864f6bc",
+    "c002": "40747af379a7fc611a0fd26add593749db56692e9040e9f45e03d4c70a2e0de7",
+    "c003": "597617f83cc3081b7ce27f1ba81d738250c185589cd8e1aa793f5bc703ed56cf",
+    "c004": "c6dbe613327b97ae6926b1c1b0b3abd70dbeaf619c24bf961c522b2daed77611",
+    "c005": "ec367d60e9efca96f5f926c4ee4e7d6bfa9c81c71a4ac2aa4e63dbf22e706321",
+    "c006": "090cfaccbec070725a236fa51f6b6210a851fb95f5eb5f763e63d160ba3acda7",
+    "c007": "4181fcd0592397f7b591935f4ddf1c739388116615251b674ffc14d048acd961",
+    "c008": "62d9b2ae32e52b470c6c9e4cd96cb501b061447451b0267ee57157e5d11315c7",
+    "flow-coin": "256a14b434580f0a975a6b70826c79f37bcf20daaba7d94901b9d6b956629cee",
+    "s00-background": "9225df360f56e905889571d6673c6251a64eab09e16fd1fcae3aad0d7e12e4c9",
+    "s00-comic-favor": "30ccb88cd4e89447fd30a4eb4401f4035cc0e30720f7f2ca02d7a6af51d85038",
+    "s00-comic-money": "5c67fb04df1af504b1830750aab14c7fd81551cd1ad98a042a0aa25c4c52abcf",
+    "s00-comic-official": "5128fdf60983e1820c579bb227d4a0d90fa26b2a16ec008dcbc0fe1129b7f84d",
+    "s00-comic-official-label": "23fae849329ca69ad2757c32d3aa788dec2bc59a831cea3773bb80f41fd5e83e",
+    "s00-comic-owner": "efda8d33699812e35edbc3d394935ea064705d47ae280a6e2ec25e5546556e08",
+    "s00-comic-owner-label": "825f513e5437e0c9e671fbced39d4ec2ad12ddd5d1ee9a1212fe7860f6ebabc3",
+    "s00-comic-stamp": "59e4ab86f824a3df446f41527e6441809825463c9b37f462d80bec12166e9169",
+    "s01-background": "fccf6eff6b3284a1d3db5d8d2d5f064f01d9d87a62f472c534e1a0b05ad98ce5",
+    "s01-comic-official-plain": "5128fdf60983e1820c579bb227d4a0d90fa26b2a16ec008dcbc0fe1129b7f84d",
+    "s01-comic-official-uniform": "e2c1884f079e75981e50e019b7e79115dffa975dbb5991004d21aebe062d741e",
+    "s01-comic-owner-plain": "073881f2be8801a83c7ad0ab7380b30a931a7997febe3fb2ea8b1aa308e7ff88",
+    "s01-comic-owner-uniform": "c13a323fcc780d1ac1a3e64918ddd2d1d69d24ca7a32c29042338f7da23586b8",
+    "s01-comic-paper-label": "6e7fd3f890a51d6afa7e839a9fa0f3c3f98e72288619432355ca8f9232bf4d75",
+    "s01-comic-question": "66e971c6361cb518e1962dd2f52fe1aee2de3ca2f5e654ce7957aab48057d191",
+    "s02-background": "429f07eb403df3842c09310326bfb777c00ebd42a4d7b4646c9b658db5a57d1d",
+    "s02-comic-check": "4f707d23c5bffbd62c427ad8f3fe96dc1df5bcfa03c229f206aea4fe5e7acde9",
+    "s02-comic-favor": "3ecefeefeec531db8c3414f7645322c70d192016e0b36d4184f9abf089dff2d9",
+    "s02-comic-question": "0c7ed889215c86f6c0c400df23d9daed53b82356eb0929d8d1eb895dd62d5ad7",
+    "s02-comic-records": "c38eea5010554e0c995c190ca1ef5dabb9a26b195e77f3d5aa116b2614bb5aa2",
+    "s02-comic-work": "8a37709fd8c72c13b7ce2353c7071d0f8d4d00ac8c8299a09dbff183173d6a7f",
+    "s03-background": "584d1a4a4cbbe952bcb9615ee672d6b1b03a6423e70f57de7b8b3b340a3264a3",
+    "s03-comic-official": "fe49b2c85bc3e500e7166aaa12951fc9a488934779e3497d62beefbe12762b0d",
+    "s03-comic-record-label": "64fdcf1623592f8e9733b91ee65afe77cb673c7ae6f409914c627bfe7fd9a736",
+    "s03-comic-records": "770273bba6eef0c1a3f1aba92b272ef4c2c928d36531c522338f739b32440e69",
+    "s03-comic-role": "1208d6abd16eb73f4b94cd54a7625fbc86821a9f9d27e425c77300f121d04ee6"
+  },
+  "film": "en-canon-02",
+  "scene_timing": [
+    {
+      "dur": 5.5,
+      "id": "02A",
+      "narration_seconds": 3.2994583333333334,
+      "start": 0.0
+    },
+    {
+      "dur": 6.0,
+      "id": "02B1",
+      "narration_seconds": 4.081416666666667,
+      "start": 5.5
+    },
+    {
+      "dur": 6.0,
+      "id": "02B2",
+      "narration_seconds": 3.5717083333333335,
+      "start": 11.5
+    },
+    {
+      "dur": 6.041666666666667,
+      "id": "02C",
+      "narration_seconds": 5.653333333333333,
+      "start": 17.5
+    }
+  ],
+  "schema": "canonical-scene-assets/1",
+  "visuals_sha256": "b36b5ec67457603440a6d6d233113ef9342eaf08027a97821f7fbe04e24f8545"
+}

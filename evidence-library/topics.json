@@ -1,0 +1,315 @@
+[
+  {
+    "canonical_pages": {
+      "en": "../canonical/en/01/README.md",
+      "es": "../canonical/es/01/README.md"
+    },
+    "coverage": "seed_bundle_not_a_complete_claim_review",
+    "part": 1,
+    "source_aliases": [
+      "canonical:LLA2015",
+      "course:TWP16",
+      "course:WORK_RELEASE_LAW"
+    ],
+    "source_ids": [
+      "src-22808f5f05ee6d10cabde63d",
+      "src-694897bccbc85569e6f4953c"
+    ],
+    "title_en": "Every Dollar",
+    "title_es": "Cada dólar",
+    "topic_id": "canonical-01"
+  },
+  {
+    "canonical_pages": {
+      "en": "../canonical/en/02/README.md",
+      "es": "../canonical/es/02/README.md"
+    },
+    "coverage": "seed_bundle_not_a_complete_claim_review",
+    "part": 2,
+    "source_aliases": [
+      "canonical:LA1117",
+      "canonical:US201"
+    ],
+    "source_ids": [
+      "src-0db0df789c6e497f71e7a278",
+      "src-fc7ce8a3eb432f21c589954d"
+    ],
+    "title_en": "Is It Bribery or Business?",
+    "title_es": "¿Soborno o negocio?",
+    "topic_id": "canonical-02"
+  },
+  {
+    "canonical_pages": {
+      "en": "../canonical/en/03/README.md",
+      "es": "../canonical/es/03/README.md"
+    },
+    "coverage": "seed_bundle_not_a_complete_claim_review",
+    "part": 3,
+    "source_aliases": [
+      "canonical:BARAHONA81",
+      "legacy-card:r-ruston-origin:02"
+    ],
+    "source_ids": [
+      "src-0474f9199e476f20bf11772f"
+    ],
+    "title_en": "The Shadow LLC",
+    "title_es": "La LLC en la sombra",
+    "topic_id": "canonical-03"
+  },
+  {
+    "canonical_pages": {
+      "en": "../canonical/en/04/README.md",
+      "es": "../canonical/es/04/README.md"
+    },
+    "coverage": "seed_bundle_not_a_complete_claim_review",
+    "part": 4,
+    "source_aliases": [
+      "canonical:BEN-02",
+      "canonical:BEN-03",
+      "canonical:BEN-04",
+      "canonical:CON-ACT277",
+      "canonical:CON-ACT277-HISTORY",
+      "canonical:CON-ACT277-HOUSE",
+      "canonical:CON-ACT277-SENATE",
+      "canonical:CON-ACT5",
+      "canonical:CON-ACT5-HISTORY",
+      "canonical:CON-ACT5-HOUSE",
+      "canonical:CON-ACT5-SENATE",
+      "canonical:CON-EDWARDS",
+      "canonical:CON-LANDRY",
+      "canonical:CON-MIZELL",
+      "canonical:CON-PRESSLY",
+      "canonical:CON-VETO2020",
+      "landry:BEN-02",
+      "landry:BEN-03",
+      "landry:BEN-04",
+      "landry:CON-ACT277",
+      "landry:CON-ACT5",
+      "landry:CON-VETO2020"
+    ],
+    "source_ids": [
+      "src-005f0ee60fe6418d0eaaa8c2",
+      "src-0d69f85b5de5b93998a7d352",
+      "src-17e5df7466220f5bb55c36bb",
+      "src-244a4830425e373ed29d3a46",
+      "src-30beb17590f3ccdc3b96bb45",
+      "src-33e1b641ca0ca5a42b069009",
+      "src-3c2bd00e108f084a4ae1de9f",
+      "src-668bb800b46971c5d52c7515",
+      "src-791f80af401be8f8d840df7d",
+      "src-79ca7dbd4b7694e213e3130d",
+      "src-8c399d833a639a2f26b22fc3",
+      "src-9132a8be5c142470bb1c39ba",
+      "src-aad1500a2288d30a7545bcc8",
+      "src-bdca7de6f6f511388ec02456",
+      "src-db8db101ee0b92328e2f0dcb",
+      "src-fa5ecf8dd064993181c48118"
+    ],
+    "title_en": "The Governor: Jeff Landry",
+    "title_es": "El gobernador: Jeff Landry",
+    "topic_id": "canonical-04"
+  },
+  {
+    "canonical_pages": {
+      "en": "../canonical/en/05/README.md",
+      "es": "../canonical/es/05/README.md"
+    },
+    "coverage": "seed_bundle_not_a_complete_claim_review",
+    "part": 5,
+    "source_aliases": [
+      "canonical:CON-LANDRY",
+      "canonical:E301",
+      "canonical:E301H",
+      "canonical:E591",
+      "canonical:E591D",
+      "canonical:E591H",
+      "canonical:EBEAULLIEU",
+      "canonical:EMIGUEZ",
+      "canonical:L417",
+      "canonical:L417-HISTORY",
+      "canonical:L417-STINE",
+      "landry:E301",
+      "landry:E591",
+      "oversight:L417"
+    ],
+    "source_ids": [
+      "src-01537f621b0e2559d7baf850",
+      "src-021c1afef256ea5f6ad77e85",
+      "src-1cd443b8daf5a8dab44f6ee0",
+      "src-30beb17590f3ccdc3b96bb45",
+      "src-427519c5260325cae4e4ea36",
+      "src-5f44b7247f6ba1db46d8cae8",
+      "src-72108821b2ba019b77e7f449",
+      "src-8244b0db50a9b3ac7a1b6a52",
+      "src-903a720ee93c13c8c9c5a170",
+      "src-9b14f4ca04acb9662f129abd",
+      "src-a49f1c6070f981f85a82015b"
+    ],
+    "title_en": "Who’s Watching?",
+    "title_es": "¿Quién vigila?",
+    "topic_id": "canonical-05"
+  },
+  {
+    "canonical_pages": {
+      "en": "../canonical/en/06/README.md",
+      "es": "../canonical/es/06/README.md"
+    },
+    "coverage": "seed_bundle_not_a_complete_claim_review",
+    "part": 6,
+    "source_aliases": [
+      "canonical:FED-ANNUAL2025",
+      "canonical:FED-EO13770",
+      "canonical:FED-EO13983",
+      "canonical:FED-EO14006",
+      "canonical:FED-EO14148",
+      "canonical:FED-INAUGURAL",
+      "canonical:FED-MANAGERS",
+      "cases:EXP-PLEDGE2017",
+      "cases:EXP-REPEAL2021",
+      "cases:EXP-REPEAL2025",
+      "course:FED-ANNUAL",
+      "course:FED-INAUG",
+      "course:FED-PTR"
+    ],
+    "source_ids": [
+      "src-084be6e7e71556c4dcbbefeb",
+      "src-1a2e51ad2d7e48f14a4aa72b",
+      "src-1b3ea5042c2a1d47fc340f05",
+      "src-1f1ce7d87bdd0936619789e7",
+      "src-38c89e8792d0ae1918fe72a9",
+      "src-470100f81dbb406d73a4c522",
+      "src-49e69edb3891312f9ed08440",
+      "src-5fae741b15e6572a8cf01740",
+      "src-6e909d81f942c854a8775207",
+      "src-bd04a48bbb8a26d230aa689d",
+      "src-d96d0d644c0ef63cc8429211",
+      "src-ed6962afa3609ade88ee834e"
+    ],
+    "title_en": "The President: Donald Trump",
+    "title_es": "El presidente: Donald Trump",
+    "topic_id": "canonical-06"
+  },
+  {
+    "canonical_pages": {
+      "en": "../canonical/en/07/README.md",
+      "es": "../canonical/es/07/README.md"
+    },
+    "coverage": "seed_bundle_not_a_complete_claim_review",
+    "part": 7,
+    "source_aliases": [
+      "canonical:FED-CXW-2025K",
+      "canonical:FED-GAO2025-CIVIL",
+      "canonical:FED-GAO2026",
+      "canonical:FED-GAO2026-SUMMARY",
+      "canonical:FED-HOUSE",
+      "canonical:FED-LAW",
+      "canonical:FED-SENATE",
+      "course:FED-GAO",
+      "power:FED-LAW"
+    ],
+    "source_ids": [
+      "src-190ce1d545f9a65623c4b4b7",
+      "src-3f6ef92c3c76a3949ed549bc",
+      "src-4c761d931418135e55bd30bc",
+      "src-787ca8b6c145cf6a620f67ef",
+      "src-8c3c5a74e157ba997c565393",
+      "src-8f8fd6accebb649549278f14",
+      "src-b096b562c5339ca317f94396",
+      "src-b8d8819f44ec3ea93a9f1168"
+    ],
+    "title_en": "ICE: Follow the Money",
+    "title_es": "ICE: Sigue el dinero",
+    "topic_id": "canonical-07"
+  },
+  {
+    "canonical_pages": {
+      "en": "../canonical/en/08/README.md",
+      "es": "../canonical/es/08/README.md"
+    },
+    "coverage": "seed_bundle_not_a_complete_claim_review",
+    "part": 8,
+    "source_aliases": [
+      "canonical:FED-CONG-RECORD",
+      "canonical:FED-FEC-REPORT",
+      "canonical:FED-FEC-TYPE",
+      "canonical:FED-IRS",
+      "canonical:FED-LAW",
+      "canonical:FED-OGE",
+      "canonical:FED-REUTERS-JUNE",
+      "canonical:FED-REUTERS-MAY",
+      "canonical:FED-TESLA",
+      "canonical:FED-TMTG-TRUST",
+      "canonical:FED-TRUMP-JUNE5",
+      "canonical:FED-TRUMP-JUNE6",
+      "power:FED-FEC-REPORT",
+      "power:FED-LAW",
+      "power:FED-TESLA",
+      "power:FED-TMTG-TRUST",
+      "power:FED-TRUMP-JUNE5"
+    ],
+    "source_ids": [
+      "src-02fccd2a109ba40522fd90d1",
+      "src-0a819b451d21c5af7156de28",
+      "src-0e096b1299582f853679ce24",
+      "src-24de1659d3e11d69a5076b0e",
+      "src-435865d4737ad5986bfa4b37",
+      "src-4fc6738388e97eac74622779",
+      "src-6c7e371cac2fe922daee204d",
+      "src-807f4c19fe3a138ce9fea879",
+      "src-8f8fd6accebb649549278f14",
+      "src-944dc5654dfe4d325078acf2",
+      "src-e48084a29de7d86b29f38d5e",
+      "src-f59c696d9719c70e64b7305f"
+    ],
+    "title_en": "Trump vs. Musk",
+    "title_es": "Trump contra Musk",
+    "topic_id": "canonical-08"
+  },
+  {
+    "canonical_pages": {
+      "en": "../canonical/en/09/README.md",
+      "es": "../canonical/es/09/README.md"
+    },
+    "coverage": "seed_bundle_not_a_complete_claim_review",
+    "part": 9,
+    "source_aliases": [
+      "canonical:FED-CXW-2017",
+      "canonical:FED-CXW-2025K",
+      "canonical:FED-CXW-2026Q3",
+      "canonical:FED-CXW-FOUNDING",
+      "canonical:FED-CXW-RENAME",
+      "canonical:FED-GAO2026-SUMMARY",
+      "cases:BUYBACK-Q3",
+      "course:CCA84",
+      "course:FED-SEC"
+    ],
+    "source_ids": [
+      "src-03a10aaf3996f25403fa947f",
+      "src-190ce1d545f9a65623c4b4b7",
+      "src-22ec7bb9cdf1bed9e27e4343",
+      "src-247162baa20d329a268ad77a",
+      "src-787ca8b6c145cf6a620f67ef",
+      "src-fe597328c7a106bd173ca6b1"
+    ],
+    "title_en": "CoreCivic: The Prison Business",
+    "title_es": "CoreCivic: El negocio penitenciario",
+    "topic_id": "canonical-09"
+  },
+  {
+    "canonical_pages": {
+      "en": "../canonical/en/10/README.md",
+      "es": "../canonical/es/10/README.md"
+    },
+    "coverage": "seed_bundle_not_a_complete_claim_review",
+    "part": 10,
+    "source_aliases": [
+      "canonical:FED-CXW-2026Q3"
+    ],
+    "source_ids": [
+      "src-03a10aaf3996f25403fa947f"
+    ],
+    "title_en": "The Whole System: Follow the Money",
+    "title_es": "El sistema completo: Sigue el dinero",
+    "topic_id": "canonical-10"
+  }
+]
