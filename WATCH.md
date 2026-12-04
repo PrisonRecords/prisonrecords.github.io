@@ -4,17 +4,19 @@
 
 **[TikTok channel / Canal de TikTok](https://www.tiktok.com/@nomoreprisonforpr)**
 
-The website plays all ten episodes in order in either language. Direct TikTok links are shown for confirmed live posts. This repository holds the videos, transcripts and original records.
+The website opens with the bribery-or-business video, followed by the LLC case. All ten episodes remain available in either language. Direct TikTok links are shown for confirmed live posts. This repository holds the videos, transcripts and original records.
 
-La página reproduce los diez episodios en ambos idiomas. Los enlaces directos de TikTok aparecen al confirmarse la publicación. Aquí se guardan videos, transcripciones y fuentes.
+La página abre con el video sobre soborno o negocio y continúa con el caso de la LLC. Los diez episodios siguen disponibles en ambos idiomas. Los enlaces directos de TikTok aparecen al confirmarse la publicación. Aquí se guardan videos, transcripciones y fuentes.
 
-[Part 1 on TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715277285619666184) · [Parte 1 en TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715277538855079175)
+**Start here / Empieza aquí:** Is it a bribe or is it business? / ¿Soborno o negocio? — [English](https://prisonrecords.github.io/#part-02) · [Español](https://prisonrecords.github.io/es.html#part-02)
+
+**Watch next / Después:** The Shadow LLC / La LLC en la sombra — [English](https://prisonrecords.github.io/#part-03) · [Español](https://prisonrecords.github.io/es.html#part-03)
 
 | Part | English | Español |
 | --- | --- | --- |
-| 1/10 | **Every Dollar** · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715277285619666184) · [Sources](canonical/en/01/README.md) | **Cada dólar** · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715277538855079175) · [Fuentes](canonical/es/01/README.md) |
 | 2/10 | **Is It Bribery or Business?** · [Play here](https://prisonrecords.github.io/#part-02) · [Sources](canonical/en/02/README.md) | **¿Soborno o negocio?** · [Ver aquí](https://prisonrecords.github.io/es.html#part-02) · [Fuentes](canonical/es/02/README.md) |
 | 3/10 | **The Shadow LLC** · [Play here](https://prisonrecords.github.io/#part-03) · [Sources](canonical/en/03/README.md) | **La LLC en la sombra** · [Ver aquí](https://prisonrecords.github.io/es.html#part-03) · [Fuentes](canonical/es/03/README.md) |
+| 1/10 | **Every Dollar** · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715277285619666184) · [Sources](canonical/en/01/README.md) | **Cada dólar** · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715277538855079175) · [Fuentes](canonical/es/01/README.md) |
 | 4/10 | **The Governor: Jeff Landry** · [Play here](https://prisonrecords.github.io/#part-04) · [Sources](canonical/en/04/README.md) | **El gobernador: Jeff Landry** · [Ver aquí](https://prisonrecords.github.io/es.html#part-04) · [Fuentes](canonical/es/04/README.md) |
 | 5/10 | **Who’s Watching?** · [Play here](https://prisonrecords.github.io/#part-05) · [Sources](canonical/en/05/README.md) | **¿Quién vigila?** · [Ver aquí](https://prisonrecords.github.io/es.html#part-05) · [Fuentes](canonical/es/05/README.md) |
 | 6/10 | **The President: Donald Trump** · [Play here](https://prisonrecords.github.io/#part-06) · [Sources](canonical/en/06/README.md) | **El presidente: Donald Trump** · [Ver aquí](https://prisonrecords.github.io/es.html#part-06) · [Fuentes](canonical/es/06/README.md) |

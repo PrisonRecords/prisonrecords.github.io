@@ -4,11 +4,13 @@
 
 **[TikTok channel / Canal de TikTok](https://www.tiktok.com/@nomoreprisonforpr)**
 
-The website plays all ten episodes in order in either language. Direct TikTok links are shown for confirmed live posts. This repository holds the videos, transcripts and original records.
+The website opens with the bribery-or-business video, followed by the LLC case. All ten episodes remain available in either language. Direct TikTok links are shown for confirmed live posts. This repository holds the videos, transcripts and original records.
 
-La página reproduce los diez episodios en ambos idiomas. Los enlaces directos de TikTok aparecen al confirmarse la publicación. Aquí se guardan videos, transcripciones y fuentes.
+La página abre con el video sobre soborno o negocio y continúa con el caso de la LLC. Los diez episodios siguen disponibles en ambos idiomas. Los enlaces directos de TikTok aparecen al confirmarse la publicación. Aquí se guardan videos, transcripciones y fuentes.
 
-[Part 1 on TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715277285619666184) · [Parte 1 en TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715277538855079175)
+**Start here / Empieza aquí:** Is it a bribe or is it business? / ¿Soborno o negocio? — [English](https://prisonrecords.github.io/#part-02) · [Español](https://prisonrecords.github.io/es.html#part-02)
+
+**Watch next / Después:** The Shadow LLC / La LLC en la sombra — [English](https://prisonrecords.github.io/#part-03) · [Español](https://prisonrecords.github.io/es.html#part-03)
 
 ## Current series / Serie actual
 
