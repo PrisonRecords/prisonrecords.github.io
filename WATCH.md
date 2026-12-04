@@ -8,14 +8,14 @@ The website opens with the bribery-or-business video, followed by the LLC case. 
 
 La página abre con el video sobre soborno o negocio y continúa con el caso de la LLC. Los diez episodios siguen disponibles en ambos idiomas. Los enlaces directos de TikTok aparecen al confirmarse la publicación. Aquí se guardan videos, transcripciones y fuentes.
 
-**Video 1 — START HERE / EMPIEZA AQUÍ:** Is It a Bribe or Is It a Business? / ¿Es un soborno o es un negocio? — [English](https://prisonrecords.github.io/#part-02) · [Español](https://prisonrecords.github.io/es.html#part-02) · [EN notes](revised/en/01/README.md) · [ES notas](revised/es/01/README.md)
+**1/X — START HERE / EMPIEZA AQUÍ:** Is It a Bribe or Is It a Business? / ¿Es un soborno o es un negocio? — [English](https://prisonrecords.github.io/#part-02) · [Español](https://prisonrecords.github.io/es.html#part-02) · [EN notes](revised/en/01/README.md) · [ES notas](revised/es/01/README.md)
 
-**Video 2 in development / En preparación:** The LLCs / Las LLC — previous reference video — [English](https://prisonrecords.github.io/#part-03) · [Español](https://prisonrecords.github.io/es.html#part-03)
+**2/X · The LLCs / Las LLC** — [English](https://prisonrecords.github.io/#part-03) · [Español](https://prisonrecords.github.io/es.html#part-03) · [EN](revised/en/02/README.md) · [ES](revised/es/02/README.md)
 
 | Part | English | Español |
 | --- | --- | --- |
-| New 1 | **Is It a Bribe or Is It a Business?** · [Play here](https://prisonrecords.github.io/#part-02) · [Sources](revised/en/01/README.md) | **¿Soborno o negocio?** · [Ver aquí](https://prisonrecords.github.io/es.html#part-02) · [Fuentes](revised/es/01/README.md) |
-| 3/10 | **The Shadow LLC** · [Play here](https://prisonrecords.github.io/#part-03) · [Sources](canonical/en/03/README.md) | **La LLC en la sombra** · [Ver aquí](https://prisonrecords.github.io/es.html#part-03) · [Fuentes](canonical/es/03/README.md) |
+| 1/X | **Is It a Bribe or Is It a Business?** · [Play here](https://prisonrecords.github.io/#part-02) · [Sources](revised/en/01/README.md) | **¿Soborno o negocio?** · [Ver aquí](https://prisonrecords.github.io/es.html#part-02) · [Fuentes](revised/es/01/README.md) |
+| 2/X | **The LLCs** · [Play here](https://prisonrecords.github.io/#part-03) · [Sources](revised/en/02/README.md) | **Las LLC** · [Ver aquí](https://prisonrecords.github.io/es.html#part-03) · [Fuentes](revised/es/02/README.md) |
 | 1/10 | **Every Dollar** · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715277285619666184) · [Sources](canonical/en/01/README.md) | **Cada dólar** · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715277538855079175) · [Fuentes](canonical/es/01/README.md) |
 | 4/10 | **The Governor: Jeff Landry** · [Play here](https://prisonrecords.github.io/#part-04) · [Sources](canonical/en/04/README.md) | **El gobernador: Jeff Landry** · [Ver aquí](https://prisonrecords.github.io/es.html#part-04) · [Fuentes](canonical/es/04/README.md) |
 | 5/10 | **Who’s Watching?** · [Play here](https://prisonrecords.github.io/#part-05) · [Sources](canonical/en/05/README.md) | **¿Quién vigila?** · [Ver aquí](https://prisonrecords.github.io/es.html#part-05) · [Fuentes](canonical/es/05/README.md) |
