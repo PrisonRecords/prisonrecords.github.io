@@ -6,6 +6,7 @@
 |---|---|---|
 | 1/X | [Is It a Bribe or Is It a Business?](https://prisonrecords.github.io/en1/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715308696858791174) | [¿Es un soborno o es un negocio?](https://prisonrecords.github.io/es1/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715314250239020295) |
 | 2/X | [The LLCs](https://prisonrecords.github.io/en2/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715338598093999367) | [Las LLC](https://prisonrecords.github.io/es2/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715338944044354834) |
+| 3/X | [The Governor](https://prisonrecords.github.io/en3/) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr/video/7715548666655755538) | [Documentos en español](https://prisonrecords.github.io/governor-es.html) · Video en preparación |
 
 ## Historical release log / Historial de publicación
 
