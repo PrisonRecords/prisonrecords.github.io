@@ -187,5 +187,21 @@
     "kpl": {
       "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=543922_DD80AB8B2C"
     }
+  },
+  "dorm_complaint": {
+    "case": "Dada v. ICE",
+    "year": 2020,
+    "url": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/107413.pdf#page=37",
+    "paragraph": 133,
+    "reported_people": 66,
+    "reported_phones": 4,
+    "scope": "Allegation about one Richwood dorm in 2020, separate from the 2025 interview.",
+    "source_sha256": "7f0ddb52610f1c94809baba1bbb87c1e317a4ae694de67f713fbbe6c078eeb3e"
+  },
+  "phone_options": {
+    "provider": "Correct Solutions Group",
+    "prepaid": "https://www.correctsolutionsgroup.com/accounts",
+    "fee_source": "https://www.correctsolutionsgroup.com/faq",
+    "scope": "Vendor describes prepaid collect and debit options and a convenience fee for card payments. The FAQ lists US postal money orders without that fee. No individual phone bill or food deposit charge is inferred."
   }
 }
