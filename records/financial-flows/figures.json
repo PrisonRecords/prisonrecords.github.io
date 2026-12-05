@@ -266,12 +266,18 @@
       "from_reentry": 700876,
       "from_reinvestment": 4549680,
       "authorized": 5250556,
-      "status": "budget authority, not payment"
+      "status": "budget authority, not payment",
+      "source_key": "state_reallocation_report"
     },
     "camp57": {
       "authority": 34000000,
       "reported_monthly_base_contract": 949000,
-      "status": "separate ICE-origin budget authority and reported contract, not two additive flows"
+      "status": "separate ICE-origin budget authority and reported contract, not two additive flows",
+      "source_keys": [
+        "camp",
+        "camp57_fiscal_analysis",
+        "camp_contract"
+      ]
     },
     "catahoula_historical_ice": {
       "budget_variance": 1919790,
@@ -354,7 +360,9 @@
     "contract": "https://www.axios.com/local/new-orleans/2026/01/08/angola-prison-ice-facility-cost-immigration",
     "gao": "https://files.gao.gov/reports/GAO-27-108665/index.html",
     "dossier": "https://prisonrecords.github.io/records/financial-flows/",
-    "resolved": "https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/$file/0000a008.pdf?openelement&.7773098#page=67"
+    "resolved": "https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/$file/0000a008.pdf?openelement&.7773098#page=67",
+    "state_reallocation_report": "https://www.doa.la.gov/media/o1tmlvu2/june-midyear-tracking-report.pdf#page=54",
+    "camp57_fiscal_analysis": "https://lfo.louisiana.gov/files/publications/FY%2027%20Analysis%20of%20HB%201/FY%2027%20HB%201%20Engrossed%20After%20House%20Consideration.pdf#page=77"
   },
   "photo_provenance": {
     "source_url": "https://catahoulaso.com/wp-content/uploads/2022/02/Catahoula-Correctional-Center-jpg-1.jpg",
