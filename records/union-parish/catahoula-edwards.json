@@ -39,6 +39,12 @@
       "url": "https://ethics.la.gov/PFDisclosure/PFD25005613A1/EthicsDisclosureDownload.pdf#page=3",
       "page": 3,
       "sha256": "c52b3ff18c6b47218c3b56852cf9c2dbf6a9894053daaa151747650c292a41e5"
+    },
+    {
+      "id": "PFD25005613",
+      "url": "https://ethics.la.gov/PFDisclosure/PFD25005613/EthicsDisclosureDownload.pdf#page=3",
+      "page": 3,
+      "sha256": "32b1020270d26c1d653ec14eb17c16fa22431c95ebbe4a59fba9a2a926819d12"
     }
   ],
   "individual_income": {
@@ -80,5 +86,115 @@
       "reported_business_location": "182 Bastille Lane, Ruston"
     }
   ],
-  "scope": "Self-reported ownership. No verified Saso charter, prison contract or payment to either business. Donors are transcribed as filed. No claim of common legal identity or personal payment."
+  "scope": "The office and the campaign are separate from personal business interests. No prison payment or labor assignment to either business established. The mowing service legal form is unverified.",
+  "filing_changes": [
+    {
+      "year": 2024,
+      "original": {
+        "id": "PFD25005613",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD25005613/EthicsDisclosureDownload.pdf#page=9",
+        "page": 9,
+        "sha256": "32b1020270d26c1d653ec14eb17c16fa22431c95ebbe4a59fba9a2a926819d12"
+      },
+      "amended": {
+        "id": "PFD25005613A1",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD25005613A1/EthicsDisclosureDownload.pdf#page=9",
+        "page": 9,
+        "sha256": "c52b3ff18c6b47218c3b56852cf9c2dbf6a9894053daaa151747650c292a41e5"
+      },
+      "change": "Schedule H changed from N/A to mowing income below $10,000. Schedule B lists mowing in both."
+    },
+    {
+      "year": 2024,
+      "original": {
+        "id": "PFD25005613",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD25005613/EthicsDisclosureDownload.pdf#page=12",
+        "page": 12,
+        "sha256": "32b1020270d26c1d653ec14eb17c16fa22431c95ebbe4a59fba9a2a926819d12"
+      },
+      "amended": {
+        "id": "PFD25005613A1",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD25005613A1/EthicsDisclosureDownload.pdf#page=12",
+        "page": 12,
+        "sha256": "c52b3ff18c6b47218c3b56852cf9c2dbf6a9894053daaa151747650c292a41e5"
+      },
+      "change": "Schedule K changed from N/A to a July 23, 2024 land transaction above $100,000. Parcel link to SASO unresolved."
+    },
+    {
+      "year": 2025,
+      "original": {
+        "id": "PFD26006155",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD26006155/EthicsDisclosureDownload.pdf#page=9",
+        "page": 9,
+        "sha256": "fa10b589bebc8762c68e600ec2046452d46af6051e13c1a948a996dec4d2f21b"
+      },
+      "amended": {
+        "id": "PFD26006155A1",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD26006155A1/EthicsDisclosureDownload.pdf#page=9",
+        "page": 9,
+        "sha256": "37f0440bcf0329bd049b652fbf1dd671bc6a0ac7563f399dd790dd58a5948e9a"
+      },
+      "change": "Mowing added to CRP rental. Aggregate range unchanged."
+    }
+  ],
+  "fsa": {
+    "url": "https://www.fsa.usda.gov/sites/default/files/2025-01/state%20ia-mi.foia_.na_.pmt24.final_.dt25002.xlsx",
+    "sha256": "2fac5ffe0d896c36057ee880b78ee1dbcb9acb7255cd2efa31e6fe5c2bbc18e1",
+    "row": 411713,
+    "payee": "SASO LLC",
+    "parish": "Catahoula",
+    "date": "2024-10-09",
+    "usd": 1027,
+    "program_code": 3132,
+    "program": "CRP annual rental",
+    "accounting_program_year": 2010,
+    "match": "Payee name, mailing details and program agree with the 2025 disclosure. No unique identifier or proof of ownership on the payment date.",
+    "comparison_url": "https://www.fsa.usda.gov/sites/default/files/2026-02/state%20la-mn.foia_.na_.pmt25.finaldt25365.xlsx",
+    "comparison_sha256": "2e5b045ecd3ed2d951c609a8bf8b9278d077098aae37f779699a8e0e30c341f8",
+    "comparison": "No matching SASO LLC payee identified in Louisiana in this 2025 file."
+  },
+  "sheriff_reports": {
+    "72241048": {
+      "url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72241048APPP-DCFJV7",
+      "locator": "PDF pp. 9, 13, 19, 30, 63",
+      "sha256": "21f4e5c91a82c4438c89680eaac3947a96b7dea1f06c1cd1ab329ae1a4cc6e2b"
+    },
+    "72250032": {
+      "url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250032APPP-DS3RNS",
+      "locator": "Statements A, G and H, prior finding 2024-2 and procedure 16",
+      "sha256": "aca8a39f6608d69787284fed210b02e5fe88008186aefee52b52d97ff0e3c7c2"
+    },
+    "72254414": {
+      "url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72254414APPP-DSGQWX",
+      "locator": "PDF p. 6, procedure 18",
+      "sha256": "907a811317f19f7758cf84b412a99cc95cc39d09887d9f11465c9f139f7bd09b"
+    }
+  },
+  "commissary_balances_usd": [
+    {
+      "june_30": 2023,
+      "due_to_sheriff": 931060,
+      "source": "72241048 comparative table"
+    },
+    {
+      "june_30": 2024,
+      "cash": 39156,
+      "due_from_sheriff": 89945,
+      "held_for_others": 129101,
+      "source": "72241048"
+    },
+    {
+      "june_30": 2025,
+      "cash": 283585,
+      "due_to_sheriff": 197041,
+      "held_for_others": 86544,
+      "source": "72250032"
+    }
+  ],
+  "balance_analysis": "2025 commissary additions $1,773,564 less disbursements $1,619,080 increased the closing balance by $154,484. Amounts due to the office rose from zero to $197,041 and amounts held for others fell $42,557. The prior $89,945 receivable also went to zero. The $286,986 swing in signed interfund balances is not a payment.",
+  "labor_sources": [
+    "https://law.justia.com/cases/louisiana/third-circuit-court-of-appeal/2015/ca-14-1034.html",
+    "https://www.legis.la.gov/legis/LawPrint.aspx?d=79305",
+    "https://www.legis.la.gov/legis/Law.aspx?d=1016254"
+  ]
 }
