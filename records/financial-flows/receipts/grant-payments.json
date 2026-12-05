@@ -1,0 +1,20 @@
+[
+  {
+    "fy": 2023,
+    "payment_doc": "2001105874",
+    "payment_date": "11/15/2022",
+    "payee": "CATAHOULA PARISH SHERIFF &",
+    "amount": "$347,738.00",
+    "source_file": "WEB-CHECKBOOK-CATAHOULA-FY2023-20261205.json",
+    "source_sha256": "1ada06efa9a8089f3604c93ea13c53f18e530d8fe01bca2dd1c6584a8694f0f1"
+  },
+  {
+    "fy": 2026,
+    "payment_doc": "2001918622",
+    "payment_date": "10/8/2025",
+    "payee": "CATAHOULA PARISH SHERIFF &",
+    "amount": "$250,000.00",
+    "source_file": "WEB-CHECKBOOK-CATAHOULA-FY2026-20261205.json",
+    "source_sha256": "53951f1c0c1ada22e9bcaabc89d2e66c368d68c702d991ed5540fef932e3b06e"
+  }
+]

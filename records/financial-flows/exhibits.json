@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "scope": "Public source references and exhibits for detention finance. Page numbers are one-based PDF file pages. SHA-256 values identify the downloaded original and each PDF page derivative. Source-link entries have no republished exhibit.",
+  "records": [
+    {
+      "id": "catahoula-fy2024",
+      "title": "Catahoula Parish Sheriff FY2024 audit",
+      "source_url": "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf",
+      "retrieved_url": "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf",
+      "source_sha256": "21f4e5c91a82c4438c89680eaac3947a96b7dea1f06c1cd1ab329ae1a4cc6e2b",
+      "original_bytes": 1198223,
+      "status": "archived-pages",
+      "exhibits": [
+        {
+          "pdf_page": 17,
+          "locator": "Governmental funds, Statement E",
+          "file": "exhibits/catahoula-fy2024-p17.pdf",
+          "sha256": "65bf7c19b35ccfba65050685dbfab0aa3e00a4fa880816350089397ad2ac6e38",
+          "bytes": 9489,
+          "source_url": "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=17"
+        },
+        {
+          "pdf_page": 19,
+          "locator": "Custodial funds, Statement G",
+          "file": "exhibits/catahoula-fy2024-p19.pdf",
+          "sha256": "695526fa2ab3fda46c22daa8f0c9a03f855b7ef1ad3b40bc8dd48f310e82ddbb",
+          "bytes": 17551,
+          "source_url": "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=19"
+        },
+        {
+          "pdf_page": 20,
+          "locator": "Custodial funds, Statement H",
+          "file": "exhibits/catahoula-fy2024-p20.pdf",
+          "sha256": "0f35f9e81761d469c9acc35b35ba9634937b0376ae96de325bb7723b19c74dd1",
+          "bytes": 17297,
+          "source_url": "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=20"
+        },
+        {
+          "pdf_page": 30,
+          "locator": "Notes to the financial statements",
+          "file": "exhibits/catahoula-fy2024-p30.pdf",
+          "sha256": "055e46c2e0cfe048f2caf1b1175db491300088b22e4389ff262975f186ac3e3b",
+          "bytes": 15368,
+          "source_url": "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=30"
+        },
+        {
+          "pdf_page": 63,
+          "locator": "Financial statement findings",
+          "file": "exhibits/catahoula-fy2024-p63.pdf",
+          "sha256": "363347c6a3794c2515772e8d9561decec6a5eebde8db01a3be79fb340a94396e",
+          "bytes": 121628,
+          "source_url": "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=63"
+        }
+      ]
+    },
+    {
+      "id": "catahoula-fy2025",
+      "title": "Catahoula Parish Sheriff FY2025 audit",
+      "source_url": "https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/$file/0000a008.pdf?openelement&.7773098",
+      "retrieved_url": "https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/$file/0000a008.pdf?openelement&.7773098",
+      "source_sha256": "aca8a39f6608d69787284fed210b02e5fe88008186aefee52b52d97ff0e3c7c2",
+      "original_bytes": 41342434,
+      "status": "archived-pages",
+      "exhibits": [
+        {
+          "pdf_page": 16,
+          "locator": "Governmental fund revenues and expenditures",
+          "file": "exhibits/catahoula-fy2025-p16.pdf",
+          "sha256": "1194e6dbb6d60b2a4ec41713ea4f07c45a32e22285b513a1fc791855f64023ae",
+          "bytes": 339333,
+          "source_url": "https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/$file/0000a008.pdf?openelement&.7773098#page=16"
+        },
+        {
+          "pdf_page": 67,
+          "locator": "Prior-year findings and status",
+          "file": "exhibits/catahoula-fy2025-p67.pdf",
+          "sha256": "57f846af22b1914950353bf5f7b70867a1367c850a378311497a43aa01db3f56",
+          "bytes": 574797,
+          "source_url": "https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/$file/0000a008.pdf?openelement&.7773098#page=67"
+        }
+      ]
+    },
+    {
+      "id": "winn-fy2025",
+      "title": "Winn Parish Sheriff FY2025 audit",
+      "source_url": "https://app.lla.la.gov/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/%24file/00009063.pdf",
+      "retrieved_url": "https://app.lla.la.gov/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/%24file/00009063.pdf",
+      "source_sha256": "c4d1625846d8ecc2fffdfeeca6626add806322ecda0881e3668d36d50a5f4cbc",
+      "original_bytes": 812832,
+      "status": "archived-pages",
+      "exhibits": [
+        {
+          "pdf_page": 42,
+          "locator": "Agreement involving LaSalle Corrections VI, LLC",
+          "file": "exhibits/winn-fy2025-p42.pdf",
+          "sha256": "ab6ae7dd9d22b2da9633a1e351e4d31e7a09dae799528c66fd91acf0fa3a1c51",
+          "bytes": 119761,
+          "source_url": "https://app.lla.la.gov/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/%24file/00009063.pdf#page=42"
+        },
+        {
+          "pdf_page": 45,
+          "locator": "Reconciliation of general fund budgetary and statement amounts",
+          "file": "exhibits/winn-fy2025-p45.pdf",
+          "sha256": "175c55e94eb49f7c04519b03f3ab284a44831e4fe5bfce525ffb65be25eb49cf",
+          "bytes": 119911,
+          "source_url": "https://app.lla.la.gov/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/%24file/00009063.pdf#page=45"
+        }
+      ]
+    },
+    {
+      "id": "catahoula-fy2020",
+      "title": "Catahoula Parish Sheriff FY2020 audit",
+      "source_url": "https://app.lla.state.la.us/publicreports.nsf/0/93c2333ac3de362d8625864c0059048b/$file/00022271.pdf",
+      "retrieved_url": "https://app.lla.state.la.us/publicreports.nsf/0/93c2333ac3de362d8625864c0059048b/$file/00022271.pdf",
+      "source_sha256": "e885e1dd12cb8cb6d21a03814d412b7335d7f9ff361943229bf0f042a134c528",
+      "original_bytes": 5360664,
+      "status": "archived-pages",
+      "exhibits": [
+        {
+          "pdf_page": 60,
+          "locator": "Finding 2020-3 concerning historical ICE receipts",
+          "file": "exhibits/catahoula-fy2020-p60.pdf",
+          "sha256": "7c5ce8b5615dc4c9cc283ef36148d896aa9db62333bb6d4d6cd49c8e4285917e",
+          "bytes": 28271,
+          "source_url": "https://app.lla.state.la.us/publicreports.nsf/0/93c2333ac3de362d8625864c0059048b/$file/00022271.pdf#page=60"
+        }
+      ]
+    },
+    {
+      "id": "union-2024-11-05",
+      "title": "Union Parish Detention Center Commission minutes, November 5, 2024",
+      "source_url": "https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf",
+      "retrieved_url": "https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf",
+      "source_sha256": "0bc7144293254b61700cdee5dabdf0c57ab9bf9f7f5dbfc6a7df2c465e6fce7b",
+      "original_bytes": 150012,
+      "status": "archived-pages",
+      "exhibits": [
+        {
+          "pdf_page": 2,
+          "locator": "Welfare-to-operating transfer authorization",
+          "file": "exhibits/union-2024-11-05-p2.pdf",
+          "sha256": "334c1a121f3aefceb6d9faadb4c204868a33764fc4ae0c990fe31366606a47fe",
+          "bytes": 90294,
+          "source_url": "https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "la-lfo-fy2027",
+      "title": "Louisiana Legislative Fiscal Office FY2027 HB 1 engrossed analysis",
+      "source_url": "https://lfo.louisiana.gov/files/publications/FY%2027%20Analysis%20of%20HB%201/FY%2027%20HB%201%20Engrossed%20After%20House%20Consideration.pdf",
+      "retrieved_url": "https://lfo.louisiana.gov/files/publications/FY%2027%20Analysis%20of%20HB%201/FY%2027%20HB%201%20Engrossed%20After%20House%20Consideration.pdf",
+      "source_sha256": "230b340cc7e60dd151bb5bdb336e0830dfe3345d7f26bf1f4b07e3fa736b6b37",
+      "original_bytes": 6272052,
+      "status": "archived-pages",
+      "exhibits": [
+        {
+          "pdf_page": 77,
+          "locator": "Budget and federal receipts for Camp 57",
+          "file": "exhibits/la-lfo-fy2027-p77.pdf",
+          "sha256": "222d0e0fd3a41325bbbd10dcdb56746757853bf737bef2a6ead2dfa21af135aa",
+          "bytes": 56006,
+          "source_url": "https://lfo.louisiana.gov/files/publications/FY%2027%20Analysis%20of%20HB%201/FY%2027%20HB%201%20Engrossed%20After%20House%20Consideration.pdf#page=77"
+        }
+      ]
+    },
+    {
+      "id": "camp57-ba7",
+      "title": "Louisiana Division of Administration December budget adjustment",
+      "source_url": "https://www.doa.la.gov/media/ckaoa15p/december-inhouse-ba7s.pdf",
+      "retrieved_url": "https://www.doa.la.gov/media/ckaoa15p/december-inhouse-ba7s.pdf",
+      "source_sha256": "3643e19dcc088574e07f7c1bbfb3ba8983058b02f8406ab277db9a4d1f6eb161",
+      "original_bytes": 12854529,
+      "status": "archived-pages",
+      "exhibits": [
+        {
+          "pdf_page": 22,
+          "locator": "Corrections Services federal-origin Camp 57 budget authority",
+          "file": "exhibits/camp57-ba7-p22.pdf",
+          "sha256": "595fb656be348b3544077a07456397630921b0f78d85a878696de53f19b3378c",
+          "bytes": 15892,
+          "source_url": "https://www.doa.la.gov/media/ckaoa15p/december-inhouse-ba7s.pdf#page=22"
+        }
+      ]
+    },
+    {
+      "id": "pl-119-21",
+      "title": "Public Law 119-21, July 4, 2025",
+      "source_url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf",
+      "retrieved_url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf",
+      "source_sha256": "42f86c3d408bccb1a663c11a51a90d207b3dbc25e689240da51726154be51c8b",
+      "original_bytes": 968588,
+      "status": "archived-pages",
+      "exhibits": [
+        {
+          "pdf_page": 288,
+          "locator": "Section 90003, detention capacity appropriation",
+          "file": "exhibits/pl-119-21-p288.pdf",
+          "sha256": "e8bae186f0c8f1ffead4640994533d12b283b20a817444aebc08a2338862d012",
+          "bytes": 43352,
+          "source_url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf#page=288"
+        }
+      ]
+    },
+    {
+      "id": "gao-27-108665",
+      "title": "Government Accountability Office, November 19, 2026",
+      "source_url": "https://www.gao.gov/assets/gao-27-108665.pdf",
+      "retrieved_url": "https://files.gao.gov/assets/gao-27-108665.pdf",
+      "source_sha256": "c83e716e131743764e491ef871513e72cac2925b33c4b8e71df621d8efc6bf07",
+      "original_bytes": 6712404,
+      "status": "archived-pages",
+      "exhibits": [
+        {
+          "pdf_page": 28,
+          "locator": "National guaranteed-bed utilization, October 2025 to April 2026",
+          "file": "exhibits/gao-27-108665-p28.pdf",
+          "sha256": "9a1fe9b96504639d120519a7e03783f5c517f55ef0efb9b9b15ce77ad92abfee",
+          "bytes": 88036,
+          "source_url": "https://files.gao.gov/assets/gao-27-108665.pdf#page=28"
+        }
+      ]
+    },
+    {
+      "id": "correct-solutions-2014",
+      "title": "South Dakota PUC, TC14-025, Correct Solutions application",
+      "source_url": "https://puc.sd.gov/commission/dockets/telecom/2014/tc14-025/application.pdf#page=2",
+      "locator": "June 12, 2014 application pp. 2–3. Common ownership and stakes. Link preserves access to the filing.",
+      "status": "source-link",
+      "source_sha256": "e8345f1393f77c6da17cb2a0a861d8a7ab6399e2d0aeb7d23a3ae7a24bfd2a14",
+      "exhibits": [],
+      "original_bytes": 232183
+    },
+    {
+      "id": "correct-solutions-docket",
+      "title": "South Dakota PUC, TC14-025 docket",
+      "source_url": "https://puc.sd.gov/Dockets/Telecom/2014/TC14-025.aspx",
+      "locator": "Filed documents, Attachment II and subsequent public/confidential versions.",
+      "status": "source-link",
+      "source_sha256": null,
+      "exhibits": []
+    },
+    {
+      "id": "catahoula-ice-contract",
+      "title": "ICE Catahoula Parish contract modification",
+      "source_url": "https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000014_P00001_CatahoulaParish_HarrisonburgLA.pdf",
+      "locator": "70CDCR19DIG000014 P00001.",
+      "status": "source-link",
+      "source_sha256": null,
+      "exhibits": []
+    },
+    {
+      "id": "camp57-contract-report",
+      "title": "Axios New Orleans reporting on the Camp 57 contract",
+      "source_url": "https://www.axios.com/local/new-orleans/2026/01/08/angola-prison-ice-facility-cost-immigration",
+      "locator": "January 8, 2026. Reported base fee of $949,000 per month.",
+      "status": "source-link",
+      "source_sha256": null,
+      "exhibits": []
+    },
+    {
+      "id": "gao-report",
+      "title": "GAO national immigration detention report",
+      "source_url": "https://files.gao.gov/reports/GAO-27-108665/index.html",
+      "locator": "GAO-27-108665, Nov 19 2026. Section on guaranteed payments for fixed beds.",
+      "status": "source-link",
+      "source_sha256": null,
+      "exhibits": []
+    },
+    {
+      "id": "public-law",
+      "title": "Public Law 119-21, July 4, 2025",
+      "source_url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "locator": "Section 90003(a). Appropriation available through September 30, 2029.",
+      "status": "source-link",
+      "source_sha256": null,
+      "exhibits": []
+    },
+    {
+      "id": "eo14165",
+      "title": "Executive Order 14165",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2025/01/securing-our-borders/",
+      "locator": "January 20, 2025. Section 5.",
+      "status": "source-link",
+      "source_sha256": null,
+      "exhibits": []
+    }
+  ]
+}

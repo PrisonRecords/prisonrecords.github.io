@@ -1,4 +1,24 @@
-# PrisonRecords · Follow the Money
+# Prison Records
+
+[**English homepage**](https://prisonrecords.github.io/) · [**Portada en español**](https://prisonrecords.github.io/es.html) · [**Leer este README en español**](README.es.md)
+
+Where does Louisiana's jail money go? In fiscal year 2024, the Catahoula Parish sheriff reported **$2,677,865 in disbursements from the commissary account**. The annual statement shows what went in, what went out and the year-end balance. It gives one total for the payments. An itemized ledger would identify the recipients. [Read the financial case files](https://prisonrecords.github.io/records/financial-flows/) · [Read Statement H, PDF page 20](https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=20)
+
+[![The connections map with the Catahoula Parish sheriff selected. Click to explore the original records.](assets/home/map-catahoula.png)](https://prisonrecords.github.io/map.html#view=local&id=public-card-0012&center=public-card-0012)
+
+## Follow a record
+
+| Question | Start here |
+|---|---|
+| Why does money held for others appear separately from revenue? | [Compare Catahoula's two accounts](https://prisonrecords.github.io/#accounts) · [Open the annual audit](https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=17) |
+| Which companies appear in phone and commissary filings? | [Explore the company map](https://prisonrecords.github.io/map.html#view=Phones+%26+commissary&id=public-card-0048&center=public-card-0048) · [Read the phone company's application](https://tpucdockets.tn.gov/archive/filings/2013/1300135.pdf#page=8) |
+| Who reported a $10,000 contribution from Winn Correctional Center, LLC? | [Follow the committee receipt](https://prisonrecords.github.io/map.html#view=Winn+contribution&id=r-victory&center=r-victory) · [Check the original FEC filing, PDF page 32](https://docquery.fec.gov/pdf/346/202504159755355346/202504159755355346.pdf#page=32) |
+| How did federal money reach the Camp 57 budget? | [Read the state budget office’s $34 million breakdown, PDF page 77](https://lfo.louisiana.gov/files/publications/FY%2027%20Analysis%20of%20HB%201/FY%2027%20HB%201%20Engrossed%20After%20House%20Consideration.pdf#page=77) |
+| Where are the parish records, amounts and source limits? | [Read the cases](https://prisonrecords.github.io/records/financial-flows/) · [Check the 196 state payments](records/union-parish/catahoula-payments.json) · [Download the parish records](records/union-parish/evidence.zip) |
+
+[![Connections map of the Winn contribution. Click to open the original campaign records.](assets/home/map-winn.png)](https://prisonrecords.github.io/map.html#view=Winn+contribution&id=r-victory&center=r-victory)
+
+## Explore the collection
 
 [**Search the records**](https://prisonrecords.github.io/records-search.html) · [**Open the map**](https://prisonrecords.github.io/map.html) · [**Download the evidence**](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v2/PrisonRecords-Evidence-v2.zip)
 
