@@ -1,0 +1,84 @@
+{
+  "filer": "Toney Jeff Edwards",
+  "office": "Sheriff, Catahoula Parish",
+  "campaign_filer": 3699,
+  "disclosure_year": 2025,
+  "interests": [
+    {
+      "name": "Saso LLC",
+      "interest_percent": 100,
+      "description": "Hunting land / CRP",
+      "income_description": "CRP annual rental"
+    },
+    {
+      "name": "Toney’s Lawn Mowing Service",
+      "interest_percent": 100,
+      "description": "Mowing and lawn care",
+      "legal_form": null
+    }
+  ],
+  "schedule_H_aggregate_usd": [
+    10000,
+    49999
+  ],
+  "filings": [
+    {
+      "id": "PFD26006155A1",
+      "url": "https://ethics.la.gov/PFDisclosure/PFD26006155A1/EthicsDisclosureDownload.pdf#page=3",
+      "page": 3,
+      "sha256": "37f0440bcf0329bd049b652fbf1dd671bc6a0ac7563f399dd790dd58a5948e9a"
+    },
+    {
+      "id": "PFD26006155",
+      "url": "https://ethics.la.gov/PFDisclosure/PFD26006155/EthicsDisclosureDownload.pdf#page=3",
+      "page": 3,
+      "sha256": "fa10b589bebc8762c68e600ec2046452d46af6051e13c1a948a996dec4d2f21b"
+    },
+    {
+      "id": "PFD25005613A1",
+      "url": "https://ethics.la.gov/PFDisclosure/PFD25005613A1/EthicsDisclosureDownload.pdf#page=3",
+      "page": 3,
+      "sha256": "c52b3ff18c6b47218c3b56852cf9c2dbf6a9894053daaa151747650c292a41e5"
+    }
+  ],
+  "individual_income": {
+    "id": "PFD26006155A1",
+    "url": "https://ethics.la.gov/PFDisclosure/PFD26006155A1/EthicsDisclosureDownload.pdf#page=9",
+    "page": 9,
+    "sha256": "37f0440bcf0329bd049b652fbf1dd671bc6a0ac7563f399dd790dd58a5948e9a"
+  },
+  "comparison": "The amended 2024 Schedule B lists only mowing. Both 2025 Schedule B versions list both interests. Schedule H in the August amendment adds mowing to the rental entry.",
+  "campaign_contributions_selected": [
+    {
+      "id": "LA-78742",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-78742.pdf#page=5",
+      "page": 5,
+      "sha256": "6f343aea88daea1d80c863a8743a27ce67ba475126bd033e341edf74f685cbe5",
+      "donor_as_reported": "Catahoula Correction Center",
+      "usd": 2500,
+      "date": "02/27/2019",
+      "reported_business_location": "192 Bastille Lane, Ruston"
+    },
+    {
+      "id": "LA-83120",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-83120.pdf#page=4",
+      "page": 4,
+      "sha256": "c00af99f3bed5e2e9d44fbfac340604d99c05bc8bf10095697844717279d0b5c",
+      "donor_as_reported": "LaSalle Management",
+      "usd": 2500,
+      "date": "10/14/2019",
+      "reported_business_location": "192 Bastille Lane, Ruston"
+    },
+    {
+      "id": "LA-108558",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-108558.pdf#page=4",
+      "page": 4,
+      "sha256": "c82a69c700ac57755123232880827a6c997e816425fc835a3c7e4525fcf5c331",
+      "donor_as_reported": "Correct Solutions Group",
+      "usd": 1000,
+      "date": "07/14/2022",
+      "reported_business_location": "182 Bastille Lane, Ruston"
+    }
+  ],
+  "scope": "Self-reported ownership. No verified Saso charter, prison contract or payment to either business. Donors are transcribed as filed. No claim of common legal identity or personal payment."
+}
