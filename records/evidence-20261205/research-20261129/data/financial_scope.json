@@ -1,0 +1,173 @@
+{
+  "raw_business_labels": 791,
+  "normalized_candidate_keys": 776,
+  "campaign_candidate_keys": 189,
+  "raw_labels_with_campaign_name_matches": 193,
+  "net_posted_cents_for_candidate_labels": 4544876384,
+  "contribution_rows": 1691,
+  "contribution_raw_cents": 171098211,
+  "expenditure_rows": 285,
+  "expenditure_raw_cents": 21514586,
+  "state_filing_source_counts": {
+    "contributions_raw_preserved": 4249364,
+    "expenditures_raw_preserved": 1703615
+  },
+  "state_llc_net_cents": 32138021437,
+  "state_llc_postings": 38264,
+  "housing_account_all_labels_cents": 118065987313,
+  "housing_account_rows": 32619,
+  "housing_parish_named_cents": 99203261101,
+  "housing_parish_count": 63,
+  "housing_unallocated_cents": 18862726212,
+  "missing_posting_dates": 91,
+  "missing_posting_date_cents": 237914599,
+  "source_window_totals": [
+    {
+      "source_file": "LACheckbookData (1).xls",
+      "posting_count": 7121,
+      "net_cents": 5779402482,
+      "undated_rows": 4,
+      "undated_cents": 31894000,
+      "source_window": "FY2025"
+    },
+    {
+      "source_file": "LACheckbookData (11).xls",
+      "posting_count": 5856,
+      "net_cents": 5473865594,
+      "undated_rows": 19,
+      "undated_cents": 14925751,
+      "source_window": "FY2026 partial"
+    },
+    {
+      "source_file": "LACheckbookData (2).xls",
+      "posting_count": 7519,
+      "net_cents": 5669298590,
+      "undated_rows": 12,
+      "undated_cents": 42403182,
+      "source_window": "FY2024"
+    },
+    {
+      "source_file": "LACheckbookData (3).xls",
+      "posting_count": 7008,
+      "net_cents": 4971680209,
+      "undated_rows": 9,
+      "undated_cents": 34956165,
+      "source_window": "FY2023"
+    },
+    {
+      "source_file": "LACheckbookData (4).xls",
+      "posting_count": 4628,
+      "net_cents": 4038747238,
+      "undated_rows": 7,
+      "undated_cents": 7800000,
+      "source_window": "FY2022"
+    },
+    {
+      "source_file": "LACheckbookData (5).xls",
+      "posting_count": 3635,
+      "net_cents": 3925628334,
+      "undated_rows": 5,
+      "undated_cents": 894218,
+      "source_window": "FY2021"
+    },
+    {
+      "source_file": "LACheckbookData (6).xls",
+      "posting_count": 2497,
+      "net_cents": 2279398990,
+      "undated_rows": 35,
+      "undated_cents": 105041283,
+      "source_window": "FY2020"
+    }
+  ],
+  "agency_totals": [
+    {
+      "agency": "ADULT PROBATION AND PAROLE",
+      "posting_count": 16678,
+      "net_cents": 62459268632,
+      "llc_net_cents": 2870620570
+    },
+    {
+      "agency": "ALLEN CORRECTIONAL CENTER",
+      "posting_count": 16072,
+      "net_cents": 18341091730,
+      "llc_net_cents": 834523357
+    },
+    {
+      "agency": "CORRECTIONS-ADMINISTRATION",
+      "posting_count": 29797,
+      "net_cents": 83978911119,
+      "llc_net_cents": 4937936188
+    },
+    {
+      "agency": "DAVID WADE CORRECTIONAL CENTER",
+      "posting_count": 11396,
+      "net_cents": 26423396198,
+      "llc_net_cents": 809415563
+    },
+    {
+      "agency": "DIXON CORRECTIONAL INSTITUTE",
+      "posting_count": 23916,
+      "net_cents": 40796183751,
+      "llc_net_cents": 2564346640
+    },
+    {
+      "agency": "ELAYN HUNT CORRECTIONAL CENTER",
+      "posting_count": 30655,
+      "net_cents": 56748080169,
+      "llc_net_cents": 1954367453
+    },
+    {
+      "agency": "LA CORRECTIONAL INST WOMEN",
+      "posting_count": 11381,
+      "net_cents": 21560331829,
+      "llc_net_cents": 286525798
+    },
+    {
+      "agency": "LA STATE PENITENTIARY",
+      "posting_count": 44900,
+      "net_cents": 114434502216,
+      "llc_net_cents": 2881221477
+    },
+    {
+      "agency": "LOC HOUSING ST ADULT OFFENDERS",
+      "posting_count": 32619,
+      "net_cents": 118065987313,
+      "llc_net_cents": 2526662389
+    },
+    {
+      "agency": "LOC HOUSING ST JUVNL OFFENDERS",
+      "posting_count": 2078,
+      "net_cents": 2337599644,
+      "llc_net_cents": 386075186
+    },
+    {
+      "agency": "OFFICE OF JUVENILE JUSTICE",
+      "posting_count": 38098,
+      "net_cents": 99336550803,
+      "llc_net_cents": 10226238531
+    },
+    {
+      "agency": "RAYBURN CORRECTIONAL CENTER",
+      "posting_count": 9539,
+      "net_cents": 26085858731,
+      "llc_net_cents": 827291240
+    },
+    {
+      "agency": "RAYMOND LABORDE CORRECTION CTR",
+      "posting_count": 12744,
+      "net_cents": 27482667343,
+      "llc_net_cents": 936494807
+    },
+    {
+      "agency": "WINN CORRECTIONAL CENTER",
+      "posting_count": 129,
+      "net_cents": 248895228,
+      "llc_net_cents": 96302238
+    }
+  ],
+  "state_corrections_ledger_rows_screened": 389406,
+  "repeated_signature_groups": 30,
+  "repeat_side_cents": 16266304,
+  "amount_unit": "integer US cents unless explicitly USD",
+  "warning": "Overlapping accounts, authorizations, revenue, expenses, stocks, and transfers are not additive loss estimates."
+}

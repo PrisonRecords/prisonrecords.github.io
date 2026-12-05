@@ -1,0 +1,548 @@
+RecipientName,FilerLastName,FilerFirstName,ReportNumber,expenditure_date,expenditure_amount,ExpenditureDescription,shared_business_address_as_filed
+B. L. LANDRY LLC,Landry,Jeff,LA-49886,2014-06-24,49.0,Accounting Services,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-98116,2021-05-03,50.0,Accounting Services,True
+B. L. LANDRY LLC,Landry,Jeff,LA-109632,2022-03-21,110.0,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-103879,2022-03-21,247.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-104264,2022-05-02,172.5,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-109632,2022-05-02,85.0,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-104546,2022-06-01,143.75,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-109632,2022-06-01,115.0,Legal Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-109632,2022-07-06,57.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-104759,2022-07-06,57.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-105075,2022-08-01,228.75,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-109632,2022-08-02,178.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-105075,2022-08-16,56.25,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-109632,2022-08-16,172.5,Legal Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-109632,2022-09-19,201.25,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-105248,2022-09-19,230.0,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-109632,2022-10-18,287.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-106299,2022-10-18,28.75,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-106991,2022-11-28,143.75,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-109632,2022-11-28,345.0,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-107496,2022-12-20,201.25,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-122216,2023-01-03,257.5,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-122216,2023-02-01,287.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-110130,2023-02-01,287.5,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-122216,2023-03-01,151.55,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-110604,2023-03-01,376.7,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-122217,2023-04-10,315.0,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-111031,2023-04-10,285.0,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-122217,2023-05-02,258.75,Consulting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-111639,2023-05-02,143.75,Consulting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-122217,2023-06-05,230.0,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-121950,2023-06-05,86.25,Consulting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-122218,2023-07-10,172.5,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-122218,2023-07-10,172.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-121952,2023-08-02,86.25,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-122218,2023-08-02,172.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-121952,2023-08-15,86.25,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-122218,2023-08-15,316.25,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-121954,2023-10-02,115.0,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-116375,2023-10-03,287.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-121954,2023-10-25,115.0,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-116375,2023-10-25,575.0,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-121711,2023-12-01,690.0,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-121956,2023-12-01,258.75,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-01-03,517.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-121957,2024-01-03,287.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-121957,2024-01-30,201.25,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-02-01,71.14,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-02-01,690.0,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-03-01,1399.34,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-121958,2024-03-01,852.98,Consultant Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-04-01,468.75,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-04-01,468.75,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-121867,2024-05-01,1846.13,Consulting & Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-06-03,586.25,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-122128,2024-06-03,987.5,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-07-02,843.75,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-122430,2024-07-02,625.0,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-08-01,1243.75,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-122637,2024-08-01,1562.5,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-09-02,1461.25,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-09-02,82.13,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-122879,2024-09-02,1305.0,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-122879,2024-09-02,5.59,ACCOUNTING FEES,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-10-01,543.75,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-10-01,107.42,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-123309,2024-10-01,1125.0,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-10-22,322.25,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-10-22,656.25,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-123309,2024-10-22,818.75,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-12-02,437.5,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-12-02,303.73,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-124090,2024-12-02,626.79,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-131397,2024-12-18,151.86,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-01-02,492.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-125283,2025-01-02,993.75,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-02-03,1238.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-126869,2025-02-03,1475.25,Accounting Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-03-03,2046.02,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-127357,2025-03-03,2389.27,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-04-01,529.49,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-04-01,2575.5,Accounting Fees,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-127768,2025-04-01,1555.0,Accounting Fees & Consultant Fees,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-05-01,1535.5,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-127983,2025-05-01,995.0,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-128184,2025-06-03,686.85,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-128184,2025-06-03,2031.25,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-06-03,2553.25,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-128541,2025-07-01,427.5,,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-128541,2025-07-01,3381.25,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-07-01,1731.25,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-128541,2025-07-10,218.75,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-128839,2025-08-01,1603.75,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-08-01,3071.02,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-08-05,122.06,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-129281,2025-09-02,1396.25,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-09-02,2295.0,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-09-02,1357.07,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-09-30,1971.25,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-129712,2025-10-01,3167.5,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-10-01,877.26,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-10-22,1062.62,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-129883,2025-11-04,2427.5,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-11-04,1846.25,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-130547,2025-12-01,1437.5,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-12-01,157.41,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-12-01,971.25,Accounting Fees ,True
+B. L. LANDRY LLC,Landry,Jeff,LA-132570,2025-12-30,493.99,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-133229,2026-01-06,2546.25,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-133229,2026-01-27,3002.5,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-133230,2026-02-03,57.03,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-133230,2026-02-24,3980.21,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-133230,2026-02-24,81.82,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-133567,2026-03-31,2400.0,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-134642,2026-04-14,623.22,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-134642,2026-04-28,3522.25,Accounting Fees ,True
+B. L. LANDRY LLC,Cajun PAC II,,LA-134643,2026-05-05,1969.25,Accounting Fees ,True
+"B. L. LANDRY, LLC",deMahy,Suzanne,LA-66028,2017-07-21,156.75,Finance Report Preparation,True
+"B. L. LANDRY, LLC",deMahy,Suzanne,LA-68831,2017-09-06,165.0,Finance Report Preparation,True
+"B. L. LANDRY, LLC",deMahy,Suzanne,LA-68831,2017-10-10,33.0,Finance Report Preparation,True
+"B. L. LANDRY, LLC",deMahy,Suzanne,LA-68831,2017-11-02,115.5,Finance Report Preparation,True
+"B. L. LANDRY, LLC",deMahy,Suzanne,LA-68831,2017-11-21,16.5,Finance Report preparation,True
+"B. L. LANDRY, LLC",deMahy,Suzanne,LA-74968,2018-02-25,165.0,finance report preparation,True
+"B. L. LANDRY, LLC",deMahy,Suzanne,LA-87225,2019-02-20,122.5,Preparation of 2018 Financial Reports ,True
+"B. L. LANDRY, LLC",deMahy,Suzanne,LA-91055,2020-02-28,105.0,"preparation of 2019 reports	
+",True
+"B. L. LANDRY, LLC",deMahy,Suzanne,LA-91055,2020-09-22,150.0,"preparation of final campaign finance reports		
+",True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-119041,2024-01-26,287.5,ACCOUNTING FEES. CANDIDATE BENEFICIARY JEFF LANDRY.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-125513,2024-03-01,247.5,Accounting services,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-03-01,408.75,Accounting expenses,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-121189,2024-03-25,300.0,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-125513,2024-04-01,250.0,Accounting services,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-04-09,250.0,Accounting expenses,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-125513,2024-05-01,140.85,Accounting services,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-05-01,165.85,Accounting expenses,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-06-03,325.0,Accounting expenses,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-125513,2024-06-06,443.75,Accounting services,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-07-01,131.25,Accounting expenses,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-125513,2024-07-02,131.25,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-122337,2024-07-30,75.0,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-125513,2024-08-01,31.25,Accounting services,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-08-01,143.75,Accounting expenses,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-09-01,131.25,Accounting expenses,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-125513,2024-09-02,175.0,Accounting services,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-125513,2024-10-01,93.75,Accounting services,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-10-01,31.25,Accounting expenses,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-123322,2024-10-09,137.28,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-123322,2024-10-31,337.5,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-125513,2024-11-04,31.25,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-131433,2024-11-12,445.34,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-131433,2024-11-18,112.5,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-125513,2024-12-03,493.75,Accounting services,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-12-03,62.5,Accounting expenses,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-124068,2024-12-12,187.5,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-12-31,106.25,Accounting expenses,True
+B.L. LANDRY LLC,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-12-31,5000.0,Accounting expenses,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-126954,2025-01-02,137.5,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-125184,2025-01-15,388.16,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-126954,2025-02-04,400.0,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-126814,2025-02-06,150.0,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-126814,2025-02-20,337.5,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-126954,2025-03-03,1195.13,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-127314,2025-03-20,75.0,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-131943,2025-05-01,692.5,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-127957,2025-05-08,232.5,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-127957,2025-05-29,155.0,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-131943,2025-06-05,356.25,Accounting services,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-131943,2025-07-01,478.75,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-128505,2025-07-17,426.25,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-128505,2025-07-17,38.85,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-131943,2025-08-01,32.5,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-128691,2025-08-28,387.5,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-131943,2025-09-02,1193.75,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-129171,2025-09-17,124.19,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-129865,2025-10-01,465.0,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-131943,2025-10-01,1686.25,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-129866,2025-11-03,569.18,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-131943,2025-11-04,872.5,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-129866,2025-11-20,310.12,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Make Louisiana Great Again,,LA-131943,2025-12-01,827.5,Accounting services,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-130362,2025-12-18,348.75,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-130362,2025-12-18,348.75,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-130362,2025-12-24,568.84,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-131484,2026-01-14,204.76,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-131484,2026-01-16,310.0,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-133132,2026-02-23,387.5,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-133518,2026-03-27,5900.99,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-134214,2026-04-09,116.25,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-134214,2026-04-23,596.25,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+B.L. LANDRY LLC,Republican Party of Louisiana,,LA-134469,2026-05-21,75.18,Party Accounting Services. Candidate Beneficiary Jeff Landry.,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-01-02,168.75,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-02-04,325.0,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-03-04,437.5,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-04-01,293.75,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-05-01,460.0,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-06-03,175.0,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-07-01,220.0,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-08-01,147.3,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-09-02,431.25,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-10-01,116.25,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-11-04,32.5,Accounting services,True
+BL LANDRY,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-12-01,685.0,Accounting services,True
+BUCKS & DUCKS,Landry,Jeff,LA-49886,2014-08-07,8400.0,Alligator Event - Tags,False
+BUCKS & DUCKS,Landry,Jeff,LA-49886,2014-08-15,2250.0,alligator event - tags,False
+BUCKS & DUCKS,Landry,Jeff,LA-58583,2015-09-02,9000.0,alligator tags - alligator event,False
+BUCKS & DUCKS,Landry,Jeff,LA-64173,2016-09-01,25000.0,Alligator Event - Tags,False
+BUCKS & DUCKS,Landry,Jeff,LA-64173,2016-09-28,6000.0,alligator hunt - tags,False
+BUCKS & DUCKS,Landry,Jeff,LA-69833,2017-09-14,18600.0,tags for alligator hunt,False
+BUCKS & DUCKS,Landry,Jeff,LA-75911,2018-09-12,35050.0,tags for alligator hunt,False
+BUCKS & DUCKS,Landry,Jeff,LA-84638,2019-09-18,8000.0,Tags for Alligator Hunt,False
+BUCKS & DUCKS,Landry,Jeff,LA-97830,2020-12-09,11368.31,alligator tags,True
+BUCKS & DUCKS,Landry,Jeff,LA-97618,2020-12-09,11368.31,alligator tags,True
+BUCKS & DUCKS,Cajun PAC II,,LA-94384,2020-12-09,5271.87,alligator tags,True
+BUCKS & DUCKS,Landry,Jeff,LA-103262,2021-09-22,9289.27,alligator tags,True
+BUCKS & DUCKS,Cajun PAC II,,LA-102765,2021-09-22,17160.73,alligator tags,True
+BUCKS & DUCKS,Cajun PAC II,,LA-105248,2022-09-19,22153.8,Alligator Tags-2022 Alligator Hunt,True
+BUCKS & DUCKS,Landry,Jeff,LA-109632,2022-09-19,8100.77,Alligator Tags-2022 Alligator Hunt,True
+BUCKS & DUCKS,Cajun PAC II,,LA-121953,2023-09-19,239.06,Alligator Tags-2023 Alligator Hunt,True
+BUCKS & DUCKS,Landry,Jeff,LA-114274,2023-09-19,5254.55,Alligator Tags-2023 Alligator Hunt,True
+BUCKS & DUCKS,Republican Party of Louisiana,,LA-114928,2023-09-28,10456.39,FUNDRAISING EVENT COST - ALLIGATOR TAG FEE. CANDIDATE BENEFICIARY JEFF LANDRY.,True
+BUCKS & DUCKS,Landry,Jeff,LA-131397,2024-09-16,9291.27,Alligator Tags-2024 Alligator Hunt,True
+BUCKS & DUCKS,Cajun PAC II,,LA-122879,2024-09-16,317.87,ALLIGATOR TAGS A HUNT,True
+BUCKS & DUCKS,Landry,Jeff,LA-131397,2024-09-24,4672.28,ALLIGATOR TAGS-2024,True
+BUCKS & DUCKS,Cajun PAC II,,LA-122879,2024-09-24,632.12,ALLIGATOR TAGS,True
+BUCKS & DUCKS,Republican Party of Louisiana,,LA-123322,2024-10-09,23340.45,Fundraising Event Cost: Alligator Tag Fees. Candidate Beneficiary Jeff Landry.,True
+BUCKS & DUCKS,Landry,Jeff,LA-132570,2025-09-16,32301.88,Alligator Tags/2025 Alligator Hunt,True
+BUCKS & DUCKS,Republican Party of Louisiana,,LA-129866,2025-11-03,13548.12,Fundraising Event Cost: Alligator Tag Fees. Candidate Beneficiary Jeff Landry.,True
+BUCKS AND DUCKS,Cajun PAC II,,LA-80180,2019-09-20,6000.0,Tags for Alligator Event ,True
+BUCKS AND DUCKS LLC,Louisiana Citizens for Job Creators Inc.,,LA-96611,2020-03-04,6000.0,Fundraiser costs : tags,True
+J. M. LANDRY AND ASSOCIATES,Romero,Craig F.,LA-9097,2005-06-03,2000.0,Campaign Work                                                                             ,False
+LJD FARMS LLC,Landry,Jeff,LA-69833,2017-09-27,1340.59,equipment rental  for alligator hunt,True
+LJD FARMS LLC,Landry,Jeff,LA-97830,2020-09-01,1000.0,equipment rental  for alligator hunt,True
+LJD FARMS LLC,Landry,Jeff,LA-97618,2020-09-01,1000.0,equipment rental  for alligator hunt,True
+LJD FARMS LLC,Landry,Jeff,LA-103262,2021-08-03,421.44,equipment rental  for alligator hunt,True
+LJD FARMS LLC,Cajun PAC II,,LA-102765,2021-08-03,778.56,equipment rental  for alligator hunt,True
+PRIME STAFFING LLC,Landry,Jeff,LA-75911,2018-10-09,429.1,alligator hunt - supplies for hunt,False
+PRIME STAFFING LLC,Cajun PAC II,,LA-94384,2020-12-09,150.67,repairs to atv - gator hunt,False
+PRIME STAFFING LLC,Cajun PAC II,,LA-102765,2021-12-03,354.58,ammo - gator hunt 2021,False
+PRIME STAFFING LLC,Landry,Jeff,LA-103262,2021-12-03,191.93,ammo - gator hunt 2021,False
+THE LAW FIRM OF J. M. LANDRY,Landry,Jeff,LA-48914,2015-04-01,3296.67,travel and advertising,True
+UST ENVIRONMENTAL SERVICES,Louisiana Citizens for Job Creators Inc.,,LA-96611,2020-01-29,7890.51,Fundraising costs - Labor,True
+UST SERVICES GROUP INC.,Romero,Craig F.,LA-8200,2004-05-14,192.25,Refund of Contribution                                                                    ,False
+UST STAFFING,Landry,Jeff,LA-30319,2011-12-15,736.5,,True
+UST STAFFING,Landry,Jeff,LA-49886,2014-04-01,1198.96,SALARIES,True
+UST STAFFING,Landry,Jeff,LA-49886,2014-05-09,1113.29,payroll,True
+UST STAFFING,Landry,Jeff,LA-49886,2014-06-24,655.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-49886,2014-08-11,166.45,alligator hunt - insurance,True
+UST STAFFING,Landry,Jeff,LA-48914,2015-01-28,25.28,postage,True
+UST STAFFING,Landry,Jeff,LA-69833,2017-03-13,27.04,postage,True
+UST STAFFING,Landry,Jeff,LA-75911,2018-06-01,97.05,shipping,True
+UST STAFFING,Landry,Jeff,LA-75911,2018-10-09,557.8,alligator hunt - mulch for mud holes,True
+UST STAFFING,Landry,Jeff,LA-75911,2018-11-12,40.98,postage & shipping,True
+UST STAFFING,Landry,Jeff,LA-76659,2019-01-15,400.0,payroll,True
+UST STAFFING,Landry,Jeff,LA-76659,2019-01-21,400.0,payroll,True
+UST STAFFING,Landry,Jeff,LA-76659,2019-02-01,2237.8,payroll,True
+UST STAFFING,Landry,Jeff,LA-76659,2019-02-18,2597.24,payroll staff,True
+UST STAFFING,Landry,Jeff,LA-76659,2019-03-06,2597.24,payroll,True
+UST STAFFING,Landry,Jeff,LA-76659,2019-03-20,2597.24,payroll,True
+UST STAFFING,Landry,Jeff,LA-77664,2019-04-08,3895.86,payroll,True
+UST STAFFING,Landry,Jeff,LA-77664,2019-04-23,2597.24,payroll,True
+UST STAFFING,Landry,Jeff,LA-77664,2019-05-01,2597.24,payroll,True
+UST STAFFING,Landry,Jeff,LA-77664,2019-05-21,3895.86,payroll,True
+UST STAFFING,Landry,Jeff,LA-77664,2019-06-06,2597.24,payroll,True
+UST STAFFING,Landry,Jeff,LA-77664,2019-06-25,3895.86,PAYROLL,True
+UST STAFFING,Landry,Jeff,LA-78698,2019-07-16,2597.24,payroll,True
+UST STAFFING,Landry,Jeff,LA-78698,2019-07-23,3895.86,clerical expense,True
+UST STAFFING,Landry,Jeff,LA-78698,2019-08-21,3895.86,invoice,True
+UST STAFFING,Landry,Jeff,LA-84638,2019-09-12,3931.32,payroll,True
+UST STAFFING,Landry,Jeff,LA-83114,2019-10-02,31.09,Postage and Shipping Expense,True
+UST STAFFING,Landry,Jeff,LA-83114,2019-10-02,1298.62,clerical expense,True
+UST STAFFING,Landry,Jeff,LA-83114,2019-10-02,1298.62,Clerical Expense,True
+UST STAFFING,Landry,Jeff,LA-83114,2019-10-02,1298.62,clerical expense,True
+UST STAFFING,Cajun PAC II,,LA-84916,2019-10-29,7890.51,Clerical Expense,False
+UST STAFFING,Landry,Jeff,LA-92830,2019-10-30,3895.86,payroll,True
+UST STAFFING,Landry,Jeff,LA-92830,2019-10-30,11574.38,payroll for alligator hunt,True
+UST STAFFING,Cajun PAC II,,LA-84916,2019-11-19,188.8,Clerical Expense,False
+UST STAFFING,Landry,Jeff,LA-92830,2019-11-19,6187.59,Clerical Expense ,True
+UST STAFFING,Cajun PAC II,,LA-84916,2019-12-11,283.2,Clerical Expense,False
+UST STAFFING,Landry,Jeff,LA-92830,2019-12-11,2441.6,Clerical Expense ,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-01-07,1409.81,payroll,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-01-07,283.2,PAYROLL,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-01-07,1409.81,payroll,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-01-23,283.2,PAYROLL ,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-01-23,1456.08,payroll,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-01-23,1456.08,payroll,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-02-17,49.51,shipping expense,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-02-17,447.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-02-17,447.2,payroll,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-02-17,283.2,PAYROLL,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-02-17,447.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-02-17,49.51,shipping expense,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-02-17,447.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-02-17,447.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-02-17,447.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-03-10,1341.6,payroll,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-03-10,1341.6,payroll,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-03-10,283.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-04-01,1828.61,payroll - month of March,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-04-01,1828.61,payroll - month of March,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-04-01,377.6,payroll,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-04-22,447.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-04-22,447.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-04-22,447.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-04-22,459.2,payroll,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-04-22,283.2,payroll - month of April,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-04-22,447.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-04-22,459.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-05-11,1341.6,payroll - month of April,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-05-11,283.2,payroll - month of April,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-05-11,1341.6,payroll - month of April,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-06-01,1341.6,payroll - 5/17 thru 5/31,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-06-01,1341.6,payroll - 5/17 thru 5/31,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-06-01,283.2,payroll - 5/17 thru 5/31,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-06-22,1341.6,payroll - 6/7 thru 6/21,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-06-22,283.2,payroll 6/7 thru 6/21,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-06-22,1341.6,payroll - 6/7 thru 6/21,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-07-14,1341.6,payroll 6/7 thru 6/21,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-07-14,283.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-07-14,1341.6,payroll 6/7 thru 6/21,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-08-03,1341.6,payroll,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-08-03,283.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-08-03,1341.6,payroll,True
+UST STAFFING,Cajun PAC II,,LA-90563,2020-09-01,283.2,payroll,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-09-01,1341.6,payroll,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-09-01,1341.6,payroll,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-10-01,2236.0,PAYROLL ,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-10-01,2236.0,PAYROLL ,True
+UST STAFFING,Cajun PAC II,,LA-91364,2020-10-01,472.0,PAYROLL ,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-11-02,1788.8,PAYROLL  10/4 to10/25,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-11-02,1788.8,PAYROLL  10/4 to10/25,True
+UST STAFFING,Cajun PAC II,,LA-93538,2020-11-02,377.6,PAYROLL  10/4 to10/25,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-12-01,2236.0,PAYROLL - 11/1 - 11/29,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-12-01,2236.0,PAYROLL - 11/1 - 11/29,True
+UST STAFFING,Cajun PAC II,,LA-94384,2020-12-01,472.0,PAYROLL - 11/1 - 11/29,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-12-09,15768.08,PAYROLL - gator hunt,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-12-09,15768.08,PAYROLL - gator hunt,True
+UST STAFFING,Cajun PAC II,,LA-94384,2020-12-09,7312.2,PAYROLL - gator hunt,True
+UST STAFFING,Cajun PAC II,,LA-94384,2020-12-09,823.41,PAYROLL - gator hunt,True
+UST STAFFING,Landry,Jeff,LA-97618,2020-12-09,1808.38,PAYROLL - gator hunt,True
+UST STAFFING,Landry,Jeff,LA-97830,2020-12-09,1808.38,PAYROLL - gator hunt,True
+UST STAFFING,Cajun PAC II,,LA-94384,2021-01-04,377.6,PAYROLL -12/6 to 12/27,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-01-04,1788.8,PAYROLL ,True
+UST STAFFING,Cajun PAC II,,LA-97263,2021-02-01,472.0,PAYROLL - 1/3 to 1/31,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-02-01,2236.0,PAYROLL - 1/3 to 1/31,True
+UST STAFFING,Cajun PAC II,,LA-97817,2021-03-01,377.6,PAYROLL - 2/7 - 2/28,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-03-01,1788.8,PAYROLL - 1/3 to 1/31,True
+UST STAFFING,Cajun PAC II,,LA-97817,2021-04-01,377.6,PAYROLL - 03/07/21 - 03/28/21,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-04-01,1788.8,PAYROLL - 03/07/21 - 03/28/21,True
+UST STAFFING,Cajun PAC II,,LA-98116,2021-05-03,377.6,PAYROLL - 04/04/21-04/25/21,True
+UST STAFFING,Stiles,Wilbur,LA-102364,2021-05-03,206.93,PAYROLL - Mar - Apr,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-05-03,1788.8,PAYROLL - 04/04/21-04/25/21,True
+UST STAFFING,Stiles,Wilbur,LA-102364,2021-06-01,26.7,PAYROLL - 5/31/21,True
+UST STAFFING,Cajun PAC II,,LA-102765,2021-06-01,472.0,Payroll - 05/02/21 - 05/30/21,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-06-01,2236.0,PAYROLL - 05/02/21 - 05/30/21,True
+UST STAFFING,Stiles,Wilbur,LA-102364,2021-07-01,33.38,PAYROLL 060121-063021,True
+UST STAFFING,Cajun PAC II,,LA-102765,2021-07-01,377.6,PAYROLL - 060621 - 062721,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-07-01,1788.8,PAYROLL - 060621 - 062721,True
+UST STAFFING,Stiles,Wilbur,LA-102364,2021-08-03,48.41,PAYROLL - MAY & JULY,True
+UST STAFFING,Cajun PAC II,,LA-102765,2021-08-03,377.6,payroll- 7/4/21-7/25/21,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-08-03,91.77,POSTAGE AND SHIPPING ,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-08-03,1788.8,PAYROLL 7/4/21-7/25/21,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-09-01,447.2,Payroll,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-09-01,447.2,Payroll,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-09-01,447.2,Payroll,True
+UST STAFFING,Cajun PAC II,,LA-102765,2021-09-01,472.0,PAYROLL 8/1/21-8/29/21,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-09-01,447.2,Payroll,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-09-01,447.2,Payroll,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-10-01,447.2,Payroll,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-10-01,447.2,Payroll,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-10-01,447.2,Payroll,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-10-01,447.2,Payroll,True
+UST STAFFING,Cajun PAC II,,LA-102765,2021-10-01,377.6,salaries expense- 090121-93021,True
+UST STAFFING,Cajun PAC II,,LA-102765,2021-10-19,11211.68,labor for alligator hunt 2021,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-10-19,6068.99,labor for alligator hunt 2021,True
+UST STAFFING,Stiles,Wilbur,LA-102364,2021-11-02,26.7,PAYROLL - 10121-103121,True
+UST STAFFING,Cajun PAC II,,LA-102765,2021-11-02,472.0,salaries expense 100321-102421,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-11-03,2236.0,Payroll,True
+UST STAFFING,Cajun PAC II,,LA-102765,2021-12-02,377.6,salaries expense - 110121-113021,True
+UST STAFFING,Landry,Jeff,LA-103262,2021-12-02,3147.87,Payroll,True
+UST STAFFING,Stiles,Wilbur,LA-102364,2021-12-03,53.4,PAYROLL - 110121-113021,True
+UST STAFFING,Cajun PAC II,,LA-103079,2022-01-04,94.4,salaries expense ,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-01-04,4609.7,Payroll 11/28/2021-12/26/2021,True
+UST STAFFING,Cajun PAC II,,LA-103079,2022-01-04,94.4,salaries expense ,True
+UST STAFFING,Cajun PAC II,,LA-103079,2022-01-04,94.4,salaries expense ,True
+UST STAFFING,Cajun PAC II,,LA-103079,2022-01-04,94.4,salaries expense ,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-02-02,5230.67,Payroll 1/22/2022-1/30//2022,True
+UST STAFFING,Cajun PAC II,,LA-103079,2022-02-02,94.4,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-103079,2022-02-02,94.4,Salary Expense,True
+UST STAFFING,Stiles,Wilbur,LA-104143,2022-02-02,40.05,salaries expense ,True
+UST STAFFING,Cajun PAC II,,LA-103079,2022-02-02,94.4,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-103079,2022-02-02,94.4,Salary Expense,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-03-03,5986.13,Payroll 1/30/2022-2/27/2022,True
+UST STAFFING,Stiles,Wilbur,LA-104143,2022-03-03,26.7,Payroll,True
+UST STAFFING,Cajun PAC II,,LA-103560,2022-03-03,472.0,Payroll 1/30/2022-2/27/2022,True
+UST STAFFING,Cajun PAC II,,LA-103879,2022-04-01,377.6,Salaries Expense 3/6/22-3/27/22,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-04-01,5216.67,Clerical Expense 3/6/22-3/27/22 & Mileage,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-05-02,4792.78,Salary Expense 4/3/22-4/24/22,True
+UST STAFFING,Cajun PAC II,,LA-104264,2022-05-02,377.6,Salary Expense 4/3/22-4/24/22,True
+UST STAFFING,Stiles,Wilbur,LA-104758,2022-05-03,53.4,Salaries Expense april,True
+UST STAFFING,Stiles,Wilbur,LA-104758,2022-05-11,153.53,payroll for april,True
+UST STAFFING,Stiles,Wilbur,LA-104758,2022-05-23,20.03,Payroll For May,True
+UST STAFFING,Stiles,Wilbur,LA-104758,2022-05-23,26.7,Payroll For May,True
+UST STAFFING,Cajun PAC II,,LA-104546,2022-06-01,472.0,Salaries Expense 5/1/22-5/29/22,True
+UST STAFFING,Stiles,Wilbur,LA-104758,2022-06-01,26.7,Payroll For May 2022,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-06-01,6629.08,Clerical Expense 5/1/22-5/29/22,True
+UST STAFFING,Stiles,Wilbur,LA-104758,2022-07-06,26.7,Salaries Expense For June,True
+UST STAFFING,Cajun PAC II,,LA-104759,2022-07-06,377.6,Salaries Expense For 6/5/22-6/26/22,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-07-06,5206.49,Salaries Expense For 6/5/22-6/26/22,True
+UST STAFFING,Cajun PAC II,,LA-105075,2022-08-01,472.0,Salaries Expense 7/3-7/31/2022 ,True
+UST STAFFING,Stiles,Wilbur,LA-105249,2022-08-02,80.1,Salaries Expense For July 2022,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-08-02,6705.62,Salaries Expense 7/3-7/31/2022 ,True
+UST STAFFING,Stiles,Wilbur,LA-105249,2022-08-16,93.45,Salaries Expense ,True
+UST STAFFING,Cajun PAC II,,LA-105248,2022-09-01,377.6,Salaries Expense 8/7-8/28/2022 ,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-09-01,5517.41,Salaries Expense 8/7-8/28/2022 ,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-10-03,7550.16,Salaries Expense 9/4-9/25/2022,True
+UST STAFFING,Cajun PAC II,,LA-106299,2022-10-03,377.6,Salaries Expense 9/4-9/25/2022,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-10-13,6701.0,Labor-2022 Alligator Hunt,True
+UST STAFFING,Cajun PAC II,,LA-106299,2022-10-13,21163.93,Labor-2022 Alligator Hunt,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-11-01,7799.96,Salary Expense-10/02/22-10/30/22,True
+UST STAFFING,Stiles,Wilbur,LA-106593,2022-11-01,93.45,Labor-oct,True
+UST STAFFING,Cajun PAC II,,LA-106991,2022-11-01,472.0,Salary Expense-10/09/22-10/30/22,True
+UST STAFFING,Cajun PAC II,,LA-107496,2022-12-01,377.6,Salary Expense-11/0622-11/27/22,True
+UST STAFFING,Landry,Jeff,LA-109632,2022-12-02,5101.22,Salary Expense-11/0622-11/27/22,True
+UST STAFFING,Landry,Jeff,LA-122216,2023-01-03,5199.44,Salary Expense-12/04/22-12/25/22,True
+UST STAFFING,Stiles,Wilbur,LA-118911,2023-01-04,327.09,Salary Expense-1/1/23-1/29/23,True
+UST STAFFING,Cajun PAC II,,LA-108859,2023-01-04,377.6,Salary Expense-12/4/22-12/25/22,True
+UST STAFFING,Landry,Jeff,LA-122216,2023-02-01,8002.36,Salary Expense-1/1/23-1/29/23,True
+UST STAFFING,Cajun PAC II,,LA-110130,2023-02-01,472.0,Salary Expense-12/22,True
+UST STAFFING,Stiles,Wilbur,LA-118911,2023-02-02,106.8,Salary Expense-1/15 & 1/25,True
+UST STAFFING,Landry,Jeff,LA-122216,2023-03-01,32823.7,Clerical Expense 1/29/23-2/26/23,True
+UST STAFFING,Stiles,Wilbur,LA-118911,2023-03-01,35.0,sos renewal,True
+UST STAFFING,Cajun PAC II,,LA-110604,2023-03-01,377.6,Clerical Expense 2/5/23-2/26/23,True
+UST STAFFING,Landry,Jeff,LA-122217,2023-04-10,24178.29,Clerical Expense 3/5/23-3/26/23,True
+UST STAFFING,Cajun PAC II,,LA-111031,2023-04-10,377.6,Clerical Expense 3/5/23-3/26/23,True
+UST STAFFING,Landry,Jeff,LA-122217,2023-05-02,40816.17,Salaries Expense 4/2-4/30-2023,True
+UST STAFFING,Cajun PAC II,,LA-111639,2023-05-02,472.0,Salaries Expense 4/2-4/30-2023,True
+UST STAFFING,Landry,Jeff,LA-122217,2023-05-10,10892.28,Clerical Expense,True
+UST STAFFING,Cajun PAC II,,LA-121950,2023-06-05,377.6,Salaries Expense 5/7-5/28/2023,True
+UST STAFFING,Landry,Jeff,LA-122217,2023-06-05,41509.62,Salaries Expense 4/30-5/21/2023,True
+UST STAFFING,Landry,Jeff,LA-122218,2023-07-10,40841.63,Salaries Expense 6/4-6/25/2023,True
+UST STAFFING,Landry,Jeff,LA-122218,2023-08-02,58840.97,Salaries Expense 7/2-7/30/2023,True
+UST STAFFING,Cajun PAC II,,LA-121952,2023-08-02,472.0,Salaries Expense 7/2-7/30/2023,True
+UST STAFFING,Landry,Jeff,LA-122218,2023-09-04,68159.9,Salaries Expense 8/6-8/30/2023,True
+UST STAFFING,Cajun PAC II,,LA-121954,2023-10-02,377.6,Salaries Expense 9/3-9/24/2023,True
+UST STAFFING,Landry,Jeff,LA-116375,2023-10-03,134344.9,Salaries Expense 8/1-9/17/2023,True
+UST STAFFING,Landry,Jeff,LA-121711,2023-11-01,67197.13,Salaries Expense 10/1-10/29/2023,True
+UST STAFFING,Cajun PAC II,,LA-121955,2023-11-01,472.0,Salaries Expense 10/1-10/29/2023,True
+UST STAFFING,Cajun PAC II,,LA-121956,2023-12-01,377.6,Salaries Expense 11/5-11/26/2023,True
+UST STAFFING,Landry,Jeff,LA-121711,2023-12-01,23418.05,Salaries Expense 10/29-11/26/2023,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-01-03,5902.96,Salaries Expense -december 2023,True
+UST STAFFING,Cajun PAC II,,LA-121957,2024-01-03,472.0,Salaries Expense -december 2023,True
+UST STAFFING,Cajun PAC II,,LA-121957,2024-01-30,1388.8,Salaries Expense 1/7/24-1/28/24,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-02-01,5631.01,Salaries Expense 12/15/23-1/28/24,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-03-01,5668.46,Salaries Expense 1/28-2/25/2024,True
+UST STAFFING,Cajun PAC II,,LA-121958,2024-03-01,2400.0,Salaries Expense 2/4-2/25/2024,True
+UST STAFFING,Make Louisiana Great Again,,LA-125513,2024-03-01,900.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-03-01,900.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-04-01,4724.25,Salaries Expense 3/3-3/31/2024,True
+UST STAFFING,Cajun PAC II,,LA-121959,2024-04-01,3000.0,Salaries Expense 3/3-3/31/2024,True
+UST STAFFING,Make Louisiana Great Again,,LA-125513,2024-04-01,750.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-04-01,750.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-05-01,5274.63,Salaries Expense 3/31-4/28/2024,True
+UST STAFFING,Cajun PAC II,,LA-121867,2024-05-01,2400.0,Salaries Expense 4/7-4/28/2024,True
+UST STAFFING,Make Louisiana Great Again,,LA-125513,2024-05-01,600.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-05-01,600.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-06-03,4001.69,Salaries Expense 5/5-5/26/24,True
+UST STAFFING,Cajun PAC II,,LA-122128,2024-06-03,2400.0,Salaries Expense 5/5-5/26/24,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-06-03,600.0,Office staffing services,True
+UST STAFFING,Make Louisiana Great Again,,LA-125513,2024-06-06,600.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-07-01,750.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-07-02,4578.79,Salaries Expense 6/2-6/30/24,True
+UST STAFFING,Cajun PAC II,,LA-122430,2024-07-02,3000.0,Salaries Expense 6/2-6/30/24,True
+UST STAFFING,Make Louisiana Great Again,,LA-125513,2024-07-02,600.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-07-09,892.67,Salaries Expense ,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-08-01,4810.69,Salaries Expense 6/16-7/28/24,True
+UST STAFFING,Cajun PAC II,,LA-122637,2024-08-01,2400.0,Salaries Expense 7/7-7/28/24,True
+UST STAFFING,Make Louisiana Great Again,,LA-125513,2024-08-01,750.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-08-01,600.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-09-01,600.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-09-02,2788.44,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-122879,2024-09-02,2400.0,Salaries Expense 8/4-8/25/24,True
+UST STAFFING,Cajun PAC II,,LA-122879,2024-09-02,1134.4,Salaries Expense 8/18/24,True
+UST STAFFING,Make Louisiana Great Again,,LA-125513,2024-09-02,600.0,Office staffing services,True
+UST STAFFING,Cajun PAC II,,LA-122879,2024-09-15,1299.73,LABOR EXPENSES,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-09-17,19104.05,LABOR EXPENSES,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-10-01,6402.11,Salaries Expense 9/1-9/29/2024,True
+UST STAFFING,Cajun PAC II,,LA-123309,2024-10-01,6403.2,Salaries Expense 9/1-9/29/2024,True
+UST STAFFING,Make Louisiana Great Again,,LA-125513,2024-10-01,750.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-10-01,750.0,Office staffing services,True
+UST STAFFING,Republican Party of Louisiana,,LA-123322,2024-10-09,31932.92,Fundraising Event Cost: Event Labor Staffing. Candidate Beneficiary Jeff Landry.,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-11-04,7234.09,Salaries Expense 9/29-10/13/2024,True
+UST STAFFING,Cajun PAC II,,LA-123759,2024-11-04,4668.8,Salaries Expense 10/6-10/27/2024,True
+UST STAFFING,Make Louisiana Great Again,,LA-125513,2024-11-04,600.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-11-04,600.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-131397,2024-12-02,4887.12,Salaries Expense 11/3-11/24/2024,True
+UST STAFFING,Cajun PAC II,,LA-124090,2024-12-02,4668.8,Salaries Expense 10/27-11/24/2024,True
+UST STAFFING,Make Louisiana Great Again,,LA-125513,2024-12-03,600.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-12-03,600.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-12-31,750.0,Office staffing services,True
+UST STAFFING,Louisiana Citizens for Job Creators Inc.,,LA-125884,2024-12-31,1200.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-01-02,5074.27,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-125283,2025-01-02,5268.8,Salary Expense,True
+UST STAFFING,Make Louisiana Great Again,,LA-126954,2025-01-02,750.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-02-03,3456.16,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-126869,2025-02-03,4668.8,Salary Expense,True
+UST STAFFING,Make Louisiana Great Again,,LA-126954,2025-02-04,600.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-03-03,4159.84,Salaries Expense-February 2025,True
+UST STAFFING,Cajun PAC II,,LA-127357,2025-03-03,4668.8,Salaries Expense-February 2025,True
+UST STAFFING,Make Louisiana Great Again,,LA-126954,2025-03-03,600.0,Office staffing services,True
+UST STAFFING,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-03-04,600.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-04-01,5609.81,Salary Expense,True
+UST STAFFING,Make Louisiana Great Again,,LA-127488,2025-04-01,750.0,Office staffing services,True
+UST STAFFING,Cajun PAC II,,LA-127768,2025-04-01,6403.2,Salary Expense,True
+UST STAFFING,Make Louisiana Great Again,,LA-131943,2025-05-01,600.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-05-01,3577.13,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-127983,2025-05-01,4668.8,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-128184,2025-06-03,4668.8,Salary Expense,True
+UST STAFFING,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-06-03,600.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-06-03,4236.98,Salary Expense,True
+UST STAFFING,Make Louisiana Great Again,,LA-131943,2025-06-05,600.0,Office staffing services,True
+UST STAFFING,Cajun PAC II,,LA-128541,2025-07-01,5268.8,Salary Expense,True
+UST STAFFING,PROTECT LOUISIANA'S CHILDREN PAC,,LA-131598,2025-07-01,750.0,Office staffing services,True
+UST STAFFING,Make Louisiana Great Again,,LA-131943,2025-07-01,750.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-07-01,5517.07,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-128839,2025-08-01,4668.8,Salary Expense,True
+UST STAFFING,Make Louisiana Great Again,,LA-131943,2025-08-01,600.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-08-01,4343.21,Salary Expense,True
+UST STAFFING,Make Louisiana Great Again,,LA-131943,2025-09-02,750.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-09-02,3910.77,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-129281,2025-09-08,4134.4,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-129281,2025-09-30,2400.0,Salary Expense,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-09-30,6405.71,Salary Expense,True
+UST STAFFING,Make Louisiana Great Again,,LA-131943,2025-10-01,600.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-10-08,1072.62,Salary Expense,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-10-08,66714.11,Salaries Expense,True
+UST STAFFING,Cajun PAC II,,LA-129883,2025-11-04,4800.0,Salary Expense,True
+UST STAFFING,Make Louisiana Great Again,,LA-131943,2025-11-04,750.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-11-04,4638.99,Salary Expense,True
+UST STAFFING,Republican Party of Louisiana,,LA-129866,2025-11-20,10665.19,Fundraising Event Cost: Event Labor Staffing. Candidate Beneficiary Jeff Landry.,True
+UST STAFFING,Cajun PAC II,,LA-130547,2025-12-01,2400.0,Salary Expense,True
+UST STAFFING,Make Louisiana Great Again,,LA-131943,2025-12-01,450.0,Office staffing services,True
+UST STAFFING,Landry,Jeff,LA-132570,2025-12-01,4435.14,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-133229,2026-01-13,3000.0,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-133230,2026-02-03,2400.0,Salary Expense,True
+UST STAFFING,Cajun PAC II,,LA-133230,2026-02-24,600.0,Salary Expense,True
+W. J. & ASSOCIATES LLC,Romero,Craig F.,LA-8200,2004-05-14,192.25,Refund of Contribution                                                                    ,False

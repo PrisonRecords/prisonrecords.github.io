@@ -1,0 +1,242 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Data library</title><link rel="stylesheet" href="../style.css"></head><body><nav><a href="../index.html">Publication</a><a href="../ARTICLE.html">Article</a><a href="../RESEARCH_COMPANION.html">Research companion</a><a href="../evidence/findings.html">Findings</a><a href="../evidence/business-and-governance.html">Business &amp; governance</a><a href="../evidence/source_catalog.html">Sources</a><a href="../data/README.html">Data</a></nav><main><h1 id="data-library">Data library</h1>
+<p>The CSVs are UTF-8, with headers and no workbook formulas. Monetary fields ending in cents use signed integer cents. USD fields retain reported dollar amounts; empty cells are unknown or not available, never zero by default. Public source identifiers resolve in <a href="../evidence/source_catalog.html">source catalog</a>; source export filenames, document fingerprints and original page or row numbers are preserved where available.</p>
+<p><strong>Do not sum overlapping ledgers.</strong> The selected LLC records are part of the broader state expenditure universe. Maintenance revenue and matched expense are two accounting views of related flows. Contracts, appropriations, forecasts and stock balances are not payments.</p>
+<table>
+<thead>
+<tr>
+<th>Data table</th>
+<th style="text-align: right;">Rows</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="state_llc_postings.csv">state_llc_postings.csv</a></td>
+<td style="text-align: right;">38264</td>
+<td>38,264 signed state expenditure postings to selected LLC-labeled vendors; original public export filename, SHA-256 and row locator retained. Cents are integers. Not a loss estimate.</td>
+</tr>
+<tr>
+<td><a href="repeated_posting_signatures.csv">repeated_posting_signatures.csv</a></td>
+<td style="text-align: right;">30</td>
+<td>Identical full accounting fingerprints with invoice/date present; repeat-side sensitivity, not confirmed duplicate settlement.</td>
+</tr>
+<tr>
+<td><a href="state_llc_payee_groups.csv">state_llc_payee_groups.csv</a></td>
+<td style="text-align: right;">1207</td>
+<td>State posting groups by recorded business label, agency and geographic allocation.</td>
+</tr>
+<tr>
+<td><a href="institutional_business_relationships.csv">institutional_business_relationships.csv</a></td>
+<td style="text-align: right;">65</td>
+<td>Dated institutional contractor, operator and service relationships; evidence stage distinguished.</td>
+</tr>
+<tr>
+<td><a href="state_llc_contract_rows.csv">state_llc_contract_rows.csv</a></td>
+<td style="text-align: right;">30</td>
+<td>Selected public contract listing observations; award/contract values are not settled payments.</td>
+</tr>
+<tr>
+<td><a href="state_llc_expense_categories.csv">state_llc_expense_categories.csv</a></td>
+<td style="text-align: right;">517</td>
+<td>Signed selected LLC postings grouped by agency and accounting expense category.</td>
+</tr>
+<tr>
+<td><a href="state_housing_parish_recipients.csv">state_housing_parish_recipients.csv</a></td>
+<td style="text-align: right;">64</td>
+<td>Parish-named public-recipient groups in local adult-housing account; zero match is not proof of no payment.</td>
+</tr>
+<tr>
+<td><a href="state_housing_category_totals.csv">state_housing_category_totals.csv</a></td>
+<td style="text-align: right;">85</td>
+<td>All housing-account payee groups aggregated by scope and expense, excluding unnecessary individual payee labels.</td>
+</tr>
+<tr>
+<td><a href="corporate_contribution_candidates.csv">corporate_contribution_candidates.csv</a></td>
+<td style="text-align: right;">1691</td>
+<td>Exact normalized business-name candidates in public campaign contributions; raw filed observations, amendments not deduplicated.</td>
+</tr>
+<tr>
+<td><a href="corporate_campaign_expense_candidates.csv">corporate_campaign_expense_candidates.csv</a></td>
+<td style="text-align: right;">285</td>
+<td>Public campaign spending observations by candidate business name; not government vendor settlements.</td>
+</tr>
+<tr>
+<td><a href="corporate_identity_register.csv">corporate_identity_register.csv</a></td>
+<td style="text-align: right;">791</td>
+<td>Dated public corporate role/parent/member observations and unresolved legal-identity coverage; business roles only.</td>
+</tr>
+<tr>
+<td><a href="sheriff_assurance_roster.csv">sheriff_assurance_roster.csv</a></td>
+<td style="text-align: right;">64</td>
+<td>64 sheriff offices, 63 FY2025 plus Orleans CY2024; audit-firm names and source locators.</td>
+</tr>
+<tr>
+<td><a href="state_auditor_payment_name_matches.csv">state_auditor_payment_name_matches.csv</a></td>
+<td style="text-align: right;">0</td>
+<td>Header-only zero-match output from the bounded state expenditure business-name screen.</td>
+</tr>
+<tr>
+<td><a href="sheriff_reported_cost_rows.csv">sheriff_reported_cost_rows.csv</a></td>
+<td style="text-align: right;">19</td>
+<td>Selected verified public professional/admin cost categories, not named-provider invoice amounts.</td>
+</tr>
+<tr>
+<td><a href="reported_fund_routes.csv">reported_fund_routes.csv</a></td>
+<td style="text-align: right;">110</td>
+<td>Annual fund-route observations with transfer type, source locator, accounting status and scope.</td>
+</tr>
+<tr>
+<td><a href="lasalle_district_annual_funds.csv">lasalle_district_annual_funds.csv</a></td>
+<td style="text-align: right;">16</td>
+<td>16 annual LaSalle Economic Development District fund identities; matched ICE and GEO accounting flows not additive.</td>
+</tr>
+<tr>
+<td><a href="lasalle_district_contract_notes.csv">lasalle_district_contract_notes.csv</a></td>
+<td style="text-align: right;">17</td>
+<td>Dated audited notes describing institutional contract and fee relationships.</td>
+</tr>
+<tr>
+<td><a href="evangeline_custodial_funds.csv">evangeline_custodial_funds.csv</a></td>
+<td style="text-align: right;">3</td>
+<td>Three annual custodial additions/deductions and receivable/payable stocks.</td>
+</tr>
+<tr>
+<td><a href="lasalle_district_balance_reconciliation.csv">lasalle_district_balance_reconciliation.csv</a></td>
+<td style="text-align: right;">8</td>
+<td>Audited cash, receivables, payables and fund balance bridge; stocks not transaction amounts.</td>
+</tr>
+<tr>
+<td><a href="institutional_accounting_observations.csv">institutional_accounting_observations.csv</a></td>
+<td style="text-align: right;">33</td>
+<td>Selected maintenance, sponsorship, personnel, service expenditure and balance records; preserve evidence stage.</td>
+</tr>
+<tr>
+<td><a href="twp_2015_provider_cohort.csv">twp_2015_provider_cohort.csv</a></td>
+<td style="text-align: right;">2</td>
+<td>2015 Legislative Auditor revenue components by private/sheriff provider group; December counts are not annual participant-days.</td>
+</tr>
+<tr>
+<td><a href="catahoula_trust_account_report_index.csv">catahoula_trust_account_report_index.csv</a></td>
+<td style="text-align: right;">4</td>
+<td>Four years of narrow agreed-upon procedures, not comprehensive assurance of all financial transactions.</td>
+</tr>
+<tr>
+<td><a href="union_monthly_costs.csv">union_monthly_costs.csv</a></td>
+<td style="text-align: right;">727</td>
+<td>727 institutional account-month observations, January 2024–October 2026; published month/YTD values and source page locators.</td>
+</tr>
+<tr>
+<td><a href="union_welfare_fund.csv">union_welfare_fund.csv</a></td>
+<td style="text-align: right;">3</td>
+<td>Three annual audited welfare-fund reconciliations, signed expense/transfer treatment.</td>
+</tr>
+<tr>
+<td><a href="union_fy2025_reconciliation.csv">union_fy2025_reconciliation.csv</a></td>
+<td style="text-align: right;">8</td>
+<td>Presentation bridge from December internal net to audited net; adjustments not verified journal entries.</td>
+</tr>
+<tr>
+<td><a href="union_fy2024_reconciliation.csv">union_fy2024_reconciliation.csv</a></td>
+<td style="text-align: right;">5</td>
+<td>Audited/internal FY2024 presentation reconciliation.</td>
+</tr>
+<tr>
+<td><a href="union_2026_fee_ledger.csv">union_2026_fee_ledger.csv</a></td>
+<td style="text-align: right;">10</td>
+<td>Monthly professional-fee and work-release revenue categories; no named payee settlement.</td>
+</tr>
+<tr>
+<td><a href="union_control_findings.csv">union_control_findings.csv</a></td>
+<td style="text-align: right;">14</td>
+<td>Public audit/AUP control observations and limits; unidentified contracted CPA not attributed to a named firm.</td>
+</tr>
+<tr>
+<td><a href="union_financial_events.csv">union_financial_events.csv</a></td>
+<td style="text-align: right;">17</td>
+<td>Dated fund movements, authorizations and named institutional relationships.</td>
+</tr>
+<tr>
+<td><a href="union_historical_welfare_findings.csv">union_historical_welfare_findings.csv</a></td>
+<td style="text-align: right;">14</td>
+<td>Historical audit exceptions and quantified findings distinguished from current balances.</td>
+</tr>
+<tr>
+<td><a href="union_historical_welfare_balances.csv">union_historical_welfare_balances.csv</a></td>
+<td style="text-align: right;">5</td>
+<td>Historical reported welfare balances, not presumed losses.</td>
+</tr>
+<tr>
+<td><a href="union_comparable_cost_windows.csv">union_comparable_cost_windows.csv</a></td>
+<td style="text-align: right;">20</td>
+<td>Matched-period YTD cost comparisons; timing and service scope matter.</td>
+</tr>
+<tr>
+<td><a href="union_ytd_bridges.csv">union_ytd_bridges.csv</a></td>
+<td style="text-align: right;">105</td>
+<td>Year-to-date versus reported-month sum residuals, preserving source locator.</td>
+</tr>
+<tr>
+<td><a href="caddo_corporate_filing_rows.csv">caddo_corporate_filing_rows.csv</a></td>
+<td style="text-align: right;">6</td>
+<td>Six observations verified on original public filings; not necessarily distinct cleared payments.</td>
+</tr>
+<tr>
+<td><a href="jackson_e911_financial_series.csv">jackson_e911_financial_series.csv</a></td>
+<td style="text-align: right;">5</td>
+<td>Published fund-basis and government-wide measures are distinct. Source page 12 (2024 page 15).</td>
+</tr>
+<tr>
+<td><a href="catahoula_fiscal_comparison.csv">catahoula_fiscal_comparison.csv</a></td>
+<td style="text-align: right;">8</td>
+<td>Audited fund versus government-wide measures; the two FY2025 closing presentations remain unresolved.</td>
+</tr>
+<tr>
+<td><a href="catahoula_aup_comparison.csv">catahoula_aup_comparison.csv</a></td>
+<td style="text-align: right;">4</td>
+<td>Selected tests only; FY2022–24 reports signed together in December 2024.</td>
+</tr>
+<tr>
+<td><a href="interstate_contract_actions.csv">interstate_contract_actions.csv</a></td>
+<td style="text-align: right;">5</td>
+<td>Official county procurement actions. Do not sum superseding amendments or infer payments.</td>
+</tr>
+<tr>
+<td><a href="national_and_historical_measures.csv">national_and_historical_measures.csv</a></td>
+<td style="text-align: right;">16</td>
+<td>Comparative measures with units, accounting stage and distinct scope.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="reading-the-columns">Reading the columns</h2>
+<ul>
+<li>source_ids: semicolon-separated identifiers in the public source catalog. Source identifiers contained in JSON locators have the same role.</li>
+<li>source_file / source_sha256 / row_in_file: source export label, original fingerprint and row locator, or a public source identifier where a PDF has been packaged.</li>
+<li>pdf_page and related page fields: original document page numbers, not excerpt page numbers.</li>
+<li>status / stage / scope / qualification: evidence category, coverage or limitation. Preserve these when aggregating.</li>
+<li>net_cents: signed sum; positive_cents and negative_cents show the two components where available.</li>
+<li>name_key: normalized recorded business label, not a verified unique company identifier.</li>
+</ul>
+<p>A header-only match table represents a completed zero-match screen in its stated universe, not proof of absence elsewhere. A full column list and row counts are in <a href="../evidence/data_catalog.json">data_catalog.json</a>.</p>
+<h2 id="additional-tables-and-structured-context">Additional tables and structured context</h2>
+<ul>
+<li><a href="accounting_engagements.csv">accounting_engagements.csv</a>: Dated public administrative and assurance engagements, not actual fee settlements.</li>
+<li><a href="state_local_housing_payee_groups.csv">state_local_housing_payee_groups.csv</a>: Adult local housing account aggregates; includes LLC subset.</li>
+<li><a href="union_cost_windows.csv">union_cost_windows.csv</a>: Reported YTD bridges and discrepancies from monthly sums.</li>
+<li><a href="financial_scope.json">financial_scope.json</a>: Financial perimeter, scope totals, source windows, agency totals and overlap caveats.</li>
+<li><a href="corporate_identity_evidence.json">corporate_identity_evidence.json</a>: Dated corporate ownership or business-role evidence; source links and limitations.</li>
+</ul>
+<p>Additional tables overlap the primary accounting and state ledger data; they must not be summed with them. The original-document SHA-256 and original page locators refer to the full publisher document, not necessarily the included excerpt. The source cross-reference resolves the additional identifiers.</p>
+<h2 id="additional-business-governance-and-employer-relief-tables">Additional business, governance and employer-relief tables</h2>
+<ul>
+<li><a href="broussard_reported_campaign_rows.csv">broussard_reported_campaign_rows.csv</a>: Selected raw political expenditure observations, public business labels and filed purposes; overlapping filing versions are not unique settlements. (545 rows)</li>
+<li><a href="broussard_reported_payer_groups.csv">broussard_reported_payer_groups.csv</a>: Grouped views of selected campaign expenditure rows; not independent additional amounts. (26 rows)</li>
+<li><a href="bl_landry_reported_filing_rows.csv">bl_landry_reported_filing_rows.csv</a>: Selected exact and abbreviated accounting-name political filing observations; original public report ID and row reference; no private path. (201 rows)</li>
+<li><a href="bl_landry_original_report_matches.csv">bl_landry_original_report_matches.csv</a>: Selected original-report observations with page references and retained source fingerprints. (11 rows)</li>
+<li><a href="bl_landry_transition_rows.csv">bl_landry_transition_rows.csv</a>: Transition accounting rows; overlaps broader transition register, not additional unique receipts. (21 rows)</li>
+<li><a href="staffing_accounting_transition_rows.csv">staffing_accounting_transition_rows.csv</a>: Selected gubernatorial transition/inauguration expenditure observations with report pages and purposes; preserve duplicate-file observations. (32 rows)</li>
+<li><a href="bl_landry_federal_filing_rows.csv">bl_landry_federal_filing_rows.csv</a>: Federal reported expenses; reconcile state and federal channels before counting unique disbursements. (12 rows)</li>
+<li><a href="assumption_control_history.csv">assumption_control_history.csv</a>: Annual audit control observations; original report URL, fingerprint and page references, no local path. (13 rows)</li>
+<li><a href="selected_ppp_loans.csv">selected_ppp_loans.csv</a>: Eleven selected exact borrower-level PPP records, six SBA forgiveness observations and five separately revalidated USAspending loan values. Amount types remain separate. (11 rows)</li>
+<li><a href="selected_business_evidence.csv">selected_business_evidence.csv</a>: Ten separate business dossiers, operational evidence, and loan observations; unresolved legal and financial identity distinctions retained. (10 rows)</li>
+<li><a href="montana_investment_chronology.csv">montana_investment_chronology.csv</a>: Retained public registry and financial disclosure chronology; no private addresses, operational security details or customer information. (5 rows)</li>
+</ul></main><footer>Public-record investigation • November 29, 2026</footer></body></html>

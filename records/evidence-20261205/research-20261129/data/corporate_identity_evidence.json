@@ -1,0 +1,197 @@
+[
+  {
+    "label": "WELLPATH LLC",
+    "status": "DATED_PARENT_CONTROL",
+    "name": "New WPCC Parent LLC / current and former lender group",
+    "date": "2025-05-09",
+    "role": "Court-approved restructuring and corporate parent equity",
+    "sources": [
+      "https://wellpathcare.com/2025/05/12/wellpath-emerges-from-chapter-11-to-lead-a-new-era-in-correctional-healthcare/",
+      "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000269/R11.htm"
+    ],
+    "limit": "Historical state payments span the change of control; complete lender equity and operating subsidiary chain not verified."
+  },
+  {
+    "label": "SHAVER FOODS LLC",
+    "status": "PUBLIC_OWNER_DESIGNATION",
+    "name": "C. Ashley White",
+    "date": "2023 public procurement record",
+    "role": "Owner identified in official South Carolina contract contact designation",
+    "sources": [
+      "https://apps.sceis.sc.gov/SCContractWeb/contractDetail.do?contractNumber=4400033153&solicitNumber=5400025767"
+    ],
+    "limit": "Ownership percentage and present beneficial ownership not independently verified."
+  },
+  {
+    "label": "GEO RE-ENTRY SERVICES LLC",
+    "status": "DATED_PARENT_CONTROL",
+    "name": "The GEO Group Inc.; historically sole member GEO Corrections Holdings Inc.",
+    "date": "2012 transfer; 2024 SEC subsidiary list",
+    "role": "Direct or indirect wholly owned subsidiary; historic sole member documented in sworn FEC affidavit",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/923796/000095017025029972/geo-ex21_1.htm",
+      "https://www.fec.gov/files/legal/murs/7180/7180_15.pdf"
+    ],
+    "limit": "Do not assume historical immediate member remained unchanged throughout all payment periods."
+  },
+  {
+    "label": "BIO MEDICAL APPL OF LA LLC",
+    "status": "PARENT_CANDIDATE_VENDOR_ALIAS",
+    "name": "Fresenius Medical Care Holdings Inc.",
+    "date": "2026-09-01 registry certification",
+    "role": "CMS NPPES parent of Bio-Medical Applications of Louisiana LLC",
+    "sources": [
+      "https://npiregistry.cms.hhs.gov/provider-view/1750808762",
+      "https://npiregistry.cms.hhs.gov/provider-view/1679744122"
+    ],
+    "limit": "Abbreviated accounting label requires vendor ID or contract match before consolidating these two labels or assigning legal ownership."
+  },
+  {
+    "label": "BIO MEDICAL APPLCTN OF LA LLC",
+    "status": "PARENT_CANDIDATE_VENDOR_ALIAS",
+    "name": "Fresenius Medical Care Holdings Inc.",
+    "date": "2026-09-01 registry certification",
+    "role": "CMS NPPES parent of Bio-Medical Applications of Louisiana LLC",
+    "sources": [
+      "https://npiregistry.cms.hhs.gov/provider-view/1750808762",
+      "https://npiregistry.cms.hhs.gov/provider-view/1679744122"
+    ],
+    "limit": "Abbreviated accounting label requires vendor ID or contract match before consolidating these two labels or assigning legal ownership."
+  },
+  {
+    "label": "ADVANTAGE MEDICAL PROFESSIONALS LLC",
+    "status": "EXECUTIVE_ONLY",
+    "name": "Paul Centanni",
+    "date": "2026-03-26",
+    "role": "CEO per Florida foreign-entity filing; not established as owner",
+    "sources": [
+      "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=forl-m17000004231-2f9e5128-ef43-4b2a-8ec5-11eb5a90f8be&inquirytype=EntityName",
+      "https://advantagemedicalprofessionals.com/meet-the-team/executive-team/"
+    ],
+    "limit": "Current membership and equity unknown."
+  },
+  {
+    "label": "ATLO SOFTWARE LLC",
+    "status": "FOUNDERS_ONLY",
+    "name": "Clay Mixon; Devin Broome",
+    "date": "Company website accessed 2026-11-29",
+    "role": "Company-identified founders",
+    "sources": [
+      "https://atlosoftware.com/team"
+    ],
+    "limit": "Founders are not necessarily current owners; ownership percentages unknown."
+  },
+  {
+    "label": "COLEMAN CONSULTING GROUP LLC",
+    "status": "PUBLIC_OWNER_DESIGNATION",
+    "name": "Bridgette Coleman",
+    "date": "Public institutional board biography, accessed 2026-11-29",
+    "role": "Owner designation; Baton Rouge municipal business listing separately identifies exact corporate label",
+    "sources": [
+      "https://www.batonrougecac.org/who-we-are/our-board-and-partners/",
+      "https://www.brla.gov/Archive/ViewFile/Item/733"
+    ],
+    "limit": "Public-role evidence, not a current membership register; no equity share verified."
+  },
+  {
+    "label": "WALGREENS SPECIALTY PHARMACY LLC",
+    "status": "DATED_PARENT_CONTROL",
+    "name": "Walgreens Specialty Pharmacy Holdings LLC; Walgreens group",
+    "date": "2024-08-31 SEC filing; August 2025 acquisition and October 2025 ownership chart",
+    "role": "Subsidiary in SEC filing; immediate parent in Nevada pharmacy board materials",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1618921/000161892124000084/a4q24exhibit21.htm",
+      "https://www.bop.nv.gov/siteassets/content/board/meetings/2025-meetings/October_2025_Board_Meeting_Handouts_-_Website_Updated.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1618921/000119312525190603/d87240dex991.htm"
+    ],
+    "limit": "Sycamore-affiliated acquisition of WBA completed August 28 2025; exact later restructuring chain requires confirmation."
+  },
+  {
+    "label": "US CORRECTIONS LLC",
+    "status": "EXECUTIVE_ONLY",
+    "name": "Joel Brasfield",
+    "date": "2025-07-31",
+    "role": "President and general counsel identified in government procurement filing",
+    "sources": [
+      "https://www.mdoc.ms.gov/sites/default/files/Procurement/Agency%20Procurement%20File%20RFx3160007435%20Prisoner%20Transport%20Services.pdf"
+    ],
+    "limit": "No equity ownership established; do not infer from title."
+  },
+  {
+    "label": "HomeWAV, LLC",
+    "status": "MANAGER_ONLY",
+    "name": "Jay Johnson",
+    "date": "2026-03-09",
+    "role": "Manager in Florida foreign registration",
+    "sources": [
+      "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=forl-m17000000525-b6f918bc-0f96-4f9f-adc7-ebd3de34c8b0&inquirytype=EntityName"
+    ],
+    "limit": "Manager is not necessarily a member or beneficial owner."
+  },
+  {
+    "label": "LaSalle Management Company LLC",
+    "status": "DATED_MEMBER_CONTROL",
+    "name": "McConnell Southeast Corrections LLC (50%); P. H. Temple Family Interests LP (50%)",
+    "date": "2025-03-31",
+    "role": "Two equal corporate members identified in federal court's jurisdictional record",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/USCOURTS-gamd-7_23-cv-00024/pdf/USCOURTS-gamd-7_23-cv-00024-5.pdf"
+    ],
+    "limit": "Jurisdictional ruling, not adjudication of fraud or complete beneficial ownership; downstream member structures unverified."
+  },
+  {
+    "label": "LASALLE MGMT CO LLC",
+    "status": "PARENT_CANDIDATE_VENDOR_ALIAS",
+    "name": "LaSalle Management Company LLC",
+    "date": "2025-03-31 court order",
+    "role": "Abbreviated vendor label resembles named legal entity",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/USCOURTS-gamd-7_23-cv-00024/pdf/USCOURTS-gamd-7_23-cv-00024-5.pdf"
+    ],
+    "limit": "Vendor identity requires exact contract or registry join. Do not merge payment label solely by name."
+  },
+  {
+    "label": "LaSalle Corrections, LLC",
+    "status": "TRADE_NAME_DISTINCTION",
+    "name": "LaSalle Management Company LLC (trade-name owner only)",
+    "date": "2025-03-31",
+    "role": "Court distinguishes separate LLC from trade name; defendants described LLC as unused",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/USCOURTS-gamd-7_23-cv-00024/pdf/USCOURTS-gamd-7_23-cv-00024-5.pdf"
+    ],
+    "limit": "Trade-name ownership is not ownership of the separately registered LLC; its membership not disclosed in this order."
+  },
+  {
+    "label": "LaSalle Corrections VI, LLC",
+    "status": "OPERATOR_ONLY",
+    "name": "LaSalle Corrections VI LLC",
+    "date": "FY2025",
+    "role": "Named contracting operator in Winn sheriff audit",
+    "sources": [
+      "https://app.lla.la.gov/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/%24file/00009063.pdf"
+    ],
+    "limit": "Exact member/shareholder chain remains unresolved."
+  },
+  {
+    "label": "WINN CORRECTIONAL CENTER LLC",
+    "status": "OPERATOR_ONLY",
+    "name": "Winn Correctional Center LLC",
+    "date": "2022-06-03",
+    "role": "Owner label on state health establishment permit",
+    "sources": [
+      "https://www.incarcerationtransparency.org/wp-content/uploads/2024/12/2023.03.24-Winn-Parish-BJG-Audit-Duplicate-1.pdf"
+    ],
+    "limit": "Does not identify members; keep separate from LaSalle Corrections VI LLC until verified."
+  },
+  {
+    "label": "Louisiana Workforce, LLC",
+    "status": "HISTORICAL_OWNER",
+    "name": "Paul Perkins",
+    "date": "2008 agreement; 2013-07-24 audit",
+    "role": "Owner named in Louisiana Legislative Auditor investigative report",
+    "sources": [
+      "https://app.lla.state.la.us/PublicReports.nsf/0/0741C3ED8A27102B86257BB000693AFC/%24FILE/0003418B.pdf"
+    ],
+    "limit": "Historical owner only; current ownership unverified. Auditor identified estimated $350,000 of inmate labor supplied contrary to the agreement; audit finding, not adjudicated liability."
+  }
+]

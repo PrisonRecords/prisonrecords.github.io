@@ -1,0 +1,811 @@
+{
+  "baseline_commit": "a26368efb8f3cd13b05369af4d62e1d2e04a2b96",
+  "files": [
+    {
+      "path": "canonical/en/01/video.mp4",
+      "bytes": 2285237,
+      "sha256": "6b39c0ac83cc1d735ecaa98b5337cdad3c60796e86b7cd6fc28537becd56072f",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/en/01/video.mp4"
+    },
+    {
+      "path": "canonical/en/02/video.mp4",
+      "bytes": 1507618,
+      "sha256": "087644719e8ef6dadb0aa710e461a72edbd168387ad440424738d70ccd365d8b",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/en/02/video.mp4"
+    },
+    {
+      "path": "canonical/en/03/video.mp4",
+      "bytes": 2057085,
+      "sha256": "505b8e89597ee888f8d7120b23a8e1d6fdc6ad877b93bd04d60fbeaaf0bd7650",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/en/03/video.mp4"
+    },
+    {
+      "path": "canonical/en/04/video.mp4",
+      "bytes": 3428750,
+      "sha256": "34f4e11d19fa4f80c376eea2bf1c3c8038f46a6d59dc9d502d6a0a3363c75f4d",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/en/04/video.mp4"
+    },
+    {
+      "path": "canonical/en/05/video.mp4",
+      "bytes": 3016062,
+      "sha256": "b39a271957048ea4e2c6fc504d394066e02b6da8de0fe85cd75608ecd6503760",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/en/05/video.mp4"
+    },
+    {
+      "path": "canonical/en/06/video.mp4",
+      "bytes": 2759260,
+      "sha256": "378582e5250af8ef748f429b642acbb82e11b602cf8db389f87bbac2929d7fbc",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/en/06/video.mp4"
+    },
+    {
+      "path": "canonical/en/07/video.mp4",
+      "bytes": 3041229,
+      "sha256": "c5982895928bf06a768ba45966fa0a000ef6391629cf034666b83f050205b026",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/en/07/video.mp4"
+    },
+    {
+      "path": "canonical/en/08/video.mp4",
+      "bytes": 2799981,
+      "sha256": "9700e6cda3da9451682bd257ce4111d0f0f636949662ae1cee3bef18b9e62082",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/en/08/video.mp4"
+    },
+    {
+      "path": "canonical/en/09/video.mp4",
+      "bytes": 2409907,
+      "sha256": "9f1214ab92412c9ef8bd79bebf8f461d1e7a6cb941b647cffadf87594255dc46",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/en/09/video.mp4"
+    },
+    {
+      "path": "canonical/en/10/video.mp4",
+      "bytes": 2824189,
+      "sha256": "73ba2ba8222da4158beb42bd53f85d4b2d2f3a6f26f811654935e541807a1818",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/en/10/video.mp4"
+    },
+    {
+      "path": "canonical/es/01/video.mp4",
+      "bytes": 2528466,
+      "sha256": "067e9446716607bca2382ad8e8006454b28ba246854c45adb57c58a882960766",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/es/01/video.mp4"
+    },
+    {
+      "path": "canonical/es/02/video.mp4",
+      "bytes": 1654402,
+      "sha256": "c9d25884895c428bc5a8774ca219ef94f6acf4e51bf111045532960b5ab8db6a",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/es/02/video.mp4"
+    },
+    {
+      "path": "canonical/es/03/video.mp4",
+      "bytes": 2075808,
+      "sha256": "eb4ecd6e98369fe0236326da5b0484e7e93ee4c87cc1cdb5de4a3105cff020d6",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/es/03/video.mp4"
+    },
+    {
+      "path": "canonical/es/04/video.mp4",
+      "bytes": 3401400,
+      "sha256": "d9f74a6bf988d8792bb08e9319c0ac589ec9d55ad2458ca9d59bd76c5b4ce8d2",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/es/04/video.mp4"
+    },
+    {
+      "path": "canonical/es/05/video.mp4",
+      "bytes": 2964382,
+      "sha256": "10f20f41601d3e82b9b22056ece3467f7cc49ec739abdf2e8c7781471a98dd94",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/es/05/video.mp4"
+    },
+    {
+      "path": "canonical/es/06/video.mp4",
+      "bytes": 2874011,
+      "sha256": "ad04357e74db435cfff77d39a5890944c5e173359a166bb6524a7022b23833b1",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/es/06/video.mp4"
+    },
+    {
+      "path": "canonical/es/07/video.mp4",
+      "bytes": 2832015,
+      "sha256": "f4a6055390f8791e5fc3dab9410ce5845d4adaccb1f92979d58ff07eaf733e3b",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/es/07/video.mp4"
+    },
+    {
+      "path": "canonical/es/08/video.mp4",
+      "bytes": 3063724,
+      "sha256": "676ebf04a18fabfeafda26d040c76fd506f6166efb2e5bf31e48f19241bdd580",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/es/08/video.mp4"
+    },
+    {
+      "path": "canonical/es/09/video.mp4",
+      "bytes": 2475305,
+      "sha256": "394b61d67882771a696e37bbb127e6a2bdc90ea3fc877c645f7c8b758787f0d2",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/es/09/video.mp4"
+    },
+    {
+      "path": "canonical/es/10/video.mp4",
+      "bytes": 3030813,
+      "sha256": "22ed4f3372600a9802ebe387df157c756dc1d91f38ee19e4c61c3ce272988c16",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/canonical/es/10/video.mp4"
+    },
+    {
+      "path": "cases/en/01/video.mp4",
+      "bytes": 2683164,
+      "sha256": "b556c425f81df3ad1e61e90059d3ce42353f3bd0eafcbbe11afb18558f1f1760",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cases/en/01/video.mp4"
+    },
+    {
+      "path": "cases/en/02/video.mp4",
+      "bytes": 2777275,
+      "sha256": "6eb08285dc34ed2f51395d795bcac6b51f4bd667075f66f31825ea4c539924de",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cases/en/02/video.mp4"
+    },
+    {
+      "path": "cases/en/03/video.mp4",
+      "bytes": 2664065,
+      "sha256": "5ac52a1636549ab490d15331afb4b1cf4379d967b084165fbfabb2c0848a5e5e",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cases/en/03/video.mp4"
+    },
+    {
+      "path": "cases/en/04/video.mp4",
+      "bytes": 2709283,
+      "sha256": "0f28c5b6aa8c9f635ae323b44ab32dd50b83311562ac51fb7c1348081198e4f7",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cases/en/04/video.mp4"
+    },
+    {
+      "path": "cases/en/05/video.mp4",
+      "bytes": 2751427,
+      "sha256": "cdc680a2d539fce45081f82eced1a9fdd0b2a86eda0190fb630b33dbb1fc2d4e",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cases/en/05/video.mp4"
+    },
+    {
+      "path": "cases/es/01/video.mp4",
+      "bytes": 2854808,
+      "sha256": "bc989face5afa50d78250df299c21b9a5651aecfd958c94213a1b449af24ffe1",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cases/es/01/video.mp4"
+    },
+    {
+      "path": "cases/es/02/video.mp4",
+      "bytes": 2526264,
+      "sha256": "b4a2282fe607650adbebaa02ef30d1e3c520b772565c8b3a65e017d5c7827a61",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cases/es/02/video.mp4"
+    },
+    {
+      "path": "cases/es/03/video.mp4",
+      "bytes": 2880706,
+      "sha256": "073f28430048f97a92d8b97257248b92b3fe1577d9220968ea76cef19ae9ae02",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cases/es/03/video.mp4"
+    },
+    {
+      "path": "cases/es/04/video.mp4",
+      "bytes": 2634841,
+      "sha256": "5374f738b806c492afda2f3a9da8531262f36e7a74448e477ec224f8c6691e42",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cases/es/04/video.mp4"
+    },
+    {
+      "path": "cases/es/05/video.mp4",
+      "bytes": 2950981,
+      "sha256": "7a4a55a120a248717f25b66fcdafe3c36a637a26b92ab3cddc2caf381cf7a34f",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cases/es/05/video.mp4"
+    },
+    {
+      "path": "course/en/01/video.mp4",
+      "bytes": 2625780,
+      "sha256": "f9f4891f62ace37c20870c40c6d998268c6cb30efdb35100ac7dbf4eee2bf68b",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/01/video.mp4"
+    },
+    {
+      "path": "course/en/02/video.mp4",
+      "bytes": 2261583,
+      "sha256": "37279493d9eefa94d90f01971c3c0ead8dc7cce0dc27db3780dfc54c31e6fa39",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/02/video.mp4"
+    },
+    {
+      "path": "course/en/03/video.mp4",
+      "bytes": 2397222,
+      "sha256": "f0a245144993e63bee4dff387c88be4f4a4fc485c3cdb1d891370a95d202826d",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/03/video.mp4"
+    },
+    {
+      "path": "course/en/04/video.mp4",
+      "bytes": 2097318,
+      "sha256": "529e0147301551d6f710e205f8d2191323d6df3f650e74e33889e2cfc0bbfcee",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/04/video.mp4"
+    },
+    {
+      "path": "course/en/05/video.mp4",
+      "bytes": 2161510,
+      "sha256": "3110af14d18e2c7aa11e07247eaddfecf9c2cb988df765a956ca19e88a0d234d",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/05/video.mp4"
+    },
+    {
+      "path": "course/en/06/video.mp4",
+      "bytes": 2349910,
+      "sha256": "b074732ce41e84dd397988e0957058c192ac6541629182991a4d1541989daa06",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/06/video.mp4"
+    },
+    {
+      "path": "course/en/07/video.mp4",
+      "bytes": 2433267,
+      "sha256": "2c93752a1fdb218a1b3f548a006cbbc8a93fd3691b65485251703d867eff5477",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/07/video.mp4"
+    },
+    {
+      "path": "course/en/08/video.mp4",
+      "bytes": 2587132,
+      "sha256": "1fddae79cc5644cf0b2123a7f268a2854e94c3165acc7736f742b716ccf7d6cd",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/08/video.mp4"
+    },
+    {
+      "path": "course/en/09/video.mp4",
+      "bytes": 2398607,
+      "sha256": "93980265c0f411d09f5f55cc5e847934820f5e2aa2f5c4e36d58a03ad2de1a32",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/09/video.mp4"
+    },
+    {
+      "path": "course/en/10/video.mp4",
+      "bytes": 2684465,
+      "sha256": "6ec648e786fd58372b94205c1d1d7927a5defa1a8aabaca39a9fb8ab17593fcd",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/10/video.mp4"
+    },
+    {
+      "path": "course/en/11/video.mp4",
+      "bytes": 2522581,
+      "sha256": "92e8a84bf5e504fba6722d9ff10f77367036a881d5092481c2b252a853eb77ce",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/11/video.mp4"
+    },
+    {
+      "path": "course/en/12/video.mp4",
+      "bytes": 2742465,
+      "sha256": "6dcc50daa3e35b27ff15cdab8ef2dca5dd5ffe840cfb877b3e18080374a0924b",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/12/video.mp4"
+    },
+    {
+      "path": "course/en/13/video.mp4",
+      "bytes": 2671181,
+      "sha256": "035bcfdf729fe860e0dff13add8645b2a4bc45a8de67deb6c9ba0e69149ce1a0",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/13/video.mp4"
+    },
+    {
+      "path": "course/en/14/video.mp4",
+      "bytes": 2371757,
+      "sha256": "845d33d7e68073861f1119f3277cdaef1342064466bfda2cf93291222c6d1fe3",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/14/video.mp4"
+    },
+    {
+      "path": "course/en/15/video.mp4",
+      "bytes": 2756476,
+      "sha256": "8af1d313012f321c34816019c0024f9e261c36ddc24c5fc7870c94216a3c193d",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/15/video.mp4"
+    },
+    {
+      "path": "course/en/16/video.mp4",
+      "bytes": 2711238,
+      "sha256": "63dbe3e24923c0ba5148e301db53d99f4056fabad5254e1e351120f889ece3d5",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/16/video.mp4"
+    },
+    {
+      "path": "course/en/17/video.mp4",
+      "bytes": 2540784,
+      "sha256": "bf0ad49128a981b0b94ac872d5ac0b76b417804d3eea7a945da141bf5fe10562",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/en/17/video.mp4"
+    },
+    {
+      "path": "course/es/01/video.mp4",
+      "bytes": 2852285,
+      "sha256": "5f8dfac7bc2c2f47dce7d7e5d08bb46067f5e539ebdeedec688891941a7d21d2",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/01/video.mp4"
+    },
+    {
+      "path": "course/es/02/video.mp4",
+      "bytes": 2419018,
+      "sha256": "85c44135cfdf48b0a32279e8207126cb32f2279f3c7ad8035c159419459143df",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/02/video.mp4"
+    },
+    {
+      "path": "course/es/03/video.mp4",
+      "bytes": 2611531,
+      "sha256": "50935ba4de74a168e61792b30b5ed3ae61d379ac98a7453e7c5df34edc219211",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/03/video.mp4"
+    },
+    {
+      "path": "course/es/04/video.mp4",
+      "bytes": 2127888,
+      "sha256": "2b95d1d4afd0d86dd0fa22cc85cd0d5a1260961b56227b4bd611163e6e46c251",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/04/video.mp4"
+    },
+    {
+      "path": "course/es/05/video.mp4",
+      "bytes": 2147263,
+      "sha256": "98f610749d509be4aaf8453aea82c75cd61a936454fe165cee1ad35888a54a18",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/05/video.mp4"
+    },
+    {
+      "path": "course/es/06/video.mp4",
+      "bytes": 2435324,
+      "sha256": "a9793a3de30234bfefe444b4ce8ae5c1f7cf04bba2aaa8bb8288317acb45ec95",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/06/video.mp4"
+    },
+    {
+      "path": "course/es/07/video.mp4",
+      "bytes": 2496099,
+      "sha256": "583a03cf946744bffe4a15f5be2d3bf8ec1218055619b18b2a0fcbf9e1af999c",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/07/video.mp4"
+    },
+    {
+      "path": "course/es/08/video.mp4",
+      "bytes": 2755482,
+      "sha256": "61ed321241e42e7b30b72bbe74bb535b8170cdb01d3fa34dc5585b5fb3aadd91",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/08/video.mp4"
+    },
+    {
+      "path": "course/es/09/video.mp4",
+      "bytes": 2365727,
+      "sha256": "75368c697e1dd20e20a3d15d154893b59647cddf751038e81ee583752bbbbf5b",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/09/video.mp4"
+    },
+    {
+      "path": "course/es/10/video.mp4",
+      "bytes": 2771210,
+      "sha256": "cf00c1e3620c8c01bb97db060acbbdb4d3433ca73d92f81fbd1fab9ea3d4f02c",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/10/video.mp4"
+    },
+    {
+      "path": "course/es/11/video.mp4",
+      "bytes": 2555778,
+      "sha256": "693235359774de18d93de6061094c6825c069ebc2a97e574c5f59880a73654c9",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/11/video.mp4"
+    },
+    {
+      "path": "course/es/12/video.mp4",
+      "bytes": 2785292,
+      "sha256": "a5053bd4b9a08aa24e1a3f785403322c3ad391a9b7da0b30d08186b816c1f246",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/12/video.mp4"
+    },
+    {
+      "path": "course/es/13/video.mp4",
+      "bytes": 2887974,
+      "sha256": "03ea10f5dff7f4fb4deaab472cb1f4fd3c46e97bf9152564b8a17aa772c35194",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/13/video.mp4"
+    },
+    {
+      "path": "course/es/14/video.mp4",
+      "bytes": 2600365,
+      "sha256": "5bc3b84694b318b034091288eaead42046685a488eb66ba3e564a9ce5a8a1421",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/14/video.mp4"
+    },
+    {
+      "path": "course/es/15/video.mp4",
+      "bytes": 2986432,
+      "sha256": "dbf2465cb8c3586eaa53b5431f756c9061776872bddc87b28f095a8f9c94d78e",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/15/video.mp4"
+    },
+    {
+      "path": "course/es/16/video.mp4",
+      "bytes": 2827804,
+      "sha256": "cc7361b70415a58d86d7c1bf25bc8656bc983058c749354b954c3f077a7a2adb",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/16/video.mp4"
+    },
+    {
+      "path": "course/es/17/video.mp4",
+      "bytes": 2539288,
+      "sha256": "45a6fb1a991e1cff847f617b2e45f39e6e81971822b1587edbcd60c30c50d9f0",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/course/es/17/video.mp4"
+    },
+    {
+      "path": "cuts/empire/en-short.mp4",
+      "bytes": 10601158,
+      "sha256": "4c7dcb952aa44791b0a485a155382c7bdd6d1f1a9c58a6d5d030fefbb7031e6e",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cuts/empire/en-short.mp4"
+    },
+    {
+      "path": "cuts/empire/en.mp4",
+      "bytes": 26845951,
+      "sha256": "458f873a3e2ac7d648151a881d4a661ec2ad0dba572f4b209a009d575a2ba308",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cuts/empire/en.mp4"
+    },
+    {
+      "path": "cuts/empire/es-short.mp4",
+      "bytes": 11038864,
+      "sha256": "46160e16568f00fd117bec043020257bf6e01466bc3cb4842b83d6e78ea67d67",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cuts/empire/es-short.mp4"
+    },
+    {
+      "path": "cuts/empire/es.mp4",
+      "bytes": 27491650,
+      "sha256": "36f8e96ff3316a61987239712f33f881ac7c10b0044481cfe2a799c411ff6098",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cuts/empire/es.mp4"
+    },
+    {
+      "path": "cuts/main-20261202/en.mp4",
+      "bytes": 15764783,
+      "sha256": "40b5a1a3f2010f8926d61d0aa4e2957c2054dfc556a64d46f087e29176a63f24",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cuts/main-20261202/en.mp4"
+    },
+    {
+      "path": "cuts/main-20261202/es.mp4",
+      "bytes": 15962997,
+      "sha256": "99ecc0128a6a8560815275f41fa794517a210f186dcda422350136ba5f3dc0f4",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/cuts/main-20261202/es.mp4"
+    },
+    {
+      "path": "es/media/ethics-quick.mp4",
+      "bytes": 7452536,
+      "sha256": "334c0a9621cfe07bb58fc83dcd3a471d99ec33380adcb80d6bd4906fa90d2439",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/ethics-quick.mp4"
+    },
+    {
+      "path": "es/media/ethics.mp4",
+      "bytes": 18206604,
+      "sha256": "07deb1c723393ac6205bc3fe443defc56af23475b9e77bdd3cecf21eedacce21",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/ethics.mp4"
+    },
+    {
+      "path": "es/media/feature-part-1.mp4",
+      "bytes": 27701573,
+      "sha256": "3cb95ffc654d7a79eb9f6c1a0a09d86f103f486354219f055f151a2791e70755",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/feature-part-1.mp4"
+    },
+    {
+      "path": "es/media/feature-part-2.mp4",
+      "bytes": 25299899,
+      "sha256": "e9845d3660c8f6f32a4af7f7d6d387e02cf75dd8bed2c591a3dd983c3cf9d088",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/feature-part-2.mp4"
+    },
+    {
+      "path": "es/media/feature.mp4",
+      "bytes": 51775341,
+      "sha256": "617d39da5c87a9d2e981dccafb2434325c703738b83bc920a02a0d3104539f08",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/feature.mp4"
+    },
+    {
+      "path": "es/media/history-quick.mp4",
+      "bytes": 6827197,
+      "sha256": "3de59778875b88d4a4d80009864987731e81aac796744f195fe074aaf302570b",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/history-quick.mp4"
+    },
+    {
+      "path": "es/media/history.mp4",
+      "bytes": 28669000,
+      "sha256": "8e9aaa66f9c190fd7e66ab9d0c22dc8a909517321d84649bb9bab9e6bd464114",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/history.mp4"
+    },
+    {
+      "path": "es/media/money-fee.mp4",
+      "bytes": 5464799,
+      "sha256": "40da906f68c912b2e29344bbfa7e770669cdbd3caa4e5cd8fb8476c521bc5d2f",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/money-fee.mp4"
+    },
+    {
+      "path": "es/media/money-quick.mp4",
+      "bytes": 7642306,
+      "sha256": "2543c0ad41dd2287519e553be263e1c32f2068ffaa4ef20079d6fbf7346039cd",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/money-quick.mp4"
+    },
+    {
+      "path": "es/media/money.mp4",
+      "bytes": 32616230,
+      "sha256": "7432932a6f19d5c78b8da53ff6338782c7cf7927b0e403704dfdfdaa31190cc1",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/money.mp4"
+    },
+    {
+      "path": "es/media/union-quarter.mp4",
+      "bytes": 7540101,
+      "sha256": "ead4424de5964b29fa9540c9041d93eadcc06d46393bca05233ceae3775417fc",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/es/media/union-quarter.mp4"
+    },
+    {
+      "path": "landry/en/01/video.mp4",
+      "bytes": 3049985,
+      "sha256": "d420a36514ecc7d4c203eb01ef5c509db0c40470f23c333d53761a804d67cc2f",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/en/01/video.mp4"
+    },
+    {
+      "path": "landry/en/02/video.mp4",
+      "bytes": 3147246,
+      "sha256": "42bdd810fd00ba519ebb3c3eaaa3ed816d72dfaace0b71bc537679d79f247359",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/en/02/video.mp4"
+    },
+    {
+      "path": "landry/en/03/video.mp4",
+      "bytes": 2991644,
+      "sha256": "d250cda0ec6b9057685ec4fe38074efe983a73146d7c11cc7c53aafb8c02bbed",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/en/03/video.mp4"
+    },
+    {
+      "path": "landry/en/04/video.mp4",
+      "bytes": 3054661,
+      "sha256": "48a1d64aee232537f6f130b2e568f2ac1644473384e65d13b964f0dde659f958",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/en/04/video.mp4"
+    },
+    {
+      "path": "landry/en/05/video.mp4",
+      "bytes": 2890044,
+      "sha256": "c4d8ea44307f4beecd1db9ddaeba28dc4ac5ebe2fc326872689dffe911d2f0fa",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/en/05/video.mp4"
+    },
+    {
+      "path": "landry/en/06/video.mp4",
+      "bytes": 3066588,
+      "sha256": "254750af7ea591871405f32dc8a6bcf872bc1a64de67b7732fe65e6fb4083dfa",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/en/06/video.mp4"
+    },
+    {
+      "path": "landry/en/07/video.mp4",
+      "bytes": 2876324,
+      "sha256": "a5279c9b264670c85c615dcdfabda2f0cd01892bf9616682153352d7c3b6de93",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/en/07/video.mp4"
+    },
+    {
+      "path": "landry/es/01/video.mp4",
+      "bytes": 3117156,
+      "sha256": "91292ad16ab2a57995937d949d61945547e6b172b05f0ecc0e3a9a7fb83769fd",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/es/01/video.mp4"
+    },
+    {
+      "path": "landry/es/02/video.mp4",
+      "bytes": 3153222,
+      "sha256": "f7da873e15437ef852b18241d983b2605bcf0821fd97e402e50c522be6fd768b",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/es/02/video.mp4"
+    },
+    {
+      "path": "landry/es/03/video.mp4",
+      "bytes": 3121641,
+      "sha256": "77671b79ce977ab84285700264c58382da5fb712c88826e741283785f91a43fa",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/es/03/video.mp4"
+    },
+    {
+      "path": "landry/es/04/video.mp4",
+      "bytes": 3083813,
+      "sha256": "a6c588da1f7abe16b9b35012d1998857e75efd70991fe638a28688eb71542157",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/es/04/video.mp4"
+    },
+    {
+      "path": "landry/es/05/video.mp4",
+      "bytes": 2979407,
+      "sha256": "fd0f1fcaa14337d2c270bf792a519afa0b89fb160db854298f98a4390e3ff1b5",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/es/05/video.mp4"
+    },
+    {
+      "path": "landry/es/06/video.mp4",
+      "bytes": 3040916,
+      "sha256": "b4de6d79a40aac550739f2423a7c66fe2e3b31fa376b94ddff1f6ee567d58ee4",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/es/06/video.mp4"
+    },
+    {
+      "path": "landry/es/07/video.mp4",
+      "bytes": 2999682,
+      "sha256": "e00607e898c4e238af9ff78776b38e7bfab24d6c0db88d919e8c55c9974f929f",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/landry/es/07/video.mp4"
+    },
+    {
+      "path": "money-fee.mp4",
+      "bytes": 4560947,
+      "sha256": "6148ea20e4bdf28577a80145afae108350e4574ac14e67dc7949d374c35e0203",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/money-fee.mp4"
+    },
+    {
+      "path": "oversight/en/01/video.mp4",
+      "bytes": 2799874,
+      "sha256": "126a4d88eb3adb0e8b12b754dbfb21c2538f09e042018dfb5584617b132b0a61",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/oversight/en/01/video.mp4"
+    },
+    {
+      "path": "oversight/en/02/video.mp4",
+      "bytes": 3052359,
+      "sha256": "67063ac2fe21406a9eac863664658526620d983081796a709b007200303358ac",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/oversight/en/02/video.mp4"
+    },
+    {
+      "path": "oversight/en/03/video.mp4",
+      "bytes": 2917287,
+      "sha256": "38a42725fcd993ba0e9fe619467eb1c4ae25858216abe3d8e03a26ac547483f0",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/oversight/en/03/video.mp4"
+    },
+    {
+      "path": "oversight/es/01/video.mp4",
+      "bytes": 2692184,
+      "sha256": "8442edbd93ad03fba2620213c54be4d4ae42fed506fc0fd7c5fc15c2e1867bdd",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/oversight/es/01/video.mp4"
+    },
+    {
+      "path": "oversight/es/02/video.mp4",
+      "bytes": 2776927,
+      "sha256": "6c0714537445ab361630977b59f64e22a162e8fa6c1efd8970a00e11761a0fdc",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/oversight/es/02/video.mp4"
+    },
+    {
+      "path": "oversight/es/03/video.mp4",
+      "bytes": 2718101,
+      "sha256": "f609874dd8509202c36e7c5db4f45839e98758f88aeafc6de3eaa6d45ad7954b",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/oversight/es/03/video.mp4"
+    },
+    {
+      "path": "power/en/01/video.mp4",
+      "bytes": 2871022,
+      "sha256": "4f4bcc37ca6633814733c7b02682fb9fc09ee376d9e52c34fd1b877bcd15c875",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/power/en/01/video.mp4"
+    },
+    {
+      "path": "power/en/02/video.mp4",
+      "bytes": 2895699,
+      "sha256": "1f38b6c1eeefb52b2e42fc60a1e3aef6aff834cc486af118e6dcb2508359e69a",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/power/en/02/video.mp4"
+    },
+    {
+      "path": "power/en/03/video.mp4",
+      "bytes": 2707138,
+      "sha256": "b91abc81ce3ad64ccb18d1077cbc7cfa904cf0f9d9ae9c6ec5038fa6190a7f8b",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/power/en/03/video.mp4"
+    },
+    {
+      "path": "power/es/01/video.mp4",
+      "bytes": 2644144,
+      "sha256": "e34ff1af9b4bea457e8af166655c39ab296f2c255cfcb54cdd0e6249e453c7df",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/power/es/01/video.mp4"
+    },
+    {
+      "path": "power/es/02/video.mp4",
+      "bytes": 2526393,
+      "sha256": "c234cb6674873b3e15a9c20553eebe79c1b7151677d0655df4987da9f7242bc3",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/power/es/02/video.mp4"
+    },
+    {
+      "path": "power/es/03/video.mp4",
+      "bytes": 2560825,
+      "sha256": "99e8127dd353db1ddc284b3bf11a9032bbb377bdca9ccd5bba4c5da741733225",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/power/es/03/video.mp4"
+    },
+    {
+      "path": "revised/en/01/video.mp4",
+      "bytes": 7841998,
+      "sha256": "13a2ebbdfd2be7158caf2f2dbcb2ad789602f392567e4989de835f22af295971",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/revised/en/01/video.mp4"
+    },
+    {
+      "path": "revised/en/02/video.mp4",
+      "bytes": 13874097,
+      "sha256": "5bd67b7a9a7944813fcc9bef99a809beeaecaa3d56eb6bc587751c1dedebdf6d",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/revised/en/02/video.mp4"
+    },
+    {
+      "path": "revised/en/03/video.mp4",
+      "bytes": 52274131,
+      "sha256": "4f8d3168aa6709d7f1e6dc527536af1bca6c0d77f784c9ed2844758cb6edd64e",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/revised/en/03/video.mp4"
+    },
+    {
+      "path": "revised/es/01/video.mp4",
+      "bytes": 7883521,
+      "sha256": "d435b3a34991688aace32523769650f5f03684c6e7af430a2748b5f9bf5e3c69",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/revised/es/01/video.mp4"
+    },
+    {
+      "path": "revised/es/02/video.mp4",
+      "bytes": 13959551,
+      "sha256": "40722326de6cd08fb3d5b72359214935d804dfe9ece72691b59391951c8554e5",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/revised/es/02/video.mp4"
+    },
+    {
+      "path": "revised/es/03/video.mp4",
+      "bytes": 53725694,
+      "sha256": "605d03ed0c9bc7f8e26446e45d864f979b54b36b8d9293895a77c0e70686dab4",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/revised/es/03/video.mp4"
+    },
+    {
+      "path": "union-quarter.mp4",
+      "bytes": 6529437,
+      "sha256": "724c48ff8a278ad193af2338c31976ce29f98f19a32a56f6f36eccaddef5e663",
+      "status": "retained independently in repository",
+      "raw_url": "https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/a26368efb8f3cd13b05369af4d62e1d2e04a2b96/union-quarter.mp4"
+    }
+  ],
+  "note": "Public video/audio objects are indexed by exact commit and retained, not duplicated in evidence ZIPs."
+}

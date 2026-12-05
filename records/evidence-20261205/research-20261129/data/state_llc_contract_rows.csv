@@ -1,0 +1,31 @@
+queried_contractor,status_filter,agency,begin_date,end_date,document_type,status,amount,contract_id,contract_number,detail_action
+GEO RE-ENTRY SERVICES LLC,E,CORR-ADMINISTRATION (HEADQUARTERS),2015-02-01,2015-09-30,SOCIAL SERVICES CONTRACT-CFMS,Expired,266666.66,,734349,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Administration,2021-08-10,2024-08-09,Social Services,Expired,1350000.0,,2000598092,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Administration,2021-08-10,2024-08-09,Social Services,Expired,1350000.0,,2000598094,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Administration,2021-12-01,2024-11-30,Social Services,Expired,4482000.0,,2000627912,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Administration,2024-08-10,2024-11-30,Social Services,Expired,300000.0,,2000860163,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Administration,2024-12-01,2025-10-31,Social Services,Expired,12517032.0,,2000894546,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2016-02-01,2018-06-30,Social Services,Expired,1087500.0,,2000200633,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2016-03-01,2016-05-31,Social Services,Expired,101000.0,,2000166768,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2016-09-01,2019-08-31,Social Services,Expired,1283333.0,,2000214846,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2017-04-15,2017-05-15,Social Services,Expired,101000.0,,2000258586,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2018-04-01,2018-06-30,Social Services,Expired,156630.0,,2000334458,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2018-07-01,2018-09-30,Social Services,Expired,137700.0,,2000353813,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2018-07-01,2018-09-30,Social Services,Expired,156630.0,,2000353792,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2018-10-01,2018-11-30,Social Services,Expired,91800.0,,2000378711,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2018-10-01,2018-11-30,Social Services,Expired,104420.0,,2000378725,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2018-12-01,2021-11-30,Social Services,Expired,5400000.0,,2000379339,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2019-09-01,2019-09-30,Social Services,Expired,37500.0,,2000439597,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2019-10-01,2022-09-30,Social Services,Expired,1350000.0,,2000448810,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2019-12-02,2022-09-30,Social Services,Expired,1350000.0,,2000448842,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Adult Probation and Parole,2022-10-01,2024-11-30,Social Services,Expired,2988000.0,,2000697837,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Corrections - Administration,2013-03-01,2016-02-29,Professional Contract,Expired,1200000.0,,2000123791,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Corrections - Administration,2015-02-01,2016-01-31,Social Services,Expired,529166.66,,2000117137,expiredContractDetails.cfm
+GEO RE-ENTRY SERVICES LLC,E,DOC Corrections - Administration,2015-04-01,2018-03-31,Social Services,Expired,3221855.0,,2000124182,expiredContractDetails.cfm
+WELLPATH LLC,E,OJJ Office of Juvenile Justice,2016-09-01,2019-08-31,Social Services,Expired,25940305.0,,2000230968,expiredContractDetails.cfm
+WELLPATH LLC,E,OJJ Office of Juvenile Justice,2019-09-01,2020-08-31,Consulting Contract,Expired,8735863.0,,2000420638,expiredContractDetails.cfm
+WELLPATH LLC,E,OJJ Office of Juvenile Justice,2020-09-01,2023-08-31,Consulting Contract,Expired,28784279.32,,2000544683,expiredContractDetails.cfm
+WELLPATH LLC,E,OJJ Office of Juvenile Justice,2023-09-01,2024-08-31,Consulting Contract,Expired,12350943.0,,2000803432,expiredContractDetails.cfm
+WELLPATH LLC,E,OJJ Office of Juvenile Justice,2024-09-01,2025-02-28,Consulting Contract,Expired,6515885.1,,2000887655,expiredContractDetails.cfm
+WELLPATH LLC,E,OJJ Office of Juvenile Justice,2025-03-01,2025-08-31,Consulting Contract,Expired,6901578.0,,2000931512,expiredContractDetails.cfm
+WELLPATH LLC,A,OJJ Office of Juvenile Justice,2025-09-01,2028-08-31,Consulting Contract,Active,43172580.96,114069,,contractDetails.cfm

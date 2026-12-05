@@ -1,0 +1,17 @@
+measure,value,unit,period,evidence_stage,source_id
+Black share of Louisiana correctional population,64.3,percent,2025-12-31,official demographic snapshot,la-demographics
+Black US jail incarceration rate,566,"per 100,000 residents",midyear 2024,official national statistic,bjs-demographics
+White US jail incarceration rate,149,"per 100,000 residents",midyear 2024,official national statistic,bjs-demographics
+CoreCivic Safety revenue per compensated day,110.19,USD,FY2025,segment disclosure,corecivic
+CoreCivic Safety expense per compensated day,84.49,USD,FY2025,segment disclosure,corecivic
+CoreCivic Safety facility income per compensated day,25.7,USD,FY2025,segment disclosure,corecivic
+San Luis operator incentive,20,USD per detainee-day,2019 agreement restatement 2025,conditional draft term,san-luis
+San Luis city incentive,5,USD per detainee-day,2019 agreement restatement 2025,conditional draft term,san-luis
+San Luis operator loss carryforward,4408781,USD,2025 forbearance,agreed amount in packet,san-luis
+Texas vendor-owned replacement construction,300000000,USD,2025,fiscal projection,texas-fiscal-note
+Texas state-owned facility transitions,7,facilities,2025-09-01,agency notice,texas-transition
+Texas contract prisons strategy actual,99452226,USD,FY2025,reported expenditure,texas-operating-budget
+Texas contract prisons strategy budget,8935200,USD,FY2026,"budget, not actual",texas-operating-budget
+Arizona healthcare incremental appropriation,46311500,USD,FY2027,appropriation; contract conditions,arizona-health
+Louisiana good-time change fiscal impact minimum,5000000,USD,FY2026,fiscal projection,louisiana-good-time
+Georgia private capacity expansion,500,beds,FY2026,conference version,georgia-budget

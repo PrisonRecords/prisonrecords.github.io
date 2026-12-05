@@ -1,0 +1,49 @@
+{
+  "format": "prisonrecords-public-evidence-index-v3",
+  "baseline_commit": "a26368efb8f3cd13b05369af4d62e1d2e04a2b96",
+  "coverage_scope": "All pinned publicly published files and pre-reviewed public research packet are indexed, plus this explicit graph update. Source-level overlap is not proof that every private return has completed claim-by-claim admission. No private raw records or contact directory included.",
+  "public_repository_objects": 1389,
+  "indexed_media_objects": 115,
+  "mp4_objects": 115,
+  "packaged_files": 1562,
+  "archives": [
+    {
+      "name": "PrisonRecords-Evidence-20261205-part01.zip",
+      "files": 1157,
+      "bytes": 89884734,
+      "sha256": "c3b52b05469b89af89dc838e98793ba13e3a2152d56d3d9df9077ac76f91f69e"
+    },
+    {
+      "name": "PrisonRecords-Evidence-20261205-part02.zip",
+      "files": 342,
+      "bytes": 72843433,
+      "sha256": "b9581e26217f8673bd71468bd67cd04072f770ca2b9f4bb2283542c82f4a56c0"
+    },
+    {
+      "name": "PrisonRecords-Evidence-20261205-part03.zip",
+      "files": 63,
+      "bytes": 20963229,
+      "sha256": "82ba6f89f1826a576e42e0100f1c01941f1af5762bbb2cdcd0efa5845a86651b"
+    }
+  ],
+  "graph": {
+    "cards": 673,
+    "edges": 1017,
+    "ledger": 4887,
+    "routes": 74
+  },
+  "expanded_packet": {
+    "edition": "2026-11-29 expanded",
+    "sha256": "d96d54014e0cba13942d57c244b077a1143bc8d76f6193db9cd66cea7fd26b59",
+    "pdf_excerpts": 198,
+    "data_tables": 53,
+    "data_rows_including_overlaps": 46828,
+    "cataloged_source_references": 290,
+    "manifest_members": 280
+  },
+  "prior_evidence_unchanged": true,
+  "internal_return_audit": {
+    "directories_examined": 82,
+    "claim_level_admission_complete": false
+  }
+}

@@ -1,0 +1,499 @@
+[
+  {
+    "id": "history-and-demographics",
+    "title": "History and demographics",
+    "evidence_type": "Historical comparison; official aggregate statistics",
+    "finding": "Convict leasing historically linked imprisonment and public/private income in a racially discriminatory legal system. Contemporary aggregate detention data show racial disparities; this is the context for the title, not a finding that a specific contractor caused those disparities.",
+    "details": [
+      "Louisiana correctional population 64.3% Black, December 2025 (Senate presentation, original PDF34).",
+      "National 2024 midyear jail rates: 566 per 100,000 Black residents and 149 per 100,000 White residents (BJS, published September 2026)."
+    ],
+    "source_ids": [
+      "loc-history",
+      "nps-history",
+      "la-demographics",
+      "bjs-demographics",
+      "additional-bjs-2023",
+      "additional-history"
+    ],
+    "data_files": [
+      "data/national_and_historical_measures.csv"
+    ],
+    "interpretive_limits": "Historical analogy is an editorial argument. The historical regime and modern contracts are not legally identical; no contractor-specific causal racial effect is established."
+  },
+  {
+    "id": "capacity-allocation",
+    "title": "Capacity allocation",
+    "evidence_type": "Competing court pleadings; audited revenue category",
+    "finding": "Both pleadings in Natchitoches case C-96652 acknowledge a reservation of 102 beds for local detainees. The defense acknowledges local overflow is housed elsewhere. This makes the allocation of custody and fiscal responsibility a concrete public dispute.",
+    "details": [
+      "Petition filed August 13, 2026, PDF19–20, paragraphs 81–94; answer filed October 14, 2026, printed pp13–14, 17–19.",
+      "The petition alleges outside rates over $70 and up to $100; the answer denies arbitrage and asserts a negotiated $26.39 local rate and no receipts from the private management company.",
+      "FY2025 Sheriff statement, PDF17/44: detention-center revenue $1,485,757; inmate fees and commissions $64,717."
+    ],
+    "source_ids": [
+      "natch-petition",
+      "natch-answer",
+      "natchitoches-parish-sheriff-fy2025"
+    ],
+    "data_files": [],
+    "interpretive_limits": "Pleadings are competing positions, not a judgment. The FY2025 account spans pre- and post-transition periods; no operator-derived receipt is inferred from the aggregate revenue line."
+  },
+  {
+    "id": "occupancy-and-sponsorship",
+    "title": "Occupancy and sponsorship",
+    "evidence_type": "Audited contract description; corporate financial disclosures",
+    "finding": "Detainee-linked institutional fees and occupancy-based contractor compensation are documented financial mechanisms.",
+    "details": [
+      "Winn FY2025, Note 21, PDF42: LaSalle Corrections VI LLC manages operations and accounting, pays a detainee-based sponsor fee and reimburses staff wages and benefits.",
+      "Winn PDF19,44–45: $64,986,367 maintenance revenue and matched expenditure; separate $1,118,700 correction-center fee category; $6,772,870 ordinary budget-basis revenue.",
+      "CoreCivic FY2025 Safety: $110.19 revenue, $84.49 expense and $25.70 facility operating income per compensated day; 23.3% facility operating margin. GEO describes occupancy-based and some minimum-payment terms."
+    ],
+    "source_ids": [
+      "winn-parish-sheriff-fy2025",
+      "corecivic",
+      "geo",
+      "jackson-parish-sheriff-fy2025"
+    ],
+    "data_files": [
+      "data/institutional_accounting_observations.csv",
+      "data/lasalle_district_annual_funds.csv"
+    ],
+    "interpretive_limits": "Institutional revenue is not personal compensation; exact Winn fee composition remains unisolated. Segment income is not facility-specific net profit or an individual contract rate."
+  },
+  {
+    "id": "corporate-architecture",
+    "title": "Corporate architecture",
+    "evidence_type": "Court orders; dated public meeting minutes",
+    "finding": "William (Billy) McConnell's public business role and the relationships between LaSalle operating entities and shared-service companies are documented in litigation and government records.",
+    "details": [
+      "Wooten Doc.86, March 31, 2025, PDF10–15,24,27: separate entities, shared trade name, public executive testimony, shared administrative services; personal-jurisdiction dismissal.",
+      "Barahona Doc.81, March 31, 2025, PDF12–15: two equal corporate members of LaSalle Management; LaSalle Southeast pays a management fee for support.",
+      "Moore Doc.756, June 17, 2026: jury finding of single integrated enterprise for LaSalle Management and Richwood; $42.75m initial award, later remittitur proceedings. Gilbert Doc.105, September 28, 2026: specified corporate claims and entity discovery permitted; other claims dismissed.",
+      "Union September 19, 2019 minutes, PDF2: reported LaSalle/Correct affiliation and bundled commercial proposal."
+    ],
+    "source_ids": [
+      "wooten",
+      "barahona",
+      "moore",
+      "gilbert",
+      "appeal-moore",
+      "union-sep2019",
+      "hunterbrook",
+      "additional-mc-contract-2015",
+      "additional-mc-parker-2015"
+    ],
+    "data_files": [
+      "data/corporate_identity_register.csv",
+      "data/institutional_business_relationships.csv"
+    ],
+    "interpretive_limits": "The legal decisions are case-specific, and appellate disposition is not verified. No blanket enterprise liability, personal culpability, intercompany fee amount or illicit profit is established. The reported nearly 80 entities, exact ICE 47 original contract and Arkansas ownership application remain separate source-recovery leads."
+  },
+  {
+    "id": "inmate-derived-funds",
+    "title": "Inmate-derived funds",
+    "evidence_type": "Public authorizations; audited balances and historical findings",
+    "finding": "Inmate-related receipts can be directed to support public detention operating expenses. The Union records document transfers and an accounting reimbursement formula; historical audit exceptions establish a need for transaction controls.",
+    "details": [
+      "Union November 5, 2024: $320,890.53 authorization. December 3: $321,890.53 reported receipt. Year-end named internal receipts $332,890.53; audited separately classified transfer $85,338.",
+      "FY2025 welfare transfer $138,546. January 20, 2026: $190 per average participant-month; August 11, 2026: 25% of invoice authorized for reimbursement.",
+      "2002 AUP PDF3: $6,180.02 inmate-bank shortage; erroneous excessive commissary settlement. 2016 Legislative Auditor reported 257 monitoring findings, including 36 financial, and inadequate follow-up; also estimated $12.1m annual state savings and lower observed recidivism."
+    ],
+    "source_ids": [
+      "union-nov2024-finance",
+      "union-dec2024-finance",
+      "union-audit-2023",
+      "union-audit-2024",
+      "union-audit-2025",
+      "union-jan2026",
+      "union-aug2026",
+      "union-budget-2024",
+      "union-budget-2026",
+      "historical-updc-aup-2002",
+      "st-tammany-parish-sheriff-fy2025",
+      "lla-2016-twp",
+      "additional-union-2024-11-dc",
+      "additional-union-2018-05-dc"
+    ],
+    "data_files": [
+      "data/union_welfare_fund.csv",
+      "data/union_fy2024_reconciliation.csv",
+      "data/union_fy2025_reconciliation.csv",
+      "data/union_financial_events.csv",
+      "data/union_historical_welfare_findings.csv",
+      "data/reported_fund_routes.csv",
+      "data/twp_2015_provider_cohort.csv",
+      "data/accounting_engagements.csv"
+    ],
+    "interpretive_limits": "Separate inmate trust liabilities, welfare profits and interfund transfers. Source-to-recipient and journal adjustment tests remain open. The $235,552.53 authorization/classified-transfer difference is not a cash-loss figure."
+  },
+  {
+    "id": "fiscal-dependence",
+    "title": "Fiscal dependence",
+    "evidence_type": "Management forecast; subsequent audited accounts and AUPs",
+    "finding": "Catahoula's FY2024 financial statements explicitly link projected detention and work-release expansion to deficit recovery. The FY2025 accounts improved, while actual expansion receipts are not separately reported.",
+    "details": [
+      "FY2024 Note 18, PDF47: $1,996,907 fund loss; TWP expansion forecast $1,234,720 and youthful-offender housing $1,386,000.",
+      "FY2025 fund change +$244,707; correctional intergovernmental revenue +$882,501; telephone/commissary +$534,494.",
+      "FY2025 closing fund balance differs by $56,242 between Statements C/D and E; near the $56,243 prior-period adjustment.",
+      "FY2022–24 selected trust-account deficiencies recur; FY2025 selected tests improved."
+    ],
+    "source_ids": [
+      "catahoula-fy2024",
+      "catahoula-parish-sheriff-fy2025",
+      "catahoula-aup-2022",
+      "catahoula-aup-2023",
+      "catahoula-aup-2024",
+      "catahoula-aup-2025"
+    ],
+    "data_files": [
+      "data/catahoula_fiscal_comparison.csv",
+      "data/catahoula_aup_comparison.csv",
+      "data/catahoula_trust_account_report_index.csv"
+    ],
+    "interpretive_limits": "Forecasts are not realized revenue. Government-wide net position and fund balance are different bases; FY2025 fund statement difference needs reconciliation, not a presumption of missing cash."
+  },
+  {
+    "id": "independent-oversight",
+    "title": "Independent oversight",
+    "evidence_type": "Public approvals; independent reviews, compilation and selected tests",
+    "finding": "Jackson E-911 has a documented same-year administrative-service authorization and independent review by the Folden firm. Later compilation expressly disclosed non-independence. Union separately engaged bookkeeping and assurance providers.",
+    "details": [
+      "January 27, 2021 board approved withholding deposits and tax filings. FY2021 independent review issued June 3, 2022; FY2022–23 reviews; different firm FY2024; FY2025 compilation May 15, 2026, with disclosed non-independence.",
+      "FY2025 E-911 reported revenue and other sources $195,759; review threshold comparison is not proof of understatement. FY2023 $349,900 government-wide expense is not a $350,000 deficit.",
+      "64 sheriff reports, 32 firm groups, 34 screened firm patterns including Folden and Maxwell; no matching business label in 389,406 retained state expenditure postings."
+    ],
+    "source_ids": [
+      "e911-2021-minutes",
+      "e911-2021",
+      "e911-2022",
+      "e911-2023",
+      "e911-2024",
+      "e911-2025",
+      "union-budget-2019",
+      "union-apr2024",
+      "union-audit-2023",
+      "union-audit-2024",
+      "union-audit-2025",
+      "union-feb2025",
+      "union-mar2025-finance",
+      "lla-reporting",
+      "la-cpa-law",
+      "checkbook"
+    ],
+    "data_files": [
+      "data/jackson_e911_financial_series.csv",
+      "data/sheriff_assurance_roster.csv",
+      "data/state_auditor_payment_name_matches.csv",
+      "data/union_control_findings.csv",
+      "data/union_2026_fee_ledger.csv",
+      "data/sheriff_reported_cost_rows.csv",
+      "data/accounting_engagements.csv"
+    ],
+    "interpretive_limits": "A compilation may disclose non-independence and is not independent assurance. Actual administrative authority and contemporaneous safeguards remain unknown. State payment screen does not cover local or private AP; do not attribute an unidentified contracted CPA finding to Folden."
+  },
+  {
+    "id": "procurement",
+    "title": "Procurement",
+    "evidence_type": "Government solicitation and commission approval; expense series",
+    "finding": "Separate Union commissary and food-service decisions establish a dated procurement sequence and an observed change in the food expenditure object.",
+    "details": [
+      "August 2024 RFP: commissary/JMS. January 14, 2025: commissary selection after five named proposals. February 25: separate food solicitation authorized. March 25: direct inquiry followed by conditional food contract approval.",
+      "Quoted rates $1.51 per meal at population 276+; $1.75 below 250. Middle band and full service scope unknown.",
+      "July–December 2024 $281,241.96 vs 2025 $386,247.24 (+37.34%); January–October 2026 vs 2025 +15.84%; July–October 2026 vs 2025 −6.85%."
+    ],
+    "source_ids": [
+      "union-sep2019",
+      "union-rfp2024",
+      "union-jan2025",
+      "union-feb2025",
+      "union-mar2025"
+    ],
+    "data_files": [
+      "data/union_monthly_costs.csv",
+      "data/union_comparable_cost_windows.csv",
+      "data/union_ytd_bridges.csv",
+      "data/union_cost_windows.csv"
+    ],
+    "interpretive_limits": "Food categories are not vendor receipts. The 2019 reported $2.12/day baseline does not reconcile with the disclosed expense, days and population. Actual terms, meal counts, delivery and settlements determine like-for-like cost."
+  },
+  {
+    "id": "financial-perimeter",
+    "title": "Financial perimeter",
+    "evidence_type": "Signed selected ledger; source row locators; reproducible aggregation",
+    "finding": "The retained state financial extracts establish the magnitude of recorded public expenditure and the limits of payee visibility, not a statewide loss.",
+    "details": [
+      "38,264 selected postings, 777 exact vendor labels, $321,380,214.37 net; $322,649,985.15 positive entries and −$1,269,770.78 negative entries.",
+      "Housing account $1,180,659,873.13; 63 named parish recipient groups $992,032,611.01; residual $188,627,262.12. Housing and LLC extracts overlap.",
+      "38,173 rows with invoice identifiers; 91 missing both invoice and date; 30 repeated full signatures, $162,663.04 repeat-side sensitivity."
+    ],
+    "source_ids": [
+      "checkbook"
+    ],
+    "data_files": [
+      "data/state_llc_postings.csv",
+      "data/state_llc_payee_groups.csv",
+      "data/state_llc_expense_categories.csv",
+      "data/state_housing_parish_recipients.csv",
+      "data/state_housing_category_totals.csv",
+      "data/repeated_posting_signatures.csv",
+      "data/corporate_identity_register.csv",
+      "data/institutional_business_relationships.csv",
+      "data/state_llc_contract_rows.csv",
+      "data/state_local_housing_payee_groups.csv"
+    ],
+    "interpretive_limits": "No duplicate cash settlement inferred. Posting identifiers do not establish delivery or clearing. Corporate labels are not unique legal entities. Do not add overlapping accounting scopes."
+  },
+  {
+    "id": "campaign-disclosures",
+    "title": "Campaign disclosures",
+    "evidence_type": "Corporate filing observations; public procurement notice",
+    "finding": "Corporate contributions are a separate public-disclosure evidence class. Six Caddo printed contribution entries connect two corporate labels to a public candidate's filings; the later procurement requires its own decision and payment evidence.",
+    "details": [
+      "Six $2,500 observations (three each for Correct Commissary LLC and CorrectMed LLC), $15,000 total printed occurrences; election designation and amendment treatment remain open.",
+      "Caddo solicitation 2025-002, proposed July 2025–June 2029 term; official service page identifies CorrectPay/Correct Commissary channels.",
+      "Corporate name screening: 1,691 contribution and 285 expenditure observations. Same-year public legislative-recipient comparison classified only 54 contribution rows (2.82% of candidate value)."
+    ],
+    "source_ids": [
+      "ethics-la-117316",
+      "ethics-la-120518",
+      "ethics-la-121329",
+      "ethics-la-77145",
+      "caddo-rfp",
+      "caddo-services",
+      "additional-ethics-la-117316",
+      "additional-ethics-la-120518",
+      "additional-ethics-la-121329"
+    ],
+    "data_files": [
+      "data/caddo_corporate_filing_rows.csv",
+      "data/corporate_contribution_candidates.csv",
+      "data/corporate_campaign_expense_candidates.csv"
+    ],
+    "interpretive_limits": "Contributions are not proof of procurement influence, private political affiliation, unique settled receipts, illegal excess contributions or government payment. Actual awarded entity, competitive evaluation, contract pricing and payment remain open."
+  },
+  {
+    "id": "national-comparison",
+    "title": "National comparison",
+    "evidence_type": "Procurement actions; government budgets and corporate disclosures",
+    "finding": "Detention and outsourced-service arrangements can generate long-term institutional financial commitments, yet public operation can replace private operation when transition is funded.",
+    "details": [
+      "Harris County: $16,125,000 2023 agreement; $38,453,920 2026–27 renewal; May 2026 phased bed reduction without increased authorization. Later proposed renewal not verified as passed.",
+      "San Luis 2025 packet: conditional $20 operator/$5 city per detainee-day, $4,408,781 agreed loss carryforward, $4,578,935.46 reported accrued unpaid operator fees and $1,144,733.87 unpaid city variable fees; proposed suspension/discharge conditions.",
+      "Texas transferred seven state-owned facilities in September 2025; vendor-owned replacement construction projected at $300m; contract-prisons line FY2025 actual $99,452,226 vs FY2026 budget $8,935,200.",
+      "Arizona $46.31m additional healthcare appropriation includes performance-linked funds through incumbent contract; Louisiana HB10 fiscal projection at least $5m additional FY2026 expenditure; Georgia conference allocation for 500 additional private beds."
+    ],
+    "source_ids": [
+      "harris-2023",
+      "harris-correction",
+      "harris-renewal",
+      "harris-reduction",
+      "harris-proposed",
+      "san-luis",
+      "texas-fiscal-note",
+      "texas-minutes",
+      "texas-transition",
+      "texas-operating-budget",
+      "texas-sunset",
+      "arizona-health",
+      "louisiana-good-time",
+      "georgia-budget"
+    ],
+    "data_files": [
+      "data/interstate_contract_actions.csv",
+      "data/national_and_historical_measures.csv"
+    ],
+    "interpretive_limits": "Distinguish executed arrangements, proposals, authorized amounts, accruals, forecasts, budgets and paid amounts. San Luis does not establish completed exit or one-sided risk. Texas reversal and Arizona conditional funding are material context."
+  },
+  {
+    "id": "state-policy-and-gubernatorial-accountability",
+    "title": "State policy and gubernatorial accountability",
+    "evidence_type": "official legislation, audits, budget proposals and reported context",
+    "finding": "Successive administrations maintained, reformed and changed the financed local detention system.",
+    "details": [
+      "1994 local placement and $21 daily rate; 2008 workforce-development law; 2017 JRI; 2019 Act 245; 2024 crime and ethics changes; 2026 Act 530.",
+      "Act 530 rate begins FY2027–28, not immediately on signature."
+    ],
+    "source_ids": [
+      "lla-local-housing-1995",
+      "lla-local-housing-1999",
+      "local-incentives-2022",
+      "jindal-2011-privatization",
+      "act-106-2008",
+      "rs-15-1199-9",
+      "rs-15-1199-10",
+      "rs-15-1199-11",
+      "jri-2018",
+      "jri-2022",
+      "act-245-2019",
+      "landry-2024-call",
+      "landry-2024-signing",
+      "act-591-2024",
+      "ethics-appointments-2025",
+      "act-530-2026",
+      "hb143-2026",
+      "fy27-executive-proposal"
+    ],
+    "data_files": [],
+    "interpretive_limits": "Specific public acts are not proof of any private recipient or improperly influenced decision."
+  },
+  {
+    "id": "political-appointments-and-campaign-disclosures",
+    "title": "Political appointments and campaign disclosures",
+    "evidence_type": "official roster, filings and secondary reporting",
+    "finding": "McConnell has a documented public commission appointment and documented private corrections business role.",
+    "details": [
+      "Official roster identifies gubernatorial appointment; secondary report dates it to June 2025.",
+      "Related-company contribution claims require underlying filing reconciliation."
+    ],
+    "source_ids": [
+      "lcle-members",
+      "lcle-appointment-roster",
+      "hunterbrook-2026",
+      "ethics-24-582"
+    ],
+    "data_files": [],
+    "interpretive_limits": "No causation, unlawful exchange, vote, or personal payment inferred from appointment or contribution alone."
+  },
+  {
+    "id": "corporate-network-and-federal-custody",
+    "title": "Corporate network and federal custody",
+    "evidence_type": "court, institutional and secondary public records",
+    "finding": "Shared-services roles, differing legal entities, federal-custody payment channels and reported ICE venture leads are distinct.",
+    "details": [
+      "A federal payment to an institutional intermediary is not automatically operating profit.",
+      "The detailed ICE 47 reported rate sequence remains a secondary lead pending original agreement and settlement."
+    ],
+    "source_ids": [
+      "hunterbrook-2026",
+      "barahona"
+    ],
+    "data_files": [],
+    "interpretive_limits": "No merger of legally distinct entities or inference of an operator margin from reported rates."
+  },
+  {
+    "id": "broussard-business-and-accounting-records",
+    "title": "Broussard business and accounting records",
+    "evidence_type": "public campaign and disclosure records; bounded name-screen results",
+    "finding": "Political accounting and staffing expenses are disclosed under selected business labels; no named correctional payment is established.",
+    "details": [
+      "545 selected raw expenditure observations, 26 payer/business groups.",
+      "189 exact firm-label and 12 abbreviated B.L. observations; later original reports and transition records preserve overlap limits.",
+      "Historical ownership, management, filing purposes and trade names are not a current complete registry census."
+    ],
+    "source_ids": [
+      "ethics-24-582",
+      "landry-ust-2022",
+      "pfd-portal-landry",
+      "ust-fl-registration",
+      "prime-fl-registration",
+      "state-ethics-campaign",
+      "transition-2024",
+      "transition-2025",
+      "transition-2026",
+      "fec-cajun-pac",
+      "checkbook"
+    ],
+    "data_files": [
+      "data/broussard_reported_campaign_rows.csv",
+      "data/broussard_reported_payer_groups.csv",
+      "data/bl_landry_reported_filing_rows.csv",
+      "data/bl_landry_original_report_matches.csv",
+      "data/bl_landry_transition_rows.csv",
+      "data/staffing_accounting_transition_rows.csv",
+      "data/bl_landry_federal_filing_rows.csv",
+      "data/selected_business_evidence.csv"
+    ],
+    "interpretive_limits": "Raw filing rows are not bank-settled unique transactions or profit; zero matches do not exclude local/private AP."
+  },
+  {
+    "id": "public-labor-and-private-employer-questions",
+    "title": "Public labor and private employer questions",
+    "evidence_type": "public meeting minutes, statutes, disclosures and local audits",
+    "finding": "The LJD political transactions and Assumption public trustee labor authorization are separate lanes.",
+    "details": [
+      "The reported $5,000 contribution is distinct from the reported event rental expenditures.",
+      "Assumption public maintenance labor authorization does not identify private farm employment."
+    ],
+    "source_ids": [
+      "assumption-corrections",
+      "assumption-minutes-2021",
+      "assumption-minutes-2026",
+      "rs-15-711",
+      "ljd-la49705",
+      "ljd-la69052",
+      "ljd-la97618",
+      "ljd-la103262",
+      "ljd-la102765",
+      "lla-assumption-2025"
+    ],
+    "data_files": [
+      "data/assumption_control_history.csv"
+    ],
+    "interpretive_limits": "No private employment, wage, private farm or correctional payment to LJD has been established."
+  },
+  {
+    "id": "assurance-roles-and-assumption-controls",
+    "title": "Assurance roles and Assumption controls",
+    "evidence_type": "public audits, minutes and official biography",
+    "finding": "Repeated financial-reporting control issues and a transition in public oversight can be examined through dated reports and engagement scopes.",
+    "details": [
+      "Waguespack former sheriff, later Legislative Auditor; separate local CPA engagement and state oversight roles."
+    ],
+    "source_ids": [
+      "lla-waguespack",
+      "lla-assumption-2024",
+      "lla-assumption-2025"
+    ],
+    "data_files": [
+      "data/assumption_control_history.csv"
+    ],
+    "interpretive_limits": "No inference of interference, deliberate evasion, impairment or unlawful payment without a period-specific record."
+  },
+  {
+    "id": "selected-employer-relief",
+    "title": "Selected employer-relief and business-operation records",
+    "evidence_type": "official loan and historical labor data",
+    "finding": "Eleven selected PPP loans total $1,545,773.59 approved principal; six SBA rows record $1,216,843.27 forgiveness.",
+    "details": [
+      "Five smaller awards revalidated; subsidy cost is not forgiveness.",
+      "Retained historical labor records show some actual employer or certification activity."
+    ],
+    "source_ids": [
+      "sba-ppp",
+      "sba-ppp-forgiveness",
+      "usaspending-ppp",
+      "osha-inspection",
+      "dol-enforcement",
+      "dol-oflc-data",
+      "ppp-award-3040138308",
+      "ppp-award-5367927107",
+      "ppp-award-5023087100",
+      "ppp-award-6982568305",
+      "ppp-award-4150838301"
+    ],
+    "data_files": [
+      "data/selected_ppp_loans.csv",
+      "data/selected_business_evidence.csv"
+    ],
+    "interpretive_limits": "No loan eligibility conclusion, fraud finding, shared workforce, or detention-payment connection."
+  },
+  {
+    "id": "montana-investment",
+    "title": "Montana investment relationship",
+    "evidence_type": "retained official registry and public financial disclosures",
+    "finding": "BJL and Rocky Mountain Holdings have a documented formation, membership and disclosure chronology.",
+    "details": [
+      "BJL originated 2020; Rocky Mountain Holdings organized 2021; 2022 management amendment.",
+      "The self-storage venture is an operating business; no correctional funding connection is established."
+    ],
+    "source_ids": [
+      "montana-sos",
+      "pfd-portal-landry"
+    ],
+    "data_files": [
+      "data/montana_investment_chronology.csv"
+    ],
+    "interpretive_limits": "No inference concerning stored property, hidden assets, illicit benefit, exact current ownership shares or loan funding."
+  }
+]

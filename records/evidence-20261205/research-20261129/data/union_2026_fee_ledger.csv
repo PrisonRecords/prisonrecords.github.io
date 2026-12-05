@@ -1,0 +1,11 @@
+month,professional_fee_month,professional_fee_ytd,TWP_revenue_month,TWP_revenue_ytd,commissary_admin_receipt_month,commissary_admin_receipt_ytd,status,source,fee_pdf_page,sha256,source_ids
+2026-01,0.00,0.00,93472.49,93472.49,0.00,0.00,reported,record-uppj-revexp-2026-01,24,9c16c4658fa82886bbfae776c4cf0b6d53e76cb59485fd6d3f9f3b209ca6b7ce,record-uppj-revexp-2026-01
+2026-02,13687.50,13687.50,92514.09,185986.58,0.00,0.00,reported,record-uppj-revexp-2026-02,26,a7311edbb5688e5f87dc5b712b53d6fc97e49e1373899a2864f50af752fbb82f,record-uppj-revexp-2026-02
+2026-03,19313.88,33001.38,88527.63,274514.21,0.00,0.00,reported,record-uppj-revexp-2026-03,26,cf6b27f4234dc96ec9c15b037f732ba998ebf8bbb8726b5607a418f789727c3d,record-uppj-revexp-2026-03
+2026-04,3690.00,36691.38,105866.02,380380.23,0.00,0.00,reported,record-uppj-revexp-2026-04,24,9487fc0a0eced41e3b215eb1433b558b7118f67acfe8ba05376f6337dbe9c535,record-uppj-revexp-2026-04
+2026-05,30210.00,66901.38,96062.24,476442.47,0.00,0.00,reported,record-uppj-revenue-expenditure-2026-05,22,66cd5726a6766d96ae5e070cb304aa23f782f36d83b662dfc7bea527897823b5,record-uppj-revenue-expenditure-2026-05
+2026-06,16420.00,83321.38,102358.85,578801.32,0.00,0.00,reported,record-uppj-revenue-expenditure-2026-06,24,5df6cb22bffafec330413432b938ffbdeb186c1109c90a0a0a7ed694e1c75f4c,record-uppj-revenue-expenditure-2026-06
+2026-07,22656.06,105977.44,127161.91,705963.23,0.00,0.00,reported,record-uppj-revenue-expenditure-2026-07,24,3093d5f95bc37c66d726924f39cb7b4594c0319a88914206a0201db7985f0edf,record-uppj-revenue-expenditure-2026-07
+2026-08,16620.00,122597.44,117261.60,823224.83,0.00,0.00,derived from July/September YTD; not an inspected August statement,record-uppj-revenue-expenditure-2026-07;record-uppj-revenue-expenditure-2026-09,24; 22,3093d5f95bc37c66d726924f39cb7b4594c0319a88914206a0201db7985f0edf; ed6567a1ce103478977e2b7b3c39d0cd785de66280949daf72181f82d2b548fe,record-uppj-revenue-expenditure-2026-07;record-uppj-revenue-expenditure-2026-09
+2026-09,29770.50,152367.94,128450.05,951674.88,0.00,0.00,reported,record-uppj-revenue-expenditure-2026-09,22,ed6567a1ce103478977e2b7b3c39d0cd785de66280949daf72181f82d2b548fe,record-uppj-revenue-expenditure-2026-09
+2026-10,20785.00,173152.94,174457.01,1126131.89,0.00,0.00,reported,record-oct26,20,32f517cd1ef5f311a3774176231740ee7e04214244e8ca496372045a19af520c,record-oct26

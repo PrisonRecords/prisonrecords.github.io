@@ -1,0 +1,2779 @@
+[
+  {
+    "source_id": "LA-SHERIFF-Pointe-Coupee-2025",
+    "catalog_id": "pointe-coupee-parish-sheriff-fy2025",
+    "title": "Pointe Coupee Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 6",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250003APPP-DQASVK",
+    "original_sha256": "7ee1c8486a46865629071ad396bfe377d3a864098b6c9ca0eca058e05c9583d4",
+    "file": "sources/pointe-coupee-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "6": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-West-Feliciana-2025",
+    "catalog_id": "west-feliciana-parish-sheriff-fy2025",
+    "title": "West Feliciana Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 6",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250005APPP-DQASWH",
+    "original_sha256": "2af371628225e0c9dd6fdf2dc9339dde0521532f01dcbd5a8bd4f93a308bffd9",
+    "file": "sources/west-feliciana-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "6": 1
+    }
+  },
+  {
+    "source_id": "LA-CATAHOULA-25",
+    "catalog_id": "catahoula-parish-sheriff-fy2025",
+    "title": "Catahoula Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 3",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250032APPP-DS3RNS",
+    "original_sha256": "aca8a39f6608d69787284fed210b02e5fe88008186aefee52b52d97ff0e3c7c2",
+    "file": "sources/catahoula-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "3": 1,
+      "12": 2,
+      "14": 3,
+      "15": 4,
+      "16": 5,
+      "17": 6,
+      "45": 7
+    }
+  },
+  {
+    "source_id": "LA-WINN-25",
+    "catalog_id": "winn-parish-sheriff-fy2025",
+    "title": "Winn Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 8",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/%24file/00009063.pdf",
+    "original_sha256": "c4d1625846d8ecc2fffdfeeca6626add806322ecda0881e3668d36d50a5f4cbc",
+    "file": "sources/winn-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "8": 1,
+      "19": 2,
+      "31": 3,
+      "42": 4,
+      "44": 5,
+      "45": 6
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-West-Carroll-2025",
+    "catalog_id": "west-carroll-parish-sheriff-fy2025",
+    "title": "West Carroll Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 1",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251881APPP-DPLPCN",
+    "original_sha256": "ff0f83a1ae7e686dba77620b2fb429599ba936833df19dbf18586c4c6d475116",
+    "file": "sources/west-carroll-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "1": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-West-Baton-Rouge-2025",
+    "catalog_id": "west-baton-rouge-parish-sheriff-fy2025",
+    "title": "West Baton Rouge Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251882APPP-DQJJZ3",
+    "original_sha256": "c0288607f7d26e33fd04835ae9983a011bd2836007beb9714becd9b179006971",
+    "file": "sources/west-baton-rouge-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Webster-2025",
+    "catalog_id": "webster-parish-sheriff-fy2025",
+    "title": "Webster Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251883APPP-DQRLNX",
+    "original_sha256": "10249b58a8d57304382d5bd5ed2e4d35889c12da10f55a6c2491fb7e51283f84",
+    "file": "sources/webster-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Washington-2025",
+    "catalog_id": "washington-parish-sheriff-fy2025",
+    "title": "Washington Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 3",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251884APPP-DQ4M3K",
+    "original_sha256": "9c5ee4be4de2803446a66fd35a2b27570f455f31f21ee3532f0cf9fd100dd00d",
+    "file": "sources/washington-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "3": 1,
+      "46": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Vernon-2025",
+    "catalog_id": "vernon-parish-sheriff-fy2025",
+    "title": "Vernon Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251885APPP-DQRLNT",
+    "original_sha256": "160664921b8ef97af3ef5bc4b315a274e4023873481a12479927b717a03a41ea",
+    "file": "sources/vernon-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Vermilion-2025",
+    "catalog_id": "vermilion-parish-sheriff-fy2025",
+    "title": "Vermilion Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251886APPP-DQASW3",
+    "original_sha256": "f82f701f817f6c921c8718ba9020f203c157d433be672b84ca2f032d50f92562",
+    "file": "sources/vermilion-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Union-2025",
+    "catalog_id": "union-parish-sheriff-fy2025",
+    "title": "Union Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251887APPP-DP7TFA",
+    "original_sha256": "85bf75a1defa22243ec476217e09000d59546b03971a0564c89377b601042e0a",
+    "file": "sources/union-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Terrebonne-2025",
+    "catalog_id": "terrebonne-parish-sheriff-fy2025",
+    "title": "Terrebonne Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 6",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251888APPP-DSCHSB",
+    "original_sha256": "8327f22e8a68803e35a46f52d810c906f4cf1ab6933e83138fb4cb3f0e427642",
+    "file": "sources/terrebonne-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "6": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Tensas-2025",
+    "catalog_id": "tensas-parish-sheriff-fy2025",
+    "title": "Tensas Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251889APPP-DQASVT",
+    "original_sha256": "53cd5d0f9ccb8349ebc53f70b2e188c0d3bfb75197c26b1b7261bb5e86983f3a",
+    "file": "sources/tensas-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Tangipahoa-2025",
+    "catalog_id": "tangipahoa-parish-sheriff-fy2025",
+    "title": "Tangipahoa Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251890APPP-DQXQGP",
+    "original_sha256": "27cd2d8f2f0d76ee1cfdbfd4a76d420bd2c25812692b6c0d8ba0ab4f32b54f5c",
+    "file": "sources/tangipahoa-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1,
+      "48": 2
+    }
+  },
+  {
+    "source_id": "LA-ST-TAMMANY-25",
+    "catalog_id": "st-tammany-parish-sheriff-fy2025",
+    "title": "St. Tammany Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 9",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251891APPP-DQRLNM",
+    "original_sha256": "acf7b1224828610db3292d2e2560322501675fd410eca5d478e916747ac5456c",
+    "file": "sources/st-tammany-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "9": 1,
+      "27": 2,
+      "60": 3,
+      "61": 4,
+      "143": 5
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-St-Mary-2025",
+    "catalog_id": "st-mary-parish-sheriff-fy2025",
+    "title": "St. Mary Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251892APPP-DPLPBU",
+    "original_sha256": "d79d871b6f78e36e673f51453b9e4c93d8ccf585aa55cf944563442236bc633a",
+    "file": "sources/st-mary-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-St-Martin-2025",
+    "catalog_id": "st-martin-parish-sheriff-fy2025",
+    "title": "St. Martin Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 7",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251893APPP-DQASVR",
+    "original_sha256": "7ace4c70e41e233ad21c17263a26c8ba2739466abcdb11c6205b4a6caf600f21",
+    "file": "sources/st-martin-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "7": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-St-Landry-2025",
+    "catalog_id": "st-landry-parish-sheriff-fy2025",
+    "title": "St. Landry Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 3",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251894APPP-DQASVP",
+    "original_sha256": "c47ce8d90656468f10aaa528314fb42db16f4716c292d5262c96ad5a4351dcd4",
+    "file": "sources/st-landry-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "3": 1,
+      "55": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-St-John-the-Baptist-2025",
+    "catalog_id": "st-john-the-baptist-parish-sheriff-fy2025",
+    "title": "St. John the Baptist Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 6",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251895APPP-DQJJYT",
+    "original_sha256": "dfd0cad9333040b913031a91f988ff4cfcdeef82f05fc90f4787e3bfadee4167",
+    "file": "sources/st-john-the-baptist-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "6": 1,
+      "43": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-St-James-2025",
+    "catalog_id": "st-james-parish-sheriff-fy2025",
+    "title": "St. James Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251896APPP-DQRLNF",
+    "original_sha256": "0fd8f85b1777cb12796a9ca6318091e6ca53f2b32af1556a53109c3d88618801",
+    "file": "sources/st-james-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "3": 1,
+      "5": 2,
+      "57": 3
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-St-Helena-2025",
+    "catalog_id": "st-helena-parish-sheriff-fy2025",
+    "title": "St. Helena Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251897APPP-DR6QFL",
+    "original_sha256": "98d5d44e11406dd82b0d620f9fe26c8709a01e4f1b095370ac1f96c82532d4f4",
+    "file": "sources/st-helena-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-St-Bernard-2025",
+    "catalog_id": "st-bernard-parish-sheriff-fy2025",
+    "title": "St. Bernard Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251899APPP-DR6QFJ",
+    "original_sha256": "d4806966cea4e3c6927d3a5acd75fc626ba11179241071cfbccc230b0aade005",
+    "file": "sources/st-bernard-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Sabine-2025",
+    "catalog_id": "sabine-parish-sheriff-fy2025",
+    "title": "Sabine Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 6",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251900APPP-DQRLND",
+    "original_sha256": "f407abbf7ba3ec4afb92cfd52795f35bc3d86e8a65510bdfa18d2819eaabef04",
+    "file": "sources/sabine-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "6": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Richland-2025",
+    "catalog_id": "richland-parish-sheriff-fy2025",
+    "title": "Richland Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251901APPP-DRMMZX",
+    "original_sha256": "5658b52b5f020535a4653d6d9aa607bfa644b87c5986168b0d1e043fc5d7146e",
+    "file": "sources/richland-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Red-River-2025",
+    "catalog_id": "red-river-parish-sheriff-fy2025",
+    "title": "Red River Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251902APPP-DQRLN9",
+    "original_sha256": "2c3f321fdb43eaa4c6076eb61651975c90751c675044f5f647dcebda451c13f2",
+    "file": "sources/red-river-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1,
+      "46": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Rapides-2025",
+    "catalog_id": "rapides-parish-sheriff-fy2025",
+    "title": "Rapides Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251903APPP-DQRLN7",
+    "original_sha256": "bed89f8f57c4ef1f14d8ab2f2580cd1afbb17929018c3390a0ca8a09ff5222c0",
+    "file": "sources/rapides-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Plaquemines-2025",
+    "catalog_id": "plaquemines-parish-sheriff-fy2025",
+    "title": "Plaquemines Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251904APPP-DQASVH",
+    "original_sha256": "3e221fafaf108347bf16fddc99e8ef3071296a1b04c6a4fa6b9311c95495fe2b",
+    "file": "sources/plaquemines-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Ouachita-2025",
+    "catalog_id": "ouachita-parish-sheriff-fy2025",
+    "title": "Ouachita Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251905APPP-DSCHRM",
+    "original_sha256": "c85121d5b99f9c613f577c8e5b2cb26915ba50e48d2e4a56f3167a0c08f1e601",
+    "file": "sources/ouachita-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-NATCH-25",
+    "catalog_id": "natchitoches-parish-sheriff-fy2025",
+    "title": "Natchitoches Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 9",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251906APPP-DQRLMD",
+    "original_sha256": "05f25639443e43bf505336320f977c05705bf75a41dbe1503c84c708c3ad3a51",
+    "file": "sources/natchitoches-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "9": 1,
+      "17": 2,
+      "44": 3
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Morehouse-2025",
+    "catalog_id": "morehouse-parish-sheriff-fy2025",
+    "title": "Morehouse Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251907APPP-DQASVD",
+    "original_sha256": "131dd09dd1c0b14b19ca492b6e5f7917d0ca5fa3c92241dd2f5bb7712a44611e",
+    "file": "sources/morehouse-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Madison-2025",
+    "catalog_id": "madison-parish-sheriff-fy2025",
+    "title": "Madison Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251908APPP-DS3RR8",
+    "original_sha256": "6b9be1ef7c0a2f81d90f67661cc802379b9b2de13ae2217fe62e6b1ebe8a81fd",
+    "file": "sources/madison-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Livingston-2025",
+    "catalog_id": "livingston-parish-sheriff-fy2025",
+    "title": "Livingston Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 6",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251909APPP-DQRT84",
+    "original_sha256": "8d94144faf236914685a66df78204cca9122ffd2ffe0bd87cb9f4bdb9c920724",
+    "file": "sources/livingston-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "6": 1,
+      "34": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Lincoln-2025",
+    "catalog_id": "lincoln-parish-sheriff-fy2025",
+    "title": "Lincoln Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251910APPP-DPES44",
+    "original_sha256": "66929656c00a9644995a0c940a07348a183d381bb2404fc2f00e2e8e72fa73b0",
+    "file": "sources/lincoln-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-LASALLE-25",
+    "catalog_id": "lasalle-parish-sheriff-fy2025",
+    "title": "LaSalle Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251911APPP-DQJJY5",
+    "original_sha256": "6e1998b652b2506aaf1148b02a0770d3dd4e5a793a5419f4509618c553d69dd5",
+    "file": "sources/lasalle-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1,
+      "21": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Lafourche-2025",
+    "catalog_id": "lafourche-parish-sheriff-fy2025",
+    "title": "Lafourche Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251912APPP-DQASV3",
+    "original_sha256": "0a14788e7bc6eb20edcc9c23ca7e4fe0a2007087362131696cb3b07b791c0eec",
+    "file": "sources/lafourche-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Lafayette-2025",
+    "catalog_id": "lafayette-parish-sheriff-fy2025",
+    "title": "Lafayette Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 3",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251913APPP-DQ3Q8Q",
+    "original_sha256": "2b3da104448aed21c4627a169ff4b29485979ad1f6f674664c42d2325d4ee5e5",
+    "file": "sources/lafayette-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "3": 1,
+      "59": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Jefferson-2025",
+    "catalog_id": "jefferson-parish-sheriff-fy2025",
+    "title": "Jefferson Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 23",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251914APPP-DSGQXX",
+    "original_sha256": "2ee34f4d425e7e0e843495243706569645f4f4c20e5b170084a56e945012f24d",
+    "file": "sources/jefferson-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "23": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Jefferson-Davis-2025",
+    "catalog_id": "jefferson-davis-parish-sheriff-fy2025",
+    "title": "Jefferson Davis Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251915APPP-DQASUZ",
+    "original_sha256": "a962ab06be01b08900fc8b5f90ad3d513538aa54a9b2db4f715ad1b1b812e5bd",
+    "file": "sources/jefferson-davis-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "LA-JACKSON-25",
+    "catalog_id": "jackson-parish-sheriff-fy2025",
+    "title": "Jackson Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 9",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251916APPP-DQRT82",
+    "original_sha256": "8bde8de4ec1a5558c564beb4cab5f6776200a3134be1d2d16ab4862d4441b08c",
+    "file": "sources/jackson-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "9": 1,
+      "28": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Iberville-2025",
+    "catalog_id": "iberville-parish-sheriff-fy2025",
+    "title": "Iberville Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251917APPP-DP7TEW",
+    "original_sha256": "d92aa690362f28b326a49cef221f16f482863c64410d3cdc524adc60098e9592",
+    "file": "sources/iberville-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Iberia-2025",
+    "catalog_id": "iberia-parish-sheriff-fy2025",
+    "title": "Iberia Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251918APPP-DQASUV",
+    "original_sha256": "93306d54156da609d76f962bd6425d9e4aea0a8b71797a764c325675253924a4",
+    "file": "sources/iberia-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1,
+      "53": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Grant-2025",
+    "catalog_id": "grant-parish-sheriff-fy2025",
+    "title": "Grant Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251919APPP-DR6QES",
+    "original_sha256": "7023bf4388a30d38509a251795975c44fc9063cd820c6bab5618265174f504d7",
+    "file": "sources/grant-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Franklin-2025",
+    "catalog_id": "franklin-parish-sheriff-fy2025",
+    "title": "Franklin Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251920APPP-DQRT7U",
+    "original_sha256": "9466f75c659c0743a0e0053171befa403dadcc156ae954b553d646f214035660",
+    "file": "sources/franklin-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Evangeline-2025",
+    "catalog_id": "evangeline-parish-sheriff-fy2025",
+    "title": "Evangeline Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 3",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251921APPP-DMFQDZ",
+    "original_sha256": "7068dc5e5bbea9d4c9e60ee20609530b4ebeebd64856c95be05e185bb8eb1899",
+    "file": "sources/evangeline-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "3": 1,
+      "26": 2,
+      "50": 3,
+      "51": 4
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-East-Feliciana-2025",
+    "catalog_id": "east-feliciana-parish-sheriff-fy2025",
+    "title": "East Feliciana Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 3",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251922APPP-DNCM4G",
+    "original_sha256": "84600510880bcc902d0e19247fc07ac9ac327df9dc7fef4127003ff090c827fd",
+    "file": "sources/east-feliciana-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "3": 1,
+      "61": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-East-Carroll-2025",
+    "catalog_id": "east-carroll-parish-sheriff-fy2025",
+    "title": "East Carroll Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251923APPP-DREHZZ",
+    "original_sha256": "249e95ebd6866aedac274ae2269182c9a0b55724f007022e8548a97c16b30940",
+    "file": "sources/east-carroll-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-East-Baton-Rouge-2025",
+    "catalog_id": "east-baton-rouge-parish-sheriff-fy2025",
+    "title": "East Baton Rouge Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 6",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251924APPP-DT7JZ9",
+    "original_sha256": "c09a363d8057074746c5891d2c9ff0b4d0a9445e184e2a6f956fea891b1416a9",
+    "file": "sources/east-baton-rouge-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "6": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-DeSoto-2025",
+    "catalog_id": "desoto-parish-sheriff-fy2025",
+    "title": "DeSoto Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251925APPP-DTLNE4",
+    "original_sha256": "9c186cc25dd7069cf54b3a3cf994c009fd3ce3a8324a53b082237689c8edb44d",
+    "file": "sources/desoto-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Concordia-2025",
+    "catalog_id": "concordia-parish-sheriff-fy2025",
+    "title": "Concordia Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251926APPP-DV6MNR",
+    "original_sha256": "6c03626f77df77a06bc896245e7565655ce6cce7544826a628be73cc1a005b48",
+    "file": "sources/concordia-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1,
+      "20": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Claiborne-2025",
+    "catalog_id": "claiborne-parish-sheriff-fy2025",
+    "title": "Claiborne Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251927APPP-DPES3J",
+    "original_sha256": "cfa5848f471f0654dbc486171a888bb8f2ab4a794d1c877aa30710bfbcefcde8",
+    "file": "sources/claiborne-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Cameron-2025",
+    "catalog_id": "cameron-parish-sheriff-fy2025",
+    "title": "Cameron Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251928APPP-DP7TEL",
+    "original_sha256": "209b0577e77f30e18e157928b3f6407857326bab5bac99b1ed1a08613c4b6c93",
+    "file": "sources/cameron-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Caldwell-2025",
+    "catalog_id": "caldwell-parish-sheriff-fy2025",
+    "title": "Caldwell Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 6",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251929APPP-DT7JYZ",
+    "original_sha256": "e98d5f13a68138627b8aae10e92c38de6ed1b5eee585beccd5854468fee2c80f",
+    "file": "sources/caldwell-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "6": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Calcasieu-2025",
+    "catalog_id": "calcasieu-parish-sheriff-fy2025",
+    "title": "Calcasieu Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251930APPP-DT7JYX",
+    "original_sha256": "be31063cecf4e292fbf69cba09bc26b244e9934c2da845fb9ecd8fb679333611",
+    "file": "sources/calcasieu-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-CADDO-25",
+    "catalog_id": "caddo-parish-sheriff-fy2025",
+    "title": "Caddo Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251931APPP-DQRT7G",
+    "original_sha256": "274fcc56d82f6a1e67c6eb2e7ece55875ccfeaf987f1e93586f00dc9f9dfb578",
+    "file": "sources/caddo-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1,
+      "54": 2,
+      "61": 3
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Bossier-2025",
+    "catalog_id": "bossier-parish-sheriff-fy2025",
+    "title": "Bossier Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251932APPP-DQJJXK",
+    "original_sha256": "184894b4d35e0bd097da05f6c3a67890541e3c99ed3bb4371a19ba31a67b43cd",
+    "file": "sources/bossier-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Bienville-2025",
+    "catalog_id": "bienville-parish-sheriff-fy2025",
+    "title": "Bienville Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251933APPP-DSWPKF",
+    "original_sha256": "413c0b22e9fbd3b1721bb2713b5430243d4ce76f1021f485bf9704f268161ae4",
+    "file": "sources/bienville-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Beauregard-2025",
+    "catalog_id": "beauregard-parish-sheriff-fy2025",
+    "title": "Beauregard Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251934APPP-DQJJXH",
+    "original_sha256": "61cde08e64102b21a791d02134a859fec9073c23b51be03a11743d2beea6f573",
+    "file": "sources/beauregard-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Avoyelles-2025",
+    "catalog_id": "avoyelles-parish-sheriff-fy2025",
+    "title": "Avoyelles Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251935APPP-DT6L9A",
+    "original_sha256": "44b85b832ff3eab420a9c50e1d6fde8b84bbeb7d88dbb1c58a7ae8e0851abb52",
+    "file": "sources/avoyelles-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1,
+      "66": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Assumption-2025",
+    "catalog_id": "assumption-parish-sheriff-fy2025",
+    "title": "Assumption Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251936APPP-DQASUB",
+    "original_sha256": "e8335915cc24624843e175a53b2fa31fe37b97549138597949cdf7a0c50dba84",
+    "file": "sources/assumption-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Ascension-2025",
+    "catalog_id": "ascension-parish-sheriff-fy2025",
+    "title": "Ascension Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 11",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251937APPP-DQRT7E",
+    "original_sha256": "3b11385fa73341678a9fab3cfa997037648fb36f96ba55cf46aec549a67ba522",
+    "file": "sources/ascension-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "11": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Allen-2025",
+    "catalog_id": "allen-parish-sheriff-fy2025",
+    "title": "Allen Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251938APPP-DQRT7C",
+    "original_sha256": "28d4a80ae40628c0b1ea37c38d715da5964530f0ddfe26101c0a3e25ba03220b",
+    "file": "sources/allen-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1,
+      "43": 2,
+      "49": 3
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Acadia-2025",
+    "catalog_id": "acadia-parish-sheriff-fy2025",
+    "title": "Acadia Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 3",
+    "publisher_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72251939APPP-DQASU5",
+    "original_sha256": "c1b57e23c2e36c7940c5e23cda890099349cc460577349f18ffc31bbc3f12e0e",
+    "file": "sources/acadia-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "3": 1,
+      "54": 2
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-St-Charles-2025",
+    "catalog_id": "st-charles-parish-sheriff-fy2025",
+    "title": "St. Charles Parish Sheriff financial statements, FY2025",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/f96943dff54f627e86258def00564962/%24file/0000a82c.pdf",
+    "original_sha256": "980299c81162849cff08b1804c2ec255357493cf88a495f9000f363d9dfe4965",
+    "file": "sources/st-charles-parish-sheriff-fy2025.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "LA-SHERIFF-Orleans-2024",
+    "catalog_id": "orleans-parish-sheriff-cy2024",
+    "title": "Orleans Parish Sheriff financial statements, CY2024",
+    "original_locator": "PDF 6",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/3234faea5dca962986258cc200514fe0/$file/00007fbe.pdf?openelement",
+    "original_sha256": "6f21ef771a9f7d5fd4c2ff4879fd6b3c28726024e3f4b1796b380f3e724f23f0",
+    "file": "sources/orleans-parish-sheriff-cy2024.pdf",
+    "page_map": {
+      "6": 1
+    }
+  },
+  {
+    "source_id": "COURT-WOOTEN",
+    "catalog_id": "wooten",
+    "title": "Wooten v. LaSalle Management, Doc. 86, March 31, 2025",
+    "original_locator": "PDF 10–11; jurisdictional ruling",
+    "publisher_url": "https://www.govinfo.gov/content/pkg/USCOURTS-gamd-7_22-cv-00148/pdf/USCOURTS-gamd-7_22-cv-00148-6.pdf",
+    "original_sha256": "6379a9b6009e47578747a1677ad1802a72727c1e70a56fe6fef8a4f1c7ffeae5",
+    "file": "sources/wooten.pdf",
+    "page_map": {
+      "1": 1,
+      "3": 2,
+      "10": 3,
+      "11": 4,
+      "12": 5,
+      "14": 6,
+      "15": 7,
+      "24": 8,
+      "27": 9
+    }
+  },
+  {
+    "source_id": "COURT-MOORE",
+    "catalog_id": "moore",
+    "title": "Moore v. LaSalle, Doc. 756, June 17, 2026",
+    "original_locator": "PDF 1–3, 8–9",
+    "publisher_url": "https://cases.justia.com/federal/district-courts/louisiana/lawdce/3%3A2016cv01007/152778/756/0.pdf",
+    "original_sha256": "1f6d390f053280c0da4fc8c352382b75fb92558ecb7098283000285563afb36b",
+    "file": "sources/moore.pdf",
+    "page_map": {
+      "1": 1,
+      "2": 2,
+      "8": 3,
+      "9": 4
+    }
+  },
+  {
+    "source_id": "COURT-GILBERT",
+    "catalog_id": "gilbert",
+    "title": "Gilbert v. Harris County, Doc. 105, September 28, 2026",
+    "original_locator": "PDF 4–5, 9–10",
+    "publisher_url": "https://cases.justia.com/federal/district-courts/louisiana/lawdce/1%3A2025cv00421/210511/105/0.pdf",
+    "original_sha256": "45b214ef5d02db27e491eb525a6d5262230f3ba80e11bbf3cfcd54631e537f21",
+    "file": "sources/gilbert.pdf",
+    "page_map": {
+      "4": 1,
+      "5": 2,
+      "9": 3,
+      "10": 4
+    }
+  },
+  {
+    "source_id": "NATCH-PETITION",
+    "catalog_id": "natch-petition",
+    "title": "Natchitoches Parish Government v. Wright, petition, August 13, 2026",
+    "original_locator": "Printed pp. 16–20; paragraphs 64–94",
+    "publisher_url": "https://natchitochesparishjournal.com/wp-content/uploads/2026/08/NPG-vs-Sheriff.pdf",
+    "original_sha256": "26c6078f8859ce5b25084df13620900a03024495328d1ce4380fae8b4db53f47",
+    "file": "sources/natch-petition.pdf",
+    "page_map": {
+      "1": 1,
+      "16": 2,
+      "17": 3,
+      "18": 4,
+      "19": 5,
+      "20": 6,
+      "21": 7
+    }
+  },
+  {
+    "source_id": "NATCH-ANSWER",
+    "catalog_id": "natch-answer",
+    "title": "Natchitoches Parish Government v. Wright, answer and reconventional demand, October 14, 2026",
+    "original_locator": "Printed pp. 13–19; paragraphs 109–144",
+    "publisher_url": "https://natchitochesparishjournal.com/wp-content/uploads/2026/10/Sheriff-Answer-and-Reconventional-Demand-10-2026.pdf",
+    "original_sha256": "625768e9458df2edbe1e184800490abdfc8fbefceb93ed6f541f93c56ca15434",
+    "file": "sources/natch-answer.pdf",
+    "page_map": {
+      "1": 1,
+      "14": 2,
+      "15": 3,
+      "18": 4,
+      "19": 5,
+      "20": 6
+    }
+  },
+  {
+    "source_id": "UNION-2024-11-FIN",
+    "catalog_id": "union-nov2024-finance",
+    "title": "Union Finance Committee, November 5, 2024",
+    "original_locator": "PDF 2",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2024/11/11-5-24-Finance-Minutes.pdf",
+    "original_sha256": "1242dceba46f99008d8cc82565deace00b4acd1c1621cbbc2495c851aa961039",
+    "file": "sources/union-nov2024-finance.pdf",
+    "page_map": {
+      "2": 1
+    }
+  },
+  {
+    "source_id": "UNION-2024-12-FIN",
+    "catalog_id": "union-dec2024-finance",
+    "title": "Union Finance Committee, December 3, 2024",
+    "original_locator": "PDF 3",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2024/12/12-3-24-Finance-Minutes.pdf",
+    "original_sha256": "cecbcaa9ca7d25fe8bde6b9ec1b0ccbde31faf13c567b7b2d5165b22c17a2bcc",
+    "file": "sources/union-dec2024-finance.pdf",
+    "page_map": {
+      "3": 1
+    }
+  },
+  {
+    "source_id": "UNION-2024-11-DC",
+    "catalog_id": "additional-union-2024-11-dc",
+    "title": "Union Detention Commission, November 5, 2024",
+    "original_locator": "PDF 2",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf",
+    "original_sha256": "0bc7144293254b61700cdee5dabdf0c57ab9bf9f7f5dbfc6a7df2c465e6fce7b",
+    "file": "sources/additional-union-2024-11-dc.pdf",
+    "page_map": {
+      "2": 1
+    }
+  },
+  {
+    "source_id": "UNION-2024-04-DC",
+    "catalog_id": "union-apr2024",
+    "title": "Union Detention Commission, April 24, 2024",
+    "original_locator": "PDF 1",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2024/05/4-24-24-UPDC-Minutes.pdf",
+    "original_sha256": "2b3cc3ad52c048b2300c4da7e4878fed6c1f2b4ecac65b71825c76c8b909ff54",
+    "file": "sources/union-apr2024.pdf",
+    "page_map": {
+      "1": 1
+    }
+  },
+  {
+    "source_id": "UNION-2026-01-DC",
+    "catalog_id": "union-jan2026",
+    "title": "Union Detention Commission, January 20, 2026",
+    "original_locator": "PDF 2",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2026/02/1-20-26-UPDC-Minutes.pdf",
+    "original_sha256": "1deccf73f86414921da09818cbf792c4d73c8383b25ef5faed2c015d4e7aada8",
+    "file": "sources/union-jan2026.pdf",
+    "page_map": {
+      "1": 1,
+      "2": 2
+    }
+  },
+  {
+    "source_id": "UNION-2026-08-DC",
+    "catalog_id": "union-aug2026",
+    "title": "Union Detention Commission, August 11, 2026",
+    "original_locator": "PDF 2",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2026/08/8-11-26-UPDC-Minutes.pdf",
+    "original_sha256": "8b602cd1006b9d60c987a86bdc32adf519be0e7bfd0ee3df3465d14f0f7d14f8",
+    "file": "sources/union-aug2026.pdf",
+    "page_map": {
+      "2": 1
+    }
+  },
+  {
+    "source_id": "UNION-2019-09-DC",
+    "catalog_id": "union-sep2019",
+    "title": "Union Detention Commission, September 19, 2019",
+    "original_locator": "PDF 1–2",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2020/10/September-19th-2019-DC-Commission-Minutes.pdf",
+    "original_sha256": "17ecfe0e76b169c4b0ebb9a6376ed5e038f88d9b10e3a822787cc3e2a28c81ec",
+    "file": "sources/union-sep2019.pdf",
+    "page_map": {
+      "1": 1,
+      "2": 2
+    }
+  },
+  {
+    "source_id": "UNION-2024-RFP",
+    "catalog_id": "union-rfp2024",
+    "title": "Union commissary and jail-management solicitation, August 2024",
+    "original_locator": "PDF 1",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2024/08/RFP-Commissary-and-JMS-August-2024.pdf",
+    "original_sha256": "ee9f7612abc9376913c08aad20ff74ed25829d5fb494885e4ec0f889deec8e5d",
+    "file": "sources/union-rfp2024.pdf",
+    "page_map": {
+      "1": 1
+    }
+  },
+  {
+    "source_id": "UNION-2025-01-DC",
+    "catalog_id": "union-jan2025",
+    "title": "Union Detention Commission, January 14, 2025",
+    "original_locator": "PDF 2–3",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2025/01/1-14-25-UPDC-Minutes.pdf",
+    "original_sha256": "ed4bdb1cbb92cf0b04d984ddee318861ab8dced033e3c8a3f20180012cc80320",
+    "file": "sources/union-jan2025.pdf",
+    "page_map": {
+      "2": 1,
+      "3": 2
+    }
+  },
+  {
+    "source_id": "UNION-2025-02-DC",
+    "catalog_id": "union-feb2025",
+    "title": "Union Detention Commission, February 25, 2025",
+    "original_locator": "PDF 1–3",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2025/03/2-25-25-UPDC-Minutes.pdf",
+    "original_sha256": "4dee558b735b4008bcabd90c5e302899bfba287eac5acac730204efa5330c861",
+    "file": "sources/union-feb2025.pdf",
+    "page_map": {
+      "1": 1,
+      "2": 2,
+      "3": 3
+    }
+  },
+  {
+    "source_id": "UNION-2025-03-DC",
+    "catalog_id": "union-mar2025",
+    "title": "Union Detention Commission, March 25, 2025",
+    "original_locator": "PDF 1",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2025/03/3-25-25-UPDC-Minutes.pdf",
+    "original_sha256": "67095b4ebd6f40f31e633e3d53b02c0300bca56c82e3f31f09495d8a62b185df",
+    "file": "sources/union-mar2025.pdf",
+    "page_map": {
+      "1": 1
+    }
+  },
+  {
+    "source_id": "UNION-2025-03-FIN",
+    "catalog_id": "union-mar2025-finance",
+    "title": "Union Finance Committee, March 4, 2025",
+    "original_locator": "PDF 2",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2025/03/3-4-25-Finance-Minutes.pdf",
+    "original_sha256": "7068bf5ab159fb1cfa4b736d34fbbf292f67ee114fb8a25a4fbc87aef34de9e8",
+    "file": "sources/union-mar2025-finance.pdf",
+    "page_map": {
+      "2": 1
+    }
+  },
+  {
+    "source_id": "UNION-2024-09-FIN",
+    "catalog_id": "additional-union-2024-09-fin",
+    "title": "Union Finance Committee, September 24, 2024",
+    "original_locator": "PDF 1–2",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2024/09/9-24-24-Finance-Minutes.pdf",
+    "original_sha256": "b8be0e7397212fdf4514d4dc55138040416ff8953dfe19f1617560701ed5fb87",
+    "file": "sources/additional-union-2024-09-fin.pdf",
+    "page_map": {
+      "1": 1,
+      "2": 2
+    }
+  },
+  {
+    "source_id": "UNION-2019-BUDGET",
+    "catalog_id": "union-budget-2019",
+    "title": "Union 2019 budget message",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2020/09/2019_Budget_Message.pdf",
+    "original_sha256": "30aff42bba17dbfab4c68d288962a2ed663b15fdb7ff0dc00e464ac254281003",
+    "file": "sources/union-budget-2019.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "UNION-2024-BUDGET",
+    "catalog_id": "union-budget-2024",
+    "title": "Union 2024 budget message",
+    "original_locator": "PDF 3",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2024/01/2024-Budget-Message.pdf",
+    "original_sha256": "9a549fcd60c3d9d44d38285f03b278b3825f90c8ce25b7c9d13b148e7ef61c27",
+    "file": "sources/union-budget-2024.pdf",
+    "page_map": {
+      "3": 1
+    }
+  },
+  {
+    "source_id": "UNION-2026-BUDGET",
+    "catalog_id": "union-budget-2026",
+    "title": "Union 2026 budget message",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2025/12/2026-BUDGET-MESSAGE.pdf",
+    "original_sha256": "c0552909ee2bf0fd0397b63ec00b761e95cdd4155585be655ac26b08a9471f7c",
+    "file": "sources/union-budget-2026.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "E911-2021-MINUTES",
+    "catalog_id": "e911-2021-minutes",
+    "title": "Jackson Communication District, January 27, 2021 minutes",
+    "original_locator": "Item 7B",
+    "publisher_url": "https://www.jacksonparishpolicejury.org/sites/default/files/fileattachments/911_administration/meeting/11031/01.27.21_minutes_e911.pdf",
+    "original_sha256": "624ebba696420b4d79380b8c43e5f1c5d3d01a85357215c4f6c2f4b338942e1b",
+    "file": "sources/e911-2021-minutes.pdf",
+    "page_map": {
+      "1": 1,
+      "2": 2
+    }
+  },
+  {
+    "source_id": "E911-2021",
+    "catalog_id": "e911-2021",
+    "title": "Jackson E-911 FY2021 financial review and AUP, control 72211617",
+    "original_locator": "PDF 3–4, 12, 28–30",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/2197a32f50abcf378625887e0059d595/%24file/0002758c.pdf",
+    "original_sha256": "678db0608412ceb7006d90debf1410cc7fee8d1c30f81489c860a61e735fc421",
+    "file": "sources/e911-2021.pdf",
+    "page_map": {
+      "3": 1,
+      "4": 2,
+      "12": 3,
+      "28": 4,
+      "29": 5,
+      "30": 6
+    }
+  },
+  {
+    "source_id": "E911-2022",
+    "catalog_id": "e911-2022",
+    "title": "Jackson E-911 FY2022 financial review and AUP",
+    "original_locator": "PDF 3–4, 12, 30",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/260d77a9e564ae3886258a310051e587/%24file/00002bae.pdf",
+    "original_sha256": "d619f0be28b04e7d1f4d58633ea33540f8d7b24b9f6456ebd63d33d10ffdae32",
+    "file": "sources/e911-2022.pdf",
+    "page_map": {
+      "3": 1,
+      "4": 2,
+      "12": 3,
+      "30": 4
+    }
+  },
+  {
+    "source_id": "E911-2023",
+    "catalog_id": "e911-2023",
+    "title": "Jackson E-911 FY2023 financial review and AUP",
+    "original_locator": "PDF 3–4, 12, 28–30",
+    "publisher_url": "https://app.lla.state.la.us/PublicReports.nsf/0/1A32CB7477FCCEC286258B790064B528/%24FILE/00005AF2.pdf",
+    "original_sha256": "c5eaee9471da298551af960f358d95013442e10bcae9dcfcc4f4883c32f2f946",
+    "file": "sources/e911-2023.pdf",
+    "page_map": {
+      "3": 1,
+      "4": 2,
+      "12": 3,
+      "28": 4,
+      "29": 5,
+      "30": 6
+    }
+  },
+  {
+    "source_id": "E911-2024",
+    "catalog_id": "e911-2024",
+    "title": "Jackson E-911 FY2024 financial review and AUP",
+    "original_locator": "PDF 6–7, 15, 32",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/648139e0851ece3686258cec00495546/%24file/00008886.pdf",
+    "original_sha256": "b63b35058fb314df1998351e32dbe0cfe35216f14200990ba5739cb8b4079cbe",
+    "file": "sources/e911-2024.pdf",
+    "page_map": {
+      "6": 1,
+      "7": 2,
+      "15": 3,
+      "30": 4,
+      "31": 5,
+      "32": 6,
+      "33": 7
+    }
+  },
+  {
+    "source_id": "E911-2025",
+    "catalog_id": "e911-2025",
+    "title": "Jackson E-911 FY2025 compilation, control 72250231",
+    "original_locator": "PDF 3–4, 12",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/56e1fa17e6a7b94e86258e4a00589804/%24file/0000b401.pdf",
+    "original_sha256": "66f0d2d1b8252c6d4ddb56fc9a32728eb0a4453dfc3c5235f887715da2fed802",
+    "file": "sources/e911-2025.pdf",
+    "page_map": {
+      "3": 1,
+      "4": 2,
+      "12": 3
+    }
+  },
+  {
+    "source_id": "SAN-LUIS",
+    "catalog_id": "san-luis",
+    "title": "San Luis Facility Development Corporation, October 29, 2025 agenda packet",
+    "original_locator": "PDF 149–156, 194",
+    "publisher_url": "https://public.destinyhosted.com/sanludocs/2025/SLFDC/20251029_2057/AGENDApacket__10-29-25_0654_2056.pdf",
+    "original_sha256": "b3d4a83eacb85e8df1e0cc30b4f69d9469d81953a8034c8727b68d3f4c7c3e41",
+    "file": "sources/san-luis.pdf",
+    "page_map": {
+      "149": 1,
+      "150": 2,
+      "151": 3,
+      "152": 4,
+      "153": 5,
+      "154": 6,
+      "155": 7,
+      "156": 8,
+      "194": 9
+    }
+  },
+  {
+    "source_id": "TX-HB1410-FISCAL",
+    "catalog_id": "texas-fiscal-note",
+    "title": "Texas HB 1410 fiscal note, April 1, 2025",
+    "original_locator": "PDF 1–2",
+    "publisher_url": "https://capitol.texas.gov/tlodocs/89R/fiscalnotes/pdf/HB01410I.pdf",
+    "original_sha256": "3a6b20d5e64a3a7d6a63825853d43dae803b3ebc1f273c03d62c6a6a42cb9b5b",
+    "file": "sources/texas-fiscal-note.pdf",
+    "page_map": {
+      "1": 1,
+      "2": 2
+    }
+  },
+  {
+    "source_id": "TX-HB1410-MINUTES",
+    "catalog_id": "texas-minutes",
+    "title": "Texas House Corrections Committee, April 2, 2025",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://capitol.texas.gov/tlodocs/89R/minutes/pdf/C2002025040208001.PDF",
+    "original_sha256": "5f58878ff8a1790d009096852e165a23a76a155534399c24598f4721eaf66016",
+    "file": "sources/texas-minutes.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "TX-BUDGET",
+    "catalog_id": "texas-operating-budget",
+    "title": "Texas FY2026 corrections operating budget",
+    "original_locator": "PDF 51, strategy C.1.12",
+    "publisher_url": "https://www.tdcj.texas.gov/documents/bfd/FY26_Operating_Budget_LBB_Gov.pdf",
+    "original_sha256": "904912067e817e6d26ac33a01784cd824324b8b090e9af029ee1a6c84e293517",
+    "file": "sources/texas-operating-budget.pdf",
+    "page_map": {
+      "51": 1
+    }
+  },
+  {
+    "source_id": "TX-SUNSET",
+    "catalog_id": "texas-sunset",
+    "title": "Texas Sunset Advisory Commission corrections report",
+    "original_locator": "PDF 155",
+    "publisher_url": "https://www.sunset.texas.gov/public/uploads/2025-07/Texas%20Criminal%20Justice%20Entities%20Staff%20Report%20with%20Final%20Results_7-8-25.pdf",
+    "original_sha256": "3603f4b5796f764babd5a99792a3a5b700fccaaf75b449de6092a39080574fb9",
+    "file": "sources/texas-sunset.pdf",
+    "page_map": {
+      "155": 1
+    }
+  },
+  {
+    "source_id": "AZ-JLBC",
+    "catalog_id": "arizona-health",
+    "title": "Arizona Joint Legislative Budget Committee, November 17, 2026 packet",
+    "original_locator": "PDF 35, 38–41",
+    "publisher_url": "https://www.azjlbc.gov/meetings/jlbcag111726r.pdf",
+    "original_sha256": "7ce13b79cbf1e7c97e590c451b2f53cfbe6e4075c9518d98de26e69ece2be07d",
+    "file": "sources/arizona-health.pdf",
+    "page_map": {
+      "35": 1,
+      "38": 2,
+      "39": 3,
+      "40": 4,
+      "41": 5
+    }
+  },
+  {
+    "source_id": "GA-BUDGET",
+    "catalog_id": "georgia-budget",
+    "title": "Georgia FY2026 HB 68 conference committee budget",
+    "original_locator": "PDF 78",
+    "publisher_url": "https://www.legis.ga.gov/api/document/docs/default-source/house-budget-and-research-office-document-library/2026-fiscal-year/fy_2026_conf_cmte_version_%28hb_68%29.pdf",
+    "original_sha256": "5ef51f66647d95f029478f53951d3ddf88ec02f0a253b0e56211a86b8e7489d0",
+    "file": "sources/georgia-budget.pdf",
+    "page_map": {
+      "78": 1
+    }
+  },
+  {
+    "source_id": "LA-ACT7-FISCAL",
+    "catalog_id": "louisiana-good-time",
+    "title": "Louisiana HB 10 enrolled fiscal note, 2024",
+    "original_locator": "PDF 1–2",
+    "publisher_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1350532",
+    "original_sha256": "e094759f8c8926fe0dc6e47f23145dbf7a27a06d078fe039ae15b5d5fa195df7",
+    "file": "sources/louisiana-good-time.pdf",
+    "page_map": {
+      "1": 1,
+      "2": 2
+    }
+  },
+  {
+    "source_id": "UNION-AUDIT-2023",
+    "catalog_id": "union-audit-2023",
+    "title": "Union Police Jury FY2023 financial statements",
+    "original_locator": "Welfare schedule PDF 67",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/c1ac69b1d16db09886258b940066b93c/%24file/00005e70.pdf",
+    "original_sha256": "cc9a052021b5d82c1fe5516ed7af797f4dd292da83a567ff28534e2ae8839068",
+    "file": "sources/union-audit-2023.pdf",
+    "page_map": {
+      "67": 1,
+      "80": 2,
+      "84": 3,
+      "89": 4,
+      "92": 5
+    }
+  },
+  {
+    "source_id": "UNION-AUDIT-2024",
+    "catalog_id": "union-audit-2024",
+    "title": "Union Police Jury FY2024 financial statements",
+    "original_locator": "Welfare schedule PDF 69",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/$file/00008a8e.pdf",
+    "original_sha256": "067ab9dd20385e4a39267af047ea4ab742e943b68d13136ae635ee2453b129ea",
+    "file": "sources/union-audit-2024.pdf",
+    "page_map": {
+      "57": 1,
+      "69": 2,
+      "97": 3,
+      "101": 4,
+      "106": 5
+    }
+  },
+  {
+    "source_id": "UNION-AUDIT-2025",
+    "catalog_id": "union-audit-2025",
+    "title": "Union Police Jury FY2025 financial statements",
+    "original_locator": "Welfare schedule PDF 70",
+    "publisher_url": "",
+    "original_sha256": "72e665f83dea7037ca9e3b85be7d7d7b91cdd744318b0a4cc6ebf69ee30bb8a2",
+    "file": "sources/union-audit-2025.pdf",
+    "page_map": {
+      "28": 1,
+      "57": 2,
+      "70": 3,
+      "99": 4,
+      "100": 5,
+      "103": 6,
+      "107": 7
+    }
+  },
+  {
+    "source_id": "CATAHOULA-AUP-2022",
+    "catalog_id": "catahoula-aup-2022",
+    "title": "Catahoula transitional work program FY2022, control 72224526",
+    "original_locator": "PDF 3–7",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/4518c2482c88f7dc86258c03004ef2c9/%24file/0000684d.pdf",
+    "original_sha256": "e57c5bb87063af0149bb3b9c6082319f6695ed1697de3c4fa13d9f205c9188e6",
+    "file": "sources/catahoula-aup-2022.pdf",
+    "page_map": {
+      "1": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "7": 5,
+      "9": 6
+    }
+  },
+  {
+    "source_id": "CATAHOULA-AUP-2023",
+    "catalog_id": "catahoula-aup-2023",
+    "title": "Catahoula transitional work program FY2023, control 72234444",
+    "original_locator": "PDF 3–7",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/bd3c3a4775d87f7986258c03004ef2f1/%24file/0000684e.pdf",
+    "original_sha256": "7b60ba3c960e8533d3f030ef180ea1176545eb99f3719796c70327c2fd1e5775",
+    "file": "sources/catahoula-aup-2023.pdf",
+    "page_map": {
+      "1": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "7": 5,
+      "9": 6
+    }
+  },
+  {
+    "source_id": "CATAHOULA-AUP-2024",
+    "catalog_id": "catahoula-aup-2024",
+    "title": "Catahoula transitional work program FY2024, control 72243926",
+    "original_locator": "PDF 3–7",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/9d847dd164f0c7fe86258c03004ef307/%24file/00006850.pdf",
+    "original_sha256": "dc12643700944ad7f9b947124a3e248259204d8c637cc1c7004e0a94d9864b9f",
+    "file": "sources/catahoula-aup-2024.pdf",
+    "page_map": {
+      "1": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "7": 5,
+      "9": 6
+    }
+  },
+  {
+    "source_id": "CATAHOULA-AUP-2025",
+    "catalog_id": "catahoula-aup-2025",
+    "title": "Catahoula transitional work program FY2025, control 72254414",
+    "original_locator": "PDF 3–7",
+    "publisher_url": "",
+    "original_sha256": "907a811317f19f7758cf84b412a99cc95cc39d09887d9f11465c9f139f7bd09b",
+    "file": "sources/catahoula-aup-2025.pdf",
+    "page_map": {
+      "1": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "7": 5,
+      "9": 6
+    }
+  },
+  {
+    "source_id": "LA-CATAHOULA-24",
+    "catalog_id": "catahoula-fy2024",
+    "title": "Catahoula Sheriff FY2024 financial statements, control 72241048",
+    "original_locator": "PDF 13, 17, 47",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf",
+    "original_sha256": "21f4e5c91a82c4438c89680eaac3947a96b7dea1f06c1cd1ab329ae1a4cc6e2b",
+    "file": "sources/catahoula-fy2024.pdf",
+    "page_map": {
+      "13": 1,
+      "17": 2,
+      "19": 3,
+      "47": 4
+    }
+  },
+  {
+    "source_id": "ETHICS-LA-117316",
+    "catalog_id": "additional-ethics-la-117316",
+    "title": "Louisiana campaign disclosure LA-117316",
+    "original_locator": "PDF 5",
+    "publisher_url": "https://eap.ethics.la.gov/cfsearch/LA-117316.pdf",
+    "original_sha256": "eda67456bf9fd22e6817ec0c526678e4c81eecf11d2986bfaab9242f304b3d00",
+    "file": "sources/additional-ethics-la-117316.pdf",
+    "page_map": {
+      "5": 1
+    }
+  },
+  {
+    "source_id": "ETHICS-LA-120518",
+    "catalog_id": "additional-ethics-la-120518",
+    "title": "Louisiana campaign disclosure LA-120518",
+    "original_locator": "PDF 4",
+    "publisher_url": "https://eap.ethics.la.gov/cfsearch/LA-120518.pdf",
+    "original_sha256": "68dbefb90347c333f8bf0a075e3b59ddb6a3bc2141688c1a702fbac3a4a55672",
+    "file": "sources/additional-ethics-la-120518.pdf",
+    "page_map": {
+      "4": 1
+    }
+  },
+  {
+    "source_id": "ETHICS-LA-121329",
+    "catalog_id": "additional-ethics-la-121329",
+    "title": "Louisiana campaign disclosure LA-121329",
+    "original_locator": "PDF 2",
+    "publisher_url": "https://eap.ethics.la.gov/cfsearch/LA-121329.pdf",
+    "original_sha256": "8a5633b965fcb95b4492f23314e3aa94656c4e2c22624785ca72a371bd0939ad",
+    "file": "sources/additional-ethics-la-121329.pdf",
+    "page_map": {
+      "2": 1
+    }
+  },
+  {
+    "source_id": "MC-CONTRACT-2015",
+    "catalog_id": "additional-mc-contract-2015",
+    "title": "Hidalgo County 2015 LaSalle procurement proposal",
+    "original_locator": "PDF 1, corporate structure and managing partner",
+    "publisher_url": "https://public.destinyhosted.com/hidaldocs/2015/CC/20150428_2520/49161_49161%20lasalle%20waco.pdf",
+    "original_sha256": "044d2857d566bfacaf32e80a0a37fd9f9d25020e81676f5a5c2b15fc41357da3",
+    "file": "sources/additional-mc-contract-2015.pdf",
+    "page_map": {
+      "1": 1
+    }
+  },
+  {
+    "source_id": "MC-PARKER-2015",
+    "catalog_id": "additional-mc-parker-2015",
+    "title": "Parker County June 8, 2015 commissioners court minutes",
+    "original_locator": "PDF 2, presentation and award",
+    "publisher_url": "https://www.parkercountytx.gov/AgendaCenter/ViewFile/Minutes/_06082015-218",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "BJS-2023",
+    "catalog_id": "additional-bjs-2023",
+    "title": "Bureau of Justice Statistics: Prisoners in 2023, statistical tables",
+    "original_locator": "Appendix table 1, printed p. 45",
+    "publisher_url": "https://bjs.ojp.gov/sites/bjs/files/media/document/p23st.pdf",
+    "original_sha256": "22a4cbe8ee0ff6156db97b4825db60907d53f0a345d02166b8484e0ac307b2e9",
+    "file": "sources/additional-bjs-2023.pdf",
+    "page_map": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 6,
+      "7": 7,
+      "8": 8,
+      "9": 9,
+      "10": 10,
+      "11": 11,
+      "12": 12,
+      "13": 13,
+      "14": 14,
+      "15": 15,
+      "16": 16,
+      "17": 17,
+      "18": 18,
+      "19": 19,
+      "20": 20,
+      "21": 21,
+      "22": 22,
+      "23": 23,
+      "24": 24,
+      "25": 25,
+      "26": 26,
+      "27": 27,
+      "28": 28,
+      "29": 29,
+      "30": 30,
+      "31": 31,
+      "32": 32,
+      "33": 33,
+      "34": 34,
+      "35": 35,
+      "36": 36,
+      "37": 37,
+      "38": 38,
+      "39": 39,
+      "40": 40,
+      "41": 41,
+      "42": 42,
+      "43": 43,
+      "44": 44,
+      "45": 45,
+      "46": 46,
+      "47": 47
+    }
+  },
+  {
+    "source_id": "COURT-BARAHONA",
+    "catalog_id": "barahona",
+    "title": "Barahona v. LaSalle Management, Doc. 81, March 31, 2025",
+    "original_locator": "PDF 12–15; jurisdictional ruling",
+    "publisher_url": "https://www.govinfo.gov/content/pkg/USCOURTS-gamd-7_23-cv-00024/pdf/USCOURTS-gamd-7_23-cv-00024-5.pdf",
+    "original_sha256": "e6dda621bafefcbb600673bdf9a7209511a9ea4e5b519253dc953529fef441ca",
+    "file": "sources/barahona.pdf",
+    "page_map": {
+      "1": 1,
+      "12": 2,
+      "13": 3,
+      "14": 4,
+      "15": 5
+    }
+  },
+  {
+    "source_id": "LLA-TWP-2016",
+    "catalog_id": "lla-2016-twp",
+    "title": "Louisiana Legislative Auditor: Transitional Work Programs, 2016",
+    "original_locator": "Printed pp. 2, 11–14, 20–21; Exhibit 14",
+    "publisher_url": "https://app.lla.la.gov/PublicReports.nsf/0/87D9DDAEC96EFE3A86257F94007293F3/%24FILE/0000E78F.pdf",
+    "original_sha256": "44224984c5c95a052be73202d95636ba8105ec55cfb7e52b5269faa27d4fa0aa",
+    "file": "sources/lla-2016-twp.pdf",
+    "page_map": {
+      "1": 1,
+      "6": 2,
+      "15": 3,
+      "16": 4,
+      "17": 5,
+      "18": 6,
+      "24": 7,
+      "25": 8
+    }
+  },
+  {
+    "source_id": "LLA-TERREBONNE-2013",
+    "catalog_id": "terrebonne-2013",
+    "title": "Louisiana Legislative Auditor: Louisiana Workforce investigation, 2013",
+    "original_locator": "Printed p. 10; noncash benefit and reversion",
+    "publisher_url": "https://app.lla.state.la.us/PublicReports.nsf/0/0741C3ED8A27102B86257BB000693AFC/%24FILE/0003418B.pdf",
+    "original_sha256": "0909c880694bdd358f7021ce3b2a156ccb49852f6b920a98e0ec95a863fb9214",
+    "file": "sources/terrebonne-2013.pdf",
+    "page_map": {
+      "1": 1,
+      "10": 2,
+      "11": 3
+    }
+  },
+  {
+    "source_id": "UNION-2018-05-DC",
+    "catalog_id": "additional-union-2018-05-dc",
+    "title": "Union Detention Commission, May 10, 2018",
+    "original_locator": "PDF 2, payroll reimbursement",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2020/09/May-10th-2018-DC-Commission-Minutes.pdf",
+    "original_sha256": "27b9705fe586855dc378a0c0b364f732219844fca54a5273e3349c03391081c5",
+    "file": "sources/additional-union-2018-05-dc.pdf",
+    "page_map": {
+      "2": 1
+    }
+  },
+  {
+    "source_id": "HISTORY",
+    "catalog_id": "additional-history",
+    "title": "Louisiana Prison Museum, history of Angola",
+    "original_locator": "1844, 1870, 1898 and 1901 entries",
+    "publisher_url": "https://www.angolamuseum.org/history-of-angola",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "HUNTERBROOK",
+    "catalog_id": "hunterbrook",
+    "title": "Hunterbrook, LaSalle corporate structure investigation, August 2026",
+    "original_locator": "Related-entity estimate and reported business relationships",
+    "publisher_url": "https://hntrbrk.com/investigations/lasalle",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "MOORE-APPEAL",
+    "catalog_id": "appeal-moore",
+    "title": "Fifth Circuit docket mirror, case 26-30356",
+    "original_locator": "June 11, 2026 filing; latest disposition not established",
+    "publisher_url": "https://dockets.justia.com/docket/circuit-courts/ca5/26-30356",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "TX-TRANSITION",
+    "catalog_id": "texas-transition",
+    "title": "Texas Department of Criminal Justice: seven facilities transition to state operations",
+    "original_locator": "September 2025",
+    "publisher_url": "https://www.tdcj.texas.gov/news/private_facilities_transition_to_TDCJ.html",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "LA-GUIDE",
+    "catalog_id": "lla-reporting",
+    "title": "Louisiana Legislative Auditor: required reporting engagements",
+    "original_locator": "Reporting threshold and accounting basis",
+    "publisher_url": "https://lla.la.gov/resources/local-government-reporting/louisiana-governmental-audit-guide/500-1040-what-kind-of-report-does-my-agency-need-to-provide-to-the-legislative-auditor",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "LA-CPA-LAW",
+    "catalog_id": "la-cpa-law",
+    "title": "Louisiana R.S. 37:88",
+    "original_locator": "Independence for reviews and audits; compilations",
+    "publisher_url": "https://legis.la.gov/legis/Law.aspx?d=94494",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "LA-GOODTIME",
+    "catalog_id": "additional-la-goodtime",
+    "title": "Louisiana R.S. 15:571.3.1",
+    "original_locator": "Good-time provisions",
+    "publisher_url": "https://legis.la.gov/Legis/Law.aspx?d=1369453",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "STATE-CHECKBOOK",
+    "catalog_id": "additional-state-checkbook",
+    "title": "Louisiana Checkbook, expenditure and contract reporting",
+    "original_locator": "Public expenditure portal; historical export identifiers and hashes retained in data",
+    "publisher_url": "https://www.louisianacheckbook.com/",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "ETHICS-DATA",
+    "catalog_id": "additional-ethics-data",
+    "title": "Louisiana Board of Ethics, campaign finance data downloads",
+    "original_locator": "Corporate-only filing candidates; report numbers retained",
+    "publisher_url": "https://ethics.la.gov/Pub/CampFinan/DataDownload/",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "CADDO-RFP",
+    "catalog_id": "caddo-rfp",
+    "title": "Caddo Sheriff solicitation 2025-002",
+    "original_locator": "Solicitation, not award",
+    "publisher_url": "https://www.bidnetdirect.com/louisiana/caddoparishsheriffsoffice/solicitations/Inmate-Commissary-and-Banking/0000361945",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "CADDO-SERVICES",
+    "catalog_id": "caddo-services",
+    "title": "Caddo Sheriff public commissary service instructions",
+    "original_locator": "Public service channels, not executed contract",
+    "publisher_url": "https://www.caddosheriff.org/content.php?c=115",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "SEC-CXW",
+    "catalog_id": "corecivic",
+    "title": "CoreCivic FY2025 Form 10-K",
+    "original_locator": "MD&A Safety segment facility operating metrics",
+    "publisher_url": "https://www.sec.gov/Archives/edgar/data/1070985/000119312526060669/cxw-20251231.htm",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "SEC-GEO",
+    "catalog_id": "geo",
+    "title": "GEO Group FY2025 Form 10-K",
+    "original_locator": "Risk factors; occupancy-linked compensation",
+    "publisher_url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526071747/geo-20251231.htm",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "HC-2023",
+    "catalog_id": "harris-2023",
+    "title": "Harris County 23-2592, April 25, 2023 agreement",
+    "original_locator": "Purchasing job 220159",
+    "publisher_url": "https://harriscountytx.legistar.com/LegislationDetail.aspx?FullText=1&GUID=63794179-B681-4A37-BD44-9DC118D3C0B0&ID=6178644",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "HC-2026-CORRECTION",
+    "catalog_id": "harris-correction",
+    "title": "Harris County 26-1789, March 19, 2026 term correction",
+    "original_locator": "Purchasing job 220159",
+    "publisher_url": "https://harriscountytx.legistar.com/LegislationDetail.aspx?FullText=1&GUID=E8931EA2-F9C2-4173-8BCC-46E378BABB93&ID=7950502",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "HC-2026-RENEWAL",
+    "catalog_id": "harris-renewal",
+    "title": "Harris County 26-1795, March 19, 2026 renewal",
+    "original_locator": "Purchasing job 220159",
+    "publisher_url": "https://harriscountytx.legistar.com/LegislationDetail.aspx?FullText=1&GUID=C47861FF-5FA5-4676-8A55-0B8ACE8A1FCB&ID=7950507",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "HC-2026-AMENDMENT",
+    "catalog_id": "harris-reduction",
+    "title": "Harris County 26-3086, May 14, 2026 phased bed reduction",
+    "original_locator": "No increase in authorized amount",
+    "publisher_url": "https://harriscountytx.legistar.com/LegislationDetail.aspx?FullText=1&GUID=BCE64318-7FC0-49A9-A2D4-10E6A2C63B13&ID=8011248",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "HC-2027-PROPOSAL",
+    "catalog_id": "harris-proposed",
+    "title": "Harris County 26-7696, November 19, 2026 agenda item",
+    "original_locator": "Proposed fourth renewal; action not established",
+    "publisher_url": "https://harriscountytx.legistar.com/LegislationDetail.aspx?FullText=1&GUID=882FB305-4BAE-4F5C-BBD4-8713C7E01B53&ID=8320530",
+    "original_sha256": "",
+    "file": "",
+    "page_map": {}
+  },
+  {
+    "source_id": "LA-REPORT-72102721",
+    "catalog_id": "lla-72102721",
+    "title": "Louisiana public report, control 72102721",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/9a058254daaaf7da86257911007146b0/$file/00022129.pdf?openelement",
+    "original_sha256": "d8014a3b2a2ee8c9b5b74007570295c6e971406b8f6a004b8c55d4875e7fa305",
+    "file": "sources/lla-72102721.pdf",
+    "page_map": {
+      "1": 1,
+      "16": 2,
+      "23": 3
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72112687",
+    "catalog_id": "lla-72112687",
+    "title": "Louisiana public report, control 72112687",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/6c716c647bc5516a86257a620050ae81/$file/0002c031.pdf?openelement",
+    "original_sha256": "63ad02d6b9df1464b32953202e998286f3e8980ae7d5ff2e291d5bf40a5e3f2e",
+    "file": "sources/lla-72112687.pdf",
+    "page_map": {
+      "1": 1,
+      "16": 2,
+      "23": 3
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72122436",
+    "catalog_id": "lla-72122436",
+    "title": "Louisiana public report, control 72122436",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/460a664061e2e3db86257bb9004a07a3/$file/000342d1.pdf?openelement",
+    "original_sha256": "9b2d675ffd104b41b2241073bca790f2de9fc5bec48131f9aee614b0d0f88ddf",
+    "file": "sources/lla-72122436.pdf",
+    "page_map": {
+      "1": 1,
+      "15": 2
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72131123",
+    "catalog_id": "lla-72131123",
+    "title": "Louisiana public report, control 72131123",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/efff8b6bd6206e2886257d2c0065a8bb/$file/0000224d.pdf?openelement",
+    "original_sha256": "4a3e126e9824cb70b8a432c70bc2200e47e7f36d5ca85280557962731d4906cb",
+    "file": "sources/lla-72131123.pdf",
+    "page_map": {
+      "1": 1,
+      "16": 2,
+      "24": 3
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72142533",
+    "catalog_id": "lla-72142533",
+    "title": "Louisiana public report, control 72142533",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/0c3d8a8809db5b5386257ea4006a8c1e/$file/00009963.pdf?openelement",
+    "original_sha256": "37d0ff866ed3006c8aa491dab7c2ba677e8c607d1b087c20988316cd2815a2ed",
+    "file": "sources/lla-72142533.pdf",
+    "page_map": {
+      "1": 1,
+      "17": 2,
+      "26": 3
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72152490",
+    "catalog_id": "lla-72152490",
+    "title": "Louisiana public report, control 72152490",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/312db7b621356f1b86257ff5006e598c/$file/0001005f.pdf?openelement",
+    "original_sha256": "d0ae57b8f9127b8d60ebfe51df7dff18da3638da884d7f2769c8e02d819b2294",
+    "file": "sources/lla-72152490.pdf",
+    "page_map": {
+      "1": 1,
+      "17": 2,
+      "26": 3
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72162475",
+    "catalog_id": "lla-72162475",
+    "title": "Louisiana public report, control 72162475",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/b20ce7f3883b40eb862581610050061f/$file/00014fce.pdf?openelement",
+    "original_sha256": "2e01eff8698851e6e69d228e3283fa24d6dff3f5bc00e6c7f4a9518b20db0479",
+    "file": "sources/lla-72162475.pdf",
+    "page_map": {
+      "1": 1,
+      "17": 2,
+      "26": 3
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72172381",
+    "catalog_id": "lla-72172381",
+    "title": "Louisiana public report, control 72172381",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/d88e42329e66345e862582c7006ccd67/$file/00019bdf.pdf?openelement",
+    "original_sha256": "347ee711c96a78c47337ccbe6363dc4e99245a311878d4fa6d9f3d0d502fce21",
+    "file": "sources/lla-72172381.pdf",
+    "page_map": {
+      "1": 1,
+      "17": 2,
+      "25": 3
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72182183",
+    "catalog_id": "lla-72182183",
+    "title": "Louisiana public report, control 72182183",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/78412813ee3739888625844100524cfa/$file/0001d758.pdf?openelement",
+    "original_sha256": "6586a76f50fcefcef1b4b53763b5ebbfe3554cd9bcf4b6349789080a0fa0f2c7",
+    "file": "sources/lla-72182183.pdf",
+    "page_map": {
+      "1": 1,
+      "15": 2,
+      "17": 3,
+      "25": 4
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72192172",
+    "catalog_id": "lla-72192172",
+    "title": "Louisiana public report, control 72192172",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/34df6a6ca1acb5c7862585fa0058a035/$file/00021761.pdf?openelement",
+    "original_sha256": "d5a841119f69bca4b8d1b9b4a0c91ccc4b37f122d5f0d50dcc661bf94b6f85b2",
+    "file": "sources/lla-72192172.pdf",
+    "page_map": {
+      "1": 1,
+      "15": 2,
+      "17": 3
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72202172",
+    "catalog_id": "lla-72202172",
+    "title": "Louisiana public report, control 72202172",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/561188d335790bbd86258765006e9047/$file/00024c50.pdf?openelement",
+    "original_sha256": "15d8d7035a5a92320a12496715c74492dfb642332efd09024e5b6f73dd97298b",
+    "file": "sources/lla-72202172.pdf",
+    "page_map": {
+      "1": 1,
+      "15": 2,
+      "17": 3,
+      "23": 4,
+      "25": 5
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72211771",
+    "catalog_id": "lla-72211771",
+    "title": "Louisiana public report, control 72211771",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/df0a78e0dfe7c027862588a1005a8cb7/$file/00027d86.pdf?openelement",
+    "original_sha256": "ea7c255f54156c0f3934ccfaf98da1b2a3ac26655e583d4c6175c63bba2243b9",
+    "file": "sources/lla-72211771.pdf",
+    "page_map": {
+      "1": 1,
+      "15": 2,
+      "17": 3,
+      "23": 4,
+      "25": 5
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72220715",
+    "catalog_id": "lla-72220715",
+    "title": "Louisiana public report, control 72220715",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/2d7a658599203f7b86258a3e00616135/$file/00002e10.pdf?openelement",
+    "original_sha256": "fd7830d766f034dc985e8a353ea8627ca77f00c947f1bdc951405771c098cc99",
+    "file": "sources/lla-72220715.pdf",
+    "page_map": {
+      "1": 1,
+      "13": 2,
+      "15": 3,
+      "17": 4,
+      "23": 5,
+      "25": 6
+    }
+  },
+  {
+    "source_id": "RECORD-149",
+    "catalog_id": "record-ledd23",
+    "title": "LEDD23",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/6fef8ffe87f626c086258b6a0053836f/%24file/00005485.pdf",
+    "original_sha256": "1492300e8c2a526b60a3bfbdb8ab2b234b216d975b523aa154dfdbc3323e9556",
+    "file": "sources/record-ledd23.pdf",
+    "page_map": {
+      "15": 1,
+      "17": 2,
+      "23": 3,
+      "25": 4
+    }
+  },
+  {
+    "source_id": "RECORD-150",
+    "catalog_id": "record-ledd24",
+    "title": "LEDD24",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/PublicReports.nsf/0/C47020957BAD1A4B86258CD6006A2C68/%24FILE/0000832F.pdf",
+    "original_sha256": "a01fee93a1e177c777c24295a9a038113a3eea6c4f4a31f69da0681e685fca04",
+    "file": "sources/record-ledd24.pdf",
+    "page_map": {
+      "15": 1,
+      "17": 2,
+      "24": 3,
+      "26": 4
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72250377",
+    "catalog_id": "lla-72250377",
+    "title": "Louisiana public report, control 72250377",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/da049c134670c48186258e510047404f/$file/0000b68f.pdf?openelement",
+    "original_sha256": "fe04ab0a997fb2198152e6e45410942d947ee98b959f4ac49ccc3ecb983bcc26",
+    "file": "sources/lla-72250377.pdf",
+    "page_map": {
+      "1": 1,
+      "15": 2,
+      "17": 3,
+      "24": 4,
+      "25": 5,
+      "26": 6
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72072399",
+    "catalog_id": "lla-72072399",
+    "title": "Louisiana public report, control 72072399",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/5a59fe3a26dce1188625749d0069f4d9/$file/0000364f.pdf?openelement",
+    "original_sha256": "f1fa7982d4324b1ef395c67f1f01fb19cb66431868772dcaa72eb297351de9d9",
+    "file": "sources/lla-72072399.pdf",
+    "page_map": {
+      "1": 1,
+      "20": 2
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72082237",
+    "catalog_id": "lla-72082237",
+    "title": "Louisiana public report, control 72082237",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/2caee2e50d5e77488625765c0073f494/$file/000137fd.pdf?openelement",
+    "original_sha256": "5aef552d75f0ddfda85a569e1240cdb8ca275a23249b369f39db46f2ba7de928",
+    "file": "sources/lla-72082237.pdf",
+    "page_map": {
+      "1": 1,
+      "19": 2
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72092418",
+    "catalog_id": "lla-72092418",
+    "title": "Louisiana public report, control 72092418",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/cd63d8fdfd658a508625777c0044a814/$file/00018568.pdf?openelement",
+    "original_sha256": "e201fff49dda1cdd91a9717700da56440fc515a66ac4afb1df234f06ae14c21e",
+    "file": "sources/lla-72092418.pdf",
+    "page_map": {
+      "1": 1,
+      "20": 2
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72231099",
+    "catalog_id": "record-72231099",
+    "title": "Louisiana public report, control 72231099",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/cfcdea53e252909086258a4b0072a11b/$file/00003077.pdf?openelement",
+    "original_sha256": "ada586cf3688619201de1cf56027bddaf3d2b1c09dcfa3a851b4ca71a56b2262",
+    "file": "sources/record-72231099.pdf",
+    "page_map": {
+      "49": 1,
+      "50": 2
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72240949",
+    "catalog_id": "record-72240949",
+    "title": "Louisiana public report, control 72240949",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/54a26038f84da60486258ba2006324ac/$file/00006009.pdf?openelement",
+    "original_sha256": "8c7386513d78bd4fe279a47ac1d0050f52dfa55818d851dcc186ecbda1551a06",
+    "file": "sources/record-72240949.pdf",
+    "page_map": {
+      "50": 1,
+      "51": 2
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72240501",
+    "catalog_id": "record-12-18-2024-72240501-winn-parish-sheriff",
+    "title": "Louisiana public report, control 72240501",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "0adc2cab006f87f9dc03665f499dd364d2387feb0c621e832415955e05f68a89",
+    "file": "sources/record-12-18-2024-72240501-winn-parish-sheriff.pdf",
+    "page_map": {
+      "31": 1
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72231269",
+    "catalog_id": "record-01-17-2024-72231269-allen-parish-sheriff",
+    "title": "Louisiana public report, control 72231269",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "ae8e1d954440e625455e6978beecf09f825bdb1d5fbd54e06bc2a96fad6528e8",
+    "file": "sources/record-01-17-2024-72231269-allen-parish-sheriff.pdf",
+    "page_map": {
+      "43": 1
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72241124",
+    "catalog_id": "record-01-15-2025-72241124-allen-parish-sheriff",
+    "title": "Louisiana public report, control 72241124",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "2c88ede1ba9b94d58587f70451c4a0dcb4e44f9b98d385e94d98d3ab53ac15ac",
+    "file": "sources/record-01-15-2025-72241124-allen-parish-sheriff.pdf",
+    "page_map": {
+      "43": 1
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72240360",
+    "catalog_id": "record-72240360",
+    "title": "Louisiana public report, control 72240360",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.state.la.us/publicreports.nsf/0/b8eaaaf098ff8ec986258c1c007616b2/$file/00006ac0.pdf?openelement",
+    "original_sha256": "765ff8cd9c27af40ecd103bbfb3dfa39e7352655bfe009dff2122b6d0e729813",
+    "file": "sources/record-72240360.pdf",
+    "page_map": {
+      "47": 1
+    }
+  },
+  {
+    "source_id": "LA-REPORT-72231000",
+    "catalog_id": "record-01-10-2024-72231000-lasalle-parish-sheriff",
+    "title": "Louisiana public report, control 72231000",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "2508cc2b6c5ffee1451a2f87a7674eeec43750db28e793931a21143613f7524a",
+    "file": "sources/record-01-10-2024-72231000-lasalle-parish-sheriff.pdf",
+    "page_map": {
+      "22": 1
+    }
+  },
+  {
+    "source_id": "RECORD-162",
+    "catalog_id": "record-uppj-revexp-2025-12",
+    "title": "Union Parish Police Jury, 2025-12 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "193127554fad7bce2dcd18b1f04c9e4c4f514009e2a95e73aa2bda7dd9b267ae",
+    "file": "sources/record-uppj-revexp-2025-12.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-163",
+    "catalog_id": "record-uppj-revexp-2026-01",
+    "title": "Union Parish Police Jury, 2026-01 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "9c16c4658fa82886bbfae776c4cf0b6d53e76cb59485fd6d3f9f3b209ca6b7ce",
+    "file": "sources/record-uppj-revexp-2026-01.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-164",
+    "catalog_id": "record-uppj-revexp-2026-02",
+    "title": "Union Parish Police Jury, 2026-02 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "a7311edbb5688e5f87dc5b712b53d6fc97e49e1373899a2864f50af752fbb82f",
+    "file": "sources/record-uppj-revexp-2026-02.pdf",
+    "page_map": {
+      "25": 1,
+      "26": 2
+    }
+  },
+  {
+    "source_id": "RECORD-165",
+    "catalog_id": "record-uppj-revexp-2026-03",
+    "title": "Union Parish Police Jury, 2026-03 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "cf6b27f4234dc96ec9c15b037f732ba998ebf8bbb8726b5607a418f789727c3d",
+    "file": "sources/record-uppj-revexp-2026-03.pdf",
+    "page_map": {
+      "25": 1,
+      "26": 2
+    }
+  },
+  {
+    "source_id": "RECORD-166",
+    "catalog_id": "record-uppj-revexp-2026-04",
+    "title": "Union Parish Police Jury, 2026-04 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "9487fc0a0eced41e3b215eb1433b558b7118f67acfe8ba05376f6337dbe9c535",
+    "file": "sources/record-uppj-revexp-2026-04.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-167",
+    "catalog_id": "record-uppj-revenue-expenditure-2026-05",
+    "title": "Union Parish Police Jury, 2026-05 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "66cd5726a6766d96ae5e070cb304aa23f782f36d83b662dfc7bea527897823b5",
+    "file": "sources/record-uppj-revenue-expenditure-2026-05.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2
+    }
+  },
+  {
+    "source_id": "RECORD-168",
+    "catalog_id": "record-uppj-revenue-expenditure-2026-06",
+    "title": "Union Parish Police Jury, 2026-06 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "5df6cb22bffafec330413432b938ffbdeb186c1109c90a0a0a7ed694e1c75f4c",
+    "file": "sources/record-uppj-revenue-expenditure-2026-06.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-169",
+    "catalog_id": "record-uppj-revenue-expenditure-2026-07",
+    "title": "Union Parish Police Jury, 2026-07 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "3093d5f95bc37c66d726924f39cb7b4594c0319a88914206a0201db7985f0edf",
+    "file": "sources/record-uppj-revenue-expenditure-2026-07.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2,
+      "23": 3,
+      "24": 4
+    }
+  },
+  {
+    "source_id": "RECORD-170",
+    "catalog_id": "record-uppj-revenue-expenditure-2026-09",
+    "title": "Union Parish Police Jury, 2026-09 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "ed6567a1ce103478977e2b7b3c39d0cd785de66280949daf72181f82d2b548fe",
+    "file": "sources/record-uppj-revenue-expenditure-2026-09.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2,
+      "23": 3,
+      "24": 4
+    }
+  },
+  {
+    "source_id": "RECORD-171",
+    "catalog_id": "record-oct26",
+    "title": "Union Parish Police Jury, October 2026 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "32f517cd1ef5f311a3774176231740ee7e04214244e8ca496372045a19af520c",
+    "file": "sources/record-oct26.pdf",
+    "page_map": {
+      "19": 1,
+      "20": 2
+    }
+  },
+  {
+    "source_id": "RECORD-172",
+    "catalog_id": "record-uppj-revexp-2024-01",
+    "title": "Union Parish Police Jury, 2024-01 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "15febf47a26930979207532301118c5604fa0358ea058f42413dc8692355c3f3",
+    "file": "sources/record-uppj-revexp-2024-01.pdf",
+    "page_map": {
+      "25": 1,
+      "26": 2
+    }
+  },
+  {
+    "source_id": "RECORD-173",
+    "catalog_id": "record-uppj-revexp-2024-02",
+    "title": "Union Parish Police Jury, 2024-02 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "120e821660c8dcff32f3bcea1adddb9782a4b50388a4fd7f56a010c1dc0083b3",
+    "file": "sources/record-uppj-revexp-2024-02.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2
+    }
+  },
+  {
+    "source_id": "RECORD-174",
+    "catalog_id": "record-uppj-revexp-2024-03",
+    "title": "Union Parish Police Jury, 2024-03 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "7852ecbdf08596b0f2bad65eef01aca6cef176b0e0f22d22c412d5de8745ceb2",
+    "file": "sources/record-uppj-revexp-2024-03.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2
+    }
+  },
+  {
+    "source_id": "RECORD-175",
+    "catalog_id": "record-uppj-revexp-2024-04",
+    "title": "Union Parish Police Jury, 2024-04 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "087a73b8c865d2b93360bd5756c8a486d6e366b627c308f2c87e1d673abc5cf5",
+    "file": "sources/record-uppj-revexp-2024-04.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2
+    }
+  },
+  {
+    "source_id": "RECORD-176",
+    "catalog_id": "record-uppj-revexp-2024-05",
+    "title": "Union Parish Police Jury, 2024-05 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "ff06571255e3ae16eddf42fa154e184ba20318a57fd20897166d7798de537b54",
+    "file": "sources/record-uppj-revexp-2024-05.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2
+    }
+  },
+  {
+    "source_id": "RECORD-177",
+    "catalog_id": "record-uppj-revexp-2024-06",
+    "title": "Union Parish Police Jury, 2024-06 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "095bbd4f5cd7639f603ce6afe669a5a61244c4ddebc5c3e5d55db80780fe8b0a",
+    "file": "sources/record-uppj-revexp-2024-06.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2
+    }
+  },
+  {
+    "source_id": "RECORD-178",
+    "catalog_id": "record-uppj-revexp-2024-07",
+    "title": "Union Parish Police Jury, 2024-07 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "554c9e6637587e5dff77b58fc09b6a130d7f97c8b1148da3c105c26e204ef60a",
+    "file": "sources/record-uppj-revexp-2024-07.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-179",
+    "catalog_id": "record-uppj-revexp-2024-08",
+    "title": "Union Parish Police Jury, 2024-08 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "46bdb97b172a595d33b10287033119bcaa16ab03c544b8a09ab82e7feb6f1ffa",
+    "file": "sources/record-uppj-revexp-2024-08.pdf",
+    "page_map": {
+      "25": 1,
+      "26": 2
+    }
+  },
+  {
+    "source_id": "RECORD-180",
+    "catalog_id": "record-uppj-revexp-2024-09",
+    "title": "Union Parish Police Jury, 2024-09 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "0f4ed92b241afea1b6fe3e924eac9e0012bf9d6dc44a418976dca1e211c0c6c2",
+    "file": "sources/record-uppj-revexp-2024-09.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2
+    }
+  },
+  {
+    "source_id": "RECORD-181",
+    "catalog_id": "record-uppj-revexp-2024-10",
+    "title": "Union Parish Police Jury, 2024-10 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "c85929c535ae47c0c229fa2a079dd6bb098a7aebf21ec7ab970ff460cc8163fc",
+    "file": "sources/record-uppj-revexp-2024-10.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-182",
+    "catalog_id": "record-uppj-revexp-2024-11",
+    "title": "Union Parish Police Jury, 2024-11 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "7553b9e4ebabeee7a6f856c9616e979be692cc39c0a81d578a13cf349e1269b2",
+    "file": "sources/record-uppj-revexp-2024-11.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2
+    }
+  },
+  {
+    "source_id": "RECORD-183",
+    "catalog_id": "record-uppj-revexp-2024-12",
+    "title": "Union Parish Police Jury, 2024-12 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "330c919ed124fa5bdfc3409da380da7643bc3d22e3053a3f8b20564f8154a4fe",
+    "file": "sources/record-uppj-revexp-2024-12.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-184",
+    "catalog_id": "record-uppj-revexp-2025-01",
+    "title": "Union Parish Police Jury, 2025-01 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "2db2022eb0356eb242155cb089065e314093d74ff9c465351eb22ad2ecf8af03",
+    "file": "sources/record-uppj-revexp-2025-01.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-185",
+    "catalog_id": "record-uppj-revexp-2025-02",
+    "title": "Union Parish Police Jury, 2025-02 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "5991ad88dbe9a286994aa196383edbcdd6c35ddd1556b7d8027576bdd1416433",
+    "file": "sources/record-uppj-revexp-2025-02.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-186",
+    "catalog_id": "record-uppj-revexp-2025-03",
+    "title": "Union Parish Police Jury, 2025-03 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "b38f4f54973cf030efa873f5a984fe8343fb3bb07d5a46d9a2a1f7050c6dc322",
+    "file": "sources/record-uppj-revexp-2025-03.pdf",
+    "page_map": {
+      "21": 1,
+      "22": 2
+    }
+  },
+  {
+    "source_id": "RECORD-187",
+    "catalog_id": "record-uppj-revexp-2025-04",
+    "title": "Union Parish Police Jury, 2025-04 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "b51b5b619b829068804fcc8293e6d1be19d8e9c4d550e866ec1a0c24e71c497e",
+    "file": "sources/record-uppj-revexp-2025-04.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-188",
+    "catalog_id": "record-uppj-revexp-2025-05",
+    "title": "Union Parish Police Jury, 2025-05 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "b11e46687aea9c313071d1f27d1879017aa6fe22a1de015281e1da74001c227c",
+    "file": "sources/record-uppj-revexp-2025-05.pdf",
+    "page_map": {
+      "27": 1,
+      "28": 2
+    }
+  },
+  {
+    "source_id": "RECORD-189",
+    "catalog_id": "record-uppj-revexp-2025-06",
+    "title": "Union Parish Police Jury, 2025-06 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "a6de982c83ff11c07a02a9a222e6531d0c31edf0bbba610f44c3d8758abdb673",
+    "file": "sources/record-uppj-revexp-2025-06.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-190",
+    "catalog_id": "record-uppj-revexp-2025-07",
+    "title": "Union Parish Police Jury, 2025-07 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "7daa6e4525edb62a6fe32f95710bb1576504ab4f3fb3c3219425d6c8cf6c4d15",
+    "file": "sources/record-uppj-revexp-2025-07.pdf",
+    "page_map": {
+      "25": 1,
+      "26": 2
+    }
+  },
+  {
+    "source_id": "RECORD-191",
+    "catalog_id": "record-uppj-revexp-2025-08",
+    "title": "Union Parish Police Jury, 2025-08 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "9456f3ea1b3139a135e506357043ce8d246da0444cb77c41acb51734dd3cfebe",
+    "file": "sources/record-uppj-revexp-2025-08.pdf",
+    "page_map": {
+      "27": 1,
+      "28": 2
+    }
+  },
+  {
+    "source_id": "RECORD-192",
+    "catalog_id": "record-uppj-revexp-2025-09",
+    "title": "Union Parish Police Jury, 2025-09 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "5eb14dde104e77dac02aa134c666ab240be0dc2a960c6efc059ffc641a79b41f",
+    "file": "sources/record-uppj-revexp-2025-09.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-193",
+    "catalog_id": "record-uppj-revexp-2025-10",
+    "title": "Union Parish Police Jury, 2025-10 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "aab7b7d54fc8892211b1330f80c227040254a660b9915dacabbcbe71526890c6",
+    "file": "sources/record-uppj-revexp-2025-10.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-194",
+    "catalog_id": "record-uppj-revexp-2025-11",
+    "title": "Union Parish Police Jury, 2025-11 revenue and expenditure report",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "842c0f9708e1718c5380de4a50b73c7d8028df7d14983e998d9236bc7a7779ef",
+    "file": "sources/record-uppj-revexp-2025-11.pdf",
+    "page_map": {
+      "23": 1,
+      "24": 2
+    }
+  },
+  {
+    "source_id": "RECORD-195",
+    "catalog_id": "record-12-30-24-special-jury-minutes",
+    "title": "12-30-24-Special-Jury-Minutes",
+    "original_locator": "",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2025/01/12-30-24-Special-Jury-Minutes.pdf",
+    "original_sha256": "3dfe1bc6814dbbe6ca244a713676f37c40e8b49e10ec26fdee88ef753cfd02fa",
+    "file": "sources/record-12-30-24-special-jury-minutes.pdf",
+    "page_map": {
+      "6": 1
+    }
+  },
+  {
+    "source_id": "RECORD-196",
+    "catalog_id": "record-12-2-25-regular-jury-minutes",
+    "title": "12-2-25-Regular-Jury-Minutes",
+    "original_locator": "",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2025/12/12-2-25-Regular-Jury-Minutes.pdf",
+    "original_sha256": "cdb9f29a2f88e788002ede69950bd5117e126da6338684dee2fb8839d84b7210",
+    "file": "sources/record-12-2-25-regular-jury-minutes.pdf",
+    "page_map": {
+      "3": 1
+    }
+  },
+  {
+    "source_id": "RECORD-197",
+    "catalog_id": "record-2-4-25-regular-jury-minutes",
+    "title": "2-4-25-Regular-Jury-Minutes",
+    "original_locator": "",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2025/02/2-4-25-Regular-Jury-Minutes.pdf",
+    "original_sha256": "6e5440aa207213327de7949a9a925d82e1c16c49b6abff74e096235ed6a033d7",
+    "file": "sources/record-2-4-25-regular-jury-minutes.pdf",
+    "page_map": {
+      "3": 1
+    }
+  },
+  {
+    "source_id": "RECORD-198",
+    "catalog_id": "union-feb2025-finance",
+    "title": "2-3-25-Finance-Minutes",
+    "original_locator": "",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2025/02/2-3-25-Finance-Minutes.pdf",
+    "original_sha256": "67b1d530b52217bc2a034aab0abaaf26eef477b234cd76e335beede0e7e4ccb9",
+    "file": "sources/union-feb2025-finance.pdf",
+    "page_map": {
+      "1": 1,
+      "2": 2,
+      "4": 3
+    }
+  },
+  {
+    "source_id": "RECORD-199",
+    "catalog_id": "record-4-2-24-finance-minutes",
+    "title": "4-2-24-Finance-Minutes",
+    "original_locator": "",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2024/04/4-2-24-Finance-Minutes.pdf",
+    "original_sha256": "b5f9ea15b85fe0dd751e4504619a0349f62d90309a358d9223b35e48d19d0982",
+    "file": "sources/record-4-2-24-finance-minutes.pdf",
+    "page_map": {
+      "2": 1
+    }
+  },
+  {
+    "source_id": "RECORD-200",
+    "catalog_id": "record-9-3-24-finance-minutes",
+    "title": "9-3-24-Finance-Minutes",
+    "original_locator": "",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2024/09/9-3-24-Finance-Minutes.pdf",
+    "original_sha256": "fa44373ee7c8a6115571dc56fe4c3a17e296f6c3d011f9c2efb739cbedd64e9f",
+    "file": "sources/record-9-3-24-finance-minutes.pdf",
+    "page_map": {
+      "2": 1
+    }
+  },
+  {
+    "source_id": "RECORD-201",
+    "catalog_id": "record-9-2-25-finance-minutes",
+    "title": "9-2-25-Finance-Minutes",
+    "original_locator": "",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2025/09/9-2-25-Finance-Minutes.pdf",
+    "original_sha256": "ca783dd7a4bdd2432e247efff5a1be0db832a3725794b1f13111a1c063e093c4",
+    "file": "sources/record-9-2-25-finance-minutes.pdf",
+    "page_map": {
+      "3": 1
+    }
+  },
+  {
+    "source_id": "RECORD-202",
+    "catalog_id": "record-7-2-24-updc-minutes",
+    "title": "7-2-24-UPDC-Minutes",
+    "original_locator": "",
+    "publisher_url": "https://uppj.org/wp-content/uploads/2024/07/7-2-24-UPDC-Minutes.pdf",
+    "original_sha256": "22e67373d2f9ede271f511406ad203276b1b2badb3a9f7b16d28701b3f8aca05",
+    "file": "sources/record-7-2-24-updc-minutes.pdf",
+    "page_map": {
+      "1": 1
+    }
+  },
+  {
+    "source_id": "RECORD-203",
+    "catalog_id": "historical-updc-aup-2002",
+    "title": "UPDC AUP 2002",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/86256ea9004c005986256f80004c47d3/%24file/41d305df.pdf",
+    "original_sha256": "1c2e18339e6cbb8970ca2a5779761519637b9712a56183e2e1e78384a9bfad58",
+    "file": "sources/historical-updc-aup-2002.pdf",
+    "page_map": {
+      "3": 1,
+      "4": 2,
+      "5": 3,
+      "6": 4
+    }
+  },
+  {
+    "source_id": "RECORD-204",
+    "catalog_id": "record-uppj-fy2014",
+    "title": "UPPJ FY2014",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.la.gov/PublicReports.nsf/603652651D96EBB586257EDC006A4347/%24FILE/0000AC1A.pdf",
+    "original_sha256": "7e377084aaf2c03a67522f11596af1b1e34a815ad00ed81dd11582533e5180fe",
+    "file": "sources/record-uppj-fy2014.pdf",
+    "page_map": {
+      "21": 1,
+      "60": 2,
+      "75": 3
+    }
+  },
+  {
+    "source_id": "RECORD-205",
+    "catalog_id": "historical-uppj-fy2015",
+    "title": "UPPJ FY2015",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.la.gov/PublicReports.nsf/0/4C5783C28B5A836C86257FFD00460934/%24FILE/00010398.pdf",
+    "original_sha256": "1e838fbfab7af15c14b7e952f9902f13d32d120e421f822e42ddee4079c1e215",
+    "file": "sources/historical-uppj-fy2015.pdf",
+    "page_map": {
+      "70": 1,
+      "84": 2
+    }
+  },
+  {
+    "source_id": "RECORD-206",
+    "catalog_id": "historical-uppj-fy2016",
+    "title": "UPPJ FY2016",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.la.gov/PublicReports.nsf/580A4403F0D4F43686258168006B5E79/%24FILE/0001544F.pdf",
+    "original_sha256": "7d3832699658de611281359b4b0ba0c473bbfaacfb7f9618c219a3947b3ecc1b",
+    "file": "sources/historical-uppj-fy2016.pdf",
+    "page_map": {
+      "71": 1,
+      "82": 2,
+      "84": 3,
+      "86": 4
+    }
+  },
+  {
+    "source_id": "RECORD-207",
+    "catalog_id": "historical-uppj-fy2017",
+    "title": "UPPJ FY2017",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.la.gov/PublicReports.nsf/C8B46A31B459485F862582CD0079B566/%24FILE/00019E88.pdf",
+    "original_sha256": "4a6a585b872ac658d42818ef60ef80520476ed2ec198149f94c1a0dc07934476",
+    "file": "sources/historical-uppj-fy2017.pdf",
+    "page_map": {
+      "74": 1,
+      "87": 2,
+      "89": 3
+    }
+  },
+  {
+    "source_id": "RECORD-208",
+    "catalog_id": "historical-uppj-fy2018",
+    "title": "UPPJ FY2018",
+    "original_locator": "",
+    "publisher_url": "https://app.lla.la.gov/publicreports.nsf/0/4d6039635a4a89d0862584a5004f056b/%24file/0001e6cf.pdf",
+    "original_sha256": "17286bfbada6d9c64c9e7c1963b216a2d27a3af741bdb5b5d29f31b4fc186e70",
+    "file": "sources/historical-uppj-fy2018.pdf",
+    "page_map": {
+      "78": 1,
+      "92": 2
+    }
+  },
+  {
+    "source_id": "RECORD-209",
+    "catalog_id": "record-mcconnell-20251010-excerpt",
+    "title": "mcconnell 20251010 excerpt",
+    "original_locator": "",
+    "publisher_url": "",
+    "original_sha256": "35c9cc4e8186c98902a5b734552793279e196e80e856e78e5d3048b3d061cc6e",
+    "file": "sources/record-mcconnell-20251010-excerpt.pdf",
+    "page_map": {
+      "7": 1,
+      "8": 2,
+      "18": 3,
+      "19": 4,
+      "20": 5
+    }
+  }
+]

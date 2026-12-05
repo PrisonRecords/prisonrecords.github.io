@@ -1,0 +1,6 @@
+file,date,term,amount_usd,stage,source_id
+23-2592,2023-04-25,2023-04-25 to 2024-04-24,16125000,approved,harris-2023
+26-1789,2026-03-19,2025-04-25 to 2026-04-24,38453920,term correction; not additional award,harris-correction
+26-1795,2026-03-19,2026-04-25 to 2027-04-24,38453920,renewal approved,harris-renewal
+26-3086,2026-05-14,same 2026-27 term,,phased bed reduction; no increase in authorization,harris-reduction
+26-7696,2026-11-19,proposed 2027-28 term,38453920,agenda item; final action unverified,harris-proposed

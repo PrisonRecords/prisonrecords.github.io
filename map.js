@@ -37,7 +37,7 @@ function detail(id){
  }
  info.scrollTop=0;
  for(let b of net.querySelectorAll('button')){let on=b.dataset.id===id;b.classList.toggle('current',on);b.setAttribute('aria-pressed',String(on))}
- for(let path of net.querySelectorAll('line')){let e=E.get(path.dataset.id);path.setAttribute('stroke',e.id==='gov26-ust-campaign-link'?'#e16d65':([e.from,e.to].includes(id)?'#ffd574':'#78acb4'));if(e.id.startsWith('gov26-')&&e.id!=='gov26-ust-campaign-link')path.setAttribute('stroke-dasharray','8 6')}
+ for(let path of net.querySelectorAll('line')){let e=E.get(path.dataset.id);path.setAttribute('stroke',e.id==='gov26-ust-campaign-link'?'#e16d65':([e.from,e.to].includes(id)?'#ffd574':'#78acb4'));if(e.id.startsWith('gov26-')&&e.id!=='gov26-ust-campaign-link')path.setAttribute('stroke-dasharray','8 6');if(e.id.startsWith('ev3-gap-')){path.setAttribute('stroke-dasharray','5 7');path.setAttribute('stroke','#d59c61')}}
  const hash=new URLSearchParams({view:idx<0?'local':routes[idx],id,center});history.replaceState(null,'','#'+hash)
 }
 function select(id){detail(id);if(innerWidth<=900)info.scrollIntoView({block:'start'})}
@@ -53,7 +53,8 @@ function render(i,anchor,id){
   pts=Object.fromEntries(Object.entries(pts).map(([k,p],j)=>[k,[...coords[j],p[2]]]));
  }
  let svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('aria-hidden','true');net.append(svg)
- for(let e of edges){let a=pts[e.from],b=pts[e.to];if(!a||!b)continue;let line=document.createElementNS(svg.namespaceURI,'line');for(let [k,v] of Object.entries({x1:a[0],y1:a[1],x2:b[0],y2:b[1],'stroke-width':3,'vector-effect':'non-scaling-stroke'}))line.setAttribute(k,v);line.dataset.id=e.id;svg.append(line)}
+ let defs=document.createElementNS(svg.namespaceURI,'defs'),marker=document.createElementNS(svg.namespaceURI,'marker');for(let [k,v] of Object.entries({id:'ev3-arrow',viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:6,markerHeight:6,orient:'auto-start-reverse'}))marker.setAttribute(k,v);let arrow=document.createElementNS(svg.namespaceURI,'path');arrow.setAttribute('d','M 0 0 L 10 5 L 0 10 z');arrow.setAttribute('fill','#78acb4');marker.append(arrow);defs.append(marker);svg.append(defs);
+ for(let e of edges){let a=pts[e.from],b=pts[e.to];if(!a||!b)continue;let line=document.createElementNS(svg.namespaceURI,'line');for(let [k,v] of Object.entries({x1:a[0],y1:a[1],x2:b[0],y2:b[1],'stroke-width':3,'vector-effect':'non-scaling-stroke'}))line.setAttribute(k,v);line.dataset.id=e.id;if(e.id.startsWith('ev3-')){let title=document.createElementNS(svg.namespaceURI,'title');title.textContent=e.label;line.append(title);if(e.end){let dx=b[0]-a[0],dy=b[1]-a[1],cut=1/Math.max(Math.abs(dx)/123,Math.abs(dy)/62);if(cut<0.95){line.setAttribute('x2',b[0]-dx*cut);line.setAttribute('y2',b[1]-dy*cut);line.setAttribute('marker-end','url(#ev3-arrow)')}}}svg.append(line)}
  for(let [key,[cx,cy,caption]]of Object.entries(pts)){
   let c=C.get(key),person=P[key]?.img,b=action(net,null,e=>{if(!stopClick||!e.detail)select(key)},person?'person':'');
   b.dataset.id=key;b.dataset.kind=c.kind;b.style.left=(cx-118)+'px';b.style.top=(cy-55)+'px';b.title=c.name+' · '+caption;photo(b,key);
