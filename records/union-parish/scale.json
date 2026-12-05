@@ -1,0 +1,64 @@
+{
+  "as_of": "2021-11-26",
+  "scope": "Louisiana DOC population at local jail facilities marked *2 for private ownership or management. Excludes separate work-release rows, local pretrial counts and other parish prisoners.",
+  "census_url": "https://jlcb.legis.la.gov/Docs/2021/dec/December%202021%20RTC%20Act%20119%20of%202021%20Corrections.pdf",
+  "census_summary_page": 9,
+  "census_sha256": "b1b44213f5abac236dc6a5519787646a05388adee8d93bc2204e26288459e981",
+  "facilities": [
+    {
+      "name": "Bayou Correctional Center",
+      "pdf_page": 4,
+      "doc_population": 222,
+      "illustrative_cents": 585858
+    },
+    {
+      "name": "Madison Parish Correctional Center",
+      "pdf_page": 4,
+      "doc_population": 243,
+      "illustrative_cents": 641277
+    },
+    {
+      "name": "Madison Parish Southern Correctional Facility",
+      "pdf_page": 4,
+      "doc_population": 348,
+      "illustrative_cents": 918372
+    },
+    {
+      "name": "Madison (Louisiana Transition Center for Women)",
+      "pdf_page": 4,
+      "doc_population": 358,
+      "illustrative_cents": 944762
+    },
+    {
+      "name": "River Correctional Center (Concordia #2)",
+      "pdf_page": 5,
+      "doc_population": 0,
+      "illustrative_cents": 0
+    },
+    {
+      "name": "LaSalle Correctional Center",
+      "pdf_page": 5,
+      "doc_population": 213,
+      "illustrative_cents": 562107
+    }
+  ],
+  "doc_total": 1384,
+  "rate_cents": 2639,
+  "currency": "USD",
+  "rate_source": "https://legis.la.gov/Legis/Law.aspx?d=79341",
+  "rate_provision": "La. R.S. 15:824(B)(1)(a)(i)(bb), FY 2020–21 through FY 2026–27",
+  "payer": "Louisiana Department of Public Safety and Corrections",
+  "recipient": "Parish sheriff or parish governing authority operating the jail",
+  "assumption": "One qualifying day at the statutory rate for each person counted. Actual eligibility, payments, private receipts and profit cannot be calculated from the census.",
+  "illustrative_one_day_cents": 3652376,
+  "winn_separate_record": {
+    "source": "https://app.lla.la.gov/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/%24file/00009063.pdf#page=42",
+    "fiscal_year": 2025,
+    "sponsor_fee_basis": "Detainee count",
+    "sponsor_fee_amount": null,
+    "maintenance_revenue_usd": 64986367,
+    "maintenance_expenditure_usd": 64986367,
+    "correction_center_fee_category_usd": 1118700,
+    "map_reference": "public-edge-0108"
+  }
+}

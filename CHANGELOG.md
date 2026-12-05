@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04 — One day in six Louisiana jails
+
+Added the [six census rows and conditional reimbursement calculation](records/union-parish/index.html#scale) and included the data in the Union Parish download. Corrected live map connection public-edge-0108. The $64,986,367 Winn maintenance total was wrongly labeled as a sponsor fee. The December 3 library snapshot and previous releases preserve that earlier label.
+
 ## 2026-12-04 — Union Parish and Catahoula
 
 Added a [source guide](records/union-parish/index.html), all twelve Fund 011 commissary receipts for 2024, 29 price observations and a [download with source documents](records/union-parish/evidence.zip). The separate Catahoula section distinguishes civil findings, the appeal, staff charges and a related guilty plea. Prior releases, episodes, map and ledger remain available without changes.
