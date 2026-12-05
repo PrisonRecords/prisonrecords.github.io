@@ -5,25 +5,25 @@
   "public_repository_objects": 1389,
   "indexed_media_objects": 115,
   "mp4_objects": 115,
-  "packaged_files": 1562,
+  "packaged_files": 1567,
   "archives": [
     {
       "name": "PrisonRecords-Evidence-20261205-part01.zip",
       "files": 1157,
-      "bytes": 89884734,
-      "sha256": "c3b52b05469b89af89dc838e98793ba13e3a2152d56d3d9df9077ac76f91f69e"
+      "bytes": 89861594,
+      "sha256": "7606e97b151ca84bd7ca8c4bfb655a03b52cbd33bf5b59a5f11e94761bcfb3ce"
     },
     {
       "name": "PrisonRecords-Evidence-20261205-part02.zip",
-      "files": 342,
-      "bytes": 72843433,
-      "sha256": "b9581e26217f8673bd71468bd67cd04072f770ca2b9f4bb2283542c82f4a56c0"
+      "files": 347,
+      "bytes": 73695030,
+      "sha256": "9ef42e205188dd46d356a2d87ae62b85ded3e8d6cb98dc142cc13f5381f54b85"
     },
     {
       "name": "PrisonRecords-Evidence-20261205-part03.zip",
       "files": 63,
-      "bytes": 20963229,
-      "sha256": "82ba6f89f1826a576e42e0100f1c01941f1af5762bbb2cdcd0efa5845a86651b"
+      "bytes": 20961969,
+      "sha256": "46dd3c169a2836b54d0d00caf920c678110694413b3686ef93ce989633a52ec0"
     }
   ],
   "graph": {
@@ -45,5 +45,7 @@
   "internal_return_audit": {
     "directories_examined": 82,
     "claim_level_admission_complete": false
-  }
+  },
+  "snapshot_commit": "48a56e0536d753506e6dfb67e1500cbcb6b5ae9f",
+  "archive_index_excluded_from_payload": "Generated index supplied separately to avoid recursive checksum dependency."
 }
