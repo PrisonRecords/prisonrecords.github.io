@@ -1,0 +1,135 @@
+{
+  "agency": "Union Parish Detention Center Commission",
+  "tiger": {
+    "legal_name": "Tiger Commissary Services, Inc.",
+    "trade_name_in_parish_records": "Tiger Correctional Services",
+    "company_history": "https://tigercorrectional.com/about-us/"
+  },
+  "sources": {
+    "tiger-order-2013": {
+      "url": "https://securities.arkansas.gov/wp-content/uploads/2022/06/Tiger-Commissary-Services-Inc.-C-13-0108-13-OR01.pdf",
+      "file": "tiger-order-2013.pdf",
+      "sha256": "47d47c596706e6dd76f560cf5af14dedf7212080b4c2c479694d92c61226b53c"
+    },
+    "union-20191001": {
+      "url": "https://uppj.org/wp-content/uploads/2020/10/October-1st-2019-DC-Commission-Minutes.pdf",
+      "file": "union-20191001.pdf",
+      "sha256": "ca712f978a031487536f2911dee03d7c59df980e3ea06077636789c1797efd83"
+    },
+    "union-budget2021": {
+      "url": "https://uppj.org/wp-content/uploads/2022/06/2021-Budget-Message.pdf",
+      "file": "union-budget2021.pdf",
+      "sha256": "1ec68eee485ca4c76064ebbade0651ce90f1bfce14c2990a98e2c492083ae6c3"
+    },
+    "union-20220419": {
+      "url": "https://uppj.org/wp-content/uploads/2022/05/4-19-22-DC-Minutes.pdf",
+      "file": "union-20220419.pdf",
+      "sha256": "dc6b4979c8821132d5fe8a283da7e03d4d13e18eedfeb4f3b6bf9072e735d935"
+    },
+    "union-20250114": {
+      "url": "https://uppj.org/wp-content/uploads/2025/01/1-14-25-UPDC-Minutes.pdf",
+      "file": "union-20250114.pdf",
+      "sha256": "ed4bdb1cbb92cf0b04d984ddee318861ab8dced033e3c8a3f20180012cc80320"
+    },
+    "union-20250325": {
+      "url": "https://uppj.org/wp-content/uploads/2025/03/3-25-25-UPDC-Minutes.pdf",
+      "file": "union-20250325.pdf",
+      "sha256": "67095b4ebd6f40f31e633e3d53b02c0300bca56c82e3f31f09495d8a62b185df"
+    },
+    "union-20190919": {
+      "url": "https://uppj.org/wp-content/uploads/2020/10/September-19th-2019-DC-Commission-Minutes.pdf",
+      "file": "union-20190919.pdf",
+      "sha256": "17ecfe0e76b169c4b0ebb9a6376ed5e038f88d9b10e3a822787cc3e2a28c81ec"
+    },
+    "union-march-2021": {
+      "url": "https://uppj.org/wp-content/uploads/2021/04/March-2nd-2021-DC-Commission-Minutes.pdf",
+      "file": "union-march-2021.pdf",
+      "sha256": "5928caf4cbe6015632920f1e5e9f26f305adbeb0a0545943756e180f52ab87b1"
+    }
+  },
+  "events": [
+    {
+      "date": "2013-09-18",
+      "source": "tiger-order-2013",
+      "pdf_pages": [
+        1,
+        2,
+        3
+      ],
+      "record": "Separate Arkansas consent order. Unintentional unlicensed transmission, 2010–13. Approximate Arkansas resident figures apply to 2010–12 only.",
+      "approx_transactions": 71906,
+      "approx_volume_usd": 2448034,
+      "approx_fees_usd": 158144,
+      "civil_penalty_ordered_usd": 21000
+    },
+    {
+      "date": "2019-09-19",
+      "source": "union-20190919",
+      "pdf_pages": [
+        2
+      ],
+      "record": "Commission identifies LaSalle Management as Correct Commissary affiliate and source of DOC and work-release prisoners."
+    },
+    {
+      "date": "2019-10-01",
+      "source": "union-20191001",
+      "pdf_pages": [
+        2,
+        3
+      ],
+      "record": "Tiger proposal for integrated booking and store system selected. Proposed monthly payment to jail matches amount of recurring line, payer unconfirmed in 2024 operating statement.",
+      "proposed_monthly_usd": 1000
+    },
+    {
+      "date": "2020-06-04",
+      "source": "union-budget2021",
+      "pdf_pages": [
+        10
+      ],
+      "record": "Tiger to staff kitchen and provide food."
+    },
+    {
+      "date": "2021-03-02",
+      "source": "union-march-2021",
+      "pdf_pages": [
+        2
+      ],
+      "record": "Tiger representative discusses store sales and kitchen issues at same meeting."
+    },
+    {
+      "date": "2022-04-19",
+      "source": "union-20220419",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "record": "Separate notices authorized to end store deal and cure food service issues. Staff described 2019 commissary agreement.",
+      "annual_software_maintenance_usd_reported": 5500
+    },
+    {
+      "date": "2025-01-14",
+      "source": "union-20250114",
+      "pdf_pages": [
+        3
+      ],
+      "record": "Unanimous vote to terminate Tiger commissary arrangement with 30 days’ notice and contract with Correct Commissary."
+    },
+    {
+      "date": "2025-03-25",
+      "source": "union-20250325",
+      "pdf_pages": [
+        1
+      ],
+      "record": "Unanimous vote for Correct Commissary meal agreement pending legal approval. Signed agreement and invoices unverified.",
+      "proposed_dates": [
+        "2025-06-09",
+        "2028-06-08"
+      ],
+      "quoted_meal_usd": {
+        "under_250": 1.75,
+        "250_to_275": null,
+        "276_or_more": 1.51
+      }
+    }
+  ]
+}
