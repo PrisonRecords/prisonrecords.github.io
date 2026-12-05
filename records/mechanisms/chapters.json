@@ -1,9 +1,9 @@
 {
   "version": "2026-12-05",
   "graph": {
-    "cards": 700,
-    "edges": 1173,
-    "routes": 83,
+    "cards": 704,
+    "edges": 1188,
+    "routes": 84,
     "ledger": 4887
   },
   "chapters": [
@@ -16,8 +16,11 @@
       "views": [
         "01 | How a prison earns and reports money",
         "Catahoula - operating receipts and spending",
-        "Catahoula - state housing postings"
-      ]
+        "Catahoula - state housing postings",
+        "Catahoula - ownership transition and state funding"
+      ],
+      "supplement": "catahoula-funding/index.html",
+      "supplement_es": "catahoula-funding/es.html"
     },
     {
       "id": "accounts",
@@ -28,8 +31,11 @@
       "views": [
         "02 | Inmate accounts, commissary and transfers",
         "Catahoula - custodial accounts and discrepancies",
-        "Avoyelles - commissary transfers and suppliers"
-      ]
+        "Avoyelles - commissary transfers and suppliers",
+        "Catahoula - ownership transition and state funding"
+      ],
+      "supplement": "catahoula-funding/index.html",
+      "supplement_es": "catahoula-funding/es.html"
     },
     {
       "id": "companies",
@@ -68,8 +74,11 @@
         "ICE - Catahoula historical pass-through",
         "ICE - LaSalle EDD reported pass-through",
         "Governor · ICE / Camp 57",
-        "ICE - CoreCivic asset sales and proceeds"
-      ]
+        "ICE - CoreCivic asset sales and proceeds",
+        "Catahoula - ownership transition and state funding"
+      ],
+      "supplement": "catahoula-funding/index.html",
+      "supplement_es": "catahoula-funding/es.html"
     },
     {
       "id": "interstate",

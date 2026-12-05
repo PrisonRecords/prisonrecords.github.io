@@ -15,7 +15,7 @@
     "MONITOR": "Check when new data appear.",
     "HOLD": "Resume only on the specified evidence."
   },
-  "entry_count": 33,
+  "entry_count": 37,
   "entries": [
     {
       "id": "CAT-STATE-22-27",
@@ -517,17 +517,20 @@
     {
       "id": "CAT-PRIVATE",
       "chapter": "prisons",
-      "observed": "2019 FR Y-6 identifies a partner. Retained FY2004 public audit documents a historical private management relationship. Public LLA exact-name index screen did not locate current separate LLC financial statements.",
-      "missing": "Private operator gross receipts and actual expense detail",
+      "observed": "2019 FR Y-6 identifies a partner. Retained FY2004 public audit documents a historical private management relationship. Public LLA exact-name index screen did not locate current separate LLC financial statements. FY2021 public sheriff audit records $11,927,547 in new correctional-center capital assets and a $12.4M loan. May 2024 reporting describes sheriff operation following purchase from LaSalle.",
+      "missing": "Historical private accounts and any post-acquisition private contract receipts",
       "status": "VEILED",
       "action": "PURSUE",
-      "barrier": "Public sheriff reports are not the private company ledger; catalog absence does not establish a filing violation.",
-      "required": "Executed operator contract and amendments, operator financial statements, actual vendor invoices, settlement and ownership schedule",
+      "barrier": "Private LLC and public sheriff are separate. The historical private operation is not evidence of present private operation; missing private statements may concern the pre-acquisition period.",
+      "required": "Dated purchase/conveyance and closing documents; historical private audited statements; post-acquisition executed service contracts and itemized settlements, if any.",
       "custodian": "Contracting public agency, operator, relevant contract auditor",
-      "route": "Check contract financial schedules and publicly available state/federal audit exhibits; record exact coverage and stop conditions.",
+      "route": "Establish dates and legal parties before allocating receipts; review public sheriff accounts for post-2021 operations and separately test any residual private fees.",
       "sources": [
         "https://lla.la.gov/publicreports.nsf/0/86256ea9004c005986256f96004e9549/$file/000002a9.pdf#page=18",
-        "https://www.dallasfed.org/-/media/Documents/banking/nic/fry-6/2019/1231/FRY6_1107090_Full_Revised_Public_20191231_1%20of%201.pdf#page=9"
+        "https://www.dallasfed.org/-/media/Documents/banking/nic/fry-6/2019/1231/FRY6_1107090_Full_Revised_Public_20191231_1%20of%201.pdf#page=9",
+        "https://app.lla.state.la.us/PublicReports.nsf/0/284114FB7B6A304D862587EA006E7991/$FILE/00025F19.pdf#page=30",
+        "https://app.lla.state.la.us/PublicReports.nsf/0/284114FB7B6A304D862587EA006E7991/$FILE/00025F19.pdf#page=31",
+        "https://louisianavoice.com/2024/05/17/inmate-killings-and-beatings-questionable-expenditures-deputy-firings-seem-to-be-the-norm-for-catahoula-parish-s-o/"
       ],
       "last_review": "2026-12-05",
       "evidence_status": "VEILED",
@@ -905,17 +908,19 @@
     {
       "id": "CAT-PEERS",
       "chapter": "funding",
-      "observed": "State dated adult-housing postings to sheriff payee FY22 $3,198,428.18; FY25 $7,693,655.34; FY26 $8,620,389.90. FY22–25 growth $4,495,227.16 (140.54%); statewide same-scope dated program growth 12.28%. FY25–26 increased $926,734.56 (12.05%).",
+      "observed": "State dated adult-housing postings to sheriff payee FY22 $3,198,428.18; FY25 $7,693,655.34; FY26 $8,620,389.90. FY22–25 growth $4,495,227.16 (140.54%); statewide same-scope dated program growth 12.28%. FY25–26 increased $926,734.56 (12.05%). Complete FY2022–25 dated screen: 58 normalized labels containing SHERIFF; 43 increased, 15 decreased. Their net increase is $21,231,722.14. All 19,556 dated program rows use GENERAL FUND in both funding fields.",
       "missing": "State payment change and peer comparison",
       "status": "CONFIRMED",
       "action": "COMPLETE",
       "barrier": "State program postings are not proved ICE receipts or private LLC revenue.",
       "required": "Facility monthly paid days, rates, payer split, local receiving journal and corresponding vendor disbursements.",
       "custodian": "Louisiana corrections department and sheriff",
-      "route": "Reconcile by fiscal year and payment ID; compare all sheriff labels with reversals and unchanged scope.",
+      "route": "Use the 58-label table; compare entity-level attribution and actual paid days, then vendor settlements. Do not treat source labels as distinct offices.",
       "sources": [
         "https://prisonrecords.github.io/records/financial-flows/",
-        "https://expendituredashboard.doa.la.gov/"
+        "https://expendituredashboard.doa.la.gov/",
+        "https://prisonrecords.github.io/records/mechanisms/catahoula-funding/peer-summary.json",
+        "https://prisonrecords.github.io/records/mechanisms/catahoula-funding/sheriff-payee-comparison.csv"
       ],
       "last_review": "2026-12-05",
       "evidence_status": "CONFIRMED",
@@ -929,6 +934,119 @@
         "ev3-claim-pay-2026"
       ],
       "origin": "source-linked mechanism review"
+    },
+    {
+      "id": "CAT-ASSET-2021",
+      "chapter": "prisons",
+      "observed": "FY2021 sheriff audit PDF pp. 30–31: correctional center assets rose from zero to $11,927,547; new $12,400,000 Delta Bank note dated May 5, 2021. FY2020 press reporting describes LaSalle as private operator; 2024 reporting describes subsequent sheriff purchase and operation.",
+      "missing": "2021 public acquisition accounting transition",
+      "status": "CONFIRMED",
+      "action": "COMPLETE",
+      "barrier": "Public asset and debt entries establish the public accounting transition, not the exact vendor settlement or present residual private service contract.",
+      "required": "None for reported assets and note; separate CAT-CLOSING inquiry.",
+      "custodian": "Louisiana Legislative Auditor",
+      "route": "Retain dated public/private operator periods in every chart and video.",
+      "sources": [
+        "https://app.lla.state.la.us/PublicReports.nsf/0/284114FB7B6A304D862587EA006E7991/$FILE/00025F19.pdf#page=30",
+        "https://app.lla.state.la.us/PublicReports.nsf/0/284114FB7B6A304D862587EA006E7991/$FILE/00025F19.pdf#page=31",
+        "https://thelensnola.org/2020/05/27/detainees-at-privately-owned-immigration-facility-say-sheriffs-office-broke-up-protest-with-pepper-spray-projectiles/",
+        "https://louisianavoice.com/2024/05/17/inmate-killings-and-beatings-questionable-expenditures-deputy-firings-seem-to-be-the-norm-for-catahoula-parish-s-o/"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "COMPLETE",
+      "map_id": "mechanism-cat-asset-2021",
+      "related_map_ids": [
+        "public-card-0012",
+        "r-cat",
+        "mechanism-cat-private"
+      ],
+      "origin": "2026-12-05 supervisor funding and ownership review"
+    },
+    {
+      "id": "CAT-CLOSING",
+      "chapter": "prisons",
+      "observed": "Public audit establishes the 2021 assets and borrowing. Historical purchase proposal is indexed as L21-125 in the State Bond Commission archive.",
+      "missing": "Exact seller, deed, closing payment and later private service arrangements",
+      "status": "OPEN_LEAD",
+      "action": "PURSUE",
+      "barrier": "The note amount and capitalized cost do not identify the actual purchase settlement or prove an owner distribution.",
+      "required": "Executed purchase and conveyance, closing statement, invoice/settlement and any later operator or supplier agreements.",
+      "custodian": "Law enforcement district, State Bond Commission, parish public records",
+      "route": "Check exact dated instruments and counterparties; distinguish purchase price, capital cost, borrowing and current payments.",
+      "sources": [
+        "https://app.lla.state.la.us/PublicReports.nsf/0/284114FB7B6A304D862587EA006E7991/$FILE/00025F19.pdf#page=31",
+        "https://www.treasury.la.gov/meeting-documents-archive"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "OPEN_LEAD",
+      "acquisition_status": "PURSUE",
+      "map_id": "mechanism-cat-closing",
+      "related_map_ids": [
+        "public-card-0012",
+        "r-cat",
+        "mechanism-cat-asset-2021"
+      ],
+      "origin": "2026-12-05 supervisor funding and ownership review"
+    },
+    {
+      "id": "CAT-RATE-26",
+      "chapter": "funding",
+      "observed": "FY2027 executive budget adjustments PDF p66 report $17.4M state General Fund one-time FY2026 appropriation for $26.39 to $29.39 rate increase. At fixed FY2025 equivalent units the $3 change implies $874,610.31 of FY2026 actual $926,734.56 increase (94.38%).",
+      "missing": "Rate-only sensitivity for FY2025–26 growth",
+      "status": "CONFIRMED",
+      "action": "COMPLETE",
+      "barrier": "Sensitivity is conditional: not actual invoices or proof the rate applied to every posted dollar.",
+      "required": "None for the calculation. Actual paid-day and program mix remain CAT-BED-MARGIN.",
+      "custodian": "Louisiana Division of Administration; state expenditure dashboard",
+      "route": "Test actual paid days and rates before inferring a federal funding bridge; compare other payees on the same fiscal-year and program basis.",
+      "sources": [
+        "https://www.doa.la.gov/media/fmjhh3b3/20a-oreq.pdf#page=66",
+        "https://expendituredashboard.doa.la.gov/",
+        "https://prisonrecords.github.io/records/mechanisms/catahoula-funding/peer-summary.json"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "COMPLETE",
+      "map_id": "mechanism-cat-rate-26",
+      "related_map_ids": [
+        "public-card-0029",
+        "public-card-0012",
+        "ev3-claim-pay-2025",
+        "ev3-claim-pay-2026",
+        "gov26-rule-rates"
+      ],
+      "origin": "2026-12-05 supervisor funding and ownership review"
+    },
+    {
+      "id": "CAT-4YR-COST",
+      "chapter": "accounts",
+      "observed": "FY2022–25 sheriff audit Statement E crosswalk: identified correctional revenue $37,341,431; identified expenses including capital/debt $37,345,777; difference -$4,346. Government revenue alone less identified current expenses = -$580,415. FY2024 Other $3,534,241; FY2025 $4,858,411.",
+      "missing": "Four-year public correctional function reconciliation",
+      "status": "CONFIRMED",
+      "action": "COMPLETE",
+      "barrier": "Not standalone profit, cleared bank payments or a cost-per-bed estimate. Public Safety shared costs and fund classifications may differ.",
+      "required": "None for listed reconciliation; detailed vendors and cost allocation remain CAT-OTHER-24-25 and CAT-BED-MARGIN.",
+      "custodian": "Louisiana Legislative Auditor",
+      "route": "Use the source-page/hash CSV; match Other/Operating Services entries to actual suppliers, journals and service invoices.",
+      "sources": [
+        "https://prisonrecords.github.io/records/mechanisms/catahoula-funding/audited-reconstruction.csv",
+        "https://app.lla.state.la.us/PublicReports.nsf/0/DAB9B4A0FEF8DFE986258949007F2B7C/$FILE/00000A30.pdf#page=16",
+        "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/$FILE/00003331.pdf#page=17",
+        "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=17",
+        "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250032APPP-DS3RNS#page=16"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "COMPLETE",
+      "map_id": "mechanism-cat-4yr-cost",
+      "related_map_ids": [
+        "public-card-0012",
+        "ev3-claim-cat-10",
+        "ev3-claim-cat-11",
+        "ev3-gap-cat-other-24-25"
+      ],
+      "origin": "2026-12-05 supervisor funding and ownership review"
     }
   ]
 }
