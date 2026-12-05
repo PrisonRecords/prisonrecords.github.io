@@ -2,6 +2,8 @@
 
 [**Portada en español**](https://prisonrecords.github.io/es.html) · [**English homepage**](https://prisonrecords.github.io/) · [**Read this README in English**](README.md)
 
+**[Modelo explicativo: siete mecanismos](records/mechanisms/model-es.html)** · [Mapa integrado](https://prisonrecords.github.io/map.html#view=00+%7C+Connected+economic+and+legal+relationships) · [JSON](records/mechanisms/model.json)
+
 ## Empieza aquí: mecanismos y pruebas pendientes
 
 [Capítulos, mapa maestro y registro de pruebas](records/mechanisms/es.html) · [JSON](records/mechanisms/register.json) · [CSV](records/mechanisms/register.csv)

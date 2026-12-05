@@ -2,6 +2,8 @@
 
 [**English homepage**](https://prisonrecords.github.io/) · [**Portada en español**](https://prisonrecords.github.io/es.html) · [**Leer este README en español**](README.es.md)
 
+**[Start here: the seven-mechanism explanatory model](records/mechanisms/model.html)** · [Integrated actor map](https://prisonrecords.github.io/map.html#view=00+%7C+Connected+economic+and+legal+relationships) · [JSON](records/mechanisms/model.json)
+
 ## Start here: mechanisms and closure tests
 
 [Chapters, master map and research register](records/mechanisms/index.html) · [JSON](records/mechanisms/register.json) · [CSV](records/mechanisms/register.csv)
@@ -39,7 +41,7 @@ Explore prison contracts, campaign finance, state decisions and conditions in cu
 | [One day in six Louisiana jails](https://prisonrecords.github.io/records/union-parish/#scale) · [Data](records/union-parish/scale.json) | The 2021 count, what the state rate covers and the separate Winn sponsorship fee. |
 | [Who paid the jail’s bills?](https://prisonrecords.github.io/records/union-parish/) · [Download the documents](records/union-parish/evidence.zip) | Twelve monthly statements, 29 price observations and separate Catahoula court records. |
 | [Financial ledger](ledger.csv) · [State coverage](records/README.md) | 4,887 rows. Invoices, vouchers and checks can describe the same payment. |
-| [People and organizations](cards.csv) · [Connections](edges.csv) | 704 cards, 1,188 connections and 84 map views. Join by ID. |
+| [People and organizations](cards.csv) · [Connections](edges.csv) | 709 cards, 1,200 connections and 92 map views. Join by ID. |
 | [December 4 update](INVESTIGATION.md) | Five new routes through transfer decisions, corporate payments and public money. |
 | [Louisiana governor records](https://prisonrecords.github.io/governor.html) | Disclosures, business income, campaign spending and changes to state law. |
 | [Evidence library](evidence-library/README.md) | Topic files, source documents, coverage gaps and the December 3 snapshot. |

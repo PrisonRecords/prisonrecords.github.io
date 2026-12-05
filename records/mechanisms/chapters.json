@@ -1,9 +1,9 @@
 {
   "version": "2026-12-05",
   "graph": {
-    "cards": 704,
-    "edges": 1188,
-    "routes": 84,
+    "cards": 709,
+    "edges": 1200,
+    "routes": 92,
     "ledger": 4887
   },
   "chapters": [
@@ -98,5 +98,21 @@
     "00 | Master mechanism index",
     "00 | Major actors and funding relationships"
   ],
-  "register": "register.json"
+  "register": "register.json",
+  "explanatory_model": {
+    "order": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07"
+    ],
+    "path": "model.html",
+    "path_es": "model-es.html",
+    "machine_readable": "model.json",
+    "master_view": "00 | Connected economic and legal relationships",
+    "legacy_chapters_role": "supplementary evidence and research views; not the explanatory mechanism hierarchy"
+  }
 }
