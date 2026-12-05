@@ -1,0 +1,110 @@
+[
+  {
+    "period": "2024-01",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "1000.00",
+    "pdf_page": "25",
+    "sha256": "15febf47a26930979207532301118c5604fa0358ea058f42413dc8692355c3f3",
+    "url": "https://uppj.org/wp-content/uploads/2024/11/January-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-02",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "2000.00",
+    "pdf_page": "21",
+    "sha256": "120e821660c8dcff32f3bcea1adddb9782a4b50388a4fd7f56a010c1dc0083b3",
+    "url": "https://uppj.org/wp-content/uploads/2024/11/February-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-03",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "3000.00",
+    "pdf_page": "21",
+    "sha256": "7852ecbdf08596b0f2bad65eef01aca6cef176b0e0f22d22c412d5de8745ceb2",
+    "url": "https://uppj.org/wp-content/uploads/2024/11/March-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-04",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "4000.00",
+    "pdf_page": "21",
+    "sha256": "087a73b8c865d2b93360bd5756c8a486d6e366b627c308f2c87e1d673abc5cf5",
+    "url": "https://uppj.org/wp-content/uploads/2024/11/April-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-05",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "5000.00",
+    "pdf_page": "21",
+    "sha256": "ff06571255e3ae16eddf42fa154e184ba20318a57fd20897166d7798de537b54",
+    "url": "https://uppj.org/wp-content/uploads/2024/11/May-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-06",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "6000.00",
+    "pdf_page": "21",
+    "sha256": "095bbd4f5cd7639f603ce6afe669a5a61244c4ddebc5c3e5d55db80780fe8b0a",
+    "url": "https://uppj.org/wp-content/uploads/2024/11/June-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-07",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "7000.00",
+    "pdf_page": "23",
+    "sha256": "554c9e6637587e5dff77b58fc09b6a130d7f97c8b1148da3c105c26e204ef60a",
+    "url": "https://uppj.org/wp-content/uploads/2024/11/July-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-08",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "8000.00",
+    "pdf_page": "25",
+    "sha256": "46bdb97b172a595d33b10287033119bcaa16ab03c544b8a09ab82e7feb6f1ffa",
+    "url": "https://uppj.org/wp-content/uploads/2024/11/August-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-09",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "9000.00",
+    "pdf_page": "21",
+    "sha256": "0f4ed92b241afea1b6fe3e924eac9e0012bf9d6dc44a418976dca1e211c0c6c2",
+    "url": "https://uppj.org/wp-content/uploads/2024/11/September-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-10",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "10000.00",
+    "pdf_page": "23",
+    "sha256": "c85929c535ae47c0c229fa2a079dd6bb098a7aebf21ec7ab970ff460cc8163fc",
+    "url": "https://uppj.org/wp-content/uploads/2024/11/October-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-11",
+    "account": "011 4 500.00000",
+    "month": "321890.53",
+    "ytd": "331890.53",
+    "pdf_page": "21",
+    "sha256": "7553b9e4ebabeee7a6f856c9616e979be692cc39c0a81d578a13cf349e1269b2",
+    "url": "https://uppj.org/wp-content/uploads/2024/12/November-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  },
+  {
+    "period": "2024-12",
+    "account": "011 4 500.00000",
+    "month": "1000.00",
+    "ytd": "332890.53",
+    "pdf_page": "23",
+    "sha256": "330c919ed124fa5bdfc3409da380da7643bc3d22e3053a3f8b20564f8154a4fe",
+    "url": "https://uppj.org/wp-content/uploads/2025/01/Deecember-2024-Statement_of_Revenues_and_Expenditures.pdf"
+  }
+]

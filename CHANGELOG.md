@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04 — Union Parish and Catahoula
+
+Added a [source guide](records/union-parish/index.html), all twelve Fund 011 commissary receipts for 2024, 29 price observations and a [download with source documents](records/union-parish/evidence.zip). The separate Catahoula section distinguishes civil findings, the appeal, staff charges and a related guilty plea. Prior releases, episodes, map and ledger remain available without changes.
+
 ## 2026-12-04 — Governor records and map
 
 Added annual UST income categories, individual dated business trees, before/after law comparisons, ethics voting arithmetic and Camp 57 budget/contract records. Online map: 550 cards, 888 edges, 47 views. Financial ledger, published media, publication schedule and evidence-library snapshot unchanged. [Guide](governor.html) · [Data](governor-data.json).

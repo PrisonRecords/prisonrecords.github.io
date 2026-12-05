@@ -4,6 +4,10 @@
 
 The five views add 31 cards and 35 connections to the governor edition. The 4,887-row ledger is unchanged. Separate investigations can share a person or a place without sharing a transaction.
 
+## [Union Parish · the operating deficit](https://prisonrecords.github.io/records/union-parish/)
+
+The October 2024 shortfall and November welfare authorization match at $320,890.53. Subtract the usual $1,000 from the November commissary line and the same amount appears. [Monthly receipts](records/union-parish/monthly-receipts.json) · [Prices](records/union-parish/prices.json) · [Separate Catahoula court record](https://prisonrecords.github.io/records/union-parish/#court)
+
 ## [Where did the $20 million go?](https://prisonrecords.github.io/map.html#view=Vermilion%20%C2%B7%20six%20infrastructure%20checks&center=inv26-collector&id=inv26-collector)
 
 The Vermilion Parish tax collector received $20 million from SpaceX for infrastructure. Six checks distribute the same $20 million. The sheriff’s $1,943,506 share is one of the six. The $25 million base payment has a separate deadline and accounting.
