@@ -503,6 +503,21 @@
         "url": "https://app.lla.state.la.us/publicreports.nsf/0/27fe5a2bb0391df786258da9005db482/%24file/00009d16.pdf",
         "sha256": "5658b52b5f020535a4653d6d9aa607bfa644b87c5986168b0d1e043fc5d7146e",
         "pages": 83
+      },
+      "caldinv": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/8efe5fbbb818b4798625885300744cc5/%24file/00026f4a2.pdf",
+        "sha256": "a4937df84d8bbb06ceec79096fe1b304c9e5120662289ac38f181a43e5edfa39",
+        "pages": 19
+      },
+      "cald22": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/4fae05703a84955d86258a600062b4a0/%24file/00003239.pdf",
+        "sha256": "40f53a42a7626d17dcbd9e920ff363048d2df7b31b0fbfa70aea592fe6f32b25",
+        "pages": 79
+      },
+      "cald23": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/7e07ef3e63cc1c5e86258b100063fdf6/%24file/00004640.pdf",
+        "sha256": "ffaeac068462df4fbc5a1692c8f63a39a3d8227e819d74aabfab69923f3116fb",
+        "pages": 73
       }
     },
     "unit": "USD, years ending June 30",
@@ -608,7 +623,107 @@
       ],
       "pages": "FY24 pp. 14, 27, 37–38. FY25 pp. 11, 24, 35–36.",
       "correct_solutions_id": 24057,
-      "vendor_control": "FY24 p. 61, FY25 p. 59. Outside bookkeeper reviews vendor files. Two signers separate from payment processing."
+      "vendor_control": "FY24 p. 61, FY25 p. 59. Outside bookkeeper reviews vendor files. Two signers separate from payment processing.",
+      "earlier_transfers": {
+        "source": "caldinv PDF pp. 7, 13, 19",
+        "from_date": "2017-07-01",
+        "through": "2021-06-30",
+        "source_accounts": [
+          "Sheriff general fund",
+          "Caldwell Correctional Center general fund"
+        ],
+        "source_split": null,
+        "property_tax": {
+          "count": 93,
+          "usd": 147309
+        },
+        "fines_and_fees": {
+          "count": 23,
+          "usd": 53575
+        },
+        "combined": {
+          "count": 116,
+          "usd": 200884
+        },
+        "separate_deposit_gap_usd": 586811,
+        "scope": "Bank records support aggregate transfers. Former chief civil deputy described their purpose. The report does not allocate each transfer to one source, or establish a commissary origin. Do not add transfers to the deposit gap."
+      },
+      "outside_bookkeeping": {
+        "engaged_for_fy": 2022,
+        "identity": null,
+        "fees_usd": null,
+        "continuous_identity_verified": false,
+        "source_pages": {
+          "cald22": [
+            54,
+            71,
+            72,
+            77,
+            78,
+            79
+          ],
+          "cald23": [
+            51,
+            52,
+            65,
+            67,
+            73
+          ],
+          "cald24": [
+            47,
+            57,
+            59,
+            61,
+            62,
+            68
+          ],
+          "cald25": [
+            34,
+            45,
+            47,
+            55,
+            57,
+            59,
+            60,
+            66
+          ]
+        },
+        "independent_auditors": [
+          "Bosch & Statham (FY22–23)",
+          "Rozier, McKay & Willis (FY24–25)"
+        ],
+        "scope": "Outside CPA engagement, subsequent third-party bookkeeper and independent auditor are separate roles. No signed engagement linking either role to a candidate identified.",
+        "screen": "Text search of 2022 investigation and FY22–25 reports plus Bennett campaign filer 3481, 251 expenditure, 65 contribution and 4 loan rows including refilings. No Landry, Kidder, Champagne or Folden match in those retained names or accessible report text. Campaign extracts do not contain office accounts payable.",
+        "direct_evidence_needed": [
+          "First FY22 bookkeeping engagement, amendments, contractor name and payment history",
+          "Bank reconciliation preparation and review signoffs, vendor changes and approval trail",
+          "Dated adjusting entries and audit extension correspondence with preparer identity"
+        ]
+      },
+      "separate_business_records": {
+        "irs": "https://www.irs.gov/tax-professionals/ptin-information-and-the-freedom-of-information-act",
+        "la_extract_sha256": "50c135d49b22b97b337c961628a78953455d996e28307103170e0f60396b93b6",
+        "record_including_header": 3120,
+        "extract_observation": "Benjamin Landry, BL LANDRY, LLC, Broussard, CPA field. Rolling extract. No historical license, client list or ownership inference.",
+        "landry_campaign": "https://eap.ethics.la.gov/cfsearch/LA-122218.pdf#page=540",
+        "bennett_campaign_reporting": {
+          "id": "LA-116222",
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-116222.pdf#page=5",
+          "page": 5,
+          "sha256": "3a677a76add885106e7c64cfb5bf6cbaf00bcdf031443e0675129e15240b3b02",
+          "payee": "Guidry-Maloy Group, LLC",
+          "usd": 500,
+          "date": "2023-10-17"
+        },
+        "correct_solutions_campaign_contribution": {
+          "id": "LA-112838",
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-112838.pdf#page=4",
+          "page": 4,
+          "sha256": "8f3e548dfc4106d6155ed245129d8a6a84d4ac8d056b1204e7ced85d7334d95b",
+          "usd": 2500,
+          "date": "2023-02-03"
+        }
+      }
     },
     "Richland": {
       "years": [
