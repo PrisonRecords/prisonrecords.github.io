@@ -168,13 +168,35 @@
       "url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72254414APPP-DSGQWX",
       "locator": "PDF p. 6, procedure 18",
       "sha256": "907a811317f19f7758cf84b412a99cc95cc39d09887d9f11465c9f139f7bd09b"
+    },
+    "2022": {
+      "url": "https://app.lla.state.la.us/PublicReports.nsf/0/DAB9B4A0FEF8DFE986258949007F2B7C/%24FILE/00000A30.pdf",
+      "locator": "PDF pages 12, 18, 19",
+      "sha256": "4b8431e2b657d8e5c39aeebde81cfa4d0c9e2190fefa3e2b30641749cd0b66ed"
+    },
+    "2023": {
+      "url": "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/%24FILE/00003331.pdf",
+      "locator": "PDF pages 13, 15, 19, 20",
+      "sha256": "4739d256a2ba95dfbef4209406ca8d67973db9a16bc4655408db3f6023be1f49"
     }
   },
   "commissary_balances_usd": [
     {
+      "june_30": 2022,
+      "office_receivable": 858683,
+      "commissary_payable": 858684,
+      "statement_g_total": 948026,
+      "statement_h_total": 948026,
+      "source": "2022"
+    },
+    {
       "june_30": 2023,
-      "due_to_sheriff": 931060,
-      "source": "72241048 comparative table"
+      "office_receivable": 931060,
+      "commissary_payable": 1011129,
+      "statement_g_total": 1081672,
+      "statement_h_total": 1055389,
+      "held_for_others": 70543,
+      "source": "2023"
     },
     {
       "june_30": 2024,
@@ -196,5 +218,21 @@
     "https://law.justia.com/cases/louisiana/third-circuit-court-of-appeal/2015/ca-14-1034.html",
     "https://www.legis.la.gov/legis/LawPrint.aspx?d=79305",
     "https://www.legis.la.gov/legis/Law.aspx?d=1016254"
-  ]
+  ],
+  "commissary_checks_usd": {
+    "fy2023_opening": 948026,
+    "additions": 1506608,
+    "disbursements": 1399245,
+    "closing_H": 1055389,
+    "closing_G": 1081672,
+    "fy2024_opening_H": 1109318,
+    "fy2024_additions": 1697648,
+    "fy2024_disbursements": 2677865,
+    "fy2024_closing": 129101,
+    "interfund_difference_2023": 80069,
+    "G_minus_H": 26283,
+    "next_open_minus_H": 53929,
+    "next_open_minus_G": 27646,
+    "interpretation": "Overlapping comparisons. Do not sum. No payee is identified by these differences."
+  }
 }
