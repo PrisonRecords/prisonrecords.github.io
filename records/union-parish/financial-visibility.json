@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-05",
+  "scope": "Selected Louisiana financial trails. Status applies to the missing step. Each observed field identifies the last documented fact or calculation.",
+  "definitions": {
+    "CONFIRMED": "The cited record supports this step.",
+    "VEILED": "The record ends at an aggregate, intermediary or restricted file.",
+    "OBFUSCATED": "Conflicting entries, pooled costs or different classifications prevent a direct match. This label describes the records, without assigning intent.",
+    "OPEN_LEAD": "A specific public source could resolve the next step.",
+    "CONTRADICTED": "A cited record rules out the proposed link.",
+    "NOT_APPLICABLE": "The proposed link belongs to a different event, account, period or entity."
+  },
+  "actions": {
+    "COMPLETE": "The stated step is resolved.",
+    "PURSUE": "Check a remaining public source.",
+    "MONITOR": "Check when new data appear.",
+    "HOLD": "Resume only on the specified evidence."
+  },
+  "entries": [
+    {
+      "id": "CAT-STATE-22-27",
+      "scope": "Catahoula FY22-27",
+      "observed": "196 state payment documents contain 221 agency allocations. Adult housing payments were $22,439,999.09 for FY2022–25 and $8,620,389.90 in FY2026. FY2027 is partial.",
+      "missing": "Downstream use of state payments",
+      "status": "VEILED",
+      "action": "HOLD",
+      "barrier": "The state register stops at the sheriff. It contains no link to the local vendor ledger.",
+      "required": "Local vendor ledger, fund/object codes, settlement records and corresponding invoices",
+      "custodian": "Sheriff finance office, vendor counterparts",
+      "route": "Reopen when a local check register or audit exhibit links the sheriff’s receipts to expenditures.",
+      "title": "Catahoula · State housing receipts",
+      "sources": [
+        "https://prisonrecords.github.io/records/union-parish/catahoula-payments.json",
+        "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2024"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "196 state payment documents contain 221 agency allocations. Adult housing payments were $22,439,999.09 for FY2022–25 and $8,620,389.90 in FY2026. FY2027 is partial."
+      },
+      "evidence_status": "VEILED",
+      "acquisition_status": "HOLD",
+      "public_access": "Required detail absent from the public material reviewed."
+    },
+    {
+      "id": "CAT-OTHER-24-25",
+      "scope": "Catahoula FY24-25",
+      "observed": "Correctional Other expenditures $3,534,241 and $4,858,411. classifications change across years",
+      "missing": "Actual custody vs noncustody expenses, counterparties and purpose",
+      "status": "OBFUSCATED",
+      "action": "HOLD",
+      "barrier": "The audit and budget schedules group operating services and other expenses differently. Neither itemizes vendors.",
+      "required": "Itemized accounts payable, general ledger, adjusting entries, cost allocation, invoices and payment documents",
+      "custodian": "Sheriff accounting office, audit supporting records where publicly available",
+      "route": "Reopen on a ledger separating functions, vendors and adjustments.",
+      "title": "Catahoula · Expenses grouped under “Other”",
+      "sources": [
+        "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=16",
+        "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250032APPP-DS3RNS#page=16",
+        "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=49",
+        "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250032APPP-DS3RNS#page=47"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "Correctional Other expenditures $3,534,241 and $4,858,411. classifications change across years"
+      },
+      "evidence_status": "OBFUSCATED",
+      "acquisition_status": "HOLD",
+      "public_access": "Required detail absent from the public material reviewed."
+    },
+    {
+      "id": "CAT-COMM-24",
+      "scope": "Catahoula FY24",
+      "observed": "Statement H $2,677,865 disbursements",
+      "missing": "Recipient amounts and split between supplier, refunds, office and other deductions",
+      "status": "VEILED",
+      "action": "HOLD",
+      "barrier": "Annual aggregate custodial deductions do not expose payees or settlement accounts",
+      "required": "Commissary transaction and vendor settlement registers, bank reconciliation, fund mapping",
+      "custodian": "Sheriff commissary accounting, provider counterpart",
+      "route": "Reopen on a transaction register or provider settlement.",
+      "title": "Catahoula · Commissary payouts",
+      "sources": [
+        "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=20"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "Statement H $2,677,865 disbursements"
+      },
+      "evidence_status": "VEILED",
+      "acquisition_status": "HOLD",
+      "public_access": "Required detail absent from the public material reviewed."
+    },
+    {
+      "id": "CAT-2023-RECIP",
+      "scope": "Catahoula FY23",
+      "observed": "FY2023 reports show $931,060 due from the commissary and $1,011,129 due to the office. The two sides differ by $80,069.",
+      "missing": "Cause and journal reconciliation",
+      "status": "OBFUSCATED",
+      "action": "HOLD",
+      "barrier": "The office and commissary report different balances for the same date. The closing and opening schedules also differ.",
+      "required": "Adjusted trial balance, reciprocal clearing journal, reporting versions, bank reconciliations",
+      "custodian": "Sheriff accounting, audit source records",
+      "route": "Reopen on a reciprocal journal or dated correction.",
+      "title": "Catahoula · The $80,069 difference",
+      "sources": [
+        "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/$FILE/00003331.pdf#page=19",
+        "https://prisonrecords.github.io/records/union-parish/#edwards"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "FY2023 reports show $931,060 due from the commissary and $1,011,129 due to the office. The two sides differ by $80,069."
+      },
+      "evidence_status": "OBFUSCATED",
+      "acquisition_status": "HOLD",
+      "public_access": "Required detail absent from the public material reviewed."
+    },
+    {
+      "id": "CAT-CASH-24-25",
+      "scope": "Catahoula FY24-25",
+      "observed": "The sheriff’s office owed the commissary $89,945 at year-end. The FY2025 follow-up marked the cash finding resolved.",
+      "missing": "Whether correction used cash, netting, or journal adjustment",
+      "status": "VEILED",
+      "action": "HOLD",
+      "barrier": "Audit records result and resolution but not settlement mechanism",
+      "required": "Correcting journal, bank/settlement records and account-level balances",
+      "custodian": "Sheriff accounting, audit",
+      "route": "Reopen on the correcting entry or settlement statement.",
+      "title": "Catahoula · The corrected cash shortage",
+      "sources": [
+        "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=63",
+        "https://prisonrecords.github.io/records/union-parish/#edwards"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "The sheriff’s office owed the commissary $89,945 at year-end. The FY2025 follow-up marked the cash finding resolved."
+      },
+      "evidence_status": "VEILED",
+      "acquisition_status": "HOLD",
+      "public_access": "Required detail absent from the public material reviewed."
+    },
+    {
+      "id": "CAT-BED-MARGIN",
+      "scope": "Catahoula FY22-25",
+      "observed": "FY2022–25 selected revenues totaled $37,341,431. Selected expenses including capital and debt totaled $37,345,777. The $4,346 difference depends on the categories included.",
+      "missing": "Actual net cost per occupied, billed bed-day and necessary vs discretionary margin",
+      "status": "OBFUSCATED",
+      "action": "PURSUE",
+      "barrier": "Multiple payer streams, timing, shared-cost allocations and broad expense categories prevent standalone unit cost",
+      "required": "Actual paid bed-day schedule, executed rates, payer receipts and allocated expenses",
+      "custodian": "DOC, ICE, USMS, parish and sheriff",
+      "route": "Compare published payer schedules and occupied days. Hold any margin calculation until costs can be allocated.",
+      "title": "Catahoula · Cost per occupied day",
+      "sources": [
+        "https://app.lla.state.la.us/PublicReports.nsf/0/DAB9B4A0FEF8DFE986258949007F2B7C/$FILE/00000A30.pdf#page=16",
+        "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/$FILE/00003331.pdf#page=16",
+        "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=16",
+        "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250032APPP-DS3RNS#page=16"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "FY2022–25 selected revenues totaled $37,341,431. Selected expenses including capital and debt totaled $37,345,777. The $4,346 difference depends on the categories included."
+      },
+      "evidence_status": "OBFUSCATED",
+      "acquisition_status": "PURSUE",
+      "public_access": "A public counterpart or related exhibit remains to check."
+    },
+    {
+      "id": "CAT-EMS",
+      "scope": "Catahoula 2022-23",
+      "observed": "Public proposal to use prison budget and commissary-related auxiliary revenue for parish EMS",
+      "missing": "Implementation, exact payment amount and funding account",
+      "status": "OPEN_LEAD",
+      "action": "PURSUE",
+      "barrier": "An announced plan does not record an actual payment. Parish and ambulance service records provide another route.",
+      "required": "Executed service agreement, parish minutes/payment record, EMS invoice and sheriff ledger",
+      "custodian": "Police Jury, EMS provider, sheriff",
+      "route": "Check parish minutes and EMS financial reports for a signed agreement or matching payment.",
+      "title": "Catahoula · Ambulance funding proposal",
+      "sources": [
+        "https://www.knoe.com/2023/01/12/catahoula-parish-sheriff-plans-temporary-emergency-services/"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "Public proposal to use prison budget and commissary-related auxiliary revenue for parish EMS"
+      },
+      "evidence_status": "OPEN_LEAD",
+      "acquisition_status": "PURSUE",
+      "public_access": "A public counterpart or related exhibit remains to check."
+    },
+    {
+      "id": "CAT-CEA-22",
+      "scope": "Catahoula 2022 grant",
+      "observed": "Document 2001105874 records $347,738. Treasury listed $234,391 still to report on April 12, 2024, before the agreement expired. That snapshot cannot measure the balance today.",
+      "missing": "Final report, supported expenditure, closeout or refund and actual supplier",
+      "status": "VEILED",
+      "action": "MONITOR",
+      "barrier": "Treasury collects supporting invoices through the recipient’s account. The April schedule shows an interim balance.",
+      "required": "Executed CEA, later quarterly reports, attachments, invoice/payment evidence, final reconciliation",
+      "custodian": "Louisiana Treasury, sheriff",
+      "route": "Watch later Treasury reports for the closeout or refund.",
+      "title": "Catahoula · 2022 equipment grant",
+      "sources": [
+        "https://legis.la.gov/Legis/ViewDocument.aspx?d=1286125#page=26",
+        "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2023",
+        "https://jlcb.legis.la.gov/Docs/2024/apr2024/04-19-24%20JLCB%20Meeting%20File.pdf#page=113",
+        "https://www.treasury.la.gov/cea"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "Document 2001105874 records $347,738. Treasury listed $234,391 still to report on April 12, 2024, before the agreement expired. That snapshot cannot measure the balance today."
+      },
+      "evidence_status": "VEILED",
+      "acquisition_status": "MONITOR",
+      "public_access": "Check a later public release."
+    },
+    {
+      "id": "CAT-CEA-25",
+      "scope": "Catahoula 2025 grant",
+      "observed": "$250,000 Act461 authorization and matching Oct8 2025 state payment",
+      "missing": "Actual vehicle acquisition, vendor and expenditure proof",
+      "status": "VEILED",
+      "action": "MONITOR",
+      "barrier": "The state payment entry ends at the sheriff’s office. The public summary omits the dealer invoice.",
+      "required": "CEA, cost report, invoice, vehicle acquisition records, payment evidence",
+      "custodian": "Treasury, sheriff",
+      "route": "Watch for an asset schedule, cost report or publicly filed invoice.",
+      "title": "Catahoula · 2025 vehicle grant",
+      "sources": [
+        "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1426038#page=54",
+        "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2026",
+        "https://www.treasury.la.gov/cea"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "$250,000 Act461 authorization and matching Oct8 2025 state payment"
+      },
+      "evidence_status": "VEILED",
+      "acquisition_status": "MONITOR",
+      "public_access": "Check a later public release."
+    },
+    {
+      "id": "CAT-CEA-26",
+      "scope": "Catahoula 2026 appropriation",
+      "observed": "$300,000 Act961 authorization",
+      "missing": "Whether and when state makes payment",
+      "status": "OPEN_LEAD",
+      "action": "MONITOR",
+      "barrier": "The FY2027 extract through November 9, 2026 contains no matching aid payment. Later postings may change the result.",
+      "required": "Updated Checkbook payment row and Treasury report",
+      "custodian": "State Treasury, Louisiana Checkbook",
+      "route": "Check the next state release for a new payment document.",
+      "title": "Catahoula · 2026 authorization",
+      "sources": [
+        "https://legis.la.gov/Legis/ViewDocument.aspx?d=1481867#page=59",
+        "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2027",
+        "https://legis.la.gov/legis/ViewDocument.aspx?d=1481794"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "$300,000 Act961 authorization"
+      },
+      "evidence_status": "OPEN_LEAD",
+      "acquisition_status": "MONITOR",
+      "public_access": "Check a later public release."
+    },
+    {
+      "id": "CAT-STEEL",
+      "scope": "Catahoula 2022",
+      "observed": "Seven line items on the May 5, 2022 Miss-Lou Steel order total $4,298.60.",
+      "missing": "Settlement and documented end use of purchased materials",
+      "status": "VEILED",
+      "action": "HOLD",
+      "barrier": "The order lists terms and materials. It omits the receiving record, fund code and cleared payment.",
+      "required": "Approved voucher, receiving record, invoice, payment and disposition",
+      "custodian": "Sheriff’s accounts payable office, supplier",
+      "route": "Reopen on a receiving report, settled voucher or court exhibit.",
+      "title": "Catahoula · Steel order 42760",
+      "sources": [
+        "https://louisianavoice.com/wp-content/uploads/2024/05/invoice-mis-lou-steel.pdf"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "Seven line items on the May 5, 2022 Miss-Lou Steel order total $4,298.60."
+      },
+      "evidence_status": "VEILED",
+      "acquisition_status": "HOLD",
+      "public_access": "Required detail absent from the public material reviewed."
+    },
+    {
+      "id": "CAT-LLC",
+      "scope": "Edwards business interests",
+      "observed": "Edwards disclosed interests in SASO and lawn care. USDA recorded $1,027 in conservation rent to SASO. That payment came from a land program.",
+      "missing": "Whether specific prison-related payment reached a disclosed business and later distributions",
+      "status": "VEILED",
+      "action": "HOLD",
+      "barrier": "Disclosures identify business interests. A dated local vendor payment and the corresponding business ledger would be needed to trace any prison payment.",
+      "required": "Dated vendor contract/settlement and entity distribution evidence only if relevant",
+      "custodian": "Agency payer, business financial records",
+      "route": "Reopen on a dated public payment or contract naming the business.",
+      "title": "Catahoula · Disclosed businesses",
+      "sources": [
+        "https://prisonrecords.github.io/records/union-parish/#edwards",
+        "https://prisonrecords.github.io/records/union-parish/catahoula-edwards.json"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "Edwards disclosed interests in SASO and lawn care. USDA recorded $1,027 in conservation rent to SASO. That payment came from a land program."
+      },
+      "evidence_status": "VEILED",
+      "acquisition_status": "HOLD",
+      "public_access": "Required detail absent from the public material reviewed."
+    },
+    {
+      "id": "UP-WELFARE-24",
+      "scope": "Union Parish November 2024",
+      "observed": "$320,890.53 authorized transfer. reported November receipt $321,890.53 minus $1,000 recurring line exactly matches",
+      "missing": "Source debit, audited $85,338 transfer crosswalk, ultimate spending",
+      "status": "OBFUSCATED",
+      "action": "PURSUE",
+      "barrier": "The monthly operating receipt and annual welfare transfer use different categories. The matching debit is missing.",
+      "required": "Matching welfare debit, transfer journal and invoice/check register",
+      "custodian": "Detention Commission, Police Jury accounting",
+      "route": "Compare remaining published statements and minutes. Reopen the debit side on a matching journal.",
+      "title": "Union · Welfare and operations",
+      "sources": [
+        "https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf#page=2",
+        "https://uppj.org/wp-content/uploads/2024/12/November-2024-Statement_of_Revenues_and_Expenditures.pdf#page=21",
+        "https://prisonrecords.github.io/records/union-parish/#funds"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "$320,890.53 authorized transfer. reported November receipt $321,890.53 minus $1,000 recurring line exactly matches"
+      },
+      "evidence_status": "OBFUSCATED",
+      "acquisition_status": "PURSUE",
+      "public_access": "A public counterpart or related exhibit remains to check."
+    },
+    {
+      "id": "AV-GF",
+      "scope": "Avoyelles FY22-25",
+      "observed": "FY2022–25 statements separate $927,697 transferred to the General Fund from $1,513,587 paid to suppliers. In FY2024 alone suppliers received $422,303.",
+      "missing": "The suppliers paid, the amount each received and the specific costs reimbursed through the General Fund",
+      "status": "VEILED",
+      "action": "PURSUE",
+      "barrier": "Audited aggregated flows, no underlying supplier split",
+      "required": "Provider contracts, dated commission schedules, settlement and accounts payable registers",
+      "custodian": "Sheriff office, provider",
+      "route": "Check provider contracts and public audit exhibits for settlement schedules. Hold payee attribution until a register appears.",
+      "title": "Avoyelles · Store suppliers and transfers",
+      "sources": [
+        "https://app.lla.state.la.us/publicreports.nsf/0/9C471A1B3CF696DD862588FC0058DEA2/%24FILE/00000126.pdf#page=20",
+        "https://app.lla.state.la.us/publicreports.nsf/0/37901ADAC2DECA3F86258A7C007404CB/%24FILE/000035FD.pdf#page=20",
+        "https://app.lla.la.gov/publicreports.nsf/0/2552a85b64a89ebe86258bfc0051d6be/%24file/000067cb.pdf#page=20",
+        "https://app.lla.state.la.us/publicreports.nsf/0/b7a1874ca1d3b98886258dda0055709e/%24file/0000a45f.pdf#page=20"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "FY2022–25 statements separate $927,697 transferred to the General Fund from $1,513,587 paid to suppliers. In FY2024 alone suppliers received $422,303."
+      },
+      "evidence_status": "VEILED",
+      "acquisition_status": "PURSUE",
+      "public_access": "A public counterpart or related exhibit remains to check."
+    },
+    {
+      "id": "CALD-CPA",
+      "scope": "Caldwell FY22-25",
+      "observed": "Sheriff Bennett confirmed his office used an outside CPA. The audit dates that engagement to FY2022.",
+      "missing": "Actual contracted firm, scope and fees",
+      "status": "OPEN_LEAD",
+      "action": "PURSUE",
+      "barrier": "The audit describes the engagement without naming the firm. State corrections payments exclude local vendor checks.",
+      "required": "Executed engagement, local invoices and settlement",
+      "custodian": "Caldwell sheriff, CPA engagement records",
+      "route": "Check procurement exhibits and meeting minutes for the FY2022 engagement and its renewals.",
+      "title": "Caldwell · Outside bookkeeper",
+      "sources": [
+        "https://app.lla.state.la.us/publicreports.nsf/0/7e07ef3e63cc1c5e86258b100063fdf6/%24file/00004640.pdf#page=52",
+        "https://prisonrecords.github.io/records/union-parish/#caldwell-books"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "Sheriff Bennett confirmed his office used an outside CPA. The audit dates that engagement to FY2022."
+      },
+      "evidence_status": "OPEN_LEAD",
+      "acquisition_status": "PURSUE",
+      "public_access": "A public counterpart or related exhibit remains to check."
+    },
+    {
+      "id": "RICHWOOD-LLC",
+      "scope": "Richwood provider network 2014/2019-26",
+      "observed": "Inspection reports identify service providers. Filings document ownership relationships.",
+      "missing": "Facility remittances, provider margins and distributions to members",
+      "status": "VEILED",
+      "action": "HOLD",
+      "barrier": "Public filings give ownership information. The private books would show how providers divided the payments.",
+      "required": "Facility vendor agreement, settlement schedule and distributions where specifically relevant",
+      "custodian": "Operator, providers, contracting agency",
+      "route": "Reopen on a filed agreement or regulatory exhibit showing the facility payment split.",
+      "title": "Richwood · Provider distributions",
+      "sources": [
+        "https://prisonrecords.github.io/records/union-parish/#richwood",
+        "https://prisonrecords.github.io/records/union-parish/ownership.json"
+      ],
+      "last_review": "2026-12-05",
+      "upstream": {
+        "evidence_status": "CONFIRMED",
+        "acquisition_status": "COMPLETE",
+        "event": "Inspection reports identify service providers. Filings document ownership relationships."
+      },
+      "evidence_status": "VEILED",
+      "acquisition_status": "HOLD",
+      "public_access": "Required detail absent from the public material reviewed."
+    }
+  ]
+}

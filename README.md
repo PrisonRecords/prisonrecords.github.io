@@ -4,6 +4,8 @@
 
 Explore prison contracts, campaign finance, state decisions and conditions in custody. Each connection has a direction. Read its label and open the cited record to see who acted, who received money and what the record establishes.
 
+[**Where the money trail stops**](https://prisonrecords.github.io/records/union-parish/#visibility) · [16 investigations](records/union-parish/financial-visibility.json) · [196 Louisiana payments](records/union-parish/catahoula-payments.json) · [Download the updated Louisiana evidence](records/union-parish/evidence.zip)
+
 | Explore | Contents |
 |---|---|
 | [One day in six Louisiana jails](https://prisonrecords.github.io/records/union-parish/#scale) · [Data](records/union-parish/scale.json) | The 2021 count, what the state rate covers and the separate Winn sponsorship fee. |

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 — Louisiana payment visibility
+
+Published [16 financial trails](records/union-parish/index.html#visibility) with record holders and reopening criteria. Added 196 state payment documents and 221 agency allocations, grant and audit excerpts, and a separate view of supplier payments. The Louisiana ZIP retains all prior entries.
+
 ## 2026-12-04 — One day in six Louisiana jails
 
 Added the [six census rows and conditional reimbursement calculation](records/union-parish/index.html#scale) and included the data in the Union Parish download. Corrected live map connection public-edge-0108. The $64,986,367 Winn maintenance total was wrongly labeled as a sponsor fee. The December 3 library snapshot and previous releases preserve that earlier label.
