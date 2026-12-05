@@ -1,0 +1,191 @@
+{
+  "facility": "Richwood Correctional Center, Monroe, Louisiana",
+  "separate_from": "Union Parish Detention Center, Farmerville",
+  "interviews_2019": {
+    "source": "interviews",
+    "reported_weekly_spending_usd": [
+      20,
+      40
+    ],
+    "scope": "Food purchases reported by people detained at Richwood. No single named customer or population average."
+  },
+  "camila_munoz": {
+    "sources": [
+      "news",
+      "reprint"
+    ],
+    "publication_date": "2025-10-19",
+    "reported_cafeteria_pay_per_day_usd": 1,
+    "reported_loaf_price_usd": 3,
+    "equivalent_days": 3,
+    "interpretation": "Comparison of reported prices and wages. Her husband sent money for snacks. No particular loaf purchase or work shift is inferred."
+  },
+  "inspections": [
+    {
+      "source": "oct",
+      "visit": "2019-10",
+      "food": "LaSalle employees",
+      "calls": "Correct Solutions"
+    },
+    {
+      "source": "dec",
+      "visit": "2019-12-03/2019-12-05",
+      "food": "LaSalle Management Company",
+      "store": "Correct Commissary"
+    },
+    {
+      "source": "ombudsman",
+      "visit": "2023-09-26/2023-09-28",
+      "report": "OIDO-24-006",
+      "publication_date": "2024-11-20",
+      "owner_operator_and_contracting_party": "LaSalle Corrections",
+      "food": "LaSalle Corrections",
+      "store": "Correct Commissary",
+      "calls": "Correct Solutions Group",
+      "kiosks_tablets": "JailATM",
+      "access": "Indexed DHS text, p. 5. The original URL returned HTTP 404 during direct download. No archived PDF in this packet."
+    },
+    {
+      "source": "nov",
+      "visit": "2024-11-05/2024-11-07",
+      "food": "Performance Food",
+      "owner_operator": "LaSalle Corrections",
+      "store": "Correct Commissary"
+    }
+  ],
+  "open_questions": [
+    "Meal contractor during the 2025 account",
+    "Decision maker and selection process for individual subcontracts",
+    "Per-item margin and distributions to members"
+  ],
+  "registry": {
+    "correct_commissary": {
+      "charter": "42063439K",
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1163209_289747CCB2",
+      "source_sha256": "4fb148c4a7acfd7d0aeb7869971d0cc72e2596822a1d6359c2cd0680648de118",
+      "snapshot": "2026-11-11T00:17:37.773651+00:00",
+      "last_report": "10/6/2026",
+      "roles": [
+        {
+          "name": "KPL LLC",
+          "role": "Member"
+        },
+        {
+          "name": "MCCONNELL SOUTHEAST HOLDINGS LLC",
+          "role": "Member"
+        }
+      ]
+    },
+    "correct_solutions": {
+      "charter": "40746025K",
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=971201_CA6876DB05",
+      "source_sha256": "7c2d89487cfa0c6aaf66649d21bd52ce89c26f0e8e93e40fb143840f7059c60a",
+      "snapshot": "2026-11-11T00:17:35.571918+00:00",
+      "last_report": "1/14/2026",
+      "roles": [
+        {
+          "name": "KPL LLC",
+          "role": "Member"
+        },
+        {
+          "name": "MCCONNELL SOUTHEAST HOLDINGS LLC",
+          "role": "Member"
+        },
+        {
+          "name": "P& A TEMPLE PROPERTIES LP",
+          "role": "Member"
+        }
+      ]
+    },
+    "kpl": {
+      "charter": "34906426K",
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=543922_DD80AB8B2C",
+      "source_sha256": "5d3fa0e720f05ed7ef80bd49181fecc8fc6655083774c6d994d1478400a02a1e",
+      "snapshot": "2026-11-11T00:17:50.242696+00:00",
+      "last_report": "3/23/2026",
+      "roles": [
+        {
+          "name": "PATRICK M. TEMPLE",
+          "role": "Member"
+        },
+        {
+          "name": "KELSEY TEMPLE PHILLIPS",
+          "role": "Member"
+        },
+        {
+          "name": "LESLIE TEMPLE HORVATH",
+          "role": "Member"
+        }
+      ]
+    }
+  },
+  "family": {
+    "father": "Patrick H. Temple",
+    "uncle": "William K. McConnell",
+    "relationship_to": "KPL members",
+    "sources": [
+      "family",
+      "founders",
+      "kpl"
+    ]
+  },
+  "sources": {
+    "news": {
+      "url": "https://www.usatoday.com/story/news/nation/2025/10/19/immigrant-detainees-hungry-in-ice-detention/86163312007/"
+    },
+    "reprint": {
+      "url": "https://www.rsn.org/001/ice-says-it-provides-proper-meals-detainees-see-crystalized-jelly-rancid-beans-and-iced-bologna.html?print=1"
+    },
+    "interviews": {
+      "url": "https://immigrantjustice.org/wp-content/uploads/2025/05/Justice-Free-Zones_Immigrant_Detention_Report_ACLU-HRW-NIJC_April-2020.pdf#page=43",
+      "archive": "justice-free-zones-2020.pdf",
+      "sha256": "ecdf3e7f3664517b7826b4ec77411f1dd386b79ece35bf542af17dd42bdb8880"
+    },
+    "oct": {
+      "url": "https://www.ice.gov/doclib/facilityInspections/RWCCMLA_CL_10-03-2019.pdf#page=3",
+      "archive": "richwood-oct2019.pdf",
+      "sha256": "dab62a54d7dafcf1f0c973075ecf1b614065218c8389763b83aebd7353f7a878"
+    },
+    "dec": {
+      "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/richwoodCorrCntrRichwoodLA_Dec3-5_2019.pdf#page=4",
+      "archive": "richwood-dec2019.pdf",
+      "sha256": "1d0160f633766b3971808a22a3e815024fc4c304fed271b10ffa55d8501a6b77"
+    },
+    "ombudsman": {
+      "url": "https://www.dhs.gov/sites/default/files/2024-12/24_1120_oido_inspection-report-richwood-correctional-center.pdf#page=5"
+    },
+    "nov": {
+      "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/richwoodCorrCntr_MonroeLA_Nov5-7_2024.pdf#page=5",
+      "archive": "richwood-nov24.pdf",
+      "sha256": "627340eb616f1a7e608bc1f95d1d7d8a8b59d64e70eae2e649be6b6c064d5cb1"
+    },
+    "photos": {
+      "url": "https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=10"
+    },
+    "family": {
+      "url": "https://www.dignitymemorial.com/obituaries/shreveport-la/ann-mcconnell-temple-11715171"
+    },
+    "founders": {
+      "url": "https://puc.sd.gov/commission/dockets/telecom/2014/tc14-025/attachment3.pdf#page=2",
+      "archive": "founders.pdf",
+      "sha256": "c3f8831fad4d43023a0834f07f48e99f4192c318058215022a79aa6135b40c40"
+    },
+    "company": {
+      "url": "https://www.correctcommissary.com/about"
+    },
+    "phone_filing": {
+      "url": "https://puc.sd.gov/commission/dockets/telecom/2014/tc14-025/application.pdf#page=2",
+      "archive": "phone-ownership.pdf",
+      "sha256": "e8345f1393f77c6da17cb2a0a861d8a7ab6399e2d0aeb7d23a3ae7a24bfd2a14"
+    },
+    "correct_commissary": {
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1163209_289747CCB2"
+    },
+    "correct_solutions": {
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=971201_CA6876DB05"
+    },
+    "kpl": {
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=543922_DD80AB8B2C"
+    }
+  }
+}
