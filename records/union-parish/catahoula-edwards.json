@@ -461,5 +461,176 @@
     "fy24_annual_program_count": 28,
     "fy25_annual_program_count": 16,
     "scope": "FY24 Note 18 and TWP procedure 14. Annual counts differ from simultaneous capacity. The projection is not actual income."
+  },
+  "four_parish_trace": {
+    "sources": {
+      "avoy22": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/9C471A1B3CF696DD862588FC0058DEA2/%24FILE/00000126.pdf",
+        "sha256": "80cea34515bd3ef9156e97cc9754e3a435d75f2efa4f7157981f2fb880d7c773",
+        "pages": 86
+      },
+      "avoy23": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/37901ADAC2DECA3F86258A7C007404CB/%24FILE/000035FD.pdf",
+        "sha256": "364613ea75ec3ff66829de39ec1b6a76f86fa616ff0dd6f2f0e7d8f55ecd52f4",
+        "pages": 86
+      },
+      "avoy24": {
+        "url": "https://app.lla.la.gov/publicreports.nsf/0/2552a85b64a89ebe86258bfc0051d6be/%24file/000067cb.pdf",
+        "sha256": "8c0a99f6fe091bff2125a300f77f73887b1041653371fb2061d4892542ebae24",
+        "pages": 86
+      },
+      "avoy25": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/b7a1874ca1d3b98886258dda0055709e/%24file/0000a45f.pdf",
+        "sha256": "44b85b832ff3eab420a9c50e1d6fde8b84bbeb7d88dbb1c58a7ae8e0851abb52",
+        "pages": 88
+      },
+      "cald24": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/da93eb74de60550d86258c67005ddef3/%24file/0000734f.pdf",
+        "sha256": "4e011b2c4cc58bea195c56936d638eb0d20e8a6be56379cb247c9fb3bd70f684",
+        "pages": 76
+      },
+      "cald25": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/7366a297e6dea63186258ddb004f4c95/%24file/0000a52f.pdf",
+        "sha256": "e98d5f13a68138627b8aae10e92c38de6ed1b5eee585beccd5854468fee2c80f",
+        "pages": 74
+      },
+      "rich24": {
+        "url": "https://app.lla.la.gov/publicreports.nsf/0/23425ba1c5395c5886258c21006f2d87/%24file/00006b4e.pdf",
+        "sha256": "c9b2fe45f6c227b497ce06ed585c440d0a681ad5d311f93efeec34a963aafd34",
+        "pages": 87
+      },
+      "rich25": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/27fe5a2bb0391df786258da9005db482/%24file/00009d16.pdf",
+        "sha256": "5658b52b5f020535a4653d6d9aa607bfa644b87c5986168b0d1e043fc5d7146e",
+        "pages": 83
+      }
+    },
+    "unit": "USD, years ending June 30",
+    "Avoyelles": {
+      "rows": [
+        {
+          "year": 2022,
+          "sales": 560646,
+          "cost_of_goods_sold": 276080,
+          "cash_paid_to_all_suppliers": 288492,
+          "income_before_transfers": 229334,
+          "commissary_transfer": 8000,
+          "general_fund_transfers_in": 1148000,
+          "sales_tax_fund_transfer": 1140000,
+          "closing_cash": 420954,
+          "source": "avoy22"
+        },
+        {
+          "year": 2023,
+          "sales": 667993,
+          "cost_of_goods_sold": 272048,
+          "cash_paid_to_all_suppliers": 420547,
+          "income_before_transfers": 213913,
+          "commissary_transfer": 121550,
+          "general_fund_transfers_in": 1321550,
+          "sales_tax_fund_transfer": 1200000,
+          "closing_cash": 511046,
+          "source": "avoy23"
+        },
+        {
+          "year": 2024,
+          "sales": 655241,
+          "cost_of_goods_sold": 271729,
+          "cash_paid_to_all_suppliers": 422303,
+          "income_before_transfers": 191650,
+          "commissary_transfer": 496388,
+          "general_fund_transfers_in": 3096388,
+          "sales_tax_fund_transfer": 2600000,
+          "closing_cash": 209582,
+          "source": "avoy24"
+        },
+        {
+          "year": 2025,
+          "sales": 619481,
+          "cost_of_goods_sold": 260270,
+          "cash_paid_to_all_suppliers": 382245,
+          "income_before_transfers": 201586,
+          "commissary_transfer": 301759,
+          "general_fund_transfers_in": 4701759,
+          "sales_tax_fund_transfer": 4400000,
+          "closing_cash": 106779,
+          "source": "avoy25"
+        }
+      ],
+      "totals": {
+        "sales": 2503361,
+        "cost_of_goods_sold": 1080127,
+        "cash_paid_to_all_suppliers": 1513587,
+        "income_before_transfers": 836483,
+        "commissary_transfer": 927697,
+        "general_fund_transfers_in": 10267697,
+        "sales_tax_fund_transfer": 9340000
+      },
+      "pages": "13, 16, 19, 20, 33 and 50 in each audit. FY24 pp. 54 and 72. FY25 pp. 73–74.",
+      "authority": "Sheriff David Dauzat. Accounting policy recognizes nonrepayable transfers on sheriff authorization. No individual payment signature established.",
+      "fee": 7.95,
+      "fee_source": "https://avoyellesso.com/inmate-banking/",
+      "terms": "https://inmatefinancial.com/#/TermsOfUse",
+      "terms_sections": [
+        2,
+        5,
+        6,
+        9
+      ],
+      "fees_scope": "Published card fee only. Purchaser pays IFS. Unknown volumes, changes, processor and facility split. No historical assumption.",
+      "terms_text_capture_sha256": "598ea4ef831ae5ffe1a2fbd9edb4622459c2d031fcc8b60efe3709be982adb7b",
+      "vendor_control": "FY24 p. 79 and FY25 p. 81. Same employee responsible for payment processing and vendor file changes. No periodic change review. FY24 p. 86 management response."
+    },
+    "Catahoula": {
+      "combined_phone_and_commissary_revenue": [
+        845057,
+        1379551
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "references": "72241048 and 72250032 in sheriff_reports",
+      "portal": "https://catahoulaso.com/catahoula-correctional-center/",
+      "correct_solutions_ids": {
+        "Correctional Center": 24132,
+        "Parish Jail": 24134
+      }
+    },
+    "Caldwell": {
+      "combined_phone_and_commissary_commissions": [
+        1533135,
+        1698492
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "pages": "FY24 pp. 14, 27, 37–38. FY25 pp. 11, 24, 35–36.",
+      "correct_solutions_id": 24057,
+      "vendor_control": "FY24 p. 61, FY25 p. 59. Outside bookkeeper reviews vendor files. Two signers separate from payment processing."
+    },
+    "Richland": {
+      "years": [
+        2024,
+        2025
+      ],
+      "welfare_revenue": [
+        81420,
+        149135
+      ],
+      "welfare_materials_and_supplies": [
+        73444,
+        114577
+      ],
+      "welfare_ending": [
+        198513,
+        233071
+      ],
+      "pages": "Both reports pp. 19–20, 23–24 and 57. FY25 p. 63 for change of sheriff.",
+      "vendor_control": "FY24 pp. 78–81. Sheriff approves contracts and vendor additions, reviews invoices. Two check signatures required from three authorized officers."
+    },
+    "directory": "https://csgpay.com/facilities",
+    "limits": "The directory does not identify the service, contract period or payment. No signed local Britt supply agreement, vendor-level disbursement, credit transaction count or settlement split identified for these four parishes. Unknown amounts are not zero."
   }
 }
