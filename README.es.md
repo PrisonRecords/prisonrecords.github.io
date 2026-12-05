@@ -2,6 +2,12 @@
 
 [**Portada en español**](https://prisonrecords.github.io/es.html) · [**English homepage**](https://prisonrecords.github.io/) · [**Read this README in English**](README.md)
 
+## Empieza aquí: mecanismos y pruebas pendientes
+
+[Capítulos, mapa maestro y registro de pruebas](records/mechanisms/es.html) · [JSON](records/mechanisms/register.json) · [CSV](records/mechanisms/register.csv)
+
+[Auditoría crítica (EN)](records/mechanisms/ADVERSARIAL_AUDIT.md). Cada capítulo explica la evidencia, el vínculo y la próxima prueba. Los estados del registro distinguen evidencia y adquisición.
+
 ¿Adónde va el dinero de las cárceles de Luisiana? En el año fiscal 2024, la oficina del sheriff de Catahoula registró **pagos por $2,677,865 en la cuenta de la tienda de la cárcel**. El estado financiero da las entradas, las salidas y el saldo final. Para identificar a cada beneficiario hace falta el registro detallado de pagos. [Consultar los expedientes](https://prisonrecords.github.io/records/financial-flows/es.html) · [Leer el estado H, página 20 del PDF](https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=20)
 
 [![Vista del mapa con la oficina del sheriff de Catahoula en el centro. Abre el mapa para consultar las fuentes.](assets/home/map-catahoula.png)](https://prisonrecords.github.io/map.html#view=local&id=public-card-0012&center=public-card-0012)

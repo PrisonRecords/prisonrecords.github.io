@@ -2,6 +2,12 @@
 
 [**English homepage**](https://prisonrecords.github.io/) · [**Portada en español**](https://prisonrecords.github.io/es.html) · [**Leer este README en español**](README.es.md)
 
+## Start here: mechanisms and closure tests
+
+[Chapters, master map and research register](records/mechanisms/index.html) · [JSON](records/mechanisms/register.json) · [CSV](records/mechanisms/register.csv)
+
+[Adversarial financial audit](records/mechanisms/ADVERSARIAL_AUDIT.md). Each chapter explains the evidence, relationship and next test. The register separates evidence status from acquisition status.
+
 Where does Louisiana's jail money go? In fiscal year 2024, the Catahoula Parish sheriff reported **$2,677,865 in disbursements from the commissary account**. The annual statement shows what went in, what went out and the year-end balance. It gives one total for the payments. An itemized ledger would identify the recipients. [Read the financial case files](https://prisonrecords.github.io/records/financial-flows/) · [Read Statement H, PDF page 20](https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=20)
 
 [![The connections map with the Catahoula Parish sheriff selected. Click to explore the original records.](assets/home/map-catahoula.png)](https://prisonrecords.github.io/map.html#view=local&id=public-card-0012&center=public-card-0012)
@@ -31,7 +37,7 @@ Explore prison contracts, campaign finance, state decisions and conditions in cu
 | [One day in six Louisiana jails](https://prisonrecords.github.io/records/union-parish/#scale) · [Data](records/union-parish/scale.json) | The 2021 count, what the state rate covers and the separate Winn sponsorship fee. |
 | [Who paid the jail’s bills?](https://prisonrecords.github.io/records/union-parish/) · [Download the documents](records/union-parish/evidence.zip) | Twelve monthly statements, 29 price observations and separate Catahoula court records. |
 | [Financial ledger](ledger.csv) · [State coverage](records/README.md) | 4,887 rows. Invoices, vouchers and checks can describe the same payment. |
-| [People and organizations](cards.csv) · [Connections](edges.csv) | 581 cards, 923 connections and 52 map views. Join by ID. |
+| [People and organizations](cards.csv) · [Connections](edges.csv) | 700 cards, 1,173 connections and 83 map views. Join by ID. |
 | [December 4 update](INVESTIGATION.md) | Five new routes through transfer decisions, corporate payments and public money. |
 | [Louisiana governor records](https://prisonrecords.github.io/governor.html) | Disclosures, business income, campaign spending and changes to state law. |
 | [Evidence library](evidence-library/README.md) | Topic files, source documents, coverage gaps and the December 3 snapshot. |

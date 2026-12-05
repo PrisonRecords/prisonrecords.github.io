@@ -1,0 +1,93 @@
+{
+  "version": "2026-12-05",
+  "graph": {
+    "cards": 700,
+    "edges": 1173,
+    "routes": 83,
+    "ledger": 4887
+  },
+  "chapters": [
+    {
+      "id": "prisons",
+      "title": "01 | How a prison earns and reports money",
+      "title_es": "01 | Cómo obtiene y declara ingresos una cárcel",
+      "interpretation": "Separate public office, facility operator, housing receipts and private costs. Catahoula is the case study; the private statements are the missing perimeter.",
+      "interpretation_es": "Separar oficina pública, operador, cobros por alojamiento y costos privados. Catahoula es el caso; faltan los estados de la empresa privada.",
+      "views": [
+        "01 | How a prison earns and reports money",
+        "Catahoula - operating receipts and spending",
+        "Catahoula - state housing postings"
+      ]
+    },
+    {
+      "id": "accounts",
+      "title": "02 | Inmate accounts, commissary and transfers",
+      "title_es": "02 | Cuentas de internos, economato y transferencias",
+      "interpretation": "The FY2024 sheriff statement reports $2,677,865 in commissary disbursements; this is not the private operator revenue. Follow deposits, liabilities, sales, transfers and actual vendor payments separately. The FY2023 $80,069 reciprocal discrepancy is a different measure.",
+      "interpretation_es": "El estado FY2024 del sheriff registra $2,677,865 en desembolsos del economato; no son ingresos de la empresa privada. Separar depósitos, pasivos, ventas, transferencias y pagos. La diferencia recíproca FY2023 de $80,069 es otra medida.",
+      "views": [
+        "02 | Inmate accounts, commissary and transfers",
+        "Catahoula - custodial accounts and discrepancies",
+        "Avoyelles - commissary transfers and suppliers"
+      ]
+    },
+    {
+      "id": "companies",
+      "title": "03 | LLCs, ownership and operating contracts",
+      "title_es": "03 | LLC, propiedad y contratos de operación",
+      "interpretation": "LaSalle Management, the McConnell and Temple entities, Correct Solutions, Correct Commissary and other vendors have dated records. CoreCivic and GEO are distinct firms. Ownership is not a payment; trace actual fees separately.",
+      "interpretation_es": "LaSalle Management, entidades McConnell y Temple, Correct Solutions, Correct Commissary y otros proveedores tienen registros fechados. CoreCivic y GEO son empresas distintas. La propiedad no es un pago.",
+      "views": [
+        "03 | LLCs, ownership and operating contracts",
+        "Phones & commissary",
+        "Phones and commissary - dated ownership",
+        "Ruston office"
+      ]
+    },
+    {
+      "id": "law",
+      "title": "04 | Law, procurement, oversight and litigation",
+      "title_es": "04 | Leyes, contratación, supervisión y litigios",
+      "interpretation": "Trace who sponsored or enacted each rule, its effective date, affected contract class, retained safeguards, actual awards and court findings. Separate the confirmed statutory change from the unclosed implementation link.",
+      "interpretation_es": "Rastrear autoría, promulgación, vigencia, clase de contrato, salvaguardas restantes, adjudicaciones y resoluciones judiciales. Separar cambio legal confirmado de aplicación pendiente.",
+      "views": [
+        "04 | Law, procurement, oversight and litigation",
+        "Governor · What changed?",
+        "Governor · Edwards to Landry"
+      ]
+    },
+    {
+      "id": "funding",
+      "title": "05 | Federal funding, guarantees and public payees",
+      "title_es": "05 | Fondos federales, garantías y beneficiarios públicos",
+      "interpretation": "Trace executive direction, appropriations, contracts, reported revenue and expenses, disbursements and final recipients. The July 2025 appropriation cannot cause FY2025 growth that preceded it. Historical Catahoula and LaSalle EDD/GEO are separate examples.",
+      "interpretation_es": "Rastrear órdenes, asignaciones, contratos, ingresos y gastos declarados, desembolsos y destinatarios finales. La asignación de julio de 2025 no explica el aumento previo FY2025. Catahoula histórico y LaSalle EDD/GEO son casos distintos.",
+      "views": [
+        "05 | Federal funding, guarantees and public payees",
+        "ICE - federal direction and capacity funding",
+        "ICE - Catahoula historical pass-through",
+        "ICE - LaSalle EDD reported pass-through",
+        "Governor · ICE / Camp 57",
+        "ICE - CoreCivic asset sales and proceeds"
+      ]
+    },
+    {
+      "id": "interstate",
+      "title": "06 | Interstate system and the combined picture",
+      "title_es": "06 | Sistema interestatal y panorama general",
+      "interpretation": "Compare public payers, facilities, corporate networks and aggregate custody data by state and year. Shared ownership, contracts, payments and population movements are separate relation types.",
+      "interpretation_es": "Comparar pagadores públicos, establecimientos, redes empresariales y datos agregados de custodia por estado y año. Propiedad, contratos, pagos y movimientos poblacionales son relaciones diferentes.",
+      "views": [
+        "06 | Interstate system and the combined picture",
+        "State ring",
+        "All state clusters",
+        "Placement · complaints and consequences"
+      ]
+    }
+  ],
+  "master_views": [
+    "00 | Master mechanism index",
+    "00 | Major actors and funding relationships"
+  ],
+  "register": "register.json"
+}
