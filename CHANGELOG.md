@@ -59,3 +59,7 @@ Explore 17 views, search individual records and inspect sources for each documen
 - Included the [Union Parish monthly comparison](https://prisonrecords.github.io/Union.pdf), [seven films with transcripts and source links](https://prisonrecords.github.io/films.html) and [the petition](https://prisonrecords.github.io/petition.html).
 - Added instructions for checking and updating the public records.
 - Linked the TikTok channel, added illustrated film navigation and introduced a consistency check for future releases. The underlying financial records are unchanged.
+
+## 2026-12-04 | Louisiana jail assignments
+
+Added a [facility comparison and longitudinal analysis](https://prisonrecords.github.io/records/union-parish/#placement) covering seven census rows and 21 monthly DOC snapshots. Only aggregate counts and matching criteria are published.

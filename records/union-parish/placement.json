@@ -1,0 +1,84 @@
+{
+  "date": "2021-11-26",
+  "selected_sites": [
+    {
+      "site": "Catahoula + work release",
+      "doc": 243,
+      "pretrial": 545,
+      "other_parish": 42,
+      "present": 830,
+      "source": "https://jlcb.legis.la.gov/Docs/2021/dec/December%202021%20RTC%20Act%20119%20of%202021%20Corrections.pdf#page=5"
+    },
+    {
+      "site": "Union Parish + work release",
+      "doc": 211,
+      "pretrial": 119,
+      "other_parish": 3,
+      "present": 333,
+      "source": "https://jlcb.legis.la.gov/Docs/2021/dec/December%202021%20RTC%20Act%20119%20of%202021%20Corrections.pdf#page=4"
+    },
+    {
+      "site": "Richland + work release",
+      "doc": 575,
+      "pretrial": 4,
+      "other_parish": 81,
+      "present": 660,
+      "source": "https://jlcb.legis.la.gov/Docs/2021/dec/December%202021%20RTC%20Act%20119%20of%202021%20Corrections.pdf#page=4"
+    },
+    {
+      "site": "Caldwell Correctional Center",
+      "doc": 317,
+      "pretrial": 0,
+      "other_parish": 31,
+      "present": 348,
+      "source": "https://jlcb.legis.la.gov/Docs/2021/dec/December%202021%20RTC%20Act%20119%20of%202021%20Corrections.pdf#page=4"
+    },
+    {
+      "site": "Riverbend Phase I",
+      "doc": 0,
+      "pretrial": 342,
+      "other_parish": 0,
+      "present": 342,
+      "source": "https://jlcb.legis.la.gov/Docs/2021/dec/December%202021%20RTC%20Act%20119%20of%202021%20Corrections.pdf#page=4"
+    },
+    {
+      "site": "Riverbend Phase II",
+      "doc": 226,
+      "pretrial": 227,
+      "other_parish": 0,
+      "present": 453,
+      "source": "https://jlcb.legis.la.gov/Docs/2021/dec/December%202021%20RTC%20Act%20119%20of%202021%20Corrections.pdf#page=4"
+    },
+    {
+      "site": "Riverbend Phase III",
+      "doc": 644,
+      "pretrial": 0,
+      "other_parish": 0,
+      "present": 644,
+      "source": "https://jlcb.legis.la.gov/Docs/2021/dec/December%202021%20RTC%20Act%20119%20of%202021%20Corrections.pdf#page=4"
+    }
+  ],
+  "statewide": {
+    "snapshot": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2026.08.csv",
+    "codebook": "https://doc.la.gov/wp-content/uploads/2026/04/Codebook-for-DPSC-Datasets.xlsx",
+    "sha256": "5c083f4ad62e2a4261473f72266d1d63e3c26fd376a7b0125add1dc5eef38a29",
+    "as_of": "2026-08-31",
+    "rows": 31625,
+    "jail_assignments": 14485,
+    "codes": [
+      "6002",
+      "8002",
+      "8102"
+    ],
+    "missing_date": 178,
+    "future": 0,
+    "elapsed_at_least": {
+      "5": 1550,
+      "10": 635,
+      "15": 282,
+      "20": 102
+    },
+    "scope": "Admission date to snapshot. No inference of uninterrupted assignment, time at one facility, or custody before admission. Programs coded separately excluded. Code 6013 unmapped and excluded."
+  },
+  "method": "Each selected row has zero federal, ICE and out-of-state residents. DOC work-release counts already sit inside DOC totals. Population is people present, excluding vacancies. For duration count only the three jail codes. Count valid Admission Date values on or before August 31 in 2021, 2016, 2011 and 2006 respectively. Blank dates remain unknown. No link across individuals or across reporting years."
+}

@@ -1,0 +1,308 @@
+{
+  "months": [
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/08/IncSnapshot_2024.12.csv",
+      "sha256": "4c6e0d05848608362769090ed3d9ae80aef7d43b92ed3917f250bc0544657feb",
+      "n": 29139,
+      "dups": 2,
+      "dates": [
+        "12/31/2024"
+      ],
+      "common": 0,
+      "matched": 0,
+      "state_to_jail": 0,
+      "jail_to_state": 0
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.01.csv",
+      "sha256": "6c434827f4b34fe867757c19beccaf3a1aef08fa84d1bb070318d53ab7853f2c",
+      "n": 28312,
+      "dups": 2,
+      "dates": [
+        "1/31/2025"
+      ],
+      "common": 28033,
+      "matched": 27844,
+      "state_to_jail": 31,
+      "jail_to_state": 29
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.02.csv",
+      "sha256": "bccf3d0fb217bb01039f001e1ca85c7586389515500192ced9a4c5a7619fc179",
+      "n": 28952,
+      "dups": 2,
+      "dates": [
+        "2/28/2025"
+      ],
+      "common": 27318,
+      "matched": 27029,
+      "state_to_jail": 43,
+      "jail_to_state": 54
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.03.csv",
+      "sha256": "6466e59f76b9e7f43ad1b058836ff22ff11b7ad1ec48db56b4b9955e8697077b",
+      "n": 29126,
+      "dups": 2,
+      "dates": [
+        "3/31/2025"
+      ],
+      "common": 27940,
+      "matched": 27775,
+      "state_to_jail": 23,
+      "jail_to_state": 56
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.04.csv",
+      "sha256": "22676664914858a35839664822ff9f8d1eb3e0c189a1c6eb49aa77fb4adae3bc",
+      "n": 29182,
+      "dups": 2,
+      "dates": [
+        "4/30/2025"
+      ],
+      "common": 28095,
+      "matched": 27677,
+      "state_to_jail": 23,
+      "jail_to_state": 23
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.05.csv",
+      "sha256": "00bc7c72dc452993d7ee1ccf30296fbe75ece92f92ddb2449c6a35932e86f811",
+      "n": 29293,
+      "dups": 2,
+      "dates": [
+        "5/31/2025"
+      ],
+      "common": 28163,
+      "matched": 27719,
+      "state_to_jail": 13,
+      "jail_to_state": 24
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.06.csv",
+      "sha256": "3f08367f0cb54a05159bfc806d5fc43ce6e15324b084df17532a4de6c6a78e07",
+      "n": 29315,
+      "dups": 2,
+      "dates": [
+        "6/30/2025"
+      ],
+      "common": 28297,
+      "matched": 28146,
+      "state_to_jail": 18,
+      "jail_to_state": 48
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.07.csv",
+      "sha256": "dae63bfb313563c23e4b81ddc4f35fd041e9a27dd0ea7b5d6fe49515671a179a",
+      "n": 29374,
+      "dups": 2,
+      "dates": [
+        "7/31/2025"
+      ],
+      "common": 28260,
+      "matched": 28115,
+      "state_to_jail": 44,
+      "jail_to_state": 29
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.08.csv",
+      "sha256": "036513197999aa70e069348a37e730116a35d33f31c53e8f90e376dcf541d071",
+      "n": 29574,
+      "dups": 2,
+      "dates": [
+        "8/31/2025"
+      ],
+      "common": 28391,
+      "matched": 28253,
+      "state_to_jail": 39,
+      "jail_to_state": 31
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.09.csv",
+      "sha256": "e730ebbd555f7ce3d20dc149863ed26cc916257b48d8fdc83ecd130636afd47a",
+      "n": 29947,
+      "dups": 1,
+      "dates": [
+        "9/30/2025"
+      ],
+      "common": 28648,
+      "matched": 28467,
+      "state_to_jail": 66,
+      "jail_to_state": 46
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.10.csv",
+      "sha256": "e4c20e2b7a03b5e6578ecc305da7179d9634d46f90c2e0673877243da1c860f2",
+      "n": 30112,
+      "dups": 1,
+      "dates": [
+        "10/30/2025"
+      ],
+      "common": 28969,
+      "matched": 28809,
+      "state_to_jail": 20,
+      "jail_to_state": 380
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2025.11.csv",
+      "sha256": "f09d8fc6027dd4eecb37ac7d0566b76973e0bfb0a33cfc8a431ab9a26e46859b",
+      "n": 30117,
+      "dups": 1,
+      "dates": [
+        "11/30/2025"
+      ],
+      "common": 29135,
+      "matched": 28978,
+      "state_to_jail": 100,
+      "jail_to_state": 135
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/05/IncSnapshot_2025.12.csv",
+      "sha256": "e49a3dba57f3dd276223f534d271b3aed7047e79f37ae2abf7ce3a36a61c7c61",
+      "n": 30159,
+      "dups": 1,
+      "dates": [
+        "12/31/2025"
+      ],
+      "common": 29203,
+      "matched": 29027,
+      "state_to_jail": 4,
+      "jail_to_state": 34
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/04/IncSnapshot_01.2026.csv",
+      "sha256": "97d71fdfd7cf16c5f2c93eca8f60f82d0cb05cef40b57c6df00379943dff6aee",
+      "n": 30255,
+      "dups": 0,
+      "dates": [
+        "1/31/2026"
+      ],
+      "common": 29228,
+      "matched": 28619,
+      "state_to_jail": 12,
+      "jail_to_state": 53
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/04/IncSnapshot_02.2026.csv",
+      "sha256": "3fb1fba8c196b705ea57fb2bb614bf5904444efbb7779b3f72b10a830d2349cf",
+      "n": 30518,
+      "dups": 0,
+      "dates": [
+        "2/28/2026"
+      ],
+      "common": 29388,
+      "matched": 28187,
+      "state_to_jail": 3,
+      "jail_to_state": 35
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/05/IncSnapshot_2026.03-.csv",
+      "sha256": "131668dd3feac0ee0f7e70004c9b1ddfdafc6cb15a4ffe0d4e27a377490a56bd",
+      "n": 30775,
+      "dups": 0,
+      "dates": [
+        "3/31/2026"
+      ],
+      "common": 29596,
+      "matched": 29284,
+      "state_to_jail": 13,
+      "jail_to_state": 103
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/07/IncSnapshot_2026.04.csv",
+      "sha256": "1077964a101833f915ed7fe951aa2d717af7bfb4d95af974d22f3a6157623cbe",
+      "n": 30945,
+      "dups": 0,
+      "dates": [
+        "4/30/2026"
+      ],
+      "common": 29900,
+      "matched": 29556,
+      "state_to_jail": 10,
+      "jail_to_state": 61
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/07/IncSnapshot_2026.05.csv",
+      "sha256": "11272d6e4b0d98eeac769c4cbbd2a50dad37f4c795594c51a9637f7155d21608",
+      "n": 31126,
+      "dups": 0,
+      "dates": [
+        "5/31/2026"
+      ],
+      "common": 30066,
+      "matched": 29680,
+      "state_to_jail": 9,
+      "jail_to_state": 57
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/09/IncSnapshot_2026.06.csv",
+      "sha256": "200593755f5e3d13755ab6d8a5582de5aa1eb5a4d31b8ba4e67c3e5c33972062",
+      "n": 31228,
+      "dups": 0,
+      "dates": [
+        "6/30/2026"
+      ],
+      "common": 30218,
+      "matched": 29424,
+      "state_to_jail": 24,
+      "jail_to_state": 52
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/09/IncSnapshot_2026.07.csv",
+      "sha256": "6427d8beaa4b272ecee2ff9c4a97e783c71ad1363f0f1a7476c98ac652d9c537",
+      "n": 31412,
+      "dups": 0,
+      "dates": [
+        "7/31/2026"
+      ],
+      "common": 30328,
+      "matched": 29941,
+      "state_to_jail": 42,
+      "jail_to_state": 69
+    },
+    {
+      "url": "https://doc.la.gov/wp-content/uploads/2026/10/IncSnapshot_2026.08.csv",
+      "sha256": "5c083f4ad62e2a4261473f72266d1d63e3c26fd376a7b0125add1dc5eef38a29",
+      "n": 31625,
+      "dups": 0,
+      "dates": [
+        "8/31/2026"
+      ],
+      "common": 30481,
+      "matched": 30085,
+      "state_to_jail": 42,
+      "jail_to_state": 78
+    }
+  ],
+  "counts": {
+    "same_length": 576,
+    "admitted_at_least_1y_earlier": 479,
+    "admitted_at_least_5y_earlier": 222,
+    "admitted_at_least_10y_earlier": 128,
+    "admitted_at_least_15y_earlier": 66,
+    "admitted_at_least_20y_earlier": 23,
+    "prior_jail_observed": 138
+  },
+  "events": 579,
+  "unique": 577,
+  "state_codes": [
+    "6100",
+    "6200",
+    "6400",
+    "6600",
+    "6700",
+    "6800",
+    "6900",
+    "7000"
+  ],
+  "local_codes": [
+    "6002",
+    "8002",
+    "8102"
+  ],
+  "same250000": 42,
+  "elapsed_15_to_20_full_years_in_25y_subset": 16,
+  "method": "December 2024 through August 2026, adjacent snapshots. Exclude duplicate or blank IDs within each snapshot. Require matching unique ID, nonblank admission date, parish of conviction and sex. Direct change from one of eight state institution codes to one of three jail categories. Exclude separate intake, work-release and unknown codes. Count each ID once at first observed change for elapsed years, prior jail category and 25-year subset. Prior jail requires the same ID, admission date, parish and sex. For the 25-year subset require 0250000 in both months after padding. Elapsed years are full years from admission to the first jail snapshot after transition. No inference of exact transfer date, individual facility, remaining time or motive. First month has no preceding pair.",
+  "directory": "https://doc.la.gov/wp-content/uploads/2026/04/Data-Directory-for-DPSC-Online-Datasets.pdf",
+  "codebook": "https://doc.la.gov/wp-content/uploads/2026/04/Codebook-for-DPSC-Datasets.xlsx"
+}
