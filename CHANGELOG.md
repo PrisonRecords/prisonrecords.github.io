@@ -1,6 +1,10 @@
 # Changelog
 
 <!--contract-account-review-->
+## 2026-12-05/06 — Direct-source review update
+
+Four formerly source-less category sections now link to facility-specific documents or published service disclosures. Catahoula’s ICE contract adds audit and invoicing references; Ouachita’s public account instructions identify payment and commissary roles. The [open evidence questions](review-questions/index.html) page lists the remaining 271 sections. The workbook, map counts, and dated offline release are unchanged. No dollar flow or wrongdoing is inferred from a vendor listing.
+
 ## Parish contracts and accounts
 
 Adds the verified 16-year district fee reconciliation, four annual Catahoula center comparisons, and source-linked parish accounts. The workbook includes 9,366 items and the map now distinguishes 247 outstanding source links from 72 navigation links. [Edition and downloads](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-contracts-and-accounts-20261206).

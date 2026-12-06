@@ -17,3 +17,9 @@ The 2019 agreement designates the sheriff’s office as ICE’s detention payee.
 [Detention agreement, article 2(C)](https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000014_P00001_CatahoulaParish_HarrisonburgLA.pdf#page=47) · [Task force agreement, section X](https://www.ice.gov/doclib/287gMOA/CatahoulaParishSOLA_TFM_MOA_08052026.pdf#page=4)
 
 [Catahoula case and source tables](../../ICE%20and%20Edwards/README.md)
+
+## Federal agreement: payment and audit trail
+
+The 2019 ICE agreement 70CDCR19DIG000014 identifies the sheriff’s office as the public contracting party for this center. Article 2(C) requires approval of a detention subcontract and routes federal payments to the service provider rather than the subcontractor. Article 12 requires monthly itemized invoices, including order identifiers and bed-day quantities and rates. Article 15 provides for retention of supporting records and gives federal auditors access to relevant provider and subcontractor records. Obtain the approved subcontract, funded orders, redacted monthly invoices, payment remittances and matching public disbursements. The contract terms alone do not establish which later payments cleared or how an operator distributed receipts.
+
+Sources (checked 5 December 2026): [Executed agreement; Articles 2(C), 12, 15](https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000014_P00001_CatahoulaParish_HarrisonburgLA.pdf).

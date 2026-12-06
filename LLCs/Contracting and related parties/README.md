@@ -50,3 +50,7 @@ For procurement, group by obligation, commodity or service, purchaser, vendor, a
 ## England Authority: entity identity
 
 - [2026 contract chronology and rent reconciliation](../../Parishes/Rapides%20Parish/Alexandria%20Staging%20Facility/England%20authority%20contract%20review/README.md)
+
+## Documented 2025 corporate contributions
+
+[Nonprofit Schedule B, affiliate payable and the separate Navy contract of the operator](../../Parishes/Rapides%20Parish/Alexandria%20Staging%20Facility/England%20authority%20contract%20review/foundation-and-operator.md). The $275,000 contributions by each named donor are reported in the foundation return, not attributed to a particular prison contract.

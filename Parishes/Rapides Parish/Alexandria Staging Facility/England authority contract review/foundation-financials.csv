@@ -1,0 +1,5 @@
+tax_year,contributions_usd,interest_usd,total_revenue_usd,expenses_usd,net_change_usd,opening_net_assets_usd,closing_net_assets_usd,closing_liabilities_usd,source,scope
+2022,275000,762,275762,202218,73544,275000,348544,0,https://projects.propublica.org/nonprofits/organizations/844142081,"historical nonprofit, not new LLC; reported financial data"
+2023,200000,666,200666,427128,-226462,348544,122082,0,https://projects.propublica.org/nonprofits/organizations/844142081,"historical nonprofit, not new LLC; reported financial data"
+2024,550000,648,550648,434652,115996,122082,238078,50000,https://projects.propublica.org/nonprofits/organizations/844142081,"historical nonprofit, not new LLC; reported financial data"
+2025,550000,497,550497,571718,-21221,238078,216857,50000,https://projects.propublica.org/nonprofits/organizations/844142081/202601359349101045/full,"historical nonprofit, not new LLC; reported financial data"

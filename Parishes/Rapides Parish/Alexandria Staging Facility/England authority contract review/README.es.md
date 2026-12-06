@@ -16,3 +16,5 @@ Los artículos VI, VIII y IX reconocen acceso a documentos entregados sujeto a e
 ## Seguimiento de pagos
 
 [Pagos y acceso a documentos](payment-trace.es.md)
+
+[Aportaciones empresariales y Anovaeon](foundation-and-operator.es.md)

@@ -23,3 +23,7 @@ Source integrity: 54-page CEA, SHA-256 cc2e819c9b99a2de8f3183e89276c60f0456a9a41
 ## Follow-up: federal payment trace and disclosure
 
 [Payment trace](payment-trace.md) | [Evidence table](payment-evidence.csv) | [Español](payment-trace.es.md)
+
+## Related nonprofit financing and Anovaeon
+
+[2025 Schedule B and corporate donor reconciliation](foundation-and-operator.md) | [Español](foundation-and-operator.es.md) | [Financial relationships](foundation-and-operator-relationships.csv)
