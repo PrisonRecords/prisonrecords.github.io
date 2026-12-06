@@ -1,6 +1,6 @@
 # Review checklist
 
-Ouachita Parish · 6 facility or program folders · 6 underlying identity records · 71 items in the parish register.
+Ouachita Parish · 6 facility or program folders · 6 underlying identity records · 73 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -11,12 +11,12 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] City of Faith - Monroe — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Ouachita Parish Correctional Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Ouachita Parish Transitional Work Program - Female — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Ouachita Parish Transitional Work Program - Male — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Ouachita Parish TWP (NC) — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Richwood Correctional Center — check the site or program identity and dated operator evidence. 6 provider observations to review.
+- [ ] City of Faith - Monroe — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Ouachita Parish Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Ouachita Parish Transitional Work Program - Female — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Ouachita Parish Transitional Work Program - Male — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Ouachita Parish TWP (NC) — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Richwood Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 6 provider observations for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

@@ -52,6 +52,29 @@ The frozen FY2026 housing extract totals **$7,187,276.36** through its June 4 po
 
 Here the smaller transfers can genuinely be joined to the bigger figure. Their payer, named recipient, program and document references all match. The two large entries account for $1,431,156.45 and the two smaller entries supply the last $1,957.09. This closes the state housing reconciliation to the cent. The equivalent Catahoula ICE-to-campaign test still lacks the remittance and donor-fund link.
 
+## Two ICE agreements and four years of facility accounts
+
+On August 5, 2026, ICE recorded a second agreement with the Catahoula Parish Sheriff’s Office. Sheriff Toney Edwards signed it on behalf of the office. This Task Force Model agreement covers trained local personnel. It came after the 2019 detention agreement, the October 2019 campaign receipt and the salary figures through June 2025. Its signature cannot explain those earlier amounts. [Signed agreement, PDF p. 9](https://www.ice.gov/doclib/287gMOA/CatahoulaParishSOLA_TFM_MOA_08052026.pdf#page=9) · [ICE roster](https://www.ice.gov/file-download/download/public/211004)
+
+Section X assigns local personnel salaries, benefits and overtime to the sheriff’s office and training travel to ICE. ICE’s separate program guidance permits eligible operational agencies to request payroll reimbursement and equipment stipends as funds allow. It lists up to 100% of qualifying salary and 25% of qualifying overtime. The public agreement and roster establish participation. An approved Catahoula claim, Treasury payment reference and corresponding local ledger entry would establish an amount received. A payroll entry identifying the payee would be needed to trace money to Edwards personally. [Costs, PDF pp. 4–5](https://www.ice.gov/doclib/287gMOA/CatahoulaParishSOLA_TFM_MOA_08052026.pdf#page=4) · [ICE reimbursement schedule](https://www.ice.gov/doclib/about/offices/ero/287g/factsheet287gBenefits.pdf) · [Agreement exhibits](ICE-2026-agreement-exhibits.pdf)
+
+### The center’s public accounts
+
+Statement E separates two revenue lines identified with the center from the center’s expenditures. The revenue columns combine government payers and combine telephone and commissary services, respectively. The comparison excludes unallocated parish revenue and loan proceeds, and includes center capital outlay and debt service. It measures the difference between the selected public accounts. It cannot measure LaSalle’s profit, segregate ICE receipts or settle a private invoice.
+
+| Fiscal year | Two center revenue lines | Center expenditures | Difference | Statement E |
+|---|---:|---:|---:|---|
+| 2022 | $9,020,779 | $6,304,838 | $2,715,941 | [PDF p. 16](https://app.lla.state.la.us/publicreports.nsf/0/dab9b4a0fef8dfe986258949007f2b7c/%24file/00000a30.pdf#page=16) |
+| 2023 | $9,109,703 | $9,589,661 | -$479,958 | [PDF p. 17](https://app.lla.state.la.us/publicreports.nsf/0/9fb38fdb8d278c8086258a6d00711442/%24file/00003331.pdf#page=17) |
+| 2024 | $8,896,977 | $11,119,145 | -$2,222,168 | [PDF p. 17](https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=17) |
+| 2025 | $10,313,972 | $10,332,133 | -$18,161 | [PDF p. 16](https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/%24file/0000a008.pdf#page=16) |
+
+[Four original statement pages](Facility-account-statements.pdf) · [32 source lines](Facility-account-lines.csv) · [Compare all four years](Facility-account-comparison.csv)
+
+### Commissary and personal property records
+
+The sheriff’s correctional-center page directs families to SmartInmate for communications and Inmate Financial Services for commissary deposits. It publishes neither a facility price list nor a vendor settlement. ICE inspectors also reported two property-register deficiencies in July 2020. Those findings describe the handling of personal property and valuables. The FY2024 commissary cash shortfall is a separate audit finding with its own period and accounts. [Sheriff’s service links](https://catahoulaso.com/catahoula-correctional-center/) · [2020 findings, PDF p. 10](https://www.ice.gov/doclib/foia/odo-compliance-inspections/CatahoulaCCHarrisonburgLAJuly2020.pdf#page=10) · [Program and account source register](ICE-program-and-account-checks.csv)
+
 ## Records that would settle the remaining questions
 
 1. **ICE and the sheriff’s bookkeeping office.** Match the facility’s accepted monthly invoice and Treasury payment trace to the sheriff’s deposit and outgoing operator remittance. Preserve the service month, amount, invoice number, adjustments and payee.

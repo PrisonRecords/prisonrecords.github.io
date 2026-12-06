@@ -1,6 +1,6 @@
 # Review checklist
 
-Claiborne Parish · 3 facility or program folders · 4 underlying identity records · 1,215 items in the parish register.
+Claiborne Parish · 3 facility or program folders · 4 underlying identity records · 1215 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -14,9 +14,9 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Claiborne Detention Center Transitional Work Program — check the 2 identity records and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Claiborne Parish Jail (Women) — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] David Wade Correctional Center — check the site or program identity and dated operator evidence. 10 provider observations to review.
+- [ ] Claiborne Detention Center Transitional Work Program — check the 2 identity records and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Claiborne Parish Jail (Women) — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] David Wade Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 10 provider observations for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

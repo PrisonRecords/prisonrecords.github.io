@@ -1,6 +1,6 @@
 # Review checklist
 
-Natchitoches Parish · 1 facility or program folders · 2 underlying identity records · 33 items in the parish register.
+Natchitoches Parish · 1 facility or program folders · 2 underlying identity records · 35 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -15,7 +15,7 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Natchitoches Parish Detention Center — check the 2 identity records and dated operator evidence. 6 provider observations to review.
+- [ ] Natchitoches Parish Detention Center — check the 2 identity records and dated operator evidence. The initial facility inventory lists 6 provider observations for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

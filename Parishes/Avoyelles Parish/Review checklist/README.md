@@ -1,6 +1,6 @@
 # Review checklist
 
-Avoyelles Parish · 5 facility or program folders · 5 underlying identity records · 1,308 items in the parish register.
+Avoyelles Parish · 5 facility or program folders · 5 underlying identity records · 1308 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -14,11 +14,11 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Avoyelles Bunkie Detention Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Avoyelles Marksville Detention Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Avoyelles Women's Correctional Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Avoyelles Women’s Transitional Work Program — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Raymond Laborde Correctional Center — check the site or program identity and dated operator evidence. 10 provider observations to review.
+- [ ] Avoyelles Bunkie Detention Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Avoyelles Marksville Detention Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Avoyelles Women's Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Avoyelles Women’s Transitional Work Program — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Raymond Laborde Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 10 provider observations for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

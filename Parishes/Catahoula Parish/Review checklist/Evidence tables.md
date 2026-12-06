@@ -1,6 +1,6 @@
 # Evidence tables
 
-492 checkable items for Catahoula Parish. Data row 1 is the first record after a table header. The register gives repeated cross-listed records one review ID per parish.
+560 checkable items for Catahoula Parish. Data row 1 is the first record after a table header. The register gives repeated cross-listed records one review ID per parish.
 
 [Open the item register](Item%20register.csv) · [Parish overview](../README.md)
 
@@ -29,3 +29,9 @@
 [FY2025 sheriff reporting officers](../../FY2025%20sheriff%20reporting%20officers.csv)
 
 [Filed financial disclosures](../Sheriff%20-%20Toney%20Edwards/Disclosed%20business%20interests/Filed%20disclosures.csv)
+
+[32 original statement lines](../ICE%20and%20Edwards/Facility-account-lines.csv)
+
+[13 public-source and funding checks](../ICE%20and%20Edwards/ICE-program-and-account-checks.csv)
+
+[4 derived annual comparisons](../ICE%20and%20Edwards/Facility-account-comparison.csv)

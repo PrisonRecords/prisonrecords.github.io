@@ -1,5 +1,11 @@
 # Changelog
 
+<!--contract-account-review-->
+## Parish contracts and accounts
+
+Adds the verified 16-year district fee reconciliation, four annual Catahoula center comparisons, and source-linked parish accounts. The workbook includes 9,366 items and the map now distinguishes 247 outstanding source links from 72 navigation links. [Edition and downloads](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-contracts-and-accounts-20261206).
+<!--end-contract-account-review-->
+
 ## 2026-12-05 — ICE, company control and the Edwards campaign
 
 The [Catahoula case](Parishes/Catahoula%20Parish/ICE%20and%20Edwards/README.md) follows the federal agreement, the facility purchase, six filed campaign receipts, a verified USDA payment and nine salary schedules. [Corporate filings and the Richwood ruling](LLCs/Contracting%20and%20related%20parties/README.md) document shared vendors, payroll control and the record needed at each financial boundary. [Federal and local fund records](Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/README.md) reconcile the sponsor’s and operator’s accounts in Jackson and Jena. [Download this release](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/ice-and-llc-trace-20261205).

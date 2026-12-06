@@ -1,6 +1,6 @@
 # Review checklist
 
-Evangeline Parish · 3 facility or program folders · 3 underlying identity records · 55 items in the parish register.
+Evangeline Parish · 3 facility or program folders · 3 underlying identity records · 58 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -14,9 +14,9 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Evangeline Parish Jail — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Pine Prairie ICE Processing Center — check the site or program identity and dated operator evidence. 4 provider observations to review.
-- [ ] South Louisiana ICE Processing Center - South Louisiana Detention Center — check the site or program identity and dated operator evidence. 1 provider observation to review.
+- [ ] Evangeline Parish Jail — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Pine Prairie ICE Processing Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 4 provider observations for this site. Check the current service records for later sources.
+- [ ] South Louisiana ICE Processing Center - South Louisiana Detention Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 1 provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

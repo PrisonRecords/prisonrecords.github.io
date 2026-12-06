@@ -26,6 +26,18 @@
 - HomeWAV, LLC / NCIC | Communications equipment and contracts | 2026-11-10 | https://uppj.org/wp-content/uploads/2026/11/11-10-26-UPDC-Minutes.pdf | PDF 2
 - Correct Solutions | Telephone calls | 2021 phone rate survey | https://www.prisonpolicy.org/phones/appendices2022_3.html | Appendix 3, HTML row 1262
 
+## What the HomeWAV counteroffer actually authorized
+
+The November minutes distinguish authority to negotiate from a completed contract. They also identify who would bear specified costs under the proposal.
+
+- The commission authorized counsel to convey a counteroffer to HomeWAV. The proposed terms contemplated nonexclusive service with NCIC until its stated July 23, 2027 expiration, then proposed exclusivity August 1, 2027–July 31, 2030 with no automatic renewal. [PDF p. 2](https://uppj.org/wp-content/uploads/2026/11/11-10-26-UPDC-Minutes.pdf#page=2).
+
+- The proposal would have HomeWAV and NCIC bear their own attorney fees and HomeWAV pay reinstallation costs. The commission expressly required final approval and signatures for a binding settlement. [PDF p. 2](https://uppj.org/wp-content/uploads/2026/11/11-10-26-UPDC-Minutes.pdf#page=2).
+
+**Record still needed.** Obtain signed settlement and new contract, approval minutes, and invoices for any equipment work. The counteroffer establishes no executed or paid amount.
+
+[Check the parish source rows](../../Other%20relevant%20records/Source%20follow-up.csv).
+
 ## Open the evidence
 
 - [Dated service observations.csv](Dated%20service%20observations.csv)

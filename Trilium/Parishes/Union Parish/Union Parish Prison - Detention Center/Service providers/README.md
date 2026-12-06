@@ -50,3 +50,13 @@ First 6 rows shown. The linked table contains all 25 rows.
 | KENNETH D. FOLDEN & CO., CPAS, LLC | 44757972K | — | 2026-11-11 registry snapshot | [Open](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1635642_8C951F68ED>) |
 | KENNETH D. FOLDEN & CO., CPAS, LLC | 44757972K | — | 2026-11-11 registry snapshot | [Open](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1635642_8C951F68ED>) |
 | KENNETH D. FOLDEN & CO., CPAS, LLC | 44757972K | — | 2026-11-11 registry snapshot | [Open](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1635642_8C951F68ED>) |
+
+## What the HomeWAV counteroffer actually authorized
+
+The November minutes distinguish authority to negotiate from a completed contract. They also identify who would bear specified costs under the proposal.
+
+- The commission authorized counsel to convey a counteroffer to HomeWAV. The proposed terms contemplated nonexclusive service with NCIC until its stated July 23, 2027 expiration, then proposed exclusivity August 1, 2027–July 31, 2030 with no automatic renewal. [PDF p. 2](https://uppj.org/wp-content/uploads/2026/11/11-10-26-UPDC-Minutes.pdf#page=2).
+
+- The proposal would have HomeWAV and NCIC bear their own attorney fees and HomeWAV pay reinstallation costs. The commission expressly required final approval and signatures for a binding settlement. [PDF p. 2](https://uppj.org/wp-content/uploads/2026/11/11-10-26-UPDC-Minutes.pdf#page=2).
+
+**Record still needed.** Obtain signed settlement and new contract, approval minutes, and invoices for any equipment work. The counteroffer establishes no executed or paid amount.

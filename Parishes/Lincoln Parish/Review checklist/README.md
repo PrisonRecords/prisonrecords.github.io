@@ -11,7 +11,7 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Lincoln Parish Detention Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] Lincoln Parish Detention Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

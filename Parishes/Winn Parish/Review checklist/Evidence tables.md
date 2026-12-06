@@ -1,6 +1,6 @@
 # Evidence tables
 
-74 checkable items for Winn Parish. Data row 1 is the first record after a table header. The register gives repeated cross-listed records one review ID per parish.
+92 checkable items for Winn Parish. Data row 1 is the first record after a table header. The register gives repeated cross-listed records one review ID per parish.
 
 [Open the item register](Item%20register.csv) · [Parish overview](../README.md)
 
@@ -43,7 +43,7 @@ Match the group ID in the state posting table to its source rows. The row counts
 | [Winn Correctional Center/Finances/2025](../Winn%20Correctional%20Center/Finances/2025/Posting%20source%20rows.csv) | 2 | 17 |
 | [Winn Correctional Center/Finances/2026](../Winn%20Correctional%20Center/Finances/2026/Posting%20source%20rows.csv) | 2 | 18 |
 | [Winn Correctional Center/Finances/Other periods](../Winn%20Correctional%20Center/Finances/Other%20periods/Posting%20source%20rows.csv) | 7 | 14 |
-
+| [Winn Correctional Center/Commissary and inmate accounts/ICE inspection findings.csv](../Winn%20Correctional%20Center/Commissary%20and%20inmate%20accounts/ICE%20inspection%20findings.csv) | 2 | 2 |
 [Parish financial findings](../../Parish%20financial%20findings.csv)
 
 [Parish financial relationships](../../Parish%20financial%20relationships.csv)

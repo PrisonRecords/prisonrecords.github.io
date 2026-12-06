@@ -14,8 +14,8 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Caldwell Correctional Center — check the 2 identity records and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] LCS Caldwell Detention Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] Caldwell Correctional Center — check the 2 identity records and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] LCS Caldwell Detention Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

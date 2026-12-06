@@ -1,6 +1,6 @@
 # Review checklist
 
-Winn Parish · 4 facility or program folders · 4 underlying identity records · 89 items in the parish register.
+Winn Parish · 4 facility or program folders · 4 underlying identity records · 92 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -11,10 +11,10 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] WCC-JENA — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Winn Correctional Center — check the site or program identity and dated operator evidence. 18 provider observations to review.
-- [ ] Winn Parish Detention Center — check the site or program identity and dated operator evidence. 1 provider observation to review.
-- [ ] Winnfield City Jail — check the site or program identity and dated operator evidence. 1 provider observation to review.
+- [ ] WCC-JENA — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Winn Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 18 provider observations for this site. Check the current service records for later sources.
+- [ ] Winn Parish Detention Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 1 provider observation for this site. Check the current service records for later sources.
+- [ ] Winnfield City Jail — check the site or program identity and dated operator evidence. The initial facility inventory lists 1 provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

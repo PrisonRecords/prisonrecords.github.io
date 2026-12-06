@@ -1,6 +1,6 @@
 # Review checklist
 
-East Carroll Parish · 3 facility or program folders · 3 underlying identity records · 35 items in the parish register.
+East Carroll Parish · 3 facility or program folders · 3 underlying identity records · 36 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -16,9 +16,9 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] East Carroll Detention Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Riverbend Detention Center (Female) — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Riverbend Detention Center (Male) — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] East Carroll Detention Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Riverbend Detention Center (Female) — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Riverbend Detention Center (Male) — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

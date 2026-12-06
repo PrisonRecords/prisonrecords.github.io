@@ -801,10 +801,10 @@
   ],
   "master_view": "00 | Connected economic and legal relationships",
   "graph": {
-    "cards": 1114,
-    "edges": 1649,
+    "cards": 1118,
+    "edges": 1660,
     "ledger": 4887,
-    "views": 146
+    "views": 148
   },
   "register_path": "register.json",
   "distinction": "Each module explains a documented economic or legal relationship. The research register holds closure tasks; neither a task nor an ownership edge is a payment."

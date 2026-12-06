@@ -1,6 +1,6 @@
 # Evidence tables
 
-56 checkable items for LaSalle Parish. Data row 1 is the first record after a table header. The register gives repeated cross-listed records one review ID per parish.
+78 checkable items for LaSalle Parish. Data row 1 is the first record after a table header. The register gives repeated cross-listed records one review ID per parish.
 
 [Open the item register](Item%20register.csv) · [Parish overview](../README.md)
 
@@ -18,7 +18,7 @@
 | [Sheriff - Lane Windham/Finances/FY2025/General fund categories.csv](../Sheriff%20-%20Lane%20Windham/Finances/FY2025/General%20fund%20categories.csv) | 1 | 1 |
 | [Sheriff - Lane Windham/Finances/FY2025/Reported accounts.csv](../Sheriff%20-%20Lane%20Windham/Finances/FY2025/Reported%20accounts.csv) | 8 | 8 |
 | [Sheriff - Lane Windham/Finances/State housing payees.csv](../Sheriff%20-%20Lane%20Windham/Finances/State%20housing%20payees.csv) | 7 | 7 |
-
+| [Central Louisiana ICE Processing Center - LaSalle ICE Processing Center Jena/Commissary and inmate accounts/ICE inspection findings.csv](../Central%20Louisiana%20ICE%20Processing%20Center%20-%20LaSalle%20ICE%20Processing%20Center%20Jena/Commissary%20and%20inmate%20accounts/ICE%20inspection%20findings.csv) | 2 | 2 |
 [Parish financial findings](../../Parish%20financial%20findings.csv)
 
 [Parish financial relationships](../../Parish%20financial%20relationships.csv)

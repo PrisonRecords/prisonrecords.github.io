@@ -660,9 +660,9 @@
   ],
   "master_view": "00 | Connected economic and legal relationships",
   "graph": {
-    "cards": 709,
-    "edges": 1200,
-    "views": 92,
+    "cards": 1118,
+    "edges": 1660,
+    "views": 148,
     "ledger": 4887
   },
   "register_path": "register.json",

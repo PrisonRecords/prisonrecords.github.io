@@ -1,6 +1,6 @@
 # Review checklist
 
-Union Parish · 1 facility or program folders · 1 underlying identity records · 94 items in the parish register.
+Union Parish · 1 facility or program folders · 1 underlying identity records · 99 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -11,7 +11,7 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Union Parish Prison - Detention Center — check the site or program identity and dated operator evidence. 25 provider observations to review.
+- [ ] Union Parish Prison - Detention Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 25 provider observations for this site. Check the current service records for later sources.
 
 ## Evidence to request
 
