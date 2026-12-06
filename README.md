@@ -7,7 +7,7 @@
 
 From 2010 through 2025, the LaSalle Economic Development District recorded $2.68 million in administrative fees from GEO. In Catahoula, four audits let you compare the center’s reported revenue with the expenses the sheriff’s office assigned to it. The case file separately traces payments to the office and contributions to the campaign.
 
-[Jena contracts and accounts](Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/index.html) · [Catahoula case file](Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html) · [Download this edition](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-contracts-and-accounts-20261206)
+[Jena contracts and accounts](Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/index.html) · [Catahoula case file](Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html) · [Download this edition](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
 <!--end-contract-account-review-->
 
 [**Open evidence questions**](review-questions/index.html) — 271 sections; the downloadable edition is a dated snapshot.
@@ -23,7 +23,7 @@ ICE paid through the sheriff’s office. LaSalle operated the jail and contribut
 
 In Richwood, the town’s accounts show its share of detention revenue. In Jackson, the contract identifies what the operator owed the sheriff’s district. In Tallulah, the auditor examined the companies’ books and identified the owners who received dividends.
 
-[**Open all 20 parish case files**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-contracts-and-accounts-20261206)
+[**Open all 20 parish case files**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [Latest release downloads](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
 
 [![Richwood · ICE · town revenues](assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 
