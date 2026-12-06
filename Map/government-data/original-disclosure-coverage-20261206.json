@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-06",
+  "base": "e65fc8cb2327de8af185a97761b9f68e4585e039",
+  "targeted_state_filings": 51,
+  "retrieved": 42,
+  "unresolved": 9,
+  "named_business_rows": 133,
+  "llc_suffix_rows": 80,
+  "house_reports_retrieved": 6,
+  "scanned_house_reports": 1,
+  "vendor_search": "timed out",
+  "before": [
+    3446,
+    5470,
+    446
+  ],
+  "after": [
+    3455,
+    5479,
+    447
+  ],
+  "individual_financial_links_added": false,
+  "scope": "Aggregate coverage and accounting reconciliation; no individual financial allegations."
+}
