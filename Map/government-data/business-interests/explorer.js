@@ -2,6 +2,7 @@
 const $ = id => document.getElementById(id);
 const focusStates = ['Alabama','Arizona','Arkansas','Florida','Georgia','Louisiana','Tennessee','Texas'];
 const views = {
+  portfolios: ['Portfolios','Officials ranked by distinct reported LLC names. Positions, assets and vehicles may overlap. Filing coverage differs by official. Select a name to explore its map or open the disclosures to see the holder and dates.','official-portfolios.csv'],
   observations: ['Disclosures','Each row preserves the holder, relationship, reporting period and source wording. A position may have ended before the form was filed.','observations.csv'],
   clusters: ['Shared names','These labels recur for different people. Compare the sources, roles, dates and legal identities before drawing a connection.','data.json'],
   cases: ['Bill reviews','Read the operative provision alongside the disclosure and the limits of the evidence. The reviews cover selected bills.','data.json'],
@@ -120,6 +121,12 @@ function render() {
   if(view==='observations'){
     records=data.observations.filter(r=>scopeMatches(r,state,scope)&&(!when||period(r)===when)&&includes(r.person,r.entity,r.holder,r.relation,r.role,r.seat_id,r.year,r.state,r.tier));
     element=rows=>table(['Company','Official','Relationship and holder','Filing period','Evidence'],rows.map(r=>[pair(mapLink(r.entity,r.record_id),r.percent!==null && r.percent!==undefined && r.percent!==''?'Reported interest '+String(r.percent).replace(/%$/,'')+'%':''),personLine(r.seat_id,r.person),pair(r.relation,[r.holder,r.role,r.through&&'Through '+r.through].filter(Boolean).join(' · ')),timing(r),pair(link(r.locator||'Open filing',r.source),r.tier)]));
+  } else if(view==='portfolios'){
+    records=data.portfolios.filter(r=>scopeMatches(r,state,scope)&&includes(r.person,r.state,r.scope,r.seat_id));
+    element=rows=>table(['Official','Distinct LLC names','Names with a position or role','Named vehicles or providers','Filing periods','Disclosures'],rows.map(r=>[
+      personLine(r.seat_id,r.person),num(r.labels),num(r.positions),num(r.vehicles),r.periods,
+      link('View '+num(r.observations)+' observations','#'+new URLSearchParams({view:'observations',query:r.seat_id}))
+    ]));
   } else if(view==='coverage'){
     records=data.coverage.filter(r=>scopeMatches(r,state,scope)&&includes(r.person,r.office,r.scope,r.state,r.status,r.seat_id));
     element=rows=>table(['Official or seat','Review status','Observations','Source'],rows.map(r=>[personLine(r.seat_id,r.person),pair(r.status,r.roster_status),String(observationsBySeat.get(r.seat_id)||0),r.source?link('Open record',r.source):'—']));
@@ -134,7 +141,7 @@ function render() {
   } else {
     records=data.bills.hits.filter(r=>accept(r.seat_id)&&includes(r.bill,r.title,r.seat_id,people.get(r.seat_id)?.person,...Object.keys(r.matches||{}),...Object.values(r.matches||{}).flat().map(m=>m.entity)));
     const t=data.bills.totals;
-    if(t) $('explanation').textContent+= ' The archive contains '+num(t.hr+t.s)+' House and Senate bills. '+num(t.hr_summary+t.s_summary)+' have summaries. Only sponsored bills and the published topic rules enter this screen.';
+    if(t) $('explanation').textContent+= ' The archive contains '+num(t.hr+t.s)+' House and Senate bills. '+num(t.hr_summary+t.s_summary)+' have summaries. '+num(Object.values(data.bills.people).reduce((total,r)=>total+(r.bills||0),0))+' bills have a primary sponsor on the mapped roster. The comparison uses those sponsors and the published rules.';
     element=rows=>rows.map(hitCard);
   }
   const count=records.length;const pages=Math.max(1,Math.ceil(count/pageSize));page=Math.min(page,pages-1);
