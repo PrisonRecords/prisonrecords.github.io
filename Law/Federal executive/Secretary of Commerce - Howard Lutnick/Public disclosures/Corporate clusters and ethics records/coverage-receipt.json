@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-06",
+  "base": "913914f3902d1809d3a7fbbf645a331acc605ade",
+  "professional_names": 182,
+  "llc_names": 102,
+  "new_cards": 188,
+  "new_edges": 201,
+  "before": [
+    3503,
+    5529,
+    453
+  ],
+  "after": [
+    3691,
+    5730,
+    470
+  ],
+  "prefix_groups": {
+    "Named intermediary entities": 4,
+    "Newmark": 12,
+    "GFI": 7,
+    "BGC": 61,
+    "Cantor": 98
+  },
+  "views": [
+    "Corporate clusters | Lutnick - BGC 1",
+    "Corporate clusters | Lutnick - BGC 2",
+    "Corporate clusters | Lutnick - BGC 3",
+    "Corporate clusters | Lutnick - BGC 4",
+    "Corporate clusters | Lutnick - Cantor 1",
+    "Corporate clusters | Lutnick - Cantor 2",
+    "Corporate clusters | Lutnick - Cantor 3",
+    "Corporate clusters | Lutnick - Cantor 4",
+    "Corporate clusters | Lutnick - Cantor 5",
+    "Corporate clusters | Lutnick - Cantor 6",
+    "Corporate clusters | Lutnick - Cantor 7",
+    "Corporate clusters | Lutnick - GFI 1",
+    "Corporate clusters | Lutnick - Named intermediary entities 1",
+    "Corporate clusters | Lutnick - Newmark 1",
+    "Corporate clusters | Commerce holding companies and ethics timeline",
+    "Corporate clusters | Newmark and ICE brokerage question",
+    "Corporate clusters | Treasury interests and ethics timeline"
+  ],
+  "public_notebook_entries": 1011,
+  "qualification": "Historical positions with source-name checks, not exhaustive beneficial ownership. No new verified detention commission or payment."
+}
