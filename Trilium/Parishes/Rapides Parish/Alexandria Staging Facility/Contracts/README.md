@@ -12,7 +12,7 @@ Executed agreement, amendments, contracting party, and term are separate from pa
 
 ## One agreement names two facilities
 
-ICE modification P00051 to DROIGSA-07-0015 names separate wage determinations for the Central Louisiana ICE Processing Center in LaSalle Parish and the Alexandria Staging Facility in Rapides Parish. It gives a November 1, 2024 through October 31, 2025 performance period. The district-wide Special ICE Fund has no site split on its annual statement. A site-specific order, invoice and payment allocation are still needed. [Source record](https://www.ice.gov/doclib/foia/detFacContracts/DROIGSA-07-0015_P00050-P00051.pdf#page=4). [Annual accounts and contract checks](https://prisonrecords.github.io/Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/).
+ICE modification P00051 to DROIGSA-07-0015 names separate wage determinations for the Central Louisiana ICE Processing Center in LaSalle Parish and the Alexandria Staging Facility in Rapides Parish. It gives a November 1, 2024 through October 31, 2025 performance period. The district-wide Special ICE Fund has no site split on its annual statement. A site-specific order, invoice and payment allocation are still needed. [Source record](https://www.ice.gov/doclib/foia/detFacContracts/DROIGSA-07-0015_P00050-P00051.pdf#page=4). [Annual accounts and contract checks](https://prisonrecords.github.io/Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/index.html).
 
 ## Which entity receives the England Airpark revenue?
 

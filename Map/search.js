@@ -42,7 +42,7 @@ function result(r,open=false){
    }
   }
   const tools=node(box,'p'),a=node(tools,'a','Link to this record');a.href=make(r.id);const btn=node(tools,'button','Copy link');btn.className='link';btn.onclick=()=>copy(a.href,btn)
-  if(card)node(tools,'a','View on map').href='map.html#'+new URLSearchParams({view:'local',center:r.id,id:r.id})
+  if(card)node(tools,'a','View on map').href='map.html'+new URLSearchParams({view:'local',center:r.id,id:r.id})
  }
  if(open){detail();box.open=true}else box.addEventListener('toggle',detail,{once:true})
 }

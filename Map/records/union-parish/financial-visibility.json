@@ -29,7 +29,7 @@
       "route": "Reopen when a local check register or audit exhibit links the sheriff’s receipts to expenditures.",
       "title": "Catahoula · State housing receipts",
       "sources": [
-        "https://prisonrecords.github.io/records/union-parish/catahoula-payments.json",
+        "https://prisonrecords.github.io/Map/records/union-parish/catahoula-payments.json",
         "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2024"
       ],
       "last_review": "2026-12-05",
@@ -109,7 +109,7 @@
       "title": "Catahoula · The $80,069 difference",
       "sources": [
         "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/$FILE/00003331.pdf#page=19",
-        "https://prisonrecords.github.io/records/union-parish/#edwards"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#edwards"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -135,7 +135,7 @@
       "title": "Catahoula · The corrected cash shortage",
       "sources": [
         "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=63",
-        "https://prisonrecords.github.io/records/union-parish/#edwards"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#edwards"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -320,8 +320,8 @@
       "route": "Reopen on a dated public payment or contract naming the business.",
       "title": "Catahoula · Disclosed businesses",
       "sources": [
-        "https://prisonrecords.github.io/records/union-parish/#edwards",
-        "https://prisonrecords.github.io/records/union-parish/catahoula-edwards.json"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#edwards",
+        "https://prisonrecords.github.io/Map/records/union-parish/catahoula-edwards.json"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -348,7 +348,7 @@
       "sources": [
         "https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf#page=2",
         "https://uppj.org/wp-content/uploads/2024/12/November-2024-Statement_of_Revenues_and_Expenditures.pdf#page=21",
-        "https://prisonrecords.github.io/records/union-parish/#funds"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#funds"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -402,7 +402,7 @@
       "title": "Caldwell · Outside bookkeeper",
       "sources": [
         "https://app.lla.state.la.us/publicreports.nsf/0/7e07ef3e63cc1c5e86258b100063fdf6/%24file/00004640.pdf#page=52",
-        "https://prisonrecords.github.io/records/union-parish/#caldwell-books"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#caldwell-books"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -427,8 +427,8 @@
       "route": "Reopen on a filed agreement or regulatory exhibit showing the facility payment split.",
       "title": "Richwood · Provider distributions",
       "sources": [
-        "https://prisonrecords.github.io/records/union-parish/#richwood",
-        "https://prisonrecords.github.io/records/union-parish/ownership.json"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#richwood",
+        "https://prisonrecords.github.io/Map/records/union-parish/ownership.json"
       ],
       "last_review": "2026-12-05",
       "upstream": {

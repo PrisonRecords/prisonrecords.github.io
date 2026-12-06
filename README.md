@@ -1,3 +1,20 @@
+# Louisiana Prison Investigation
+
+## Repository folders
+
+- [Parishes](Parishes/README.md)
+- [LLCs](LLCs/README.md)
+- [Players](Players/README.md)
+- [Law](Law/README.md)
+- [Pipeline](Pipeline/README.md)
+- [Map](Map/README.md)
+- [Trilium](Trilium/README.md)
+- [Videos](Videos/README.md)
+
+[Repository structure](Map/Publication%20records/Repository%20structure.md) · [Previous public edition](Map/Publication%20records/Previous%20public%20edition.md)
+
+---
+
 # PrisonRecords
 
 [Louisiana Prison Investigation — notebook and file tree](Trilium/README.md) · [Open the notebook / Abrir el cuaderno](Trilium/index.html)
@@ -7,13 +24,13 @@
 [**Who gets paid across 70 facilities and programs?**](Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html) · [Open the map](Map/map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
 Compare housing rates, operating transfers, vendor fees and campaign records across 20 parishes.
 
-[English](README.md) · [Español](README.es.md) · [Public site](https://prisonrecords.github.io/)
+[English](README.md) · [Español](Map/Site/README.es.md) · [Public site](https://prisonrecords.github.io/)
 
 
 
 ## Who oversees the money?
 
-[![How public detention money moves](assets/home/public-money-routes-20261206.svg)](Law/Louisiana/Laws%20and%20executive%20actions/index.html)
+[![How public detention money moves](Map/Site/assets/home/public-money-routes-20261206.svg)](Law/Louisiana/Laws%20and%20executive%20actions/index.html)
 
 [Oversight, independence and enforcement](Law/Louisiana/Laws%20and%20executive%20actions/index.html) · [ICE funding and records](Pipeline/ICE%20and%20federal%20funding/index.html). The diagram shows possible routes; each payment must be independently documented.
 <!--contract-account-review-->
@@ -24,7 +41,7 @@ From 2010 through 2025, the LaSalle Economic Development District recorded $2.68
 [Jena contracts and accounts](Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/index.html) · [Catahoula case file](Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html) · [Download this edition](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
 <!--end-contract-account-review-->
 
-[**Open evidence questions**](review-questions/index.html) — 271 sections; the downloadable edition is a dated snapshot.
+[**Open evidence questions**](Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/index.html) — 271 sections; the downloadable edition is a dated snapshot.
 
 
 ## Who received the ICE money in Catahoula?
@@ -37,9 +54,9 @@ ICE paid through the sheriff’s office. LaSalle operated the jail and contribut
 
 In Richwood, the town’s accounts show its share of detention revenue. In Jackson, the contract identifies what the operator owed the sheriff’s district. In Tallulah, the auditor examined the companies’ books and identified the owners who received dividends.
 
-[**Open all 20 parish case files**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [Latest release downloads](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
+[**Open all 20 parish case files**](https://prisonrecords.github.io/Map/Site/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [Latest release downloads](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
 
-[![Richwood · ICE · town revenues](assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
+[![Richwood · ICE · town revenues](Map/Site/assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 
 **Richwood.** The town reported $568,211 in correctional-center fees and ICE sponsorship in FY2022. That was 26.76% of its General Fund revenue. The same schedule shows a surplus even after removing both receipts. ICE’s separate inspection found over $8.5 million paid for unused space from July 2021 to June 2022. [Source pages](https://prisonrecords.github.io/Parishes/Ouachita%20Parish/Richwood%20Correctional%20Center/Finances/index.html)
 
@@ -57,14 +74,14 @@ In Richwood, the town’s accounts show its share of detention revenue. In Jacks
 
 [Parishes](Parishes/README.md) · [LLCs](LLCs/README.md) · [Players](Players/README.md) · [Law](Law/README.md) · [Pipeline](Pipeline/README.md) · [Map](Map/README.md) · [Trilium](Trilium/README.md) · [Videos](Videos/README.md)
 
-[Seven mechanisms](https://prisonrecords.github.io/records/mechanisms/model.html) · [CSV](https://prisonrecords.github.io/Map/relationship-review.csv) · [XLSX](Parish-Evidence-Review.xlsx)
+[Seven mechanisms](https://prisonrecords.github.io/Map/records/mechanisms/model.html) · [CSV](https://prisonrecords.github.io/Map/relationship-review.csv) · [XLSX](Parishes/Parish-Evidence-Review.xlsx)
 
 ## Three published episodes
 
 | Episode | English | Español |
 |---|---|---|
-| Is It a Bribe or Is It a Business? | [Watch](https://prisonrecords.github.io/en1/) | [Ver](https://prisonrecords.github.io/es1/) |
-| The LLCs | [Watch](https://prisonrecords.github.io/en2/) | [Ver](https://prisonrecords.github.io/es2/) |
-| The Governor | [Watch](https://prisonrecords.github.io/en3/) | [Ver](https://prisonrecords.github.io/es3/) |
+| Is It a Bribe or Is It a Business? | [Watch](https://prisonrecords.github.io/Videos/en/01/index.html) | [Ver](https://prisonrecords.github.io/Videos/es/01/index.html) |
+| The LLCs | [Watch](https://prisonrecords.github.io/Videos/en/02/index.html) | [Ver](https://prisonrecords.github.io/Videos/es/02/index.html) |
+| The Governor | [Watch](https://prisonrecords.github.io/Videos/en/03/index.html) | [Ver](https://prisonrecords.github.io/Videos/es/03/index.html) |
 
-[Transcripts, captions and TikTok / Transcripciones, subtítulos y TikTok](Videos/README.md) · [Previous editions](ARCHIVE.md)
+[Transcripts, captions and TikTok / Transcripciones, subtítulos y TikTok](Videos/README.md) · [Previous editions](Videos/Archive%20references.md)

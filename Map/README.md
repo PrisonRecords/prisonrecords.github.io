@@ -12,7 +12,7 @@ Start with one parish or one named relationship. Open its citation, check the da
 [Parish case files](../Parishes/README.md) · [Map lookups](parish-lookups.csv) | Open each parish’s evidence file and search the graph by its name. The [statewide scope table](../Parishes/Statewide%20scope.csv) lists all 64 parishes. The [coverage table](../Parishes/Parish%20review%20coverage.csv) identifies the 20 in this review. |
 [Videos](../Videos/README.md) | The three published episodes in English and Spanish. |
 
-In a downloaded checkout, open `map.html` or `relationships.html` in your browser. GitHub displays the Markdown and CSV review files directly. For the published site, use the [public map](https://prisonrecords.github.io/map.html).
+In a downloaded checkout, open `map.html` or `relationships.html` in your browser. GitHub displays the Markdown and CSV review files directly. For the published site, use the [public map](https://prisonrecords.github.io/Map/map.html).
 
 ## How to check an item
 

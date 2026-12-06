@@ -30,7 +30,7 @@
       "route": "Reopen when a local check register or audit exhibit links the sheriff’s receipts to expenditures.",
       "title": "Catahoula · State housing receipts",
       "sources": [
-        "https://prisonrecords.github.io/records/union-parish/catahoula-payments.json",
+        "https://prisonrecords.github.io/Map/records/union-parish/catahoula-payments.json",
         "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2024"
       ],
       "last_review": "2026-12-05",
@@ -119,7 +119,7 @@
       "title": "Catahoula · The $80,069 difference",
       "sources": [
         "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/$FILE/00003331.pdf#page=19",
-        "https://prisonrecords.github.io/records/union-parish/#edwards"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#edwards"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -148,7 +148,7 @@
       "title": "Catahoula · The corrected cash shortage",
       "sources": [
         "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=63",
-        "https://prisonrecords.github.io/records/union-parish/#edwards"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#edwards"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -354,8 +354,8 @@
       "route": "Reopen on a dated public payment or contract naming the business.",
       "title": "Catahoula · Disclosed businesses",
       "sources": [
-        "https://prisonrecords.github.io/records/union-parish/#edwards",
-        "https://prisonrecords.github.io/records/union-parish/catahoula-edwards.json"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#edwards",
+        "https://prisonrecords.github.io/Map/records/union-parish/catahoula-edwards.json"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -385,7 +385,7 @@
       "sources": [
         "https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf#page=2",
         "https://uppj.org/wp-content/uploads/2024/12/November-2024-Statement_of_Revenues_and_Expenditures.pdf#page=21",
-        "https://prisonrecords.github.io/records/union-parish/#funds"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#funds"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -445,7 +445,7 @@
       "title": "Caldwell · Outside bookkeeper",
       "sources": [
         "https://app.lla.state.la.us/publicreports.nsf/0/7e07ef3e63cc1c5e86258b100063fdf6/%24file/00004640.pdf#page=52",
-        "https://prisonrecords.github.io/records/union-parish/#caldwell-books"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#caldwell-books"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -473,8 +473,8 @@
       "route": "Reopen on a filed agreement or regulatory exhibit showing the facility payment split.",
       "title": "Richwood · Provider distributions",
       "sources": [
-        "https://prisonrecords.github.io/records/union-parish/#richwood",
-        "https://prisonrecords.github.io/records/union-parish/ownership.json"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#richwood",
+        "https://prisonrecords.github.io/Map/records/union-parish/ownership.json"
       ],
       "last_review": "2026-12-05",
       "upstream": {
@@ -610,7 +610,7 @@
       "route": "Maintain the full sensitivity table and denominator; do not relabel candidates as violations.",
       "sources": [
         "https://www.doa.la.gov/doa/osp/agency-resources/request-for-proposals-rfp/",
-        "https://prisonrecords.github.io/oversight/evidence/procurement/METHODS_AND_FINDINGS.md"
+        "https://github.com/PrisonRecords/prisonrecords.github.io/blob/5f5782b686d7461d8812669ff239867213bab880/oversight/evidence/procurement/METHODS_AND_FINDINGS.md"
       ],
       "last_review": "2026-12-05",
       "evidence_status": "CONFIRMED",
@@ -635,7 +635,7 @@
       "route": "Check contract IDs in official contract records, then compare like terms and actual payments.",
       "sources": [
         "https://www.doa.la.gov/doa/osp/agency-resources/request-for-proposals-rfp/",
-        "https://prisonrecords.github.io/oversight/evidence/procurement/public_matched_candidates_v2.csv"
+        "https://prisonrecords.github.io/Map/oversight/evidence/procurement/public_matched_candidates_v2.csv"
       ],
       "last_review": "2026-12-05",
       "evidence_status": "OPEN_LEAD",
@@ -709,7 +709,7 @@
       "route": "Join by award, legal entity, date and amount; separately test state funds; do not allocate nationwide estimates by matching totals.",
       "sources": [
         "https://app.lla.state.la.us/publicreports.nsf/0/93c2333ac3de362d8625864c0059048b/$file/00022271.pdf#page=60",
-        "https://prisonrecords.github.io/records/financial-flows/"
+        "https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/Financial%20flow%20evidence/index.html"
       ],
       "last_review": "2026-12-05",
       "evidence_status": "VEILED",
@@ -738,7 +738,7 @@
       "sources": [
         "https://files.gao.gov/reports/GAO-27-108665/index.html",
         "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
-        "https://prisonrecords.github.io/records/financial-flows/"
+        "https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/Financial%20flow%20evidence/index.html"
       ],
       "last_review": "2026-12-05",
       "evidence_status": "CONTRADICTED",
@@ -763,7 +763,7 @@
       "custodian": "LaSalle EDD audited reports",
       "route": "Keep annual reconciliation and named expense separate from owner proceeds.",
       "sources": [
-        "https://prisonrecords.github.io/records/evidence-20261205/ledd-annual.csv",
+        "https://prisonrecords.github.io/Map/records/evidence-20261205/ledd-annual.csv",
         "https://app.lla.state.la.us/publicreports.nsf/0/da049c134670c48186258e510047404f/$file/0000b68f.pdf"
       ],
       "last_review": "2026-12-05",
@@ -790,8 +790,8 @@
       "custodian": "State corrections agencies and ICE public reporting",
       "route": "Create a state/year table and join aggregate records only where supported. Preserve decreases and unmatched records. No transport schedules or facility operational details.",
       "sources": [
-        "https://prisonrecords.github.io/records/evidence-20261205/README.md",
-        "https://prisonrecords.github.io/records/financial-flows/"
+        "https://prisonrecords.github.io/Map/records/evidence-20261205/README.md",
+        "https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/Financial%20flow%20evidence/index.html"
       ],
       "last_review": "2026-12-05",
       "evidence_status": "OPEN_LEAD",
@@ -917,10 +917,10 @@
       "custodian": "Louisiana corrections department and sheriff",
       "route": "Use the 58-label table; compare entity-level attribution and actual paid days, then vendor settlements. Do not treat source labels as distinct offices.",
       "sources": [
-        "https://prisonrecords.github.io/records/financial-flows/",
+        "https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/Financial%20flow%20evidence/index.html",
         "https://expendituredashboard.doa.la.gov/",
-        "https://prisonrecords.github.io/records/mechanisms/catahoula-funding/peer-summary.json",
-        "https://prisonrecords.github.io/records/mechanisms/catahoula-funding/sheriff-payee-comparison.csv"
+        "https://prisonrecords.github.io/Map/records/mechanisms/catahoula-funding/peer-summary.json",
+        "https://prisonrecords.github.io/Map/records/mechanisms/catahoula-funding/sheriff-payee-comparison.csv"
       ],
       "last_review": "2026-12-05",
       "evidence_status": "CONFIRMED",
@@ -1003,7 +1003,7 @@
       "sources": [
         "https://www.doa.la.gov/media/fmjhh3b3/20a-oreq.pdf#page=66",
         "https://expendituredashboard.doa.la.gov/",
-        "https://prisonrecords.github.io/records/mechanisms/catahoula-funding/peer-summary.json"
+        "https://prisonrecords.github.io/Map/records/mechanisms/catahoula-funding/peer-summary.json"
       ],
       "last_review": "2026-12-05",
       "evidence_status": "CONFIRMED",
@@ -1030,7 +1030,7 @@
       "custodian": "Louisiana Legislative Auditor",
       "route": "Use the source-page/hash CSV; match Other/Operating Services entries to actual suppliers, journals and service invoices.",
       "sources": [
-        "https://prisonrecords.github.io/records/mechanisms/catahoula-funding/audited-reconstruction.csv",
+        "https://prisonrecords.github.io/Map/records/mechanisms/catahoula-funding/audited-reconstruction.csv",
         "https://app.lla.state.la.us/PublicReports.nsf/0/DAB9B4A0FEF8DFE986258949007F2B7C/$FILE/00000A30.pdf#page=16",
         "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/$FILE/00003331.pdf#page=17",
         "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=17",
