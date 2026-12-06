@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#151817">
+<title>Game of Loans · A Song of I.C.E. and Liars</title>
+<style>
+/* ART AND LAYOUT | The stage, tabletop objects and controls are independent layers. */
+:root{--paper:#eee5ce;--muted:#baafa0;--brass:#d5b887;--gold:#f4cf88;--night:#111615;--rule:#514a3b;--sage:#a7c8b5;--plate:url("__OFFICIALS_PLATE_DATA__");--hat-x:21.3%;--hat-y:18.65%;--hat-width:14.3%;font-family:"Segoe UI",system-ui,sans-serif;color:var(--paper);background:var(--night);font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 48% -20%,#403c30 0,transparent 62%),linear-gradient(120deg,#171e1c,#101513 56%,#1a1e1b);line-height:1.5}
+body::before{content:"";position:fixed;top:0;right:0;bottom:0;left:0;pointer-events:none;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='.32' filter='url(%23n)'/%3E%3C/svg%3E");z-index:-1}
+button,a{touch-action:manipulation}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid #fae2a7;outline-offset:4px}
+button:active:enabled{transform:translateY(1px)}
+.serif,h1,h2,h3,blockquote{font-family:Baskerville,"Palatino Linotype",Palatino,Georgia,serif}
+.frame{width:min(1392px,100%);margin:0 auto;padding:0 clamp(12px,3.8vw,56px) 24px}
+.top{height:clamp(57px,6.8vh,82px);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--brass);letter-spacing:.22em;font-family:Georgia,serif;font-size:clamp(10px,1.05vw,15px);font-weight:bold}
+.crest{height:35px;width:35px;color:var(--brass);filter:drop-shadow(0 2px 3px #0006)}
+.tools{display:flex;gap:4px;align-items:center}
+.tools button{border:1px solid transparent;background:none;min-height:39px;padding:6px 10px;font-size:12px;font-weight:650;letter-spacing:.02em;color:#d1cabb}
+.tools button:hover{border-color:var(--rule);background:#ffffff08}.tools button[aria-pressed="true"]{color:var(--gold)}
+.tools svg,.action svg{width:16px;height:16px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7}
+#sound{display:flex;align-items:center;gap:6px}
+main{border:1px solid #635844;background:#121816;box-shadow:0 18px 80px #05080766}
+.stage{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:2.35;background:#27251f}
+.world,.particles,.art,.shade,.hero-shade,.title-art,.overlay{position:absolute;top:0;right:0;bottom:0;left:0}
+.world{transition:transform 1.3s cubic-bezier(.2,.7,.2,1);transform-origin:50% 59%}
+.art{background-image:var(--plate),linear-gradient(120deg,#302e29,#586666 51%,#433829 82%);background-size:100% 100%;background-position:center}
+.shade{pointer-events:none;background:linear-gradient(0deg,#10171297 0,transparent 23%,transparent 88%,#16211d38),radial-gradient(ellipse at center,transparent 50%,#0b110d75 130%)}
+.particles{pointer-events:none;overflow:hidden}
+.speck{position:absolute;opacity:0;width:2px;height:2px;border-radius:100%;background:#ffe6b1;box-shadow:0 0 4px #ffefc2;animation:mote 12s linear infinite}
+@keyframes mote{0%{opacity:0;transform:translate(0,0)}20%,65%{opacity:.6}100%{opacity:0;transform:translate(25px,-39px)}}
+.hero-shade{pointer-events:none;background:linear-gradient(90deg,#091310d9 0%,#0d1612a6 29%,#141a130f 71%),linear-gradient(0deg,#101611cc,transparent 45%);opacity:0;transition:opacity .5s}
+body[data-scene="title"] .hero-shade{opacity:1}
+.title-art{pointer-events:none;display:none;padding:clamp(20px,4.5vw,67px);align-items:flex-start;justify-content:center;flex-direction:column;text-shadow:0 2px 10px #0009}
+body[data-scene="title"] .title-art{display:flex}
+.title-art::before,.title-art::after{content:"";width:clamp(55px,9vw,140px);height:1px;background:linear-gradient(90deg,#d8b982,#d8b98266,transparent)}
+.episode-no,.kicker,.slip-label,.route-code,.field dt,.column-label{font-size:clamp(10px,.92vw,13px);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.episode-no{color:#e9d0a1;margin:clamp(12px,1.7vw,25px) 0 6px}
+h1{font-weight:500;font-size:clamp(43px,6.55vw,105px);line-height:.98;letter-spacing:-.06em;margin:0 0 .13em;color:#fff2d9}
+.subtitle{font-family:Georgia,serif;color:#edce9e;font-size:clamp(13px,1.55vw,24px);margin:0 0 clamp(13px,1.6vw,24px);font-style:italic;letter-spacing:.018em}
+.place{position:absolute;left:2.4%;top:5.5%;display:flex;align-items:center;gap:8px;font-size:clamp(9px,1vw,13px);font-weight:700;letter-spacing:.13em;text-transform:uppercase;background:#13201dd4;border:1px solid #d9bc854d;padding:6px clamp(7px,1vw,14px);color:#efddba;text-shadow:0 1px #000}
+.place::before{content:"";border:1px solid #dbbd81;width:6px;height:6px;transform:rotate(45deg)}
+body[data-scene="title"] .place,body[data-scene="title"] .actor-tag{display:none}
+.actor-tag{position:absolute;top:72%;padding:4px 10px;border-top:1px solid #debf8499;color:#fff2d7;background:#17201ee6;font-family:Georgia,serif;line-height:1.2;letter-spacing:.04em;font-size:clamp(10px,1.3vw,17px);pointer-events:none;transform:translateX(-50%)}
+#vale-name{left:28%}#reed-name{left:75%}
+.statusbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px clamp(14px,3vw,44px);background:#252821;font-size:clamp(10px,.87vw,13px);letter-spacing:.07em;font-weight:650;color:#cabfa8;border-top:1px solid #6d603f;border-bottom:1px solid #494939}
+#phase{display:flex;align-items:center;gap:8px}#phase::before{content:"";width:6px;height:6px;background:#c6ac70;transform:rotate(45deg)}#wallet{color:#decb9f}
+.panel{padding:clamp(16px,2.1vw,30px) clamp(17px,3.1vw,46px) clamp(18px,2.4vw,34px);background:radial-gradient(ellipse at 100% 50%,#393d312b,transparent 52%),linear-gradient(105deg,#1b211e,#1b211ed9)}
+.kicker,.slip-label,.column-label{color:var(--brass)}.kicker{margin:0 0 4px}
+h2{font-size:clamp(25px,3.15vw,48px);line-height:1.09;letter-spacing:-.045em;font-weight:500;margin:0 0 7px}
+p{margin:0}.copy{font-size:clamp(15px,1.13vw,18px);max-width:70ch;color:#e2dccd}
+.grid{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);gap:clamp(17px,3.5vw,65px);align-items:center}
+.grid.title{grid-template-columns:minmax(0,1fr) auto}
+.action{min-height:45px;padding:10px 17px;display:inline-flex;gap:13px;align-items:center;justify-content:center;background:#d7bc8b;color:#241e13;box-shadow:inset 0 0 0 1px #e8d0a9,0 2px 4px #0003;border:1px solid #a28c67;border-radius:2px;font-weight:720;font-size:clamp(14px,1vw,16px);transition:background .2s}
+.action:hover:enabled{background:#edd1a2}
+.action.secondary{background:transparent;color:var(--brass);border-color:#746950;box-shadow:none}.action.secondary:hover{background:#b3986e14}
+.action:disabled{background:#303730;color:#a19d8e;box-shadow:none;border-color:#4a4a3e}
+.actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:13px}.actions.end{justify-content:flex-start}
+.evidence-buttons,.choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pick{width:100%;text-align:left;display:flex;gap:10px;align-items:center;border:1px solid #76694e;border-radius:1px;background:linear-gradient(130deg,#322f25,#252a23);padding:12px;min-height:47px;font-weight:650;line-height:1.18;font-size:clamp(14px,1.05vw,17px);color:#f4e7cd}
+.pick:hover{border-color:#c0a775;background:#3b3b2d}.pick[aria-pressed="true"]{background:#3d3f30;border-color:#cfb784}
+.key{width:24px;height:24px;flex:0 0 24px;display:grid;place-items:center;border:1px solid #a28c66;color:var(--gold);background:#191d18;font-size:12px;font-weight:700;line-height:1}
+.inspect-check{margin-left:auto;color:var(--sage);font-size:15px}.decision-options{display:grid;gap:7px}.decision-options .pick{justify-content:flex-start}
+.record{position:relative;border-left:2px solid #ba9a62;padding:1px 0 1px 13px;margin:12px 0 0;min-height:38px}
+.record .quote{color:#ede4d1;font-family:Georgia,serif;font-size:clamp(14px,1.1vw,18px);line-height:1.35}
+.record .byline{color:#baa98b;font-size:12px;display:block;margin-bottom:2px}
+.note{color:var(--muted);font-size:clamp(12px,1vw,15px);margin-top:6px}
+.receipt{border:1px solid #615d46;background:linear-gradient(130deg,#34372b,#272e26);padding:13px 15px}
+.receipt h3{font-size:18px;line-height:1.1;margin:0 0 8px;font-weight:500;color:#ead6ab}
+.field{display:grid;grid-template-columns:minmax(95px,.7fr) 1.4fr;margin:0;gap:3px 12px;align-items:baseline;line-height:1.35}
+.field dt{font-size:10px;color:#c7bba0;letter-spacing:.06em}.field dd{margin:0;font-size:14px;color:#eee9d9}
+#feedback{color:#f2d69a;margin-top:9px;min-height:1.4em;font-size:14px}
+a.source{color:#dac18f;text-underline-offset:3px;font-size:12px}
+.end-wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:13px}.footer{display:flex;justify-content:space-between;color:#c3b7a1;font-size:11px;letter-spacing:.05em;margin-top:10px;gap:12px}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:700px){.grid,.grid.title{grid-template-columns:1fr;gap:14px}.frame{padding:0 9px 12px}.top{height:52px}.stage{aspect-ratio:2.06}.panel{padding:17px}.title-art{padding:21px}.subtitle{margin-bottom:10px}.top .crest{width:28px;height:28px}.evidence-buttons{gap:6px}.tools button{padding:5px 7px}.action{min-height:44px}.pick{min-height:44px}.actor-tag{padding:3px 6px}.record{min-height:48px}.footer{font-size:10px}.subtitle{letter-spacing:0}}
+@media(max-width:370px){.sound-label{display:none}.panel{padding:13px}.pick{padding:8px}.key{width:20px;height:20px;flex-basis:20px}}
+@media(min-width:750px) and (max-height:800px){.frame{width:min(1210px,100%)}.stage{aspect-ratio:2.7}.top{height:48px}.panel{padding-block:16px}.statusbar{padding-block:4px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.speck{display:none}}
+/* CAMPAIGN STAGE | Plates, game objects, records, and actions are independent. */
+.stage{aspect-ratio:2.62;background:#1b231f}.art{background-size:cover}
+.top{height:clamp(45px,6.2vh,64px)}.brand{white-space:nowrap}
+.tools{flex-wrap:wrap}.tools button{min-height:36px}
+h1{font-size:clamp(41px,6.4vw,92px)}
+.chip{display:inline-block;color:#c3b090;font-size:clamp(10px,.92vw,13px);font-weight:700}
+.statusbar{padding:0;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:0}
+.stat{padding:6px 5px;display:flex;align-items:center;justify-content:center;gap:8px;border-right:1px solid #4e5142}.stat:last-child{border:0}.stat strong{color:#f6deaa;font-size:clamp(13px,1.1vw,17px)}
+.panel{padding-block:clamp(15px,1.8vw,27px)}
+.panel .grid{grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr);gap:clamp(13px,3vw,50px)}.grid.title{grid-template-columns:minmax(0,1.3fr) minmax(180px,.55fr)}
+.title-art{display:none}.place{top:5%;left:2.3%}.stage,.art{transition:background-color .4s}
+.foot-tools{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:8px;font-size:12px;color:#c9baa1}.foot-tools div{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.text-btn{background:transparent;border:0;color:#d5bd8e;text-decoration:underline;text-underline-offset:3px;font:inherit;padding:6px 0;cursor:pointer}
+.flash{position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+.warning-stack{display:grid;align-items:center;justify-items:center;gap:6px;transform:rotate(-6deg);filter:drop-shadow(0 3px 10px #101710a6)}
+.warning-stack b{font-family:Georgia,serif;letter-spacing:.08em;font-size:clamp(17px,4vw,60px);line-height:1;color:#ffe6c7;border:3px solid #cc7261;background:#732f29ed;padding:4px 11px;box-shadow:0 0 0 2px #382322bb}
+.warning-stack b+b{font-size:clamp(13px,2.6vw,34px);margin-left:20%;animation-delay:.14s}
+[data-scene="blocked"] .warning-stack b{animation:stamp .32s cubic-bezier(.18,.88,.33,1.3) both}
+@keyframes stamp{from{opacity:0;transform:scale(1.35) rotate(-4deg)}to{opacity:1;transform:none}}
+.coin-burst{position:absolute;display:grid;place-items:center;padding:3px 10px;background:#342e1be8;color:#ffe1a1;font-family:Georgia,serif;font-size:clamp(17px,2vw,31px);font-weight:700;border:1px solid #c1a065;border-radius:100px;left:55%;top:58%;animation:coins .8s ease-out forwards}
+@keyframes coins{0%{opacity:0;transform:translateY(12px) scale(.88)}18%{opacity:1;transform:none}65%{opacity:1}100%{opacity:0;transform:translateY(-45px) scale(.98)}}
+.inner-banner{position:absolute;bottom:8%;left:50%;transform:translateX(-50%);color:#f9e7c0;text-align:center;background:linear-gradient(90deg,#141b17d6,#263125ed,#141b17d6);border-block:1px solid #c2a374d6;padding:8px clamp(10px,2.4vw,32px);min-width:31%;font-family:Georgia,serif;font-weight:550;font-size:clamp(15px,1.9vw,31px);pointer-events:none;text-shadow:0 1px 3px #16190e}
+.hud{position:absolute;left:2.3%;bottom:5%;background:#151d19ee;border:1px solid #a88d5c;padding:clamp(7px,1.25vw,16px);width:clamp(180px,39%,400px);text-align:left}
+.hud p{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin:0;padding:0;font-size:clamp(11px,1vw,16px);color:#e6d4ae}.hud b{color:#ffe9c2}
+.meter{height:8px;background:#151711;border:1px solid #73664b;margin:5px 0 4px;overflow:hidden}.meter i{display:block;height:100%;background:linear-gradient(90deg,#967a50,#f0cc83);transition:width .28s}
+.clock{font-variant-numeric:tabular-nums}.linkset{display:flex;gap:13px;flex-wrap:wrap;margin-top:11px}
+.dossier{position:absolute;top:0;right:0;bottom:0;left:0;display:grid;place-items:center;padding:clamp(9px,2vw,28px);background:repeating-linear-gradient(90deg,#22312840 0 4px,#10201940 5px 10px),radial-gradient(ellipse at 45% 65%,#455546,#1c2a23)}
+.dossier article{width:min(860px,95%);padding:clamp(14px,2.75vw,40px);color:#302a20;background:linear-gradient(125deg,#d8c7a7,#f1e5c6 61%,#d5c19e);border:1px solid #c0a882;outline:1px solid #a59579;outline-offset:-7px;box-shadow:4px 6px 14px #111b13cc}
+.file-line{display:flex;justify-content:space-between;gap:14px;font-size:clamp(9px,.95vw,14px);font-weight:720;letter-spacing:.12em;text-transform:uppercase;color:#665539;border-bottom:1px solid #9d8961;padding-bottom:4px;margin-bottom:6px}
+.dossier h2{font-size:clamp(24px,3.6vw,55px);max-width:30ch}.dossier p{font-size:clamp(13px,1.2vw,18px);max-width:74ch}.dossier .stamp{display:inline-block;margin-top:13px;color:#625739;border-bottom:1px solid #89744d;font-family:Georgia,serif;font-style:italic}
+[hidden]{display:none!important}body[data-scene="title"] .hero-shade{opacity:1}body[data-scene="title"] .title-art{display:flex}
+.post{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0}.post .kicker{margin:0}.note{line-height:1.35}.decision-options .pick{min-height:42px;padding-block:8px}
+#readout{line-height:1.35}#readout:empty{display:none}.bonus{color:var(--brass);text-underline-offset:3px}.inline{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}.inline .text-btn{font-size:13px}
+.npc-tap{position:absolute;bottom:10%;background:#101a17e8;color:#ebd3a4;border:1px solid #b49760;padding:7px 11px;min-height:37px;font-size:clamp(11px,1.1vw,17px);font-weight:690}.npc-tap:hover{background:#363b2c}.npc-tap.left{left:17%}.npc-tap.right{right:15%}
+@media(min-width:750px) and (max-height:800px){.stage{aspect-ratio:3}.panel{padding-block:13px}.top{height:45px}.frame{width:min(1190px,100%)}}
+@media(max-width:700px){.panel .grid,.grid.title{grid-template-columns:1fr;gap:12px}.stage{aspect-ratio:2.03}.dossier{position:relative;min-height:173px;padding:8px}.dossier article{width:100%}.dossier p{font-size:12px}.dossier .stamp{margin-top:5px}.stat{display:grid;gap:0;padding:3px 2px}.stat strong{font-size:12px;line-height:1.2}.chip{font-size:9px}.foot-tools{font-size:10px;align-items:flex-start}.foot-tools div{gap:8px}.hud{left:2%;bottom:4%;width:51%;padding:5px 7px;min-width:0}.hud .meter{margin:3px 0;height:5px}.hud p{font-size:10px}.inner-banner{min-width:64%;max-width:92%}.npc-tap.left{left:7%}.npc-tap.right{right:7%}body[data-scene="record"] .stage,body[data-scene="walk"] .stage,body[data-scene="loan"] .stage,body[data-scene="forgiven"] .stage{aspect-ratio:auto}.tools button{padding:4px 6px}.brand{gap:6px}}
+/* Physical game pieces ride on top of the painted background. */
+.art[data-plate="chamber"]{background-size:100% 100%}
+.company-hat{display:none;position:absolute;left:50%;bottom:34%;height:21%;width:19%;overflow:visible;pointer-events:none;filter:drop-shadow(0 3px 2px #17211999);transform:translateX(-50%) rotate(-2deg)}
+body[data-scene="level"] .company-hat{display:block}
+body[data-scene="level"] .company-hat{animation:hat-tumble .85s cubic-bezier(.2,.68,.2,1) both}
+@keyframes hat-tumble{0%{opacity:0;transform:translate(15%,-130%) rotate(25deg)}35%{opacity:1}78%{transform:translate(-50%,4%) rotate(-5deg)}100%{transform:translateX(-50%) rotate(-2deg)}}
+.meter i{animation:fill-wallet .35s ease-out both}@keyframes fill-wallet{from{width:var(--from,0%)}}
+.contact-tabs{position:absolute;right:3%;bottom:6%;display:flex;align-items:center;gap:5px}.contact-tabs>span{font:700 10px/1.2 system-ui;text-transform:uppercase;letter-spacing:.09em;color:#f1d7a7;text-shadow:0 1px 3px #131c16}.contact-tabs .npc-tap{position:static;min-height:34px}
+@media(max-width:700px){.contact-tabs{right:2%;bottom:3%}.contact-tabs>span{display:none}.contact-tabs .npc-tap{min-height:28px;padding:4px 7px}}
+.draft-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}.draft-pair section{border-top:1px solid #a28b63;padding-top:4px;display:grid}.draft-pair small{font-size:12px;font-weight:650}.draft-pair strong{font:500 clamp(20px,2.8vw,44px)/1.1 Georgia,serif}.draft-pair span{font-size:clamp(11px,1vw,17px);color:#504634}#play-governor{text-decoration:none}.inner-banner small{font:700 11px/1.2 system-ui;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:700px){body:is([data-scene="senate"],[data-scene="senateVote"],[data-scene="senateRecord"]) .stage{aspect-ratio:auto}.draft-pair{margin-top:4px;gap:7px}.draft-pair small{font-size:10px}}
+
+body[data-scene="creator"] .stage{aspect-ratio:4.8;min-height:96px;max-height:240px}body[data-scene="creator"] .art{filter:brightness(.42) saturate(.65)}.club-seal{position:absolute;top:0;right:0;bottom:0;left:0;display:grid;place-content:center;text-align:center;gap:0;color:#f5dfaf;text-shadow:0 2px 6px #000}.club-seal small,.club-seal span{font:650 10px/1.5 system-ui;letter-spacing:.14em;text-transform:uppercase}.club-seal b{font:500 clamp(22px,4vw,46px)/1.2 Georgia,serif}.creator-layout{display:grid;grid-template-columns:minmax(180px,.78fr) minmax(300px,1.2fr);gap:clamp(16px,3vw,48px);align-items:start}.creator-form fieldset{margin:0 0 10px;padding:0;border:0}.creator-form legend{color:var(--brass);font:650 11px/1.8 system-ui;letter-spacing:.08em}.creator-buttons{display:flex;flex-wrap:wrap;gap:6px}.creator-buttons button{min-height:38px;border:1px solid #847657;background:#20291f;color:#ecdec2;border-radius:3px;padding:5px 11px}.creator-buttons button[aria-pressed="true"]{border:2px solid #e6cb8a;padding:4px 10px;color:#fff0c7;background:#3e4938}.creator-buttons button[aria-disabled="true"]{color:#b4b2aa;border:1px dashed #5f625b;background:#292d29}.creator-line{min-height:1.5em;font-size:.84rem;color:#e0d4b9;margin:5px 0}.creator-line.denied{color:#efc294}.creator-form .glitch{animation:club-edit .42s ease-out 1}@keyframes club-edit{0%,100%{transform:translateX(0)}42%{transform:translateX(-4px)}70%{transform:translateX(3px)}}@media(prefers-reduced-motion:reduce){.creator-form .glitch{animation:none}}@media(max-width:640px){.creator-layout{grid-template-columns:1fr;gap:10px}.creator-buttons button{min-height:42px}.creator-layout h2{font-size:25px}.creator-layout .copy{font-size:14px}}
+
+.campaign-ladder{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));border-top:1px solid #423e31;border-bottom:1px solid #423e31;background:#171d19;color:#aaa79a;font-size:clamp(9px,.74vw,11px);line-height:1.2}.campaign-ladder span{display:block;padding:5px 4px;text-align:center}.campaign-ladder b{display:block;color:#c1ac83;font:600 9px/1.4 system-ui;letter-spacing:.06em}.campaign-ladder .current{background:#34382b;color:#f0e6ce;box-shadow:inset 0 -2px #cfb37c}.campaign-ladder .current b{color:#ffe7af}.money-file{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(86%,650px);border:1px solid #a3936d;background:#262b24;box-shadow:0 12px 32px #0009;padding:clamp(12px,2.5vw,30px);color:#e8dcc3}.money-file header,.money-file footer{font:700 clamp(9px,1vw,12px)/1.4 system-ui;letter-spacing:.08em;text-transform:uppercase;color:#d5bc84}.money-file h3{font:500 clamp(20px,3vw,42px)/1.12 Georgia;margin:.25em 0}.money-file .flow{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:.55em 0}.money-file .flow b{font-size:clamp(10px,1.2vw,16px);border:1px solid #8c8064;padding:3px 6px}.money-file .flow b:last-child{background:#414737;animation:record-entry .5s ease-out both}@keyframes record-entry{from{opacity:.25;transform:translateX(-5px)}to{opacity:1;transform:translateX(0)}}@media(prefers-reduced-motion:reduce){.money-file .flow b:last-child{animation:none}}@media(max-width:600px){.campaign-ladder{grid-template-columns:repeat(3,1fr)}.campaign-ladder span{padding:3px}.money-file{width:93%}.money-file h3{font-size:20px}}
+
+.audit-sheet{position:absolute;top:0;right:0;bottom:0;left:0;display:grid;place-content:center}.audit-paper{background:#dfd0b0;color:#302b21;padding:clamp(12px,2vw,28px);width:min(82vw,520px);border-top:4px solid #9c7647;box-shadow:4px 8px 0 #10181466;font-size:clamp(11px,1.2vw,16px)}.audit-paper h3{font-size:clamp(20px,2.5vw,35px);margin:0 0 5px}.audit-paper p{border-top:1px solid #9d9077;padding:3px 0}.audit-paper .signature{color:#7b2b28;font:italic 700 clamp(17px,2vw,28px) Georgia,serif}.audit-slot{display:flex;justify-content:flex-start;min-height:47px}.audit-slot.escaped{justify-content:flex-end}.audit-slot.escaped span{padding:7px 13px;border:1px dashed #9e936a;color:#b9b09a;transform:rotate(3deg)}#audit-bug{color:#e8dcbc;background:#202921;border:2px solid #c3a475;max-width:min(520px,90vw);padding:22px;box-shadow:0 10px 70px #0008}#audit-bug::backdrop{background:#0b110fc9}#audit-bug h2{font-size:clamp(22px,3vw,32px)}#audit-bug p{font-size:16px;margin:7px 0}#audit-bug .action{margin:5px 7px 0 0}.audit-swap{animation:button-dodge .28s ease-out}@keyframes button-dodge{from{translate:-40px 0}to{translate:0 0}}@media(prefers-reduced-motion:reduce){.audit-swap{animation:none}.audit-slot.escaped span{transform:none}}
+
+/* Older Android WebViews need an explicit height for the layered landscape. */
+@supports not (aspect-ratio:1 / 1){
+  .stage{min-height:220px;min-height:min(38vw,530px)}
+  @media(max-width:700px){.stage{min-height:49vw}}
+  @media(min-width:750px) and (max-height:800px){.stage{min-height:32vw}}
+  .foot-tools div>*+*{margin-left:10px}
+}
+
+.audit-slot.escaped{justify-content:flex-end}.audit-slot #audit-decoy:disabled{background:#d7bc8b;border:1px solid #a28c67;box-shadow:inset 0 0 0 1px #e8d0a9,0 2px 4px #0003;color:#241e13;opacity:1;cursor:default}.audit-paper .delivery-stamp{display:inline-block;margin:4px 0 0;transform:rotate(-3deg);padding:3px 6px;color:#205240;border:2px solid #38634d;font:800 11px/1.12 system-ui;letter-spacing:.08em;text-transform:uppercase;animation:audit-imprint .45s ease-out;transform-origin:20% 70%}@keyframes audit-imprint{0%{opacity:0;transform:translateY(-8px) scale(1.25) rotate(-7deg)}35%{opacity:1;transform:scale(.95) rotate(-3deg)}100%{transform:scale(1) rotate(-3deg)}}@media(prefers-reduced-motion:reduce){.audit-paper .delivery-stamp{animation:none;transform:none}}
+@media(max-width:700px){.stage{width:100%;min-width:0}body[data-scene="creator"] .stage{aspect-ratio:auto;height:100px;min-height:96px}}
+</style></head>
+<body data-scene="title">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="bridge" viewBox="0 0 40 40"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M20 1.8 35 8v11q0 11-15 18Q5 30 5 19V8Z M20 5 32 10v9q0 9-12 15Q8 28 8 19v-9Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M10 23h20M12 23v-7l3-2v9m10 0v-9l3 2v7M15 17q5-8 10 0M16 23q4-7 8 0M14 26h12"/></symbol>
+<symbol id="arrow" viewBox="0 0 20 20"><path d="M3 10h13m-5-5 5 5-5 5"/></symbol>
+<symbol id="speaker" viewBox="0 0 20 20"><path d="M2 7h4l5-4v14l-5-4H2zM14 6q4 4 0 8M16 3q7 7 0 14"/></symbol>
+<symbol id="quiet" viewBox="0 0 20 20"><path d="M2 7h4l5-4v14l-5-4H2zM14 7l5 6m0-6-5 6"/></symbol>
+</defs></svg>
+<div class="frame"><header class="top"><div class="brand"><svg class="crest" aria-hidden="true"><use href="#bridge"/></svg><span>GAME OF LOANS</span></div><nav class="tools" id="settings"><button id="sound" type="button"></button><button id="lang" type="button"></button></nav></header>
+<main><section class="stage" id="stage" aria-labelledby="scene-desc"><div class="art"></div><div class="shade"></div><svg class="company-hat" preserveAspectRatio="none" viewBox="0 0 150 70" aria-hidden="true"><defs><linearGradient id="felt" x2="92%" y2="75%" gradientUnits="objectBoundingBox"><stop stop-color="#51534a"/><stop offset=".32" stop-color="#2b3531"/><stop offset=".67" stop-color="#1c2625"/><stop offset="1" stop-color="#101a1a"/></linearGradient><linearGradient id="band"><stop stop-color="#776b4e"/><stop offset=".48" stop-color="#b8a074"/><stop offset="1" stop-color="#514b3e"/></linearGradient></defs><path d="M32 50 36 16Q44 1 66 6q10 3 16 1 22-5 34 9l6 34Z" fill="url(#felt)" stroke="#151b1a" stroke-width="2"/><path d="M41 17q12-8 25-4 14 4 25-1 10-3 18 4" stroke="#899083" fill="none" opacity=".6"/><path d="m32 43 2-8q43 10 86 0l2 11q-43 10-90-3Z" fill="url(#band)"/><path d="M6 46q15 0 30-2 48 11 86-1 10-4 22-3 6 3-4 9-27 15-62 15-42-1-68-9-11-5-4-9Z" fill="#2a322f" stroke="#151d1a" stroke-width="2"/><path d="M8 49q62 23 128-2" fill="none" stroke="#747967" stroke-width="1.3"/><rect x="61" y="32" width="28" height="15" rx="1" fill="#cab989" stroke="#59513c"/><text x="75" y="43" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#272a23" font-weight="bold">LLC</text></svg><div class="hero-shade"></div><div class="title-art"><p class="episode-no" id="episode"></p><h1>Game of Loans</h1><p class="subtitle">A Song of I.C.E. and Liars</p></div><div class="place" id="place"></div><div id="scene-overlay"></div><div class="flash" id="effect" aria-hidden="true"></div><span id="scene-desc" class="sr"></span></section>
+<div class="statusbar" id="stats"></div><div class="campaign-ladder" id="campaign-ladder"></div><section class="panel" id="panel"></section></main>
+<div class="foot-tools"><span id="context"></span><div><button id="save" class="text-btn"></button><button id="load" class="text-btn"></button><span>Nora the Investigadora</span></div></div>
+<input type="file" hidden id="save-file" accept=".json,application/json"><p id="message" class="note" role="status"></p></div>
+<script>
+'use strict';
+/* CAMPAIGN RULES | All amounts, clocks, offices and choices below belong to the fictional game. */
+const RULES = Object.freeze({startCoins:3,payments:[350,1800,5200,8700],fictionalCap:10000,car:24000,visits:4,deadlineMs:15000,governorCompanies:8});
+const PLATES={sheriff:'__SHERIFF_PLATE_DATA__',start:'__START_PLATE_DATA__',garage:'__GARAGE_PLATE_DATA__',gov:'__GOV_PLATE_DATA__'};
+const SOURCES={office:'https://gov.louisiana.gov/news/governor-jeff-landry-assumes-office'};
+/* EDITABLE BILINGUAL CHAPTER */
+const COPY={
+en:{
+ episode:'Chapter 1 · Nora discovers LLCs.',title:'Is It a Bribe or Is It a Business?',intro:'Meet Vale, an outsider in a city run by an old boys’ club. Three coins, no job, no vote. Across the street, two officials seem to be doing just fine.',start:'Choose your character',street:'Outside the council',hall:'Council chamber',garage:'The motor showroom',executive:'Governor’s office',story:'Fictional campaign · game coins',recordLabel:'Public record',castLabel:'Imaginary casting card',me:'Vale',coins:'Coins',power:'Power',companies:'LLCs',none:'None',politician:'State senator',governor:'Governor',settings:'Settings',quiet:'Sound off',loud:'Sound on',save:'Save game',load:'Load save',saved:'Game file downloaded.',bad:'This file is not a valid chapter save.',bonus:'Play The Harbor Vote',
+ streetK:'No seat at the table',streetH:'Can you make a deal?',streetP:'Councilor Reed and Commissioner Pike have money to spare. Click either official to ask for some in exchange for a future favor.',reed:'Councilor Reed',pike:'Commissioner Pike',blockedK:'The first attempt',blockedH:'They have a name for that.',blockedP:'“Money for an official favor? That’s a bribe. And if I get paid back for steering work your way, that’s a kickback.” The official keeps the coins.',bribe:'BRIBE',kickback:'KICKBACK',next:'What now?',
+ choiceK:'First choice',choiceH:'Walk away, or change hats?',choiceP:'The game offers Vale one more try. Its idea of a promotion is about to get weird.',walkA:'Walk away from the deal',llcB:'Form an LLC',walkK:'An honest ending',walkH:'Vale walks away.',walkP:'Vale refuses to sell a future favor. The insiders close the club door. Perfectly good conscience. Precisely zero power points.',castName:'Tulsi Gabbard',castText:'Imaginary casting: Tulsi Gabbard as “the player who walks away.” This cameo is a casting joke about Vale’s fictional choice.',castCredit:'Nora’s imaginary casting desk',retry:'Try the other choice',
+ levelK:'Level up',levelH:'One LLC. A sheriff’s badge.',levelP:'Vale starts Lantern LLC. An LLC is a kind of company. The game hands him a sheriff’s badge. His first file asks who gets to run a jail work program.',powerUp:'New power · Choose an operator',return:'Open the sheriff’s contract file',returnK:'Same city. Same people.',returnH:'Try the exact same people again.',returnP:'Reed and Pike still want an official favor. This time the game lets them send coins to Lantern LLC. The logo changed. The favor stayed.',collectFirst:'Collect from either official',receivedK:'First payment',receivedH:'That bought a favor.',receivedP:'350 game coins land at Lantern LLC. Vale still owes the decision. A company can sell honest work, but this money bought a public favor.',continueCar:'Look in the showroom',
+ garageK:'The next unlock',garageH:'Can you afford the sports car?',garageP:'The car costs 24,000 game coins. You have 353. Three envelopes remain. The sale closes when the timer ends or you open the last envelope.',timed:'Play with a 15-second clock',turns:'Play one turn per slip',clockK:'The showroom sale',clockH:'Make it before closing.',clockP:'Click an official to collect a slip. Watch your balance move toward the price on the windshield.',fromReed:'Collect from Reed',fromPike:'Collect from Pike',carPrice:'Sports car',left:'Slips left',clock:'Time left',pause:'Pause clock',resume:'Resume clock',paused:'Paused',turnMode:'Turns',deadlineK:'Sale closed',deadlineH:'The car stays behind glass.',deadlineP:'Even opening every envelope gets you to just 16,053 game coins. The price is 24,000. That final 7,947 was always out of reach.',actual:'Your balance',short:'Coins short',timerA:'Ask for more time',capB:'Ask to raise the transfer cap',honestK:'An ordinary solution',honestH:'More time? That might actually work.',honestP:'The club checks your stats. “Your honesty meter is too high for this game.” It slides the settings menu back under the governor’s door.',tryCap:'Go back to the sale result',
+ capK:'Settings locked',capH:'Who controls the cap?',capP:'In this game, only the governor can change the 10,000-game-coin transfer cap. Vale looks up at the executive office. Maybe it is time for a career change.',run:'Run for governor',fraud:'Claim a loan you don’t qualify for',both:'Both: run and claim the loan',scoldRunK:'One choice selected',scoldRunH:'An actual campaign? How respectable.',scoldRunP:'The club squints at your plan. “All your eggs in one basket? Get those numbers up.” Your campaign gets polite applause. The upgrade stays locked.',scoldFraudK:'One choice selected',scoldFraudH:'That still leaves an empty ballot.',scoldFraudP:'“A loan and zero votes? Get those numbers up!” Vale signed a false claim. The loan was forgiven. The governor’s chair stays empty.',retryFinal:'Choose again',govK:'Fictional upgrade',govH:'Governor Vale. Eight LLCs.',govP:'You picked both. The game says Vale wins the election, commits loan fraud and adds four more companies to the four he already has. A loan balance has been erased, but the same person signed the false claim.',govBadge:'Fictional Governor Vale',ledger:'Chapter receipt',ledgerStart:'Started with',ledgerRoute:'Selected',ledgerEnd:'Now',startValue:'3 coins · 0 LLCs · no office',bothValue:'Run for governor + claim an ineligible loan',endValue:'8 LLCs · governor’s office',openRecord:'Open the Louisiana record',tease:'Next: the ethics committee and the auditors want a word.',again:'New game',nextChap:'End of chapter',
+ realK:'Louisiana · Public record', realH:'Who became governor?',realP:'Jeff Landry took office as governor of Louisiana on January 8, 2024. The game character Governor Vale and the crime on Vale’s upgrade screen are fictional.',recordDate:'January 8, 2024',realStamp:'Official governor’s office announcement',readOffice:'Read the inauguration announcement ↗',back:'Return to Vale’s ending',recordStage:'Official public record',visualStart:'Vale, a young white man in a worn coat, stands outside the council.',visualHall:'Reed and Pike, two white men from the city’s oldest families, sit at a council table.',visualGarage:'A sports car is on show behind a shop window.',visualGov:'Fictional Governor Vale sits at the executive desk.',labelFiction:'Fictional game city',accepted:'Payment received',wrongSave:'Open a Game of Loans campaign save.',guide:'Choose A, B or C with the keyboard, or tap an option.',saving:'Save file',
+},
+es:{
+ episode:'Capítulo 1 · Nora descubre las LLC.',title:'¿Soborno o negocio?',intro:'Él es Vale, un recién llegado a una ciudad donde manda un club de viejos socios. Tres monedas, sin trabajo y sin voto. Al otro lado de la calle, a dos funcionarios parece irles bastante bien.',start:'Elige tu personaje',street:'Afuera del concejo',hall:'Sala del concejo',garage:'El salón del automóvil',executive:'Despacho de la gobernación',story:'Campaña ficticia · monedas del juego',recordLabel:'Expediente público',castLabel:'Reparto imaginario',me:'Vale',coins:'Monedas',power:'Poder',companies:'LLC',none:'Ninguno',politician:'Senador estatal',governor:'Gobernador',settings:'Ajustes',quiet:'Sin sonido',loud:'Con sonido',save:'Guardar partida',load:'Cargar partida',saved:'Se descargó la partida.',bad:'Este archivo no es una partida válida del capítulo.',bonus:'Jugar El voto del puerto',
+ streetK:'Sin escaño',streetH:'¿Puedes hacer un trato?',streetP:'Al concejal Reed y al comisionado Pike les sobra dinero. Toca a uno de ellos y pídele dinero a cambio de un futuro favor.',reed:'Concejal Reed',pike:'Comisionado Pike',blockedK:'El primer intento',blockedH:'Eso tiene nombre.',blockedP:'«¿Dinero por un favor oficial? Eso es un soborno. Y si me das parte de lo que cobras por un trabajo público que te conseguí, eso es una comisión ilegal». El dinero se queda donde estaba.',bribe:'SOBORNO',kickback:'COMISIÓN ILEGAL',next:'¿Y ahora?',
+ choiceK:'Primera decisión',choiceH:'¿Te vas o cambias de sombrero?',choiceP:'El juego le ofrece a Vale otro intento. Su idea de lo que cuenta como ascenso es un poco rara.',walkA:'Rechazar el trato e irse',llcB:'Crear una LLC',walkK:'Un final honesto',walkH:'Vale se retira.',walkP:'Vale se niega a vender un favor. El club de los poderosos le cierra la puerta. Conciencia tranquila y exactamente cero puntos de poder.',castName:'Tulsi Gabbard',castText:'Reparto imaginario: Tulsi Gabbard en el papel de «la jugadora que se retira». Es un guiño de ficción a la decisión de Vale.',castCredit:'El reparto imaginario de Nora',retry:'Probar la otra opción',
+ levelK:'Subes de nivel',levelH:'Una LLC. Una placa de alguacil.',levelP:'Vale funda Lantern LLC. Una LLC es un tipo de empresa. El juego le da la placa de alguacil. Su primer expediente pregunta quién dirigirá un programa de trabajo de la cárcel.',powerUp:'Nuevo poder · Elegir a un operador',return:'Abrir el contrato del alguacil',returnK:'Misma ciudad. Misma gente.',returnH:'Habla con las mismas personas.',returnP:'Reed y Pike aún quieren un favor oficial. Esta vez el juego los deja pagarle a Lantern LLC. Cambió el nombre en el recibo. El favor sigue igual.',collectFirst:'Cobra de uno de los funcionarios',receivedK:'Primer pago',receivedH:'Ese dinero compró un favor.',receivedP:'Lantern LLC recibe 350 monedas del juego. Vale sigue debiendo la decisión. Una empresa puede cobrar por un trabajo honesto, pero aquí el dinero compró un favor público.',continueCar:'Ver el escaparate',
+ garageK:'El siguiente premio',garageH:'¿Te alcanza para el deportivo?',garageP:'El deportivo cuesta 24.000 monedas del juego. Tienes 353. Quedan tres sobres. La venta termina cuando se acaba el tiempo o abres el último sobre.',timed:'Jugar con 15 segundos',turns:'Jugar un turno por vale',clockK:'Oferta del salón',clockH:'Cobra antes del cierre.',clockP:'Toca a un funcionario para cobrar un vale. Mira cómo sube tu saldo hacia el precio del deportivo.',fromReed:'Cobrar de Reed',fromPike:'Cobrar de Pike',carPrice:'Deportivo',left:'Vales restantes',clock:'Tiempo',pause:'Pausar el reloj',resume:'Reanudar el reloj',paused:'En pausa',turnMode:'Turnos',deadlineK:'Terminó la venta',deadlineH:'El auto se queda en el escaparate.',deadlineP:'Aunque abras todos los sobres, solo llegas a 16.053 monedas del juego. El auto cuesta 24.000. Siempre te iban a faltar al menos 7.947.',actual:'Tu saldo',short:'Monedas que faltan',timerA:'Pedir más tiempo',capB:'Pedir que suban el tope por pago',honestK:'Una solución normal',honestH:'¿Más tiempo? Eso sí podría funcionar.',honestP:'El club revisa tus puntos. «Te sobra honestidad para este juego». Y vuelve a esconder los ajustes tras la puerta de la gobernación.',tryCap:'Volver al resultado',
+ capK:'Ajustes bloqueados',capH:'¿Quién controla el tope?',capP:'En este juego, solo quien gobierna puede cambiar el tope de 10.000 monedas del juego por pago. Vale mira hacia el despacho. Quizá sea hora de cambiar de profesión.',run:'Postularme a la gobernación',fraud:'Pedir un préstamo al que no tengo derecho',both:'Las dos: postularme y pedir el préstamo',scoldRunK:'Una opción marcada',scoldRunH:'¿Una campaña de verdad? ¡Qué decente!',scoldRunP:'El club mira tu plan. «¿Todos los huevos en la misma canasta? ¡Hay que subir esos números!». Tu campaña recibe un aplauso cortés. El ascenso sigue bloqueado.',scoldFraudK:'Una opción marcada',scoldFraudH:'Todavía falta alguien en la papeleta.',scoldFraudP:'«¿Un préstamo y cero votos? ¡Hay que subir esos números!». Vale firmó una declaración falsa y le condonaron la deuda. El despacho sigue vacío.',retryFinal:'Volver a elegir',govK:'Ascenso ficticio',govH:'Gobernador Vale. Ocho LLC.',govP:'Elegiste las dos cosas. Según el juego, Vale gana la elección, comete fraude y suma otras cuatro empresas a las cuatro que ya tiene. El saldo del préstamo desapareció. La misma persona firmó la declaración falsa.',govBadge:'Gobernador ficticio Vale',ledger:'Resumen del capítulo',ledgerStart:'Al principio',ledgerRoute:'Elegiste',ledgerEnd:'Ahora',startValue:'3 monedas · 0 LLC · sin cargo',bothValue:'Postularme + pedir un préstamo sin reunir los requisitos',endValue:'8 LLC · gobernación',openRecord:'Abrir el expediente de Luisiana',tease:'Próximamente: el comité de ética y los auditores quieren hablar contigo.',again:'Nueva partida',nextChap:'Fin del capítulo',
+ realK:'Luisiana · Expediente público',realH:'¿Quién asumió la gobernación?',realP:'Jeff Landry asumió el cargo de gobernador de Luisiana el 8 de enero de 2024. El gobernador Vale y el delito de la escena de su ascenso son ficticios.',recordDate:'8 de enero de 2024',realStamp:'Anuncio oficial de la gobernación',readOffice:'Leer el anuncio de toma de posesión ↗',back:'Volver al desenlace de Vale',recordStage:'Expediente público oficial',visualStart:'Vale, un joven blanco de abrigo gastado, espera fuera del concejo.',visualHall:'Reed y Pike, dos hombres blancos de familias antiguas de la ciudad, están sentados en la mesa del concejo.',visualGarage:'Un deportivo se exhibe tras el escaparate.',visualGov:'El gobernador ficticio Vale está en su despacho.',labelFiction:'Ciudad ficticia',accepted:'Pago recibido',wrongSave:'Abre una partida de la campaña Game of Loans.',guide:'Usa A, B o C en el teclado o toca una opción.',saving:'Archivo de la partida',
+}};
+Object.assign(COPY.en,{
+ senateK:'Fictional Senate committee',senateH:'Should this payment appear on the form?',senateP:'A board member gave $1,500 to the campaign of the official who appointed him. At today’s $1,000 line, he must list it. Your fictional committee is tied. Vote on the version it sends to the full Senate.',
+ keepLine:'Keep the $1,000 line',raiseLine:'Raise the line to $2,000',senateAction:'Senator’s desk',senateDoc:'Campaign contribution · $1,500',before:'Before your vote',after:'Committee draft',listed:'Listed on the form',absent:'Below this reporting line',threshold:'Reporting line',floor:'File the vote & send to the full Senate',
+ senateKept:'The payment stays on the form.',senateRaised:'The payment drops off this form.',voteKept:'Your vote kept the $1,000 threshold in the draft. The $1,500 contribution still clears it.',voteRaised:'Your vote put a $2,000 threshold in the draft. The same $1,500 contribution falls below it. The amount never changed.',
+ voteFoot:'The whole legislature still has to pass a bill before the governor can sign it.',paper:'Committee recommendation',ding:'SOURCE DING · PUBLIC RECORD',senateActual:'What did Louisiana actually do?',senateRealP:'Rep. Beau Beaullieu sponsored HB 674. On June 3, 2025, state senators passed it 34–2. The House agreed to the Senate amendments June 4. Gov. Jeff Landry signed the bill June 11. It became Act 301.',
+ senateActualLead:'For certain state board or commission appointees, the disclosure line for contributions or loans to their appointing official’s campaign rose from $1,000 to $2,000.',senateExample:'A qualifying $1,500 payment crossed the old threshold and falls below the new one. The in-game 10,000-coin transfer cap is fictional.',historyLink:'Legislative vote and signature',actLink:'Act 301 digest, pp. 3–4',leaveSenate:'File the source · Continue',governNow:'Play the governor’s office',governNowP:'Your governor’s desk is ready. Next challenge: issue an executive order.',senateRole:'State senator · 4 LLCs',capitol:'State Senate',sameClock:'Your clock and wallet resume after this vote.',
+ paymentsLabel:'Payments collected', contacts:'Officials',
+ capLabel:'Fictional transfer cap',nextSlip:'Next envelope',caseNext:'Next record',casePrev:'Previous record',original:'Read the source ↗',govHeader:'Jeff Landry · Louisiana',
+ loanK:'Fictional loan file',loanH:'Who signed the claim?',loanP:'Vale’s company claimed it had workers. In this fictional story it had none. Vale signed anyway, and the game issued a loan the company did not qualify for.',
+ principal:'Loan principal',principalValue:'12,000 game coins',ledgerClaim:'Signed claim',claimValue:'Workers on payroll',ledgerActual:'Actual workers',actualValue:'Zero',forgive:'Turn over the loan file',forgivenK:'Later · Loan decision',forgivenH:'The balance is gone. The claim is still there.',forgivenP:'The game forgives the full loan. Vale now owes zero. Look back at the application: the false claim came first.',balance:'Balance now',forgiven:'FORGIVEN',loanStatus:'Decision',goGov:'Enter the governor’s office',backCap:'Return to the governor choice',zero:'0 game coins',rulesTitle:'Shop rules',loanBadge:'Fictional loan · Lantern LLC',caseDetail:'What the record shows',evidenceLinks:'Sources',receiptWord:'Collected',newGameHint:'Restart this chapter?',restartYes:'Restart chapter',keep:'Keep playing',caseEnd:'Back to the game',online:'Sources open online.',labelNext:'Up next',
+});
+Object.assign(COPY.es,{
+ senateK:'Comité ficticio del Senado',senateH:'¿Debe aparecer este pago en la declaración?',senateP:'Un integrante de una junta aportó USD 1.500 a la campaña de quien lo nombró. Con el límite actual de USD 1.000, debe declararlo. En tu comité ficticio hay empate. Vota qué versión pasa al pleno.',
+ keepLine:'Mantener el límite de USD 1.000',raiseLine:'Subir el límite a USD 2.000',senateAction:'Escritorio del senador',senateDoc:'Aporte de campaña · USD 1.500',before:'Antes de tu voto',after:'Proyecto del comité',listed:'Figura en la declaración',absent:'Queda por debajo del límite',threshold:'Umbral para declarar',floor:'Registrar el voto y enviar al pleno',
+ senateKept:'El aporte sigue en la declaración.',senateRaised:'El aporte deja de figurar en esta declaración.',voteKept:'Tu voto mantuvo el límite del proyecto en USD 1.000. El aporte de USD 1.500 sigue superándolo.',voteRaised:'Tu voto subió el límite del proyecto a USD 2.000. El mismo aporte de USD 1.500 queda por debajo. El monto del aporte siguió igual.',
+ voteFoot:'Para ser ley, el proyecto todavía tiene que pasar por la legislatura y llegar a la firma del gobernador.',paper:'Recomendación del comité',ding:'¡DING! FUENTE · EXPEDIENTE PÚBLICO',senateActual:'¿Qué hizo Luisiana en realidad?',senateRealP:'El representante Beau Beaullieu presentó el proyecto HB 674. El 3 de junio de 2025, el Senado lo aprobó por 34 votos a 2. El 4 de junio, la Cámara aceptó las enmiendas del Senado. El gobernador Jeff Landry lo firmó el 11 de junio. Se convirtió en la Ley 301.',
+ senateActualLead:'Para ciertos integrantes de juntas o comisiones estatales, el umbral para declarar aportes o préstamos a la campaña de quien los nombró subió de USD 1.000 a USD 2.000.',senateExample:'Un aporte de USD 1.500 sujeto a esta regla superaba el límite anterior y queda por debajo del nuevo. El tope de 10.000 monedas por pago es ficticio.',historyLink:'Votación y firma',actLink:'Resumen de la Ley 301, págs. 3–4',leaveSenate:'Archivar la fuente y continuar',governNow:'Jugar en el despacho del gobernador',governNowP:'Tu despacho está listo. El próximo reto es emitir una orden ejecutiva.',senateRole:'Senador estatal · 4 LLC',capitol:'Senado estatal',sameClock:'Después del voto, recuperarás tu saldo y tu reloj.',
+ paymentsLabel:'Pagos recibidos', contacts:'Funcionarios',
+ capLabel:'Tope ficticio por pago',nextSlip:'Siguiente sobre',caseNext:'Siguiente documento',casePrev:'Documento anterior',original:'Leer la fuente ↗',govHeader:'Jeff Landry · Luisiana',
+ loanK:'Préstamo ficticio',loanH:'¿Quién firmó la solicitud?',loanP:'La empresa de Vale afirmó tener empleados. En esta historia ficticia tenía cero. Vale firmó de todos modos y el juego le concedió un préstamo al que no tenía derecho.',
+ principal:'Préstamo inicial',principalValue:'12.000 monedas del juego',ledgerClaim:'Declaración firmada',claimValue:'Empleados en nómina',ledgerActual:'Empleados reales',actualValue:'Cero',forgive:'Dar la vuelta al expediente',forgivenK:'Después · Decisión sobre el préstamo',forgivenH:'Desapareció la deuda. Lo que firmó sigue ahí.',forgivenP:'El juego perdona toda la deuda. Ahora Vale debe cero. Fíjate en la solicitud: la declaración falsa vino primero.',balance:'Saldo actual',forgiven:'DEUDA CONDONADA',loanStatus:'Decisión',goGov:'Entrar al despacho',backCap:'Volver a la elección',zero:'0 monedas del juego',rulesTitle:'Reglas de la venta',loanBadge:'Préstamo ficticio · Lantern LLC',caseDetail:'Lo que consta en el expediente',evidenceLinks:'Fuentes',receiptWord:'Cobraste',newGameHint:'¿Volver al principio del capítulo?',restartYes:'Reiniciar el capítulo',keep:'Seguir jugando',caseEnd:'Volver al juego',online:'Las fuentes se abren en línea.',labelNext:'Próximamente',
+});
+/* Each public-record entry is independent from the fictional game ledger. */
+Object.assign(SOURCES,{
+ act:'https://legis.la.gov/legis/ViewDocument.aspx?d=1430215',history:'https://legis.la.gov/Legis/BillInfo.aspx?i=248955',
+ sba:'https://data.sba.gov/dataset/ppp-foia',disclosure:'https://ethics.la.gov/PFDisclosure/PFD23010290A1/EthicsDisclosureDownload.pdf',
+ rule:'https://www.sba.gov/sba-newsroom/2021/01/19/60000-paycheck-protection-program-loans-approved-first-week',
+ blount:'https://www.justice.gov/usao-mdla/pr/middle-district-louisiana-joins-doj-fraud-division-sba-and-sba-oig-surge-takedown',
+ visa:'https://www.justice.gov/usao-sdtx/pr/texas-man-sentenced-h-2b-visa-scam',
+ wafb:'https://www.wafb.com/2020/02/14/newspaper-report-suggests-ag-jeff-landry-profited-off-immigrant-labor-scheme/',
+ katc:'https://www.katc.com/news/covering-louisiana/advocate-jeff-landry-firms-brought-mexicans-in-to-work-at-gas-terminal'
+});
+const RECORDS={
+ en:[
+ {date:'January 8, 2024',tag:'Governor’s office',title:'Who took office in Louisiana?',lead:'Jeff Landry became governor on January 8, 2024.',detail:'Governor Vale’s eight companies and fictional loan fraud belong to the game. The following records identify the real people, companies and decisions they document.',links:[['office','Inauguration announcement']]},
+ {date:'June 11, 2025',tag:'Act 301 · personal disclosures',title:'Which reporting line moved?',lead:'After legislators passed Act 301, Landry signed it. A reporting threshold rose from $1,000 to $2,000.',detail:'This rule covers certain board or commission appointees who gave or lent money to the campaign of the person who appointed them. Imagine a qualifying $1,500 contribution: it passed the old line and falls below the new one. The game’s 10,000-coin cap is invented.',links:[['act','Act 301 digest, pp. 3–4'],['history','Legislative history']]},
+ {date:'2020–2022',tag:'SBA · company loan records',title:'Two loans. Two forgiveness entries.',lead:'UST Environmental Services LLC received two Paycheck Protection Program loans. Jeff Landry later listed a 100% interest in UST on his 2022 disclosure.',detail:'Loan #5078057110: $245,606.80 principal; $247,175.95 forgiven December 8, 2020. Loan #3164968301: $197,948.35 principal; $199,306.50 forgiven October 4, 2021. Principal and forgiveness are different fields. These rows record payments and forgiveness, without a finding of fraud.',links:[['sba','SBA public PPP loan data'],['disclosure','2022 disclosure, p. 4']]},
+ {date:'Second draw · 2021',tag:'Eligibility question',title:'Did UST qualify when it applied?',lead:'A second-draw borrower generally had to show a drop in gross receipts of at least 25% for the applicable comparison period.',detail:'To check UST, compare the application and financial records for the relevant periods. The public loan rows give the amount and forgiveness date. They do not supply that comparison. UST’s eligibility remains an open question here.',links:[['rule','SBA second-draw rule'],['sba','SBA public PPP loan data']]},
+ {date:'August 13, 2026',tag:'Separate federal case',title:'What did prosecutors prove in another case?',lead:'Daysha Blount pleaded guilty to wire fraud. All four of her PPP loans were forgiven.',detail:'In Blount’s case, investigators found false tax documents, altered bank records and further false statements when she sought forgiveness. That evidence connected the forgiven loans to fraud. This prosecution concerned Blount.',links:[['blount','U.S. Department of Justice · Blount']]},
+ {date:'2019–2020',tag:'Labor contractor · separate case',title:'What connected the labor broker to the firms?',lead:'News reports linked labor broker Marco Pesquera to Landry family businesses. WAFB reported that one business used work orders from another to show it needed foreign workers. The family disputed exploiting the program.',detail:'In a separate case, Pesquera pleaded guilty to conspiracy to commit visa fraud and received 38 months on September 4, 2019. That judgment concerns the broker’s conduct in that case. It makes no finding about UST’s PPP eligibility.',links:[['wafb','WAFB reporting'],['katc','KATC / The Advocate'],['visa','U.S. Department of Justice · Pesquera']]}
+ ],
+ es:[
+ {date:'8 de enero de 2024',tag:'Gobernación',title:'¿Quién asumió el cargo en Luisiana?',lead:'Jeff Landry asumió la gobernación de Luisiana el 8 de enero de 2024.',detail:'Las ocho empresas y el fraude del gobernador Vale son parte de la ficción. Estos documentos identifican a las personas, las empresas y las decisiones reales de cada caso.',links:[['office','Anuncio de la toma de posesión']]},
+ {date:'11 de junio de 2025',tag:'Ley 301 · declaraciones financieras',title:'¿Qué límite cambió?',lead:'La legislatura aprobó la Ley 301 y Landry la firmó. Un umbral de declaración subió de $1.000 a $2.000.',detail:'La regla abarca a ciertos integrantes de juntas o comisiones que donaron o prestaron dinero a la campaña de quien los nombró. Un aporte de $1.500 sujeto a esta regla superaba el límite anterior y queda por debajo del nuevo. El tope de 10.000 monedas es una regla inventada del juego.',links:[['act','Resumen de la Ley 301, págs. 3–4'],['history','Trámite legislativo']]},
+ {date:'2020–2022',tag:'SBA · préstamos de la empresa',title:'Dos préstamos. Dos condonaciones.',lead:'UST Environmental Services LLC recibió dos préstamos del Programa de Protección de Nómina. Más tarde, en su declaración de 2022, Jeff Landry declaró una participación del 100 % en UST.',detail:'Préstamo n.º 5078057110: capital de USD 245.606,80; se condonaron USD 247.175,95 el 8 de diciembre de 2020. N.º 3164968301: capital de USD 197.948,35; se condonaron USD 199.306,50 el 4 de octubre de 2021. La base registra el capital y la suma condonada por separado. No determina que hubo fraude.',links:[['sba','Datos públicos de la SBA'],['disclosure','Declaración de 2022, pág. 4']]},
+ {date:'Segunda ronda · 2021',tag:'Pregunta de elegibilidad',title:'¿Reunía UST los requisitos al solicitar el préstamo?',lead:'Por regla general, para la segunda ronda había que demostrar una caída de al menos el 25 % en los ingresos brutos durante el período de comparación aplicable.',detail:'Para verificarlo hacen falta la solicitud de UST y las cuentas de los períodos correspondientes. Los datos públicos dan el monto y la fecha de condonación. No incluyen esa comparación. Con estos datos queda abierta la pregunta.',links:[['rule','Regla de la SBA para la segunda ronda'],['sba','Datos públicos de la SBA']]},
+ {date:'13 de agosto de 2026',tag:'Otro caso federal',title:'¿Qué probó la fiscalía en otro caso?',lead:'Daysha Blount se declaró culpable de fraude electrónico. Le condonaron sus cuatro préstamos de nómina.',detail:'En el caso de Blount, los investigadores hallaron documentos fiscales falsos, registros bancarios alterados y más declaraciones falsas al solicitar la condonación. Esas pruebas vincularon la deuda condonada con el fraude. El proceso fue contra Blount.',links:[['blount','Departamento de Justicia · Blount']]},
+ {date:'2019–2020',tag:'Contratista laboral · otro caso',title:'¿Qué vinculaba al intermediario con las empresas?',lead:'La prensa vinculó al intermediario laboral Marco Pesquera con empresas de la familia Landry. Según WAFB, una empresa presentó órdenes de trabajo de otra para demostrar que necesitaba mano de obra extranjera. La familia negó haber abusado del programa.',detail:'En otro caso, Pesquera se declaró culpable de conspiración para cometer fraude de visas. El 4 de septiembre de 2019 fue condenado a 38 meses de prisión. La sentencia trata de la conducta del intermediario en ese caso y no determina si UST cumplía los requisitos del préstamo de nómina.',links:[['wafb','Reportaje de WAFB'],['katc','KATC / The Advocate'],['visa','Departamento de Justicia · Pesquera']]}
+ ]};
+/* RUNTIME | Save inputs are checked against the same finite campaign state used for play. */
+const scenes=['title','street','blocked','choice','walk','level','return','received','garage','clock','deadline','honest','cap','scoldRun','scoldFraud','loan','forgiven','gov','record'];
+const low=scenes.slice(0,5),middle=['level','return'],later=scenes.slice(10);
+const senateScenes=['senate','senateVote','senateRecord'];const sheriffScenes=['sheriffDesk','sheriffTrace','sheriffIdentify','sheriffRecord'];const auditScenes=['auditDesk','auditWarnings','auditDodge','auditRecord'];scenes.push(...senateScenes,...sheriffScenes,...auditScenes,'creator');low.push('creator');
+const blank=()=>({scene:'title',castMale:false,castWhite:false,castGlitch:false,castCorrected:false,sheriffAward:'',sheriffStep:0,sheriffFiled:false,sheriffLegacy:false,sheriffHint:false,auditCount:0,auditFiled:false,auditLegacy:false,locale:'en',receipts:[],mode:'turn',remaining:RULES.deadlineMs,record:0,office:'',chosen:'',senateVote:'',senateFiled:false,pending:'',sound:false});
+let state=blank();state.locale=new URLSearchParams(location.search).get('lang')==='es'?'es':'en';
+let activeSince=0,ticker=0,ctx=null,askRestart=false;
+let lastBalance=RULES.startCoins;
+const $=id=>document.getElementById(id), art=document.querySelector('.art');
+function format(n){return new Intl.NumberFormat(state.locale==='en'?'en-US':'de-DE').format(n);}
+function coins(){return RULES.startCoins+state.receipts.reduce((v,_,i)=>v+RULES.payments[i],0);}
+function actualScene(){return senateScenes.includes(state.scene)&&state.pending?state.pending:state.scene;}
+function rankOf(s){return low.includes(s)?0:(s==='level'||sheriffScenes.includes(s))?1:auditScenes.includes(s)?2:['gov','record'].includes(s)?4:3;}
+const companyLadder=[0,1,2,4,8,16,32,700,800];
+function role(){return rankOf(actualScene());}
+function moneyLine(value){return (state.locale==='en'?'$':'USD ')+format(value);}
+function remain(){return Math.min(RULES.deadlineMs,Math.max(0,state.remaining-(activeSince?performance.now()-activeSince:0)));}
+function stopClock(){state.remaining=remain();activeSince=0;if(ticker)clearInterval(ticker);ticker=0;}
+function startClock(){if(activeSince||state.mode!=='time'||state.scene!=='clock')return;activeSince=performance.now();ticker=setInterval(()=>{if(remain()<=0){stopClock();jump('deadline');return;}updateTime();},100);}
+function timeText(){const t=COPY[state.locale];if(['deadline','honest'].includes(state.scene))return t.deadlineK;return state.mode==='turn'?t.turnMode:(!activeSince&&state.scene==='clock'?t.paused+' · ':'')+Math.ceil(remain()/1000)+'s';}
+function updateTime(){const e=$('time');if(e)e.textContent=timeText();}
+function tone(high=false){if(!state.sound)return;try{if(!ctx)ctx=new(window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume().catch(()=>{});[high?392:220,high?522:330].forEach((freq,i)=>{const o=ctx.createOscillator(),g=ctx.createGain(),start=ctx.currentTime+.08*i;o.type='triangle';o.frequency.value=freq;g.gain.setValueAtTime(.0001,start);g.gain.exponentialRampToValueAtTime(.03,start+.012);g.gain.exponentialRampToValueAtTime(.0001,start+.2);o.connect(g);g.connect(ctx.destination);o.start(start);o.stop(start+.23);o.onended=()=>{o.disconnect();g.disconnect();};});}catch{}}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function btn(id,label,secondary=false){return '<button type="button" class="action'+(secondary?' secondary':'')+'" id="'+id+'">'+label+'</button>';}
+function pick(id,k,label){return '<button type="button" class="pick" id="'+id+'"><span class="key" aria-hidden="true">'+k+'</span><span>'+label+'</span></button>';}
+function source(id,label){return '<a class="source" href="'+SOURCES[id]+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>';}
+function card(title,rows){return '<div class="receipt"><h3>'+title+'</h3><dl class="field">'+rows.map(x=>'<dt>'+x[0]+'</dt><dd>'+x[1]+'</dd>').join('')+'</dl></div>';}
+function primary(t,k,h,p,actions){return '<div class="grid"><div><p class="kicker">'+k+'</p><h2 tabindex="-1">'+h+'</h2><p class="copy">'+p+'</p></div><div class="decision-options">'+actions+'</div></div>';}
+function dossier(kind,date,title,description,label=''){return '<div class="dossier"><article><div class="file-line"><span>'+kind+'</span><span>'+date+'</span></div><h2>'+title+'</h2><p>'+description+'</p>'+(label?'<span class="stamp">'+label+'</span>':'')+'</article></div>';}
+function jump(scene,focus=true){if(scene!=='clock')stopClock();state.scene=scene;askRestart=false;render();if(focus)document.querySelector('#panel h2')?.focus({preventScroll:true});}
+function progress(t){const from=100*Math.min(lastBalance,coins())/RULES.car,now=100*coins()/RULES.car;return '<div class="hud"><p><b>'+t.carPrice+'</b><span>'+format(coins())+' / '+format(RULES.car)+'</span></p><div class="meter"><i style="--from:'+from+'%;width:'+now+'%"></i></div><p><span>'+t.left+' · '+(RULES.visits-state.receipts.length)+'</span><span class="clock" id="time">'+timeText()+'</span></p></div>';}
+function showPlate(key){art.dataset.plate=key;const data=PLATES[key];art.style.backgroundImage=data&&data.startsWith('data:image/')?'url("'+data+'")':'';}
+function stage(t){
+ const s=state.scene,area=['title','creator','street','blocked','choice','walk'].includes(s)?'street':['garage','clock','deadline','honest'].includes(s)?'garage':['gov','record'].includes(s)?'executive':'hall';
+ showPlate(auditScenes.includes(s)||sheriffScenes.includes(s)?'sheriff':{street:'start',garage:'garage',executive:'gov',hall:'chamber'}[area]);if(art.dataset.plate==='sheriff'&&PLATES.sheriff.startsWith('data:image/'))art.style.backgroundImage='linear-gradient(120deg,rgba(5,14,11,.35),rgba(7,17,13,.57)),url("'+PLATES.sheriff+'")';$('place').textContent=t[area];$('place').hidden=['title','creator','walk','record'].includes(s);
+ $('scene-desc').textContent=t[{street:'visualStart',garage:'visualGarage',executive:'visualGov',hall:'visualHall'}[area]];
+ const stamp='<div class="warning-stack"><b>'+t.bribe+'</b><b>'+t.kickback+'</b></div>';
+ let overlay='';$('effect').innerHTML=s==='blocked'?stamp:'';
+ if(s==='creator'){const c=CREATOR[state.locale];$('scene-desc').textContent=c.art;overlay='<div class="club-seal" aria-hidden="true"><small>'+c.clerk+'</small><b>'+c.desk+'</b><span>'+c.ticket+'</span></div>';}
+ if(s==='street'||s==='return')overlay='<div class="contact-tabs"><span>'+t.contacts+'</span><button class="npc-tap left" id="map-reed">'+t.reed+'</button><button class="npc-tap right" id="map-pike">'+t.pike+'</button></div>';
+ if(s==='walk')overlay=dossier(t.castLabel,t.labelFiction,t.castName,t.castText,t.castCredit);
+ if(s==='level')overlay='<div class="inner-banner"><small>'+SHERIFF[state.locale].roles[1]+' · 1 LLC'+'</small><br>'+t.powerUp+'</div>';
+ if(auditScenes.includes(s)){overlay=auditStage();$('place').hidden=true;$('scene-desc').textContent=AUDITOR[state.locale].art;}
+ if(sheriffScenes.includes(s)){overlay=sheriffStage();$('place').hidden=true;$('scene-desc').textContent=SHERIFF[state.locale].art;}
+ if(s==='senate'||s==='senateVote'){const raised=s==='senateVote'&&state.senateVote==='raise',line=raised?2000:1000;
+  const before='<section><small>'+t.before+'</small><strong>'+moneyLine(1000)+'</strong><span>'+t.listed+'</span></section>';
+  const after='<section><small>'+t.after+'</small><strong>'+(s==='senate'?'?':moneyLine(line))+'</strong><span>'+(s==='senate'?'…':raised?t.absent:t.listed)+'</span></section>';
+  overlay='<div class="dossier"><article><div class="file-line"><span>'+t.senateAction+'</span><span>'+t.labelFiction+'</span></div><h2>'+t.senateDoc+'</h2><div class="draft-pair">'+before+after+'</div></article></div>';}
+ if(s==='senateRecord'){overlay=dossier(t.ding,'Louisiana · 2025','Act 301 · HB 674',t.senateActualLead);}
+ if(senateScenes.includes(s))$('place').hidden=true;
+ if(s==='received')overlay='<div class="inner-banner">'+t.accepted+' · +'+format(RULES.payments[0])+'</div>';
+ if(['garage','clock','deadline','honest'].includes(s))overlay=progress(t);
+ if(['loan','forgiven'].includes(s))overlay=dossier(t.loanBadge,t.labelFiction,s==='loan'?t.principalValue:t.forgiven,s==='loan'?t.ledgerClaim+' · '+t.claimValue:t.balance+' · '+t.zero);
+ if(s==='gov')overlay='<div class="inner-banner">'+t.govBadge+' · 8 LLC</div>';
+ if(s==='record'){const r=RECORDS[state.locale][state.record];overlay=dossier(r.tag,r.date,r.title,r.lead);}
+ $('scene-overlay').innerHTML=overlay;
+}
+
+const CREATOR={en:{clerk:'Civic Club · Membership office',desk:'Character registration',ticket:'Applicant 001 · Vale',art:'A fictional club clerk has stamped Vale’s character file.',headline:'Choose who gets in.',body:'This old boys’ club built its own character menu. Try both buttons. Watch the clerk’s pencil.',gender:'Character gender',race:'Character race',male:'Male',female:'Female',races:['White','Black','Asian','Indigenous','Multiracial','Other'],denied:'Unavailable for selection',femaleMarked:'Female selected. The clerk reaches for an eraser…',changed:'Override complete. The club changed your character to Male.',check:'Stamp both fields to finish Vale’s card.',ready:'Vale’s card is stamped. The club opens the gate.',continue:'Enter the city as Vale'},es:{clerk:'Club Cívico · Oficina de admisión',desk:'Registro de personajes',ticket:'Solicitante 001 · Vale',art:'Un empleado del club ficticio sella la ficha del personaje Vale.',headline:'Elige quién entra.',body:'Este club de viejos socios diseñó su propio menú de personajes. Prueba los dos botones. Mira el lápiz del empleado.',gender:'Género del personaje',race:'Raza del personaje',male:'Hombre',female:'Mujer',races:['Blanco','Negro','Asiático','Indígena','Multirracial','Otra'],denied:'Opción no disponible',femaleMarked:'Mujer seleccionada. El empleado toma la goma de borrar…',changed:'Cambio impuesto. El club cambió tu personaje a Hombre.',check:'Sella los dos campos para completar la ficha de Vale.',ready:'La ficha de Vale está sellada. El club abre la puerta.',continue:'Entrar a la ciudad como Vale'}};
+let creatorTimer=0;
+function creatorPane(){
+ const c=CREATOR[state.locale];
+ const choice=(id,label,selected,locked=false)=>'<button type="button" id="creator-'+id+'" aria-pressed="'+selected+'"'+(locked?' aria-disabled="true" data-locked="true" title="'+c.denied+'"':'')+'>'+label+'</button>';
+ const race=c.races.map((label,i)=>choice(i?'locked-'+i:'white',label,i===0&&state.castWhite,i>0)).join('');
+ const ready=state.castMale&&state.castWhite&&!state.castGlitch;
+ const note=state.castGlitch?c.femaleMarked:state.castCorrected?c.changed:ready?c.ready:c.check;
+ return '<div class="creator-layout"><div><p class="kicker">'+c.ticket+'</p><h2 tabindex="-1">'+c.headline+'</h2><p class="copy">'+c.body+'</p></div><div class="creator-form"><fieldset><legend>'+c.gender+'</legend><div class="creator-buttons'+(state.castCorrected?' glitch':'')+'">'+choice('male',c.male,state.castMale)+choice('female',c.female,state.castGlitch)+'</div></fieldset><fieldset><legend>'+c.race+'</legend><div class="creator-buttons">'+race+'</div></fieldset><p class="creator-line" role="status" aria-live="polite" id="creator-status">'+note+'</p><button type="button" class="action" id="creator-continue"'+(ready?'':' disabled')+'>'+c.continue+'</button></div></div>';
+}
+function creatorFocus(id){render();$(id)?.focus({preventScroll:true});}
+function creatorAct(id){
+ const c=CREATOR[state.locale];
+ if(id.startsWith('creator-locked-')){const msg=$('creator-status');msg.textContent=c.denied;msg.classList.add('denied');return;}
+ if(id==='creator-female'){
+  clearTimeout(creatorTimer);state.castGlitch=true;state.castMale=false;state.castCorrected=false;creatorFocus(id);
+  creatorTimer=setTimeout(()=>{if(state.scene!=='creator'||!state.castGlitch)return;const active=document.activeElement.id;state.castGlitch=false;state.castMale=true;state.castCorrected=true;creatorFocus(active.startsWith('creator-')?active:'creator-male');},950);return;
+ }
+ if(id==='creator-male'){clearTimeout(creatorTimer);state.castMale=true;state.castGlitch=false;state.castCorrected=false;creatorFocus(id);return;}
+ if(id==='creator-white'){state.castWhite=true;creatorFocus(id);return;}
+ if(id==='creator-continue'&&state.castMale&&state.castWhite&&!state.castGlitch){clearTimeout(creatorTimer);modify('street');}
+}
+function lockedHint(e){const locked=e.target.closest?.('#panel button[data-locked]');if(locked&&state.scene==='creator'){const msg=$('creator-status');msg.textContent=CREATOR[state.locale].denied;msg.classList.add('denied');}}
+document.addEventListener('focusin',lockedHint);document.addEventListener('pointerover',lockedHint);
+
+
+const SHERIFF={en:{roles:['Resident','Sheriff','Auditor','State senator','Governor','U.S. senator','President','Commerce secretary','Final ledger'],climb:'Power ladder in fictional game LLCs',art:'A jail program contract lies beside an evidence ledger. Each click reveals the next recorded transfer.',desk:'Sheriff’s contract desk',k:'Slidell · case reconstruction',title:'Who runs the jail work program?',intro:'A work-release program lets people leave jail to work under rules. In this case the sheriff could choose the operator. The paperwork on your desk gives the job to St. Tammany Workforce Solutions, LLC.',sign:'Choose that operator, as Sheriff Strain did',review:'Pause the award for an independent review',counter:'Simulated choice. Your contract goes to an independent reviewer. Open the actual case file to see what happened in Slidell.',match:'Your choice matches the June 4, 2013 operating agreement. What happened to the money after that signature?',trace:'Open the payment ledger',steps:['The company paid at least $1,384,000 to two captains’ adult children between 2013 and 2016. This figure covers their combined payments.','The adult children passed much of the money they received to their fathers, the two captains.','The captains made regular cash payments of more than $1,000 to the official who awarded the operating rights.'],stops:['Operating company','Adult children','Two captains','Sheriff'],file:'Federal case file',line:'Trace a payment',record:'Inspect the next entry',last:'Identify the last recipient',who:'Who got the payoffs?',ask:'The company paid two people first. Their fathers received cash next. Who got cash in return for awarding the operating rights?',wrong:'The two captains kept every payoff',right:'The sheriff who awarded the rights',hint:'Look at the final entry. The captains paid the official who signed the agreement.',done:'Source ding · Federal case',end:'Sheriff Strain pleaded guilty.',endP:'The official choosing the operator got money back from that choice. Jack Strain pleaded guilty on December 1, 2021, to soliciting and receiving bribes. On April 6, 2022 he received a ten-year federal sentence.',ledger:'Company payments to the two adult children',sentence:'Federal sentence',years:'10 years',plea:'Read the guilty plea',sent:'Read the sentencing record',advance:'File case · Become the auditor',stamp:'Two LLCs unlock the audit desk',promote:'Contract decision',direction:'Operating rights',sim:'Simulated review',closed:'Filed · 18 USC § 666(a)(1)(B)',legacy:'Earlier save: sheriff chapter credited.'},es:{roles:['Residente','Alguacil','Auditor','Senador estatal','Gobernador','Senador federal','Presidente','Secretario de Comercio','Balance final'],climb:'Escala de poder según las LLC ficticias',art:'Un contrato del programa de trabajo yace junto al registro de pagos. Cada toque revela la siguiente transferencia documentada.',desk:'Contratos del alguacil',k:'Slidell · reconstrucción del caso',title:'¿Quién dirigirá el programa de trabajo de la cárcel?',intro:'El programa permite salir de la cárcel para trabajar bajo ciertas reglas. En este caso, el alguacil elegía al operador. El contrato en tu escritorio le da la operación a St. Tammany Workforce Solutions, LLC.',sign:'Elegir a esa empresa, como hizo el alguacil Strain',review:'Suspender la decisión para pedir una revisión independiente',counter:'Decisión simulada. Una persona independiente revisará tu contrato. Abre el expediente real para ver qué ocurrió en Slidell.',match:'Tu decisión coincide con el acuerdo del 4 de junio de 2013. ¿Adónde fue el dinero después de la firma?',trace:'Abrir el registro de pagos',steps:['Entre 2013 y 2016 la empresa pagó al menos $1,384,000 a los hijos adultos de dos capitanes. Esa cifra suma lo que recibieron los dos hijos.','Los hijos adultos entregaron gran parte del dinero recibido a sus padres, los dos capitanes.','Los capitanes entregaban regularmente pagos en efectivo superiores a $1,000 al funcionario que concedió los derechos de operación.'],stops:['Empresa operadora','Hijos adultos','Dos capitanes','Alguacil'],file:'Expediente federal',line:'Sigue un pago',record:'Ver el siguiente movimiento',last:'Identificar al destinatario final',who:'¿Quién recibió los sobornos?',ask:'Primero, la empresa pagó a dos personas. Después, sus padres recibieron efectivo. ¿Quién cobró a cambio de otorgar el contrato?',wrong:'Los capitanes se quedaron con todos los pagos',right:'El alguacil que otorgó los derechos',hint:'Mira el último movimiento. Los capitanes pagaban al funcionario que firmó el acuerdo.',done:'Señal de fuente · Caso federal',end:'El alguacil Strain se declaró culpable.',endP:'El funcionario que eligió al operador cobró dinero a cambio. El 1 de diciembre de 2021, Jack Strain se declaró culpable de pedir y recibir sobornos. El 6 de abril de 2022 recibió una condena federal de diez años.',ledger:'Pagos de la empresa a los dos hijos adultos',sentence:'Condena federal',years:'10 años',plea:'Leer la declaración de culpabilidad',sent:'Leer la sentencia',advance:'Archivar el caso · Asumir como auditor',stamp:'Dos LLC desbloquean la auditoría',promote:'Decisión sobre el contrato',direction:'Derechos de operación',sim:'Revisión simulada',closed:'Archivado · 18 USC § 666(a)(1)(B)',legacy:'Partida anterior: se reconoce la etapa de alguacil.'}};
+SOURCES.sheriffPlea='https://www.justice.gov/usao-edla/pr/former-st-tammany-parish-sheriff-jack-strain-pleads-guilty-soliciting-and-receiving';
+SOURCES.sheriffSentence='https://www.justice.gov/usao-edla/pr/former-st-tammany-parish-sheriff-jack-strain-sentenced-120-months-imprisonment-after';
+function sheriffStage(){const c=SHERIFF[state.locale],sc=state.scene;const start=sc==='sheriffDesk',last=sc==='sheriffRecord';const count=last?4:sc==='sheriffIdentify'?3:Math.min(3,state.sheriffStep+2);return '<div class="money-file"><header>'+c.file+' · St. Tammany Parish</header><h3>'+(start?c.direction:last?c.end:c.line)+'</h3><div class="flow">'+(start?'<b>Slidell</b> → <b>St. Tammany Workforce Solutions, LLC</b>':c.stops.slice(0,count).map(x=>'<b>'+x+'</b>').join(' → '))+'</div><footer>'+(start?'2013-06-04':last?c.closed:state.sheriffStep===0?'2013–2016':'18 USC § 666')+'</footer></div>';}
+function sheriffPane(){const c=SHERIFF[state.locale],t=COPY[state.locale];if(state.scene==='sheriffDesk')return primary(t,c.k,c.title,c.intro,pick('sheriff-review','A',c.review)+pick('sheriff-sign','B',c.sign));
+ if(state.scene==='sheriffTrace'){const i=state.sheriffStep;return primary(t,c.file+' · '+(i+1)+'/3',c.line,c.steps[i],(i===0?'<p class="note">'+(state.sheriffAward==='sign'?c.match:c.counter)+'</p>':'')+btn('sheriff-transfer',i===2?c.last:c.record));}
+ if(state.scene==='sheriffIdentify')return primary(t,c.file,c.who,c.ask,pick('sheriff-wrong','A',c.wrong)+pick('sheriff-right','B',c.right)+(state.sheriffHint?'<p class="note" role="status">'+c.hint+'</p>':''));
+ return primary(t,c.done,c.end,c.endP,card(t.ledger,[[c.ledger,'$1,384,000+'],[c.sentence,c.years]])+'<div class="linkset">'+source('sheriffPlea',c.plea)+source('sheriffSentence',c.sent)+'</div>'+btn('sheriff-advance',c.advance)+'<p class="note">'+c.stamp+'</p>');}
+function sheriffAct(id){if(state.scene==='sheriffDesk'&&['sheriff-review','sheriff-sign'].includes(id)){state.sheriffAward=id==='sheriff-sign'?'sign':'review';state.sheriffStep=0;modify('sheriffTrace');return;}
+ if(state.scene==='sheriffTrace'&&id==='sheriff-transfer'){if(state.sheriffStep<2){state.sheriffStep++;tone();jump('sheriffTrace');}else modify('sheriffIdentify');return;}
+ if(state.scene==='sheriffIdentify'){if(id==='sheriff-wrong'){state.sheriffHint=true;render();$('sheriff-right').focus({preventScroll:true});}else if(id==='sheriff-right'){tone(true);jump('sheriffRecord');}return;}
+ if(state.scene==='sheriffRecord'&&id==='sheriff-advance'){state.sheriffFiled=true;modify('auditDesk');}}
+
+
+const AUDITOR={en:{art:'A fictional supervisor signs tomorrow’s work log today. On the next line, the job is marked complete.',desk:'Auditor’s desk · 2 LLCs',paper:'Work log',today:'Today: Monday',tomorrow:'Shift: Tuesday · 8 hours',signature:'Pike · approved Monday',request:'Program reimbursement requested',value:'600 game coins',secret:'Vale’s wallet from this claim',zero:'0 coins',title:'How did he approve tomorrow’s shift?',setup:'Your friend Pike signs off eight hours before the shift even starts. The agency has a request for 600 game coins. You can check the claim.',audit:'Audit the log',rules:'Club rules: three chances',warn:'Send warning',third:'Send warning 3',first:'Warning 1 delivered. The shift still hasn’t happened.',second:'Warning 2 delivered. No one has verified the hours.',wait:'The club gives Pike three chances. Try the warning button.',counter:'Warnings delivered',check:'Fixes checked',glitch:'Club software · Error 003',quote:'Sorry you just tried to click the same warning button button three times. that might actually cause harm to the offender. since that has never happened in real life we cant let it happen in the real game. maybe they have the same bug?',escaped:'Warning 3 escaped',close:'Open the real audit',save:'Save here',source:'Source ding · Louisiana Legislative Auditor',sourceH:'Who went back to check?',sourceP:'In 2014 and 2015, Louisiana Corrections made zero follow-up visits to verify fixes at work-release facilities. Of 35 facilities visited in both years, 10 had repeat findings. State auditors exposed the gap.',evidence:'Read report 40140066, pp. 14–15',fact1:'Corrections follow-up visits',fact2:'Sites with repeat findings',ratio:'10 of 35',note:'State auditors recommended follow-up visits for serious or repeated problems. Corrections disagreed about routine follow-up inspections. The dodging button belongs to the fictional club.',advance:'File the audit · Take your Senate seat',perk:'Club reward: Vale unlocks 4 LLCs and a Senate seat.'},es:{art:'Un supervisor ficticio firma hoy el registro de trabajo de mañana. Marca la jornada como cumplida.',desk:'Despacho del auditor · 2 LLC',paper:'Registro de trabajo',today:'Hoy: lunes',tomorrow:'Turno: martes · 8 horas',signature:'Pike · aprobado el lunes',request:'Reembolso solicitado al programa',value:'600 monedas del juego',secret:'Ingreso de Vale por esta solicitud',zero:'0 monedas',title:'¿Cómo aprobó el turno de mañana?',setup:'Tu amigo Pike da por trabajadas ocho horas antes de que empiece el turno. La agencia recibe una solicitud de 600 monedas. Puedes revisar el registro.',audit:'Auditar el registro',rules:'Reglamento del club: tres oportunidades',warn:'Enviar aviso',third:'Enviar el tercer aviso',first:'Primer aviso entregado. El turno todavía no ha empezado.',second:'Segundo aviso entregado. Nadie ha verificado las horas.',wait:'El club le da tres oportunidades a Pike. Prueba el botón de aviso.',counter:'Avisos entregados',check:'Correcciones verificadas',glitch:'Programa del club · Error 003',quote:'Perdón, acabas de intentar pulsar tres veces el mismo botón botón de aviso. Eso sí podría perjudicar al infractor. Como eso nunca ha pasado en la vida real, no podemos dejar que pase en el juego de verdad. ¿Será que tienen el mismo fallo?',escaped:'El tercer aviso se escapó',close:'Abrir la auditoría real',save:'Guardar aquí',source:'Señal de fuente · Auditoría Legislativa de Luisiana',sourceH:'¿Quién volvió para comprobarlo?',sourceP:'En 2014 y 2015, el Departamento de Correcciones de Luisiana no hizo visitas de seguimiento para comprobar las correcciones. De 35 centros de trabajo visitados ambos años, 10 repitieron problemas. Los auditores estatales detectaron la falla.',evidence:'Leer el informe 40140066, págs. 14–15',fact1:'Visitas de seguimiento de Correcciones',fact2:'Centros con problemas repetidos',ratio:'10 de 35',note:'Los auditores recomendaron visitas ante problemas graves o repetidos. Correcciones discrepó sobre las inspecciones rutinarias de seguimiento. El botón que huye es una broma del club ficticio.',advance:'Archivar la auditoría · Asumir como senador',perk:'Premio del club: Vale desbloquea cuatro LLC y un escaño.'}};
+SOURCES.auditorReport='https://app.lla.la.gov/PublicReports.nsf/0/87D9DDAEC96EFE3A86257F94007293F3/$FILE/0000E78F.pdf#page=19';
+let lastPointer=null,auditAnchor=null,auditFlight=null;
+function auditStage(){const c=AUDITOR[state.locale];if(state.scene==='auditRecord')return dossier(c.source,'2016-04-13','10 / 35',c.fact2);return '<div class="audit-sheet"><article class="audit-paper"><h3>'+c.paper+'</h3><p>'+c.today+'</p><p>'+c.tomorrow+'</p><div class="signature">'+c.signature+'</div>'+(state.auditCount?'<span class="delivery-stamp">'+(state.locale==='en'?'Delivered':'Entregado')+' · '+state.auditCount+' / 3</span>':'')+'</article></div>';}
+function auditPane(){const c=AUDITOR[state.locale],t=COPY[state.locale];const money=card(t.ledger,[[c.request,c.value],[c.secret,c.zero]]),counts=card(c.rules,[[c.counter,state.auditCount+' / 3'],[c.check,'0']]);
+ if(state.scene==='auditDesk')return primary(t,c.desk,c.title,c.setup,money+btn('audit-open',c.audit));
+ if(state.scene==='auditWarnings')return primary(t,c.desk,c.rules,[c.wait,c.first,c.second][state.auditCount],counts+'<div class="audit-slot">'+btn(state.auditCount===2?'audit-third':'audit-warning',state.auditCount===2?c.third:c.warn+' '+(state.auditCount+1))+'</div>');
+ if(state.scene==='auditDodge')return primary(t,c.desk,c.rules,c.second,counts+'<div class="audit-slot escaped"><button class="action" id="audit-decoy" type="button" disabled>'+c.third+'</button></div>')+'<dialog id="audit-bug" aria-labelledby="bug-heading"><p class="kicker">'+c.glitch+'</p><h2 id="bug-heading">'+c.escaped+'</h2><p id="bug-quote">'+c.quote+'</p>'+btn('audit-close',c.close)+btn('audit-save',c.save,true)+'</dialog>';
+ return primary(t,c.source,c.sourceH,c.sourceP,card(t.ledger,[[c.fact1,'0'],[c.fact2,c.ratio]])+source('auditorReport',c.evidence)+'<p class="note">'+c.note+'</p>'+btn('audit-advance',c.advance)+'<p class="note">'+c.perk+'</p>');}
+function showAuditDodge(){
+ const dialog=$('audit-bug'),ghost=$('audit-decoy'),old=auditFlight;let delay=0;auditFlight=null;
+ if(old){const next=ghost.getBoundingClientRect(),dx=old.left-next.left,dy=old.top-next.top;
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&ghost.animate)ghost.animate([{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'translate(0,0)'}],{duration:360,easing:'cubic-bezier(.14,.8,.22,1)'});
+  delay=620;
+ }
+ setTimeout(()=>{if(state.scene!=='auditDodge'||!dialog.isConnected||dialog.open)return;dialog.showModal();dialog.oncancel=e=>{e.preventDefault();auditAct('audit-close');};$('audit-close').focus({preventScroll:true});},delay);
+}
+function auditAct(id){if(state.scene==='auditDesk'&&id==='audit-open'){state.auditCount=0;auditAnchor=null;modify('auditWarnings');return;}
+ if(state.scene==='auditWarnings'){
+  if(id==='audit-warning'&&state.auditCount<2){state.auditCount++;auditAnchor=lastPointer?{...lastPointer}:null;tone();jump('auditWarnings');$('audit-'+(state.auditCount===2?'third':'warning'))?.focus({preventScroll:true});}
+  else if(id==='audit-third'&&state.auditCount===2){auditAnchor=null;auditFlight=$('audit-third').getBoundingClientRect();tone();jump('auditDodge');}
+  return;
+ }
+ if(state.scene==='auditDodge'&&id==='audit-save'){download();return;}
+ if(state.scene==='auditDodge'&&id==='audit-close'){modify('auditRecord');return;}
+ if(state.scene==='auditRecord'&&id==='audit-advance'){state.auditFiled=true;modify('senate');}}
+document.addEventListener('keydown',e=>{if(e.target.id==='audit-third'&&['Enter',' '].includes(e.key)&&state.scene==='auditWarnings'&&state.auditCount===2){e.preventDefault();e.stopImmediatePropagation();auditAct('audit-third');}},true);
+document.addEventListener('pointerdown',e=>{lastPointer={x:e.clientX,y:e.clientY};if(e.target.closest?.('#audit-third')&&state.scene==='auditWarnings'&&state.auditCount===2){e.preventDefault();auditAct('audit-third');}},true);
+document.addEventListener('pointermove',e=>{
+ lastPointer={x:e.clientX,y:e.clientY};
+ if(state.scene!=='auditWarnings'||state.auditCount!==2||e.pointerType==='touch')return;
+ const el=$('audit-third');if(!el)return;
+ const r=el.getBoundingClientRect();
+ const near=p=>p.x>=r.left-10&&p.x<=r.right+10&&p.y>=r.top-10&&p.y<=r.bottom+10;
+ if(auditAnchor&&near(auditAnchor)){
+  if(!near(lastPointer))auditAnchor=null;
+  return;
+ }
+ if(near(lastPointer))auditAct('audit-third');
+});
+
+function pane(t){
+ const sc=state.scene;
+ const box=(k,h,p,a)=>primary(t,t[k],t[h],t[p],a);
+ const people=(collect)=>pick('reed','A',collect?t.fromReed:t.reed)+pick('pike','B',collect?t.fromPike:t.pike);
+ const next=(id,label)=>btn(id,t[label]);
+ if(sc==='title'){
+  let resume='';try{if(localStorage.getItem('gol.offices.v1'))resume='<a class="bonus" id="resume-offices" href="offices.html?lang='+state.locale+'">'+(state.locale==='en'?'Resume higher offices':'Continuar en los cargos superiores')+'</a>';}catch{}
+  return box('episode','title','intro',next('start','start')+resume);
+ }
+ if(sc==='creator')return creatorPane();
+ if(sc==='street')return box('streetK','streetH','streetP',people(false));
+ if(sc==='blocked')return box('blockedK','blockedH','blockedP',next('next','next'));
+ if(sc==='choice')return box('choiceK','choiceH','choiceP',pick('walk','A',t.walkA)+pick('form','B',t.llcB));
+ if(sc==='walk')return box('walkK','walkH','walkP',next('retry','retry'));
+ if(sc==='level')return box('levelK','levelH','levelP',next('return','return'));
+ if(sheriffScenes.includes(sc))return sheriffPane();
+ if(auditScenes.includes(sc))return auditPane();
+ if(sc==='senate'&&state.sheriffLegacy)return primary(t,t.senateK,t.senateH,t.senateP,'<p class="note">'+SHERIFF[state.locale].legacy+'</p>'+pick('senate-keep','A',t.keepLine)+pick('senate-raise','B',t.raiseLine));
+ if(sc==='senate')return box('senateK','senateH','senateP',pick('senate-keep','A',t.keepLine)+pick('senate-raise','B',t.raiseLine)+(state.pending?'<p class="note">'+t.sameClock+'</p>':''));
+ if(sc==='senateVote'){const raised=state.senateVote==='raise';return primary(t,t.paper,raised?t.senateRaised:t.senateKept,raised?t.voteRaised:t.voteKept,'<p class="note">'+t.voteFoot+'</p>'+next('file-bill','floor'));}
+ if(sc==='senateRecord')return primary(t,t.ding,t.senateActual,t.senateRealP,'<p class="note">'+t.senateExample+'</p><div class="linkset">'+source('history',t.historyLink)+source('act',t.actLink)+'</div>'+next('leave-senate','leaveSenate'));
+ if(sc==='return')return box('returnK','returnH','returnP',people(true));
+ if(sc==='received')return box('receivedK','receivedH','receivedP',next('garage','continueCar'));
+ if(sc==='garage')return box('garageK','garageH','garageP',card(t.rulesTitle,[[t.capLabel,format(RULES.fictionalCap)],[t.nextSlip,'+'+format(RULES.payments[1])]])+pick('timed','A',t.timed)+pick('turns','B',t.turns));
+ if(sc==='clock')return box('clockK','clockH','clockP',card(t.ledger,[[t.nextSlip,'+'+format(RULES.payments[state.receipts.length])],[t.capLabel,format(RULES.fictionalCap)]])+people(true)+(state.mode==='time'?btn('pause',activeSince?t.pause:t.resume,true):''));
+ if(sc==='deadline')return box('deadlineK','deadlineH','deadlineP',card(t.ledger,[[t.paymentsLabel,state.receipts.map((_,i)=>format(RULES.payments[i])).join(' + ')],[t.actual,format(coins())],[t.short,format(RULES.car-coins())]])+pick('extend','A',t.timerA)+pick('raise','B',t.capB));
+ if(sc==='honest')return box('honestK','honestH','honestP',next('retry','tryCap'));
+ if(sc==='cap')return box('capK','capH','capP',pick('run','A',t.run)+pick('fraud','B',t.fraud)+pick('both','C',t.both));
+ if(sc==='scoldRun'||sc==='scoldFraud')return box(sc+'K',sc+'H',sc+'P',next('retry','retryFinal'));
+ if(sc==='loan')return box('loanK','loanH','loanP',card(t.ledger,[[t.principal,t.principalValue],[t.ledgerActual,t.actualValue]])+next('forgive','forgive'));
+ if(sc==='forgiven')return box('forgivenK','forgivenH','forgivenP',card(t.ledger,[[t.principal,t.principalValue],[t.loanStatus,t.forgiven],[t.balance,t.zero]])+next('go-gov',state.chosen==='both'?'goGov':'backCap'));
+ if(sc==='gov'){
+  const nav=askRestart?'<div class="inline">'+btn('restart-now',t.restartYes)+btn('keep',t.keep,true)+'</div>':btn('restart',t.again,true);
+  return box('govK','govH','govP',card(t.ledger,[[t.ledgerRoute,t.bothValue],[t.ledgerEnd,t.endValue]])+'<a class="action" id="play-governor" href="offices.html?entry=governor&lang='+state.locale+'">'+t.governNow+'</a><p class="note">'+t.governNowP+' '+t.tease+'</p>'+next('records','openRecord')+'<div class="inline">'+nav+'<a class="bonus" href="harbor.html?lang='+state.locale+'">'+t.bonus+'</a></div>');
+ }
+ const r=RECORDS[state.locale][state.record],last=state.record===RECORDS[state.locale].length-1;
+ return primary(t,t.realK+' · '+(state.record+1)+' / '+RECORDS[state.locale].length,t.caseDetail,r.detail,
+ '<div class="linkset">'+r.links.map(([id,title])=>source(id,title)).join('')+'</div><div class="inline">'+(state.record?btn('prev-record',t.casePrev,true):'')+btn(last?'back':'next-record',last?t.caseEnd:t.caseNext)+'</div>'+(last?'':'<button type="button" id="back" class="text-btn">'+t.back+'</button>'));
+}
+function render(){
+ const t=COPY[state.locale],s=state.scene;
+ document.documentElement.lang=state.locale;document.body.dataset.scene=s;document.body.dataset.receipts=String(state.receipts.length);document.body.dataset.record=String(state.record);document.body.dataset.mode=state.mode;
+ $('settings').setAttribute('aria-label',t.settings);$('episode').textContent=t.episode;$('context').textContent=(s==='record'||s==='senateRecord')?t.recordLabel:t.story;
+ $('sound').textContent=state.sound?t.loud:t.quiet;$('sound').setAttribute('aria-pressed',String(state.sound));$('lang').textContent=state.locale==='en'?'Español':'English';$('lang').lang=state.locale==='en'?'es':'en';$('save').textContent=t.save;$('load').textContent=t.load;
+ const r=senateScenes.includes(state.scene)?3:role(),lc=companyLadder[r];$('stats').innerHTML=[[t.coins,format(coins())],[t.power,SHERIFF[state.locale].roles[r]],[t.companies,lc]].map(([key,val])=>'<div class="stat"><span class="chip">'+key+'</span><strong>'+val+'</strong></div>').join('');
+ stage(t);$('panel').innerHTML=pane(t);if(s==='auditDodge')showAuditDodge();$('campaign-ladder').innerHTML=SHERIFF[state.locale].roles.map((label,i)=>'<span class="'+(i===r?'current':'')+'"'+(i===r?' aria-current="step"':'')+'><b>'+companyLadder[i]+' LLC</b> '+label+'</span>').join('');$('campaign-ladder').setAttribute('aria-label',SHERIFF[state.locale].climb);$('message').textContent='';lastBalance=coins();
+}
+function collect(official){
+ if(state.scene==='street'){state.office=official;modify('blocked');return;}
+ if(!['return','clock'].includes(state.scene)||state.receipts.length>=RULES.visits)return;
+ if(state.scene==='clock'&&state.mode==='time'){
+  if(!activeSince)return;
+  if(remain()<=0){jump('deadline');return;}
+ }
+ const v=RULES.payments[state.receipts.length];state.receipts.push(official);tone(true);
+ if(state.scene==='return'){jump('received');return;}
+ if(state.receipts.length===RULES.visits){jump('deadline');$('effect').innerHTML='<span class="coin-burst">+'+format(v)+'</span>';return;}
+ render();$('effect').innerHTML='<span class="coin-burst">+'+format(v)+'</span>';
+ $('message').textContent=COPY[state.locale].receiptWord+' '+format(v)+'.';
+}
+function modify(to){tone();jump(to);}
+function beginClock(mode){state.mode=mode;state.remaining=RULES.deadlineMs;state.scene='clock';if(mode==='time')startClock();jump('clock');}
+function act(id){
+ if(['map-reed','map-pike','reed','pike'].includes(id)){collect(id.endsWith('reed')?'reed':'pike');return;}
+ if(id==='lang'){state.locale=state.locale==='en'?'es':'en';render();$('lang').focus({preventScroll:true});return;}
+ if(id==='sound'){state.sound=!state.sound;tone(true);render();$('sound').focus({preventScroll:true});return;}
+ if(id==='save'){download();return;}if(id==='load'){if(activeSince){stopClock();render();}$('save-file').click();return;}
+ if(state.scene==='creator'&&id.startsWith('creator-')){creatorAct(id);return;}
+ const routes={start:'creator',next:'choice',walk:'walk',form:'level',return:'sheriffDesk',garage:'garage',extend:'honest',raise:'cap',run:'scoldRun',forgive:'forgiven',back:'gov'};
+ if(routes[id]){modify(routes[id]);return;}
+ if(id.startsWith('audit-')){auditAct(id);return;}
+ if(id.startsWith('sheriff-')){sheriffAct(id);return;}
+ if(id==='senate-keep'||id==='senate-raise'){state.senateVote=id==='senate-keep'?'keep':'raise';modify('senateVote');return;}
+ if(id==='file-bill'){tone(true);jump('senateRecord');return;}
+ if(id==='leave-senate'){state.senateFiled=true;let resume=state.pending||'return';state.pending='';if(resume==='clock'&&state.mode==='time'&&state.remaining<=0)resume='deadline';modify(resume);return;}
+ if(id==='fraud'||id==='both'){state.chosen=id;modify('loan');return;}
+ if(id==='go-gov'){modify(state.chosen==='both'?'gov':'scoldFraud');return;}
+ if(id==='retry'){modify(({walk:'choice',honest:'deadline',scoldRun:'cap',scoldFraud:'cap'})[state.scene]);return;}
+ if(id==='timed'||id==='turns'){beginClock(id==='timed'?'time':'turn');return;}
+ if(id==='pause'){if(activeSince)stopClock();else startClock();render();$('pause')?.focus({preventScroll:true});return;}
+ if(id==='records'){state.record=0;modify('record');return;}
+ if(id==='next-record'||id==='prev-record'){state.record=Math.max(0,Math.min(RECORDS[state.locale].length-1,state.record+(id==='next-record'?1:-1)));jump('record');return;}
+ if(id==='restart'||id==='keep'){askRestart=id==='restart';render();return;}
+ if(id==='restart-now'){stopClock();const {locale,sound}=state;state={...blank(),locale,sound};jump('title');}
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled)act(b.id);});
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.repeat||e.target.tagName==='INPUT')return;
+ if(e.key==='Escape'){if(activeSince){stopClock();render();}if(parent!==window)parent.postMessage({type:'gol-escape'},'*');return;}
+ const index={a:0,b:1,c:2,'1':0,'2':1,'3':2}[e.key.toLowerCase()];
+ if(Number.isInteger(index)){const pick=document.querySelectorAll('#panel button.pick')[index];if(pick&&!pick.disabled){e.preventDefault();pick.click();}}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&activeSince){stopClock();render();}});
+function snapshot(){
+ const r=role(),actual=actualScene();
+ return {format:'game-of-loans.campaign-save',version:4,auditor:{warnings:state.auditCount,filed:state.auditFiled,legacy:state.auditLegacy},sheriff:{award:state.sheriffAward,step:state.sheriffStep,filed:state.sheriffFiled,legacy:state.sheriffLegacy},senate:{vote:state.senateVote,filed:state.senateFiled,pending:state.pending},chapter:'01-game-of-loans',locale:state.locale,scene:state.scene,office:state.office,selectedFinal:state.chosen,
+  ...(state.scene==='creator'?{clubForm:{cardStamped:state.castMale,sealStamped:state.castWhite}}:{}),
+  receipts:state.receipts.map((who,i)=>({from:who,amount:RULES.payments[i],unit:'game_coins'})),
+  mode:state.mode,remainingMs:Math.ceil(remain()),record:state.record,
+  wallet:coins(),llcs:companyLadder[r],role:['resident','sheriff','auditor','senator','governor'][r],
+  loan:['loan','forgiven','gov','record'].includes(actual)?{principal:12000,forgiven:['forgiven','gov','record'].includes(actual),intentionallyFalseClaim:true}:null};
+}
+function download(){
+ const blob=new Blob([JSON.stringify(snapshot(),null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='game-of-loans-campaign-ch01-'+state.locale+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);$('message').textContent=COPY[state.locale].saved;
+}
+function loadSave(x){
+ if(!x||x.format!=='game-of-loans.campaign-save'||![1,2,3,4].includes(x.version)||x.chapter!=='01-game-of-loans'||!scenes.includes(x.scene)||!['en','es'].includes(x.locale))return false;
+ if(x.scene==='creator'&&(x.version<2||!x.clubForm||typeof x.clubForm.cardStamped!=='boolean'||typeof x.clubForm.sealStamped!=='boolean'))return false;
+ const gate=x.version>=2?x.senate:{vote:'',filed:false,pending:''};
+ if(!gate||!['','keep','raise'].includes(gate.vote)||typeof gate.filed!=='boolean'||typeof gate.pending!=='string')return false;
+ const afterGate=['return','received','garage','clock',...later],isSenate=senateScenes.includes(x.scene);
+ if(x.version===1&&isSenate)return false;
+ if(gate.pending&&(!isSenate||!afterGate.includes(gate.pending)))return false;
+ if(x.version>=2&&afterGate.includes(x.scene)&&(!gate.filed||!gate.vote))return false;
+ if((low.includes(x.scene)||x.scene==='level')&&(gate.vote||gate.filed||gate.pending))return false;
+ if(isSenate&&(gate.filed||(x.scene==='senate'?Boolean(gate.vote):!gate.vote)))return false;
+ const s=gate.pending||x.scene;
+ if(!['time','turn'].includes(x.mode)||!Array.isArray(x.receipts)||x.receipts.length>RULES.visits||!x.receipts.every((r,i)=>r&&['reed','pike'].includes(r.from)&&r.amount===RULES.payments[i]&&r.unit==='game_coins'))return false;
+ const n=x.receipts.length,receiptTotal=RULES.startCoins+RULES.payments.slice(0,n).reduce((a,b)=>a+b,0);
+ if(x.wallet!==receiptTotal||!Number.isInteger(x.record)||x.record<0||x.record>=RECORDS.en.length||!Number.isInteger(x.remainingMs)||x.remainingMs<0||x.remainingMs>RULES.deadlineMs)return false;
+ if(!['','reed','pike'].includes(x.office)||!['','both','fraud'].includes(x.selectedFinal))return false;
+ if((low.includes(s)||middle.includes(s)||senateScenes.includes(s))&&n!==0)return false;
+ if(['received','garage'].includes(s)&&n!==1)return false;
+ if(s==='clock'&&(n<1||n>=4))return false;
+ if(later.includes(s)&&n<1)return false;
+ const governed=['gov','record'].includes(s),r=rankOf(s),oldRank=governed?2:low.includes(s)?0:1;
+ const over= x.version>=3?{count:companyLadder[r],role:['resident','sheriff','auditor','senator','governor'][r]}:{count:governed?8:oldRank,role:['resident',x.version===1?'politician':'senator','governor'][oldRank]};
+ if(x.llcs!==over.count||x.role!==over.role||(governed&&x.selectedFinal!=='both'))return false;
+ if(x.version<3&&sheriffScenes.includes(x.scene))return false;
+ const pastSheriff = !low.includes(s)&&s!=='level'&&!sheriffScenes.includes(s);
+ const sh=x.version>=3?x.sheriff:{award:'',step:0,filed:pastSheriff||s==='level',legacy:pastSheriff||s==='level'};
+ if(!sh||!['','sign','review'].includes(sh.award)||!Number.isInteger(sh.step)||sh.step<0||sh.step>2||typeof sh.filed!=='boolean'||typeof sh.legacy!=='boolean')return false;
+ if(x.version>=3){
+  if(sh.filed!==pastSheriff||sh.legacy&&!sh.filed)return false;
+  if((low.includes(s)||s==='level'||s==='sheriffDesk')&&(sh.award||sh.step))return false;
+  if(sheriffScenes.includes(s)&&(n!==0||x.selectedFinal||gate.vote||gate.filed||gate.pending))return false;
+  if(['sheriffTrace','sheriffIdentify','sheriffRecord'].includes(s)&&!sh.award)return false;
+  if((s==='sheriffIdentify'||s==='sheriffRecord'||sh.filed&&!sh.legacy)&&sh.step!==2)return false;
+  if(sh.filed&&!sh.legacy&&!sh.award)return false;
+ }
+
+ if(x.version<4&&auditScenes.includes(s))return false;
+ const pastAudit=pastSheriff&&!auditScenes.includes(s);
+ const au=x.version>=4?x.auditor:{warnings:0,filed:pastAudit||(x.version<3&&s==='level'),legacy:pastAudit||(x.version<3&&s==='level')};
+ if(!au||!Number.isInteger(au.warnings)||au.warnings<0||au.warnings>2||typeof au.filed!=='boolean'||typeof au.legacy!=='boolean')return false;
+ if(x.version>=4){
+  if(au.filed!==pastAudit||au.legacy&&!au.filed)return false;
+  if((!pastSheriff||s==='auditDesk')&&au.warnings!==0)return false;
+  if((['auditDodge','auditRecord'].includes(s)||au.filed&&!au.legacy)&&au.warnings!==2)return false;
+  if(auditScenes.includes(s)&&(n!==0||x.selectedFinal||gate.filed||gate.vote||gate.pending))return false;
+ }
+ if(['loan','forgiven'].includes(s)&&!x.selectedFinal)return false;
+ if(later.includes(s)&&n<4&&(x.mode!=='time'||x.remainingMs>0))return false;
+ const loanPresent=['loan','forgiven','gov','record'].includes(s);
+ if(loanPresent&&(!x.loan||x.loan.principal!==12000||x.loan.intentionallyFalseClaim!==true||x.loan.forgiven!==['forgiven','gov','record'].includes(s)))return false;
+ if(!loanPresent&&x.loan!==null)return false;
+ const migrate=x.version===1&&afterGate.includes(x.scene);
+ stopClock();clearTimeout(creatorTimer);auditFlight=null;state={...blank(),castMale:x.scene==='creator'&&x.clubForm.cardStamped,castWhite:x.scene==='creator'&&x.clubForm.sealStamped,scene:(migrate||(x.version<3&&x.scene==='level'))?'senate':x.scene,sheriffAward:sh.award,sheriffStep:sh.step,sheriffFiled:sh.filed,sheriffLegacy:sh.legacy,auditCount:au.warnings,auditFiled:au.filed,auditLegacy:au.legacy,locale:x.locale,office:x.office,chosen:x.selectedFinal,mode:x.mode,remaining:x.remainingMs,receipts:x.receipts.map(v=>v.from),record:x.record,
+  senateVote:gate.vote,senateFiled:gate.filed,pending:migrate?x.scene:gate.pending,sound:state.sound};return true;
+}
+$('save-file').addEventListener('change',async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f)return;
+ try{if(f.size>16384||!loadSave(JSON.parse(await f.text())))throw Error('format');jump(state.scene==='clock'&&state.mode==='time'&&state.remaining===0?'deadline':state.scene);}
+ catch{$('message').textContent=COPY[state.locale].bad;}
+});
+render();
+</script></body></html>

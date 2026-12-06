@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "offices": [
+    {
+      "id": "governor",
+      "start": 8,
+      "next": 16,
+      "art": "governor",
+      "en": {
+        "name": "Governor",
+        "actor": "Jeff Landry",
+        "goal": "Two orders and a parole bill are on the desk. What changes for people outside this room when a governor signs?",
+        "promote": "Sixteen companies. The game has run out of statehouse doors to open. The next desk is in Washington."
+      },
+      "es": {
+        "name": "Gobernador",
+        "actor": "Jeff Landry",
+        "goal": "Hay dos decretos y un proyecto sobre libertad condicional en el escritorio. ¿Qué cambia para la gente de fuera cuando firma el gobernador?",
+        "promote": "Dieciséis empresas. Ya abriste todas las puertas del gobierno estatal. Tu siguiente despacho está en Washington."
+      }
+    },
+    {
+      "id": "ussenator",
+      "start": 16,
+      "next": 32,
+      "art": "ussenator",
+      "en": {
+        "name": "U.S. senator",
+        "actor": "Bill Cassidy and John Kennedy",
+        "goal": "Your name goes on the roll. Cast one vote on detention funding and one on who runs Commerce. Then open the tally.",
+        "promote": "Thirty-two companies. The Senate records your votes. Your next desk has a pen for signing laws."
+      },
+      "es": {
+        "name": "Senador de EE. UU.",
+        "actor": "Bill Cassidy y John Kennedy",
+        "goal": "Tu nombre queda en el acta. Vota sobre el dinero para detención y sobre quién dirigirá Comercio. Luego abre el recuento.",
+        "promote": "Treinta y dos empresas. El Senado registró tus votos. En tu siguiente escritorio hay una pluma para firmar leyes."
+      }
+    },
+    {
+      "id": "president",
+      "start": 32,
+      "next": 700,
+      "art": "president",
+      "en": {
+        "name": "President",
+        "actor": "Donald Trump",
+        "goal": "Sign an immigration order and a law about digital dollars. In each file, follow a signature all the way to the money.",
+        "promote": "Seven hundred companies on the game meter. Your next desk opens with a question: Can you keep all those jobs?"
+      },
+      "es": {
+        "name": "Presidente",
+        "actor": "Donald Trump",
+        "goal": "Firma un decreto de inmigración y una ley sobre dólares digitales. En cada expediente, sigue el dinero desde la firma.",
+        "promote": "Setecientas empresas en el contador del juego. Tu siguiente despacho se abre con una pregunta: ¿Puedes conservar todos esos cargos?"
+      }
+    },
+    {
+      "id": "commerce",
+      "start": 700,
+      "next": 800,
+      "art": "commerce",
+      "en": {
+        "name": "Commerce secretary",
+        "actor": "Howard Lutnick",
+        "goal": "Howard Lutnick reported positions in more than 800 businesses and other organizations. Open his ethics agreement and follow one deal to its owner.",
+        "promote": "Eight hundred companies on your game meter. Open the ledger to revisit the decisions that brought you here."
+      },
+      "es": {
+        "name": "Secretario de Comercio",
+        "actor": "Howard Lutnick",
+        "goal": "Howard Lutnick declaró cargos en más de 800 empresas y otras organizaciones. Abre su acuerdo de ética y averigua quién recibió la participación en un negocio.",
+        "promote": "Ochocientas empresas en tu contador. Abre el registro para repasar las decisiones que te trajeron hasta aquí."
+      }
+    }
+  ]
+}

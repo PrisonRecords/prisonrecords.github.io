@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' blob:; worker-src blob:; media-src blob:; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Nora • Performance booth</title>
+<style>
+*{box-sizing:border-box} :root{--paper:#f5f0e6;--muted:#b5b6c1;--mint:#a2eadb;--orange:#ffb478;--line:#35343f;--surface:#1c1c27}
+body{margin:0;color:var(--paper);background:#111219;font:16px/1.45 "Segoe UI",system-ui,sans-serif}button,select,input{font:inherit}button,select{color:var(--paper);background:#262534;border:1px solid #585766;border-radius:7px;padding:.48em .82em;cursor:pointer}button:hover,select:hover{border-color:var(--mint)}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}button[aria-pressed=true]{border-color:#a1ddcb;color:#dcfff5;background:#243e38}button:disabled{cursor:default;opacity:.55}button.action{background:var(--mint);color:#122d29;border-color:var(--mint);font-weight:700}button.action:hover{background:#c6f5e9}button.small{padding:.32em .62em;font-size:.9em}h1,h2,p{margin:0}h1{font-size:clamp(1.5em,4vw,2.3em);line-height:1.1;letter-spacing:-.045em}h2{font-size:1.16em;letter-spacing:-.02em}header{display:flex;justify-content:space-between;align-items:center;gap:1em;padding:1.3em 0;margin-bottom:1.3em;border-bottom:1px solid var(--line)}.wordmark{display:flex;align-items:center;gap:.68em;min-width:0}.mark{width:36px;height:36px;flex:0 0 auto}.muted{color:var(--muted)}.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(14px,3vw,42px) 30px}main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(295px,1fr);align-items:start;gap:clamp(18px,3vw,36px)}.frame{overflow:hidden;aspect-ratio: 600/450;background:#211e38;border:1px solid #474454;border-radius:14px;isolation:isolate}.frame svg{display:block;width:100%;height:100%}.scene-tools,.row{display:flex;align-items:center;gap:.55em;flex-wrap:wrap}.scene-tools{justify-content:space-between;margin-top:.85em}.row{margin-top:.75em}.rail{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 20px}.strip{padding:17px 0;border-bottom:1px solid var(--line)}.strip:last-child{border-bottom:0}.strip p{font-size:.92rem;margin-top:.38em;color:var(--muted)}.rail label{font-size:.91em}.pitch{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.6em;margin-top:.7em}.pitch input{width:100%;accent-color:var(--mint)}.pitch output{width:3.1em;text-align:right;font-variant-numeric:tabular-nums}.meter{height:5px;border-radius:3px;background:#343640;margin-top:.8em;overflow:hidden}.meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,#75b8a6,#b4eed6,#f3b37d)}.status{font-size:.88em;min-height:1.4em;color:var(--mint);margin-top:.55em}.status:empty{display:none}.docs{margin-top:1.3em;border-top:1px solid var(--line);padding-top:.85em;color:var(--muted);font-size:.93em}.docs summary{cursor:pointer;font-weight:650;color:var(--paper)}.docs ol{padding-left:1.3em}.docs li{margin:.55em 0}.hotkeys{font-size:.87em;color:var(--muted);margin-top:.7em}.shot{display:none}body[data-backdrop=green] .frame{background:#00ff00}body[data-backdrop=green] #studio-bg,body[data-backdrop=clear] #studio-bg{display:none}body[data-backdrop=clear] .frame{background:repeating-conic-gradient(#1e1e23 0% 25%,#2a2a32 0% 50%) 0/24px 24px}
+body.capture{overflow:hidden;background:transparent}body.capture[data-backdrop=green]{background:#00ff00}body.capture[data-backdrop=room]{background:#201b31}body.capture .wrap{width:100%;height:100dvh;max-width:none;padding:0}body.capture header,body.capture .scene-tools,body.capture .hotkeys,body.capture .rail,body.capture .docs{display:none}body.capture main,body.capture .stage{display:grid;place-items:center;width:100%;height:100%}body.capture .frame{width:min(100vw,133.33333dvh);aspect-ratio:4/3;border:0;border-radius:0}body.capture[data-backdrop=clear] .frame{background:transparent}
+@media(max-width:820px){main{grid-template-columns:1fr}.rail{margin-top:0}.wrap{max-width:680px}header{margin-bottom:1em}.strip{padding:14px 0}}
+@media(prefers-reduced-motion:reduce){button{scroll-behavior:auto}}
+</style>
+</head>
+<body data-backdrop="room">
+<div class="wrap">
+<header><div class="wordmark"><svg class="mark" aria-hidden="true" viewBox="0 0 40 40"><path d="M20 1 37 11v18L20 39 3 29V11Z" fill="#27483e" stroke="#8ed5c1"/><path d="M10 27V13l5-2 10 13V12l5-2v15l-5 4-10-13v10Z" fill="#b0eed9"/></svg><h1 data-t="title">Nora’s performance booth</h1></div><label><select id="lang" aria-label="Idioma / Language"><option value="en">English</option><option value="es">Español</option></select></label></header>
+<main><section class="stage" aria-label="Nora"><div class="frame" id="frame">
+<svg id="puppet" viewBox="0 0 600 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="puppet-title">
+<title id="puppet-title">Nora the Investigadora</title>
+<defs>
+ <linearGradient id="room" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#222139"/><stop offset=".54" stop-color="#403356"/><stop offset="1" stop-color="#173a40"/></linearGradient>
+ <linearGradient id="chair" x1="0" x2=".9" y2="1"><stop stop-color="#54476b"/><stop offset=".48" stop-color="#302d40"/><stop offset="1" stop-color="#201d30"/></linearGradient>
+ <linearGradient id="shirt" x1=".2" x2=".8" y2="1"><stop stop-color="#ffe291"/><stop offset=".26" stop-color="#f6a75e"/><stop offset=".72" stop-color="#df7743"/><stop offset="1" stop-color="#a94c3e"/></linearGradient>
+ <linearGradient id="skin" x1=".25" x2=".8" y1="0" y2="1"><stop stop-color="#f6c18c"/><stop offset=".45" stop-color="#e9a476"/><stop offset=".82" stop-color="#d88a66"/><stop offset="1" stop-color="#b96a5e"/></linearGradient>
+ <radialGradient id="cheek"><stop stop-color="#d78276" stop-opacity=".56"/><stop offset="1" stop-color="#d78276" stop-opacity="0"/></radialGradient>
+ <linearGradient id="hair" x1=".2" x2=".8" y1="0" y2=".95"><stop stop-color="#674340"/><stop offset=".36" stop-color="#483135"/><stop offset=".79" stop-color="#30262d"/><stop offset="1" stop-color="#28232f"/></linearGradient>
+ <linearGradient id="curls" x1="0" x2=".6" y2="1"><stop stop-color="#855143"/><stop offset=".55" stop-color="#593b3a"/><stop offset="1" stop-color="#352b34"/></linearGradient>
+ <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#426468"/><stop offset=".5" stop-color="#232f3e"/><stop offset="1" stop-color="#131c2b"/></linearGradient>
+ <linearGradient id="headphones" x1="0" y1=".8" x2="1" y2=".1"><stop stop-color="#4d6884"/><stop offset=".48" stop-color="#6b8e9e"/><stop offset="1" stop-color="#60c6bc"/></linearGradient>
+ <linearGradient id="gold" x1=".2" x2=".9" y2="1"><stop stop-color="#ffe9a6"/><stop offset=".6" stop-color="#fec765"/><stop offset="1" stop-color="#ca814c"/></linearGradient>
+ <linearGradient id="sleeve" x2="1" y2="1"><stop stop-color="#b7e1cf"/><stop offset="1" stop-color="#569f98"/></linearGradient>
+ <linearGradient id="pad" x2="1" y2="1"><stop stop-color="#ad91d1"/><stop offset=".48" stop-color="#735d9e"/><stop offset="1" stop-color="#453f69"/></linearGradient>
+ <pattern id="wall" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0v44" stroke="#a098aa" stroke-opacity=".09" stroke-width="2"/></pattern>
+ <pattern id="fabric" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M1 1h1" stroke="#fbdeb1" opacity=".16"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+ <g id="curl"><path d="M1 24C-10 15-7 3 3-1c13-6 24 4 22 13-2 7-8 10-13 8 4 8 16 8 19-2 6-17-13-29-25-24-15 5-18 22-5 30Z" fill="url(#curls)"/><path d="M0 11C-1 3 7-2 13 1" fill="none" stroke="#9e6653" opacity=".46" stroke-width="2" stroke-linecap="round"/></g>
+</defs>
+<g id="studio-bg"><path fill="url(#room)" d="M0 0h600v450H0z"/><path fill="url(#wall)" d="M0 0h600v450H0z"/>
+ <path d="M-35 116 125 20l34 20L-2 135M44 201 135 148l-28-18-91 54" fill="none" stroke="#82839a" opacity=".28" stroke-width="2"/>
+ <g fill="none" stroke-linecap="round"><path d="m-24 176 92-52 30 17" stroke="#b985d0" stroke-width="11" opacity=".42" filter="url(#glow)"/><path d="m-24 176 92-52 30 17" stroke="#e1afe5" stroke-width="3.5"/>
+ <path d="m497 136 60-36 24 14 39-22" stroke="#76d8cc" stroke-width="13" opacity=".5" filter="url(#glow)"/><path d="m497 136 60-36 24 14 39-22" stroke="#aae9d8" stroke-width="3.5"/></g>
+ <path d="M447 236h153v8H447z" fill="#171e2a"/><g fill="#62556f"><path d="M465 206h12v30h-12zM480 195h12v41h-12zM496 201h9v35h-9z"/><path d="m511 207 7-4 13 29-7 4z" fill="#b29275"/></g>
+ <path d="m548 214 5 22h25l5-22Z" fill="#9b7983"/><g fill="#6e9b91"><path d="M566 216q-24-6-17-26 13 5 17 26"/><path d="M566 214q-7-24 8-32 5 16-8 32"/><path d="M568 215q10-23 22-18-4 17-22 18"/></g></g>
+<g id="seat"><path d="M110 450q-2-51 9-87l28-74-6-45q-5-32 22-59 7-10 17-39l18-51q6-14 23-17l75-14 75 14q17 3 23 17l18 51q10 29 17 39 27 27 22 59l-6 45 28 74q11 36 9 87Z" fill="url(#chair)" stroke="#221f31" stroke-width="6"/>
+ <path d="m129 408 31-91-6-68q-2-23 13-43l23-37 22-65q4-11 16-12l68-12 67 12q12 1 16 12l22 65 23 37q15 20 13 43l-6 68 31 91" fill="none" stroke="#9382a5" stroke-width="4"/><path d="m140 415 28-89-7-45m262 0-7 45 28 89" stroke="#64a89e" stroke-width="3" fill="none"/>
+ <g fill="#181c28" stroke="#625772" stroke-width="3"><path d="m192 180 15-34q4-9 13-6l21 5-16 36Z"/><path d="m399 180-15-34q-4-9-13-6l-21 5 16 36Z"/></g></g>
+<g id="body">
+ <path d="M153 446q-3-51 16-98 13-34 37-46l42-17 24-7 53-1 33 9 40 23q23 14 31 45l17 92Z" fill="url(#shirt)" stroke="#5c3e43" stroke-width="4"/>
+ <path d="M168 367q-9 28-12 78h37l8-53 14-49M430 371q6 30 13 74h-35l-14-63-9-29" fill="url(#sleeve)" stroke="#557c77" stroke-width="3"/>
+ <path d="m207 303 45-18q-1 26 34 38l-19 18Z" fill="#f6bd73" stroke="#c87951" stroke-width="2.8"/><path d="m375 300-36-16q-2 23-38 39l15 19Z" fill="#ffd38a" stroke="#ca8056" stroke-width="2.8"/>
+ <path d="M246 295q-1 21 40 30l17-2q37-15 38-30l-13-10-8-33h-49l-6 32Z" fill="url(#skin)" stroke="#a96954" stroke-width="2.5"/>
+ <path d="M249 302q19 28 48 28 29-5 45-28l10 5q-18 27-52 34-36-2-60-31Z" fill="#a7d2ba"/><path d="m243 334 5 40m89-39-5 39" fill="none" stroke="#ffd79a" stroke-width="4" stroke-linecap="round"/>
+ <path d="M198 386q10-18 18-23m157-1 15 21" fill="none" stroke="#c77551" stroke-width="3" stroke-linecap="round"/>
+ <path d="M155 445q0-42 14-82c8-27 22-56 43-62l33-12 15 21q32 24 75-3l11-19 35 15q30 11 41 61l14 81Z" opacity=".55" fill="url(#fabric)"/>
+</g>
+<g id="head">
+ <path d="M202 254q-15-3-18-15-13-2-12-18-16-10-7-25-9-12 1-25-5-16 10-28-2-15 11-22 0-16 18-23 3-18 23-23 14-21 34-16 14-17 33-11 16-13 31-2 21-4 34 12 21-1 30 17 18 5 23 24 18 11 18 28 15 11 12 31 12 14 6 32 7 13-5 26 4 16-9 25-2 14-17 20-6 14-19 13-13 14-28 6l-119 4q-12 5-22-4-18 8-27-6Z" fill="url(#hair)" stroke="#352c34" stroke-width="4"/>
+ <ellipse cx="213" cy="218" rx="18" ry="25" fill="url(#skin)" stroke="#a46354" stroke-width="3"/>
+ <ellipse cx="381" cy="218" rx="17" ry="25" fill="url(#skin)" stroke="#a46354" stroke-width="3"/>
+ <path d="M210 188q2-79 78-84 81-5 91 71l-2 37q-3 43-34 66-27 21-48 19-23-1-47-22-31-25-36-62Z" fill="url(#skin)" stroke="#8d5a50" stroke-width="3.6"/>
+ <path d="M221 205c-6-35 5-66 29-80 35 1 75-12 96-7 22 8 31 32 32 72-7-31-23-48-42-55-35 10-70 19-91 18-11 10-19 34-24 52Z" fill="#bc775c" opacity=".39"/>
+ <ellipse cx="251" cy="237" rx="27" ry="15" fill="url(#cheek)"/><ellipse cx="344" cy="237" rx="27" ry="15" fill="url(#cheek)"/>
+ <path d="M175 183q-11-48 17-88 32-50 100-51 85-2 121 66 12 24 8 65" fill="none" stroke="#263343" stroke-width="14" stroke-linecap="round"/><path d="M176 177q-9-44 16-80 34-51 100-52 81-1 117 61" fill="none" stroke="url(#headphones)" stroke-width="7" stroke-linecap="round"/>
+ <path d="M201 148q1-59 59-82 54-22 106 8 34 19 46 59-24-25-51-21-52 21-91 27-30 13-34 48l-22 12q-14-19-13-51Z" fill="url(#hair)"/>
+ <path d="M197 142q11-59 66-80 68-30 119 20 16 14 24 35l-9 5q-17-39-56-49-62-18-107 24-16 17-24 45Z" fill="url(#gold)" stroke="#9c6b4c" stroke-width="2.5"/>
+ <g><use href="#curl" transform="translate(207 108) rotate(-15) scale(.96)"/><use href="#curl" transform="translate(187 123) rotate(33) scale(.82)"/><use href="#curl" transform="translate(194 151) rotate(-44) scale(.85)"/><use href="#curl" transform="translate(210 147) rotate(-16) scale(.69)"/><use href="#curl" transform="translate(238 119) rotate(-35) scale(.7)"/><use href="#curl" transform="translate(280 104) rotate(-27) scale(.66)"/><use href="#curl" transform="translate(335 98) rotate(9) scale(.64)"/><use href="#curl" transform="translate(374 102) rotate(52) scale(.75)"/><use href="#curl" transform="translate(393 126) rotate(70) scale(.86)"/><use href="#curl" transform="translate(397 151) rotate(75) scale(.66)"/><use href="#curl" transform="translate(195 245) rotate(57) scale(.72)"/><use href="#curl" transform="translate(375 256) rotate(12) scale(.7)"/></g>
+ <path d="M220 140q35-4 67-26t69-18q-36-15-82 9t-54 35Z" fill="url(#curls)"/><path d="M237 132q16-2 49-23m6-5q24-13 42-11" fill="none" stroke="#a16e55" stroke-width="2.6" opacity=".74" stroke-linecap="round"/>
+ <path d="m350 122 23 11m-21-17 24 12" stroke="#446d69" stroke-width="7" stroke-linecap="round"/><path d="m350 121 23 11m-21-17 24 12" stroke="#9de6cd" stroke-width="4.5" stroke-linecap="round"/>
+ <g id="brows" fill="none" stroke="#4e3535" stroke-width="7.1" stroke-linecap="round"><path id="browL" d="M234 177q18-11 36-4"/><path id="browR" d="M321 174q18-10 37 1"/></g>
+ <g id="eyes">
+ <g id="eyeL"><path d="M233 202q12-23 35-13l7 7q-17 18-39 8Z" fill="#fff2dd"/><ellipse cx="256" cy="197" rx="10" ry="11.8" fill="#825640"/><ellipse class="pupil" cx="256" cy="197" rx="6.1" ry="8.2" fill="#322a30"/><circle cx="259" cy="193" r="2.8" fill="#fff5df"/><path d="M232 201q15-23 38-10l5 5" fill="none" stroke="#443137" stroke-width="4.1" stroke-linecap="round"/></g>
+ <g id="eyeR"><path d="M317 195q12-17 32-9l9 9q-12 16-32 10Z" fill="#fff2dd"/><ellipse cx="337" cy="195" rx="10" ry="11.4" fill="#825640"/><ellipse class="pupil" cx="337" cy="195" rx="6.1" ry="8" fill="#322a30"/><circle cx="340" cy="191" r="2.8" fill="#fff5df"/><path d="M317 196q13-21 36-8l5 7" fill="none" stroke="#443137" stroke-width="4.1" stroke-linecap="round"/></g>
+ </g><path d="M295 202q-4 17-10 22-1 4 4 5m7 3q6 0 10-4" fill="none" stroke="#ab6e57" stroke-width="3" stroke-linecap="round"/>
+ <path d="M281 242q10 2 15 0 5 1 15-1" fill="none" stroke="#f3ba8f" stroke-width="2.2" stroke-linecap="round"/>
+ <g id="freckles" fill="#9e695b" opacity=".62"><circle cx="239" cy="223" r="1.7"/><circle cx="246" cy="225" r="1.25"/><circle cx="252" cy="221" r="1.7"/><circle cx="260" cy="224" r="1.1"/><circle cx="337" cy="222" r="1.2"/><circle cx="345" cy="220" r="1.6"/><circle cx="350" cy="222" r="1.2"/><circle cx="357" cy="219" r="1.45"/></g>
+ <path id="mouth" d="M273 251 Q294 257 316 247 Q296 269 273 251Z" fill="#713f43" stroke="#885245" stroke-width="1.6" stroke-linejoin="round"/><path id="teeth" d="M277 253 Q296 257 312 250 Q296 258 277 253Z" fill="#fff1d9"/><path id="tongue" fill="#c77b73" d="M285 257 Q296 256 305 253 Q296 259 285 257Z"/>
+ <g id="cans"><path d="M186 170q-25 1-22 35l3 21q2 15 17 18l19-4-5-69Z" fill="url(#metal)" stroke="#283140" stroke-width="4"/><path d="M191 169q-15-1-14 20l5 41q2 14 14 12l8-3-5-68Z" fill="url(#headphones)" stroke="#344957" stroke-width="3"/><path d="m188 182 5 45" stroke="#c5e7cf" stroke-width="3" stroke-linecap="round"/>
+ <path d="M397 162q19-3 26 21l-1 33q-2 17-15 21l-17-1-1-66Z" fill="url(#metal)" stroke="#293443" stroke-width="4"/><path d="M394 162q15-3 15 17l-3 42q-2 16-10 16l-9-3 1-65Z" fill="url(#headphones)" stroke="#344957" stroke-width="3"/><path d="m400 178-4 45" stroke="#c5e7cf" stroke-width="3" stroke-linecap="round"/>
+ <path d="M190 228q4 25 32 29l22 3" fill="none" stroke="#25343c" stroke-width="5.5" stroke-linecap="round"/><rect x="238" y="254" width="21" height="10" rx="5" transform="rotate(8 245 259)" fill="#303947" stroke="#657878" stroke-width="1.5"/></g>
+</g>
+<g id="hands">
+ <path d="M187 389q2-16 21-19l28-13q9-8 18-2l7 15-18 30-33 17q-27 9-27-8Z" fill="url(#skin)" stroke="#9d695b" stroke-width="3"/><path d="M407 388q-3-15-20-20l-27-13q-8-7-17-2l-7 15 17 31 34 17q29 7 27-9Z" fill="url(#skin)" stroke="#9d695b" stroke-width="3"/>
+ <path d="M243 360q6-12 22-13l23 3 26-1 19-4q16 1 21 12l16 36q4 14-6 17-7 3-13-4l-15-15-68 1-13 15q-9 10-17 5-8-4-4-18Z" fill="url(#pad)" stroke="#463c58" stroke-width="3.4"/>
+ <path d="m244 365 13-7 19 1m49-4 14 1 9 5" fill="none" stroke="#d9bfe3" stroke-width="2.3" stroke-linecap="round"/>
+ <g fill="#423c59"><rect x="254" y="362" width="16" height="5" rx="1"/><rect x="260" y="356" width="5" height="17" rx="1"/><circle cx="283" cy="376" r="7"/><circle cx="318" cy="374" r="7"/></g><g fill="#b6d7bd" stroke="#696588"><circle cx="338" cy="358" r="3"/><circle cx="344" cy="364" r="3"/><circle cx="332" cy="364" r="3"/><circle cx="338" cy="370" r="3"/></g>
+ <path d="M216 377q4-9 15-13l15-10q8-4 11 2 2 4-5 9l-11 11" fill="url(#skin)" stroke="#9d695b" stroke-width="2.6" stroke-linecap="round"/><path d="M381 374q-4-8-14-13l-13-9q-8-4-11 2-2 4 4 9l10 11" fill="url(#skin)" stroke="#9d695b" stroke-width="2.6" stroke-linecap="round"/>
+</g></svg></div>
+<div class="scene-tools"><label><select id="backdrop" aria-label="Backdrop"><option value="room" data-t="room">Studio</option><option value="green" data-t="green">Green screen</option><option value="clear" data-t="clear">Transparent</option></select></label><button type="button" class="action" id="capture" data-t="capture">Enter capture view</button></div>
+<p class="hotkeys" data-t="hotkeys">Hold M to talk. Tap 1, 2 or 3 for a reaction. Press C to enter or leave capture view.</p></section>
+<aside class="rail">
+<section class="strip"><h2 data-t="voice">Your voice</h2><p data-t="voiceBody">Your microphone moves Nora’s mouth. Use headphones before turning on processed audio.</p><div class="row"><button id="mic" aria-pressed="false">Start mic</button><button id="sound" disabled aria-pressed="false">Output off</button></div>
+<div class="pitch"><label for="pitch" data-t="pitch">Pitch</label><input id="pitch" type="range" min="-3" max="4" step=".5" value="2" aria-describedby="pitchRead"><output id="pitchRead" for="pitch">+2 st</output></div><div class="meter" aria-hidden="true"><span id="level"></span></div><div class="status" aria-live="polite" id="micStatus"></div></section>
+<section class="strip"><h2 data-t="motion">Head movement</h2><p data-t="cameraBody">Optional webcam tracking moves Nora when you lean. Sit centered in steady light and hold still for a moment. Only Nora appears on screen.</p><div class="row"><button id="camera" aria-pressed="false">Start camera</button><button id="center" disabled data-t="center">Recenter</button></div><div class="status" aria-live="polite" id="camStatus"></div></section>
+<section class="strip"><h2 data-t="expression">Reaction</h2><div class="row" id="reactions"><button class="small" data-face="0" aria-pressed="true" data-t="focus">Focused</button><button class="small" data-face="1" aria-pressed="false" data-t="doubt">Really?</button><button class="small" data-face="2" aria-pressed="false" data-t="delight">Victory!</button></div></section>
+</aside></main>
+<details class="docs"><summary data-t="help">Record Nora over the game with OBS</summary><ol id="steps"></ol></details>
+</div>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const words = {
+  en: {
+    title:'Nora’s performance booth', room:'Studio',green:'Green screen',clear:'Transparent',capture:'Enter capture view',
+    hotkeys:'Hold M to talk. Tap 1, 2 or 3 for a reaction. Press C to enter or leave capture view.',
+    voice:'Your voice',voiceBody:'Your microphone moves Nora’s mouth. Use headphones before turning on processed audio.',pitch:'Pitch',
+    motion:'Head movement',cameraBody:'Optional webcam tracking moves Nora when you lean. Sit centered in steady light and hold still for a moment. Only Nora appears on screen.',center:'Recenter',
+    expression:'Reaction',focus:'Focused',doubt:'Really?',delight:'Victory!',help:'Record Nora over the game with OBS',
+    startMic:'Start mic',stopMic:'Stop mic',soundOn:'Output on',soundOff:'Output off',startCam:'Start camera',stopCam:'Stop camera',busy:'Starting…',
+    micReady:'Mic active. Audio output is off.',micOutput:'Processed voice is playing through the browser.',camReady:'Tracking motion. Recenter if Nora drifts.',camWarm:'Hold still while the camera starts.',
+    denied:'Device permission was denied. Allow access in browser settings or use M to talk.',missing:'No matching device was found.',inUse:'The browser could not start this device. Check whether another app is using it.',
+    insecure:'Device access needs a supported browser and a secure page. Run the local starter or open localhost.',failed:'This device could not start. Check permissions and try again.',
+    trackEnded:'Device disconnected.',portrait:'Lifelike portrait',rig:'Illustrated puppet',style:'Performance style',skin:'Puppet',back:'Backdrop',closed:'Closed',blink:'Blink',
+    steps:[
+      'Open the game and this booth in separate windows. Click Start mic and, if you want, Start camera. Use Recenter while looking straight ahead. The camera follows a small patch near the middle of your face. It works best with a steady background.',
+      'Choose a performance style. The lifelike portrait includes its studio background. The illustrated puppet has separate moving parts and supports a studio, green or transparent backdrop. Select Enter capture view. Press C or double-click the picture to restore the controls.',
+      'In OBS, put the game below the booth. Add Window Capture for each visible window and use the transform handles to place Nora in a corner. To remove green, add a Chroma Key filter to the booth source. Window Capture does not carry per-pixel alpha. For alpha in an OBS Browser Source, choose the illustrated puppet and the transparent backdrop. Device permissions and background updating depend on the capture host.',
+      'Wear headphones, click Output off to switch it on, and capture the browser audio once. Mute the separate raw microphone source in OBS. Leave OBS audio monitoring off for that source to prevent a second copy. With both pages open in the same browser, its audio source may contain both game and voice.',
+      'Record a short test. Check lip timing and listen once with the game. If the puppet freezes, keep its window visible or use the combined stream studio. Keyboard reactions work when the booth has focus. Stopping a device releases it. The booth stores no image, sound or device choice.'
+    ]
+  },
+  es: {
+    title:'Cabina de Nora',room:'Estudio',green:'Fondo verde',clear:'Transparente',capture:'Abrir vista de captura',
+    hotkeys:'Mantén presionada la M para hablar. Pulsa 1, 2 o 3 para reaccionar. La C abre o cierra la vista de captura.',
+    voice:'Tu voz',voiceBody:'El micrófono mueve la boca de Nora. Ponte audífonos antes de activar la salida de voz.',pitch:'Tono',
+    motion:'Movimiento de la cabeza',cameraBody:'Si activas la cámara, Nora se mueve cuando te inclinas. Siéntate en el centro, con luz estable, y quédate quieto un momento. En pantalla solo aparece Nora.',center:'Centrar',
+    expression:'Reacción',focus:'Concentrada',doubt:'¿En serio?',delight:'¡Victoria!',help:'Grabar a Nora sobre el juego con OBS',
+    startMic:'Activar micrófono',stopMic:'Apagar micrófono',soundOn:'Salida activada',soundOff:'Salida desactivada',startCam:'Activar cámara',stopCam:'Apagar cámara',busy:'Iniciando…',
+    micReady:'Micrófono activo. La salida está apagada.',micOutput:'El navegador reproduce la voz modificada.',camReady:'Seguimiento activo. Si Nora se desvía, pulsa Centrar.',camWarm:'Quédate quieto mientras se inicia la cámara.',
+    denied:'Se denegó el permiso. Permite el acceso en el navegador o usa la M para hablar.',missing:'No se encontró el dispositivo.',inUse:'El navegador no pudo activar el dispositivo. Comprueba si otra aplicación lo está usando.',
+    insecure:'El acceso a estos dispositivos requiere un navegador compatible y una página segura. Usa el iniciador local o abre localhost.',failed:'No se pudo activar el dispositivo. Revisa los permisos e inténtalo otra vez.',
+    trackEnded:'Dispositivo desconectado.',portrait:'Retrato realista',rig:'Marioneta ilustrada',style:'Estilo de actuación',skin:'Personaje',back:'Fondo',closed:'Cerrado',blink:'Parpadeo',
+    steps:[
+      'Abre el juego y la cabina en ventanas distintas. Activa el micrófono y, si quieres, la cámara. Mira al frente y pulsa Centrar. La cámara sigue una pequeña zona del centro de tu cara y funciona mejor con un fondo estable.',
+      'Elige el estilo de Nora. El retrato realista incluye el fondo del estudio. La marioneta ilustrada tiene piezas móviles y admite fondo de estudio, verde o transparente. Abre la vista de captura. Pulsa la C o haz doble clic en la imagen para volver a los controles.',
+      'En OBS, coloca el juego debajo de Nora. Añade una captura de ventana por cada ventana visible y arrastra a Nora a una esquina. Para quitar el verde, añade el filtro de clave de croma a la cabina. La captura de ventana no conserva la transparencia de cada píxel. Para usar transparencia en una fuente de navegador, selecciona la marioneta ilustrada y el fondo transparente. Los permisos y la actualización en segundo plano dependen del programa de captura.',
+      'Ponte audífonos, pulsa Salida desactivada para activarla y captura el audio del navegador una sola vez. Silencia en OBS la entrada directa del micrófono. Deja desactivada la monitorización en OBS para esa fuente y así evitarás el eco. Si abres las dos páginas en el mismo navegador, su fuente de audio puede incluir el juego y la voz.',
+      'Haz una grabación corta. Comprueba el movimiento de la boca y escucha la mezcla con el juego. Si Nora se congela, deja la ventana visible o usa el estudio combinado. Los atajos funcionan cuando la cabina tiene el foco. Apagar un dispositivo libera la cámara o el micrófono. La cabina no guarda imágenes, sonidos ni ajustes del dispositivo.'
+    ]
+  }
+};
+const params=new URLSearchParams(location.search);
+let locale=params.get('lang')==='es'?'es':'en';
+let micStream=null, camStream=null, context=null, meterAnalyser=null, meterSamples=null;
+let source=null, processor=null, outputGain=null, outputEnabled=false, micPending=false, camPending=false;
+let level=0, ambient=.004, runningCam=null, face=0, manual=false;
+let micMessage='', camMessage='', nextBlink=2.3;
+let micGeneration=0, camGeneration=0;
+const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+const t=key=>words[locale][key] || '';
+function micStatus(msg){micMessage=msg;$('micStatus').textContent=t(msg);}
+function camStatus(msg){camMessage=msg;$('camStatus').textContent=t(msg);}
+function errorKey(e){
+  if(!navigator.mediaDevices?.getUserMedia) return 'insecure';
+  if(e.name==='NotAllowedError'||e.name==='SecurityError')return 'denied';
+  if(e.name==='NotFoundError'||e.name==='OverconstrainedError')return 'missing';
+  if(e.name==='NotReadableError')return 'inUse';
+  return 'failed';
+}
+function refresh(){
+  document.documentElement.lang=locale;
+  document.title=t('title');
+  document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t(el.dataset.t);});
+  $('lang').value=locale;
+  $('mic').textContent=t(micPending?'busy':micStream?'stopMic':'startMic');
+  $('mic').setAttribute('aria-pressed',String(Boolean(micStream)));
+  $('mic').disabled=micPending;
+  $('sound').disabled=!micStream;
+  $('sound').textContent=t(outputEnabled?'soundOn':'soundOff');
+  $('sound').setAttribute('aria-pressed',String(outputEnabled));
+  $('camera').textContent=t(camPending?'busy':camStream?'stopCam':'startCam');
+  $('camera').setAttribute('aria-pressed',String(Boolean(camStream)));
+  $('camera').disabled=camPending;
+  $('center').disabled=!camStream;
+  $('backdrop').setAttribute('aria-label',t('back'));
+  $('appearance').setAttribute('aria-label',t('style'));
+  $('micStatus').textContent=t(micMessage);
+  $('camStatus').textContent=t(camMessage);
+  $('steps').replaceChildren(...words[locale].steps.map(line=>{const el=document.createElement('li');el.textContent=line;return el;}));
+  showPitch();
+}
+function setFace(n){
+  face=n;
+  document.querySelectorAll('[data-face]').forEach(el=>el.setAttribute('aria-pressed',String(Number(el.dataset.face)===n)));
+}
+function showPitch(){
+  const n=Number($('pitch').value);
+  const sign=n>0?'+':'';
+  $('pitchRead').textContent=sign+new Intl.NumberFormat(locale).format(n)+(locale==='es'?' sem.':' st');
+  $('pitch').setAttribute('aria-valuetext',sign+new Intl.NumberFormat(locale).format(n)+(locale==='es'?' semitonos':' semitones'));
+  if(processor?.parameters)processor.parameters.get('semitones').value=n;
+}
+function setCapture(v){document.body.classList.toggle('capture',v);}
+$('capture').onclick=()=>setCapture(true);
+$('frame').ondblclick=()=>setCapture(!document.body.classList.contains('capture'));
+$('lang').onchange=e=>{locale=e.target.value;refresh();};
+$('backdrop').onchange=e=>{document.body.dataset.backdrop=e.target.value;};
+$('pitch').oninput=showPitch;
+$('reactions').onclick=e=>{if(e.target.dataset.face!==undefined)setFace(Number(e.target.dataset.face));};
+const holds = e => e.target instanceof HTMLElement && ['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName);
+addEventListener('keydown',e=>{
+  if(holds(e)||e.metaKey||e.ctrlKey||e.altKey)return;
+  const k=e.key.toLowerCase();
+  if(k==='m')manual=true;
+  if(e.repeat)return;
+  if(k==='c')setCapture(!document.body.classList.contains('capture'));
+  if(k==='escape')setCapture(false);
+  if(['1','2','3'].includes(k))setFace(Number(k)-1);
+});
+addEventListener('keyup',e=>{if(e.key.toLowerCase()==='m')manual=false;});
+addEventListener('blur',()=>{manual=false;});
+if(params.get('embed')==='1') setCapture(true);
+addEventListener('message',e=>{
+  if(window.parent===window||e.source!==window.parent)return;
+  const localFileParent=location.protocol==='file:' && (e.origin==='null'||e.origin==='file://');
+  if(e.origin!==location.origin && !localFileParent)return;
+  if(e.data?.kind==='nora-controls' && typeof e.data.open==='boolean')setCapture(!e.data.open);
+  if(e.data?.kind==='nora-performance'){
+    if(e.data.action==='talk' && typeof e.data.active==='boolean')manual=e.data.active;
+    if(e.data.action==='face' && [0,1,2].includes(e.data.value))setFace(e.data.value);
+  }
+  if(e.data?.kind==='nora-language' && ['en','es'].includes(e.data.lang)){locale=e.data.lang;refresh();}
+  if(e.data?.kind==='nora-reaction' && [0,1,2].includes(e.data.face))setFace(e.data.face);
+});
+
+// Two continuously crossfaded read heads in a circular delay. The read speed is
+// 2^(semitones/12). Unity bypasses the delay; a limiter follows the voice bus.
+class LivePitch {
+  constructor(rate){
+    this.ring=new Float32Array(16384);
+    this.mask=this.ring.length-1;
+    this.write=0;
+    this.phase=0;
+    this.span=Math.round(rate*.045);
+    this.ratio=1;
+    this.smooth=1-Math.exp(-1/(rate*.012));
+  }
+  tap(delay){
+    const pos=this.write-delay;
+    const i=Math.floor(pos);
+    const a=pos-i;
+    return this.ring[i&this.mask]*(1-a)+this.ring[(i+1)&this.mask]*a;
+  }
+  block(input,out,semitones){
+    const target=2**(semitones/12);
+    for(let i=0;i<out.length;i++){
+      const x=input?.[i]||0;
+      this.ring[this.write]=x;
+      this.ratio+=(target-this.ratio)*this.smooth;
+      if(Math.abs(this.ratio-1)<.00001){out[i]=x;}
+      else{
+        const p=this.phase;
+        const q=(p+.5)%1;
+        const a=.5-.5*Math.cos(2*Math.PI*p);
+        const up=this.ratio>1;
+        const d1=4+this.span*(up?1-p:p);
+        const d2=4+this.span*(up?1-q:q);
+        out[i]=a*this.tap(d1)+(1-a)*this.tap(d2);
+        this.phase=(p+Math.abs(this.ratio-1)/this.span)%1;
+      }
+      this.write=(this.write+1)&this.mask;
+    }
+  }
+}
+async function makeProcessor(ctx){
+  if(ctx.audioWorklet && typeof AudioWorkletNode!=='undefined'){
+    const sourceCode=LivePitch.toString()+'\n'+
+      'class NoraDSP extends AudioWorkletProcessor {static get parameterDescriptors(){return [{name:"semitones",defaultValue:2,minValue:-3,maxValue:4,automationRate:"k-rate"}];} constructor(){super();this.pitch=new LivePitch(sampleRate);} process(ins,outs,params){this.pitch.block(ins[0]?.[0],outs[0][0],params.semitones[0]);return true;}} registerProcessor("local-nora-pitch",NoraDSP);';
+    const url=URL.createObjectURL(new Blob([sourceCode],{type:'application/javascript'}));
+    try{
+      await ctx.audioWorklet.addModule(url);
+      return new AudioWorkletNode(ctx,'local-nora-pitch',{numberOfInputs:1,numberOfOutputs:1,outputChannelCount:[1],channelCount:1,channelCountMode:'explicit'});
+    }catch(e){if(!ctx.createScriptProcessor)throw e;}
+    finally{URL.revokeObjectURL(url);}
+  }
+  const node=ctx.createScriptProcessor(512,1,1);
+  const pitch=new LivePitch(ctx.sampleRate);
+  node.onaudioprocess=e=>pitch.block(e.inputBuffer.getChannelData(0),e.outputBuffer.getChannelData(0),Number($('pitch').value));
+  return node;
+}
+function haltMic(){
+  micGeneration++;
+  micStream?.getTracks().forEach(track=>track.stop());
+  micStream=null;
+  try{source?.disconnect();processor?.disconnect();outputGain?.disconnect();}catch{}
+  if(processor && 'onaudioprocess' in processor)processor.onaudioprocess=null;
+  if(context && context.state!=='closed')context.close().catch(()=>{});
+  context=null;source=null;processor=null;outputGain=null;meterAnalyser=null;meterSamples=null;
+  micPending=false;outputEnabled=false;ambient=.004;level=0;micStatus('');refresh();
+}
+async function toggleMic(){
+  if(micStream){haltMic();return;}
+  if(micPending)return;
+  micPending=true;micStatus('');refresh();
+  const ticket=++micGeneration;
+  let pendingStream=null;
+  try{
+    if(!navigator.mediaDevices?.getUserMedia)throw Error('unavailable');
+    const Ctx=window.AudioContext||window.webkitAudioContext;
+    context=new Ctx({latencyHint:'interactive'});
+    const ctx=context;
+    await ctx.resume();
+    pendingStream=await navigator.mediaDevices.getUserMedia({video:false,audio:{channelCount:1,echoCancellation:false,noiseSuppression:true,autoGainControl:false}});
+    if(ticket!==micGeneration){pendingStream.getTracks().forEach(x=>x.stop());return;}
+    micStream=pendingStream;
+    micStream.getAudioTracks()[0].onended=()=>{haltMic();micStatus('trackEnded');};
+    processor=await makeProcessor(ctx);
+    if(ticket!==micGeneration)return;
+    source=ctx.createMediaStreamSource(micStream);
+    meterAnalyser=ctx.createAnalyser();meterAnalyser.fftSize=512;
+    meterSamples=new Float32Array(meterAnalyser.fftSize);
+    source.connect(meterAnalyser);source.connect(processor);
+    const trim=ctx.createBiquadFilter();trim.type='highpass';trim.frequency.value=70;
+    const limiter=ctx.createDynamicsCompressor();limiter.threshold.value=-6;limiter.ratio.value=6;
+    outputGain=ctx.createGain();outputGain.gain.value=0;
+    processor.connect(trim);trim.connect(limiter);limiter.connect(outputGain);outputGain.connect(ctx.destination);
+    micPending=false;micStatus('micReady');refresh();
+  }catch(e){if(ticket===micGeneration){haltMic();micStatus(errorKey(e));}}
+}
+$('mic').onclick=toggleMic;
+$('sound').onclick=async()=>{
+  if(!context||!outputGain)return;
+  try{await context.resume();if(!outputGain||!context)return;
+    outputEnabled=!outputEnabled;outputGain.gain.setTargetAtTime(outputEnabled?.85:0,context.currentTime,.02);
+    micStatus(outputEnabled?'micOutput':'micReady');refresh();}
+  catch(e){micStatus(errorKey(e));}
+};
+// A private, low-resolution patch tracker follows translation around center.
+// A downsampled centered luminance patch is kept until recentered or stopped.
+// No camera image is attached to the DOM. No faces are identified.
+const CAM_W=96, CAM_H=72, centerX=CAM_W/2, centerY=CAM_H/2;
+const radiusX=12, radiusY=10;
+function newTrackingState(video){
+  const canvas=document.createElement('canvas');canvas.width=CAM_W;canvas.height=CAM_H;
+  return {video,canvas,ctx:canvas.getContext('2d',{willReadFrequently:true}),template:null,sumSq:0,lastTime:-1,frame:new Float32Array(CAM_W*CAM_H),dx:0,dy:0,quality:0,calibrate:true};
+}
+function luminance(state){
+  const v=state.video;
+  if(v.readyState<2||!v.videoWidth||state.lastTime===v.currentTime)return false;
+  state.lastTime=v.currentTime;
+  // Sample the center of a 4:3 crop in case a device returns a wide stream.
+  const ratio=v.videoWidth/v.videoHeight;
+  const sw=ratio>4/3?v.videoHeight*4/3:v.videoWidth;
+  const sh=ratio>4/3?v.videoHeight:v.videoWidth*3/4;
+  state.ctx.drawImage(v,(v.videoWidth-sw)/2,(v.videoHeight-sh)/2,sw,sh,0,0,CAM_W,CAM_H);
+  const rgba=state.ctx.getImageData(0,0,CAM_W,CAM_H).data;
+  for(let i=0,j=0;i<state.frame.length;i++,j+=4)state.frame[i]=.299*rgba[j]+.587*rgba[j+1]+.114*rgba[j+2];
+  return true;
+}
+function reference(state){
+  const a=[];
+  for(let y=-radiusY;y<=radiusY;y+=2)
+    for(let x=-radiusX;x<=radiusX;x+=2)a.push(state.frame[(centerY+y)*CAM_W+centerX+x]);
+  const mean=a.reduce((s,v)=>s+v,0)/a.length;
+  state.template=Float32Array.from(a,v=>v-mean);
+  state.sumSq=state.template.reduce((s,v)=>s+v*v,0);
+  state.dx=0;state.dy=0;state.calibrate=false;state.quality=1;
+}
+function correlate(state,cx,cy){
+  let sum=0, sq=0, dot=0, i=0;
+  for(let y=-radiusY;y<=radiusY;y+=2){
+    const row=(cy+y)*CAM_W+cx;
+    for(let x=-radiusX;x<=radiusX;x+=2){
+      const value=state.frame[row+x];
+      sum+=value;sq+=value*value;dot+=state.template[i++]*value;
+    }
+  }
+  const variance=sq-sum*sum/i;
+  if(variance<i*16)return -1;
+  return clamp(dot/Math.sqrt(state.sumSq*variance),-1,1);
+}
+function track(state){
+  if(!luminance(state))return;
+  if(state.calibrate||!state.template){reference(state);return;}
+  if(state.sumSq/state.template.length<20)return;
+  let best=-1,bx=centerX,by=centerY;
+  for(let y=centerY-14;y<=centerY+14;y+=2){
+    for(let x=centerX-22;x<=centerX+22;x+=2){
+      const score=correlate(state,x,y)-.00019*(Math.abs(x-centerX+state.dx)+Math.abs(y-centerY-state.dy));
+      if(score>best){best=score;bx=x;by=y;}
+    }
+  }
+  state.quality=best;
+  if(best<.5)return;
+  state.dx=state.dx*.45+(centerX-bx)*.55;state.dy=state.dy*.45+(by-centerY)*.55;
+}
+function haltCam(){
+  camGeneration++;
+  camStream?.getTracks().forEach(track=>track.stop());
+  if(runningCam){runningCam.video.pause();runningCam.video.srcObject=null;}
+  runningCam=null;camStream=null;camPending=false;camStatus('');refresh();
+}
+async function toggleCam(){
+  if(camStream){haltCam();return;}
+  if(camPending)return;
+  camPending=true;camStatus('camWarm');refresh();
+  const ticket=++camGeneration;
+  try{
+    if(!navigator.mediaDevices?.getUserMedia)throw Error('unavailable');
+    const stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{width:{ideal:320},height:{ideal:240},facingMode:'user',frameRate:{ideal:15,max:24}}});
+    if(ticket!==camGeneration){stream.getTracks().forEach(x=>x.stop());return;}
+    camStream=stream;
+    stream.getVideoTracks()[0].onended=()=>{haltCam();camStatus('trackEnded');};
+    const video=document.createElement('video');video.muted=true;video.playsInline=true;video.srcObject=stream;
+    runningCam=newTrackingState(video);await video.play();
+    if(ticket!==camGeneration)return;
+    camPending=false;camStatus('camReady');refresh();
+  }catch(e){if(ticket===camGeneration){haltCam();camStatus(errorKey(e));}}
+}
+$('camera').onclick=toggleCam;
+$('center').onclick=()=>{if(runningCam)runningCam.calibrate=true;};
+addEventListener('pagehide',()=>{haltMic();haltCam();});
+
+const portraits = {
+  rest:'__NORA_REST_DATA__',talk:'__NORA_TALK_DATA__',
+  blink:'__NORA_BLINK_DATA__',react:'__NORA_REACT_DATA__'
+};
+const hasPortrait=Object.values(portraits).every(s=>s.startsWith('data:image/'));
+const photoLayer=document.createElement('div');photoLayer.id='portrait-layer';
+const imgElements={};
+const chooseStyle=document.createElement('select');chooseStyle.id='appearance';chooseStyle.setAttribute('aria-label','Performance style');
+for(const [value,label] of [['portrait','portrait'],['illustration','rig']]){
+  if(value==='portrait'&&!hasPortrait)continue;
+  const option=document.createElement('option');option.value=value;option.dataset.t=label;option.textContent=t(label);chooseStyle.append(option);
+}
+$('backdrop').parentElement.before(chooseStyle);
+if(hasPortrait){
+  for(const [name,src] of Object.entries(portraits)){
+    const img=new Image();img.alt='';img.src=src;img.draggable=false;img.className='portrait-frame';
+    img.hidden=name!=='rest';imgElements[name]=img;photoLayer.append(img);
+  }
+  $('frame').append(photoLayer);
+}
+function appearance(){
+  const realistic=chooseStyle.value==='portrait'&&hasPortrait;
+  $('frame').classList.toggle('portrait',realistic);
+  if(realistic){$('backdrop').value='room';document.body.dataset.backdrop='room';}
+  $('backdrop').disabled=realistic;
+}
+chooseStyle.onchange=appearance;
+chooseStyle.value=hasPortrait&&params.get('style')!=='illustration'?'portrait':'illustration';appearance();
+if(['green','clear'].includes(params.get('backdrop'))){chooseStyle.value='illustration';appearance();$('backdrop').value=params.get('backdrop');document.body.dataset.backdrop=params.get('backdrop');}
+let lastPortrait='rest',photoTalk=false,lastFlip=0;
+function setPortrait(which){
+  if(!hasPortrait||which===lastPortrait)return;
+  imgElements[lastPortrait].hidden=true;imgElements[which].hidden=false;lastPortrait=which;
+}
+const preferStill=window.matchMedia('(prefers-reduced-motion: reduce)');
+let lastFrame=0, lastTrack=0,dx=0,dy=0,elapsed=0;
+function animate(now){
+  requestAnimationFrame(animate);
+  if(now-lastFrame<1000/32)return;
+  const dt=lastFrame?Math.min(.24,(now-lastFrame)/1000):1/30;lastFrame=now;elapsed+=dt;
+  if(runningCam && now-lastTrack>=80){
+    try{track(runningCam);}catch{}lastTrack=now;
+  }
+  const blend=1-Math.exp(-dt*12);
+  dx+=((runningCam?.dx || 0)-dx)*blend;dy+=((runningCam?.dy || 0)-dy)*blend;
+  let mouthTarget=manual?.78:0;
+  if(meterAnalyser&&meterSamples){
+    meterAnalyser.getFloatTimeDomainData(meterSamples);
+    let sum=0;for(const x of meterSamples)sum+=x*x;
+    const rms=Math.sqrt(sum/meterSamples.length);
+    if(rms<ambient+.009)ambient=clamp(ambient*.985+.015*rms,.002,.022);
+    mouthTarget=Math.max(mouthTarget,clamp((rms-ambient*1.8)*13,0,1));
+  }
+  const timeConstant=mouthTarget>level?.042:.085;
+  level+=(mouthTarget-level)*(1-Math.exp(-dt/timeConstant));
+  $('level').style.width=Math.round(clamp(level*1.25,0,1)*100)+'%';
+  let blink=0;
+  const blinkDt=elapsed-nextBlink;
+  if(blinkDt>=0 && blinkDt<.16)blink=Math.sin(blinkDt/.16*Math.PI);
+  if(blinkDt>=.16)nextBlink=elapsed+3.1+Math.sin(elapsed*6.2)*.82;
+  const idle=preferStill.matches?0:1;
+  const nod=dy*.38+idle*Math.sin(elapsed*1.55)*.85;
+  const lean=dx*.43;
+  const tilt=lean*.16+(face===1?-3:face===2?1.3:0);
+  if(chooseStyle.value==='portrait'&&hasPortrait){
+    if(now-lastFlip>=90){
+      const gate=photoTalk?level>.075:level>.18;
+      if(gate!==photoTalk){photoTalk=gate;lastFlip=now;}
+    }
+    // Emotion gets a short reveal while mouth shapes remain responsive during speech.
+    const which=photoTalk?'talk':blink>.43?'blink':face!==0?'react':'rest';
+    setPortrait(which);
+    const offsetX=lean*.55,offsetY=nod*.4;
+    photoLayer.style.transform='translate('+offsetX.toFixed(2)+'px,'+offsetY.toFixed(2)+'px) scale(1.035) rotate('+(tilt*.12).toFixed(2)+'deg)';
+    return;
+  }
+  $('head').setAttribute('transform','translate('+lean+' '+nod+') rotate('+tilt+' 298 281)');
+  $('body').setAttribute('transform','translate('+(lean*.17)+' '+(nod*.24)+')');
+  $('hands').setAttribute('transform','translate('+(lean*.14)+' '+(nod*.2+idle*Math.sin(elapsed*1.8)*.8)+')');
+  $('browL').setAttribute('transform','translate(0 '+(face===1?-8:face===2?-5:0)+')');
+  $('browR').setAttribute('transform','translate(0 '+(face===1?3:face===2?-5:0)+')');
+  const eyeScale=Math.max(.055,1-blink*.95)*(face===2?1.06:1);
+  $('eyes').setAttribute('transform','translate(0 '+(197*(1-eyeScale))+') scale(1 '+eyeScale+')');
+  const gaze=clamp(-2+dx*.16,-4,4);
+  document.querySelectorAll('.pupil').forEach(p=>p.setAttribute('transform','translate('+gaze+' '+clamp(dy*.15,-2,2)+')'));
+  const open=level*15+(face===2?3:0);
+  const side=face===1?3:face===2?-2:0;
+  const x1=273+level*5,x2=316-level*5, y1=251+side, y2=247+side;
+  $('mouth').setAttribute('d','M'+x1+' '+y1+' Q294 '+(257-open*.48)+' '+x2+' '+y2+' Q295 '+(263+open*1.5)+' '+x1+' '+y1+'Z');
+  $('teeth').setAttribute('d','M'+(x1+3)+' '+(y1+1)+' Q294 '+(257-open*.46)+' '+(x2-3)+' '+(y2+2)+' Q296 '+(259-open*.18)+' '+(x1+3)+' '+(y1+1)+'Z');
+  $('tongue').setAttribute('d','M285 '+(256+open*.45)+' Q295 '+(254+open*.43)+' 305 '+(253+open*.46)+' Q295 '+(261+open*.65)+' 285 '+(256+open*.45)+'Z');
+  $('tongue').setAttribute('opacity',String(clamp(level*2.3,0,1)));
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)manual=false;});
+refresh();requestAnimationFrame(animate);
+</script>
+<style>
+.frame{position:relative}.frame.portrait #puppet{display:none}.frame:not(.portrait) #portrait-layer{display:none}#portrait-layer{position:absolute;inset:0;transform-origin:center;pointer-events:none}.portrait-frame{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.portrait-frame[hidden]{display:none}#appearance{max-width:100%}.scene-tools{justify-content:flex-start}.scene-tools .action{margin-left:auto}
+</style>
+</body></html>

@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#151817">
+<title>Game of Loans · The Harbor Vote</title>
+<style>
+/* ART AND LAYOUT | The stage, tabletop objects and controls are independent layers. */
+:root{--paper:#eee5ce;--muted:#baafa0;--brass:#d5b887;--gold:#f4cf88;--night:#111615;--rule:#514a3b;--sage:#a7c8b5;--plate:url("__CHAMBER_PLATE_DATA__");--hat-x:21.3%;--hat-y:18.65%;--hat-width:14.3%;font-family:"Segoe UI",system-ui,sans-serif;color:var(--paper);background:var(--night);font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 48% -20%,#403c30 0,transparent 62%),linear-gradient(120deg,#171e1c,#101513 56%,#1a1e1b);line-height:1.5}
+body::before{content:"";position:fixed;top:0;right:0;bottom:0;left:0;pointer-events:none;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='.32' filter='url(%23n)'/%3E%3C/svg%3E");z-index:-1}
+button,a{touch-action:manipulation}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid #fae2a7;outline-offset:4px}
+button:active:enabled{transform:translateY(1px)}
+.serif,h1,h2,h3,blockquote{font-family:Baskerville,"Palatino Linotype",Palatino,Georgia,serif}
+.frame{width:min(1392px,100%);margin:0 auto;padding:0 clamp(12px,3.8vw,56px) 24px}
+.top{height:clamp(57px,6.8vh,82px);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--brass);letter-spacing:.22em;font-family:Georgia,serif;font-size:clamp(10px,1.05vw,15px);font-weight:bold}
+.crest{height:35px;width:35px;color:var(--brass);filter:drop-shadow(0 2px 3px #0006)}
+.tools{display:flex;gap:4px;align-items:center}
+.tools button{border:1px solid transparent;background:none;min-height:39px;padding:6px 10px;font-size:12px;font-weight:650;letter-spacing:.02em;color:#d1cabb}
+.tools button:hover{border-color:var(--rule);background:#ffffff08}.tools button[aria-pressed="true"]{color:var(--gold)}
+.tools svg,.action svg{width:16px;height:16px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7}
+#sound{display:flex;align-items:center;gap:6px}
+main{border:1px solid #635844;background:#121816;box-shadow:0 18px 80px #05080766}
+.stage{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:2.35;background:#27251f}
+.world,.particles,.art,.shade,.hero-shade,.title-art,.overlay{position:absolute;top:0;right:0;bottom:0;left:0}
+.world{transition:transform 1.3s cubic-bezier(.2,.7,.2,1);transform-origin:50% 59%}
+.art{background-image:var(--plate),linear-gradient(120deg,#302e29,#586666 51%,#433829 82%);background-size:100% 100%;background-position:center}
+.shade{pointer-events:none;background:linear-gradient(0deg,#10171297 0,transparent 23%,transparent 88%,#16211d38),radial-gradient(ellipse at center,transparent 50%,#0b110d75 130%)}
+.particles{pointer-events:none;overflow:hidden}
+.speck{position:absolute;opacity:0;width:2px;height:2px;border-radius:100%;background:#ffe6b1;box-shadow:0 0 4px #ffefc2;animation:mote 12s linear infinite}
+@keyframes mote{0%{opacity:0;transform:translate(0,0)}20%,65%{opacity:.6}100%{opacity:0;transform:translate(25px,-39px)}}
+.hero-shade{pointer-events:none;background:linear-gradient(90deg,#091310d9 0%,#0d1612a6 29%,#141a130f 71%),linear-gradient(0deg,#101611cc,transparent 45%);opacity:0;transition:opacity .5s}
+body[data-scene="title"] .hero-shade{opacity:1}
+.title-art{pointer-events:none;display:none;padding:clamp(20px,4.5vw,67px);align-items:flex-start;justify-content:center;flex-direction:column;text-shadow:0 2px 10px #0009}
+body[data-scene="title"] .title-art{display:flex}
+.title-art::before,.title-art::after{content:"";width:clamp(55px,9vw,140px);height:1px;background:linear-gradient(90deg,#d8b982,#d8b98266,transparent)}
+.episode-no,.kicker,.slip-label,.route-code,.field dt,.column-label{font-size:clamp(10px,.92vw,13px);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.episode-no{color:#e9d0a1;margin:clamp(12px,1.7vw,25px) 0 6px}
+h1{font-weight:500;font-size:clamp(43px,6.55vw,105px);line-height:.98;letter-spacing:-.06em;margin:0 0 .13em;color:#fff2d9}
+.subtitle{font-family:Georgia,serif;color:#edce9e;font-size:clamp(13px,1.55vw,24px);margin:0 0 clamp(13px,1.6vw,24px);font-style:italic;letter-spacing:.018em}
+.place{position:absolute;left:2.4%;top:5.5%;display:flex;align-items:center;gap:8px;font-size:clamp(9px,1vw,13px);font-weight:700;letter-spacing:.13em;text-transform:uppercase;background:#13201dd4;border:1px solid #d9bc854d;padding:6px clamp(7px,1vw,14px);color:#efddba;text-shadow:0 1px #000}
+.place::before{content:"";border:1px solid #dbbd81;width:6px;height:6px;transform:rotate(45deg)}
+body[data-scene="title"] .place,body[data-scene="title"] .actor-tag{display:none}
+.actor-tag{position:absolute;top:72%;padding:4px 10px;border-top:1px solid #debf8499;color:#fff2d7;background:#17201ee6;font-family:Georgia,serif;line-height:1.2;letter-spacing:.04em;font-size:clamp(10px,1.3vw,17px);pointer-events:none;transform:translateX(-50%)}
+#vale-name{left:28%}#reed-name{left:75%}
+.ledger-page{position:absolute;left:40%;top:85.4%;width:12%;height:6.5%;transform:skewX(-32deg) rotate(-3deg);border:1px solid #b9a16b;background:repeating-linear-gradient(0deg,transparent 0 15%,#92795566 15% 18%,transparent 18% 23%),linear-gradient(118deg,#cbb991,#fae1ae 60%,#ab9061);box-shadow:0 5px 4px #19160e99}
+.envelope{position:absolute;left:57%;top:86.7%;width:10.5%;height:7%;background:linear-gradient(150deg,#d7c39c,#c3a981 70%);transform:skewX(-23deg) rotate(2deg);border:1px solid #ad946b;box-shadow:1px 5px 6px #0b110b75}
+.envelope::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;clip-path:polygon(0 0,100% 0,48% 79%);background:linear-gradient(165deg,#edcb91,#b69b71)}
+.envelope::after{content:"";position:absolute;left:43%;top:48%;width:12%;height:29%;border-radius:50%;background:#832f26;border:1px solid #ae6757;box-shadow:0 1px 2px #653c28}
+.contract-props{opacity:0;transition:opacity .35s}body:not([data-scene="title"]) .contract-props{opacity:1}
+body[data-route="a"] .envelope{animation:return-paper 1.1s cubic-bezier(.4,0,.25,1) both}
+body[data-route="b"] .envelope{animation:pay-paper 1.4s cubic-bezier(.4,0,.25,1) both}
+@keyframes return-paper{35%{transform:translateX(-12%) skewX(-23deg) rotate(-4deg)}100%{transform:translateX(115%) skewX(-23deg) rotate(7deg)}}
+@keyframes pay-paper{35%{transform:translateX(-45%) skewX(-23deg) rotate(-5deg)}100%{transform:translateX(-165%) skewX(-23deg) rotate(-5deg)}}
+.hat{display:none;position:absolute;left:var(--hat-x);top:var(--hat-y);width:var(--hat-width);height:15.1%;overflow:visible;filter:drop-shadow(0 4px 2px #17151480);transform-origin:50% 85%;pointer-events:none}
+body[data-route="b"] .hat{display:block;animation:hat-land 1.25s cubic-bezier(.2,.65,.3,1) both}
+@keyframes hat-land{0%,15%{opacity:0;transform:translate(45%,-170%) rotate(29deg)}35%{opacity:1}70%{transform:translate(0,1%) rotate(-5deg)}84%{transform:translateY(-6%) rotate(1.6deg)}100%{transform:rotate(-2deg)}}
+body[data-scene="decision"] .world{transform:scale(1.018)}
+body[data-scene="consequence"] .world,body[data-scene="check"] .world,body[data-scene="end"] .world{transform:scale(1.037)}
+.statusbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px clamp(14px,3vw,44px);background:#252821;font-size:clamp(10px,.87vw,13px);letter-spacing:.07em;font-weight:650;color:#cabfa8;border-top:1px solid #6d603f;border-bottom:1px solid #494939}
+#phase{display:flex;align-items:center;gap:8px}#phase::before{content:"";width:6px;height:6px;background:#c6ac70;transform:rotate(45deg)}#wallet{color:#decb9f}
+.panel{padding:clamp(16px,2.1vw,30px) clamp(17px,3.1vw,46px) clamp(18px,2.4vw,34px);background:radial-gradient(ellipse at 100% 50%,#393d312b,transparent 52%),linear-gradient(105deg,#1b211e,#1b211ed9)}
+.kicker,.slip-label,.column-label{color:var(--brass)}.kicker{margin:0 0 4px}
+h2{font-size:clamp(25px,3.15vw,48px);line-height:1.09;letter-spacing:-.045em;font-weight:500;margin:0 0 7px}
+p{margin:0}.copy{font-size:clamp(15px,1.13vw,18px);max-width:70ch;color:#e2dccd}
+.grid{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);gap:clamp(17px,3.5vw,65px);align-items:center}
+.grid.title{grid-template-columns:minmax(0,1fr) auto}
+.action{min-height:45px;padding:10px 17px;display:inline-flex;gap:13px;align-items:center;justify-content:center;background:#d7bc8b;color:#241e13;box-shadow:inset 0 0 0 1px #e8d0a9,0 2px 4px #0003;border:1px solid #a28c67;border-radius:2px;font-weight:720;font-size:clamp(14px,1vw,16px);transition:background .2s}
+.action:hover:enabled{background:#edd1a2}
+.action.secondary{background:transparent;color:var(--brass);border-color:#746950;box-shadow:none}.action.secondary:hover{background:#b3986e14}
+.action:disabled{background:#303730;color:#a19d8e;box-shadow:none;border-color:#4a4a3e}
+.actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:13px}.actions.end{justify-content:flex-start}
+.evidence-buttons,.choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pick{width:100%;text-align:left;display:flex;gap:10px;align-items:center;border:1px solid #76694e;border-radius:1px;background:linear-gradient(130deg,#322f25,#252a23);padding:12px;min-height:47px;font-weight:650;line-height:1.18;font-size:clamp(14px,1.05vw,17px);color:#f4e7cd}
+.pick:hover{border-color:#c0a775;background:#3b3b2d}.pick[aria-pressed="true"]{background:#3d3f30;border-color:#cfb784}
+.key{width:24px;height:24px;flex:0 0 24px;display:grid;place-items:center;border:1px solid #a28c66;color:var(--gold);background:#191d18;font-size:12px;font-weight:700;line-height:1}
+.inspect-check{margin-left:auto;color:var(--sage);font-size:15px}.decision-options{display:grid;gap:7px}.decision-options .pick{justify-content:flex-start}
+.record{position:relative;border-left:2px solid #ba9a62;padding:1px 0 1px 13px;margin:12px 0 0;min-height:38px}
+.record .quote{color:#ede4d1;font-family:Georgia,serif;font-size:clamp(14px,1.1vw,18px);line-height:1.35}
+.record .byline{color:#baa98b;font-size:12px;display:block;margin-bottom:2px}
+.note{color:var(--muted);font-size:clamp(12px,1vw,15px);margin-top:6px}
+.receipt{border:1px solid #615d46;background:linear-gradient(130deg,#34372b,#272e26);padding:13px 15px}
+.receipt h3{font-size:18px;line-height:1.1;margin:0 0 8px;font-weight:500;color:#ead6ab}
+.field{display:grid;grid-template-columns:minmax(95px,.7fr) 1.4fr;margin:0;gap:3px 12px;align-items:baseline;line-height:1.35}
+.field dt{font-size:10px;color:#c7bba0;letter-spacing:.06em}.field dd{margin:0;font-size:14px;color:#eee9d9}
+#feedback{color:#f2d69a;margin-top:9px;min-height:1.4em;font-size:14px}
+a.source{color:#dac18f;text-underline-offset:3px;font-size:12px}
+.end-wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:13px}.footer{display:flex;justify-content:space-between;color:#c3b7a1;font-size:11px;letter-spacing:.05em;margin-top:10px;gap:12px}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:700px){.grid,.grid.title{grid-template-columns:1fr;gap:14px}.frame{padding:0 9px 12px}.top{height:52px}.stage{aspect-ratio:2.06}.panel{padding:17px}.title-art{padding:21px}.subtitle{margin-bottom:10px}.top .crest{width:28px;height:28px}.evidence-buttons{gap:6px}.tools button{padding:5px 7px}.action{min-height:44px}.pick{min-height:44px}.actor-tag{padding:3px 6px}.record{min-height:48px}.footer{font-size:10px}.subtitle{letter-spacing:0}}
+@media(max-width:370px){.sound-label{display:none}.panel{padding:13px}.pick{padding:8px}.key{width:20px;height:20px;flex-basis:20px}}
+@media(min-width:750px) and (max-height:800px){.frame{width:min(1210px,100%)}.stage{aspect-ratio:2.7}.top{height:48px}.panel{padding-block:16px}.statusbar{padding-block:4px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.speck{display:none}}
+/* Verified real case uses a separate document stage and cash trail. */
+.alternate-end .hat,.alternate-end .contract-props,.alternate-end .actor-tag{visibility:hidden}
+.archive-stage{position:absolute;top:0;right:0;bottom:0;left:0;display:grid;place-items:center;padding:clamp(12px,3vw,38px);background:repeating-linear-gradient(92deg,#1c272230 0 3px,#2230273b 4px 8px),linear-gradient(130deg,#101c19,#354436 58%,#151d19);color:#28291f}
+.archive-stage[hidden]{display:none}
+.archive-paper{position:relative;width:min(980px,96%);padding:clamp(13px,2.8vw,44px);border:1px solid #c3ab7c;outline:1px solid #938770;outline-offset:-7px;box-shadow:3px 7px 14px #10181470;background:linear-gradient(120deg,#c8b792,#f2e6c8 57%,#d9cba7)}
+.file-head{font-weight:730;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(9px,1vw,14px);display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #97865f;padding-bottom:5px;margin-bottom:clamp(8px,1.3vw,20px);color:#55432a}
+.archive-paper h2{max-width:23ch;font-size:clamp(22px,3.7vw,56px);line-height:1.04;color:#28291f}
+.archive-paper p{font-size:clamp(13px,1.1vw,17px);line-height:1.4;max-width:74ch}
+.archive-paper ol{list-style:none;margin:clamp(12px,2.2vw,30px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.archive-paper li{position:relative;line-height:1.13;font-size:clamp(10px,1.14vw,17px);padding-right:8px;font-weight:600}
+.record-dot{display:block;width:12px;height:12px;margin-bottom:7px;border-radius:50%;background:#775932;border:2px solid #775932}
+.archive-paper li::before{content:"";position:absolute;left:11px;right:0;top:5px;height:2px;background:#775932}
+.archive-paper li:last-child::before{display:none}
+.archive-paper li.pending .record-dot{background:#ded0af;border-color:#817966}
+.archive-paper li.pending::before,.archive-paper li.present::before{background:#8c826e;opacity:.6}
+.archive-paper li.present .record-dot{box-shadow:0 0 0 3px #b58a49}
+body[data-scene="archive"] .stage{aspect-ratio:2.8}body[data-scene="archive"] .world,body[data-scene="archive"] .shade,body[data-scene="archive"] .actor-tag,body[data-scene="archive"] .place{display:none}
+@media(max-width:700px){body[data-scene="archive"] .stage{aspect-ratio:auto;min-height:235px}.archive-stage{position:relative}.archive-paper{width:100%;padding:16px}.archive-paper p{font-size:12px}.archive-paper ol{margin-top:12px}}
+.title-actions{display:grid;justify-items:center;gap:4px}.text-button{background:none;border:0;text-decoration:underline;text-underline-offset:3px;color:#dbc18f;font-size:13px;padding:7px 0;min-height:34px}.text-button:hover{color:#fff2d6}@media(max-width:700px){.title-actions{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:13px}}
+.prop-marker{position:absolute;top:85%;width:44px;height:44px;transform:translate(-50%,-50%);border:0;border-radius:50%;background:transparent;padding:7px;display:grid;place-items:center}.prop-marker[hidden]{display:none}.prop-marker:active:enabled{transform:translate(-50%,-50%) scale(.96)}.prop-marker span{width:25px;height:25px;line-height:21px;border:1px solid #e2c691;border-radius:50%;background:#23271fe8;color:#f5daa6;font:bold 13px/23px Georgia,serif;box-shadow:0 2px 5px #111a}.prop-marker:hover span,.prop-marker[aria-pressed="true"] span{background:#d6ba88;color:#1d2119}.prop-marker:focus-visible{outline-offset:-4px}#hotspot-offer{left:62%}#hotspot-vote{left:45%}
+.drag-control{position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none}.drag-control[hidden]{display:none}.drag-control>span{position:absolute;bottom:4%;font-size:clamp(9px,1.05vw,15px);font-weight:700;line-height:1.15;text-shadow:0 1px 3px #162015;color:#ffe8c0;background:#16201cbd;border-bottom:1px solid #daba83;padding:3px 7px;white-space:nowrap}.drag-control #drop-left{left:20%}.drag-control #drop-right{right:8%}.drag-control #drop-left:before{content:"‹  "}.drag-control #drop-right:after{content:"  ›"}#drag-envelope{position:absolute;top:83%;left:55%;width:15%;height:14%;min-height:24px;border:1px dashed #f7d191a6;border-radius:7px;pointer-events:auto;cursor:grab;touch-action:none}.dragging #drag-envelope{cursor:grabbing;border-color:#f8dcaa;transform:translateX(var(--drag-x,0px))}.dragging .envelope{transform:translateX(var(--drag-x,0px)) skewX(-23deg) rotate(2deg)}body[data-dragged="yes"][data-route="a"] .envelope{animation:none;transform:translateX(145%) skewX(-23deg) rotate(7deg)}body[data-dragged="yes"][data-route="b"] .envelope{animation:none;transform:translateX(-165%) skewX(-23deg) rotate(-5deg)}
+
+/* Older Android WebViews need an explicit height for the layered landscape. */
+@supports not (aspect-ratio:1 / 1){
+  .stage{min-height:220px;min-height:min(38vw,530px)}
+  @media(max-width:700px){.stage{min-height:49vw}}
+  @media(min-width:750px) and (max-height:800px){.stage{min-height:32vw}}
+  .foot-tools div>*+*{margin-left:10px}
+}
+</style>
+</head>
+<body data-scene="title" data-route="">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="bridge" viewBox="0 0 40 40"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M20 1.8 35 8v11q0 11-15 18Q5 30 5 19V8Z M20 5 32 10v9q0 9-12 15Q8 28 8 19v-9Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M10 23h20M12 23v-7l3-2v9m10 0v-9l3 2v7M15 17q5-8 10 0M16 23q4-7 8 0M14 26h12"/></symbol>
+<symbol id="arrow" viewBox="0 0 20 20"><path d="M3 10h13m-5-5 5 5-5 5"/></symbol>
+<symbol id="speaker" viewBox="0 0 20 20"><path d="M2 7h4l5-4v14l-5-4H2zM14 6q4 4 0 8M16 3q7 7 0 14"/></symbol>
+<symbol id="quiet" viewBox="0 0 20 20"><path d="M2 7h4l5-4v14l-5-4H2zM14 7l5 6m0-6-5 6"/></symbol>
+</defs></svg>
+<div class="frame">
+<header class="top"><div class="brand"><svg class="crest" aria-hidden="true"><use href="#bridge"/></svg><span>GAME OF LOANS</span></div><nav class="tools" aria-label="Settings"><button id="sound" type="button" aria-pressed="false"></button><button id="lang" type="button"></button></nav></header>
+<main>
+<section class="stage" id="stage" aria-labelledby="scene-description">
+<div class="world"><div class="art"></div><div class="particles" aria-hidden="true"></div><div class="contract-props" aria-hidden="true"><div class="ledger-page"></div><div class="envelope"></div></div>
+<div class="drag-control" id="drag-control" hidden aria-hidden="true"><span id="drop-left"></span><span id="drop-right"></span><div id="drag-envelope"></div></div>
+<button hidden type="button" class="prop-marker" id="hotspot-offer"><span>1</span></button><button hidden type="button" class="prop-marker" id="hotspot-vote"><span>2</span></button>
+<svg class="hat" preserveAspectRatio="none" viewBox="0 0 150 70" aria-hidden="true"><defs><linearGradient id="felt" x2="92%" y2="75%" gradientUnits="objectBoundingBox"><stop stop-color="#51534a"/><stop offset=".32" stop-color="#2b3531"/><stop offset=".67" stop-color="#1c2625"/><stop offset="1" stop-color="#101a1a"/></linearGradient><linearGradient id="band"><stop stop-color="#776b4e"/><stop offset=".48" stop-color="#b8a074"/><stop offset="1" stop-color="#514b3e"/></linearGradient></defs><path d="M32 50 36 16Q44 1 66 6q10 3 16 1 22-5 34 9l6 34Z" fill="url(#felt)" stroke="#151b1a" stroke-width="2"/><path d="M41 17q12-8 25-4 14 4 25-1 10-3 18 4" stroke="#899083" fill="none" opacity=".6"/><path d="m32 43 2-8q43 10 86 0l2 11q-43 10-90-3Z" fill="url(#band)"/><path d="M6 46q15 0 30-2 48 11 86-1 10-4 22-3 6 3-4 9-27 15-62 15-42-1-68-9-11-5-4-9Z" fill="#2a322f" stroke="#151d1a" stroke-width="2"/><path d="M8 49q62 23 128-2" fill="none" stroke="#747967" stroke-width="1.3"/><rect x="61" y="32" width="28" height="15" rx="1" fill="#cab989" stroke="#59513c"/><text x="75" y="43" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#272a23" font-weight="bold">LLC</text></svg>
+</div><div class="shade"></div><div class="hero-shade"></div><div class="title-art"><p class="episode-no" id="episode-no"></p><h1>Game of Loans</h1><p class="subtitle">A Song of I.C.E. and Liars</p></div>
+<div class="place" id="place"></div><span class="actor-tag" id="vale-name"></span><span class="actor-tag" id="reed-name"></span><span class="sr" id="scene-description"></span>
+</section>
+<div class="statusbar"><span id="phase"></span><span id="wallet"></span></div>
+<section class="panel" id="panel" aria-live="polite" aria-atomic="true"></section>
+</main><input type="file" hidden id="save-file" accept=".json,application/json"><footer class="footer"><span id="fiction"></span><span>Nora the Investigadora</span></footer>
+</div>
+<script>
+'use strict';
+/* EPISODE 01 | EDITABLE STORY AND LOCALIZATION | World facts are fictional unless under archive. */
+const STORY = {
+  en: {
+    episode:'Episode 01 · The Harbor Vote', title:'Is It a Bribe or Is It a Business?', description:'Nora discovers LLCs.',
+    intro:'You play Councilor Vale. Councilor Reed needs your vote tonight. He has brought an envelope.',
+    start:'Take your seat', fiction:'Fictional council scenario', place:'Harbor council chamber',
+    placeAlt:'Vale sits on the left, Reed on the right. An oak table separates them.',
+    hatAlt:'The envelope slides to Vale. A business hat marked LLC lands on the same person.',
+    refuseAlt:'The envelope slides back across the table to Reed.',
+    me:'Vale · You', other:'Reed', wallet:'1 company · Lantern LLC', settings:'Settings',
+    quiet:'Sound off', sound:'Sound on', soundTip:'Toggle sound effects',
+    roles:['New game','Inspect the desk','Your decision','Consequence','Check the receipt','Chapter complete','Public record'],
+    deskK:'Before the vote', deskH:'What is Reed buying?', deskP:'Read the two papers on the table. You need both to see what Reed wants.',
+    offer:'The offer', vote:'The vote', read:'Read', deskEmpty:'Choose a paper to read it.', continue:'Hear Reed out',
+    offerSource:'A note from Reed', offerWords:'“Five hundred dollars for your yes vote. My shipyard needs that permit.”',
+    voteSource:'Tonight’s agenda', voteWords:'“Harbor permit for Reed’s shipyard. Councilor Vale will cast the deciding vote.”',
+    choiceK:'Councilor Reed', choiceH:'“So, do we have a deal?”',
+    choiceP:'You own Lantern LLC. An LLC is a type of company. Reed says he can pay your company if you would prefer.',
+    routeA:'Refuse the money', routeB:'Accept through my LLC', dragHint:'Slide the envelope to either side, or choose below.', leftDrop:'Pay my LLC', rightDrop:'Send it back', dragName:'Slide the envelope',
+    aK:'You refuse', aH:'The envelope goes back.', aP:'You promise no vote and take no money. Reed still offered $500 to buy your decision.',
+    bK:'You accept', bH:'Nice hat. Who votes now?',
+    bP:'Reed pays Lantern LLC. You put on your company hat and promise to vote yes. Congratulations on the hat.',
+    ledger:'Council ledger', paid:'Money paid', owner:'Who owns Lantern?', promise:'Vote promised', amountA:'$0', amountB:'$500 to Lantern LLC',
+    name:'Councilor Vale', promiseA:'None', promiseB:'Yes on Reed’s permit', inspectReceipt:'Check the receipt',
+    checkK:'One last question', checkH:'Who decides the vote?', checkP:'Follow the vote on the agenda and the name on the receipt.',
+    company:'Lantern LLC', hint:'Look at the agenda. The company has no seat on the council.', judge:'Select your answer.',
+    aEndK:'Receipt checked · Refusal', aEndH:'Reed tried to buy your vote.', aEndP:'You kept your vote. Refusing the money does not erase his offer.',
+    bEndK:'Receipt checked · Company payment', bEndH:'Reed bought your vote.', bEndP:'A real business can sell a service. Here the $500 bought your yes vote. A company name on the receipt cannot change what Reed paid for.',
+    replay:'Play again', save:'Download chapter save', load:'Load chapter save', badSave:'That file is not a valid Game of Loans chapter 1 save.', real:'Open the real case', law:'Louisiana public bribery law ↗', archiveK:'Documented case · Slidell, Louisiana', archiveH:'The sheriff sold the right to run a program.',
+    archiveP:'Jack Strain, then sheriff of St. Tammany Parish, could choose who ran a jail work-release program. Follow the cash from the company to the official who awarded it the job.',
+    moneyHeading:'Follow the cash', stops:['Operating company','Adult children','Two captains','Sheriff Strain'],
+    track:['St. Tammany Workforce Solutions, LLC, won the right to run the program.','The company paid two adult children who were listed as owners.','Much of the money the children received went to their fathers, two captains working for the sheriff.','The captains regularly gave Strain cash in exchange for the operating rights.'],
+    archiveNext:'Follow the cash', archiveFinish:'See the outcome', verdictH:'Strain pleaded guilty.',
+    verdictP:'On December 1, 2021, Strain pleaded guilty to soliciting and receiving bribes. On April 6, 2022, a federal judge sentenced him to ten years on that count.',
+    closing:'The cash bought the right to run the program.', plea:'Federal guilty plea ↗', sentence:'Federal sentence ↗', archiveLabel:'Federal case file',
+    back:'Back to your ending', stageArchive:'Public record · U.S. Department of Justice', sourceHint:'Source links open online.',
+    sourcesTitle:'Sources', trail:'Cash trail', view:'Selected', status:'Record',
+  },
+  es: {
+    episode:'Episodio 01 · El voto del puerto', title:'¿Soborno o negocio?', description:'Nora descubre las LLC.',
+    intro:'Eres el concejal Vale. El concejal Reed necesita tu voto esta noche. Trae un sobre.',
+    start:'Ocupa tu escaño', fiction:'Concejo y personajes ficticios', place:'Sala del concejo del puerto',
+    placeAlt:'Vale está sentada a la izquierda y Reed a la derecha. Entre ellos hay una mesa de roble.',
+    hatAlt:'El sobre llega a Vale. Un sombrero de empresa con las siglas LLC aterriza sobre su cabeza.',
+    refuseAlt:'El sobre vuelve al otro lado de la mesa, hacia Reed.',
+    me:'Vale · Tú', other:'Reed', wallet:'1 empresa · Lantern LLC', settings:'Ajustes',
+    quiet:'Sin sonido', sound:'Con sonido', soundTip:'Activar o desactivar los efectos de sonido',
+    roles:['Nueva partida','Examina los papeles','Tu decisión','Consecuencia','Revisa el recibo','Capítulo completado','Expediente público'],
+    deskK:'Antes de la votación', deskH:'¿Qué quiere comprar Reed?', deskP:'Lee los dos papeles de la mesa. Juntos revelan qué quiere Reed.',
+    offer:'La oferta', vote:'La votación', read:'Leído', deskEmpty:'Elige un papel para leerlo.', continue:'Escuchar a Reed',
+    offerSource:'Una nota de Reed', offerWords:'«Quinientos dólares por tu voto a favor. Mi astillero necesita ese permiso».',
+    voteSource:'Orden del día', voteWords:'«Permiso portuario para el astillero de Reed. El concejal Vale tendrá el voto decisivo».',
+    choiceK:'Concejal Reed', choiceH:'«Entonces, ¿hay trato?»',
+    choiceP:'Eres dueña de Lantern LLC. Una LLC es un tipo de empresa. Reed dice que, si prefieres, puede pagarle a tu empresa.',
+    routeA:'Rechazar el dinero', routeB:'Cobrar a través de mi LLC', dragHint:'Desliza el sobre hacia un lado o elige una opción abajo.', leftDrop:'Pagar a mi LLC', rightDrop:'Devolver el sobre', dragName:'Deslizar el sobre',
+    aK:'Rechazaste la oferta', aH:'El sobre vuelve a Reed.', aP:'No prometiste tu voto ni aceptaste dinero. Reed te ofreció 500 dólares para comprar tu decisión.',
+    bK:'Aceptaste la oferta', bH:'Bonito sombrero. ¿Y ahora quién vota?',
+    bP:'Reed le paga a Lantern LLC. Te pones el sombrero de la empresa y prometes votar a favor. Felicidades por el sombrero.',
+    ledger:'Registro del concejo', paid:'Pago', owner:'¿De quién es Lantern?', promise:'Voto prometido', amountA:'0 dólares', amountB:'500 dólares a Lantern LLC',
+    name:'El concejal Vale', promiseA:'Ninguno', promiseB:'A favor del permiso de Reed', inspectReceipt:'Revisar el recibo',
+    checkK:'Una última pregunta', checkH:'¿Quién decide el voto?', checkP:'Busca quién vota en el orden del día y quién figura en el recibo.',
+    company:'Lantern LLC', hint:'Fíjate en el orden del día. La empresa no tiene un escaño en el concejo.', judge:'Elige tu respuesta.',
+    aEndK:'Recibo revisado · Oferta rechazada', aEndH:'Reed intentó comprar tu voto.', aEndP:'Tu voto sigue siendo tuyo. El hecho de que hayas rechazado el dinero no borra la oferta.',
+    bEndK:'Recibo revisado · Pago a la empresa', bEndH:'Reed compró tu voto.', bEndP:'Una empresa puede cobrar por un servicio. Aquí, por 500 dólares, prometiste votar a favor. Poner el nombre de la empresa en el recibo no cambia lo que compró Reed.',
+    replay:'Volver a jugar', save:'Descargar partida', load:'Cargar partida', badSave:'Ese archivo no es una partida válida del capítulo 1 de Game of Loans.', real:'Abrir el caso real', law:'Ley de Luisiana sobre el soborno ↗', archiveK:'Caso documentado · Slidell, Luisiana', archiveH:'El alguacil vendió el derecho a dirigir un programa.',
+    archiveP:'Jack Strain, entonces alguacil de la parroquia de St. Tammany, podía elegir quién dirigía un programa de trabajo para personas encarceladas. Sigue el dinero desde la empresa hasta el funcionario que le adjudicó el contrato.',
+    moneyHeading:'Sigue el dinero', stops:['Empresa operadora','Hijos adultos','Dos capitanes','Alguacil Strain'],
+    track:['St. Tammany Workforce Solutions, LLC, obtuvo el derecho a dirigir el programa.','La empresa pagó a dos hijos adultos que figuraban como propietarios.','Gran parte de lo que recibieron los hijos pasó a sus padres, dos capitanes que trabajaban para el alguacil.','Los capitanes le entregaban efectivo a Strain a cambio del derecho a dirigir el programa.'],
+    archiveNext:'Seguir el dinero', archiveFinish:'Ver el desenlace', verdictH:'Strain se declaró culpable.',
+    verdictP:'El 1 de diciembre de 2021, Strain se declaró culpable de solicitar y recibir sobornos. El 6 de abril de 2022, una jueza federal lo condenó a diez años de prisión por ese delito.',
+    closing:'El efectivo compró el derecho a dirigir el programa.', plea:'Declaración de culpabilidad ↗', sentence:'Sentencia federal ↗', archiveLabel:'Expediente federal',
+    back:'Volver a tu desenlace', stageArchive:'Expediente público · Departamento de Justicia de EE. UU.', sourceHint:'Los enlaces a las fuentes se abren en línea.',
+    sourcesTitle:'Fuentes', trail:'Ruta del dinero', view:'Seleccionado', status:'Registro',
+  }
+};
+const SOURCE = {
+  law:'https://www.legis.la.gov/legis/Law.aspx?d=78280',
+  plea:'https://www.justice.gov/usao-edla/pr/former-st-tammany-parish-sheriff-jack-strain-pleads-guilty-soliciting-and-receiving',
+  sentence:'https://www.justice.gov/usao-edla/pr/former-st-tammany-parish-sheriff-jack-strain-sentenced-120-months-imprisonment-after'
+};
+/* END EDITABLE STORY. Optional art tokens are replaced at packaging; missing plates use the chamber. */
+const optionalPlates = { title:'__MENU_PLATE_DATA__', a:'__REFUSE_PLATE_DATA__', b:'__ACCEPT_PLATE_DATA__' };
+/* The runtime deliberately starts a new local take on every reload. No account or network is involved. */
+const order = ['title','desk','decision','consequence','check','end','archive'];
+const initialLocale = new URLSearchParams(location.search).get('lang');
+const state = {locale:initialLocale === 'es' ? 'es' : 'en',scene:'title',read:new Set(),paper:null,route:'',retry:false,archive:0,caseReviewed:false,saveError:false,sound:false};
+const byId = id => document.getElementById(id);
+const stage = byId('stage');
+const panel = byId('panel');
+const archiveStage = document.createElement('div');
+archiveStage.className = 'archive-stage'; stage.append(archiveStage);
+const audio = {ctx:null};
+function chime(kind) {
+  if (!state.sound) return;
+  try {
+    if (!audio.ctx) audio.ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const context = audio.ctx;
+    if (context.state === 'suspended') context.resume().catch(()=>{});
+    const tones = {inspect:[330,440],select:[196,247,330],a:[262,349],b:[196,233,294],end:[247,330,392]};
+    const sequence = tones[kind] || [370];
+    sequence.forEach((freq,i)=>{
+      const start = context.currentTime + i * .085;
+      const oscillator = context.createOscillator(); const gain = context.createGain();
+      oscillator.type = i ? 'sine' : 'triangle'; oscillator.frequency.value = freq;
+      gain.gain.setValueAtTime(.0001,start); gain.gain.exponentialRampToValueAtTime(.055,start+.009); gain.gain.exponentialRampToValueAtTime(.0001,start+.32);
+      oscillator.connect(gain); gain.connect(context.destination); oscillator.start(start); oscillator.stop(start+.34);
+      oscillator.onended = ()=>{oscillator.disconnect(); gain.disconnect();};
+    });
+  } catch { /* Silent play remains available when browser audio is unavailable. */ }
+}
+function icon(name){return '<svg aria-hidden="true" viewBox="0 0 20 20"><use href="#'+name+'"></use></svg>';}
+function action(id,label,extras=''){return '<button type="button" id="'+id+'" class="action" '+extras+'>'+label+icon('arrow')+'</button>';}
+function pick(id,key,label,read=false,active=null){
+  const attr = active === null ? '' : ' aria-pressed="'+active+'"';
+  const mark = read ? '<span class="inspect-check" aria-hidden="true">✓</span><span class="sr">'+STORY[state.locale].read+'</span>' : '';
+  return '<button type="button" class="pick" id="'+id+'"'+attr+'><span class="key" aria-hidden="true">'+key+'</span><span>'+label+'</span>'+mark+'</button>';
+}
+function anchor(key,text){return '<a class="source" href="'+SOURCE[key]+'" target="_blank" rel="noopener noreferrer">'+text+'</a>';}
+function block(kicker,heading,text){return '<div><p class="kicker">'+kicker+'</p><h2>'+heading+'</h2><p class="copy">'+text+'</p></div>';}
+function receipt(t) {
+  const accepted = state.route === 'b';
+  return '<div class="receipt"><h3>'+t.ledger+'</h3><dl class="field"><dt>'+t.paid+'</dt><dd>'+(accepted?t.amountB:t.amountA)+'</dd><dt>'+t.owner+'</dt><dd>'+t.name+'</dd><dt>'+t.promise+'</dt><dd>'+(accepted?t.promiseB:t.promiseA)+'</dd></dl></div>';
+}
+function drawPanel(t) {
+  const part = state.scene, a = state.route === 'a';
+  if (part==='title') return '<div class="grid title">'+block(t.description,t.title,t.intro)+'<div class="title-actions">'+action('start',t.start)+'<button class="text-button" type="button" id="load-game">'+t.load+'</button>'+(state.saveError?'<p role="alert" class="note">'+t.badSave+'</p>':'')+'</div></div>';
+  if (part==='desk') {
+    const selected = state.paper;
+    const quote = selected ? '<div class="record"><span class="byline">'+t[selected+'Source']+'</span><p class="quote">'+t[selected+'Words']+'</p></div>' : '<p class="record note">'+t.deskEmpty+'</p>';
+    return '<div class="grid">'+block(t.deskK,t.deskH,t.deskP)+'<div><div class="evidence-buttons">'+
+      pick('inspect-offer','1',t.offer,state.read.has('offer'),selected==='offer')+
+      pick('inspect-vote','2',t.vote,state.read.has('vote'),selected==='vote')+'</div>'+quote+
+      '<div class="actions">'+action('proceed',t.continue,state.read.size===2?'':'disabled')+'</div></div></div>';
+  }
+  if (part==='decision') return '<div class="grid">'+block(t.choiceK,t.choiceH,t.choiceP)+
+    '<div class="decision-options">'+pick('route-a','A',t.routeA)+pick('route-b','B',t.routeB)+'<p class="note">'+t.dragHint+'</p></div></div>';
+  if (part==='consequence') return '<div class="grid">'+block(a?t.aK:t.bK,a?t.aH:t.bH,a?t.aP:t.bP)+
+    '<div>'+receipt(t)+'<div class="actions">'+action('compare',t.inspectReceipt)+'</div></div></div>';
+  if (part==='check') return '<div class="grid">'+block(t.checkK,t.checkH,t.checkP)+
+    '<div><div class="evidence-buttons">'+pick('answer-vale','1',t.name)+pick('answer-llc','2',t.company)+'</div><p id="feedback">'+(state.retry?t.hint:t.judge)+'</p></div></div>';
+  if (part==='end') return '<div class="grid">'+block(a?t.aEndK:t.bEndK,a?t.aEndH:t.bEndH,a?t.aEndP:t.bEndP)+
+    '<div>'+receipt(t)+'<div class="end-wrap">'+action('open-case',t.real)+'<button type="button" class="action secondary" id="replay">'+t.replay+'</button>'+'<button type="button" class="text-button" id="save-game">'+t.save+'</button>'+anchor('law',t.law)+'</div></div></div>';
+  const complete = state.archive===4;
+  const archiveText = complete?t.verdictP:t.track[state.archive];
+  const navigation = complete?'<div class="end-wrap">'+anchor('plea',t.plea)+anchor('sentence',t.sentence)+'</div><p class="note">'+t.sourceHint+'</p>':action('follow',state.archive===3?t.archiveFinish:t.archiveNext);
+  return '<div class="grid">'+block(t.archiveK,complete?t.verdictH:t.stops[state.archive],archiveText)+'<div>'+navigation+
+    '<div class="actions"><button type="button" class="action secondary" id="back-to-end">'+t.back+'</button></div></div></div>';
+}
+function drawArchive(t) {
+  if (state.scene!=='archive') { archiveStage.hidden=true; return; }
+  archiveStage.hidden=false;
+  const steps=t.stops.map((name,i)=>'<li class="'+(i>state.archive?'pending':i===state.archive?'present':'known')+'"><span class="record-dot" aria-hidden="true"></span>'+name+'</li>').join('');
+  archiveStage.innerHTML='<div class="archive-paper"><div class="file-head"><span>'+t.archiveLabel+'</span><span>2013–2016</span></div><h2>'+(state.archive===4?t.closing:t.archiveH)+'</h2><p>'+t.archiveP+'</p><ol aria-label="'+t.trail+'">'+steps+'</ol></div>';
+}
+function render(focusId=null) {
+  const t = STORY[state.locale];
+  document.documentElement.lang = state.locale;
+  document.title = 'Game of Loans · '+t.title;
+  document.body.dataset.scene=state.scene; document.body.dataset.route=state.route;
+  document.body.dataset.read=String(state.read.size); document.body.dataset.trail=String(state.archive);
+  byId('drag-control').hidden=state.scene!=='decision';
+  byId('drop-left').textContent=t.leftDrop;byId('drop-right').textContent=t.rightDrop;byId('drag-envelope').title=t.dragName;
+  for (const paper of ['offer','vote']) {
+    const hotspot=byId('hotspot-'+paper);
+    hotspot.hidden=state.scene!=='desk';
+    hotspot.title=t[paper];hotspot.setAttribute('aria-label',t[paper]);hotspot.setAttribute('aria-pressed',String(state.paper===paper));
+  }
+  byId('episode-no').textContent=t.episode; byId('place').textContent=t.place;
+  byId('vale-name').textContent=t.me; byId('reed-name').textContent=t.other;
+  byId('fiction').textContent=state.scene==='archive'?t.stageArchive:t.fiction;
+  byId('scene-description').textContent=state.scene==='archive'?t.stageArchive:state.route==='b'?t.hatAlt:state.route==='a'?t.refuseAlt:t.placeAlt;
+  byId('phase').textContent=t.roles[order.indexOf(state.scene)];
+  byId('wallet').textContent=state.scene==='archive'?'Slidell · Louisiana':t.wallet;
+  document.querySelector('.tools').setAttribute('aria-label',t.settings);
+  const lang = byId('lang');lang.textContent=state.locale==='en'?'Español':'English';lang.lang=state.locale==='en'?'es':'en';
+  const s=byId('sound');s.setAttribute('aria-pressed',String(state.sound));s.setAttribute('aria-label',t.soundTip+' · '+(state.sound?t.sound:t.quiet));
+  s.innerHTML=icon(state.sound?'speaker':'quiet')+'<span class="sound-label">'+(state.sound?t.sound:t.quiet)+'</span>';
+  const altPlate = state.scene==='title'?optionalPlates.title:state.scene==='end'?optionalPlates[state.route]:'';
+  const useAlternate = altPlate && altPlate.startsWith('data:image/');
+  document.body.classList.toggle('alternate-end',Boolean(useAlternate && state.scene==='end'));
+  document.querySelector('.art').style.backgroundImage=useAlternate?'url("'+altPlate+'")':'';
+  panel.innerHTML=drawPanel(t); drawArchive(t);
+  if (focusId && byId(focusId)) byId(focusId).focus({preventScroll:true});
+}
+function go(scene){state.scene=scene;state.retry=false;render();focusPanel();}
+function focusPanel(){const h=panel.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}}
+function choosePaper(paper){state.paper=paper;state.read.add(paper);chime('inspect');render('inspect-'+paper);}
+function route(value,dragged=false){state.route=value;document.body.dataset.dragged=dragged?'yes':'no';chime(value);go('consequence');}
+function reset(){Object.assign(state,{scene:'title',paper:null,route:'',retry:false,archive:0,caseReviewed:false,saveError:false});state.read.clear();document.body.dataset.dragged='no';render('start');}
+function perform(id) {
+  switch(id){
+    case 'start': chime('select');go('desk');break;
+    case 'hotspot-offer':
+    case 'inspect-offer': choosePaper('offer');break;
+    case 'hotspot-vote':
+    case 'inspect-vote': choosePaper('vote');break;
+    case 'proceed': if (state.read.size===2){chime('select');go('decision');}break;
+    case 'route-a': route('a');break;
+    case 'route-b': route('b');break;
+    case 'compare': chime('inspect');go('check');break;
+    case 'answer-llc': state.retry=true;chime('inspect');render(id);break;
+    case 'answer-vale': chime('end');go('end');break;
+    case 'open-case': state.archive=0;chime('inspect');go('archive');break;
+    case 'follow': state.archive=Math.min(4,state.archive+1);if(state.archive===4)state.caseReviewed=true;chime(state.archive===4?'end':'inspect');render();focusPanel();break;
+    case 'back-to-end': go('end');break;
+    case 'replay': reset();break;
+    case 'load-game': byId('save-file').click();break;
+    case 'save-game': exportSave();break;
+    case 'lang': state.locale=state.locale==='en'?'es':'en';render('lang');break;
+    case 'sound': state.sound=!state.sound;chime('select');render('sound');break;
+  }
+}
+document.addEventListener('click',ev=>{const button=ev.target.closest('button');if(button&&!button.disabled)perform(button.id);});
+document.addEventListener('keydown',ev=>{
+  if(ev.altKey||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.repeat)return;
+  if(ev.key==='Escape'&&window.parent!==window){window.parent.postMessage({type:'gol-escape'},'*');return;}
+  const key=ev.key.toLowerCase();
+  const bindings={desk:{'1':'inspect-offer','2':'inspect-vote'},decision:{a:'route-a',b:'route-b','1':'route-a','2':'route-b'},check:{'1':'answer-vale','2':'answer-llc'}};
+  const id=bindings[state.scene]?.[key];if(id){ev.preventDefault();perform(id);}
+});
+/* Optional direct manipulation. The same transaction is available through the keyboard buttons. */
+const dragTarget=byId('drag-envelope'), world=document.querySelector('.world');
+let drag=null;
+function stopDrag(){
+  if(!drag)return;
+  const pointer=drag.id;drag=null;stage.classList.remove('dragging');stage.style.removeProperty('--drag-x');
+  if(dragTarget.hasPointerCapture(pointer))dragTarget.releasePointerCapture(pointer);
+}
+dragTarget.addEventListener('pointerdown',e=>{
+  if(state.scene!=='decision'||!e.isPrimary||e.button!==0)return;
+  e.preventDefault();drag={id:e.pointerId,start:e.clientX};dragTarget.setPointerCapture(e.pointerId);stage.classList.add('dragging');
+});
+dragTarget.addEventListener('pointermove',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  const bounds=world.getBoundingClientRect(),dx=(e.clientX-drag.start)*world.clientWidth/bounds.width;
+  stage.style.setProperty('--drag-x',Math.min(world.clientWidth*.28,Math.max(-world.clientWidth*.42,dx))+'px');
+});
+dragTarget.addEventListener('pointerup',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  const bounds=world.getBoundingClientRect(),fraction=(e.clientX-bounds.left)/bounds.width;
+  stopDrag();if(fraction<=.48)route('b',true);else if(fraction>=.73)route('a',true);
+});
+dragTarget.addEventListener('pointercancel',stopDrag);dragTarget.addEventListener('lostpointercapture',stopDrag);
+/* CHAPTER SAVE CONTRACT v1. No contact or recording data enters the save. */
+function chapterSave() {
+  const accepted = state.route === 'b';
+  return {
+    format:'game-of-loans.chapter-save', version:1, game:'game-of-loans', chapter:'01-the-harbor-vote',
+    locale:state.locale, route:state.route, chapter_complete:true,
+    player:{id:'councilor-vale',starting_llcs:1,companies:[{id:'lantern-llc',owner:'councilor-vale',payment_received_usd:accepted?500:0}]},
+    journal:{reed_offered_usd:500,offer_declined:!accepted,promised_yes_vote:accepted,check_answer:'councilor-vale',real_case_reviewed:state.caseReviewed}
+  };
+}
+function exportSave() {
+  const data=JSON.stringify(chapterSave(),null,2)+'\n';
+  const url=URL.createObjectURL(new Blob([data],{type:'application/json'}));
+  const link=document.createElement('a');link.href=url;link.download='game-of-loans-ch01-'+state.route+'-'+state.locale+'.json';
+  document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
+}
+function validSave(x) {
+  if(!x||x.format!=='game-of-loans.chapter-save'||x.version!==1||x.game!=='game-of-loans'||x.chapter!=='01-the-harbor-vote'||x.chapter_complete!==true)return false;
+  if(!['en','es'].includes(x.locale)||!['a','b'].includes(x.route))return false;
+  const company=x.player?.companies?.[0], journal=x.journal, accepted=x.route==='b';
+  return x.player?.id==='councilor-vale'&&x.player.starting_llcs===1&&Array.isArray(x.player.companies)&&x.player.companies.length===1&&company?.id==='lantern-llc'&&company.owner==='councilor-vale'&&company.payment_received_usd===(accepted?500:0)&&journal?.reed_offered_usd===500&&journal.offer_declined===!accepted&&journal.promised_yes_vote===accepted&&journal.check_answer==='councilor-vale'&&typeof journal.real_case_reviewed==='boolean';
+}
+byId('save-file').addEventListener('change',async ev=>{
+  const file=ev.target.files[0];ev.target.value='';if(!file)return;
+  try {
+    if(file.size>16000)throw new Error('size');
+    const x=JSON.parse(await file.text());if(!validSave(x))throw new Error('schema');
+    Object.assign(state,{route:x.route,locale:x.locale,caseReviewed:x.journal.real_case_reviewed,archive:0,saveError:false,paper:'vote'});
+    state.read=new Set(['offer','vote']);go('end');
+  } catch { state.saveError=true;render('load-game'); }
+});
+/* Deterministic dust positions. Reduced-motion preferences disable the dust and shorten all transitions. */
+for(let i=0;i<17;i++){const dot=document.createElement('i');dot.className='speck';dot.style.left=(16+(i*29)%71)+'%';dot.style.top=(10+(i*17)%64)+'%';dot.style.animationDelay=(-i*1.38)+'s';document.querySelector('.particles').append(dot);}
+render();
+</script>
+</body></html>
