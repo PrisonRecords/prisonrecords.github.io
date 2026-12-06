@@ -1,12 +1,60 @@
 # PrisonRecords — Multistate and Federal Accountability Investigation
 
-A public-records investigation of detention economics, government spending, corporate ownership, contracts and oversight across multiple states and the federal government. The legislative inventory covers eight state legislatures and the U.S. Congress nationwide. Louisiana parish records provide detailed case studies within that broader investigation. Documented financial relationships are distinguished from unresolved questions.
+[Español](Map/Site/README.es.md) · [Public website](https://prisonrecords.github.io/) · [Interactive map](Map/map.html)
 
-## Trump administration, ICE and federal-state funding
+A person loses freedom when they are detained. A government agency or contractor may receive money for the time that person is held. PrisonRecords follows this money from federal and state decisions to local institutions and private businesses, then asks what the public can actually verify.
 
-The federal investigation examines Donald Trump's administration, immigration detention policy, and U.S. Immigration and Customs Enforcement (ICE) funding and contracting. It follows public money across federal agencies, state and local governments, and private operators, examining corporate ownership, public financial disclosures, legislative decisions and oversight. The investigation separates appropriations and contract obligations from actual payments, and documented relationships from unresolved questions.
+## 1. Washington expands detention
 
-[Trump administration and federal executive records](Law/Federal%20executive/README.md) · [Executive actions and laws](Law/Federal%20executive/Laws%20and%20executive%20actions/README.md) · [ICE funding and contracts](Pipeline/ICE%20and%20federal%20funding/README.md) · [State and federal evidence registers](Map/government-data/index.html)
+On January 20, 2025, Donald Trump directed DHS to use detention to the fullest extent allowed by law. Congress then provided **$45 billion** in additional ICE detention funding, available through September 2029. ICE reported about **$10 billion committed** by the end of fiscal year 2026. Those commitments are promises to pay, not proof that all the money was paid. A November 2026 Government Accountability Office (GAO) report found that the spending plan lacked adequate detail and had not kept pace with changes.
+
+[Executive order](https://www.govinfo.gov/content/pkg/DCPD-202500132/html/DCPD-202500132.htm) · [2025 funding law](https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf#page=288) · [GAO, November 2026](https://files.gao.gov/reports/GAO-27-108665/index.html) · [Federal evidence](Law/Federal%20executive/Budgets%20and%20contracts/README.md)
+
+## 2. Follow the money through the contract
+
+ICE can pay a public agency that then pays a private operator. In Jena, Louisiana, audited district accounts show ICE revenue and corresponding GEO expenditures. The district also recorded $2.68 million in administrative fees from GEO between 2010 and 2025. In the separate 2026 England Authority agreement, the contract describes how federal revenue is to reach a private LLC, but the executed federal agreement and matched payment records have not been located. We know the planned route; the final amounts still need evidence.
+
+[Jena accounts](Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/index.html) · [England Authority review](Parishes/Rapides%20Parish/Alexandria%20Staging%20Facility/England%20authority%20contract%20review/index.html) · [ICE funding](Pipeline/ICE%20and%20federal%20funding/README.md)
+
+[![Evidence-map screenshot: public funding, local administration, operator and separately reported campaign contributions. The map does not establish that public payments financed those contributions.](Map/Site/assets/home/map-catahoula-trace.png)](Map/map.html#view=Catahoula+%7C+ICE%2C+the+sheriff+and+the+campaign)
+
+*Evidence-map screenshot: public funding, local administration, operator and separately reported campaign contributions. The map does not establish that public payments financed those contributions.*
+
+## 3. Detention creates financial incentives
+
+When a contract pays by the day, more days of detention can mean more revenue. Other contracts guarantee payment even when space is unused. A federal inspector general found that ICE paid over $8.5 million for unused space at Richwood in 2021–22. This predates the 2025 funding law: the incentive existed before the expansion. Families can also pay for phone calls and store purchases. In November 2024, Union Parish commissioners approved a $320,890.53 transfer from institutional welfare funds toward operating costs. Those funds are distinct from the money held in individual accounts.
+
+[Richwood inspector general report](https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=20) · [Union vote](https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf) · [Union account records](Parishes/Union%20Parish/Union%20Parish%20Prison%20-%20Detention%20Center/Commissary%20and%20inmate%20accounts/README.md)
+
+[![Evidence-map screenshot: the town’s reported detention receipts and the federal finding about unused space.](Map/Site/assets/home/map-richwood-v2.png)](Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
+
+*Evidence-map screenshot: the town’s reported detention receipts and the federal finding about unused space.*
+
+## 4. Separate companies, separate books
+
+An LLC is a separate legal business. It can operate legitimately. A prison operator, management company, phone provider and commissary supplier can have separate contracts and accounts. At Richwood, court records describe centralized payroll and bill payment involving LaSalle Management; dated government records identify service providers. A public audit may show what the jail paid without showing what a related company earned or what owners eventually received. Ownership, payments and profit must be proved separately.
+
+[Ownership and related-party records](LLCs/Contracting%20and%20related%20parties/index.html)
+
+[![Evidence-map screenshot: corporate relationships in telephone and commissary services. A company connection is not itself a payment.](Map/Site/assets/home/map-phones.png)](Map/map.html#view=Phones+%26+commissary)
+
+*Evidence-map screenshot: corporate relationships in telephone and commissary services. A company connection is not itself a payment.*
+
+## 5. Who checks the decisions?
+
+The government authorizes the spending and is also responsible for enforcing the contracts. In 2021, GAO reported that contract monitors interviewed in eight of twelve ICE field offices raised concerns about their ability to oversee contracts independently. The investigation examines executive decisions, state laws, lawmakers, financial disclosures, public contracts and campaign funding to test whether safeguards work. It covers eight state legislatures and the federal congressional roster nationwide; the Louisiana cases provide detailed examples. A campaign contribution or disclosed business interest alone does not prove improper influence.
+
+[GAO oversight findings](https://www.gao.gov/products/gao-21-149) · [Federal actions](Law/Federal%20executive/README.md) · [Government evidence registers](Map/government-data/index.html) · [Legal safeguards](Law/Louisiana/Laws%20and%20executive%20actions/index.html)
+
+[![Existing evidence diagram: public authorization, separate accounts and oversight. The routes must be checked against actual financial records.](Map/Site/assets/home/public-money-routes-20261206.svg)](Map/map.html#view=04+%7C+Law%2C+procurement%2C+oversight+and+litigation)
+
+*Existing evidence diagram: public authorization, separate accounts and oversight. The routes must be checked against actual financial records.*
+
+## 6. Where the trail stops
+
+**Authorization is not accountability.** A vote can approve a contract without revealing every later payment, cost, or distribution. The records establish large spending commitments, specific payments, financial incentives and documented oversight weaknesses. They do not establish that most federal detention money vanished or that a financial incentive caused any particular arrest or sentence. The next step is to match the approved agreement to the invoice, cleared payment, receiving ledger and final use. This is about public money and the people whose liberty is at stake.
+
+[Open the interactive evidence map](Map/map.html) · [Evidence questions](Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/index.html) · [Seven connected mechanisms](Map/records/mechanisms/model.html)
 
 ## Repository folders
 
@@ -21,7 +69,12 @@ The federal investigation examines Donald Trump's administration, immigration de
 
 [Repository structure](Map/Publication%20records/Repository%20structure.md) · [Previous public edition](Map/Publication%20records/Previous%20public%20edition.md)
 
----
+The Louisiana parish files are detailed case studies within a wider multistate and federal investigation.
+
+<details>
+<summary>Detailed case files and additional evidence</summary>
+
+The detailed figures and case studies below remain available. Each belongs to its own date, entity and accounting basis.
 
 ## Explore the investigation
 
@@ -83,6 +136,8 @@ In Richwood, the town’s accounts show its share of detention revenue. In Jacks
 [Parishes](Parishes/README.md) · [LLCs](LLCs/README.md) · [Players](Players/README.md) · [Law](Law/README.md) · [Pipeline](Pipeline/README.md) · [Map](Map/README.md) · [Trilium](Trilium/README.md) · [Videos](Videos/README.md)
 
 [Seven mechanisms](https://prisonrecords.github.io/Map/records/mechanisms/model.html) · [CSV](https://prisonrecords.github.io/Map/relationship-review.csv) · [XLSX](Parishes/Parish-Evidence-Review.xlsx)
+
+</details>
 
 ## Three published episodes
 

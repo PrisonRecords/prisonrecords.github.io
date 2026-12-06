@@ -1,12 +1,71 @@
 # PrisonRecords — Investigación multiestatal y federal sobre la rendición de cuentas
 
-Investigación basada en registros públicos sobre la economía de la detención, el gasto gubernamental, la propiedad empresarial, los contratos y la supervisión en varios estados y a nivel federal. El inventario legislativo abarca ocho legislaturas estatales y el Congreso de Estados Unidos en su conjunto. Los expedientes de las parroquias de Luisiana aportan estudios de caso detallados dentro de esta investigación más amplia. Se distinguen las relaciones financieras documentadas de las cuestiones pendientes.
+[English](../../README.md) · [Sitio público](https://prisonrecords.github.io/Map/Site/es.html) · [Mapa interactivo](../map.html)
 
-## Administración de Trump, ICE y financiación federal y estatal
+Una persona pierde su libertad cuando es detenida. Una institución pública o empresa puede recibir dinero por el tiempo que permanece bajo custodia. PrisonRecords sigue ese dinero desde las decisiones federales y estatales hasta las instituciones locales y empresas privadas, y examina qué puede comprobar el público.
 
-La investigación federal examina la administración de Donald Trump, la política de detención migratoria y la financiación y contratación del Servicio de Inmigración y Control de Aduanas de Estados Unidos (ICE). Sigue el dinero público entre organismos federales, gobiernos estatales y locales y operadores privados, con especial atención a la propiedad empresarial, las declaraciones financieras públicas, las decisiones legislativas y la supervisión. Distingue las asignaciones presupuestarias y las obligaciones contractuales de los pagos efectivos, y las relaciones documentadas de las cuestiones pendientes.
+## 1. Washington amplía la detención
 
-[Administración de Trump y poder ejecutivo federal](../../Law/Federal%20executive/README.md) · [Acciones ejecutivas y leyes](../../Law/Federal%20executive/Laws%20and%20executive%20actions/README.md) · [Financiación y contratos de ICE](../../Pipeline/ICE%20and%20federal%20funding/README.md) · [Registros estatales y federales](../government-data/index.html)
+El 20 de enero de 2025, Donald Trump ordenó al Departamento de Seguridad Nacional utilizar la detención en la medida permitida por la ley. El Congreso asignó después **45.000 millones de dólares** adicionales a la detención de ICE, disponibles hasta septiembre de 2029. ICE declaró alrededor de **10.000 millones de dólares comprometidos** al terminar el ejercicio fiscal 2026. Un compromiso es una obligación de pago, no una prueba de que todo el dinero se haya pagado. En noviembre de 2026, la Oficina de Rendición de Cuentas del Gobierno (GAO) señaló que el plan de gasto carecía de detalles adecuados y no reflejaba los cambios a tiempo.
+
+[Orden ejecutiva](https://www.govinfo.gov/content/pkg/DCPD-202500132/html/DCPD-202500132.htm) · [Ley de financiación de 2025](https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf#page=288) · [GAO, noviembre de 2026](https://files.gao.gov/reports/GAO-27-108665/index.html) · [Documentos federales](../../Law/Federal%20executive/Budgets%20and%20contracts/README.md)
+
+## 2. El dinero pasa por los contratos
+
+ICE puede pagar a una institución pública que después paga a una empresa privada. En Jena, Luisiana, las cuentas auditadas del distrito muestran ingresos de ICE y los gastos correspondientes de GEO. El distrito también registró 2,68 millones de dólares en honorarios administrativos de GEO entre 2010 y 2025. En el convenio separado de England Authority de 2026 se describe cómo deben llegar los ingresos federales a una LLC privada, pero aún no se han localizado el acuerdo federal firmado ni los registros de los pagos correspondientes. Se conoce la ruta prevista; faltan pruebas de los importes efectivos.
+
+[Cuentas de Jena](../../Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/es.html) · [Revisión de England Authority](../../Parishes/Rapides%20Parish/Alexandria%20Staging%20Facility/England%20authority%20contract%20review/es.html) · [Financiación de ICE](../../Pipeline/ICE%20and%20federal%20funding/README.md)
+
+[![Captura del mapa de pruebas: financiación pública, administración local, operador y aportes de campaña declarados por separado. No demuestra que los pagos públicos financiaran esos aportes.](../../Map/Site/assets/home/map-catahoula-trace.png)](../../Map/map.html#view=Catahoula+%7C+ICE%2C+the+sheriff+and+the+campaign)
+
+*Captura del mapa de pruebas: financiación pública, administración local, operador y aportes de campaña declarados por separado. No demuestra que los pagos públicos financiaran esos aportes.*
+
+## 3. La detención crea incentivos económicos
+
+Si un contrato paga por día, más días de detención pueden significar más ingresos. Otros contratos garantizan pagos incluso por plazas vacías. Un inspector general federal determinó que ICE pagó más de 8,5 millones de dólares por espacio sin utilizar en Richwood durante 2021–22. Esto ocurrió antes de la ley de financiación de 2025. Las familias también pueden pagar llamadas y compras en la tienda. En noviembre de 2024, la comisión de Union Parish aprobó transferir 320.890,53 dólares del fondo institucional de bienestar a gastos de funcionamiento. Ese fondo es distinto del dinero de las cuentas individuales.
+
+[Informe sobre Richwood](https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=20) · [Votación de Union](https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf) · [Cuentas de Union](../../Parishes/Union%20Parish/Union%20Parish%20Prison%20-%20Detention%20Center/Commissary%20and%20inmate%20accounts/README.md)
+
+[![Captura del mapa de pruebas: ingresos de detención declarados por el municipio y hallazgo federal sobre plazas vacías.](../../Map/Site/assets/home/map-richwood-v2.png)](../../Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
+
+*Captura del mapa de pruebas: ingresos de detención declarados por el municipio y hallazgo federal sobre plazas vacías.*
+
+## 4. Empresas separadas, cuentas separadas
+
+Una LLC es una empresa con personalidad jurídica propia. Puede operar legítimamente. El operador de una cárcel, la empresa administradora y los proveedores de telefonía y tienda pueden tener contratos y cuentas distintos. En Richwood, los documentos judiciales describen la gestión centralizada de nóminas y facturas por LaSalle Management; los documentos oficiales identifican a los proveedores. Una auditoría pública puede indicar cuánto pagó una cárcel sin revelar cuánto ganó otra empresa relacionada ni cuánto recibieron sus propietarios. La propiedad, los pagos y las ganancias requieren pruebas diferentes.
+
+[Propiedad empresarial y operaciones vinculadas](../../LLCs/Contracting%20and%20related%20parties/index.html)
+
+[![Captura del mapa de pruebas: relaciones empresariales en los servicios de telefonía y tienda. Una relación empresarial no equivale a un pago.](../../Map/Site/assets/home/map-phones.png)](../../Map/map.html#view=Phones+%26+commissary)
+
+*Captura del mapa de pruebas: relaciones empresariales en los servicios de telefonía y tienda. Una relación empresarial no equivale a un pago.*
+
+## 5. ¿Quién controla las decisiones?
+
+El gobierno autoriza el gasto y también debe exigir el cumplimiento de los contratos. En 2021, GAO informó que supervisores de contratos entrevistados en ocho de doce oficinas de ICE manifestaron preocupaciones sobre su independencia. La investigación examina decisiones ejecutivas, leyes estatales, legisladores, declaraciones financieras, contratos públicos y financiación electoral para comprobar si funcionan los controles. Abarca ocho legislaturas estatales y el Congreso federal en su conjunto; Luisiana aporta casos detallados. Un aporte de campaña o una participación empresarial declarada no demuestra por sí solo una influencia indebida.
+
+[Hallazgos de GAO sobre supervisión](https://www.gao.gov/products/gao-21-149) · [Acciones federales](../../Law/Federal%20executive/README.md) · [Registros gubernamentales](../../Map/government-data/index.html) · [Controles legales](../../Law/Louisiana/Laws%20and%20executive%20actions/index.html)
+
+[![Diagrama de pruebas existente: autorización pública, cuentas separadas y supervisión. Cada ruta debe contrastarse con los registros de los pagos.](../../Map/Site/assets/home/public-money-routes-20261206-es.svg)](../../Map/map.html#view=04+%7C+Law%2C+procurement%2C+oversight+and+litigation)
+
+*Diagrama de pruebas existente: autorización pública, cuentas separadas y supervisión. Cada ruta debe contrastarse con los registros de los pagos.*
+
+## 6. Dónde termina el rastro
+
+**Autorizar no equivale a rendir cuentas.** Una votación puede aprobar un contrato sin revelar todos los pagos, costes o distribuciones posteriores. Los documentos establecen grandes compromisos de gasto, pagos concretos, incentivos económicos y deficiencias de supervisión. No demuestran que haya desaparecido la mayor parte del dinero federal ni que un incentivo económico haya causado una detención o sentencia particular. El siguiente paso es cotejar el convenio aprobado, la factura, el pago efectuado, la cuenta receptora y el uso final. Se trata del dinero público y de las personas cuya libertad está en juego.
+
+[Abrir el mapa interactivo](../../Map/map.html) · [Documentos pendientes](../../Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/es.html) · [Siete mecanismos conectados](../../Map/records/mechanisms/model-es.html)
+
+## Carpetas del repositorio y documentación
+
+[Parishes](../../Parishes/README.md) · [LLCs](../../LLCs/README.md) · [Players](../../Players/README.md) · [Law](../../Law/README.md) · [Pipeline](../../Pipeline/README.md) · [Map](../../Map/README.md) · [Trilium](../../Trilium/README.md) · [Videos](../../Videos/README.md)
+
+Los expedientes de Luisiana son estudios de caso dentro de una investigación multiestatal y federal más amplia.
+
+<details>
+<summary>Expedientes detallados y pruebas adicionales</summary>
+
+Las cifras y los estudios de caso detallados siguen disponibles. Cada uno tiene su propia fecha, entidad y base contable.
 
 [Expedientes de las parroquias de Luisiana — cuaderno y estructura de archivos](../../Trilium/README.md) · [Open the notebook / Abrir el cuaderno](../../Trilium/index.html)
 
@@ -66,6 +125,8 @@ En Richwood se puede medir cuánto recibió el municipio. En Jackson se puede le
 [Parishes](../../Parishes/README.md) · [LLCs](../../LLCs/README.md) · [Players](../../Players/README.md) · [Law](../../Law/README.md) · [Pipeline](../../Pipeline/README.md) · [Map](../README.md) · [Trilium](../../Trilium/README.md) · [Videos](../../Videos/README.md)
 
 [Siete mecanismos](https://prisonrecords.github.io/Map/records/mechanisms/model-es.html) · [CSV](https://prisonrecords.github.io/Map/relationship-review.csv) · [XLSX](../../Parishes/Parish-Evidence-Review.xlsx)
+
+</details>
 
 ## Tres episodios publicados
 
