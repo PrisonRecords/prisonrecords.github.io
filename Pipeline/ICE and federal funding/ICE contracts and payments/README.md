@@ -45,3 +45,8 @@ The CSVs give page and worksheet locators, the government or signed source, the 
 - [Original reports and exhibit-page index](Jena-sources.csv)
 
 [Jena contract terms and 16 annual accounts](../../Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/index.html)
+
+
+## Tests for the next payment record
+
+[Eight priority payment tests](Priority%20payment%20tests.csv) · [97 source rows](Source%20and%20timing%20tests.csv) · [Source verification register](Source%20verification%20register.csv)

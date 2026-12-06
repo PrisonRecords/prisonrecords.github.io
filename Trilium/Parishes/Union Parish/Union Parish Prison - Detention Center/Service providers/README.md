@@ -60,3 +60,17 @@ The November minutes distinguish authority to negotiate from a completed contrac
 - The proposal would have HomeWAV and NCIC bear their own attorney fees and HomeWAV pay reinstallation costs. The commission expressly required final approval and signatures for a binding settlement. [PDF p. 2](https://uppj.org/wp-content/uploads/2026/11/11-10-26-UPDC-Minutes.pdf#page=2).
 
 **Record still needed.** Obtain signed settlement and new contract, approval minutes, and invoices for any equipment work. The counteroffer establishes no executed or paid amount.
+
+## Who held which records
+
+Correct Solutions appears under Union billing ID 24055. The telecom contract points to monthly call-type reports and the welfare fund to parish-side receipts. Correct Commissary, Tiger and HomeWAV appear under different service contracts and at different dates. In November 2026 the warden reported on phone cards, commissary and NCIC profit. Commissioners authorized a conditional HomeWAV settlement counteroffer about tablets and equipment, proposing coexistence with NCIC until July 2027 and exclusive covered services thereafter. The minutes required a signed settlement and new agreement. The directory alone cannot establish the present exclusive carrier or the payee for each charge.
+
+The September 2019 minutes also connect detention capacity to outside employment. Foster Farms employed 102 of Union’s 105 work-release participants. Its manager attributed a shortage of about 100 employees to other facilities beginning to hold people for ICE. In November 2026 the director identified House of Raeford as the largest employer and reported 97 workers overall. The employer’s 2019 account identifies a labor-market effect to check against dated placements and population records. It supplies no federal payment amount.
+
+### Español
+
+Correct Solutions aparece con el identificador de cobro 24055 en Union. El contrato telefónico remite a informes mensuales por tipo de llamada y el fondo de bienestar a recibos de la parroquia. Correct Commissary, Tiger y HomeWAV figuran en contratos de servicios distintos y en fechas diferentes. En noviembre de 2026 el director informó sobre tarjetas telefónicas, economato y ganancias de NCIC. La comisión autorizó una contraoferta de acuerdo con HomeWAV sobre tabletas y equipos. Propuso la coexistencia con NCIC hasta julio de 2027 y exclusividad posterior para los servicios cubiertos. Hacían falta un acuerdo firmado y un contrato nuevo. El directorio por sí solo no determina quién cobra hoy cada servicio.
+
+En septiembre de 2019 Foster Farms empleaba a 102 de los 105 participantes en el programa de trabajo. Su gerente atribuyó una falta de unos 100 trabajadores a que otros centros empezaron a alojar a personas bajo custodia de ICE. En noviembre de 2026 la directora identificó a House of Raeford como principal empleador y declaró 97 trabajadores en total. El testimonio de 2019 permite contrastar el efecto laboral con registros fechados de colocaciones y población. No aporta un monto pagado por el gobierno federal.
+
+[Evidence rows / Registros de evidencia](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/Source%20and%20timing%20tests.csv).

@@ -4,7 +4,7 @@ Start with one parish or one named relationship. Open its citation, check the da
 
 | Open | What you can check |
 | --- | --- |
-[Connections map](map.html) | 1,118 records and 1,660 labeled connections across 148 saved views. |
+[Connections map](map.html) | 1,156 records and 1,755 labeled connections across 157 saved views. |
 [Relationship review](relationships.html) · [CSV worksheet](relationship-review.csv) | Every connection has a stable ID, endpoint names, citation count, and space for a decision, note and date. |
 [Citation worksheet](citation-review.csv) | One row per citation occurrence, with the record or relationship ID. A source may appear on several items. |
 [Records and payments](records-search.html) · [Ledger CSV](ledger.csv) | 4,887 individually identified financial entries from Florida, Alabama, Georgia, Texas and Arkansas. See the parish case files for Louisiana financial evidence. The [Florida welfare subset](florida.csv) repeats 1,036 of those rows. |
@@ -20,7 +20,7 @@ In a downloaded checkout, open `map.html` or `relationships.html` in your browse
 2. Open each citation and compare the names, date, role, and page or row. Record what the document actually establishes. A company filing can establish a management role. A payment requires its own transaction evidence.
 3. In a working copy of the CSV, enter your decision, note and date. Keep the stable ID if you add a page reference or correction. Existing check, invoice and voucher entries retain their original basis.
 
-Of the 1,660 relationships, 1,341 carry at least one citation. 72 are labeled chapter navigation. The remaining 247 have no citation attached to the relationship and require tracing through endpoint records or obtaining a source. A source link marks material to inspect. Human review decisions begin blank.
+Of the 1,755 relationships, 1,436 carry at least one citation. 72 are labeled chapter navigation. The remaining 247 have no citation attached to the relationship and require tracing through endpoint records or obtaining a source. A source link marks material to inspect. Human review decisions begin blank.
 
 ## Follow the ICE money
 
@@ -65,25 +65,37 @@ Open the saved view in the map, then use the review sheet to inspect individual 
 
 | Parish | Cited matches | Financial findings |
 |---|---:|---|
-| [Allen Parish](map.html#view=Parish+%7C+Allen+Parish) | 8 | [Open the evidence](../Parishes/Allen%20Parish/Fund%20findings.md) |
+| [Allen Parish](map.html#view=Parish+%7C+Allen+Parish) | 10 | [Open the evidence](../Parishes/Allen%20Parish/Fund%20findings.md) |
 | [Avoyelles Parish](map.html#view=Parish+%7C+Avoyelles+Parish) | 25 | [Open the evidence](../Parishes/Avoyelles%20Parish/Fund%20findings.md) |
-| [Caddo Parish](map.html#view=Parish+%7C+Caddo+Parish) | 19 | [Open the evidence](../Parishes/Caddo%20Parish/Fund%20findings.md) |
+| [Caddo Parish](map.html#view=Parish+%7C+Caddo+Parish) | 20 | [Open the evidence](../Parishes/Caddo%20Parish/Fund%20findings.md) |
 | [Caldwell Parish](map.html#view=Parish+%7C+Caldwell+Parish) | 18 | [Open the evidence](../Parishes/Caldwell%20Parish/Fund%20findings.md) |
-| [Catahoula Parish](map.html#view=Parish+%7C+Catahoula+Parish) | 100 | [Open the evidence](../Parishes/Catahoula%20Parish/Fund%20findings.md) |
+| [Catahoula Parish](map.html#view=Parish+%7C+Catahoula+Parish) | 112 | [Open the evidence](../Parishes/Catahoula%20Parish/Fund%20findings.md) |
 | [Claiborne Parish](map.html#view=Parish+%7C+Claiborne+Parish) | 13 | [Open the evidence](../Parishes/Claiborne%20Parish/Fund%20findings.md) |
-| [Concordia Parish](map.html#view=Parish+%7C+Concordia+Parish) | 18 | [Open the evidence](../Parishes/Concordia%20Parish/Fund%20findings.md) |
+| [Concordia Parish](map.html#view=Parish+%7C+Concordia+Parish) | 33 | [Open the evidence](../Parishes/Concordia%20Parish/Fund%20findings.md) |
 | [East Carroll Parish](map.html#view=Parish+%7C+East+Carroll+Parish) | 12 | [Open the evidence](../Parishes/East%20Carroll%20Parish/Fund%20findings.md) |
 | [Evangeline Parish](map.html#view=Parish+%7C+Evangeline+Parish) | 18 | [Open the evidence](../Parishes/Evangeline%20Parish/Fund%20findings.md) |
-| [Jackson Parish](map.html#view=Parish+%7C+Jackson+Parish) | 64 | [Open the evidence](../Parishes/Jackson%20Parish/Fund%20findings.md) |
-| [LaSalle Parish](map.html#view=Parish+%7C+LaSalle+Parish) | 30 | [Open the evidence](../Parishes/LaSalle%20Parish/Fund%20findings.md) |
+| [Jackson Parish](map.html#view=Parish+%7C+Jackson+Parish) | 67 | [Open the evidence](../Parishes/Jackson%20Parish/Fund%20findings.md) |
+| [LaSalle Parish](map.html#view=Parish+%7C+LaSalle+Parish) | 86 | [Open the evidence](../Parishes/LaSalle%20Parish/Fund%20findings.md) |
 | [Lincoln Parish](map.html#view=Parish+%7C+Lincoln+Parish) | 6 | [Open the evidence](../Parishes/Lincoln%20Parish/Fund%20findings.md) |
-| [Madison Parish](map.html#view=Parish+%7C+Madison+Parish) | 24 | [Open the evidence](../Parishes/Madison%20Parish/Fund%20findings.md) |
-| [Natchitoches Parish](map.html#view=Parish+%7C+Natchitoches+Parish) | 12 | [Open the evidence](../Parishes/Natchitoches%20Parish/Fund%20findings.md) |
-| [Ouachita Parish](map.html#view=Parish+%7C+Ouachita+Parish) | 31 | [Open the evidence](../Parishes/Ouachita%20Parish/Fund%20findings.md) |
-| [Rapides Parish](map.html#view=Parish+%7C+Rapides+Parish) | 13 | [Open the evidence](../Parishes/Rapides%20Parish/Fund%20findings.md) |
+| [Madison Parish](map.html#view=Parish+%7C+Madison+Parish) | 30 | [Open the evidence](../Parishes/Madison%20Parish/Fund%20findings.md) |
+| [Natchitoches Parish](map.html#view=Parish+%7C+Natchitoches+Parish) | 13 | [Open the evidence](../Parishes/Natchitoches%20Parish/Fund%20findings.md) |
+| [Ouachita Parish](map.html#view=Parish+%7C+Ouachita+Parish) | 33 | [Open the evidence](../Parishes/Ouachita%20Parish/Fund%20findings.md) |
+| [Rapides Parish](map.html#view=Parish+%7C+Rapides+Parish) | 14 | [Open the evidence](../Parishes/Rapides%20Parish/Fund%20findings.md) |
 | [St. Tammany Parish](map.html#view=Parish+%7C+St.+Tammany+Parish) | 21 | [Open the evidence](../Parishes/St.%20Tammany%20Parish/Fund%20findings.md) |
-| [Union Parish](map.html#view=Parish+%7C+Union+Parish) | 19 | [Open the evidence](../Parishes/Union%20Parish/Fund%20findings.md) |
+| [Union Parish](map.html#view=Parish+%7C+Union+Parish) | 47 | [Open the evidence](../Parishes/Union%20Parish/Fund%20findings.md) |
 | [West Feliciana Parish](map.html#view=Parish+%7C+West+Feliciana+Parish) | 11 | [Open the evidence](../Parishes/West%20Feliciana%20Parish/Fund%20findings.md) |
-| [Winn Parish](map.html#view=Parish+%7C+Winn+Parish) | 23 | [Open the evidence](../Parishes/Winn%20Parish/Fund%20findings.md) |
+| [Winn Parish](map.html#view=Parish+%7C+Winn+Parish) | 43 | [Open the evidence](../Parishes/Winn%20Parish/Fund%20findings.md) |
 
 [Source and relationship worksheets](relationship-review.csv) · [Search all financial entries](records-search.html)
+
+## Payment patterns and counterpart records
+
+- [Union | Contracts and commission receipts](map.html#view=Union+%7C+Contracts+and+commission+receipts)
+- [Louisiana | Five phone-service sites](map.html#view=Louisiana+%7C+Five+phone-service+sites)
+- [Rapides | Foundation donors and affiliate balance](map.html#view=Rapides+%7C+Foundation+donors+and+affiliate+balance)
+- [Companies | Ownership and access to accounts](map.html#view=Companies+%7C+Ownership+and+access+to+accounts)
+- [Catahoula | Campaign reports from both sides](map.html#view=Catahoula+%7C+Campaign+reports+from+both+sides)
+- [Concordia | River receivables and the reporting change](map.html#view=Concordia+%7C+River+receivables+and+the+reporting+change)
+- [Union | Payment timing and work release](map.html#view=Union+%7C+Payment+timing+and+work+release)
+- [Union | Audited purchasing controls](map.html#view=Union+%7C+Audited+purchasing+controls)
+- [Rapides | The England Airpark revenue clause](map.html#view=Rapides+%7C+The+England+Airpark+revenue+clause)

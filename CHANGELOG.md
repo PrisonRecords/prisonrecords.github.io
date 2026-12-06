@@ -85,3 +85,7 @@ Explore 17 views, search individual records and inspect sources for each documen
 ## 2026-12-04 | Louisiana jail assignments
 
 Added a [facility comparison and longitudinal analysis](https://prisonrecords.github.io/records/union-parish/#placement) covering seven census rows and 21 monthly DOC snapshots. Only aggregate counts and matching criteria are published.
+
+## Financial records and timing tests · December 5, 2026
+
+The Union Parish operating statements, foundation contributor schedules and both sides of the Edwards campaign comparison are now linked in the parish notes and the connections map. Each source row identifies the transaction type and the record needed to trace the next payment.
