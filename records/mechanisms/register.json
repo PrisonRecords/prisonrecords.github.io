@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "coverage": "Existing financial visibility questions and seven additions with cited parish and contract findings. Each item identifies the scope of the conclusion and the next record needed.",
+  "coverage": "Public record tests across the seven mechanisms. Includes seven additional dated findings on corporate control, federal routing, campaign receipts and custodial cash.",
   "definitions": {
     "CONFIRMED": "The cited record supports this step.",
     "VEILED": "The record ends at an aggregate, intermediary or restricted file.",
@@ -15,7 +15,7 @@
     "MONITOR": "Check when new data appear.",
     "HOLD": "Resume only on the specified evidence."
   },
-  "entry_count": 44,
+  "entry_count": 51,
   "entries": [
     {
       "id": "CAT-STATE-22-27",
@@ -1221,6 +1221,189 @@
         "prv2-node-3f9668cb3dde6c"
       ],
       "origin": "Parish evidence review"
+    },
+    {
+      "id": "RICH-ENTERPRISE",
+      "chapter": "companies",
+      "observed": "The Richwood jury identified Richwood Correctional Center LLC and LaSalle Management Company LLC as one integrated enterprise. The trial judge cited testimony identifying who hired the warden, issued payroll and paid invoices.",
+      "missing": "The operator ledger and dated settlement would quantify management charges and any distributions.",
+      "status": "CONFIRMED",
+      "action": "PURSUE",
+      "barrier": "The cited record establishes the reported step. The identified next transaction needs the specified evidence.",
+      "required": "The operator ledger and dated settlement would quantify management charges and any distributions.",
+      "custodian": "Operator and facility-company accounting records",
+      "route": "The operator ledger and dated settlement would quantify management charges and any distributions.",
+      "sources": [
+        "https://storage.courtlistener.com/recap/gov.uscourts.lawd.152778/gov.uscourts.lawd.152778.664.0.pdf#page=3",
+        "https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "PURSUE",
+      "map_id": "public-card-0033",
+      "related_map_ids": [
+        "public-card-0035",
+        "public-card-0033"
+      ],
+      "relationship_id": "trace-llc-llc-jury",
+      "origin": "ICE and LLC money trace"
+    },
+    {
+      "id": "RELATED-PROVIDERS",
+      "chapter": "companies",
+      "observed": "Two companies supplying telephone and commissary services at Richwood list two common members. The telephone company also disclosed common ownership and management with LaSalle Corrections in 2014. Captive customers can pay related businesses through separate contracts and ledgers.",
+      "missing": "Match service-month sales to fees, commissions, intercompany settlements and dated owner payments.",
+      "status": "CONFIRMED",
+      "action": "PURSUE",
+      "barrier": "The cited record establishes the reported step. The identified next transaction needs the specified evidence.",
+      "required": "Match service-month sales to fees, commissions, intercompany settlements and dated owner payments.",
+      "custodian": "Facility purchasing office and commercial providers",
+      "route": "Match service-month sales to fees, commissions, intercompany settlements and dated owner payments.",
+      "sources": [
+        "https://puc.sd.gov/commission/dockets/telecom/2014/tc14-025/application.pdf#page=2",
+        "https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "PURSUE",
+      "map_id": "prv2-node-daf473c3215c07",
+      "related_map_ids": [
+        "prv2-node-8a6cd65b0c7bf8",
+        "prv2-node-daf473c3215c07"
+      ],
+      "relationship_id": "trace-llc-llc-common",
+      "origin": "ICE and LLC money trace"
+    },
+    {
+      "id": "RICH-SERVICES",
+      "chapter": "prisons",
+      "observed": "DHS identified the Richwood commissary and telephone providers by name. Payroll and invoice testimony independently identified authority inside the operator. The municipality’s sponsor fee reflects a third set of accounts.",
+      "missing": "Obtain site settlements, the municipality’s fee statement and facility operator charges for the same service month.",
+      "status": "CONFIRMED",
+      "action": "PURSUE",
+      "barrier": "The cited record establishes the reported step. The identified next transaction needs the specified evidence.",
+      "required": "Obtain site settlements, the municipality’s fee statement and facility operator charges for the same service month.",
+      "custodian": "Town of Richwood and operator",
+      "route": "Obtain site settlements, the municipality’s fee statement and facility operator charges for the same service month.",
+      "sources": [
+        "https://www.dhs.gov/sites/default/files/2024-12/24_1120_oido_inspection-report-richwood-correctional-center.pdf#page=5",
+        "https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "PURSUE",
+      "map_id": "model-richwood-facility",
+      "related_map_ids": [
+        "public-card-0046",
+        "model-richwood-facility"
+      ],
+      "relationship_id": "trace-llc-llc-richcom",
+      "origin": "ICE and LLC money trace"
+    },
+    {
+      "id": "EDWARDS-RECEIPTS",
+      "chapter": "prisons",
+      "observed": "ICE paid through the sheriff. The 2020 audit says the office passed those payments to the prison. The campaign reported $2,500 from LaSalle Management in October 2019. Matching the operator’s receipt to its disbursement is the open source-of-funds question.",
+      "missing": "Accepted invoice, Treasury reference, sheriff deposit, outgoing operator voucher and identifiable contributor disbursement.",
+      "status": "CONFIRMED",
+      "action": "PURSUE",
+      "barrier": "The cited record establishes the reported step. The identified next transaction needs the specified evidence.",
+      "required": "Accepted invoice, Treasury reference, sheriff deposit, outgoing operator voucher and identifiable contributor disbursement.",
+      "custodian": "ICE finance office, sheriff, operator and campaign",
+      "route": "Accepted invoice, Treasury reference, sheriff deposit, outgoing operator voucher and identifiable contributor disbursement.",
+      "sources": [
+        "https://ethics.la.gov/CampaignFinanceSearch/ShowEFormPDF.aspx?Save=PDF&ReportID=83120#page=4",
+        "https://prisonrecords.github.io/Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "PURSUE",
+      "map_id": "trace-entity-f5d873af73ddda",
+      "related_map_ids": [
+        "trace-entity-a6252fd86f8551",
+        "trace-entity-f5d873af73ddda"
+      ],
+      "relationship_id": "trace-ed-cat-x-83120-4-2019-10-14",
+      "origin": "ICE and LLC money trace"
+    },
+    {
+      "id": "JENA-RECON",
+      "chapter": "interstate",
+      "observed": "Jena’s Special ICE Fund identified $39,802,562 of ICE revenue and $232 of interest against $39,802,794 of GEO center expense in 2023. A separate $180,000 administrative fee transferred to the district General Fund. Jackson had a distinct fixed-plus-per-diem sponsor arrangement.",
+      "missing": "Monthly settlements can reconcile the invoice calendar and variable fee by facility.",
+      "status": "CONFIRMED",
+      "action": "PURSUE",
+      "barrier": "The cited record establishes the reported step. The identified next transaction needs the specified evidence.",
+      "required": "Monthly settlements can reconcile the invoice calendar and variable fee by facility.",
+      "custodian": "Local sponsoring districts and operators",
+      "route": "Monthly settlements can reconcile the invoice calendar and variable fee by facility.",
+      "sources": [
+        "https://app.lla.state.la.us/publicreports.nsf/0/6fef8ffe87f626c086258b6a0053836f/$file/00005485.pdf#page=17",
+        "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/index.html"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "PURSUE",
+      "map_id": "public-card-0050",
+      "related_map_ids": [
+        "trace-entity-000122168e8d99",
+        "public-card-0050"
+      ],
+      "relationship_id": "trace-fed-fed-jena-geo-2023",
+      "origin": "ICE and LLC money trace"
+    },
+    {
+      "id": "CATAHOULA-CUSTODY",
+      "chapter": "accounts",
+      "observed": "Catahoula owed $129,101 to account holders with $39,156 of restricted cash. The audit attributed the $89,945 difference to commissary overspending. The following report lists the finding as resolved. Four of 25 then five of 25 sampled expenses lacked documentation of public benefit or purpose.",
+      "missing": "Dated restoring transfer, reconciliations and business-purpose support for the sampled vouchers.",
+      "status": "CONFIRMED",
+      "action": "PURSUE",
+      "barrier": "The cited record establishes the reported step. The identified next transaction needs the specified evidence.",
+      "required": "Dated restoring transfer, reconciliations and business-purpose support for the sampled vouchers.",
+      "custodian": "Catahoula sheriff finance office",
+      "route": "Dated restoring transfer, reconciliations and business-purpose support for the sampled vouchers.",
+      "sources": [
+        "https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=19",
+        "https://prisonrecords.github.io/Parishes/Catahoula%20Parish/ICE%20and%20Edwards/Audit-findings.html"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "PURSUE",
+      "map_id": "prv2-node-825329b3ff516f",
+      "related_map_ids": [
+        "public-card-0012",
+        "prv2-node-825329b3ff516f"
+      ],
+      "relationship_id": "trace-ed-cat-x-cust-fy24",
+      "origin": "ICE and LLC money trace"
+    },
+    {
+      "id": "FED-CATAHOULA-PAYEE",
+      "chapter": "federal",
+      "observed": "Catahoula’s agreement named the public office, and LaSalle acknowledged its operating role to Congress under the same number. The June 2019 rate and guarantee valued 625 beds at $46,881.25 a day. An April 2020 modification removed the minimum.",
+      "missing": "Order, accepted invoice, Treasury remittance and local voucher for a dated service month.",
+      "status": "CONFIRMED",
+      "action": "PURSUE",
+      "barrier": "The cited record establishes the reported step. The identified next transaction needs the specified evidence.",
+      "required": "Order, accepted invoice, Treasury remittance and local voucher for a dated service month.",
+      "custodian": "ICE Burlington finance office and sheriff",
+      "route": "Order, accepted invoice, Treasury remittance and local voucher for a dated service month.",
+      "sources": [
+        "https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000014_P00001_CatahoulaParish_HarrisonburgLA.pdf#page=47",
+        "https://app.lla.state.la.us/publicreports.nsf/0/93c2333ac3de362d8625864c0059048b/$file/00022271.pdf#page=60",
+        "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/index.html"
+      ],
+      "last_review": "2026-12-05",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "PURSUE",
+      "map_id": "public-card-0012",
+      "related_map_ids": [
+        "public-card-0028",
+        "public-card-0012"
+      ],
+      "relationship_id": "trace-fed-fed-cata-payee",
+      "origin": "ICE and LLC money trace"
     }
   ]
 }

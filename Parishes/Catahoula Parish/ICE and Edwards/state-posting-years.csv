@@ -1,0 +1,8 @@
+state_fiscal_year,distinct_invoices,distinct_posting_dates,general_fund_net_usd,other_funding_net_usd,total_net_usd,source_url
+2020,60,34,883653.78,0,883653.78,https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Catahoula%20Parish/Catahoula%20Correctional%20Center/Finances/FY2020/State%20housing%20transaction%20extracts.csv
+2021,74,27,2157114.14,0,2157114.14,https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Catahoula%20Parish/Catahoula%20Correctional%20Center/Finances/FY2021/State%20housing%20transaction%20extracts.csv
+2022,62,26,3198428.18,0,3198428.18,https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Catahoula%20Parish/Catahoula%20Correctional%20Center/Finances/FY2022/State%20housing%20transaction%20extracts.csv
+2023,66,30,5018518.64,2270.52,5020789.16,https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Catahoula%20Parish/Catahoula%20Correctional%20Center/Finances/FY2023/State%20housing%20transaction%20extracts.csv
+2024,72,35,6529396.93,0,6529396.93,https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Catahoula%20Parish/Catahoula%20Correctional%20Center/Finances/FY2024/State%20housing%20transaction%20extracts.csv
+2025,71,26,7693655.34,0,7693655.34,https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Catahoula%20Parish/Catahoula%20Correctional%20Center/Finances/FY2025/State%20housing%20transaction%20extracts.csv
+2026,65,31,7187276.36,0,7187276.36,https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Catahoula%20Parish/Catahoula%20Correctional%20Center/Finances/FY2026/State%20housing%20transaction%20extracts.csv

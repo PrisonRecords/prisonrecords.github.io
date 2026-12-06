@@ -2,6 +2,12 @@
 
 Unresolved site/program identity; not necessarily a separate prison building.
 
+## Separate fund for a named operator
+
+The LaSalle Economic Development District sponsors the Jena facility operated by GEO. Its Special ICE Fund identifies ICE revenue, center costs and administrative fees. The Olla facility has a separate operator record.
+
+[Jena ledger and sources](../../../Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/README.md)
+
 ## Open the evidence
 
 - [Facility records.csv](Facility%20records.csv)

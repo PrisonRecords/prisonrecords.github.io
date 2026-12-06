@@ -2,6 +2,12 @@
 
 Facility-coded state postings and independently scoped records. A grouped state posting is not a complete local or private AP ledger.
 
+## From a dollar lease to public debt
+
+The district owned the land, leased it for $1 a year and proposed paying LaSalle $11.8 million for the facility. Five annual principal balances reconcile to $9,703,401 outstanding in June 2025.
+
+[Bond underwriting and debt exhibits](../../ICE%20and%20Edwards/README.md) · [Loan term and building lease discrepancies](../../ICE%20and%20Edwards/Audit-findings.md)
+
 ## Open the evidence
 
 - [FY2020](FY2020/README.md)

@@ -7,6 +7,12 @@
 - LaSalle Management Company LLC | Payroll and invoice administration | 2005 contract discussed in October 10, 2025 trial testimony | Retained trial transcript excerpt, McConnell, October 10, 2025 | PDF 7–8 and 18–20
 - Correct Solutions | Telephone calls | 2021 phone rate survey | https://www.prisonpolicy.org/phones/appendices2022_3.html | Appendix 3, HTML row 1243
 
+## Two vendors with common members
+
+A DHS inspection identifies the telephone and commissary providers at Richwood. The companies’ Louisiana registrations list two common members. Their service roles and corporate roles can be checked independently.
+
+[Registry, inspection and licensing sources](../../../../LLCs/Contracting%20and%20related%20parties/README.md)
+
 ## Open the evidence
 
 - [Dated service observations.csv](Dated%20service%20observations.csv)

@@ -59,10 +59,13 @@ function render(i,anchor,id){
  for(let [key,[cx,cy,caption]]of Object.entries(pts)){
   let c=C.get(key),person=P[key]?.img,b=action(net,null,e=>{if(!stopClick||!e.detail)select(key)},person?'person':'');
   b.dataset.id=key;b.dataset.kind=c.kind;b.style.left=(cx-118)+'px';b.style.top=(cy-55)+'px';b.title=c.name+' · '+caption;b.title+='\n'+related(key).sort((a,b)=>Number(b.id.startsWith('mechanism-'))-Number(a.id.startsWith('mechanism-'))).slice(0,18).map(e=>C.get(other(e,key)).name+' — '+(e.label||'Related record')).join('\n');photo(b,key);
-  let title=c.name.replace(' (Trade Name)','');make(b,'span',title.length>48?title.slice(0,46)+'…':title)
+  let routeTitle=i>=0?D.routes[routes[i]].titles?.[key]:null;let title=routeTitle||c.name.replace(' (Trade Name)','');make(b,'span',title.length>48?title.slice(0,46)+'…':title)
   if(!person&&caption&&title.length<36)make(b,'small',caption.length>42?caption.slice(0,40)+'…':caption)
   b.onfocus=()=>{if(b.matches(':focus-visible')){x=stage.clientWidth/2-cx*s;y=stage.clientHeight/2-cy*s;transform()}}
  }
+ const evidence=$('route-evidence'),note=i>=0?D.routes[routes[i]].evidence:null;
+ evidence.replaceChildren();evidence.hidden=!note;
+ if(note){evidence.append(document.createTextNode(note.description+' '));link(evidence,note.label,evidence.dataset.prefix+note.page)}
  fit();detail(pts[id]?id:center);
  $('tip').textContent=Object.keys(pts).length+' records · '+edges.length+' connections. Drag to move. Use + to zoom. Select a record for the source and other connections.'
 }

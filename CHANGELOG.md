@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 — ICE, company control and the Edwards campaign
+
+The [Catahoula case](Parishes/Catahoula%20Parish/ICE%20and%20Edwards/README.md) follows the federal agreement, the facility purchase, six filed campaign receipts, a verified USDA payment and nine salary schedules. [Corporate filings and the Richwood ruling](LLCs/Contracting%20and%20related%20parties/README.md) document shared vendors, payroll control and the record needed at each financial boundary. [Federal and local fund records](Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/README.md) reconcile the sponsor’s and operator’s accounts in Jackson and Jena. [Download this release](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/ice-and-llc-trace-20261205).
+
 ## 2026-12-05 — Louisiana payment visibility
 
 Published [16 financial trails](records/union-parish/index.html#visibility) with record holders and reopening criteria. Added 196 state payment documents and 221 agency allocations, grant and audit excerpts, and a separate view of supplier payments. The Louisiana ZIP retains all prior entries.

@@ -2,11 +2,17 @@
 
 [English](README.md) · [Español](README.es.md) · [Public site](https://prisonrecords.github.io/)
 
+## Who received the ICE money in Catahoula?
+
+ICE paid through the sheriff’s office. LaSalle operated the jail and contributed to Sheriff Toney Edwards’s campaign. The records identify each recipient and show where the payment trail stops. The campaign reported six detention-linked contributions totaling $13,500. A separate $1,027 federal payment to Edwards-owned Saso LLC came from USDA’s conservation program.
+
+[Read the Catahoula case](https://prisonrecords.github.io/Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html) · [How LLCs change what the public can see](https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html) · [ICE agreements and sponsor payments](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/index.html) · [Open the Catahoula map](https://prisonrecords.github.io/Map/map.html#view=Catahoula+%7C+ICE%2C+the+sheriff+and+the+campaign)
+
 ## How detention money reaches public accounts and private companies
 
 In Richwood, the town’s accounts show its share of detention revenue. In Jackson, the contract identifies what the operator owed the sheriff’s district. In Tallulah, the auditor examined the companies’ books and identified the owners who received dividends.
 
-[**Open all 20 parish case files**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-evidence-20261205)
+[**Open all 20 parish case files**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/ice-and-llc-trace-20261205)
 
 [![Richwood · ICE · town revenues](assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 

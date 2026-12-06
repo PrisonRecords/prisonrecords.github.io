@@ -20,3 +20,7 @@ The Louisiana Board of Ethics register below contains 22 personal financial disc
 
 - [Corporate entities](Corporate%20entities/README.md)
 - [Documented business roles](Documented%20business%20roles/README.md)
+
+## Who ran Richwood and paid its bills
+
+The jury in Moore v. LaSalle found that Richwood Correctional Center, LLC and LaSalle Management Company, LLC were a single integrated enterprise. On post-trial review the federal district court described who exercised control. LaSalle could direct Richwood staff, issued its payroll checks and paid its invoices. An employee worked for both companies. The jury’s finding identifies these two defendants at Richwood. The defendants filed Fifth Circuit appeal 26-30356 in June 2026. [Signed verdict, question 5](https://storage.courtlistener.com/recap/gov.uscourts.lawd.152778/gov.uscourts.lawd.152778.664.0.pdf#page=3) · [May 7, 2026 ruling, pp. 11–14](https://storage.courtlistener.com/recap/gov.uscourts.lawd.152778/gov.uscourts.lawd.152778.737.0.pdf#page=11) · [Appeal docket](https://dockets.justia.com/docket/circuit-courts/ca5/26-30356).

@@ -4,6 +4,12 @@ An agreement identifies the company entitled to receive a payment. Company books
 
 [Jackson agreement and fee schedule](../Parishes/Jackson%20Parish/LLCs%20and%20providers/Jackson%20sponsor%20agreement.md) · [Tallulah owner payments](../Players/Documented%20business%20roles/Tallulah%20owner%20payments/README.md)
 
+## How related companies divide the public record
+
+At Richwood, testimony identified who ran payroll and paid invoices. Regulatory filings connect the operator’s owners with the telephone provider, and state filings link that provider to the commissary business through two common members.
+
+[Companies, court findings and sources](Contracting%20and%20related%20parties/README.md)
+
 ## Open the evidence
 
 - [Contracting and related parties](Contracting%20and%20related%20parties/README.md)

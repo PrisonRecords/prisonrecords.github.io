@@ -21,3 +21,7 @@ Dated operator records; current status and exact legal party require a separate 
 | Name | Record type | Operator observations | Identity note | Comparison limit |
 |---|---|---|---|---|
 | Richwood Correctional Center | TWP_named_program | [{"entity": "ORG_lasalle_corrections_llc", "name": "LaSalle Corrections, LLC", "date": "2015 report snapshot", "source": "LLA2016_TWP", "page": 55}] | Inherited C2 ID | Do not infer ownership or operating dates outside source observation; sheriff report alone does not establish private site account. No independent site-level loss or bonus finding. |
+
+## Who ran Richwood and paid its bills
+
+The jury in Moore v. LaSalle found that Richwood Correctional Center, LLC and LaSalle Management Company, LLC were a single integrated enterprise. On post-trial review the federal district court described who exercised control. LaSalle could direct Richwood staff, issued its payroll checks and paid its invoices. An employee worked for both companies. The jury’s finding identifies these two defendants at Richwood. The defendants filed Fifth Circuit appeal 26-30356 in June 2026. [Signed verdict, question 5](https://storage.courtlistener.com/recap/gov.uscourts.lawd.152778/gov.uscourts.lawd.152778.664.0.pdf#page=3) · [May 7, 2026 ruling, pp. 11–14](https://storage.courtlistener.com/recap/gov.uscourts.lawd.152778/gov.uscourts.lawd.152778.737.0.pdf#page=11) · [Appeal docket](https://dockets.justia.com/docket/circuit-courts/ca5/26-30356).

@@ -2,11 +2,17 @@
 
 [English](README.md) · [Español](README.es.md) · [Sitio público](https://prisonrecords.github.io/es.html)
 
+## ¿A quién llegó el dinero de ICE en Catahoula?
+
+ICE pagó a través de la oficina del sheriff. LaSalle operaba la cárcel y aportó a la campaña del sheriff Toney Edwards. Los documentos identifican a cada destinatario y el punto donde se pierde el rastro del dinero. La campaña declaró seis aportes vinculados al sector por un total de 13.500 dólares. Un pago federal de 1.027 dólares a Saso LLC, propiedad de Edwards, provino del programa de conservación de tierras del Departamento de Agricultura.
+
+[Leer el expediente de Catahoula](https://prisonrecords.github.io/Parishes/Catahoula%20Parish/ICE%20and%20Edwards/es.html) · [Cómo se reconstruye la propiedad de las empresas](https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html) · [Contratos de ICE y pagos a los organismos patrocinadores](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/index.html) · [Abrir el mapa de Catahoula](https://prisonrecords.github.io/Map/map.html#view=Catahoula+%7C+ICE%2C+the+sheriff+and+the+campaign)
+
 ## Cómo llega el dinero de la detención a los fondos públicos y a empresas privadas
 
 En Richwood se puede medir cuánto recibió el municipio. En Jackson se puede leer el contrato del operador. En Tallulah el auditor llegó hasta los dividendos de los propietarios.
 
-[**Abrir los 20 expedientes parroquiales**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-evidence-20261205)
+[**Abrir los 20 expedientes parroquiales**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/ice-and-llc-trace-20261205)
 
 [![Richwood · ICE · ingresos municipales](assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 

@@ -10,3 +10,7 @@ An ordinary private LLC need not publicly publish every transaction. Louisiana S
 Reviewed 2026-12-05; source-specific legal scope and enforcement remain separate research questions.
 
 [Matching evidence folder](../../../../LLCs/Financial%20reporting%20and%20disclosure/Public%20accountability%20for%20delegated%20functions/README.md)
+
+## Who can reach the supporting records
+
+In New Orleans Bulldog Society v. Louisiana SPCA the Louisiana Supreme Court applied public-records law to records relating to a specific governmental function delegated by the city. The contract, delegated duty and requested records define the reach of that decision. R.S. 24:513(M) gives the legislative auditor and the Legislative Audit Advisory Council chair acting jointly authority to subpoena pertinent private-party records for an audit involving a governmental transaction. Catahoula’s ICE agreement provides a separate federal avenue in Article 15. The public custodian, state auditor and federal contract overseer each hold different records or powers. [Louisiana Supreme Court decision](https://www.lasc.org/opinions/2017/16c1809.opn.pdf) · [Legislative auditor’s authority](https://www.legis.la.gov/Legis/LawPrint.aspx?d=84127) · [Federal records clause](https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000014_P00001_CatahoulaParish_HarrisonburgLA.pdf#page=64).

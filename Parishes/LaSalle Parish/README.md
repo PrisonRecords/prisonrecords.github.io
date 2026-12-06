@@ -12,6 +12,12 @@ The corrections clearing account shows the movement of housing money held for di
 
 [Read the dated figures and the original source pages](Fund%20findings.md).
 
+## ICE receipts and GEO expenditures at Jena
+
+In 2023 the Special ICE Fund recognized $39,802,562 of ICE revenue and $232 interest against $39,802,794 of center expenditure. A separate $180,000 GEO administrative fee transferred to the district General Fund.
+
+[Seven reconciliations and original statements](../../Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/README.md)
+
 ## Open the evidence
 
 - [Facility inventory.csv](Facility%20inventory.csv)

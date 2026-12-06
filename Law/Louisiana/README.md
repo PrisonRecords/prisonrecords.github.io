@@ -2,6 +2,12 @@
 
 Date-specific official records; do not infer political intent from policy outcome.
 
+## What a public LLC filing discloses
+
+Domestic annual reports identify managers or members, depending on how the company is managed. Ownership percentages, intercompany charges and owner distributions require other records. Richwood trial evidence shows how the practical control question was decided for two named LLCs.
+
+[Louisiana statutes, filings and trial evidence](../../LLCs/Contracting%20and%20related%20parties/README.md)
+
 ## Open the evidence
 
 - [Budgets and contracts](Budgets%20and%20contracts/README.md)

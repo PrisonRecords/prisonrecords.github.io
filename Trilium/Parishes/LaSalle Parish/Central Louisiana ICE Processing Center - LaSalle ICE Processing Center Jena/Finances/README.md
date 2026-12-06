@@ -18,3 +18,7 @@ Facility-coded state postings and independently scoped records. A grouped state 
 | LaSalle Economic Development District | CY2015 | RECONCILED_REPORTED_FUND_FLOW | 34565912 | GEO-named district expense; annual accrual/budget accounting, not cleared payment or site revenue | [Open](<https://app.lla.state.la.us/publicreports.nsf/0/312db7b621356f1b86257ff5006e598c/$file/0001005f.pdf?openelement&.7773098>) |
 
 First 6 rows shown. The linked table contains all 26 rows.
+
+## How the 2023 special ICE fund balanced
+
+The LaSalle Economic Development District recorded $39,802,562 in ICE revenue, $180,000 in GEO administrative fees and $232 in interest for calendar 2023. The special fund spent $39,802,794 on operator fees and transferred $180,000 to the district general fund. The audited exhibit identifies the public amount retained and the account where it landed. The underlying agreement note separately identifies the counterparties operating at Jena. [Special fund, PDF p. 17](https://app.lla.state.la.us/publicreports.nsf/0/6fef8ffe87f626c086258b6a0053836f/%24file/00005485.pdf#page=17) · [Agreement note, PDF p. 25](https://app.lla.state.la.us/publicreports.nsf/0/6fef8ffe87f626c086258b6a0053836f/%24file/00005485.pdf#page=25).

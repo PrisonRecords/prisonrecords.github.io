@@ -8,6 +8,12 @@ The agency-head schedule for the year ending June 30, 2025 names **Toney J. Edwa
 
 [Louisiana Sheriffs’ Association directory](https://lsa.org/sheriffs-directory/) lists the officeholder under Toney Edwards on December 5, 2026.
 
+## Office, campaign and owned business
+
+The sheriff’s compensation rose $5,318 during the FY2020 prison reimbursement surge. The later FY2025 increase was $29,846. USDA identifies a separate $1,027 federal agricultural payment to Saso LLC. Six campaign receipts identify the donors, amounts and dates.
+
+[Nine years of salary and the federal payment](../ICE%20and%20Edwards/README.md) · [Filed receipts and personal disclosures](../ICE%20and%20Edwards/Campaign-business-and-custody.md)
+
 ## Open the evidence
 
 - [Audit and assurance](Audit%20and%20assurance/README.md)

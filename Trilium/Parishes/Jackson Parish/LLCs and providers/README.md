@@ -32,3 +32,7 @@ The district's FY2025 receivable for prisoner feeding and keeping covers a broad
 - [Jackson district and operator agreement - cited pages.pdf](../../../../Parishes/Jackson%20Parish/LLCs%20and%20providers/Jackson%20district%20and%20operator%20agreement%20-%20cited%20pages.pdf)
 
 - [Jackson sponsor agreement.md](../../../../Parishes/Jackson%20Parish/LLCs%20and%20providers/Jackson%20sponsor%20agreement.md)
+
+## The district’s collection and sponsorship agreement
+
+The district’s agreement directs housing receipts for multiple payer classes through a public account and onward to Jackson Correctional Center, L.L.C. The company owes the district a $13,333.33 monthly sponsor fee and a conditional $1.59 per ICE detainee-day. An additional temporary formula for 112 beds at $26.39 per day had its own sunset. The FY2023 audit reports $159,992 of correctional-center commissions and separately records prisoner maintenance and reimbursements. Finding 2023-001 identifies ICE prisoner-maintenance remittances as the reason the budget needed amendment. [Signed agreement, pp. 2–4](https://s3.documentcloud.org/documents/28538083/jpso-agreement-lasalle-mgmt-second-amended-restated.pdf#page=2) · [Audit, p. 18](https://app.lla.state.la.us/PublicReports.nsf/0/EA1322310682AF6986258AAD0076E530/%24FILE/00003A59.pdf#page=18) · [Budget finding, p. 59](https://app.lla.state.la.us/PublicReports.nsf/0/EA1322310682AF6986258AAD0076E530/%24FILE/00003A59.pdf#page=59).

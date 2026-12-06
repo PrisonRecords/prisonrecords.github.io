@@ -2,6 +2,12 @@
 
 Known site ID: SITE_8a446830
 
+## Who controlled Richwood’s payroll?
+
+The jury found that Richwood Correctional Center LLC and LaSalle Management Company LLC operated as a single integrated enterprise. The trial judge identified who hired the warden, issued paychecks and paid invoices. The filings identify the appellate case.
+
+[Trial evidence and entities named in the verdict](../../../LLCs/Contracting%20and%20related%20parties/README.md)
+
 ## Open the evidence
 
 - [Facility records.csv](Facility%20records.csv)

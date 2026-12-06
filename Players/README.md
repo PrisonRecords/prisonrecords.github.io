@@ -8,6 +8,12 @@ Follow the record to the recipient it identifies. Louisiana’s Legislative Audi
 
 The Louisiana Board of Ethics register below contains 22 personal financial disclosure filings across 20 parishes. Each row identifies the filer, office, year, filing date, filing ID and source PDF. The map table contains 13 business interests attributed by filers to themselves individually or jointly. The reported percentage for a joint entry belongs to the combined interest. [Disclosure register](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Sheriff%20disclosure%20register.csv). [Disclosed business relationships](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Players/Sheriff%20disclosure%20relationships.csv).
 
+## Toney Edwards and the named recipients
+
+Federal detention payments reached the sheriff’s office. Louisiana ethics filings identify contributions to the campaign. An official USDA record identifies an agricultural payment to an LLC Edwards owns.
+
+[Evidence by recipient](../Parishes/Catahoula%20Parish/ICE%20and%20Edwards/Campaign-business-and-custody.md) · [Operator, sponsor and finance roles](../LLCs/Contracting%20and%20related%20parties/README.md)
+
 ## Open the evidence
 
 - [Corporate entities](Corporate%20entities/README.md)

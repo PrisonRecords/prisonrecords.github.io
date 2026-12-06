@@ -12,5 +12,11 @@ The filing snapshot is dated 2026-11-11 in the archive. Member role is not proof
 
 Correct Solutions’ January 14, 2026 record and Correct Commissary’s October 6, 2026 record both list KPL as a member. Each also lists McConnell Southeast Holdings. These entries join the two vendor records by exact company identity. Amounts paid at a facility require the provider-specific bill and settlement. [Correct Solutions registry record](https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=971201_CA6876DB05) · [Correct Commissary registry record](https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1163209_289747CCB2).
 
+## Dated ownership and service records
+
+KPL appears as a member in the records of the telephone and commissary companies. The source schedule preserves each entity and observation date.
+
+[Source filings and relationship table](../../../LLCs/Contracting%20and%20related%20parties/README.md)
+
 ## Open the evidence
 

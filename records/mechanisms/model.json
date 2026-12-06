@@ -17,12 +17,14 @@
         "Phones & commissary",
         "Phones and commissary - dated ownership",
         "Ruston office",
-        "M01 | LLC ownership and roles"
+        "M01 | LLC ownership and roles",
+        "Richwood | Payroll, control and services"
       ],
       "register": [
         "LLC-CONTROL",
         "LLC-FEES",
-        "TALLULAH-OWNERS"
+        "TALLULAH-OWNERS",
+        "RICH-ENTERPRISE"
       ],
       "links": [
         [
@@ -36,6 +38,10 @@
         [
           "Wooten order",
           "https://law.justia.com/cases/federal/district-courts/georgia/gamdce/7:2022cv00148/127653/86/"
+        ],
+        [
+          "Follow the source documents",
+          "../../LLCs/Contracting%20and%20related%20parties/index.html"
         ]
       ],
       "map_view": "M01 | LLC ownership and roles",
@@ -78,7 +84,21 @@
           "https://app1.lla.la.gov/PublicReports.nsf/6C3118F4FD5D885986256EF7000824C2/%24FILE/40841a85.PDF#page=3"
         ],
         "public_file": "Players/Documented business roles/Tallulah owner payments/index.html"
-      }
+      },
+      "followup_evidence": [
+        {
+          "finding": "The Richwood jury identified Richwood Correctional Center LLC and LaSalle Management Company LLC as one integrated enterprise. The trial judge cited testimony identifying who hired the warden, issued payroll and paid invoices.",
+          "finding_es": "El jurado de Richwood identificó a Richwood Correctional Center LLC y LaSalle Management Company LLC como una sola empresa integrada. El tribunal citó testimonios sobre quién contrató al director y quién pagó las nóminas y facturas.",
+          "next_record": "The operator ledger and dated settlement would quantify management charges and any distributions.",
+          "source_urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.lawd.152778/gov.uscourts.lawd.152778.664.0.pdf#page=3",
+            "https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html"
+          ],
+          "public_file": "LLCs/Contracting and related parties/index.html",
+          "view": "Richwood | Payroll, control and services",
+          "relationship_id": "trace-llc-llc-jury"
+        }
+      ]
     },
     {
       "id": "M02",
@@ -95,13 +115,15 @@
         "Georgia fees",
         "Phones and commissary - dated ownership",
         "Richwood - provider distribution gap",
-        "M02 | Related companies and service relationships"
+        "M02 | Related companies and service relationships",
+        "Richwood | Payroll, control and services"
       ],
       "register": [
         "LLC-FEES",
         "RICHWOOD-LLC",
         "CAT-LLC",
-        "JACKSON-SPONSOR"
+        "JACKSON-SPONSOR",
+        "RELATED-PROVIDERS"
       ],
       "links": [
         [
@@ -115,6 +137,10 @@
         [
           "Court record",
           "https://law.justia.com/cases/federal/district-courts/georgia/gamdce/7:2023cv00024/128616/81/"
+        ],
+        [
+          "Follow the source documents",
+          "../../LLCs/Contracting%20and%20related%20parties/index.html"
         ]
       ],
       "map_view": "M02 | Related companies and service relationships",
@@ -156,7 +182,21 @@
           "https://s3.documentcloud.org/documents/28538083/jpso-agreement-lasalle-mgmt-second-amended-restated.pdf#page=3"
         ],
         "public_file": "Parishes/Jackson Parish/LLCs and providers/Jackson sponsor agreement.html"
-      }
+      },
+      "followup_evidence": [
+        {
+          "finding": "Two companies supplying telephone and commissary services at Richwood list two common members. The telephone company also disclosed common ownership and management with LaSalle Corrections in 2014. Captive customers can pay related businesses through separate contracts and ledgers.",
+          "finding_es": "Las dos empresas que prestaban servicios de telefonía y economato en Richwood tienen dos socios en común en sus registros. En 2014 la empresa telefónica también declaró que compartía propietarios y dirección con LaSalle Corrections. Los cargos a las familias aparecen en contratos y libros distintos.",
+          "next_record": "Match service-month sales to fees, commissions, intercompany settlements and dated owner payments.",
+          "source_urls": [
+            "https://puc.sd.gov/commission/dockets/telecom/2014/tc14-025/application.pdf#page=2",
+            "https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html"
+          ],
+          "public_file": "LLCs/Contracting and related parties/index.html",
+          "view": "Richwood | Payroll, control and services",
+          "relationship_id": "trace-llc-llc-common"
+        }
+      ]
     },
     {
       "id": "M03",
@@ -171,13 +211,15 @@
       "next_es": "Obtener pagadores, tarifas, días facturados, ingresos, liquidaciones y gastos. El umbral de $200 mil no limita la utilidad neta; determinar el deber legal antes de evaluar declaraciones incorrectas.",
       "views": [
         "Richwood - provider distribution gap",
-        "M03 | Richwood private facility economy"
+        "M03 | Richwood private facility economy",
+        "Richwood | Payroll, control and services"
       ],
       "register": [
         "RICHWOOD-LLC",
         "CAT-PRIVATE",
         "CAT-BED-MARGIN",
-        "RICHWOOD-TOWN"
+        "RICHWOOD-TOWN",
+        "RICH-SERVICES"
       ],
       "links": [
         [
@@ -191,6 +233,10 @@
         [
           "Louisiana audit statute",
           "https://legis.la.gov/Legis/Law.aspx?d=84127"
+        ],
+        [
+          "Follow the source documents",
+          "../../LLCs/Contracting%20and%20related%20parties/index.html"
         ]
       ],
       "map_view": "M03 | Richwood private facility economy",
@@ -228,7 +274,21 @@
           "https://app.lla.la.gov/publicreports.nsf/0/d72fff3df48e28e486258a4b007a9da5/%24file/00003072.pdf#page=53"
         ],
         "public_file": "Parishes/Ouachita Parish/Richwood Correctional Center/Finances/index.html"
-      }
+      },
+      "followup_evidence": [
+        {
+          "finding": "DHS identified the Richwood commissary and telephone providers by name. Payroll and invoice testimony independently identified authority inside the operator. The municipality’s sponsor fee reflects a third set of accounts.",
+          "finding_es": "El DHS identificó a los proveedores de economato y telefonía de Richwood. Los testimonios sobre nómina y facturas permitieron identificar quién ejercía el control dentro de la empresa operadora. El municipio llevó una tercera cuenta para su comisión.",
+          "next_record": "Obtain site settlements, the municipality’s fee statement and facility operator charges for the same service month.",
+          "source_urls": [
+            "https://www.dhs.gov/sites/default/files/2024-12/24_1120_oido_inspection-report-richwood-correctional-center.pdf#page=5",
+            "https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html"
+          ],
+          "public_file": "LLCs/Contracting and related parties/index.html",
+          "view": "Richwood | Payroll, control and services",
+          "relationship_id": "trace-llc-llc-richcom"
+        }
+      ]
     },
     {
       "id": "M04",
@@ -246,7 +306,8 @@
         "Catahoula - ownership transition and state funding",
         "Catahoula - custodial accounts and discrepancies",
         "Avoyelles - commissary transfers and suppliers",
-        "M04 | Sheriff and facility accounting boundaries"
+        "M04 | Sheriff and facility accounting boundaries",
+        "Catahoula | ICE, the sheriff and the campaign"
       ],
       "register": [
         "CAT-IDENTITY",
@@ -256,7 +317,8 @@
         "CAT-2023-RECIP",
         "UP-WELFARE-24",
         "AV-GF",
-        "STT-COMMISSARY"
+        "STT-COMMISSARY",
+        "EDWARDS-RECEIPTS"
       ],
       "links": [
         [
@@ -270,6 +332,10 @@
         [
           "FY2020 finding",
           "https://app.lla.state.la.us/publicreports.nsf/0/93c2333ac3de362d8625864c0059048b/$file/00022271.pdf#page=60"
+        ],
+        [
+          "Follow the source documents",
+          "../../Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html"
         ]
       ],
       "map_view": "M04 | Sheriff and facility accounting boundaries",
@@ -353,7 +419,21 @@
           "https://app.lla.state.la.us/publicreports.nsf/0/432089d19d84aded86258c1300667167/%24file/00006a3f.pdf#page=120"
         ],
         "public_file": "Parishes/St. Tammany Parish/Fund findings.html"
-      }
+      },
+      "followup_evidence": [
+        {
+          "finding": "ICE paid through the sheriff. The 2020 audit says the office passed those payments to the prison. The campaign reported $2,500 from LaSalle Management in October 2019. Matching the operator’s receipt to its disbursement is the open source-of-funds question.",
+          "finding_es": "ICE pagó a través del sheriff. La auditoría de 2020 dice que la oficina remitió esos pagos a la cárcel. La campaña declaró un aporte de 2.500 dólares de LaSalle Management en octubre de 2019. Falta documentar el origen del dinero que la empresa aportó.",
+          "next_record": "Accepted invoice, Treasury reference, sheriff deposit, outgoing operator voucher and identifiable contributor disbursement.",
+          "source_urls": [
+            "https://ethics.la.gov/CampaignFinanceSearch/ShowEFormPDF.aspx?Save=PDF&ReportID=83120#page=4",
+            "https://prisonrecords.github.io/Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html"
+          ],
+          "public_file": "Parishes/Catahoula Parish/ICE and Edwards/index.html",
+          "view": "Catahoula | ICE, the sheriff and the campaign",
+          "relationship_id": "trace-ed-cat-x-83120-4-2019-10-14"
+        }
+      ]
     },
     {
       "id": "M05",
@@ -370,14 +450,16 @@
         "State ring",
         "All state clusters",
         "Catahoula - state housing postings",
-        "M05 | State and interstate connections"
+        "M05 | State and interstate connections",
+        "Jackson | Public receipts and sponsor fees"
       ],
       "register": [
         "CAT-PEERS",
         "CAT-RATE-26",
         "CAT-STATE-22-27",
         "INTERSTATE",
-        "CADDO-COUNTERPART"
+        "CADDO-COUNTERPART",
+        "JENA-RECON"
       ],
       "links": [
         [
@@ -391,6 +473,10 @@
         [
           "State program",
           "https://expendituredashboard.doa.la.gov/"
+        ],
+        [
+          "Follow the source documents",
+          "../../Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/index.html"
         ]
       ],
       "map_view": "M05 | State and interstate connections",
@@ -440,7 +526,21 @@
           "https://app.lla.state.la.us/publicreports.nsf/0/64df78ad1950b08e86258db7005976f0/%24file/00009ffb.pdf#page=43"
         ],
         "public_file": "Parishes/Caddo Parish/Fund findings.html"
-      }
+      },
+      "followup_evidence": [
+        {
+          "finding": "Jena’s Special ICE Fund identified $39,802,562 of ICE revenue and $232 of interest against $39,802,794 of GEO center expense in 2023. A separate $180,000 administrative fee transferred to the district General Fund. Jackson had a distinct fixed-plus-per-diem sponsor arrangement.",
+          "finding_es": "En 2023 el fondo especial de Jena registró 39.802.562 dólares de ICE y 232 de intereses frente a 39.802.794 de gasto del centro GEO. Otra comisión de 180.000 dólares pasó al fondo general del distrito. Jackson tenía su propio convenio con una cuota fija más una tarifa diaria.",
+          "next_record": "Monthly settlements can reconcile the invoice calendar and variable fee by facility.",
+          "source_urls": [
+            "https://app.lla.state.la.us/publicreports.nsf/0/6fef8ffe87f626c086258b6a0053836f/$file/00005485.pdf#page=17",
+            "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/index.html"
+          ],
+          "public_file": "Pipeline/ICE and federal funding/ICE contracts and payments/index.html",
+          "view": "Jackson | Public receipts and sponsor fees",
+          "relationship_id": "trace-fed-fed-jena-geo-2023"
+        }
+      ]
     },
     {
       "id": "M06",
@@ -456,13 +556,15 @@
       "views": [
         "Governor · What changed?",
         "Governor · Edwards to Landry",
-        "M06 | Laws and documented official decisions"
+        "M06 | Laws and documented official decisions",
+        "Catahoula | ICE, the sheriff and the campaign"
       ],
       "register": [
         "LAW-ACT5",
         "LAW-AWARDS",
         "LAW-OVERSIGHT",
-        "RICHWOOD-CAPACITY"
+        "RICHWOOD-CAPACITY",
+        "CATAHOULA-CUSTODY"
       ],
       "links": [
         [
@@ -480,6 +582,10 @@
         [
           "Act 755",
           "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1483195"
+        ],
+        [
+          "Follow the source documents",
+          "../../Parishes/Catahoula%20Parish/ICE%20and%20Edwards/Audit-findings.html"
         ]
       ],
       "map_view": "M06 | Laws and documented official decisions",
@@ -531,7 +637,21 @@
           "https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=21"
         ],
         "public_file": "Parishes/Ouachita Parish/Review checklist/Facility relationships.html"
-      }
+      },
+      "followup_evidence": [
+        {
+          "finding": "Catahoula owed $129,101 to account holders with $39,156 of restricted cash. The audit attributed the $89,945 difference to commissary overspending. The following report lists the finding as resolved. Four of 25 then five of 25 sampled expenses lacked documentation of public benefit or purpose.",
+          "finding_es": "Catahoula debía 129.101 dólares a titulares de cuentas y tenía 39.156 en efectivo restringido. La auditoría atribuyó la diferencia de 89.945 al exceso de gasto del economato. El informe siguiente dio el hallazgo por resuelto. En muestras consecutivas faltó justificar el beneficio o fin público de cuatro y luego cinco de cada 25 gastos.",
+          "next_record": "Dated restoring transfer, reconciliations and business-purpose support for the sampled vouchers.",
+          "source_urls": [
+            "https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=19",
+            "https://prisonrecords.github.io/Parishes/Catahoula%20Parish/ICE%20and%20Edwards/Audit-findings.html"
+          ],
+          "public_file": "Parishes/Catahoula Parish/ICE and Edwards/Audit-findings.html",
+          "view": "Catahoula | ICE, the sheriff and the campaign",
+          "relationship_id": "trace-ed-cat-x-cust-fy24"
+        }
+      ]
     },
     {
       "id": "M07",
@@ -549,7 +669,8 @@
         "ICE - LaSalle EDD reported pass-through",
         "Governor · ICE / Camp 57",
         "ICE - CoreCivic asset sales and proceeds",
-        "M07 | Federal policy and separate recipient branches"
+        "M07 | Federal policy and separate recipient branches",
+        "Catahoula | ICE, the sheriff and the campaign"
       ],
       "register": [
         "ICE-UNDERUSE",
@@ -560,7 +681,8 @@
         "TRUMP-COMPANIES",
         "CORECIVIC-DHS",
         "CAT-IGSA",
-        "ADAMS-CONTRACT"
+        "ADAMS-CONTRACT",
+        "FED-CATAHOULA-PAYEE"
       ],
       "links": [
         [
@@ -582,6 +704,10 @@
         [
           "CREW company count",
           "https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-incorporated-dozens-of-new-companies-in-lead-up-to-second-term-and-never-stopped/"
+        ],
+        [
+          "Follow the source documents",
+          "../../Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/index.html"
         ]
       ],
       "map_view": "M07 | Federal policy and separate recipient branches",
@@ -655,15 +781,30 @@
           "https://www.sec.gov/Archives/edgar/data/1070985/000156459020037459/cxw-10q_20200630.htm"
         ],
         "public_file": "Pipeline/ICE and federal funding/Adams County - procurement and unused space/index.html"
-      }
+      },
+      "followup_evidence": [
+        {
+          "finding": "Catahoula’s agreement named the public office, and LaSalle acknowledged its operating role to Congress under the same number. The June 2019 rate and guarantee valued 625 beds at $46,881.25 a day. An April 2020 modification removed the minimum.",
+          "finding_es": "El convenio de Catahoula nombraba a la oficina pública y LaSalle reconoció ante el Congreso que operaba el centro bajo el mismo número. La tarifa y la garantía de junio de 2019 valoraban 625 plazas en 46.881,25 dólares diarios. La modificación firmada por Edwards en abril de 2020 eliminó el mínimo.",
+          "next_record": "Order, accepted invoice, Treasury remittance and local voucher for a dated service month.",
+          "source_urls": [
+            "https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000014_P00001_CatahoulaParish_HarrisonburgLA.pdf#page=47",
+            "https://app.lla.state.la.us/publicreports.nsf/0/93c2333ac3de362d8625864c0059048b/$file/00022271.pdf#page=60",
+            "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/index.html"
+          ],
+          "public_file": "Pipeline/ICE and federal funding/ICE contracts and payments/index.html",
+          "view": "Catahoula | ICE, the sheriff and the campaign",
+          "relationship_id": "trace-fed-fed-cata-payee"
+        }
+      ]
     }
   ],
   "master_view": "00 | Connected economic and legal relationships",
   "graph": {
-    "cards": 709,
-    "edges": 1200,
-    "views": 92,
-    "ledger": 4887
+    "cards": 1114,
+    "edges": 1649,
+    "ledger": 4887,
+    "views": 146
   },
   "register_path": "register.json",
   "distinction": "Each module explains a documented economic or legal relationship. The research register holds closure tasks; neither a task nor an ownership edge is a payment."

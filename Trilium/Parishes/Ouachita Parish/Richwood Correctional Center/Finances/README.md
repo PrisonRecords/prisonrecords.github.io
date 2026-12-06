@@ -31,3 +31,7 @@ DHS identifies ICE's contract with the town and LaSalle Corrections' operating r
 | Town of Richwood | FY2024 | REPORTED_SPONSORSHIP_RECEIVABLE | 36948 | Town sponsorship receivable, not annual receipt or cleared payment. | [Open](<https://app.lla.state.la.us/publicreports.nsf/0/b8eaaaf098ff8ec986258c1c007616b2/$file/00006ac0.pdf?openelement&.7773098>) |
 
 - [Municipal revenue and contract.csv](../../../../../Parishes/Ouachita%20Parish/Richwood%20Correctional%20Center/Finances/Municipal%20revenue%20and%20contract.csv) · 5 data rows
+
+## Who ran Richwood and paid its bills
+
+The jury in Moore v. LaSalle found that Richwood Correctional Center, LLC and LaSalle Management Company, LLC were a single integrated enterprise. On post-trial review the federal district court described who exercised control. LaSalle could direct Richwood staff, issued its payroll checks and paid its invoices. An employee worked for both companies. The jury’s finding identifies these two defendants at Richwood. The defendants filed Fifth Circuit appeal 26-30356 in June 2026. [Signed verdict, question 5](https://storage.courtlistener.com/recap/gov.uscourts.lawd.152778/gov.uscourts.lawd.152778.664.0.pdf#page=3) · [May 7, 2026 ruling, pp. 11–14](https://storage.courtlistener.com/recap/gov.uscourts.lawd.152778/gov.uscourts.lawd.152778.737.0.pdf#page=11) · [Appeal docket](https://dockets.justia.com/docket/circuit-courts/ca5/26-30356).

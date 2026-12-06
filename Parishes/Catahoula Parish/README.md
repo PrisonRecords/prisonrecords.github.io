@@ -12,6 +12,12 @@ The financial relationship changes over time. The sheriff first served as an int
 
 [Read the dated figures and the original source pages](Fund%20findings.md).
 
+## Where the money reached
+
+The ICE contract, sheriff’s audit and LaSalle’s testimony identify the federal payer, local recipient and prison operator. Six campaign receipts total $13,500. The case compares them with 470 state payment entries, nine salary schedules and an independently identified USDA payment to an Edwards-owned business.
+
+[Catahoula investigation](ICE%20and%20Edwards/README.md) · [Receipts and accounts](ICE%20and%20Edwards/Campaign-business-and-custody.md) · [Audit findings](ICE%20and%20Edwards/Audit-findings.md)
+
 ## Open the evidence
 
 - [Facility inventory.csv](Facility%20inventory.csv)

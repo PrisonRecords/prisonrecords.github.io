@@ -12,6 +12,12 @@ The sheriff reports $7.63 million still receivable for feeding and keeping priso
 
 [Read the dated figures and the original source pages](Fund%20findings.md).
 
+## Two annual commission lines reconcile
+
+Jackson recorded $160,008 and $159,992 in correctional-center commissions in FY2022 and FY2023. Together they equal two years of the $160,000 fixed sponsor fee. The separate $1.59 per detainee-day requires monthly billed units.
+
+[Fee schedule and audited comparison](../../Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/README.md)
+
 ## Open the evidence
 
 - [Facility inventory.csv](Facility%20inventory.csv)
