@@ -1,5 +1,7 @@
 # PrisonRecords
 
+[Louisiana Prison Investigation — notebook and file tree](Trilium/README.md) · [Open the notebook / Abrir el cuaderno](Trilium/index.html)
+
 [Expanded government and evidence map](Map/map.html) · [Source registers](Map/government-data/index.html)
 
 [**Who gets paid across 70 facilities and programs?**](Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html) · [Open the map](Map/map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
@@ -7,6 +9,13 @@ Compare housing rates, operating transfers, vendor fees and campaign records acr
 
 [English](README.md) · [Español](README.es.md) · [Public site](https://prisonrecords.github.io/)
 
+
+
+## Who oversees the money?
+
+[![How public detention money moves](assets/home/public-money-routes-20261206.svg)](Law/Louisiana/Laws%20and%20executive%20actions/index.html)
+
+[Oversight, independence and enforcement](Law/Louisiana/Laws%20and%20executive%20actions/index.html) · [ICE funding and records](Pipeline/ICE%20and%20federal%20funding/index.html). The diagram shows possible routes; each payment must be independently documented.
 <!--contract-account-review-->
 ## The LaSalle and Catahoula accounts
 

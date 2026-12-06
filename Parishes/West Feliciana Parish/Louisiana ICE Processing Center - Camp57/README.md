@@ -27,3 +27,7 @@ The official $34 million FY2026 budget adjustment includes $17,398,333 for 208 g
 El ajuste presupuestario estatal distingue 208 plazas garantizadas y otras 208 opcionales. Las facturas de meses por debajo y por encima del mínimo permitirían comprobar los pagos de alojamiento y los demás cargos.
 
 [Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_camp57>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_camp57>)
+
+## December 6, 2026 — oversight independence and financial accountability
+
+The federal/state contract trail and ten operator payment documents are now established. Contract identifiers, payment amounts and accounting boundaries are in Finances and Contracts; source requests and tests are in Evidence gaps. See [Camp 57 financial records](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Finances/README.md) and [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md).

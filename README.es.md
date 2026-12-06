@@ -1,5 +1,7 @@
 # PrisonRecords
 
+[Louisiana Prison Investigation — cuaderno y estructura de archivos](Trilium/README.md) · [Open the notebook / Abrir el cuaderno](Trilium/index.html)
+
 [Mapa ampliado del gobierno y las pruebas](Map/map.html) · [Source registers](Map/government-data/index.html)
 
 [**Quién cobra y por qué en 70 centros y programas**](Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html) · [Ver el mapa](Map/map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
@@ -7,6 +9,13 @@ Compare los contratos, las cuentas y las excepciones en 20 parroquias.
 
 [English](README.md) · [Español](README.es.md) · [Sitio público](https://prisonrecords.github.io/es.html)
 
+
+
+## Quién supervisa el dinero público
+
+[![Cómo circula el dinero público](assets/home/public-money-routes-20261206-es.svg)](Law/Louisiana/Laws%20and%20executive%20actions/index.html)
+
+[Supervisión, independencia y sanciones](Law/Louisiana/Laws%20and%20executive%20actions/index.html) · [Financiación de ICE y registros](Pipeline/ICE%20and%20federal%20funding/index.html). Las rutas son ilustrativas; cada pago exige su propia documentación.
 <!--contract-account-review-->
 ## Las cuentas de LaSalle y Catahoula
 

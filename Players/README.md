@@ -18,3 +18,7 @@ Federal detention payments reached the sheriff’s office. Louisiana ethics fili
 
 - [Corporate entities](Corporate%20entities/README.md)
 - [Documented business roles](Documented%20business%20roles/README.md)
+
+## December 6, 2026 — oversight independence and financial accountability
+
+Track Waguespack's public historical institutional and professional roles in Law/Louisiana/Public disclosures and [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md): sheriff 2000–16, elected Legislative Auditor 2021, 2008 historical prison finance consulting interview. Do not treat those roles as proof of current corporate control or personal benefit. Existing documented business actor and vendor evidence remains preserved.

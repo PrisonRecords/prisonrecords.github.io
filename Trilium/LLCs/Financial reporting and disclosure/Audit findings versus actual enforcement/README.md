@@ -19,3 +19,7 @@ The audit trail must distinguish a finding, management response, verified correc
 ## Child notes
 
 - [Washington Parish - 2019 finding and 2020 disposition](Washington%20Parish%20-%202019%20finding%20and%202020%20disposition/README.md)
+
+## December 6, 2026 — oversight independence and financial accountability
+
+December 6 bounded cross-check: 64 sheriff offices (63 FY2025 + Orleans CY2024), 32 named firm groups plus Folden and Maxwell as separate Union leads. Seven CPA Board PDFs, six disposition pages, ten case summaries, two unnamed respondents; no exact normalized firm matches. General discipline exists; this sample cannot establish all historical or confidential sanctions. [CPA Board sources](https://cpaboard.state.la.us/about/resources/); [LLA monitoring](https://lla.la.gov/resources/local-government-reporting/louisiana-governmental-audit-guide/400-1030-legislative-auditor-monitoring-and-disciplinary-actions-regarding-cpa-firms); [LLA confidentiality](https://lla.la.gov/resources/local-government-reporting/louisiana-governmental-audit-guide/400-1040-use-of-other-cpa-firms-as-engagement-staff). Continue case-linked outcome census, including favorable evidence. A finding against an audited entity is not a CPA disciplinary finding. [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md).

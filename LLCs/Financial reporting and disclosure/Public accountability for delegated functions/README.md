@@ -8,3 +8,7 @@ An ordinary private LLC need not publicly publish every transaction. Louisiana S
 - [R.S. 24:513](https://www.legis.la.gov/legis/LawPrint.aspx?d=84127)
 
 Reviewed 2026-12-05; source-specific legal scope and enforcement remain separate research questions.
+
+## December 6, 2026 — oversight independence and financial accountability
+
+Evaluate actual delegated function and record scope; [R.S.24:513](https://www.legis.la.gov/legis/LawPrint.aspx?d=84127) and [2017 delegated-function decision](https://law.justia.com/cases/louisiana/supreme-court/2017/2016-c-1809.html) supply distinct routes to public oversight. Camp 57 contract monthly gross-revenue and audit provisions give a concrete compliance test. Do not assert that every private-company record is automatically public or every LLC outside audit powers. [Camp 57 financial records](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Finances/README.md); [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md).

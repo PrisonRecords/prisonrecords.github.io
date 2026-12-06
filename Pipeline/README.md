@@ -12,3 +12,7 @@ Caddo’s two sets of accounts record the same $3,043,422 reimbursement. Jackson
 - [Reconciliation and gaps](Reconciliation%20and%20gaps/README.md)
 - [Sheriff receipts and transfers](Sheriff%20receipts%20and%20transfers/README.md)
 - [State housing payments](State%20housing%20payments/README.md)
+
+## December 6, 2026 — oversight independence and financial accountability
+
+Continue the full money trail in [ICE and federal funding](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Pipeline/ICE%20and%20federal%20funding/README.md) and the legal safeguards in [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md). Three separate federal/state lanes: Camp 57 (ICE→GOHSEP→DPS&C→operator), other detention sponsor/public intermediary accounts (Catahoula, Jackson, LaSalle district and comparators), and 287(g) direct agency reimbursements. Ordinary state adult housing and reentry reallocations form an additional distinct lane. Do not pool accounting bases. Join who authorizes, who signs and who can independently verify at every edge.

@@ -10,3 +10,7 @@ The Louisiana Code of Governmental Ethics reaches specified economic benefits, p
 - [R.S. 42:1114](https://legis.la.gov/legis/Law.aspx?d=99218)
 
 Reviewed 2026-12-05; source-specific legal scope and enforcement remain separate research questions.
+
+## December 6, 2026 — oversight independence and financial accountability
+
+Corporate identity does not remove ethics law. The visibility test is whether the public record can match dated official interest, exact corporate role, transaction, participation and actual benefit; no inference of ownership or coordination from a common label alone. The Act 591 nomination and vote analysis belongs in [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md). [Ethics provisions](https://www.legis.la.gov/Legis/Law.aspx?d=99215).

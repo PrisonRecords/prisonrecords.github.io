@@ -7,3 +7,7 @@ R.S. 39:1800.4(E)(1) requires covered correctional contractors to furnish audite
 - [R.S. 39:1800.4](https://legis.la.gov/Legis/Law.aspx?d=96213)
 
 Reviewed 2026-12-05; source-specific legal scope and enforcement remain separate research questions.
+
+## December 6, 2026 — oversight independence and financial accountability
+
+Test safeguards as written vs actual performance. Camp 57's CEA §§6.3–6.5, 13–14 establishes monthly project-revenue accounting, state-managed receipts, counter-reimbursement and inspection/audit obligations ([agreement](https://s3.documentcloud.org/documents/28538069/camp-57-contract.pdf#page=6)). Obtain the existing compliance reports, actual reconciliations, payment approvals and corrective outcomes; no compliance or violation inferred merely from a clause. [Camp 57 financial records](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Finances/README.md); [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md).

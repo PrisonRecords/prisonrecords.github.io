@@ -23,3 +23,7 @@ The state entries each cover the governor’s authorities, contracts and budgets
 - [Louisiana](Louisiana/README.md)
 - [Tennessee](Tennessee/README.md)
 - [Texas](Texas/README.md)
+
+## December 6, 2026 — oversight independence and financial accountability
+
+The central case analysis now lives in [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md). Read it before interpreting the financial maps: appointment and vote gates, audit independence, corporate reporting scope and enforcement outcomes must be evaluated alongside actual payments. Louisiana is the current detailed test; other state and federal branches remain separate comparative records.
