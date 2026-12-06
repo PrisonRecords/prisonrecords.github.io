@@ -1,6 +1,6 @@
 title,evidence_path,export_path,public_markdown_sha256
 Louisiana Prison Investigation,.,Trilium/README.md,3edfae20ec68d52345b7a84051b23405e27f5c3945d400b6eba5eb3c58b07f7b
-Law,Law,Trilium/Law/README.md,f860c302cdcf1758446512bbea318f3e095788097d1f6ec3b731294c6eec95a1
+Law,Law,Trilium/Law/README.md,5e782d8c45d9d9294ae691efd37de7beed5df01d4e691d7c2836c33e38fcf348
 Alabama,Law/Alabama,Trilium/Law/Alabama/README.md,2cf2687cc1eb37ef8ee3650c7329460d183c87164906e98949db0b09f5f0db49
 Budgets and contracts,Law/Alabama/Budgets and contracts,Trilium/Law/Alabama/Budgets and contracts/README.md,07679610a6fde3b8cba080ebc6e98ad36b3c37d5de12ea7aace35c6f043f96a8
 Contrary evidence and open questions,Law/Alabama/Contrary evidence and open questions,Trilium/Law/Alabama/Contrary evidence and open questions/README.md,dee2f08656cf6d48791a1e0d8ab93226ca541ed1e07a3bed61e0ac67ed1abc56
@@ -28,11 +28,11 @@ Retained decision and appointment findings,Law/Arkansas/Laws and executive actio
 Public disclosures,Law/Arkansas/Public disclosures,Trilium/Law/Arkansas/Public disclosures/README.md,a6c20c717b7ebf4cd85748714c32ec02b83e521f42a1292a701e6d0fa35624dd
 Retained campaign-finance findings,Law/Arkansas/Public disclosures/Retained campaign-finance findings,Trilium/Law/Arkansas/Public disclosures/Retained campaign-finance findings/README.md,911b3956fb651b4bf148c871fcc48b3f13bd20991c53b0408730f6e6e71b9705
 Retained public business-disclosure findings,Law/Arkansas/Public disclosures/Retained public business-disclosure findings,Trilium/Law/Arkansas/Public disclosures/Retained public business-disclosure findings/README.md,113a14cb6569a8e66159e32080adad8a58bed8e3881a6eea1c4b763c176de74e
-Federal executive,Law/Federal executive,Trilium/Law/Federal executive/README.md,f119b1fe0e2195620acf230f92fb23167abff8d781bfadbed19ea52dae567609
+Federal executive,Law/Federal executive,Trilium/Law/Federal executive/README.md,9c844376d6bd472125c6157d2cfbd9d331220cfd90e09a38cbc69d6a8b0d514b
 Budgets and contracts,Law/Federal executive/Budgets and contracts,Trilium/Law/Federal executive/Budgets and contracts/README.md,760a96cb29c8ba9e9e80c0ebb1c5598711c95c402fa054af39377f5dc13e6741
 Contrary evidence and open questions,Law/Federal executive/Contrary evidence and open questions,Trilium/Law/Federal executive/Contrary evidence and open questions/README.md,1b0bd2947e999b881244be31121cf8a446efb9165816de9ae968c36c5898e8fd
 Laws and executive actions,Law/Federal executive/Laws and executive actions,Trilium/Law/Federal executive/Laws and executive actions/README.md,8fa91a21482e492063df749068b9ec24cb9ee20f2cecd634f483fa42713cc6e8
-Public disclosures,Law/Federal executive/Public disclosures,Trilium/Law/Federal executive/Public disclosures/README.md,29e649f7e5f9c0ad38be94a8fde6b1f82b12d53ed026bcec975dd9de6632d7e6
+Public disclosures,Law/Federal executive/Public disclosures,Trilium/Law/Federal executive/Public disclosures/README.md,b6339934d07ec7a51cd4cacba48e3e152d023ab604b982b5ad7ce9e0a35f05b5
 Florida,Law/Florida,Trilium/Law/Florida/README.md,a8c88ec76bb4d1c4c0696ed2260f201625bdd6e649a84c775372d99151193f6b
 Budgets and contracts,Law/Florida/Budgets and contracts,Trilium/Law/Florida/Budgets and contracts/README.md,efaf02018f2ffe99697ec45fc67ddb34e5d62b92f9f83b8716ad2203dc2d5b91
 Contrary evidence and open questions,Law/Florida/Contrary evidence and open questions,Trilium/Law/Florida/Contrary evidence and open questions/README.md,e56d0f73073b4d8f6fbac555be792c30bef0908466d58e4cfa30c38e06311bf4
@@ -902,3 +902,109 @@ GEO Group,Players/Corporate entities/GEO Group,Trilium/Players/Corporate entitie
 Documented business roles,Players/Documented business roles,Trilium/Players/Documented business roles/README.md,fbd358db8e7988ff95fb9637c81cde7828ded379d3cbf3439f1fb49939443703
 Tallulah owner payments,Players/Documented business roles/Tallulah owner payments,Trilium/Players/Documented business roles/Tallulah owner payments/README.md,a6401c925e327a65ad46d77f4588b27bcc756676440ba1d3e373b29c8a7b0552
 Videos,Videos,Trilium/Videos/README.md,96fcff8664363f049b47635d11955be054c67a0dbc0e373c1740265743e8fdaf
+Alabama,Law/Federal Congress/Alabama,Trilium/Law/Federal Congress/Alabama/README.md,d2118bb065cb9ab7930aae077d5aeaff2dd5fa1ff1be0bf41af53f9143d175b2
+Alaska,Law/Federal Congress/Alaska,Trilium/Law/Federal Congress/Alaska/README.md,57d024dec5fc9ccffdd4c178efe53de2d0f05f08d9fa0517bdbe90ab8764fa19
+American Samoa,Law/Federal Congress/American Samoa,Trilium/Law/Federal Congress/American Samoa/README.md,420239fea1b3eac83ef2c5279233e02818bb4492dfa11bd214f81733eee91aaf
+Arizona,Law/Federal Congress/Arizona,Trilium/Law/Federal Congress/Arizona/README.md,073a522e9f35722af73c2ef7155d32b05ff789035d5f460aa691c8c94ad4bf2d
+Arkansas,Law/Federal Congress/Arkansas,Trilium/Law/Federal Congress/Arkansas/README.md,a17b0fb569d8d6dd17eab675fbcf410fd0a774bebbb627fde7cbf7f7450ff3cf
+California,Law/Federal Congress/California,Trilium/Law/Federal Congress/California/README.md,b9066dfffa793e24007c03acd7076cd426ee40062bb29cbcad975807abfb4f8c
+Colorado,Law/Federal Congress/Colorado,Trilium/Law/Federal Congress/Colorado/README.md,1544548381f10a2dcb1707397dc7e5905301f1303767208f5b2bd1e2e65f550b
+Connecticut,Law/Federal Congress/Connecticut,Trilium/Law/Federal Congress/Connecticut/README.md,adea1800f0b4dd3226053d1f3bc048e7722dd433a56774c6bebdc50ca5551ec7
+Delaware,Law/Federal Congress/Delaware,Trilium/Law/Federal Congress/Delaware/README.md,99e25f84b630e0bde90c65d09dab55f197b1b651b89017412518a7d85ad4beb4
+District of Columbia,Law/Federal Congress/District of Columbia,Trilium/Law/Federal Congress/District of Columbia/README.md,f82b0e93ff2a51eb368b8ef8a3453cf9efc072b9d76bf0681c241265581ff684
+Florida,Law/Federal Congress/Florida,Trilium/Law/Federal Congress/Florida/README.md,413b8e397572943a41fafa898abf40c0f98bb411140c0bc67416ccf55689d0da
+Georgia,Law/Federal Congress/Georgia,Trilium/Law/Federal Congress/Georgia/README.md,84f12827f11ca2138d0636152d449dc6d374ae78020e364a0dad3c3556bff8df
+Guam,Law/Federal Congress/Guam,Trilium/Law/Federal Congress/Guam/README.md,7ae018e25bd1349b720f721dcdb94c5c04bad5d80796a9c6f9bcc4836f6f4a1f
+Hawaii,Law/Federal Congress/Hawaii,Trilium/Law/Federal Congress/Hawaii/README.md,b3aea2ce871cf8e89a8986ec0bc0e4a9796cb0b56b04db7142a87e57e5bf10e2
+Idaho,Law/Federal Congress/Idaho,Trilium/Law/Federal Congress/Idaho/README.md,c0c2cfa5e039f38b4ac80d66582cf529ef60ab213bc2c1fb9cf482c92c2f780b
+Illinois,Law/Federal Congress/Illinois,Trilium/Law/Federal Congress/Illinois/README.md,1ee599a377b5cccc807c6e610bb53fdf0ae30520fb889955e4dc81aadab5e341
+Indiana,Law/Federal Congress/Indiana,Trilium/Law/Federal Congress/Indiana/README.md,7599d509f74cf23780b75b8a5de096363bcbac84890163e4781e6b40fe3bce3e
+Iowa,Law/Federal Congress/Iowa,Trilium/Law/Federal Congress/Iowa/README.md,21262bfe1dac376c5e024f2d6f62090507bf2278881c6eeab4bf9e4995b73f31
+Kansas,Law/Federal Congress/Kansas,Trilium/Law/Federal Congress/Kansas/README.md,0be32fd44fefc5a26dbf4e1f1aca09d38a49ac778b7fc3348265ba4594f7806e
+Kentucky,Law/Federal Congress/Kentucky,Trilium/Law/Federal Congress/Kentucky/README.md,cf5da42e5fa5bcf63b181814449df5a4fda85548a8d503821b85211b65c61879
+Louisiana,Law/Federal Congress/Louisiana,Trilium/Law/Federal Congress/Louisiana/README.md,a6b401cbaf2643816fd723abaf3eded989644e35226c20d9633520248317f427
+Maine,Law/Federal Congress/Maine,Trilium/Law/Federal Congress/Maine/README.md,8c17222899a1c96c00e3f97334c30bbe4f446f649f6288051ba5f0f2a2e9634b
+Maryland,Law/Federal Congress/Maryland,Trilium/Law/Federal Congress/Maryland/README.md,11246667ddfe6cbd0c2a9a04ab30d1b649494c4f90a94ca7602b2641d4e6af70
+Massachusetts,Law/Federal Congress/Massachusetts,Trilium/Law/Federal Congress/Massachusetts/README.md,6797ff69b231e8bed77abdff1b92152651845cf018e4d9aae200b33521b8fab3
+Michigan,Law/Federal Congress/Michigan,Trilium/Law/Federal Congress/Michigan/README.md,aead7af4bb6504d11477e1cfa30901b3ad16fd7a987d67d5f05fe8b329f3f0bc
+Minnesota,Law/Federal Congress/Minnesota,Trilium/Law/Federal Congress/Minnesota/README.md,962a2fba861a274f8cf45b1a211ba26dd7a2c9166fc5deccf44615cb8fbdb349
+Mississippi,Law/Federal Congress/Mississippi,Trilium/Law/Federal Congress/Mississippi/README.md,14c4a3fc23874208801da61ea1a75ce55f9964bbdea8f8a6ce2ff8d11a3b0cbb
+Missouri,Law/Federal Congress/Missouri,Trilium/Law/Federal Congress/Missouri/README.md,a3e191285c7a7f65763a9952558ad4b8032065b8e41f9fe908f64bc364fa3a6a
+Montana,Law/Federal Congress/Montana,Trilium/Law/Federal Congress/Montana/README.md,ab14690e5d1abe00d0bb73f0f3fef2e056d6025af927afe30ed1d3a768e6c0fd
+Nebraska,Law/Federal Congress/Nebraska,Trilium/Law/Federal Congress/Nebraska/README.md,d7b3b634e4fa713733e9b5ee3ab327d802f545287cc5ed1942ea973fc0c5595f
+Nevada,Law/Federal Congress/Nevada,Trilium/Law/Federal Congress/Nevada/README.md,37dce89db6b92923d7617edd51601a53823be29636c4b6092e666df638b64918
+New Hampshire,Law/Federal Congress/New Hampshire,Trilium/Law/Federal Congress/New Hampshire/README.md,1e65172356edab15807a773da580f068706423fb7b008f7cc9de08c5306054df
+New Jersey,Law/Federal Congress/New Jersey,Trilium/Law/Federal Congress/New Jersey/README.md,c20307f6ed960d37542f60bbda4fb3a204697e73905569f928a40e1e93b67335
+New Mexico,Law/Federal Congress/New Mexico,Trilium/Law/Federal Congress/New Mexico/README.md,f1707ebce448d639fc6e165112b9d697f32d1354924af418f04806534a6d8a94
+New York,Law/Federal Congress/New York,Trilium/Law/Federal Congress/New York/README.md,700f7926ec067ac56c6633cf157c04f4f71227249ba3179f83a2bc0579acd967
+North Carolina,Law/Federal Congress/North Carolina,Trilium/Law/Federal Congress/North Carolina/README.md,5b3e3c9697d0c3899ec5a74eb92f6a1015e29b8c82cc3407da4549862ccfd137
+North Dakota,Law/Federal Congress/North Dakota,Trilium/Law/Federal Congress/North Dakota/README.md,0223062bd57c2b8228c7deda6f9459c229cc6eef0a51483c7498139aefdb2852
+Northern Mariana Islands,Law/Federal Congress/Northern Mariana Islands,Trilium/Law/Federal Congress/Northern Mariana Islands/README.md,5e65cc8e79f1e2da30e4d3810330973cd92758925fb9590b363e47b46648801e
+Ohio,Law/Federal Congress/Ohio,Trilium/Law/Federal Congress/Ohio/README.md,62b2796d4e73097df933924ceb8dbddd91170a45d4d7456052226a1af4af3119
+Oklahoma,Law/Federal Congress/Oklahoma,Trilium/Law/Federal Congress/Oklahoma/README.md,9f885dfc2e7ae97804791838411b8ecbe22da966b0552729ab1515757cfd9571
+Oregon,Law/Federal Congress/Oregon,Trilium/Law/Federal Congress/Oregon/README.md,12c8c26c5fe887c16ce907791ff75fef7bf7edc19cb585da8133f57658d45511
+Pennsylvania,Law/Federal Congress/Pennsylvania,Trilium/Law/Federal Congress/Pennsylvania/README.md,4935da638b70db4de66c8d16ec9eda56ef3fc8ba7d88c7db4e07d94e3559144e
+Puerto Rico,Law/Federal Congress/Puerto Rico,Trilium/Law/Federal Congress/Puerto Rico/README.md,a5bcc67a9886524e3f9822b6f89804534424d8a81dc99f5fbb111f40bbdc4b25
+Rhode Island,Law/Federal Congress/Rhode Island,Trilium/Law/Federal Congress/Rhode Island/README.md,99b73e6d5ede6de05c0017455924d41b3ee3b853ade9ddd06bbd8156e193825d
+South Carolina,Law/Federal Congress/South Carolina,Trilium/Law/Federal Congress/South Carolina/README.md,d67f29a79ef5fe1719f590da18168a4ac9401f1be017d797855b314ce5df1fef
+South Dakota,Law/Federal Congress/South Dakota,Trilium/Law/Federal Congress/South Dakota/README.md,c745839115f6958136f321c783262c9b5f6e6c6b230eb6f540f485c672fb1dbd
+Tennessee,Law/Federal Congress/Tennessee,Trilium/Law/Federal Congress/Tennessee/README.md,f0d838194e6fe6ed369ab02dbf656195ca40a91af3769184e24bd79bc557c45a
+Texas,Law/Federal Congress/Texas,Trilium/Law/Federal Congress/Texas/README.md,8d0a0a7358e73ef8501af2cf18dfca2ed6d12eba83db6306d6e5faa4b3d0ee90
+Utah,Law/Federal Congress/Utah,Trilium/Law/Federal Congress/Utah/README.md,ca75a04de7098009a7c07e58a69bc0916fe55c37418dbb1f31a840493f17e866
+Vermont,Law/Federal Congress/Vermont,Trilium/Law/Federal Congress/Vermont/README.md,bcb1c7b04276420546e05befc47b0a4643fe4d246fdd9eff508429e850da3f38
+Virgin Islands,Law/Federal Congress/Virgin Islands,Trilium/Law/Federal Congress/Virgin Islands/README.md,7c38b8aa260471965d407be97961351a0755d5a7fe65bf3eb57795a0db481ac8
+Virginia,Law/Federal Congress/Virginia,Trilium/Law/Federal Congress/Virginia/README.md,595c41cbef8a5e6b17955fa2f91aae63ac4940fa83a7ea0233892c0e64a61285
+Washington,Law/Federal Congress/Washington,Trilium/Law/Federal Congress/Washington/README.md,c390cdfa98e33ab197f97b586a0215a70aaa79febc6e9ea7e8d1056acf624a96
+West Virginia,Law/Federal Congress/West Virginia,Trilium/Law/Federal Congress/West Virginia/README.md,9ba664c0f3f4540870d3e87bc898535be51a7728362deb8c3615cb90d36b238b
+Wisconsin,Law/Federal Congress/Wisconsin,Trilium/Law/Federal Congress/Wisconsin/README.md,5a92ad69547f899145a966ba9ffd3e97815dd159af4210bb4b30785292019d66
+Wyoming,Law/Federal Congress/Wyoming,Trilium/Law/Federal Congress/Wyoming/README.md,a632be12b306c6ba148e1fccc2fd8a2f6c2595f20e3d0a0be4002895c0bed72e
+U.S. House of Representatives,Law/Federal Congress/U.S. House of Representatives,Trilium/Law/Federal Congress/U.S. House of Representatives/README.md,ffda2621672430cfed9acee3ca1c0da0ffadad1c3bcc6f8d758817bc62a06c46
+U.S. Senate,Law/Federal Congress/U.S. Senate,Trilium/Law/Federal Congress/U.S. Senate/README.md,fc48a8606123953d1f27ac23e3202812959c7900f480b6cc29f95731d1d1a80a
+Federal Congress,Law/Federal Congress,Trilium/Law/Federal Congress/README.md,3c3357820e564323ca6951f5df2429c5fa74123999672da6f06886dcc6186e19
+Financial disclosure coverage,Law/Federal Congress/Financial disclosure coverage,Trilium/Law/Federal Congress/Financial disclosure coverage/README.md,635c8a93305046bf969cb5bcec5ae4fa978b9e70e2e47e6ca437c0475791c790
+Reported PAC contributions,Law/Federal Congress/Reported PAC contributions,Trilium/Law/Federal Congress/Reported PAC contributions/README.md,56937cb15f8fb2b7498fade3a7900ffe5fa8c8e602da07e615a39f6f8b7affa5
+Secretary of the Treasury - Scott Bessent,Law/Federal executive/Secretary of the Treasury - Scott Bessent,Trilium/Law/Federal executive/Secretary of the Treasury - Scott Bessent/README.md,599b0f0d83cc4f14e18a2ac1d6407e3c2d880e249bdb5f20618147f5f2b0eab2
+Public disclosures,Law/Federal executive/Secretary of the Treasury - Scott Bessent/Public disclosures,Trilium/Law/Federal executive/Secretary of the Treasury - Scott Bessent/Public disclosures/README.md,31b14da1cf7f61ec62da9805f9480c67ab3d0844bc06fe83a47a68ec314d32cb
+Authority and records,Law/Federal executive/Secretary of the Treasury - Scott Bessent/Authority and records,Trilium/Law/Federal executive/Secretary of the Treasury - Scott Bessent/Authority and records/README.md,d08db9c333407d4518eb6324a14aa2e74d2acf435bfbc8ce82ae1d0bb5e51f3d
+Attorney General - Todd Blanche,Law/Federal executive/Other executive officeholders/Attorney General - Todd Blanche,Trilium/Law/Federal executive/Other executive officeholders/Attorney General - Todd Blanche/README.md,8acf90c8f731e58fe79aaccdb380f8f7f475ad180e082790e918a543dc7040ff
+Secretary of the Interior - Doug Burgum,Law/Federal executive/Other executive officeholders/Secretary of the Interior - Doug Burgum,Trilium/Law/Federal executive/Other executive officeholders/Secretary of the Interior - Doug Burgum/README.md,f9b3d9e85875926343bcba3a3a23feb130719898cbbc8d7815f1a1d53892b762
+Director of National Intelligence - Jay Clayton,Law/Federal executive/Other executive officeholders/Director of National Intelligence - Jay Clayton,Trilium/Law/Federal executive/Other executive officeholders/Director of National Intelligence - Jay Clayton/README.md,e38a4095055631909ec287e12e583119da0a9076eaffb944a470dc3e19410808
+Secretary of Veterans Affairs - Doug Collins,Law/Federal executive/Other executive officeholders/Secretary of Veterans Affairs - Doug Collins,Trilium/Law/Federal executive/Other executive officeholders/Secretary of Veterans Affairs - Doug Collins/README.md,f595829cf9256a493cf78523c85a7f6a57b9efe5a75e07c984c041dec90895d3
+Secretary of Transportation - Sean Duffy,Law/Federal executive/Other executive officeholders/Secretary of Transportation - Sean Duffy,Trilium/Law/Federal executive/Other executive officeholders/Secretary of Transportation - Sean Duffy/README.md,3929ee6331561cc5bc17959b5778ee4094d6965f39ab204a9c0986cc2b192282
+United States Trade Representative - Jamieson Greer,Law/Federal executive/Other executive officeholders/United States Trade Representative - Jamieson Greer,Trilium/Law/Federal executive/Other executive officeholders/United States Trade Representative - Jamieson Greer/README.md,f9e93159f98ef5e62fd803325eeebd1f91fe4da71006440bdecb6c2209c0ea7b
+Secretary of War - Pete Hegseth,Law/Federal executive/Other executive officeholders/Secretary of War - Pete Hegseth,Trilium/Law/Federal executive/Other executive officeholders/Secretary of War - Pete Hegseth/README.md,4bdaacf1f8e40b180a9d35c9bd1ed11aeed612dd72d0fc5c36cadb785d3b4fd6
+"Secretary of Health and Human Services - Robert F. Kennedy, Jr.","Law/Federal executive/Other executive officeholders/Secretary of Health and Human Services - Robert F. Kennedy, Jr.","Trilium/Law/Federal executive/Other executive officeholders/Secretary of Health and Human Services - Robert F. Kennedy, Jr./README.md",59929819d8a8e34839978acd4e993a85d33932d8e16c7588185fde976080728a
+Administrator of the Small Business Administration - Kelly Loeffler,Law/Federal executive/Other executive officeholders/Administrator of the Small Business Administration - Kelly Loeffler,Trilium/Law/Federal executive/Other executive officeholders/Administrator of the Small Business Administration - Kelly Loeffler/README.md,f63ce74e6a2d6a5f03af24b013521f352b71b5e677a8aad4f7acf3ae82e0f4f5
+Secretary of Commerce - Howard Lutnick,Law/Federal executive/Secretary of Commerce - Howard Lutnick,Trilium/Law/Federal executive/Secretary of Commerce - Howard Lutnick/README.md,d78253bd40f50e40a343ce9f50e7be228c52e4cc99f122fe5cbe52ae50809645
+Public disclosures,Law/Federal executive/Secretary of Commerce - Howard Lutnick/Public disclosures,Trilium/Law/Federal executive/Secretary of Commerce - Howard Lutnick/Public disclosures/README.md,ad1c3961ef9a7cf7028bce877230eea222a8fcce6fe7db9cb8f8bc80a91f8721
+Authority and records,Law/Federal executive/Secretary of Commerce - Howard Lutnick/Authority and records,Trilium/Law/Federal executive/Secretary of Commerce - Howard Lutnick/Authority and records/README.md,ce719a93a606924194ca5a5601bbee1dd9488bfb7b0191488d297768820320fb
+Secretary of Education - Linda McMahon,Law/Federal executive/Other executive officeholders/Secretary of Education - Linda McMahon,Trilium/Law/Federal executive/Other executive officeholders/Secretary of Education - Linda McMahon/README.md,b9872216368005b523246406c180a3fc27939438290f9fb449acdb04abd8eef1
+Secretary of Homeland Security - Markwayne Mullin,Law/Federal executive/Other executive officeholders/Secretary of Homeland Security - Markwayne Mullin,Trilium/Law/Federal executive/Other executive officeholders/Secretary of Homeland Security - Markwayne Mullin/README.md,76253a4cb4f0b42cc9d1082cb9ffec380b51fb24362a5bfd162910510f80f4b2
+Director of the Central Intelligence Agency - John Ratcliffe,Law/Federal executive/Other executive officeholders/Director of the Central Intelligence Agency - John Ratcliffe,Trilium/Law/Federal executive/Other executive officeholders/Director of the Central Intelligence Agency - John Ratcliffe/README.md,108fb134569d70d800d71d0f2ca79c86f78d59cb948d984d4d88877c87ffbc41
+Secretary of Agriculture - Brooke Rollins,Law/Federal executive/Other executive officeholders/Secretary of Agriculture - Brooke Rollins,Trilium/Law/Federal executive/Other executive officeholders/Secretary of Agriculture - Brooke Rollins/README.md,9a2672efc5c9c8839da6ab6b00e7e3eb9db426b4d56ea2de3e739aa203747e56
+Secretary of State - Marco Rubio,Law/Federal executive/Other executive officeholders/Secretary of State - Marco Rubio,Trilium/Law/Federal executive/Other executive officeholders/Secretary of State - Marco Rubio/README.md,f52cc764d7e69e6a12adfa986167c91bb291540c33d04da6fe332762900224e0
+Secretary of Labor - Keith Sonderling,Law/Federal executive/Other executive officeholders/Secretary of Labor - Keith Sonderling,Trilium/Law/Federal executive/Other executive officeholders/Secretary of Labor - Keith Sonderling/README.md,1fcbfd59a008bf6d33340db118d5a309a52b59d58ea9ba0b760de5a352618fc8
+Secretary of Housing and Urban Development - Scott Turner,Law/Federal executive/Other executive officeholders/Secretary of Housing and Urban Development - Scott Turner,Trilium/Law/Federal executive/Other executive officeholders/Secretary of Housing and Urban Development - Scott Turner/README.md,4fb7b06602acb022f28d4a529d9b0fdf30eb0dbb761e1ebb0b01d833e715fe9a
+Director of the Office of Management and Budget - Russ Vought,Law/Federal executive/Other executive officeholders/Director of the Office of Management and Budget - Russ Vought,Trilium/Law/Federal executive/Other executive officeholders/Director of the Office of Management and Budget - Russ Vought/README.md,6e12c94bd00320fa59ad42bfbf674434e8bc94af439f3ca4b1368618ced78b21
+Secretary of Energy - Chris Wright,Law/Federal executive/Other executive officeholders/Secretary of Energy - Chris Wright,Trilium/Law/Federal executive/Other executive officeholders/Secretary of Energy - Chris Wright/README.md,57f817644bc715b9a19ab27545d8fac4dacefaef297237c54e1801856d2008ad
+Administrator of the Environmental Protection Agency - Lee Zeldin,Law/Federal executive/Other executive officeholders/Administrator of the Environmental Protection Agency - Lee Zeldin,Trilium/Law/Federal executive/Other executive officeholders/Administrator of the Environmental Protection Agency - Lee Zeldin/README.md,aa4aa4f7553c5ac5ff11f8968098f977c8df8c7ed6e1c671cb45642af9436af4
+President - Donald Trump,Law/Federal executive/President - Donald Trump,Trilium/Law/Federal executive/President - Donald Trump/README.md,7b291ba0edd4c851214922c07c80f20e0f99ec1babf0765da84af51417623090
+Public disclosures,Law/Federal executive/President - Donald Trump/Public disclosures,Trilium/Law/Federal executive/President - Donald Trump/Public disclosures/README.md,8b0ecaceba1d02e2cdeb68449460c89e4e0bda05fb71e7f80b4cd3446f53d93e
+Authority and records,Law/Federal executive/President - Donald Trump/Authority and records,Trilium/Law/Federal executive/President - Donald Trump/Authority and records/README.md,3bf178a44887057609afc70a62d3025f44fcc16802c6da62f5c2f1b505419cf2
+Vice President - JD Vance,Law/Federal executive/Other executive officeholders/Vice President - JD Vance,Trilium/Law/Federal executive/Other executive officeholders/Vice President - JD Vance/README.md,30ea1aa8417341f9a90281523726aa7d4152bce0694550f3d92a1441788aed8a
+Other executive officeholders,Law/Federal executive/Other executive officeholders,Trilium/Law/Federal executive/Other executive officeholders/README.md,88ffa06d84a7ab172f948a90e0b6aaec5053b546040ccb4b9a7200e81a929c08
+ICE leadership and procurement,Law/Federal executive/Executive agencies/ICE leadership and procurement,Trilium/Law/Federal executive/Executive agencies/ICE leadership and procurement/README.md,079596254598ddfb1050e4e2f9897e4189a4d6874c9f0428df5fef5a1b146152
+Federal Bureau of Prisons leadership,Law/Federal executive/Executive agencies/Federal Bureau of Prisons leadership,Trilium/Law/Federal executive/Executive agencies/Federal Bureau of Prisons leadership/README.md,4bd4366a73829d7e1c78acebae92aaed6cff6e1fff76223204e56ec02c734e1f
+US Marshals Service leadership,Law/Federal executive/Executive agencies/US Marshals Service leadership,Trilium/Law/Federal executive/Executive agencies/US Marshals Service leadership/README.md,2351cbe901c652ad3b0482a308bc23395e6b8e3fc90d424e624e9e7d43ad61e7
+DHS Inspector General,Law/Federal oversight/DHS Inspector General,Trilium/Law/Federal oversight/DHS Inspector General/README.md,e63687bd4f8c6c7900daaec16021391bbf51a73093afed78f336593ee0e746eb
+DOJ Inspector General,Law/Federal oversight/DOJ Inspector General,Trilium/Law/Federal oversight/DOJ Inspector General/README.md,811d1b7dbffa19531259278e97029fd55c9c9fb1d23efbe9ae8b66783969ceeb
+Office of Government Ethics,Law/Federal oversight/Office of Government Ethics,Trilium/Law/Federal oversight/Office of Government Ethics/README.md,16c5a3c49ba76ce3f4debff024b43de75a05800810a3ceb5498ec611d89a7763
+Government Accountability Office,Law/Federal oversight/Government Accountability Office,Trilium/Law/Federal oversight/Government Accountability Office/README.md,afc65ec347e30666f2d2b202f0cb08f42a47884614bcc124255bce24f6fdca69
+Federal procurement policy,Law/Federal oversight/Federal procurement policy,Trilium/Law/Federal oversight/Federal procurement policy/README.md,9dae193b259c888a41d461d05036c435a533c8d083cc39f989a28f0e9b1ef948
+Federal Election Commission,Law/Federal oversight/Federal Election Commission,Trilium/Law/Federal oversight/Federal Election Commission/README.md,4810b2e360b091eacd5439678acfbe4c2a94925c81b0c6461c130f6fb77260fb
+House ethics oversight,Law/Federal oversight/House ethics oversight,Trilium/Law/Federal oversight/House ethics oversight/README.md,4f474aea09743080b9401b368cad2b43792b4075ba6cd5fe83a85754c979818d
+Senate ethics oversight,Law/Federal oversight/Senate ethics oversight,Trilium/Law/Federal oversight/Senate ethics oversight/README.md,a25d455fb3f6d785f404ad475a56cb86d1777f6749569669d66bdcd131b3270a
+Federal senior appointment register,Law/Federal oversight/Federal senior appointment register,Trilium/Law/Federal oversight/Federal senior appointment register/README.md,fd084a03ddd1a919dd4b1621224cd8b4095ad745b5db3ddbb55bbb8373e1459d
+Executive agencies,Law/Federal executive/Executive agencies,Trilium/Law/Federal executive/Executive agencies/README.md,6312dac7335a6dfa26fceb5145805a4d04a58bd9918493d14e7c77b8f9e44b80
+Federal oversight,Law/Federal oversight,Trilium/Law/Federal oversight/README.md,a0cf6d0368d6e0aa7c42cc4a10c8c98a42ff7d4587964d11ebce73064ed86bc6
+Business formation and detention investments,Law/Federal executive/Public disclosures/Business formation and detention investments,Trilium/Law/Federal executive/Public disclosures/Business formation and detention investments/README.md,3a8973f5b44ceb243f2dec5c9b0744319cf6a55a204e4c425effefea61acf3fd
