@@ -1,0 +1,33 @@
+{
+  "format": "game-of-loans.campaign-save",
+  "version": 4,
+  "auditor": {
+    "warnings": 0,
+    "filed": false,
+    "legacy": false
+  },
+  "sheriff": {
+    "award": "sign",
+    "step": 2,
+    "filed": true,
+    "legacy": false
+  },
+  "senate": {
+    "vote": "",
+    "filed": false,
+    "pending": ""
+  },
+  "chapter": "01-game-of-loans",
+  "locale": "en",
+  "scene": "auditDesk",
+  "office": "reed",
+  "selectedFinal": "",
+  "receipts": [],
+  "mode": "turn",
+  "remainingMs": 15000,
+  "record": 0,
+  "wallet": 3,
+  "llcs": 2,
+  "role": "auditor",
+  "loan": null
+}

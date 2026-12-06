@@ -1,0 +1,214 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#131c1b"><title>Game of Loans · The Office Desk</title><style>
+:root{--bg:#121b1a;--panel:#1c2927;--cell:#23312d;--border:#516057;--faint:#3d4a43;--gold:#dcb77c;--warm:#f8ebd5;--soft:#d0cec0;--mute:#b9b8a5;--office:#72a391;--shade:#17221f;--grain:repeating-linear-gradient(0deg,#0000 0 3px,#ffffff02 3px 4px);font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--warm);line-height:1.45}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0,#35443b66,transparent 53%),linear-gradient(115deg,#14201e,#14201d 55%,#1d231c);min-height:100svh}
+body[data-tone="1"]{--office:#9caeba;--shade:#202c32;--cell:#28353a}body[data-tone="3"]{--office:#ba9c79;--shade:#2e2921;--cell:#35332b}
+button,a{touch-action:manipulation}button{font:inherit;cursor:pointer;color:inherit}button[disabled]{cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #ffdb90;outline-offset:3px}a{color:#edce97;text-underline-offset:3px}h1,h2,h3,blockquote,.serif{font-family:Baskerville,"Palatino Linotype",Georgia,serif;font-weight:500}p,h1,h2,h3,ul,ol,blockquote{margin:0}button:active:enabled{transform:translateY(1px)}[hidden]{display:none!important}
+.shell{width:min(1460px,100%);margin:auto;padding:0 clamp(12px,3.9vw,66px) 24px}.mast{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:58px;padding:6px 0}.brand{display:flex;align-items:center;gap:9px;color:#ddc095;font-family:Georgia,serif;font-weight:bold;letter-spacing:.2em;font-size:clamp(10px,1.05vw,15px)}.seal{width:35px;height:37px;flex:none}
+.util{display:flex;align-items:center;gap:6px}.util button,.tool-link,.text{background:none;border:1px solid transparent;color:#d6cbb8;padding:6px 9px;min-height:34px;font-size:12px;font-weight:620}.util button:hover,.tool-link:hover,.text:hover{color:#ffe8ba;border-color:var(--border)}.tool-link{text-decoration:none}
+.console{border:1px solid #6b6551;box-shadow:0 18px 66px #07100d77;background:var(--bg)}
+.stage{isolation:isolate;position:relative;overflow:hidden;height:clamp(205px,33vw,405px);background:#25302a}.plate,.veil,.ornament{position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none}
+.plate{background-size:cover;background-position:center 47%;transform:scale(1.012);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.veil{background:linear-gradient(90deg,#101b17e6 0%,#15211bb5 28%,#17241a44 56%,transparent 81%),linear-gradient(0deg,#151c17a3 0,transparent 39%)}
+.ornament{border:1px solid #dfc99b3d;top:clamp(8px,1.25vw,19px);right:clamp(8px,1.25vw,19px);bottom:clamp(8px,1.25vw,19px);left:clamp(8px,1.25vw,19px);clip-path:polygon(0 0,15% 0,15% 1%,1% 1%,1% 17%,0 17%,0 0,100% 0,100% 17%,99% 17%,99% 1%,85% 1%,85% 0,100% 0,100% 100%,85% 100%,85% 99%,99% 99%,99% 83%,100% 83%,100% 100%,0 100%,0 83%,1% 83%,1% 99%,15% 99%,15% 100%,0 100%)}
+.stage-inner{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:7px;padding:clamp(22px,4vw,65px);max-width:67%;text-shadow:0 2px 10px #0009}.small,.overline,.code,.progress-label,.track-title{font-weight:720;font-size:clamp(10px,.88vw,13px);text-transform:uppercase;letter-spacing:.12em}
+.overline,.small{color:#e1c69a}.stage h1{font-size:clamp(39px,5.9vw,92px);line-height:.95;letter-spacing:-.064em;color:#fff0d1}.actor{font-size:clamp(12px,1.22vw,19px);color:#e3ddd0}.actor strong{color:#f2dcad}.stage-inner:after{content:"";width:77px;height:1px;margin-top:5px;background:linear-gradient(90deg,#d5b277,transparent)}
+.ribbon{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#202e29;border-block:1px solid #786b50;padding:8px clamp(14px,2.6vw,39px)}
+.track-title{color:#d5c5a6;white-space:nowrap}.track{display:flex;align-items:center;justify-content:flex-end;gap:clamp(5px,1.5vw,22px);list-style:none;padding:0}.track li{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:clamp(10px,.9vw,14px);color:#b5bba9}.track li:before{content:"";width:5px;height:5px;flex:none;transform:rotate(45deg);border:1px solid #b5ac83}.track li.current{color:#ffe4ab;font-weight:750}.track li.current:before{background:#e8c17f}.track b{font-weight:750}.track em{font-style:normal}
+.desk{background:var(--grain),radial-gradient(ellipse at 86% 30%,#65775418,transparent 55%),linear-gradient(115deg,#1c2926,var(--shade));padding:clamp(17px,2.5vw,37px)}
+.desk-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(16px,4vw,64px);align-items:start}.intro h2{font-size:clamp(27px,3vw,49px);line-height:1.04;letter-spacing:-.044em;margin:4px 0 8px}.intro p,.copy{font-size:clamp(15px,1.13vw,18px);line-height:1.45;color:var(--soft);max-width:70ch}
+.office-meter{margin-top:clamp(12px,1.5vw,22px);max-width:360px;border-top:1px solid #635d47;padding-top:9px}.meter-line{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:#c7c4b4}.meter-line b{color:var(--gold);font-size:15px}.meter{background:#111b16;border:1px solid #68705b;margin-top:4px;height:9px;overflow:hidden}.meter i{display:block;height:100%;background:linear-gradient(90deg,#937a50,#e4c489);width:var(--to);animation:award .6s ease-out both}@keyframes award{from{width:var(--from)}}
+.stack{display:grid;gap:7px}.file{width:100%;text-align:left;min-height:47px;display:flex;align-items:center;gap:13px;border:1px solid var(--border);border-left:3px solid var(--office);background:linear-gradient(125deg,var(--cell),#202b25);padding:9px 12px;line-height:1.22;box-shadow:0 2px 5px #0002}
+.file:hover{border-color:#d5b67b;background:#324038}.file .sig{font-family:Georgia,serif;font-style:italic;border:1px solid #a88e62;color:#e3c48e;flex:0 0 26px;width:26px;height:28px;display:grid;place-items:center;font-size:13px}.file .name{font-weight:650;font-size:clamp(14px,1.12vw,18px)}.file .clear{margin-left:auto;font-size:11px;color:#c7d9bd}.file .arrow{margin-left:auto;color:#d9c09a;font-size:18px}
+.action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:1px solid #c29f69;background:#d6b782;color:#211d14;font-size:clamp(14px,1.04vw,17px);font-weight:700;padding:8px 15px;text-decoration:none;border-radius:1px}.action:hover{background:#ecd09e}.action.sec{background:transparent;color:#d8c19b;border:1px solid #797762}.action.sec:hover{background:#c6aa7520}.acts,.source-links,.legend{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}.source-links{gap:6px 15px}.source-links a{font-size:12px}.note{color:#b9bcad;font-size:13px;line-height:1.37;margin-top:7px}
+.report{border:1px solid #79765b;border-top:2px solid #b5a26f;background:linear-gradient(130deg,#303b32,#253029);padding:13px 16px}.report .code{color:#d8bc87;text-transform:none;letter-spacing:.055em}.report p{font-size:clamp(14px,1.1vw,17px);line-height:1.38;color:#eee7d7;margin-top:5px}.report h3{font-size:clamp(20px,2vw,29px);line-height:1.12;margin:3px 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:6px;margin-top:9px}.fact{border:1px solid #7a785d;background:linear-gradient(120deg,#304339,#2d3630);padding:8px 10px;min-height:42px;display:flex;align-items:center;color:#eedcb7;font-weight:680;font-size:clamp(12px,1.02vw,16px);line-height:1.25}
+.ding{display:inline-flex;gap:7px;align-items:center;border:2px solid #a6b58a;color:#e6f1c7;background:#314634;font-weight:850;letter-spacing:.11em;text-transform:uppercase;padding:2px 7px;font-size:12px;box-shadow:0 0 0 2px #283329;margin-bottom:3px;transform:rotate(-2deg);animation:seal-in .4s cubic-bezier(.23,.95,.52,1.35) both}.ding:before{content:"✦";font-size:15px;color:#d1e39b}@keyframes seal-in{from{opacity:0;transform:scale(1.29) rotate(-7deg)}to{opacity:1;transform:rotate(-2deg)}}
+.ledger-list{display:grid;gap:5px;list-style:none;padding:0}.ledger-list li{border-bottom:1px solid #536052;padding:5px 0}.ledger-list time{font-family:ui-monospace,monospace;color:#cdb886;font-size:12px}.ledger-list span{font-size:14px;color:#e3dcc8;margin-left:8px}
+.btm{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:#bcb6a4}.btm nav{display:flex;align-items:center;flex-wrap:wrap;gap:3px}.btm .text,.btm .tool-link{padding-inline:6px}.totals{border-top:1px solid #6b6753;padding-top:8px}
+body[data-scene="receipt"] .plate,body[data-scene="promotion"] .plate{transform:scale(1.045)}
+body[data-scene="receipt"] .veil{background:linear-gradient(90deg,#10231ce8,#1a2b1cb0 44%,#15201933 80%)}body[data-scene="alternate"] .veil{background:linear-gradient(90deg,#261d19e6,#292327a4 48%,transparent)}
+#status{min-height:1.3em;font-size:12px;color:#efd4a0}
+@media(min-width:750px) and (max-height:800px){.stage{height:clamp(190px,34vh,300px)}.mast{min-height:43px}.desk{padding-block:14px}.shell{width:min(1300px,100%)}}
+@media(max-width:700px){.shell{padding:0 9px 10px}.mast{min-height:45px;gap:3px}.brand{gap:5px;font-size:10px}.seal{width:28px;height:29px}.util{gap:0}.util button{padding:4px 6px}.stage{height:clamp(145px,48vw,235px)}.stage-inner{max-width:77%;padding:16px 20px;gap:3px}.stage h1{font-size:clamp(31px,8.9vw,48px)}.actor{font-size:11px;line-height:1.22}.ribbon{padding:6px 9px;gap:5px}.track-title{font-size:9px}.track{gap:6px;flex-wrap:wrap;justify-content:flex-end}.track li{gap:3px;font-size:10px}.track em{display:none}.track .current em{display:inline}.track li:before{width:4px;height:4px}.desk-grid{grid-template-columns:1fr;gap:12px}.desk{padding:14px}.intro h2{font-size:26px;margin-bottom:5px}.intro p,.copy{font-size:14px}.office-meter{margin-top:8px;padding-top:4px}.file{min-height:43px;padding:7px}.facts{grid-template-columns:repeat(auto-fit,minmax(min(100%,121px),1fr))}.btm{gap:0}.btm .text,.btm .tool-link{font-size:11px;min-height:32px}.report{padding:10px}.stage-inner:after{margin-top:3px}.source-links{margin-top:7px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;animation-iteration-count:1!important}}
+body[data-tone="2"]{--office:#a1acbc;--shade:#252d31;--cell:#28373a}.track{column-gap:clamp(5px,.9vw,14px)}@media(min-width:701px) and (max-width:1080px){.track em{display:none}.track .current em{display:inline}}@media(max-width:420px){.ribbon{align-items:flex-start}.track{row-gap:3px}.track-title{padding-top:1px}}
+</style></head><body data-scene="gate">
+<div class="shell"><header class="mast"><div class="brand"><svg class="seal" viewBox="0 0 40 42" aria-hidden="true"><g fill="none" stroke="#d9b981" stroke-width="1.4"><path d="m20 2 15 6v13q0 10-15 18Q5 31 5 21V8ZM20 5 32 10v11q0 8-12 15Q8 29 8 21V10Z"/><path d="M11 25h18M13 25v-9l3-2v11m8 0V14l3 2v9M16 18q4-7 8 0m-8 7q4-7 8 0m-9 4h10"/></g></svg><span>GAME OF LOANS</span></div><nav id="utility" class="util" aria-label="Settings"><button id="audio"></button><button id="locale"></button></nav></header>
+<main class="console"><section class="stage" aria-labelledby="hero"><div class="plate"></div><div class="veil"></div><div class="ornament"></div><div class="stage-inner"><span class="overline" id="hero-label"></span><h1 id="hero"></h1><span class="actor" id="hero-actor"></span></div></section>
+<div class="ribbon"><span class="track-title" id="track-label"></span><ol class="track" id="track"></ol></div><section class="desk" id="desk"></section></main>
+<footer class="btm"><nav><a id="exit" class="tool-link" href="index.html"></a><button id="docket" class="text"></button><button id="ledger" class="text"></button></nav><nav><button id="save" class="text"></button><button id="import" class="text"></button><button id="restart" class="text"></button></nav></footer><input type="file" hidden id="save-file" accept=".json,application/json"><p id="status" role="status"></p></div>
+<script>
+'use strict';
+const ACTIONS=__OFFICE_ACTIONS_JSON__;
+const CONFIG=__OFFICE_RULES_JSON__;
+const ART={governor:'__GOV_PLATE_DATA__',ussenator:'__USSENATE_PLATE_DATA__',president:'__PRESIDENT_PLATE_DATA__',commerce:'__COMMERCE_PLATE_DATA__'};
+const KEY='gol.offices.v1', offices=CONFIG.offices;
+const WORDS={
+ en:{desk:'The Office Desk',hall:'Office unlocked',real:'Public record',actor:'Officeholder in the record',officeTrack:'Campaign',senator:'State senator',sheriff:'Sheriff',auditor:'Auditor',gateH:'The executive desk is locked.',gateP:'Earn eight LLCs in the opening campaign, or import a higher-offices save. Work your way up through the sheriff’s office, the auditor’s office and the state Senate.',begin:'Play the opening campaign',import:'Import save',save:'Save file',ledger:'Case ledger',docket:'My docket',exit:'Opening campaign',restart:'Replay offices',settings:'Settings',quiet:'Sound off',loud:'Sound on',unfiled:'Open file',filed:'Filed',actions:'Office docket',select:'Choose a file to put on your desk.',xp:'Game LLCs',goal:'Next rank',statsHint:'LLCs are fictional game rewards. Dollar amounts in a source belong to the named agency or recipient.',choice:'Your decision',altern:'Alternate path',alternateH:'That was your alternate policy.',alternateP:'Explore what changes, then compare it with the public record.',actual:'Recorded decision',compare:'See the documented decision',chooseAgain:'Choose again',inspect:'Open source receipt',next:'File receipt',back:'Back to docket',source:'Source ding',sourceDesc:'Official record',evidence:'What happened',refs:'Open source documents',filing:'Fictional game reward',archives:'Office files',ledgerP:'Each entry names the original document and the date of the action. Open a filed receipt to read it again.',empty:'Your first receipt goes here.',advance:'Unlock the next office',finish:'Complete the campaign',promotion:'Promotion',ready:'All source receipts in this office are filed.',take:'Take the next office',finishBtn:'Close the final ledger',final:'The full ledger is yours.',finalP:'You worked through the officeholders’ decisions and filed the sources. Every case remains available for review.',done:'Campaign complete',saveOk:'Save downloaded.',bad:'That file does not match a valid higher-offices campaign.',restartTitle:'Start this office run again?',restartInfo:'Your current office run will be replaced. You can save a copy first.',confirm:'Restart at governor',cancel:'Keep my run',stored:'Progress restored.',first:'Governor entry',progress:'Office progress',fileCount:'files',takeAgain:'Read the source',office:'Office',review:'Review filed record',returnLedger:'Return to ledger',returnOffice:'Return to the office',completeDocket:'All files reviewed.',promoteDesk:'Office transition'},
+ es:{desk:'Mesa de decisiones',hall:'Cargo desbloqueado',real:'Expediente público',actor:'Titular en el expediente',officeTrack:'Campaña',senator:'Senador estatal',sheriff:'Alguacil',auditor:'Auditor',gateH:'El despacho está bloqueado.',gateP:'Consigue ocho LLC en la campaña inicial o importa una partida de los cargos superiores. Avanza por la oficina del alguacil, la auditoría y el Senado estatal.',begin:'Jugar la campaña inicial',import:'Importar partida',save:'Guardar archivo',ledger:'Libro de expedientes',docket:'Mis expedientes',exit:'Campaña inicial',restart:'Rejugar los cargos',settings:'Ajustes',quiet:'Sin sonido',loud:'Con sonido',unfiled:'Abrir',filed:'Archivado',actions:'Expedientes del cargo',select:'Elige qué expediente poner sobre tu mesa.',xp:'LLC del juego',goal:'Próximo rango',statsHint:'Las LLC son premios ficticios del juego. Los montos del expediente corresponden al organismo o al destinatario indicado.',choice:'Tu decisión',altern:'Camino alternativo',alternateH:'Esa fue tu política alternativa.',alternateP:'Explora lo que cambia y compáralo con el expediente público.',actual:'Decisión documentada',compare:'Ver la decisión documentada',chooseAgain:'Volver a elegir',inspect:'Abrir el comprobante',next:'Archivar el comprobante',back:'Volver a los expedientes',source:'¡Ding! Fuente',sourceDesc:'Documento oficial',evidence:'Qué ocurrió',refs:'Abrir las fuentes',filing:'Premio ficticio del juego',archives:'Expedientes',ledgerP:'Cada entrada identifica el documento original y la fecha de la decisión. Puedes volver a leer cualquier comprobante archivado.',empty:'Tu primer comprobante aparecerá aquí.',advance:'Desbloquear el siguiente cargo',finish:'Completar la campaña',promotion:'Ascenso',ready:'Todos los comprobantes de este cargo están archivados.',take:'Asumir el siguiente cargo',finishBtn:'Cerrar el libro de expedientes',final:'El expediente completo es tuyo.',finalP:'Examinaste las decisiones de quienes ocuparon los cargos y archivaste las fuentes. Puedes volver a consultar todos los casos.',done:'Campaña completada',saveOk:'Partida descargada.',bad:'Ese archivo no corresponde a una partida válida de estos cargos.',restartTitle:'¿Reiniciar esta parte de la campaña?',restartInfo:'La partida actual de estos cargos será reemplazada. Puedes guardar una copia antes.',confirm:'Volver a la gobernación',cancel:'Conservar la partida',stored:'Partida recuperada.',first:'Entrada a la gobernación',progress:'Progreso del cargo',fileCount:'expedientes',takeAgain:'Leer la fuente',office:'Cargo',review:'Revisar lo archivado',returnLedger:'Volver al libro',returnOffice:'Volver al despacho',completeDocket:'Todos los expedientes revisados.',promoteDesk:'Cambio de cargo'}
+};
+const allowedViews=['docket','decision','alternate','result','receipt','ledger','promotion','complete'];
+const query=new URLSearchParams(location.search), explicitLang=query.get('lang');
+const blank=(locale='en')=>({format:'game-of-loans.offices',version:1,rulesGeneration:2,held:[],locale,office:offices[0].id,scene:'docket',action:'',reviewOffice:'',filed:[],complete:false,sound:false});
+let s=blank(explicitLang==='es'?'es':'en'),gate=true,confirmRestart=false,ctx,lastOffice='',lastCount=null;
+const $=x=>document.getElementById(x);
+function text(v){return String(v??'').replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));}
+function safeLink(input){try{const u=new URL(input);return ['https:','http:'].includes(u.protocol)?u.href:null;}catch{return null;}}
+function t(){return WORDS[s.locale];}
+function lookup(id){return offices.find(o=>o.id===id);}
+function current(){return lookup(s.office);}
+function selectedOffice(){return lookup(s.reviewOffice||s.office);}
+function actionFor(office,action){return (ACTIONS[office]||[]).find(a=>a.id===action);}
+function record(){return actionFor(selectedOffice().id,s.action);}
+function ids(office){return (ACTIONS[office]||[]).map(a=>a.id);}
+function filedCount(office,state=s){return state.filed.filter(x=>x.office===office).length;}
+function filed(office,id){return s.filed.some(x=>x.office===office&&x.action===id);}
+function upper(office){return Number(office.next);}
+function xp(office,state=s){const count=filedCount(office.id,state),total=ids(office.id).length;return Number(office.start)+Math.floor((upper(office)-Number(office.start))*count/Math.max(total,1));}
+function persist(){if(!gate){try{localStorage.setItem(KEY,JSON.stringify(s));}catch{}}}
+/* Preserve verified later receipts when loading a save made before the US Senate rank existed. */
+function migrateEarlierLadder(x){
+ if(!x||x.rulesGeneration!==undefined||!['president','commerce'].includes(x.office)||!lookup('ussenator')||x.format!=='game-of-loans.offices'||x.version!==1||!['en','es'].includes(x.locale))return null;
+ const previous=['governor','president','commerce'],index=previous.indexOf(x.office);
+ if(!Array.isArray(x.filed)||x.filed.some(v=>v?.office==='ussenator')||typeof x.complete!=='boolean'||!allowedViews.includes(x.scene))return null;
+ const oldIds=id=>id==='president'?[...ids(id),'president-nominee']:ids(id);
+ const collected=new Set(),items=[];let last=0;
+ for(const v of x.filed){const i=previous.indexOf(v?.office),key=v?.office+'/'+v?.action;
+  if(i<last||i>index||i<0||collected.has(key)||!oldIds(v.office).includes(v.action))return null;
+  collected.add(key);items.push({office:v.office,action:v.action});last=i;
+ }
+ for(let i=0;i<index;i++)if(!oldIds(previous[i]).every(id=>collected.has(previous[i]+'/'+id)))return null;
+ if(x.complete&&(x.office!=='commerce'||!oldIds('commerce').every(id=>collected.has('commerce/'+id))))return null;
+ const updates=blank(x.locale);updates.office='ussenator';updates.sound=x.sound===true;
+ updates.filed=items.filter(v=>v.office==='governor');
+ updates.held=items.filter(v=>v.office!=='governor'&&v.action!=='president-nominee');
+ return updates;
+}
+function normalize(x){
+ const legacy=migrateEarlierLadder(x);if(legacy)return legacy;
+
+ if(!x||x.format!=='game-of-loans.offices'||x.version!==1||!['en','es'].includes(x.locale)||!lookup(x.office)||!allowedViews.includes(x.scene)||!Array.isArray(x.filed)||typeof x.complete!=='boolean')return null;
+ if(typeof x.action!=='string'||typeof x.reviewOffice!=='string'||(x.reviewOffice&&!lookup(x.reviewOffice)))return null;
+ const seen=new Set(),clean=[];let order=0;
+ for(const item of x.filed){
+  if(!item||!lookup(item.office)||!actionFor(item.office,item.action))return null;
+  const idx=offices.findIndex(o=>o.id===item.office);
+  if(idx<order||idx>order+1)return null;
+  if(idx>order){const former=offices[order];if(clean.filter(v=>v.office===former.id).length!==ids(former.id).length)return null;order=idx;}
+  const key=item.office+'/'+item.action;if(seen.has(key))return null;seen.add(key);clean.push({office:item.office,action:item.action});
+ }
+ const i=offices.findIndex(a=>a.id===x.office);
+ for(let n=0;n<offices.length;n++){const o=offices[n],count=clean.filter(f=>f.office===o.id).length;if(n<i&&count!==ids(o.id).length||n>i&&count!==0)return null;}
+ const full=clean.filter(f=>f.office===x.office).length===ids(x.office).length,last=i===offices.length-1;
+ if(x.complete&&(!last||!full)||x.scene==='complete'&&!x.complete||x.scene==='promotion'&&(!full||x.complete))return null;
+ if(x.reviewOffice&&(x.scene!=='receipt'||!seen.has(x.reviewOffice+'/'+x.action)))return null;
+ const needs=['decision','alternate','result','receipt'].includes(x.scene);if(needs&&!actionFor(x.reviewOffice||x.office,x.action)||!needs&&x.action)return null;
+ if(x.complete&&['decision','alternate','result'].includes(x.scene))return null;
+ const held=[];
+ if(x.held!==undefined){
+  if(!Array.isArray(x.held)||x.held.length>ids('president').length+ids('commerce').length)return null;
+  for(const item of x.held){
+   if(!item||!['president','commerce'].includes(item.office)||offices.findIndex(o=>o.id===item.office)<=i||!actionFor(item.office,item.action))return null;
+   if(held.some(v=>v.office===item.office&&v.action===item.action))return null;
+   held.push({office:item.office,action:item.action});
+  }
+ }
+ const out=blank(x.locale);out.held=held;Object.assign(out,{office:x.office,scene:x.scene,action:x.action,reviewOffice:x.reviewOffice,filed:clean,complete:x.complete,sound:x.sound===true});return out;
+}
+function date(value){const parts=String(value).match(/^(\d{4})-(\d{2})-(\d{2})$/);if(!parts)return text(value);const date=new Date(Date.UTC(+parts[1],+parts[2]-1,+parts[3]));return text(new Intl.DateTimeFormat(s.locale,{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}).format(date));}
+function ding(){if(!s.sound)return;try{if(!ctx)ctx=new(window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume().catch(()=>{});[523.25,783.99,1046.5].forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain(),start=ctx.currentTime+i*.055;o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,start);g.gain.exponentialRampToValueAtTime(.055/(i+1),start+.015);g.gain.exponentialRampToValueAtTime(.0001,start+.38);o.connect(g);g.connect(ctx.destination);o.start(start);o.stop(start+.41);o.onended=()=>{o.disconnect();g.disconnect();};});}catch{}}
+function btn(id,label,secondary=false){return '<button class="action'+(secondary?' sec':'')+'" id="'+id+'" type="button">'+text(label)+'</button>';}
+function link(id,href,label){return '<a class="action" id="'+id+'" href="'+text(href)+'">'+text(label)+'</a>';}
+function fileButton(id,key,label,mark=''){return '<button class="file" type="button" id="'+text(id)+'"><span class="sig" aria-hidden="true">'+text(key)+'</span><span class="name">'+text(label)+'</span>'+(mark?'<span class="clear">'+text(mark)+'</span>':'<span class="arrow" aria-hidden="true">›</span>')+'</button>';}
+function intro(tag,title,copy,extra=''){return '<div class="intro"><span class="small">'+text(tag)+'</span><h2 tabindex="-1">'+text(title)+'</h2><p>'+text(copy)+'</p>'+extra+'</div>';}
+function grid(a,b){return '<div class="desk-grid">'+a+'<div class="stack">'+b+'</div></div>';}
+function meter(){
+ const o=current(),currentXp=xp(o),end=upper(o),start=Number(o.start),total=Math.max(1,end-start),n=100*(currentXp-start)/total;
+ const prev=lastOffice===o.id&&lastCount!=null?100*(lastCount-start)/total:n;
+ return '<div class="office-meter"><div class="meter-line"><span>'+text(t().xp)+'</span><b>'+currentXp+' / '+end+'</b></div><div class="meter" role="progressbar" aria-label="'+text(t().progress)+'" aria-valuemin="'+start+'" aria-valuemax="'+end+'" aria-valuenow="'+currentXp+'"><i style="--from:'+Math.min(n,Math.max(0,prev))+'%;--to:'+n+'%"></i></div></div>';
+}
+function visuals(){
+ const locale=s.locale,w=t(),o=(s.scene==='receipt'&&s.reviewOffice&&!gate)?selectedOffice():current(),data=o[locale],i=offices.findIndex(x=>x.id===o.id);
+ document.body.dataset.scene=gate?'gate':s.scene;document.body.dataset.office=s.office;document.body.dataset.action=s.action;document.body.dataset.llcs=String(gate?0:xp(current()));document.body.dataset.tone=String(i);
+ const key=Object.prototype.hasOwnProperty.call(ART,o.art)?o.art:o.id;
+ const plate=ART[key];document.querySelector('.plate').style.backgroundImage=plate&&plate.startsWith('data:image/')?'url("'+plate+'")':'linear-gradient(110deg,#24372f,#5e6656)';
+ $('hero-label').textContent=gate?'GAME OF LOANS':s.scene==='alternate'?w.altern:s.scene==='receipt'?w.source:s.scene==='promotion'?w.promotion:w.hall;
+ $('hero').textContent=gate?w.desk:data.name;
+ $('hero-actor').textContent=gate?'A Song of I.C.E. and Liars':w.actor+' · '+data.actor;
+ $('track-label').textContent=w.officeTrack;
+ const steps=[{n:1,label:w.sheriff},{n:2,label:w.auditor},{n:4,label:w.senator},...offices.map(k=>({n:k.start,label:k[locale].name,id:k.id}))];
+ $('track').innerHTML=steps.map(k=>'<li aria-label="'+text(k.n+' LLC · '+k.label)+'" title="'+text(k.n+' LLC · '+k.label)+'" class="'+(!gate&&o.id===k.id?'current':'')+'"><b>'+text(k.n)+'</b><em>'+text(k.label)+'</em></li>').join('');
+ $('locale').textContent=locale==='en'?'Español':'English';$('locale').lang=locale==='en'?'es':'en';$('audio').textContent=s.sound?w.loud:w.quiet;$('audio').setAttribute('aria-pressed',String(s.sound));$('utility').setAttribute('aria-label',w.settings);
+ $('exit').textContent=w.exit;$('exit').href='index.html?lang='+locale;
+ for(const [id,label] of [['docket',w.docket],['ledger',w.ledger],['save',w.save],['import',w.import],['restart',w.restart]]){$(id).textContent=label;$(id).hidden=gate&&id!=='import';}
+}
+function factTiles(facts){return Array.isArray(facts)&&facts.length?'<div class="facts">'+facts.slice(0,3).map(v=>'<div class="fact">'+text(v)+'</div>').join('')+'</div>':'';}
+function sources(items){return '<div class="source-links">'+items.map(item=>{const u=safeLink(item.url);return u?'<a href="'+text(u)+'" rel="noopener noreferrer" target="_blank">'+text(item.label)+' ↗</a>':'';}).join('')+'</div>';}
+function content(){
+ const w=t(),o=current(),d=o[s.locale],sc=s.scene;
+ if(gate)return grid(intro(w.first,w.gateH,w.gateP),link('begin','index.html?lang='+s.locale,w.begin)+btn('gate-import',w.import,true));
+ if(confirmRestart)return grid(intro(w.restart,w.restartTitle,w.restartInfo),btn('confirm-restart',w.confirm)+btn('cancel',w.cancel,true));
+ if(sc==='docket'){
+  const records=ACTIONS[o.id],complete=filedCount(o.id)===records.length;
+  const files=records.map((r,i)=>fileButton('open-'+r.id,String(i+1).padStart(2,'0'),r[s.locale].title,filed(o.id,r.id)?w.filed:'')).join('');
+  const go=complete?(s.complete?btn('open-final',w.done):btn('advance-office',offices.indexOf(o)===offices.length-1?w.finish:w.advance)):'';
+  return grid(intro(w.actions,d.name,d.goal,meter()+'<p class="note">'+text(w.statsHint)+'</p>'),'<p class="small">'+text(complete?w.completeDocket:w.select)+'</p>'+files+go);
+ }
+ if(sc==='ledger'){
+  const list=s.filed.map((v,i)=>{const a=actionFor(v.office,v.action);return '<li><time>'+date(a.date)+'</time><span>'+text(lookup(v.office)[s.locale].actor)+'</span>'+fileButton('entry-'+i,'✓',a[s.locale].title,a.citation)+'</li>';}).join('');
+  return grid(intro(w.archives,w.ledger,w.ledgerP,meter()),'<ol class="ledger-list">'+list+'</ol>'+(!list?'<p class="note">'+text(w.empty)+'</p>':'')+btn('back-docket',w.back,true));
+ }
+ if(sc==='promotion'||sc==='complete'){
+  const last=offices.indexOf(o)===offices.length-1;
+  if(sc==='complete')return grid(intro(w.done,w.final,w.finalP,meter()),'<div class="report"><span class="small">'+text(w.archives)+'</span><h3>'+s.filed.length+' '+text(w.fileCount)+'</h3></div>'+btn('open-ledger',w.ledger)+btn('back-docket',w.back,true));
+  return grid(intro(w.promoteDesk,d.promote,w.ready,meter()),'<div class="report"><span class="small">'+text(w.xp)+'</span><h3>'+upper(o)+' LLC</h3></div>'+btn('take-office',last?w.finishBtn:w.take)+btn('back-docket',w.back,true));
+ }
+ const a=record(),l=a[s.locale],owner=selectedOffice();
+ if(sc==='decision'){
+  const draws=[['choice-actual',l.actual],['choice-alternate',l.alternate]];
+  if(ids(o.id).indexOf(a.id)%2===0)draws.reverse();
+  return grid(intro(w.choice,l.title,l.setup),'<p class="small">'+text(l.prompt)+'</p>'+draws.map(([id,v],i)=>fileButton(id,'AB'[i],v)).join('')+btn('back-docket',w.back,true));
+ }
+ if(sc==='alternate')return grid(intro(w.altern,w.alternateH,l.alternativeResult),'<div class="report"><span class="code">'+text(w.altern)+'</span><p>'+text(l.alternate)+'</p></div>'+btn('see-record',w.compare)+btn('again',w.chooseAgain,true));
+ if(sc==='result')return grid(intro(w.actual,l.title,l.consequence),'<div class="report"><span class="code">'+text(w.actual)+'</span><p>'+text(l.actual)+'</p>'+factTiles(l.facts)+'</div>'+btn('source-ding',w.inspect));
+ const reviewed=filed(owner.id,a.id);
+ return grid(intro(w.real,l.title,l.receipt,sources(a.sources)+'<div id="case-exhibit"></div>'),'<div class="report"><span class="ding">'+text(w.source)+'</span><h3>'+text(a.citation)+'</h3><p><time>'+date(a.date)+'</time> · '+text(owner[s.locale].actor)+'</p>'+factTiles(l.facts)+'</div>'+(!reviewed?btn('file-source',w.next):btn(s.reviewOffice?'open-ledger':'back-docket',s.reviewOffice?w.returnLedger:w.back,true)));
+}
+function render(focus=false){visuals();$('desk').innerHTML=content();document.documentElement.lang=s.locale;document.title='Game of Loans · '+(gate?t().desk:current()[s.locale].name);persist();lastOffice=current().id;lastCount=xp(current());if(focus)$('desk').querySelector('h2')?.focus({preventScroll:true});}
+function view(scene,action='',reviewOffice=''){s.scene=scene;s.action=action;s.reviewOffice=reviewOffice;confirmRestart=false;render(true);}
+function start(){gate=false;const locale=s.locale,sound=s.sound;s=blank(locale);s.sound=sound;lastOffice='';view('docket');}
+function exportSave(){const data=JSON.stringify(s,null,2)+'\n',u=URL.createObjectURL(new Blob([data],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='game-of-loans-offices-'+s.office+'-'+s.locale+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);$('status').textContent=t().saveOk;}
+function operate(id){
+ const w=t();
+ if(id==='locale'){s.locale=s.locale==='en'?'es':'en';render();return;}
+ if(id==='audio'){s.sound=!s.sound;ding();render();return;}
+ if(id==='gate-import'||id==='import'){$('save-file').click();return;}
+ if(gate)return;
+ if(id==='save'){exportSave();return;}
+ if(id==='restart'){confirmRestart=true;render(true);return;}
+ if(id==='cancel'){confirmRestart=false;render(true);return;}
+ if(id==='confirm-restart'){start();return;}
+ if(id==='back-docket'||id==='docket'){view('docket');return;}
+ if(id==='open-ledger'||id==='ledger'){view('ledger');return;}
+ if(id==='open-final'){view('complete');return;}
+ if(id.startsWith('entry-')&&s.scene==='ledger'){const item=s.filed[Number(id.slice(6))];if(item)view('receipt',item.action,item.office);return;}
+ if(id.startsWith('open-')&&s.scene==='docket'){const key=id.slice(5);if(actionFor(s.office,key))view(filed(s.office,key)?'receipt':'decision',key);return;}
+ if(id==='choice-actual'||id==='see-record'){view('result',s.action);return;}
+ if(id==='choice-alternate'){view('alternate',s.action);return;}
+ if(id==='again'){view('decision',s.action);return;}
+ if(id==='source-ding'){ding();view('receipt',s.action);return;}
+ if(id==='file-source'&&s.scene==='receipt'&&!s.reviewOffice){const before=xp(current());if(!filed(s.office,s.action))s.filed.push({office:s.office,action:s.action});view('docket');const gain=xp(current())-before;if(gain)$('status').textContent=w.filing+' · +'+gain+' LLC';return;}
+ if(id==='advance-office'&&filedCount(s.office)===ids(s.office).length){view('promotion');return;}
+ if(id==='take-office'&&s.scene==='promotion'&&filedCount(s.office)===ids(s.office).length){
+  const i=offices.indexOf(current());if(i===offices.length-1){s.complete=true;view('complete');}else{s.office=offices[i+1].id;
+   const earned=s.held.filter(v=>v.office===s.office);s.filed.push(...earned);s.held=s.held.filter(v=>v.office!==s.office);view('docket');}
+ }
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled)operate(b.id);});
+document.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;if(e.key==='Escape'){if(window.parent!==window)window.parent.postMessage({type:'gol-escape'},'*');return;}if(s.scene==='decision'){const idx={a:0,b:1,'1':0,'2':1}[e.key.toLowerCase()];if(idx!==undefined){e.preventDefault();$('desk').querySelectorAll('button.file')[idx]?.click();}}});
+$('save-file').addEventListener('change',async e=>{const file=e.target.files[0];e.target.value='';if(!file)return;try{if(file.size>200000)throw Error();const restored=normalize(JSON.parse(await file.text()));if(!restored)throw Error();s=restored;gate=false;confirmRestart=false;lastOffice='';render(true);$('status').textContent=t().stored;}catch{$('status').textContent=t().bad;}});
+try{const stored=localStorage.getItem(KEY);if(stored){const restored=normalize(JSON.parse(stored));if(restored){s=restored;gate=false;}}}catch{}
+if(explicitLang==='es'||explicitLang==='en')s.locale=explicitLang;
+if(gate&&query.get('entry')==='governor'){gate=false;}
+render();
+</script><script>__OFFICE_EXHIBIT_JS__</script></body></html>

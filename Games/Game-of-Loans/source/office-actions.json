@@ -1,0 +1,439 @@
+{
+  "governor": [
+    {
+      "id": "governor-count",
+      "citation": "Louisiana · JML 24-05 §§ 1–3",
+      "date": "2024-01-12",
+      "sources": [
+        {
+          "label": "JML 24-05, §§ 1–3, signature",
+          "url": "https://gov.louisiana.gov/assets/ExecutiveOrders/2024/JML-Executive-Order-05.pdf"
+        }
+      ],
+      "en": {
+        "title": "What goes on the clipboard?",
+        "setup": "Who decides what a state agency counts? The governor can put a question on every agency’s desk.",
+        "prompt": "What report will you order?",
+        "actual": "Track spending tied to immigration status.",
+        "alternate": "Compare the cost of each public service for everyone.",
+        "consequence": "A 120-day clock starts. Each agency must explain its role and recommend ways to track spending on services for people without legal immigration status.",
+        "alternativeResult": "In your version, the reports compare services across all residents. The chart answers a different question.",
+        "receipt": "Landry signed JML 24-05 on January 12, 2024. It required a report within 120 days. The order itself gives no dollar total.",
+        "facts": [
+          "120 days to report",
+          "Count public spending"
+        ]
+      },
+      "es": {
+        "title": "¿Qué anotamos en la lista?",
+        "setup": "¿Quién decide qué cuenta una agencia estatal? El gobernador puede poner la misma pregunta sobre todos los escritorios.",
+        "prompt": "¿Qué informe vas a pedir?",
+        "actual": "Rastrear gastos según la situación migratoria.",
+        "alternate": "Comparar el costo de cada servicio público para toda la población.",
+        "consequence": "Empieza el plazo de 120 días. Cada agencia debe explicar su función y proponer cómo medir el gasto en servicios para personas sin estatus migratorio legal.",
+        "alternativeResult": "En tu versión, los informes comparan los servicios para toda la población. El gráfico responde a otra pregunta.",
+        "receipt": "Landry firmó la orden JML 24-05 el 12 de enero de 2024. Dio 120 días para entregar informes. La orden no calcula el gasto total.",
+        "facts": [
+          "120 días para informar",
+          "Medir el gasto público"
+        ]
+      }
+    },
+    {
+      "id": "governor-parole",
+      "citation": "La. Act 280 (2017) → Act 6 (2024 2ES)",
+      "date": "2024-03-05",
+      "sources": [
+        {
+          "label": "2017 · SB 139 / Act 280",
+          "url": "https://www.legis.la.gov/legis/BillInfo.aspx?b=SB139&s=17RS&sbi=y"
+        },
+        {
+          "label": "2017 · Corrections guide, p. 23",
+          "url": "https://doc.la.gov/wp-content/uploads/2019/08/la_practitioners.guide_justice.reinvestment.reforms_final_2017-8-1.pdf#page=23"
+        },
+        {
+          "label": "2024 · HB 9 / Act 6",
+          "url": "https://legis.la.gov/legis/BillInfo.aspx?i=245601"
+        },
+        {
+          "label": "2024 · Legislative fiscal note",
+          "url": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1351862"
+        }
+      ],
+      "en": {
+        "title": "The disappearing parole hearing",
+        "setup": "Under a reform Gov. John Bel Edwards signed in 2017, someone with an eligible nonviolent offense could be considered for parole after serving a quarter of the sentence. A hearing gave the person a chance to make a case for release.",
+        "prompt": "Two adults get the same eight-year sentence for the same kind of eligible offense. One offense happens before the cutoff. One happens after. What changes if you sign HB 9?",
+        "actual": "Sign the bill ending ordinary parole review for new offenses.",
+        "alternate": "Veto it and keep the earlier hearing rule.",
+        "consequence": "For the earlier offense, parole consideration could come after two years. For the later offense, the ordinary parole hearing disappears. A hearing had never guaranteed release.",
+        "alternativeResult": "In this alternate ending, the two-year chance for a hearing stays. See which choice became law.",
+        "receipt": "Gov. Jeff Landry signed the legislature’s HB 9 on March 5, 2024. Act 6 generally removes parole eligibility for offenses committed on or after August 1, 2024, with limited exceptions, including juvenile cases. The offense date controls this comparison.",
+        "facts": [
+          "2017 rule · possible hearing after 2 of 8 years",
+          "August 1, 2024 · offense-date cutoff",
+          "Later offense · ordinary hearing gone"
+        ]
+      },
+      "es": {
+        "title": "La audiencia que desaparece",
+        "setup": "Una reforma que firmó el gobernador John Bel Edwards en 2017 permitía considerar la libertad condicional tras cumplir una cuarta parte de la pena por ciertos delitos no violentos. La persona podía explicar ante la junta por qué merecía salir.",
+        "prompt": "Dos adultos reciben la misma pena de ocho años por el mismo tipo de delito. Uno lo comete antes de la fecha de corte y el otro después. ¿Qué cambia si firmas el proyecto HB 9?",
+        "actual": "Firmar el proyecto que elimina la revisión ordinaria para delitos nuevos.",
+        "alternate": "Vetarlo y mantener la regla anterior.",
+        "consequence": "Para el delito anterior, la persona podría pedir que se estudiara su libertad tras dos años. Para el posterior, desaparece la audiencia ordinaria. Antes, tener audiencia tampoco garantizaba salir.",
+        "alternativeResult": "En este desenlace alternativo, se conserva la oportunidad de una audiencia a los dos años. Mira qué decisión se convirtió en ley.",
+        "receipt": "El gobernador Jeff Landry firmó el proyecto HB 9 el 5 de marzo de 2024. La Ley 6 elimina en general la posibilidad de libertad condicional para delitos cometidos desde el 1 de agosto de 2024. Hay excepciones limitadas, entre ellas casos de menores. Aquí importa la fecha del delito.",
+        "facts": [
+          "Regla de 2017 · posible audiencia tras 2 de 8 años",
+          "1 de agosto de 2024 · fecha de corte",
+          "Delito posterior · sin audiencia ordinaria"
+        ]
+      }
+    },
+    {
+      "id": "governor-quotes",
+      "citation": "Louisiana · JML 25-104 §§ 4, 6, 8",
+      "date": "2025-09-16",
+      "sources": [
+        {
+          "label": "JML 25-104, §§ 4, 6, 8 (2025)",
+          "url": "https://www.gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Exective-Order-25-104.pdf"
+        },
+        {
+          "label": "JML 24-114, § 4 (2024)",
+          "url": "https://gov.louisiana.gov/assets/ExecutiveOrders/2024/JML-Executive-Order-114.pdf"
+        }
+      ],
+      "en": {
+        "title": "One price tag or three?",
+        "setup": "Your state office needs $18,000 of ordinary supplies. Under the old rule it usually had to ask at least three sellers for prices.",
+        "prompt": "Where will you draw the line?",
+        "actual": "Raise the no-competition limit to $30,000.",
+        "alternate": "Keep the $10,000 limit.",
+        "consequence": "Same shopping cart. Now the office can buy it without asking another seller for a price. It can still shop around.",
+        "alternativeResult": "In your version, the office normally asks at least three sellers. A second price gives the buyer something to compare.",
+        "receipt": "Landry signed JML 25-104 on September 16, 2025. For covered purchases, the cutoff rose from $10,000 to $30,000. This rule governs shopping for quotes.",
+        "facts": [
+          "Old cutoff $10,000",
+          "New cutoff $30,000",
+          "Example purchase $18,000"
+        ]
+      },
+      "es": {
+        "title": "¿Un precio o tres?",
+        "setup": "Una oficina estatal necesita suministros ordinarios por $18,000. Con la regla anterior, por lo general debía pedir precios a tres proveedores como mínimo.",
+        "prompt": "¿Dónde pondrás el límite?",
+        "actual": "Subir a $30,000 el límite para comprar sin comparar ofertas.",
+        "alternate": "Mantener el límite de $10,000.",
+        "consequence": "El carrito es el mismo. Ahora la oficina puede comprar sin pedirle precio a otro proveedor. Todavía puede comparar ofertas.",
+        "alternativeResult": "En tu versión, la oficina suele consultar al menos a tres proveedores. El segundo precio le da una referencia al comprador.",
+        "receipt": "Landry firmó la orden JML 25-104 el 16 de septiembre de 2025. Para las compras cubiertas, el límite pasó de $10,000 a $30,000. La regla trata de cotizaciones.",
+        "facts": [
+          "Antes $10,000",
+          "Ahora $30,000",
+          "Compra del ejemplo $18,000"
+        ]
+      }
+    }
+  ],
+  "ussenator": [
+    {
+      "id": "ussenator-detention",
+      "citation": "H.R. 1 · Senate roll call 372 · Pub. L. 119-21 § 90003(a)",
+      "date": "2025-07-01",
+      "sources": [
+        {
+          "label": "U.S. Senate · H.R. 1 · Vote 372",
+          "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm"
+        },
+        {
+          "label": "GovInfo · Public Law 119-21 § 90003(a)",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm#:~:text=%2445%2C000%2C000%2C000%2C%20for%20single%20adult"
+        },
+        {
+          "label": "White House · July 4, 2025 signature",
+          "url": "https://www.whitehouse.gov/releases/2025/07/president-trumps-one-big-beautiful-bill-is-now-the-law/"
+        }
+      ],
+      "en": {
+        "title": "Who broke the tie on the spending bill?",
+        "setup": "H.R. 1 bundled many spending decisions into one vote. One provision set aside $45 billion for ICE detention capacity.",
+        "prompt": "How would you vote on the whole bill?",
+        "actual": "Vote yes on H.R. 1, as amended.",
+        "alternate": "Vote no on H.R. 1, as amended.",
+        "consequence": "Louisiana senators Bill Cassidy and John Kennedy both voted yes. The Senate split 50–50. The vice president cast the deciding yes.",
+        "alternativeResult": "Switch one recorded yes to no and hold every other vote fixed. The tally becomes 49–51. The vice president cannot break a tie that no longer exists.",
+        "receipt": "Trump signed the bill on July 4, 2025. Section 90003(a) gave ICE $45 billion for detention space for single adults and space in family residential centers. That money was available through September 30, 2029. The law does not name a private company as its recipient.",
+        "facts": [
+          "50 yes · 50 no",
+          "Vice president: yes",
+          "$45 billion for ICE"
+        ]
+      },
+      "es": {
+        "title": "¿Quién deshizo el empate sobre el gasto?",
+        "setup": "El proyecto H.R. 1 reunió muchas decisiones de gasto en una sola votación. Una disposición reservaba 45.000 millones de dólares para ampliar la capacidad de detención de ICE.",
+        "prompt": "¿Cómo votarías sobre el proyecto completo?",
+        "actual": "Votar a favor de H.R. 1 con sus enmiendas.",
+        "alternate": "Votar en contra de H.R. 1 con sus enmiendas.",
+        "consequence": "Los senadores de Luisiana Bill Cassidy y John Kennedy votaron a favor. El Senado quedó 50 a 50. El vicepresidente rompió el empate votando a favor.",
+        "alternativeResult": "Si cambias un solo voto a favor por uno en contra y mantienes todos los demás, el resultado sería 49 a 51. Sin empate, el vicepresidente no podría decidir la votación.",
+        "receipt": "Trump firmó la ley el 4 de julio de 2025. La sección 90003(a) asignó 45.000 millones de dólares a ICE para plazas de detención de adultos solos y para centros residenciales familiares. Los fondos quedaron disponibles hasta el 30 de septiembre de 2029. La ley no designa a una empresa privada como receptora de ese dinero.",
+        "facts": [
+          "50 a favor · 50 en contra",
+          "Vicepresidente: a favor",
+          "45.000 millones para ICE"
+        ]
+      }
+    },
+    {
+      "id": "ussenator-confirm",
+      "citation": "U.S. Senate · PN11-9 · roll call 57",
+      "date": "2025-02-18",
+      "sources": [
+        {
+          "label": "U.S. Senate · PN11-9 · Vote 57",
+          "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00057.htm"
+        },
+        {
+          "label": "U.S. Senate · Trump cabinet nominations",
+          "url": "https://www.senate.gov/legislative/nominations/Trump_47_cabinet.htm"
+        }
+      ],
+      "en": {
+        "title": "Does a nomination alone get you the job?",
+        "setup": "President Trump nominated Howard Lutnick for Commerce secretary. The nomination put a name in front of the Senate. Senators still had to vote.",
+        "prompt": "How would you vote on the nomination?",
+        "actual": "Vote to confirm Lutnick.",
+        "alternate": "Vote against confirming Lutnick.",
+        "consequence": "Cassidy and Kennedy voted yes. The Senate confirmed Lutnick with 51 yes votes, 45 no votes and four senators not voting.",
+        "alternativeResult": "Switch one recorded yes to no. The tally would be 50–46, with four senators still not voting. The nomination would still pass.",
+        "receipt": "The Senate received the nomination on January 20, 2025. Its February 18 confirmation vote approved Lutnick for the office. The president picked the nominee; the Senate decided whether to confirm him.",
+        "facts": [
+          "51 yes · 45 no",
+          "4 did not vote",
+          "Nomination confirmed"
+        ]
+      },
+      "es": {
+        "title": "¿Basta una nominación para conseguir el cargo?",
+        "setup": "El presidente Trump propuso a Howard Lutnick como secretario de Comercio. Su nombre llegó al Senado. Todavía faltaba la votación.",
+        "prompt": "¿Cómo votarías sobre la nominación?",
+        "actual": "Votar a favor de confirmar a Lutnick.",
+        "alternate": "Votar en contra de confirmar a Lutnick.",
+        "consequence": "Cassidy y Kennedy votaron a favor. El Senado confirmó a Lutnick con 51 votos a favor, 45 en contra y cuatro senadores que no votaron.",
+        "alternativeResult": "Si cambias un voto a favor por uno en contra, el resultado sería 50 a 46. Los mismos cuatro senadores no votarían. La nominación aún sería aprobada.",
+        "receipt": "El Senado recibió la nominación el 20 de enero de 2025. El 18 de febrero confirmó a Lutnick para el cargo. El presidente propuso al candidato. El Senado decidió si lo confirmaba.",
+        "facts": [
+          "51 a favor · 45 en contra",
+          "4 no votaron",
+          "Nominación confirmada"
+        ]
+      }
+    }
+  ],
+  "president": [
+    {
+      "id": "president-detention",
+      "citation": "EO 14159 § 10 · ICE 70CDCR26FR0000050",
+      "date": "2025-01-20",
+      "sources": [
+        {
+          "label": "Federal Register · EO 14159, § 10",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-29/pdf/2025-02006.pdf"
+        },
+        {
+          "label": "USAspending · Delaney Hall · 70CDCR26FR0000050",
+          "url": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000050_7012_70CDCR25D00000007_7012/"
+        },
+        {
+          "label": "USAspending API · award record",
+          "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000050_7012_70CDCR25D00000007_7012/"
+        }
+      ],
+      "en": {
+        "title": "Who gets paid to run a detention center?",
+        "setup": "A president can set a detention policy. An agency signs the contracts. Follow those two signatures.",
+        "prompt": "What do you direct Homeland Security to do?",
+        "actual": "Find detention space, including through contracts.",
+        "alternate": "Count the beds already available before adding space.",
+        "consequence": "Trump’s order told Homeland Security to act on detention facilities. A later ICE order names the contractor at Delaney Hall in New Jersey.",
+        "alternativeResult": "In your version, a bed count lands on the desk before the agency seeks more space.",
+        "receipt": "Trump signed EO 14159 on January 20, 2025. A separate ICE order began March 1, 2026. Its federal award record shows $36,285,301.40 paid out for The GEO Group’s detention and transport services. The award names the company as recipient.",
+        "facts": [
+          "ICE → The GEO Group",
+          "Delaney Hall, New Jersey",
+          "$36.29M paid out"
+        ]
+      },
+      "es": {
+        "title": "¿Quién cobra por gestionar un centro de detención?",
+        "setup": "El presidente puede fijar la política de detención. Una agencia firma los contratos. Sigue las dos firmas.",
+        "prompt": "¿Qué le encargas al Departamento de Seguridad Nacional?",
+        "actual": "Conseguir plazas de detención, incluso mediante contratos.",
+        "alternate": "Contar primero las plazas que ya están disponibles.",
+        "consequence": "Trump ordenó al departamento actuar sobre los centros de detención. Después, una orden de ICE identificó al contratista de Delaney Hall, en Nueva Jersey.",
+        "alternativeResult": "En tu versión, la agencia cuenta las plazas antes de buscar más espacio.",
+        "receipt": "Trump firmó la orden 14159 el 20 de enero de 2025. Una orden distinta de ICE comenzó el 1 de marzo de 2026. Su ficha federal registra $36,285,301.40 desembolsados por los servicios de detención y transporte de The GEO Group. Ese dinero corresponde al contrato de la empresa.",
+        "facts": [
+          "ICE → The GEO Group",
+          "Delaney Hall, Nueva Jersey",
+          "$36.29 millones desembolsados"
+        ]
+      }
+    },
+    {
+      "id": "president-stablecoins",
+      "citation": "GENIUS Act · Pub. L. 119-27 § 4(a)(1)(A)",
+      "date": "2025-07-18",
+      "sources": [
+        {
+          "label": "U.S. public law · § 4(a)(1)(A)",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/pdf/PLAW-119publ27.pdf#page=7"
+        },
+        {
+          "label": "White House · signing · 2025-07-18",
+          "url": "https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-signs-genius-act-into-law/"
+        },
+        {
+          "label": "OGE · certified disclosure, Part 2, Schedule 1, row 391 · 2025-06-13",
+          "url": "https://oge.box.com/s/k0hxcezgk7j1cyqoue16cillsi9srmfu"
+        },
+        {
+          "label": "World Liberty Financial · USD1 / BitGo",
+          "url": "https://docs.worldlibertyfinancial.com/resources/faq"
+        }
+      ],
+      "en": {
+        "title": "Who writes the rules for digital dollars?",
+        "setup": "A stablecoin aims to keep a steady price. Congress sends the president a bill about these coins. A business on his financial disclosure owns a stablecoin brand.",
+        "prompt": "What will you do with the bill?",
+        "actual": "Sign the stablecoin bill Congress passed.",
+        "alternate": "Veto it and ask Congress for stronger conflict rules.",
+        "consequence": "The law sets a floor. A permitted issuer must back each dollar of these coins with at least a dollar in approved reserves. World Liberty’s brand is USD1. BitGo issues the coin.",
+        "alternativeResult": "In your version, the bill returns to Congress. Lawmakers can revise it or try to override the veto.",
+        "receipt": "Trump signed on July 18, 2025. His earlier disclosure listed $57,355,532 in World Liberty token-sale income. Those sales predated the signing. The filing does not measure any gain from this law.",
+        "facts": [
+          "June disclosure: token sales",
+          "July signature: stablecoin rules",
+          "USD1 brand ≠ WLFI token"
+        ]
+      },
+      "es": {
+        "title": "¿Quién pone las reglas del dólar digital?",
+        "setup": "Una moneda estable busca mantener su precio. El Congreso envía al presidente un proyecto sobre estas monedas. Una empresa que figura en su declaración financiera tiene una marca de moneda estable.",
+        "prompt": "¿Qué harás con el proyecto?",
+        "actual": "Firmar el proyecto aprobado por el Congreso.",
+        "alternate": "Vetarlo y pedir reglas más estrictas sobre conflictos de interés.",
+        "consequence": "La ley fija un mínimo. Por cada dólar de estas monedas, el emisor autorizado debe tener al menos un dólar en reservas admitidas. USD1 es la marca de World Liberty. BitGo emite la moneda.",
+        "alternativeResult": "En tu versión, el proyecto vuelve al Congreso. Puede cambiarlo o intentar superar el veto.",
+        "receipt": "Trump firmó el 18 de julio de 2025. Su declaración anterior registró $57,355,532 por ventas de tokens de World Liberty. Las ventas ocurrieron antes de la firma. La declaración no mide ganancias por esta ley.",
+        "facts": [
+          "Junio: ventas de tokens declaradas",
+          "Julio: ley de monedas estables",
+          "Marca USD1 ≠ token WLFI"
+        ]
+      }
+    }
+  ],
+  "commerce": [
+    {
+      "id": "commerce-conflict",
+      "citation": "BGC 8-K § 5.02 · 18 USC § 208(b)(1)",
+      "date": "2025-02-18",
+      "sources": [
+        {
+          "label": "OGE · Lutnick ethics agreement · 2025-01-21",
+          "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/436440318CFB67BE85258C1C003219C1/%24FILE/Lutnick%2C%20Howard%20%20finalEA.pdf"
+        },
+        {
+          "label": "SEC · BGC Group Form 8-K · Item 5.02",
+          "url": "https://www.sec.gov/Archives/edgar/data/1094831/000121390025015309/ea0231344-8k_bgc.htm"
+        },
+        {
+          "label": "White House · 18 USC § 208(b)(1) · 2025-07-08",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Howard-W.-Lutnick-Limited-Waiver-Pursuant-to-18-U.S.C.-208b1.pdf"
+        },
+        {
+          "label": "AP · 2025 disclosure / declaración de 2025",
+          "url": "https://apnews.com/article/ffee741e10c1c483ab03c564d6cd907a"
+        }
+      ],
+      "en": {
+        "title": "Does a resignation erase the contact list?",
+        "setup": "You have a job offer and a company badge. Resigning ends a job. What happens to decisions that could affect your investments?",
+        "prompt": "Which job will you take?",
+        "actual": "Take office, leave company posts, and follow the ethics agreement.",
+        "alternate": "Turn down the government job and keep the company posts.",
+        "consequence": "Resign. Resign. The title changes. The phone still knows everybody’s number. The agreement sets rules for when Lutnick must step aside.",
+        "alternativeResult": "In your version, no Commerce decisions come to his desk. Another nominee would need Senate confirmation.",
+        "receipt": "On February 18, 2025, Lutnick stepped down as BGC chair and CEO. A July 8 waiver allowed some broad policy work while asset sales awaited approval. Specific matters involving the named firms stayed outside that waiver.",
+        "facts": [
+          "BGC chair and CEO roles end",
+          "Specific cases still restricted"
+        ]
+      },
+      "es": {
+        "title": "¿La renuncia borra la lista de contactos?",
+        "setup": "Tienes una oferta del gobierno y una credencial de empresa. Renunciar termina un empleo. ¿Qué pasa con las decisiones que podrían afectar tus inversiones?",
+        "prompt": "¿Con qué empleo te quedas?",
+        "actual": "Asumir el cargo, dejar los puestos empresariales y cumplir el acuerdo de ética.",
+        "alternate": "Rechazar el cargo público y seguir en las empresas.",
+        "consequence": "Renuncia. Renuncia. Cambia el cargo. El teléfono sigue teniendo todos los números. El acuerdo fija cuándo Lutnick debe apartarse.",
+        "alternativeResult": "En tu versión, las decisiones de Comercio no llegan a su escritorio. El Senado tendría que confirmar a otra persona.",
+        "receipt": "El 18 de febrero de 2025, Lutnick dejó la presidencia del consejo y la dirección de BGC. El 8 de julio recibió permiso para trabajar en ciertas políticas generales mientras se aprobaban ventas de activos. Los casos concretos de las empresas nombradas quedaron fuera de ese permiso.",
+        "facts": [
+          "Deja la presidencia y dirección de BGC",
+          "Sigue el límite para casos concretos"
+        ]
+      }
+    },
+    {
+      "id": "commerce-stock",
+      "citation": "Intel Form 8-K · Item 1.01",
+      "date": "2025-08-22",
+      "sources": [
+        {
+          "label": "SEC · Intel Form 8-K · Item 1.01",
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/intc-20250822.htm"
+        },
+        {
+          "label": "Intel · agreement announcement · 2025-08-22",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-and-trump-administration-reach-historic-agreement.html"
+        }
+      ],
+      "en": {
+        "title": "Who owns the shares?",
+        "setup": "Intel makes chips. Federal money had already been set aside for it. Commerce can bargain over what the public gets in return.",
+        "prompt": "What return will you negotiate?",
+        "actual": "Get Intel shares for the U.S. government.",
+        "alternate": "Stick with grants and leave the government without shares.",
+        "consequence": "Intel gets funding. The federal government gets an ownership stake under the deal. Whose name goes on the stock? The United States.",
+        "alternativeResult": "In your version, Intel receives grant funding under the earlier terms. The government gets no ownership stake from your choice.",
+        "receipt": "On August 22, 2025, Intel and Commerce agreed to nearly $8.87 billion in federal funding in exchange for stock and related rights. The government owns the stake. Secretary Lutnick personally receives none of those shares under the deal.",
+        "facts": [
+          "Commerce → Intel",
+          "About $8.87B agreed",
+          "Shareholder: United States"
+        ]
+      },
+      "es": {
+        "title": "¿De quién son las acciones?",
+        "setup": "Intel fabrica chips. Ya había fondos federales asignados a la empresa. Comercio puede negociar qué recibe el público a cambio.",
+        "prompt": "¿Qué vas a negociar a cambio?",
+        "actual": "Obtener acciones de Intel para el gobierno federal.",
+        "alternate": "Mantener las subvenciones sin recibir acciones.",
+        "consequence": "Intel recibe fondos. El acuerdo le da al gobierno federal una participación en la empresa. ¿A nombre de quién? De Estados Unidos.",
+        "alternativeResult": "En tu versión, Intel recibe fondos bajo las condiciones anteriores. Tu decisión no le da al gobierno una parte de la empresa.",
+        "receipt": "El 22 de agosto de 2025, Intel y Comercio acordaron casi 8,870 millones de dólares en fondos federales a cambio de acciones y otros derechos. La participación pertenece al gobierno. El acuerdo no le otorga esas acciones a Lutnick a título personal.",
+        "facts": [
+          "Comercio → Intel",
+          "Unos 8,870 millones de dólares acordados",
+          "Accionista: Estados Unidos"
+        ]
+      }
+    }
+  ]
+}
