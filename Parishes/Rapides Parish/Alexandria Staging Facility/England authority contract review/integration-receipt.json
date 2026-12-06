@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "base": "1be3f0b7fb38d585fa8e007f05e727fb2d56aa11",
+  "review_branch": "b02fccb66d31be07355930122a28ca95e49a0d82",
+  "review_files_integrated": 17,
+  "request_drafts_transmitted": false,
+  "request_drafts_retained_in_review_branch": true,
+  "originals_verified_in_prior_receipts": true,
+  "arithmetic": {
+    "annual_rent": "2844955.44",
+    "monthly_annualization": "2844965.40",
+    "document_difference": "200000.00",
+    "nonprofit_contributions_2022_25": "1575000"
+  },
+  "before": [
+    3455,
+    5479,
+    447
+  ],
+  "after": [
+    3459,
+    5485,
+    449
+  ],
+  "map_views": [
+    "Rapides | England agreement and payment reconciliation",
+    "Rapides | Nonprofit and commercial entity boundary"
+  ],
+  "new_paid_ICE_amount_verified": false,
+  "limits": "Institutional financial supplement only; no individual financial dossiers, private original files, or new social publication. Existing public donor and rent edges not duplicated."
+}

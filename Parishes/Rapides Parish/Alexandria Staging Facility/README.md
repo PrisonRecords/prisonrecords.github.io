@@ -27,3 +27,10 @@ The August 2022 inspection records GEO Group as food provider and ICE Health Ser
 La inspección de agosto de 2022 identifica a GEO como proveedor de alimentos y al servicio sanitario de ICE como proveedor médico. La factura aceptada permitiría asignar el pago a esta sede.
 
 [Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_alexandria_staging>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_alexandria_staging>)
+
+
+## England Authority — separate 2026 financial agreement
+
+[Financial review and reconciliation](England%20authority%20contract%20review/README.md) · [Español](England%20authority%20contract%20review/README.es.md) · [Payment reconciliation map](../../../Map/map.html#view=Rapides+%7C+England+agreement+and+payment+reconciliation).
+
+Do not conflate the new local cooperative agreement with the historical GEO-linked contract. The executed federal agreement and actual payments remain unresolved.

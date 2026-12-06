@@ -1,0 +1,13 @@
+source_id,document,date_or_period,url,locator,sha256_local_original,classification
+E1,England-CEA,effective 2026-07-13,https://s3.documentcloud.org/documents/28819105/cea-between-eeidd-and-lasalle-family-foundation-fully-executed.pdf,"3,10,15-19,33,44-45",cc2e819c9b99a2de8f3183e89276c60f0456a9a41f645e4bfc382d09347cd9fe,executed local contract
+E2,Hennessy-response,2026-08-26,https://media.kingfish.la/2026/08/EEIDD-ICE/EEIDD-ICE_IGSA_HennesyResponse.pdf,2,650a5f608e857fa07a3c13d37da0331a18227464e4b4beced23ebee46bc72efa,official written response
+E3,IGSA-draft,2026-01-16 draft,https://media.kingfish.la/2026/08/EEIDD-ICE/EEIDD-ICE-IGSA_PreExecuted.pdf,"4-5,26-28",11b969cb2ec2c4cf3f7301ff00451dc986b9b7aa3182cdc1a7ee7faeb05eca24,unsigned federal draft
+E4,minutes-sep24,2026-09-24,https://englandairpark.org/wp-content/uploads/2026/10/1.3-Board-Meeting-Minutes-9.24.2026.pdf,5,36a8d85023965c54cb9ac3c38e483ff20f81e0af57668ff6463bbefa65a8d079,official board minutes
+E5,minutes-oct22,2026-10-22,https://englandairpark.org/wp-content/uploads/2026/11/1.3-Regular-Session-Minutes-10.22.2026.pdf,3,eed75b46c18a795998066c27b5f9e382d6df4a7d56956dfdd67bded5e4c828d9,official board minutes
+E6,minutes-nov9,2026-11-09,https://englandairpark.org/wp-content/uploads/2026/11/1.4-Special-Session-Minutes-11.9.2026.pdf,1,8a34bcb1c6eca2acc044a449b6def19b92ac46f1907b942b461f4c21d73ca60d,official board minutes
+E7,EEIDD-FY2025,FY ended 2025-06-30,https://app.lla.state.la.us/PublicReports.nsf/0/AE45DFB88DF2ED9686258DB10080A8DA/%24FILE/00009E82.pdf,"9,13,16-17,37",ad9106b658b22375e2d174a3b66424070e68a9396b32eb87b87a35a4a4d1b759,audited district financial statements
+E8,WBRZ ICE on the Bayou Part 3,prior year per report,https://content.wbrz.com/ice-on-the-bayou,Benefits and Costs,,news report of public-record analysis; original ledgers not independently acquired
+E9,LLA public audit index,checked 2026-12-05,https://app2.lla.state.la.us/Publicreports.nsf/vwGoogleIndex?OpenView&Count=80000,exact district name,,index checked; FY2025 latest matching report
+E10,District commission minutes index,checked 2026-12-05,https://englandairpark.org/england-authority/commission-minutes/,"Sep, Oct and Nov minutes",,index checked
+E11,USAspending award searches,checked 2026-12-05,https://api.usaspending.gov/api/v2/search/spending_by_award/,11 query records in award-query-register.json,,queries and raw hashes preserved
+E12,DROIGSA-07-0015 P00051,older agreement,https://www.ice.gov/doclib/foia/detFacContracts/DROIGSA-07-0015_P00050-P00051.pdf,4,,separate GEO/Jena arrangement; current main evidence
