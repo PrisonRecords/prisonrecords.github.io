@@ -1,13 +1,28 @@
 "use strict";
 const $=id=>document.getElementById(id),D=window.RECORDS,P=window.PORTRAITS,C=new Map(D.cards.map(c=>[c.id,c])),E=new Map(D.edges.map(e=>[e.id,e]));
+const META=window.MAP_GROUPS||{groups:{},relation_types:{},default_view:"State ring"};
 const net=$('net'),stage=$('stage'),info=$('info'),views=$('view'),field=$('search').querySelector('input');
-const routes=Object.keys(D.routes),other=(e,id)=>e.from===id?e.to:e.from,related=id=>D.edges.filter(e=>e.from===id||e.to===id);
+const routes=Object.keys(D.routes),other=(e,id)=>e.from===id?e.to:e.from;
+const adjacency=new Map();for(const e of D.edges){for(const k of new Set([e.from,e.to])){if(!adjacency.has(k))adjacency.set(k,[]);adjacency.get(k).push(e)}}
+const related=id=>[...(adjacency.get(id)||[])];
+let lens='all',localPage=0,detailPage=0;
+const relationType=e=>e.relation_type||'legacy';
+const eligible=e=>lens==='all'||(lens==='campaign'&&['campaign','campaign_identity','committee_association'].includes(relationType(e)))||relationType(e)===lens;
+const groupNames=[...new Set(routes.map(k=>META.groups[k]||'Existing research views'))].sort((a,b)=>Number(!a.startsWith('Government overview'))-Number(!b.startsWith('Government overview'))||a.localeCompare(b));
+const cats=$('category'),lenses=$('lens');
+function setupViews(group,value){views.replaceChildren();const names=group==='all'?groupNames:[group];for(const name of names){let gr=document.createElement('optgroup');gr.label=name;for(const k of routes.filter(k=>(META.groups[k]||'Existing research views')===name)){let op=document.createElement('option');op.value=k;op.textContent=k.replace(/^Government review - /,'');gr.append(op)}if(gr.childNodes.length)views.append(gr)}let op=document.createElement('option');op.value='local';op.textContent='Selected record and neighbors';views.append(op);if([...views.options].some(o=>o.value===value))views.value=value}
+function setCategory(group,value){cats.value=group;setupViews(group,value)}
+function colorFor(e){return ({campaign:'#54bfac',authority:'#83b3e8',campaign_identity:'#83b3e8',committee_association:'#83b3e8',disclosure:'#c6a5e6',award:'#eac57b',gap:'#a6b0b4',legacy:'#a6b0b4'})[relationType(e)]||'#a6b0b4'}
+
 function make(p,t,s,cls){let a=document.createElement(t);if(cls)a.className=cls;if(s!=null)a.textContent=s;p.append(a);return a}
 function link(p,t,u){if(!u)return make(p,'span',t);let a=make(p,'a',t);a.href=u;a.rel='noreferrer';return a}
 function action(p,t,f,cls){let b=make(p,'button',t,cls);b.onclick=f;return b}
-function photo(p,id){let a=P[id];if(!a?.img)return;let i=make(p,'img');i.alt='';i.src=a.img;i.style.borderColor=({Republican:'#c44b4a',Democratic:'#3172c3'})[a.party]||'#839798'}
-for(let [id,x] of Object.entries(P))if(x.img)link(make($('credits'),'li'),C.get(id).name+' · '+x.credit,x.url);
-routes.forEach(k=>make(views,'option',k).value=k);make(views,'option','Selected record and neighbors').value='local';
+function photo(p,id){let a=P[id];if(!a?.img)return;let i=make(p,'img');i.alt='';i.loading='lazy';i.decoding='async';i.referrerPolicy='no-referrer';i.src=a.img;i.style.borderColor='#839798';i.onerror=()=>{if(!i.parentNode)return;let q=document.createElement('span');q.className='photo-fallback';q.textContent=(C.get(id)?.name||'').split(/[\\s,]+/).filter(Boolean).slice(0,2).map(n=>n[0]).join('').toUpperCase();q.title='Portrait unavailable from its source';i.replaceWith(q)}}
+make(cats,'option','All research categories').value='all';for(const n of groupNames)make(cats,'option',n).value=n;
+setupViews('all');
+$('coverage-strip').textContent=D.cards.length.toLocaleString()+' records · '+D.edges.length.toLocaleString()+' relationships · '+routes.length+' saved views · '+Object.values(P).filter(x=>x.img).length.toLocaleString()+' portrait references';
+let credits=$('credits');let creditDetails=credits.closest('details');if(creditDetails){creditDetails.ontoggle=()=>{if(!creditDetails.open||credits.childNodes.length)return;for(let [id,x] of Object.entries(P))if(x.img&&C.has(id)){let l=make(credits,'li');link(l,C.get(id).name+' · '+x.credit,x.url)}}}
+
 let idx=0,center,chosen,pts,edges,s=1,x=0,y=0,drag,stopClick=false;
 function transform(){net.style.transform='translate('+x+'px,'+y+'px) scale('+s+')'}
 function fit(){
@@ -22,32 +37,42 @@ stage.onpointermove=e=>{if(!drag)return;let dx=e.clientX-drag.a,dy=e.clientY-dra
 stage.onpointerup=stage.onpointercancel=()=>drag=null;
 function sources(p,ss){if(!ss?.length)return;let ul=make(p,'ul');for(let z of ss){let li=make(ul,'li');link(li,z.title,window.mapSourceTarget(z));if(z.locator)make(li,'div',z.locator)}}
 function detail(id){
- chosen=id;let c=C.get(id),a=P[id];info.replaceChildren();
- make(info,'small',c.kind+(a?.party?' · '+a.party:''));make(info,'h2',c.name);
- if(a?.img){photo(info,id);make(info,'br');link(make(info,'small'),a.credit,a.url)}
+ if(chosen!==id)detailPage=0;chosen=id;let c=C.get(id),a=P[id];info.replaceChildren();
+ make(info,'small',c.kind);make(info,'h2',c.name);
+ if(a?.img){photo(info,id);make(info,'br');link(make(info,'small',null,'photo-credit'),a.credit,a.url)}else if(c.kind==='Person'){make(info,'small','Portrait not established in this review','photo-credit')}
  if(c.caption)make(info,'b',c.caption);make(info,'p',c.notes)
- let line=make(info,'div',null,'line');action(line,'Center on this',()=>render(-1,id),'link');
+ let line=make(info,'div',null,'line');action(line,'Center on this',()=>{localPage=0;render(-1,id)},'link');
  link(line,'Record', 'records-search.html#record='+encodeURIComponent(id));link(line,'Search payments','records-search.html#set=ledger&q='+encodeURIComponent(c.name.split(' (')[0]));
  if(c.sources.length){let dd=make(info,'details');make(dd,'summary','Documents · '+c.sources.length);sources(dd,c.sources);dd.open=c.sources.length<=3}
- let ties=related(id);make(info,'h3','Connections · '+ties.length)
- for(let e of ties.sort((a,b)=>Number(edges.includes(b))-Number(edges.includes(a)))){
-  let dest=other(e,id),b=action(info,C.get(dest).name,()=>{if(pts[dest]&&idx!==-1)select(dest);else render(-1,dest)},'item');
-  make(b,'small',e.label||'Related record')
+ let allTies=related(id),ties=allTies.filter(eligible);make(info,'h3','Connections · '+ties.length+' of '+allTies.length)
+ if(!ties.length)make(info,'p','No relationship of this type is present in the current record set. This is not a finding of no connection.');
+ const order=ties.sort((a,b)=>Number(edges.includes(b))-Number(edges.includes(a)));const nPage=Math.max(1,Math.ceil(order.length/25));detailPage=Math.max(0,Math.min(detailPage,nPage-1));
+ if(nPage>1){let nav=make(info,'div',null,'detail-nav');let b=action(nav,'Previous',()=>{detailPage--;detail(id)});b.disabled=detailPage===0;make(nav,'small',(detailPage+1)+' / '+nPage);b=action(nav,'Next',()=>{detailPage++;detail(id)});b.disabled=detailPage>=nPage-1}
+ for(let e of order.slice(detailPage*25,(detailPage+1)*25)){
+  let dest=other(e,id),b=action(info,C.get(dest).name,()=>{if(pts[dest]&&idx!==-1)select(dest);else {localPage=0;render(-1,dest)}},'item');
+  make(b,'small',(e.label||'Related record')+' · '+(META.relation_types[relationType(e)]||'Prior research relationship'))
   link(info,'Review this relationship · '+(e.sources.length?'citation attached':'no citation attached'),'relationships.html#edge='+encodeURIComponent(e.id));
   if(e.sources?.length||e.notes){let dd=make(info,'details');make(dd,'summary','Evidence for this link');if(e.notes)make(dd,'p',e.notes);sources(dd,e.sources)}
  }
  info.scrollTop=0;
  for(let b of net.querySelectorAll('button')){let on=b.dataset.id===id;b.classList.toggle('current',on);b.setAttribute('aria-pressed',String(on))}
- for(let path of net.querySelectorAll('line')){let e=E.get(path.dataset.id);if(!e.sources.length){path.setAttribute('stroke-dasharray','3 7');path.setAttribute('opacity','.55')}path.setAttribute('stroke',e.id==='gov26-ust-campaign-link'?'#e16d65':([e.from,e.to].includes(id)?'#ffd574':'#78acb4'));if(e.id.startsWith('gov26-')&&e.id!=='gov26-ust-campaign-link')path.setAttribute('stroke-dasharray','8 6');if(e.id.startsWith('mechanism-')&&!e.end){path.setAttribute('stroke-dasharray','5 7');path.setAttribute('stroke','#a8a8a8')}if(e.id.startsWith('ev3-gap-')){path.setAttribute('stroke-dasharray','5 7');path.setAttribute('stroke','#d59c61')}}
- const hash=new URLSearchParams({view:idx<0?'local':routes[idx],id,center});history.replaceState(null,'','#'+hash)
+ for(let path of net.querySelectorAll('line')){let e=E.get(path.dataset.id);path.setAttribute('stroke',colorFor(e));path.setAttribute('opacity',[e.from,e.to].includes(id)?'1':'.55');path.setAttribute('stroke-width',[e.from,e.to].includes(id)?'3':'2');if(relationType(e)==='gap'||!e.sources.length||['authority','campaign_identity','committee_association'].includes(relationType(e)))path.setAttribute('stroke-dasharray','5 5')}
+ const hash=new URLSearchParams({view:idx<0?'local':routes[idx],id,center,lens,localPage:String(localPage)});history.replaceState(null,'','#'+hash)
 }
 function select(id){detail(id);if(innerWidth<=900)info.scrollIntoView({block:'start'})}
 function render(i,anchor,id){
- idx=i;views.value=i<0?'local':routes[i];net.replaceChildren();
- if(i>=0){let r=D.routes[routes[i]];pts=r.points;edges=r.links.map(v=>E.get(v));center=Object.keys(pts)[0]}
+ idx=i;
+ if(i>=0){let category=META.groups[routes[i]]||'Existing research views';if(cats.value!=='all'&&cats.value!==category)setCategory(category,routes[i]);else views.value=routes[i]}
+ else views.value='local';
+ net.replaceChildren();$('local-nav')?.remove();
+ if(i>=0){let r=D.routes[routes[i]];pts={...r.points};edges=r.links.map(v=>E.get(v)).filter(eligible);center=Object.keys(pts)[0]}
  else{
- center=anchor;edges=related(center);pts={[center]:[0,0,'Selected record']};let ids=[...new Set(edges.map(e=>other(e,center)))].filter(k=>k!==center)
- ids.forEach((k,j)=>{let a=j/ids.length*Math.PI*2,b=Math.max(1,ids.length/7);pts[k]=[b*350*Math.cos(a),b*186*Math.sin(a),edges.find(e=>other(e,center)===k).label]})
+ center=C.has(anchor)?anchor:(chosen||D.cards[0].id);
+ let all=related(center).filter(eligible);let ids=[...new Set(all.map(e=>other(e,center)))].filter(k=>k!==center);let count=ids.length, np=Math.max(1,Math.ceil(count/20));localPage=Math.max(0,Math.min(localPage,np-1));ids=ids.slice(localPage*20,localPage*20+20);
+ pts={[center]:[0,-170,'Selected record']};
+ ids.forEach((k,j)=>{pts[k]=[((j%4)-1.5)*325,Math.floor(j/4)*175,all.find(e=>other(e,center)===k).label]});
+ let visible=new Set(Object.keys(pts));edges=all.filter(e=>visible.has(e.from)&&visible.has(e.to));
+ if(np>1){let nav=document.createElement('div');nav.id='local-nav';nav.className='detail-nav';$('tip').after(nav);let b=action(nav,'Previous neighbors',()=>{localPage--;render(-1,center,chosen)});b.disabled=localPage===0;make(nav,'small','Neighbor page '+(localPage+1)+' of '+np+' · '+count+' related records');b=action(nav,'Next neighbors',()=>{localPage++;render(-1,center,chosen)});b.disabled=localPage>=np-1}
  }
  if(stage.clientWidth<620&&i>=0&&['State ring','Governors'].includes(routes[i])){
   const coords=[[0,0],[-132,-282],[132,-282],[132,-138],[132,138],[132,282],[-132,282],[-132,138],[-132,-138]];
@@ -67,14 +92,18 @@ function render(i,anchor,id){
  evidence.replaceChildren();evidence.hidden=!note;
  if(note){evidence.append(document.createTextNode(note.description+' '));link(evidence,note.label,evidence.dataset.prefix+note.page)}
  fit();detail(pts[id]?id:center);
- $('tip').textContent=Object.keys(pts).length+' records · '+edges.length+' connections. Drag to move. Use + to zoom. Select a record for the source and other connections.'
+ $('tip').textContent=Object.keys(pts).length+' records · '+edges.length+' visible connections · '+(lens==='all'?'All relationship types':(META.relation_types[lens]||lens))+'. Drag to move. Use + to zoom. Select a record for the source and other connections.'
 }
-views.onchange=()=>render(routes.indexOf(views.value),chosen);
-$('ring').onclick=()=>render(0);$('gov').onclick=()=>render(routes.indexOf('Governors'));
+views.onchange=()=>{localPage=0;detailPage=0;render(routes.indexOf(views.value),chosen)};
+cats.onchange=()=>{let group=cats.value;setupViews(group);localPage=0;detailPage=0;if(views.value!=='local')render(routes.indexOf(views.value),chosen);else render(-1,chosen)};
+lenses.onchange=()=>{lens=lenses.value;localPage=0;detailPage=0;render(idx,center,chosen)};
+function go(name){lens='all';lenses.value=lens;localPage=0;detailPage=0;setCategory(META.groups[name]||'all',name);render(routes.indexOf(name),chosen)}
+$('ring').onclick=()=>go('State ring');$('gov').onclick=()=>go('Governors');
+$('gov-home').onclick=()=>go('Government review - overview');$('llc-compare').onclick=()=>go('Government review - LLC comparison');$('pac-home').onclick=()=>go(routes.find(k=>k.startsWith('Government review - CoreCivic PAC identity'))||'Government review - overview');
 let results=$('matches');
 field.oninput=()=>{let v=field.value.trim().toLowerCase();results.replaceChildren();if(!v)return;
- let a=D.cards.filter(c=>[c.name,c.notes,c.caption].join(' ').toLowerCase().includes(v)).sort((a,b)=>Number(b.name.toLowerCase().includes(v))-Number(a.name.toLowerCase().includes(v)));
- for(let c of a){let b=action(results,c.name,()=>{results.replaceChildren();field.value='';render(-1,c.id)},'item');b.type='button';make(b,'small',c.kind+' · '+c.caption)}
+ let a=D.cards.filter(c=>[c.id,c.name,c.notes,c.caption].join(' ').toLowerCase().includes(v)).sort((a,b)=>Number(b.name.toLowerCase().includes(v))-Number(a.name.toLowerCase().includes(v)));if(a.length>80)make(results,'div','Showing 80 of '+a.length+' matches. Refine your search by name, office or record ID.','empty');a=a.slice(0,80);
+ for(let c of a){let b=action(results,c.name,()=>{results.replaceChildren();field.value='';localPage=0;detailPage=0;render(-1,c.id)},'item');b.type='button';make(b,'small',c.kind+' · '+c.caption)}
  if(!a.length)make(results,'div','No matching record. Try fewer words.','empty')};
 $('search').onsubmit=e=>{e.preventDefault();results.querySelector('button')?.click()};field.onkeydown=e=>{if(e.key==='Escape')results.replaceChildren()};document.addEventListener('click',e=>{if(!e.target.closest('form'))results.replaceChildren()})
 $('share').onclick=async()=>{let url=location.href;try{await navigator.clipboard.writeText(url);$('share').textContent='Copied';setTimeout(()=>$('share').textContent='Copy link',1800)}catch{prompt('Copy view link',url)}}
@@ -82,7 +111,11 @@ function renderLocationHash(){
  const params=new URLSearchParams(location.hash.slice(1));
  const index=routes.indexOf(params.get('view'));
  const local=params.get('view')==='local'&&C.has(params.get('center'));
- render(index<0&&!local?0:index,params.get('center'),params.get('id'));
+ lens=[...lenses.options].some(o=>o.value===params.get('lens'))?params.get('lens'):'all';lenses.value=lens;
+ localPage=Math.max(0,Number.parseInt(params.get('localPage')||'0',10)||0);
+ const chosenIndex=index<0&&!local?Math.max(0,routes.indexOf(META.default_view)):index;
+ if(chosenIndex>=0)setCategory(META.groups[routes[chosenIndex]]||'all',routes[chosenIndex]);else setCategory('all','local');
+ render(chosenIndex,params.get('center'),params.get('id'));
 }
 const downloadRequested=location.hash==='#download';
 renderLocationHash();

@@ -1,0 +1,17 @@
+state,chamber,seats,official_named,explicit_vacancies,secondary_named,unresolved
+Alabama,State House,105,0,0,105,0
+Alabama,State Senate,35,0,0,35,0
+Arizona,State House,60,59,0,0,1
+Arizona,State Senate,30,30,0,0,0
+Arkansas,State House,100,0,0,99,1
+Arkansas,State Senate,35,0,0,33,2
+Florida,State House,120,120,0,0,0
+Florida,State Senate,40,39,1,0,0
+Georgia,State House,180,0,0,180,0
+Georgia,State Senate,56,0,0,56,0
+Louisiana,State House,105,104,1,0,0
+Louisiana,State Senate,39,38,1,0,0
+Tennessee,State House,99,0,0,98,1
+Tennessee,State Senate,33,0,0,33,0
+Texas,State House,150,147,3,0,0
+Texas,State Senate,31,30,1,0,0

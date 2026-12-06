@@ -4,7 +4,7 @@ Start with one parish or one named relationship. Open its citation, check the da
 
 | Open | What you can check |
 | --- | --- |
-[Connections map](map.html) | 1,156 records and 1,755 labeled connections across 157 saved views. |
+[Connections map](map.html) | 3,446 records, 5,470 relationships and 446 saved views. See [government scope and coverage](government-data/index.html). |
 [Relationship review](relationships.html) · [CSV worksheet](relationship-review.csv) | Every connection has a stable ID, endpoint names, citation count, and space for a decision, note and date. |
 [Citation worksheet](citation-review.csv) | One row per citation occurrence, with the record or relationship ID. A source may appear on several items. |
 [Records and payments](records-search.html) · [Ledger CSV](ledger.csv) | 4,887 individually identified financial entries from Florida, Alabama, Georgia, Texas and Arkansas. See the parish case files for Louisiana financial evidence. The [Florida welfare subset](florida.csv) repeats 1,036 of those rows. |
