@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-05",
+  "conclusion": "Executed 2026 EEIDD ICE IGSA not located; scope limited to these public queries. Older GEO/Jena agreement is separate.",
+  "checks": {
+    "wp-media-search": {
+      "sha256": "27aabee34ff6a8a3de394dcd1938e1f347aefc66d5bc859a8c1ebeaa26e94dc6",
+      "results": [
+        {
+          "search": "IGSA",
+          "status": 200,
+          "results": [
+            {
+              "date": "2024-02-15T16:52:52",
+              "title": {
+                "rendered": "Intergovernmental Support Agreement_US Army_IM-W9193H-22025-IGSA_10-01-2022 to 09-30-2032_Executed"
+              },
+              "source_url": "https://englandairpark.org/wp-content/uploads/2024/02/Intergovernmental-Support-Agreement_US-Army_IM-W9193H-22025-IGSA_10-01-2022-to-09-30-2032_Executed.pdf"
+            }
+          ]
+        },
+        {
+          "search": "intergovernmental",
+          "status": 200,
+          "results": [
+            {
+              "date": "2024-02-15T16:52:52",
+              "title": {
+                "rendered": "Intergovernmental Support Agreement_US Army_IM-W9193H-22025-IGSA_10-01-2022 to 09-30-2032_Executed"
+              },
+              "source_url": "https://englandairpark.org/wp-content/uploads/2024/02/Intergovernmental-Support-Agreement_US-Army_IM-W9193H-22025-IGSA_10-01-2022-to-09-30-2032_Executed.pdf"
+            }
+          ]
+        },
+        {
+          "search": "redacted",
+          "status": 200,
+          "results": []
+        },
+        {
+          "search": "LaSalle",
+          "status": 200,
+          "results": [
+            {
+              "date": "2024-06-12T11:17:47",
+              "title": {
+                "rendered": "LaSalle_LOGO_color"
+              },
+              "source_url": "https://englandairpark.org/wp-content/uploads/2022/02/LaSalle_LOGO_color.png"
+            }
+          ]
+        }
+      ]
+    },
+    "ice-foia-filtered-search": {
+      "sha256": "a4c8e12fcb787c4e79ec9c1edd0f3f5b269ec5823efc8fa6f44d5177b1cddb92",
+      "results": [
+        {
+          "category": "908",
+          "query": "Alexandria",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=908&combine=Alexandria",
+          "status": 200,
+          "links": [
+            {
+              "title": "DROIGSA-07-0015 P00054: Alexandria Staging Facility IGSA \u2013 Jena, LA",
+              "href": "https://www.ice.gov/doclib/foia/detFacContracts/DROIGSA-07-0015_P00054.pdf"
+            },
+            {
+              "title": "DROIGSA-07-0015 P00052-P00053: Alexandria Staging Facility IGSA \u2013 Jena, LA",
+              "href": "https://www.ice.gov/doclib/foia/detFacContracts/DROIGSA-07-0015_P00052-53.pdf"
+            },
+            {
+              "title": "DROIGSA-07-0015 P00050-P00051: Alexandria Staging Facility IGSA \u2013 Jena, LA",
+              "href": "https://www.ice.gov/doclib/foia/detFacContracts/DROIGSA-07-0015_P00050-P00051.pdf"
+            },
+            {
+              "title": "DROIGSA-07-0015 P00047: Alexandria Staging Facility IGSA \u2013 Jena, LA",
+              "href": "https://www.ice.gov/doclib/foia/detFacContracts/DROIGSA070015_P00047_AlexandriaStagingFac_JeanLA.pdf"
+            },
+            {
+              "title": "DROIGSA-07-0015 P00045: Alexandria Staging Facility IGSA \u2013 Jena, LA",
+              "href": "https://www.ice.gov/doclib/foia/detFacContracts/DROIGSA070015_P00045_AlexandriaStagingFac_JeanLA.pdf"
+            },
+            {
+              "title": "DROIGSA-07-0015 P00021: Alexandria Staging Facility IGSA \u2013 Jena, LA",
+              "href": "https://www.ice.gov/doclib/foia/detFacContracts/DROIGSA070015_P00021_AlexandriaStagingFac_JeanLA.pdf"
+            },
+            {
+              "title": "DROIGSA-07-0015: Alexandria Staging Facility IGSA \u2013 Jena, LA",
+              "href": "https://www.ice.gov/doclib/foia/detFacContracts/DROIGSA070015_07242007_AlexandriaStagingFac_JeanLA.pdf"
+            }
+          ],
+          "body_bytes": 118207
+        },
+        {
+          "category": "908",
+          "query": "England",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=908&combine=England",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113115
+        },
+        {
+          "category": "908",
+          "query": "Family Staging",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=908&combine=Family+Staging",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113129
+        },
+        {
+          "category": "908",
+          "query": "LaSalle Family",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=908&combine=LaSalle+Family",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113129
+        },
+        {
+          "category": "262",
+          "query": "Alexandria",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=262&combine=Alexandria",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113121
+        },
+        {
+          "category": "262",
+          "query": "England",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=262&combine=England",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113115
+        },
+        {
+          "category": "262",
+          "query": "Family Staging",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=262&combine=Family+Staging",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113129
+        },
+        {
+          "category": "262",
+          "query": "LaSalle Family",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=262&combine=LaSalle+Family",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113129
+        },
+        {
+          "category": "253",
+          "query": "Alexandria",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=253&combine=Alexandria",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113121
+        },
+        {
+          "category": "253",
+          "query": "England",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=253&combine=England",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113115
+        },
+        {
+          "category": "253",
+          "query": "Family Staging",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=253&combine=Family+Staging",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113129
+        },
+        {
+          "category": "253",
+          "query": "LaSalle Family",
+          "url": "https://www.ice.gov/foia/library?field_foia_category_target_id=253&combine=LaSalle+Family",
+          "status": 200,
+          "links": [],
+          "body_bytes": 113129
+        }
+      ]
+    },
+    "alias-family": {
+      "sha256": "dac95fb4386c9d7d0f893e85ae946bbc613563d3c7fb552992aef66d8e62db29",
+      "results": {
+        "query": {
+          "filters": {
+            "keywords": [
+              "Alexandria Family Staging"
+            ],
+            "time_period": [
+              {
+                "start_date": "2025-01-01",
+                "end_date": "2026-12-05"
+              }
+            ],
+            "award_type_codes": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "agencies": [
+              {
+                "type": "awarding",
+                "tier": "subtier",
+                "name": "U.S. Immigration and Customs Enforcement",
+                "toptier_name": "Department of Homeland Security"
+              }
+            ]
+          },
+          "fields": [
+            "Award ID",
+            "Recipient Name",
+            "Award Amount",
+            "Total Outlays",
+            "Description",
+            "Awarding Agency",
+            "Awarding Sub Agency",
+            "Start Date",
+            "End Date",
+            "generated_internal_id"
+          ],
+          "page": 1,
+          "limit": 100,
+          "sort": "Award Amount",
+          "order": "desc",
+          "subawards": false
+        },
+        "count": 0,
+        "has_next": false,
+        "awards": []
+      }
+    },
+    "alias-repatriation": {
+      "sha256": "59d0928592f27e599b55886ff2998b23b204e50b937032d6e1f88e3eb9fcee31",
+      "results": {
+        "query": {
+          "filters": {
+            "keywords": [
+              "Repatriation Program"
+            ],
+            "time_period": [
+              {
+                "start_date": "2025-01-01",
+                "end_date": "2026-12-05"
+              }
+            ],
+            "award_type_codes": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "agencies": [
+              {
+                "type": "awarding",
+                "tier": "subtier",
+                "name": "U.S. Immigration and Customs Enforcement",
+                "toptier_name": "Department of Homeland Security"
+              }
+            ]
+          },
+          "fields": [
+            "Award ID",
+            "Recipient Name",
+            "Award Amount",
+            "Total Outlays",
+            "Description",
+            "Awarding Agency",
+            "Awarding Sub Agency",
+            "Start Date",
+            "End Date",
+            "generated_internal_id"
+          ],
+          "page": 1,
+          "limit": 100,
+          "sort": "Award Amount",
+          "order": "desc",
+          "subawards": false
+        },
+        "count": 0,
+        "has_next": false,
+        "awards": []
+      }
+    },
+    "anovaeon-awards": {
+      "sha256": "a0a9736edd4507b118abf5a6347000c662769851284333dfa51fa88cb99f056c",
+      "results": {
+        "query": {
+          "filters": {
+            "recipient_search_text": [
+              "ANOVAEON"
+            ],
+            "time_period": [
+              {
+                "start_date": "2025-01-01",
+                "end_date": "2026-12-05"
+              }
+            ],
+            "award_type_codes": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "fields": [
+            "Award ID",
+            "Recipient Name",
+            "Award Amount",
+            "Total Outlays",
+            "Description",
+            "Awarding Agency",
+            "Awarding Sub Agency",
+            "Start Date",
+            "End Date",
+            "generated_internal_id"
+          ],
+          "page": 1,
+          "limit": 100,
+          "sort": "Award Amount",
+          "order": "desc",
+          "subawards": false
+        },
+        "count": 1,
+        "has_next": false,
+        "awards": [
+          {
+            "id": "N0002326F0028",
+            "recipient": "ANOVAEON LLC",
+            "agency": "Department of the Navy",
+            "amount": 500.0
+          }
+        ]
+      }
+    },
+    "england-airpark-recipient": {
+      "sha256": "2e7dc44e8836e0dc1831fdb1628fd3b94a3a59caa7eedca4a5d60bb1dccbdd0c",
+      "results": {
+        "query": {
+          "filters": {
+            "recipient_search_text": [
+              "ENGLAND AIRPARK"
+            ],
+            "time_period": [
+              {
+                "start_date": "2025-01-01",
+                "end_date": "2026-12-05"
+              }
+            ],
+            "award_type_codes": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "fields": [
+            "Award ID",
+            "Recipient Name",
+            "Award Amount",
+            "Total Outlays",
+            "Description",
+            "Awarding Agency",
+            "Awarding Sub Agency",
+            "Start Date",
+            "End Date",
+            "generated_internal_id"
+          ],
+          "page": 1,
+          "limit": 100,
+          "sort": "Award Amount",
+          "order": "desc",
+          "subawards": false
+        },
+        "count": 0,
+        "has_next": false,
+        "awards": []
+      }
+    }
+  }
+}

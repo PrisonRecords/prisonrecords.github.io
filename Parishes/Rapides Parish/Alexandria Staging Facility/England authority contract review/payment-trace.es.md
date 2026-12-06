@@ -13,3 +13,7 @@ La auditoría de EEIDD del ejercicio terminado el 30 de junio de 2025 informó i
 Faltan el acuerdo definitivo y su identificador, órdenes financiadas, facturas aceptadas, comprobantes federales, asiento de ingreso del distrito, desembolso a la LLC y cobro de renta. No se ha establecido enriquecimiento personal o transferencia indebida.
 
 [Tabla de evidencia](payment-evidence.csv) | [Consultas federales](award-query-register.json) | [Fuentes](payment-source-register.csv) | [English](payment-trace.md)
+
+## Busquedas directas adicionales
+
+Doce consultas en el archivo oficial de ICE encontraron siete documentos del convenio anterior DROIGSA-07-0015, ninguno del nuevo convenio. Las consultas adicionales del registro federal y del portal publico del distrito tampoco localizaron el IGSA firmado. [Resultados reproducibles](executed-igsa-search.json). No se han enviado las solicitudes de documentos.

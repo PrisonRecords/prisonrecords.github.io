@@ -35,3 +35,7 @@ Use the paired account-level records for a single month: signed federal agreemen
 - [Typed new relationships](payment-relationships.csv)
 - [Targeted public-record request drafts](records-request-drafts.md) (not sent)
 - [Español](payment-trace.es.md)
+
+## Additional direct archive searches (2026-12-05)
+
+The official ICE FOIA library was searched in categories 908 (detention facility contracts), 262 (IGSAs) and 253 (contracts) using four name variants each. All 12 requests returned HTTP 200. The Alexandria search in category 908 returned seven documents under the older DROIGSA-07-0015 instrument; the other eleven searches returned no matching links. None identifies the new EEIDD agreement. The district public media index returned an unrelated Army IGSA, no matching ICE agreement. Four further USAspending queries found no matches for the family-staging or repatriation keywords or England Airpark recipient; Anovaeon returned one unrelated Navy award action ($500). No payment under the new CEA is established by these searches. [Reproducible archive and award search results](executed-igsa-search.json). Request drafts remain unsent.
