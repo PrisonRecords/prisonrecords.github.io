@@ -46,3 +46,7 @@ For procurement, group by obligation, commodity or service, purchaser, vendor, a
 
 - [Registry roles and dates](LLC-registry-snapshot.csv)
 - [One row per sourced corporate, service or legal relationship](LLC-relationships.csv)
+
+## England Authority: entity identity
+
+- [2026 contract chronology and rent reconciliation](../../Parishes/Rapides%20Parish/Alexandria%20Staging%20Facility/England%20authority%20contract%20review/README.md)
