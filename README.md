@@ -1,4 +1,6 @@
-# Louisiana Prison Investigation
+# PrisonRecords — Multistate and Federal Accountability Investigation
+
+A public-records investigation of detention economics, government spending, corporate ownership, contracts and oversight across multiple states and the federal government. The legislative inventory covers eight state legislatures and the U.S. Congress nationwide. Louisiana parish records provide detailed case studies within that broader investigation. Documented financial relationships are distinguished from unresolved questions.
 
 ## Repository folders
 
@@ -15,14 +17,14 @@
 
 ---
 
-# PrisonRecords
+## Explore the investigation
 
-[Louisiana Prison Investigation — notebook and file tree](Trilium/README.md) · [Open the notebook / Abrir el cuaderno](Trilium/index.html)
+[Louisiana parish case-study notebook and file tree](Trilium/README.md) · [Open the notebook / Abrir el cuaderno](Trilium/index.html)
 
 [Expanded government and evidence map](Map/map.html) · [Source registers](Map/government-data/index.html)
 
 [**Who gets paid across 70 facilities and programs?**](Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html) · [Open the map](Map/map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
-Compare housing rates, operating transfers, vendor fees and campaign records across 20 parishes.
+Louisiana case-study comparison: housing rates, operating transfers, vendor fees and campaign records across 20 parishes.
 
 [English](README.md) · [Español](Map/Site/README.es.md) · [Public site](https://prisonrecords.github.io/)
 

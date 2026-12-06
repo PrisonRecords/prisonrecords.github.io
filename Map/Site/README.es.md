@@ -1,11 +1,13 @@
-# PrisonRecords
+# PrisonRecords — Investigación multiestatal y federal sobre la rendición de cuentas
 
-[Louisiana Prison Investigation — cuaderno y estructura de archivos](../../Trilium/README.md) · [Open the notebook / Abrir el cuaderno](../../Trilium/index.html)
+Investigación basada en registros públicos sobre la economía de la detención, el gasto gubernamental, la propiedad empresarial, los contratos y la supervisión en varios estados y a nivel federal. El inventario legislativo abarca ocho legislaturas estatales y el Congreso de Estados Unidos en su conjunto. Los expedientes de las parroquias de Luisiana aportan estudios de caso detallados dentro de esta investigación más amplia. Se distinguen las relaciones financieras documentadas de las cuestiones pendientes.
 
-[Mapa ampliado del gobierno y las pruebas](../map.html) · [Source registers](../government-data/index.html)
+[Expedientes de las parroquias de Luisiana — cuaderno y estructura de archivos](../../Trilium/README.md) · [Open the notebook / Abrir el cuaderno](../../Trilium/index.html)
+
+[Mapa ampliado del gobierno y las pruebas](../map.html) · [Registros de fuentes](../government-data/index.html)
 
 [**Quién cobra y por qué en 70 centros y programas**](../../Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html) · [Ver el mapa](../map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
-Compare los contratos, las cuentas y las excepciones en 20 parroquias.
+Estudio comparativo de Luisiana: contratos, cuentas y excepciones en 20 parroquias.
 
 [English](../../README.md) · [Español](README.es.md) · [Sitio público](https://prisonrecords.github.io/Map/Site/es.html)
 
