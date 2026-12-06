@@ -3,8 +3,8 @@ Alabama,State House,105,0,0,105,0
 Alabama,State Senate,35,0,0,35,0
 Arizona,State House,60,59,0,0,1
 Arizona,State Senate,30,30,0,0,0
-Arkansas,State House,100,0,0,99,1
-Arkansas,State Senate,35,0,0,33,2
+Arkansas,State House,100,1,0,99,0
+Arkansas,State Senate,35,1,0,33,1
 Florida,State House,120,120,0,0,0
 Florida,State Senate,40,39,1,0,0
 Georgia,State House,180,0,0,180,0
