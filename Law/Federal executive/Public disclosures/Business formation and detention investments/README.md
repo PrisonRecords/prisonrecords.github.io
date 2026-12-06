@@ -1,0 +1,33 @@
+# Trump business formation and detention investments
+
+Updated December 6, 2026.
+
+## The watchdog count
+
+CREW's August 27, 2026 analysis reports **at least 34 newly formed companies during the second term**, of which 12 are attributed to 2026. It separately reports 24 transition-period formations between the election and inauguration. These counts refer to legal companies of more than one form, not only LLCs, and are not the total number of Trump businesses. The three early licensing examples (Abu Dhabi, Doha and Al Raha Beach) are examples, not the count.
+
+[Report](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-incorporated-dozens-of-new-companies-in-lead-up-to-second-term-and-never-stopped/) · [Methodology](https://www.citizensforethics.org/reports-investigations/methodology-crew-reports/methodology-trump-incorporated-dozens-of-new-companies-in-lead-up-to-second-term-and-never-stopped/)
+
+## The documented names
+
+This register independently locates 38 selected legal-entity labels in the certified annual disclosure covering 2025: 19 LLCs and 19 corporations. The earlier filing comparison was incomplete (346 of 431 numbered rows recovered from its schedule), so these 38 must not be counted as 38 second-term formations or added to CREW's 34. The original later schedule has 452 numbered rows in the checked 23-page attachment. This is a selected review of relevant named commercial entities, not an exhaustive corporate census. The table gives the original page and line and a bounded description of the reported business activity.
+
+[Certified annual disclosure](https://oge.box.com/shared/static/zycb5i2ny8kssm51uzqm8ygyq2zkpkqq.pdf) · [Earlier annual disclosure](https://www.whitehouse.gov/wp-content/uploads/2025/06/President-Donald-J.-Trump.pdf) · [38 named disclosure records](disclosed-company-register.csv)
+
+## 2026 names and the open questions
+
+The watchdog's published report and methodology name TRUMP ACQUISITIONS II LLC, TRUMP ACQUISITIONS II MEMBER CORP, DT MARKS TBILISI LLC and DT MARKS TBILISI MEMBER CORP. The acquisitions pair's business purpose remains unknown in the report. For the Tbilisi pair the watchdog links the names to an announced project. These are attributed records requiring original registration and current ownership reconciliation. The remaining eight of the 12-company 2026 group are not individually enumerated in the checked articles.
+
+Four federal prime-procurement recipient-text searches covering January 20, 2025–December 6, 2026 returned no records; the CoreCivic control returned ten records on its first page with additional results. The queries do not cover all aliases, affiliates, subcontracts, state payments or distributions. They answer a limited procurement question only. Keep activity, exact entity identity, contracts and actual receipts as separate unresolved fields.
+
+[Search register](named-entity-prime-award-search.json) · [Positive control](positive-control.json)
+
+## Separate, documented private-prison investment connection
+
+CREW's July 21, 2026 report identifies 29 CoreCivic and GEO purchases and sales totaling $281,029–$990,000 in combined transaction values. The first purchases were January 30, 2025, after the January 20 detention order and before the July 4 detention appropriation. These are disclosed securities transactions, not proof of personal trading direction or net gain. The Trump Organization says brokers direct the trades. The stock connection does not require proving that a new LLC has a prison contract.
+
+[Stock review](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-has-made-29-private-prison-stock-trades-since-taking-office/) · [Business and stock map](https://prisonrecords.github.io/Map/map.html#view=Government+review+-+Trump+companies+and+detention+stock+disclosures) · [Company names, page 1](https://prisonrecords.github.io/Map/map.html#view=Government+review+-+Trump+disclosed+company+names+1) · [Company names, page 2](https://prisonrecords.github.io/Map/map.html#view=Government+review+-+Trump+disclosed+company+names+2) · [2026 verification questions](https://prisonrecords.github.io/Map/map.html#view=Government+review+-+Trump+2026+company+verification)
+
+**Remaining records:** exact incorporation dates, entity IDs and dated ownership for the formation cohort; contracts and actual institutional payments; documented downstream distributions where applicable. No company is cleared by a zero-result search; no detention-sector transaction is asserted without evidence.
+
+[Español](es.html)

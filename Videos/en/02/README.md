@@ -25,3 +25,8 @@ A public record shows a payment to a company. How much reached its owners? Follo
 - [Cantor](https://www.cantor.com/howard-lutnick-confirmed-as-41st-united-states-secretary-of-commerce-steps-down-from-his-positions-at-cantor-fitzgerald-l-p/)
 
 [Previous episode](../01/README.md) · [Archive](https://github.com/PrisonRecords/prisonrecords.github.io/blob/5f5782b686d7461d8812669ff239867213bab880/canonical/en/03/README.md)
+
+
+## December 6, 2026 clarification
+
+The three named Trump licensing LLCs in the narration are examples, not his total company formations. CREW reported at least 34 formations during the second term, plus 24 during the transition. The original video is preserved. [Full company register and sources](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Business%20formation%20and%20detention%20investments/index.html).

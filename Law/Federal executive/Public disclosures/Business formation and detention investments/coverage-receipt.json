@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "base": "560b44308fbcc0a6dd3cbc07cef86f630a33a6dc",
+  "reported_second_term_formations_minimum": 34,
+  "reported_transition_formations": 24,
+  "reported_2026_formations": 12,
+  "named_2026_watchdog_leads": 4,
+  "verified_selected_disclosure_names": 38,
+  "llc": 19,
+  "corporation": 19,
+  "prior_schedule_rows_extracted": 346,
+  "prior_schedule_numbered_rows": 431,
+  "later_schedule_rows": 452,
+  "no_match_query_count": 4,
+  "control_first_page": 10,
+  "before": [
+    3459,
+    5485,
+    449
+  ],
+  "after": [
+    3503,
+    5529,
+    453
+  ],
+  "views": [
+    "Government review - Trump companies and detention stock disclosures",
+    "Government review - Trump disclosed company names 1",
+    "Government review - Trump disclosed company names 2",
+    "Government review - Trump 2026 company verification"
+  ],
+  "classification": "Selected disclosed entity labels are not an independently reconciled formation cohort. 2026 leads are attributed to CREW. No new detention payment established."
+}

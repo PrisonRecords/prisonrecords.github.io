@@ -1,0 +1,166 @@
+[
+  {
+    "term": "TRUMP ACQUISITIONS II LLC",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "query": {
+      "filters": {
+        "recipient_search_text": [
+          "TRUMP ACQUISITIONS II LLC"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-20",
+            "end_date": "2026-12-06"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Awarding Agency",
+        "Awarding Sub Agency"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "status": "retrieved",
+    "returned_count": 0,
+    "has_next": false,
+    "exact_normalized_name_matches": 0,
+    "sha256": "fc757405485bafe627208795a5010df673f1db91aef27d86e0699fc9879b142a",
+    "scope": "Federal prime procurement awards returned by recipient-text search, not subcontracts, corporate affiliate receipts, or bank payments."
+  },
+  {
+    "term": "TRUMP ACQUISITIONS II MEMBER CORP",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "query": {
+      "filters": {
+        "recipient_search_text": [
+          "TRUMP ACQUISITIONS II MEMBER CORP"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-20",
+            "end_date": "2026-12-06"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Awarding Agency",
+        "Awarding Sub Agency"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "status": "retrieved",
+    "returned_count": 0,
+    "has_next": false,
+    "exact_normalized_name_matches": 0,
+    "sha256": "fc757405485bafe627208795a5010df673f1db91aef27d86e0699fc9879b142a",
+    "scope": "Federal prime procurement awards returned by recipient-text search, not subcontracts, corporate affiliate receipts, or bank payments."
+  },
+  {
+    "term": "DT MARKS TBILISI LLC",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "query": {
+      "filters": {
+        "recipient_search_text": [
+          "DT MARKS TBILISI LLC"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-20",
+            "end_date": "2026-12-06"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Awarding Agency",
+        "Awarding Sub Agency"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "status": "retrieved",
+    "returned_count": 0,
+    "has_next": false,
+    "exact_normalized_name_matches": 0,
+    "sha256": "fc757405485bafe627208795a5010df673f1db91aef27d86e0699fc9879b142a",
+    "scope": "Federal prime procurement awards returned by recipient-text search, not subcontracts, corporate affiliate receipts, or bank payments."
+  },
+  {
+    "term": "DT MARKS TBILISI MEMBER CORP",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "query": {
+      "filters": {
+        "recipient_search_text": [
+          "DT MARKS TBILISI MEMBER CORP"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-20",
+            "end_date": "2026-12-06"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Awarding Agency",
+        "Awarding Sub Agency"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "status": "retrieved",
+    "returned_count": 0,
+    "has_next": false,
+    "exact_normalized_name_matches": 0,
+    "sha256": "fc757405485bafe627208795a5010df673f1db91aef27d86e0699fc9879b142a",
+    "scope": "Federal prime procurement awards returned by recipient-text search, not subcontracts, corporate affiliate receipts, or bank payments."
+  }
+]

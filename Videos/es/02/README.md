@@ -25,3 +25,8 @@ El registro público muestra un pago a una empresa. ¿Cuánto recibieron sus due
 - [Cantor](https://www.cantor.com/howard-lutnick-confirmed-as-41st-united-states-secretary-of-commerce-steps-down-from-his-positions-at-cantor-fitzgerald-l-p/)
 
 [Episodio anterior](../01/README.md) · [Archivo](https://github.com/PrisonRecords/prisonrecords.github.io/blob/5f5782b686d7461d8812669ff239867213bab880/canonical/es/03/README.md)
+
+
+## Aclaración del 6 de diciembre de 2026
+
+Las tres LLC de licencias mencionadas en la narración son ejemplos, no el total. CREW identificó al menos 34 empresas constituidas durante el segundo mandato, además de 24 durante la transición. Se conserva el video original. [Registro y fuentes](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Business%20formation%20and%20detention%20investments/es.html).
