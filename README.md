@@ -2,6 +2,12 @@
 
 A public-records investigation of detention economics, government spending, corporate ownership, contracts and oversight across multiple states and the federal government. The legislative inventory covers eight state legislatures and the U.S. Congress nationwide. Louisiana parish records provide detailed case studies within that broader investigation. Documented financial relationships are distinguished from unresolved questions.
 
+## Trump administration, ICE and federal-state funding
+
+The federal investigation examines Donald Trump's administration, immigration detention policy, and U.S. Immigration and Customs Enforcement (ICE) funding and contracting. It follows public money across federal agencies, state and local governments, and private operators, examining corporate ownership, public financial disclosures, legislative decisions and oversight. The investigation separates appropriations and contract obligations from actual payments, and documented relationships from unresolved questions.
+
+[Trump administration and federal executive records](Law/Federal%20executive/README.md) · [Executive actions and laws](Law/Federal%20executive/Laws%20and%20executive%20actions/README.md) · [ICE funding and contracts](Pipeline/ICE%20and%20federal%20funding/README.md) · [State and federal evidence registers](Map/government-data/index.html)
+
 ## Repository folders
 
 - [Parishes](Parishes/README.md)

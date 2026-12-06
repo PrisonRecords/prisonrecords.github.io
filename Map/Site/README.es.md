@@ -2,6 +2,12 @@
 
 Investigación basada en registros públicos sobre la economía de la detención, el gasto gubernamental, la propiedad empresarial, los contratos y la supervisión en varios estados y a nivel federal. El inventario legislativo abarca ocho legislaturas estatales y el Congreso de Estados Unidos en su conjunto. Los expedientes de las parroquias de Luisiana aportan estudios de caso detallados dentro de esta investigación más amplia. Se distinguen las relaciones financieras documentadas de las cuestiones pendientes.
 
+## Administración de Trump, ICE y financiación federal y estatal
+
+La investigación federal examina la administración de Donald Trump, la política de detención migratoria y la financiación y contratación del Servicio de Inmigración y Control de Aduanas de Estados Unidos (ICE). Sigue el dinero público entre organismos federales, gobiernos estatales y locales y operadores privados, con especial atención a la propiedad empresarial, las declaraciones financieras públicas, las decisiones legislativas y la supervisión. Distingue las asignaciones presupuestarias y las obligaciones contractuales de los pagos efectivos, y las relaciones documentadas de las cuestiones pendientes.
+
+[Administración de Trump y poder ejecutivo federal](../../Law/Federal%20executive/README.md) · [Acciones ejecutivas y leyes](../../Law/Federal%20executive/Laws%20and%20executive%20actions/README.md) · [Financiación y contratos de ICE](../../Pipeline/ICE%20and%20federal%20funding/README.md) · [Registros estatales y federales](../government-data/index.html)
+
 [Expedientes de las parroquias de Luisiana — cuaderno y estructura de archivos](../../Trilium/README.md) · [Open the notebook / Abrir el cuaderno](../../Trilium/index.html)
 
 [Mapa ampliado del gobierno y las pruebas](../map.html) · [Registros de fuentes](../government-data/index.html)
