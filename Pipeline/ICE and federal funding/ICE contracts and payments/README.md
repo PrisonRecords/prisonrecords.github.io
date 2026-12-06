@@ -43,3 +43,5 @@ The CSVs give page and worksheet locators, the government or signed source, the 
 - [Seven Jena fund reconciliations](federal-jena-reconciliation.csv)
 - [Eight original Jena fund statements, 2018–2025](Jena-Special-ICE-Fund-2018-2025.pdf)
 - [Original reports and exhibit-page index](Jena-sources.csv)
+
+[Jena contract terms and 16 annual accounts](../../Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/index.html)

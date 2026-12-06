@@ -16,9 +16,9 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] East Carroll Detention Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Riverbend Detention Center (Female) — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Riverbend Detention Center (Male) — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] East Carroll Detention Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Riverbend Detention Center (Female) — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Riverbend Detention Center (Male) — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

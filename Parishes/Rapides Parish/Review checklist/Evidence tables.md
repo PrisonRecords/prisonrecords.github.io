@@ -1,6 +1,6 @@
 # Evidence tables
 
-68 checkable items for Rapides Parish. Data row 1 is the first record after a table header. The register gives repeated cross-listed records one review ID per parish.
+85 checkable items for Rapides Parish. Data row 1 is the first record after a table header. The register gives repeated cross-listed records one review ID per parish.
 
 [Open the item register](Item%20register.csv) · [Parish overview](../README.md)
 
@@ -16,7 +16,7 @@
 | [Sheriff - Mark Wood/Audit and assurance/Audit firms.csv](../Sheriff%20-%20Mark%20Wood/Audit%20and%20assurance/Audit%20firms.csv) | 1 | 1 |
 | [Sheriff - Mark Wood/Finances/FY2025/Reported accounts.csv](../Sheriff%20-%20Mark%20Wood/Finances/FY2025/Reported%20accounts.csv) | 16 | 16 |
 | [Sheriff - Mark Wood/Finances/State housing payees.csv](../Sheriff%20-%20Mark%20Wood/Finances/State%20housing%20payees.csv) | 13 | 13 |
-
+| [Alexandria Staging Facility/Service providers/ICE inspection findings.csv](../Alexandria%20Staging%20Facility/Service%20providers/ICE%20inspection%20findings.csv) | 2 | 2 |
 [Parish financial findings](../../Parish%20financial%20findings.csv)
 
 [Parish financial relationships](../../Parish%20financial%20relationships.csv)

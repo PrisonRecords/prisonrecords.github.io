@@ -1,6 +1,6 @@
 # Review checklist
 
-Allen Parish · 3 facility or program folders · 3 underlying identity records · 1,884 items in the parish register.
+Allen Parish · 3 facility or program folders · 3 underlying identity records · 1886 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -11,9 +11,9 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Allen Correctional Center — check the site or program identity and dated operator evidence. 10 provider observations to review.
-- [ ] Allen Parish Jail — check the site or program identity and dated operator evidence. 1 provider observation to review.
-- [ ] Allen Parish Public Safety Complex — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] Allen Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 10 provider observations for this site. Check the current service records for later sources.
+- [ ] Allen Parish Jail — check the site or program identity and dated operator evidence. The initial facility inventory lists 1 provider observation for this site. Check the current service records for later sources.
+- [ ] Allen Parish Public Safety Complex — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

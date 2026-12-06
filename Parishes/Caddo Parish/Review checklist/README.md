@@ -1,6 +1,6 @@
 # Review checklist
 
-Caddo Parish · 2 facility or program folders · 2 underlying identity records · 43 items in the parish register.
+Caddo Parish · 2 facility or program folders · 2 underlying identity records · 49 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -13,8 +13,8 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Caddo Correctional Center — check the site or program identity and dated operator evidence. 1 provider observation to review.
-- [ ] Caddo Transitional Work Program — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] Caddo Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 1 provider observation for this site. Check the current service records for later sources.
+- [ ] Caddo Transitional Work Program — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

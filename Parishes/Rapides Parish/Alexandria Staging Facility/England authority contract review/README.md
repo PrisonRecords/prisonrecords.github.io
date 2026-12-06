@@ -19,3 +19,7 @@ Articles VI and VIII (PDF pp.44-45) recognize public-record status of delivered 
 Source integrity: 54-page CEA, SHA-256 cc2e819c9b99a2de8f3183e89276c60f0456a9a41f645e4bfc382d09347cd9fe. The original was retrieved; financial clauses independently extracted. No operational facility detail included.
 
 [Español](README.es.md)
+
+## Follow-up: federal payment trace and disclosure
+
+[Payment trace](payment-trace.md) | [Evidence table](payment-evidence.csv) | [Español](payment-trace.es.md)

@@ -1,0 +1,616 @@
+[
+  {
+    "query_id": "eeidd-name",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "recipient_search_text": [
+          "ENGLAND ECONOMIC AND INDUSTRIAL DEVELOPMENT DISTRICT"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 0,
+    "has_next": false,
+    "award_ids": [],
+    "original_snapshot_sha256": "497142f92aea8e2834f0dedbde3637d3c5ead9507d7b6965199fdd84af11f66b",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "query_id": "eeidd-uei",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "recipient_search_text": [
+          "K6LRRFJAD975"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 0,
+    "has_next": false,
+    "award_ids": [],
+    "original_snapshot_sha256": "c0084d429a8001f6a8d5ba31ee0f4c6e47776c34167170bff936c52057ce703e",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "query_id": "foundation-name",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "recipient_search_text": [
+          "LASALLE FAMILY FOUNDATION"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 0,
+    "has_next": false,
+    "award_ids": [],
+    "original_snapshot_sha256": "32e08d7d6d79c1cef6c7968e0e8e6303fb7a5b9f7c953b13ad67abc69c1f1db8",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "query_id": "eeidd-idv",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "recipient_search_text": [
+          "K6LRRFJAD975"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "IDV_A",
+          "IDV_B",
+          "IDV_B_A",
+          "IDV_B_B",
+          "IDV_B_C",
+          "IDV_C",
+          "IDV_D",
+          "IDV_E"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 0,
+    "has_next": false,
+    "award_ids": [],
+    "original_snapshot_sha256": "7e3c3c1b9069052e994f444170daa18426ca9e33ef82c732ba46ad116c682284",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "query_id": "award-key-airpark",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "keywords": [
+          "Airpark Staging Center"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "agencies": [
+          {
+            "type": "awarding",
+            "tier": "subtier",
+            "name": "U.S. Immigration and Customs Enforcement",
+            "toptier_name": "Department of Homeland Security"
+          }
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 0,
+    "has_next": false,
+    "award_ids": [],
+    "original_snapshot_sha256": "d3caf5f35f4e96ab3e935231b5b9e104f14c867c8be0f0d0e20c7123db5a26a5",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "query_id": "award-key-england",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "keywords": [
+          "England Airpark"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "agencies": [
+          {
+            "type": "awarding",
+            "tier": "subtier",
+            "name": "U.S. Immigration and Customs Enforcement",
+            "toptier_name": "Department of Homeland Security"
+          }
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 0,
+    "has_next": false,
+    "award_ids": [],
+    "original_snapshot_sha256": "d17d7b39b294d17762d350037e4603ac4c42254688f076d2e73893053e99d13b",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "query_id": "award-key-alexandria",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "keywords": [
+          "Alexandria Staging"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "agencies": [
+          {
+            "type": "awarding",
+            "tier": "subtier",
+            "name": "U.S. Immigration and Customs Enforcement",
+            "toptier_name": "Department of Homeland Security"
+          }
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 0,
+    "has_next": false,
+    "award_ids": [],
+    "original_snapshot_sha256": "d5511d8790df720800f45bc3c043fedd03f694a18b1493770a9b66962646a723",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "query_id": "award-key-entity",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "keywords": [
+          "England Economic"
+        ],
+        "time_period": [
+          {
+            "start_date": "2025-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "agencies": [
+          {
+            "type": "awarding",
+            "tier": "subtier",
+            "name": "U.S. Immigration and Customs Enforcement",
+            "toptier_name": "Department of Homeland Security"
+          }
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 0,
+    "has_next": false,
+    "award_ids": [],
+    "original_snapshot_sha256": "20f8c752ca03acb99549ae519098ea4b453cdd19769dbd29b78240f5b47478c9",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "query_id": "eeidd-grants-name",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "recipient_search_text": [
+          "England Economic"
+        ],
+        "time_period": [
+          {
+            "start_date": "2020-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "02",
+          "03",
+          "04",
+          "05"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 35,
+    "has_next": false,
+    "award_ids": [
+      "32200030942023",
+      "32200030782020",
+      "32200030672015",
+      "32200030632014",
+      "32200030822021",
+      "32200030862022",
+      "32200030742017",
+      "32200030832021",
+      "32200030922023",
+      "32200031012025",
+      "32200030722016",
+      "32200030792020",
+      "32200030852021",
+      "32200030962024",
+      "HQ00052210058",
+      "32200031062026",
+      "32200031002025",
+      "32200030932023",
+      "32200031042026",
+      "32200030802021",
+      "32200030902022",
+      "32200030872022",
+      "32200031022025",
+      "32200030992025",
+      "69A34523400060002",
+      "32200030952024",
+      "32200031052026",
+      "32200030912023",
+      "32200030982024",
+      "32200030972024",
+      "32200030842021",
+      "32200031032026",
+      "32200030892022",
+      "32200030882022",
+      "32200030812021"
+    ],
+    "original_snapshot_sha256": "3f0fa5959e9a8f8807df7f2b5283d5bd38611d966ea93c1ef39ae3547d1c3aba",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "query_id": "eeidd-grants-uei",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "recipient_search_text": [
+          "K6LRRFJAD975"
+        ],
+        "time_period": [
+          {
+            "start_date": "2020-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "02",
+          "03",
+          "04",
+          "05"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 35,
+    "has_next": false,
+    "award_ids": [
+      "32200030942023",
+      "32200030782020",
+      "32200030672015",
+      "32200030632014",
+      "32200030822021",
+      "32200030862022",
+      "32200030742017",
+      "32200030832021",
+      "32200030922023",
+      "32200031012025",
+      "32200030722016",
+      "32200030792020",
+      "32200030852021",
+      "32200030962024",
+      "HQ00052210058",
+      "32200031062026",
+      "32200031002025",
+      "32200030932023",
+      "32200031042026",
+      "32200030802021",
+      "32200030902022",
+      "32200030872022",
+      "32200031022025",
+      "32200030992025",
+      "69A34523400060002",
+      "32200030952024",
+      "32200031052026",
+      "32200030912023",
+      "32200030982024",
+      "32200030972024",
+      "32200030842021",
+      "32200031032026",
+      "32200030892022",
+      "32200030882022",
+      "32200030812021"
+    ],
+    "original_snapshot_sha256": "211bc4a34970f44852412f1ad0abd1a238255a8cf1eff3e169561efde82ffd99",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  },
+  {
+    "query_id": "control-corecivic",
+    "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "payload": {
+      "filters": {
+        "recipient_search_text": [
+          "CoreCivic"
+        ],
+        "time_period": [
+          {
+            "start_date": "2020-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Awarding Agency",
+        "Awarding Sub Agency",
+        "Start Date",
+        "End Date",
+        "generated_internal_id"
+      ],
+      "page": 1,
+      "limit": 100,
+      "sort": "Award Amount",
+      "order": "desc",
+      "subawards": false
+    },
+    "result_count": 100,
+    "has_next": true,
+    "award_ids": [],
+    "original_snapshot_sha256": "470f2d7a07f006f9a7f66535de706b2bfc508792ca0bc81920dec99d7168e4e1",
+    "classification": "search result only; not proof of no underlying payments",
+    "checked_on": "2026-12-05"
+  }
+]

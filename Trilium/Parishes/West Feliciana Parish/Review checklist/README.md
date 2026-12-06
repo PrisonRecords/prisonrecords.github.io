@@ -1,6 +1,6 @@
 # Review checklist
 
-West Feliciana Parish · 4 facility or program folders · 4 underlying identity records · 3,543 items in the parish register.
+West Feliciana Parish · 4 facility or program folders · 4 underlying identity records · 3546 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -11,10 +11,10 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Louisiana ICE Processing Center - Camp57 — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Louisiana State Penitentiary — check the site or program identity and dated operator evidence. 10 provider observations to review.
-- [ ] West Feliciana Parish Detention Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] West Feliciana Parish Transitional Work Program — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] Louisiana ICE Processing Center - Camp57 — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Louisiana State Penitentiary — check the site or program identity and dated operator evidence. The initial facility inventory lists 10 provider observations for this site. Check the current service records for later sources.
+- [ ] West Feliciana Parish Detention Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] West Feliciana Parish Transitional Work Program — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

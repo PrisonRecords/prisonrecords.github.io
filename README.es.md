@@ -2,6 +2,14 @@
 
 [English](README.md) · [Español](README.es.md) · [Sitio público](https://prisonrecords.github.io/es.html)
 
+<!--contract-account-review-->
+## Las cuentas de LaSalle y Catahoula
+
+Entre 2010 y 2025, el distrito de desarrollo económico de LaSalle registró 2,68 millones de dólares en honorarios administrativos pagados por GEO. En Catahoula, cuatro auditorías permiten comparar los ingresos del centro con los gastos que la oficina del sheriff le atribuyó. El expediente distingue los pagos a la oficina de las contribuciones a la campaña.
+
+[Contratos y cuentas de Jena](Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/es.html) · [Expediente de Catahoula](Parishes/Catahoula%20Parish/ICE%20and%20Edwards/es.html) · [Descargar la edición](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-contracts-and-accounts-20261206)
+<!--end-contract-account-review-->
+
 ## ¿A quién llegó el dinero de ICE en Catahoula?
 
 ICE pagó a través de la oficina del sheriff. LaSalle operaba la cárcel y aportó a la campaña del sheriff Toney Edwards. Los documentos identifican a cada destinatario y el punto donde se pierde el rastro del dinero. La campaña declaró seis aportes vinculados al sector por un total de 13.500 dólares. Un pago federal de 1.027 dólares a Saso LLC, propiedad de Edwards, provino del programa de conservación de tierras del Departamento de Agricultura.
@@ -12,7 +20,7 @@ ICE pagó a través de la oficina del sheriff. LaSalle operaba la cárcel y apor
 
 En Richwood se puede medir cuánto recibió el municipio. En Jackson se puede leer el contrato del operador. En Tallulah el auditor llegó hasta los dividendos de los propietarios.
 
-[**Abrir los 20 expedientes parroquiales**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/ice-and-llc-trace-20261205)
+[**Abrir los 20 expedientes parroquiales**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-contracts-and-accounts-20261206)
 
 [![Richwood · ICE · ingresos municipales](assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 

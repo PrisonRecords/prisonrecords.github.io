@@ -12,3 +12,7 @@ Las 15 rentas anuales suman $2,844,955.44 (pp.15-19); primer año $535,862.28. L
 Los artículos VI, VIII y IX reconocen acceso a documentos entregados sujeto a excepciones, auditoría pública del distrito y modificaciones escritas; no garantizan acceso irrestricto a los libros privados. Falta el IGSA definitivo, resoluciones, documentación de titularidad, facturas aprobadas, transferencias y cobros efectivos. No se ha acreditado enriquecimiento personal ni transferencias entre la fundación y la LLC, ni un monto efectivamente pagado por ICE.
 
 [English](README.md)
+
+## Seguimiento de pagos
+
+[Pagos y acceso a documentos](payment-trace.es.md)

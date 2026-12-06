@@ -1,6 +1,6 @@
 # Review checklist
 
-Concordia Parish · 5 facility or program folders · 5 underlying identity records · 54 items in the parish register.
+Concordia Parish · 5 facility or program folders · 5 underlying identity records · 56 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -11,11 +11,11 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Concordia Parish Correctional Facility — check the site or program identity and dated operator evidence. 1 provider observation to review.
-- [ ] Concordia Parish Jail — check the site or program identity and dated operator evidence. 1 provider observation to review.
-- [ ] Concordia Parish Transitional Work Program — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Concordia Parish TWP (Women) — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] River Correctional Center — check the site or program identity and dated operator evidence. 4 provider observations to review.
+- [ ] Concordia Parish Correctional Facility — check the site or program identity and dated operator evidence. The initial facility inventory lists 1 provider observation for this site. Check the current service records for later sources.
+- [ ] Concordia Parish Jail — check the site or program identity and dated operator evidence. The initial facility inventory lists 1 provider observation for this site. Check the current service records for later sources.
+- [ ] Concordia Parish Transitional Work Program — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Concordia Parish TWP (Women) — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] River Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists 4 provider observations for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

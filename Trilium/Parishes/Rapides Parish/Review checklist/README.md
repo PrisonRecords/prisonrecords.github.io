@@ -1,6 +1,6 @@
 # Review checklist
 
-Rapides Parish · 5 facility or program folders · 6 underlying identity records · 80 items in the parish register.
+Rapides Parish · 5 facility or program folders · 6 underlying identity records · 85 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -14,11 +14,11 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Alexandria Staging Facility — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] J. Levy Dabadie Correctional Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Rapides Parish Detention Center I — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Rapides Parish Detention Center II — check the 2 identity records and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Rapides Parish Detention Center III — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] Alexandria Staging Facility — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] J. Levy Dabadie Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Rapides Parish Detention Center I — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Rapides Parish Detention Center II — check the 2 identity records and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Rapides Parish Detention Center III — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

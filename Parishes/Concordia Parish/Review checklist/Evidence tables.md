@@ -1,6 +1,6 @@
 # Evidence tables
 
-40 checkable items for Concordia Parish. Data row 1 is the first record after a table header. The register gives repeated cross-listed records one review ID per parish.
+56 checkable items for Concordia Parish. Data row 1 is the first record after a table header. The register gives repeated cross-listed records one review ID per parish.
 
 [Open the item register](Item%20register.csv) · [Parish overview](../README.md)
 
@@ -20,7 +20,7 @@
 | [Sheriff - David Hedrick/Finances/FY2025/Additional audit observations.csv](../Sheriff%20-%20David%20Hedrick/Finances/FY2025/Additional%20audit%20observations.csv) | 1 | 1 |
 | [Sheriff - David Hedrick/Finances/FY2025/Reported accounts.csv](../Sheriff%20-%20David%20Hedrick/Finances/FY2025/Reported%20accounts.csv) | 13 | 13 |
 | [Sheriff - David Hedrick/Finances/State housing payees.csv](../Sheriff%20-%20David%20Hedrick/Finances/State%20housing%20payees.csv) | 7 | 7 |
-
+| [River Correctional Center/Commissary and inmate accounts/ICE inspection findings.csv](../River%20Correctional%20Center/Commissary%20and%20inmate%20accounts/ICE%20inspection%20findings.csv) | 1 | 1 |
 [Parish financial findings](../../Parish%20financial%20findings.csv)
 
 [Parish financial relationships](../../Parish%20financial%20relationships.csv)

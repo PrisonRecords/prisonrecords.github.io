@@ -1,6 +1,6 @@
 # Review checklist
 
-St. Tammany Parish · 3 facility or program folders · 3 underlying identity records · 43 items in the parish register.
+St. Tammany Parish · 3 facility or program folders · 3 underlying identity records · 50 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -15,9 +15,9 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Covington work-release program (Company1) — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] St. Tammany Parish Jail — check the site or program identity and dated operator evidence. 1 provider observation to review.
-- [ ] St. Tammany Parish Transitional Work Program — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] Covington work-release program (Company1) — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] St. Tammany Parish Jail — check the site or program identity and dated operator evidence. The initial facility inventory lists 1 provider observation for this site. Check the current service records for later sources.
+- [ ] St. Tammany Parish Transitional Work Program — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

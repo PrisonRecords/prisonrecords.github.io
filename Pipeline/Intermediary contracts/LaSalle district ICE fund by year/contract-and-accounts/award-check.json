@@ -1,0 +1,96 @@
+{
+  "recipient_uei": "J76AEWGPFZT1",
+  "source": "USAspending.gov",
+  "checked_utc": "2026-12-06",
+  "award_records": [
+    {
+      "award_id": "70CDCR25D00000040",
+      "kind": "INDEFINITE DELIVERY / INDEFINITE QUANTITY",
+      "recipient": "LASALLE CORRECTIONS V LLC",
+      "uei": "J76AEWGPFZT1",
+      "signed": "2025-05-16",
+      "base_plus_all_options_usd": 125019567.88,
+      "direct_obligations_usd": 0.0,
+      "award_summary_outlay_usd": null,
+      "reported_account_outlay_usd": 0,
+      "purpose": "Multiple-award ordering vehicle",
+      "parent_id": "",
+      "source_url": "https://api.usaspending.gov/api/v2/awards/CONT_IDV_70CDCR25D00000040_7012/"
+    },
+    {
+      "award_id": "70CDCR25FR0000049",
+      "kind": "DELIVERY ORDER",
+      "recipient": "LASALLE CORRECTIONS V LLC",
+      "uei": "J76AEWGPFZT1",
+      "signed": "2025-05-16",
+      "base_plus_all_options_usd": 250.0,
+      "direct_obligations_usd": 250.0,
+      "award_summary_outlay_usd": null,
+      "reported_account_outlay_usd": 0.0,
+      "purpose": "Minimum obligation order",
+      "parent_id": "70CDCR25D00000040",
+      "source_url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR25FR0000049_7012_70CDCR25D00000040_7012/"
+    }
+  ],
+  "child_award_count": 1,
+  "child_award_total_obligation": 250.0,
+  "child_award_total_outlay": 0.0,
+  "child_idv_count": 0,
+  "grandchild_award_count": 0,
+  "child_summary_url": "https://api.usaspending.gov/api/v2/idvs/amounts/CONT_IDV_70CDCR25D00000040_7012/",
+  "child_listing": {
+    "url": "https://api.usaspending.gov/api/v2/idvs/awards/",
+    "method": "POST",
+    "parameters": {
+      "award_id": "CONT_IDV_70CDCR25D00000040_7012",
+      "type": "child_awards",
+      "limit": 100,
+      "page": 1
+    },
+    "piids": [
+      "70CDCR25FR0000049"
+    ],
+    "has_next": false
+  },
+  "recipient_search": {
+    "url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+    "method": "POST",
+    "parameters": {
+      "filters": {
+        "time_period": [
+          {
+            "start_date": "2018-01-01",
+            "end_date": "2026-12-05"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "recipient_search_text": [
+          "LASALLE CORRECTIONS V LLC"
+        ]
+      },
+      "fields": [
+        "Award ID",
+        "Recipient Name",
+        "Recipient UEI",
+        "Award Amount",
+        "Total Outlays",
+        "Description",
+        "Start Date",
+        "End Date",
+        "Awarding Sub Agency"
+      ],
+      "sort": "Award Amount",
+      "order": "desc",
+      "limit": 100,
+      "page": 1
+    },
+    "result_count": 1,
+    "has_next": false
+  },
+  "scope": "Direct prime contracts returned for this exact recipient search and period. Obligations, outlays and potential option values have different bases. No look-through to affiliates or subcontract payments."
+}

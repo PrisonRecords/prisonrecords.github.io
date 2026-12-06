@@ -14,9 +14,9 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Jackson Correctional Center Transitional Work Program — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Jackson Parish Jail — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Jackson Parish Transitional Work Program — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] Jackson Correctional Center Transitional Work Program — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Jackson Parish Jail — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Jackson Parish Transitional Work Program — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 

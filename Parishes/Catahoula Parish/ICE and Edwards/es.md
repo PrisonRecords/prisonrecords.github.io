@@ -23,3 +23,26 @@ En Catahoula, el distrito ya tenía el terreno y cobraba a LaSalle **un dólar a
 En Jena se puede cerrar una cuenta completa. En 2023 el distrito registró **39.802.562 dólares** de ICE y **232 de intereses** y contabilizó **39.802.794 dólares de gasto** del centro operado por GEO. Otros **180.000 dólares** entraron como ingresos administrativos de GEO y se transfirieron al fondo general del distrito. Los mismos dólares aparecen en varias cuentas a medida que avanzan. Sumarlos como operaciones independientes inflaría el total. [Estado original del fondo, p. 17](https://app.lla.state.la.us/PublicReports.nsf/0/6FEF8FFE87F626C086258B6A0053836F/%24FILE/00005485.pdf#page=17)
 
 La auditoría de Catahoula también determinó que en 2024 la cárcel debía **129.101 dólares** a titulares de cuentas y sólo tenía **39.156** reservados en efectivo. La diferencia de **89.945 dólares** quedó registrada como deuda de la oficina del sheriff con el fondo. El auditor atribuyó el déficit al exceso de gasto del economato. En 2025 la administración dio la observación por resuelta. El asiento de reposición y la transferencia bancaria permitirían fechar la restitución del efectivo. [Documentación de auditoría](Audit-findings.md)
+
+## Dos acuerdos con ICE y cuatro años de cuentas del centro
+
+El 5 de agosto de 2026, ICE registró un segundo acuerdo con la oficina del sheriff de Catahoula. Toney Edwards firmó en representación de la oficina. Este acuerdo de cooperación policial cubre al personal local capacitado. Se firmó después del acuerdo de detención de 2019, del aporte electoral de octubre de 2019 y de las cifras salariales hasta junio de 2025. [Acuerdo firmado, pág. 9](https://www.ice.gov/doclib/287gMOA/CatahoulaParishSOLA_TFM_MOA_08052026.pdf#page=9) · [Registro de ICE](https://www.ice.gov/file-download/download/public/211004)
+
+La sección X asigna los sueldos, prestaciones y horas extra a la oficina local, y los viajes de capacitación a ICE. Por separado, ICE permite a las agencias operativas elegibles solicitar reembolsos según los fondos disponibles, hasta el 100% del sueldo admisible y el 25% de las horas extra admisibles. Para determinar cuánto recibió Catahoula hacen falta la solicitud aprobada, la referencia del pago federal y el asiento local. Para atribuir el pago a Edwards personalmente también haría falta una nómina que lo identifique. [Gastos, págs. 4–5](https://www.ice.gov/doclib/287gMOA/CatahoulaParishSOLA_TFM_MOA_08052026.pdf#page=4) · [Reembolsos de ICE](https://www.ice.gov/doclib/about/offices/ero/287g/factsheet287gBenefits.pdf) · [Extractos del acuerdo](ICE-2026-agreement-exhibits.pdf)
+
+### Las cuentas públicas del centro
+
+El estado E distingue dos partidas de ingresos identificadas con el centro y sus gastos. Una partida agrupa los ingresos de distintos gobiernos y la otra combina telefonía y economato. La comparación excluye los ingresos generales sin asignar y los préstamos, e incluye los gastos de capital y el servicio de la deuda del centro. La diferencia corresponde a estas cuentas públicas seleccionadas. Esas cifras no desglosan los pagos de ICE ni las ganancias de LaSalle.
+
+| Ejercicio | Dos partidas de ingresos | Gastos del centro | Diferencia | Estado E |
+|---|---:|---:|---:|---|
+| 2022 | $9,020,779 | $6,304,838 | $2,715,941 | [PDF pág. 16](https://app.lla.state.la.us/publicreports.nsf/0/dab9b4a0fef8dfe986258949007f2b7c/%24file/00000a30.pdf#page=16) |
+| 2023 | $9,109,703 | $9,589,661 | -$479,958 | [PDF pág. 17](https://app.lla.state.la.us/publicreports.nsf/0/9fb38fdb8d278c8086258a6d00711442/%24file/00003331.pdf#page=17) |
+| 2024 | $8,896,977 | $11,119,145 | -$2,222,168 | [PDF pág. 17](https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=17) |
+| 2025 | $10,313,972 | $10,332,133 | -$18,161 | [PDF pág. 16](https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/%24file/0000a008.pdf#page=16) |
+
+[Cuatro páginas originales](Facility-account-statements.pdf) · [32 partidas](Facility-account-lines.csv) · [Comparación de los cuatro ejercicios](Facility-account-comparison.csv)
+
+### Economato y bienes personales
+
+La página del centro remite a las familias a SmartInmate para comunicaciones y a Inmate Financial Services para depósitos de economato. Para identificar al proveedor que cobró la venta y la comisión se necesita la liquidación correspondiente. En julio de 2020 los inspectores de ICE señalaron dos deficiencias en los registros de bienes personales y objetos de valor. El déficit de efectivo del economato de 2024 figura por separado en la auditoría de ese ejercicio. [Servicios según el sheriff](https://catahoulaso.com/catahoula-correctional-center/) · [Hallazgos de 2020, pág. 10](https://www.ice.gov/doclib/foia/odo-compliance-inspections/CatahoulaCCHarrisonburgLAJuly2020.pdf#page=10) · [Registro de fuentes y cuentas](ICE-program-and-account-checks.csv)

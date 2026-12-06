@@ -47,3 +47,7 @@ The district's annual governmental-fund statements identify the ICE revenue, GEO
 - [CY2023](CY2023/README.md)
 - [CY2024](CY2024/README.md)
 - [CY2025](CY2025/README.md)
+
+## How the district fee and its transfers reconcile
+
+Across 2010–2025 the LaSalle Economic Development District recognized $548,751,563 in ICE revenue and $548,722,056 in GEO center expenditures. Its statements separately recognize $2,680,000 in administrative income from GEO and $2,582,617 transferred to the General Fund. Thirteen of the 16 annual transfers differed from that year's fee income. Each year's fund equation balances, and every closing balance carries into the next year. The missing transaction evidence is a monthly invoice, receipt and onward remittance matched by date, site and amount. [Source record](https://www.ice.gov/doclib/foia/isa/lasalledetentionfacilityla-igsa07-0015.pdf#page=58). [Annual accounts and contract checks](https://prisonrecords.github.io/Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/).

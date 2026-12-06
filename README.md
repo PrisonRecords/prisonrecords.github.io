@@ -2,6 +2,14 @@
 
 [English](README.md) · [Español](README.es.md) · [Public site](https://prisonrecords.github.io/)
 
+<!--contract-account-review-->
+## The LaSalle and Catahoula accounts
+
+From 2010 through 2025, the LaSalle Economic Development District recorded $2.68 million in administrative fees from GEO. In Catahoula, four audits let you compare the center’s reported revenue with the expenses the sheriff’s office assigned to it. The case file separately traces payments to the office and contributions to the campaign.
+
+[Jena contracts and accounts](Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/index.html) · [Catahoula case file](Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html) · [Download this edition](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-contracts-and-accounts-20261206)
+<!--end-contract-account-review-->
+
 ## Who received the ICE money in Catahoula?
 
 ICE paid through the sheriff’s office. LaSalle operated the jail and contributed to Sheriff Toney Edwards’s campaign. The records identify each recipient and show where the payment trail stops. The campaign reported six detention-linked contributions totaling $13,500. A separate $1,027 federal payment to Edwards-owned Saso LLC came from USDA’s conservation program.
@@ -12,7 +20,7 @@ ICE paid through the sheriff’s office. LaSalle operated the jail and contribut
 
 In Richwood, the town’s accounts show its share of detention revenue. In Jackson, the contract identifies what the operator owed the sheriff’s district. In Tallulah, the auditor examined the companies’ books and identified the owners who received dividends.
 
-[**Open all 20 parish case files**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/ice-and-llc-trace-20261205)
+[**Open all 20 parish case files**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-contracts-and-accounts-20261206)
 
 [![Richwood · ICE · town revenues](assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 

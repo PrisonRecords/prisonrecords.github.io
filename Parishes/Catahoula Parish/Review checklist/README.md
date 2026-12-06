@@ -1,6 +1,6 @@
 # Review checklist
 
-Catahoula Parish · 2 facility or program folders · 2 underlying identity records · 511 items in the parish register.
+Catahoula Parish · 2 facility or program folders · 2 underlying identity records · 560 items in the parish register.
 
 Start with the FY2025 sheriff report. Compare the public account, period and page with each entry. Record your decision and page reference in the Review status and Reviewer note columns of a working copy of Item register.csv.
 
@@ -14,8 +14,8 @@ Start with the FY2025 sheriff report. Compare the public account, period and pag
 
 ## Facilities and programs
 
-- [ ] Catahoula Correctional Center — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
-- [ ] Catahoula Parish Jail — check the site or program identity and dated operator evidence. The current register has no site-attributed service observation.
+- [ ] Catahoula Correctional Center — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
+- [ ] Catahoula Parish Jail — check the site or program identity and dated operator evidence. The initial facility inventory lists no provider observation for this site. Check the current service records for later sources.
 
 ## Evidence to request
 
