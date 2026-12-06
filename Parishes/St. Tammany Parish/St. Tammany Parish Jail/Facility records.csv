@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_sttammany_jail,St. Tammany Parish Jail,St. Tammany,ICE_facility_or_unresolved_alias,SITE_7ec46eaa,[],1,NCIC/Ally Telecom,0,"Provider-specific contract/settlement, itemized vendor AP and source bank reconciliation."

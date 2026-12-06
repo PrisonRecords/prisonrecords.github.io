@@ -1,0 +1,7 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_rapides_twp,Rapides Parish Transitional Work Program,Rapides,TWP_named_program,SITE_f85d00ab,"[{""entity"": ""PUBLIC_SHERIFF_RAPIDES"", ""name"": ""Sheriff"", ""date"": ""2015 report snapshot"", ""source"": ""LLA2016_TWP"", ""page"": 55}]",0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.
+LAU_dabadie,J. Levy Dabadie Correctional Center,Rapides,state_or_historical_facility,,[],0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.
+LAU_alexandria_staging,Alexandria Staging Facility,Rapides,ICE_facility_or_unresolved_alias,,[],0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.
+LAU_rapides_parish_detention_center_i,Rapides Parish Detention Center I,Rapides,DOC_named_local_facility_or_program,SITE_fa17109d,[],0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.
+LAU_rapides_parish_detention_center_ii,Rapides Parish Detention Center II,Rapides,DOC_named_local_facility_or_program,SITE_f85d00ab,[],0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.
+LAU_rapides_parish_detention_center_iii,Rapides Parish Detention Center III,Rapides,DOC_named_local_facility_or_program,SITE_9e20a8c4,[],0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.

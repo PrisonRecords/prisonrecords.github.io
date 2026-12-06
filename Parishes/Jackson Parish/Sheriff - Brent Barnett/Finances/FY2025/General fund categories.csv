@@ -1,0 +1,2 @@
+entity,scope,period,label,actual_usd,pdf_page,raw_line,source,sha256,qualification
+Jackson Parish Sheriff,Sheriff General Fund,FY2025,Operating Services,36949586,43,"Operating Services                          44,478,825         42,643,633     36,949,586       5,694,047",[retained source; see record ID/hash],8bde8de4ec1a5558c564beb4cab5f6776200a3134be1d2d16ab4862d4441b08c,Broad operating object; may include narrower professional fees or institutional payments; not payroll-specific.

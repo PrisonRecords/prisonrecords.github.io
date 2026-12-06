@@ -1,0 +1,21 @@
+# Oversight and enforcement
+
+## Federal baseline
+- DHS OIG-19-18 (January 2019): 106 contract facilities reviewed; 14,003 deficiencies between October 2015 and June 2018; financial penalties imposed on two occasions. Only 28 of 106 contracts included the quality assurance plan reviewed by OIG. These are different denominators; the two penalty occasions are not a demonstrated case-level enforcement rate.
+- GAO-21-149: 28 of 40 new contracts or agreements reviewed lacked required documentation; personnel in eight of 12 interviewed field offices identified impediments to independent contract oversight.
+- GAO's June 2026 follow-up reports that recommendation 3 on oversight independence remained open and that ICE did not plan to implement it. Recommendations 4 and 5 concerning discrepancy-report tracking and analysis were closed as implemented; recommendations 1 and 2 remained partially addressed. Do not erase corrective measures or unresolved findings.
+
+Sources: [OIG-19-18, highlights](https://www.oig.dhs.gov/sites/default/files/assets/2019-02/OIG-19-18-Jan19.pdf#page=2), [2019 OIG testimony p.5](https://www.oig.dhs.gov/sites/default/files/assets/TM/2019/oigtm-asst-ig-special-reviews-evaluations-diana-r-shaw-092619.pdf#page=5), [GAO-21-149 recommendations and current status](https://www.gao.gov/products/gao-21-149).
+
+## Louisiana case census specification
+For each scoped entity and year, preserve the audit or ethics finding, authority, dated notice, corrective action, subsequent repeat finding, referral, administrative sanction, penalty actually collected, and separate civil/criminal judicial outcome. Record waivers, reversals, and documented compliance as well as failures. Measure administrative enforcement separately from court outcomes; do not count a warning as a penalty or a repeated finding as a new resolved case. Denominator must be a reconciled cohort of comparable enforceable findings; unresolved dispositions are not zeros. The Louisiana census is not complete.
+
+## Open the evidence
+
+- [Federal baseline.csv](Federal%20baseline.csv)
+
+## What the 2026 federal review measured
+
+By April 2026 ICE had committed to 46,688 fixed beds at 64 facilities. From October 2025 through April 2026, GAO calculated that an average of 9,733 fixed beds per day stood empty across the relevant facilities. For five selected new facilities, GAO estimated $13,032,520 per month for unused beds. Delaney Hall's average occupancy exceeded its fixed-bed count. GAO's table reports estimates from contract rates and occupancy rather than individual vouchers. [GAO-27-108665, table 3, selection and estimation notes](https://files.gao.gov/reports/GAO-27-108665/index.html)
+
+ICE told GAO in 2024 it planned to phase out guaranteed minimums in favor of flat monthly operating charges with flexibility to renegotiate. In June 2026 it had supplied no examples of contracts offering that flexibility when occupancy falls. A unit-rate label alone cannot establish who bears the cost of an empty place. Compare each agreement's fixed commitment, occupied places and renegotiation terms. [GAO-27-108665, discussion immediately following table 3](https://files.gao.gov/reports/GAO-27-108665/index.html)

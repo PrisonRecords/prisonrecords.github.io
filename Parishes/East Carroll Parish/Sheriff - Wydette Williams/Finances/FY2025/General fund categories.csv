@@ -1,0 +1,2 @@
+entity,scope,period,label,actual_usd,pdf_page,raw_line,source,sha256,qualification
+East Carroll Parish Sheriff,Sheriff General Fund,FY2025,Operating services,304216,52,"Operating services                        250,800      312,500      304,216            8,284",[retained source; see record ID/hash],249e95ebd6866aedac274ae2269182c9a0b55724f007022e8548a97c16b30940,Broad operating object; may include narrower professional fees or institutional payments; not payroll-specific.

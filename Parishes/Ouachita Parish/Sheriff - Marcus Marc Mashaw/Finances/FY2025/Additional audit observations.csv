@@ -1,0 +1,2 @@
+entity,period,account,event_type,measure,amount_usd,source_pdf_pages,source_url,source_sha256,evidence_limit
+Ouachita Parish Sheriff,FY2025,Inmate Funds to General Fund creditor,YEAR_END_STOCK,Inmate Funds to General Fund creditor,261153,56,https://app.lla.state.la.us/publicreports.nsf/0/2fb5006bdbb591a886258dc000497709/$file/0000a14a.pdf,c85121d5b99f9c613f577c8e5b2cb26915ba50e48d2e4a56f3167a0c08f1e601,Year-end balance between public accounts. Evidence of repayment would require a subsequent entry and clearance.

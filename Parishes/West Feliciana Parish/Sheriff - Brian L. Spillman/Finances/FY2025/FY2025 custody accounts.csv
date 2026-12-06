@@ -1,0 +1,2 @@
+entity,period,account,event_type,measure,amount_usd,source_pdf_pages,source_url,source_sha256,evidence_limit
+West Feliciana Parish Sheriff,FY2025,General Fund,Revenue,"Feeding, transporting, and keeping prisoners",3329608,19,https://app.lla.state.la.us/publicreports.nsf/0/7e620dcadbb4c5f786258d7e00745ab8/$file/00009899.pdf,2af371628225e0c9dd6fdf2dc9339dde0521532f01dcbd5a8bd4f93a308bffd9,"Reported revenue for the named public account. The amount alone cannot identify a private recipient, individual payer or cash settlement."

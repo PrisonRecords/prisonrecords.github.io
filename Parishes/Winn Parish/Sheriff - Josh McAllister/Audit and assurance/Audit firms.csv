@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Winn Parish Sheriff,FY2025,JONES,"Shanna Jones, CPA",NAMED_AUDIT_FIRM_TEXT,PDF 8,[retained source; see record ID/hash],c4d1625846d8ecc2fffdfeeca6626add806322ecda0881e3668d36d50a5f4cbc,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

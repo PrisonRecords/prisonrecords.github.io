@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_allen_parish_jail,Allen Parish Jail,Allen,DOC_named_local_facility_or_program,SITE_3634ae3a,[],1,NCIC/Ally Telecom,0,"Provider-specific contract/settlement, itemized vendor AP and source bank reconciliation."

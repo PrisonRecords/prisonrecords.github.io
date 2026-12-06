@@ -20,7 +20,7 @@ stage.onwheel=e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();let a=stage.
 stage.onpointerdown=e=>{if(e.target.closest('.zoom'))return;stopClick=false;drag={x,y,a:e.clientX,b:e.clientY}};
 stage.onpointermove=e=>{if(!drag)return;let dx=e.clientX-drag.a,dy=e.clientY-drag.b;if(!stopClick&&Math.hypot(dx,dy)<5)return;stopClick=true;stage.setPointerCapture(e.pointerId);x=drag.x+dx;y=drag.y+dy;transform()};
 stage.onpointerup=stage.onpointercancel=()=>drag=null;
-function sources(p,ss){if(!ss?.length)return;let ul=make(p,'ul');for(let z of ss){let li=make(ul,'li');link(li,z.title,z.local||z.url);if(z.locator)make(li,'div',z.locator)}}
+function sources(p,ss){if(!ss?.length)return;let ul=make(p,'ul');for(let z of ss){let li=make(ul,'li');link(li,z.title,window.mapSourceTarget(z));if(z.locator)make(li,'div',z.locator)}}
 function detail(id){
  chosen=id;let c=C.get(id),a=P[id];info.replaceChildren();
  make(info,'small',c.kind+(a?.party?' · '+a.party:''));make(info,'h2',c.name);
@@ -33,11 +33,12 @@ function detail(id){
  for(let e of ties.sort((a,b)=>Number(edges.includes(b))-Number(edges.includes(a)))){
   let dest=other(e,id),b=action(info,C.get(dest).name,()=>{if(pts[dest]&&idx!==-1)select(dest);else render(-1,dest)},'item');
   make(b,'small',e.label||'Related record')
+  link(info,'Review this relationship · '+(e.sources.length?'citation attached':'no citation attached'),'relationships.html#edge='+encodeURIComponent(e.id));
   if(e.sources?.length||e.notes){let dd=make(info,'details');make(dd,'summary','Evidence for this link');if(e.notes)make(dd,'p',e.notes);sources(dd,e.sources)}
  }
  info.scrollTop=0;
  for(let b of net.querySelectorAll('button')){let on=b.dataset.id===id;b.classList.toggle('current',on);b.setAttribute('aria-pressed',String(on))}
- for(let path of net.querySelectorAll('line')){let e=E.get(path.dataset.id);path.setAttribute('stroke',e.id==='gov26-ust-campaign-link'?'#e16d65':([e.from,e.to].includes(id)?'#ffd574':'#78acb4'));if(e.id.startsWith('gov26-')&&e.id!=='gov26-ust-campaign-link')path.setAttribute('stroke-dasharray','8 6');if(e.id.startsWith('mechanism-')&&!e.end){path.setAttribute('stroke-dasharray','5 7');path.setAttribute('stroke','#a8a8a8')}if(e.id.startsWith('ev3-gap-')){path.setAttribute('stroke-dasharray','5 7');path.setAttribute('stroke','#d59c61')}}
+ for(let path of net.querySelectorAll('line')){let e=E.get(path.dataset.id);if(!e.sources.length){path.setAttribute('stroke-dasharray','3 7');path.setAttribute('opacity','.55')}path.setAttribute('stroke',e.id==='gov26-ust-campaign-link'?'#e16d65':([e.from,e.to].includes(id)?'#ffd574':'#78acb4'));if(e.id.startsWith('gov26-')&&e.id!=='gov26-ust-campaign-link')path.setAttribute('stroke-dasharray','8 6');if(e.id.startsWith('mechanism-')&&!e.end){path.setAttribute('stroke-dasharray','5 7');path.setAttribute('stroke','#a8a8a8')}if(e.id.startsWith('ev3-gap-')){path.setAttribute('stroke-dasharray','5 7');path.setAttribute('stroke','#d59c61')}}
  const hash=new URLSearchParams({view:idx<0?'local':routes[idx],id,center});history.replaceState(null,'','#'+hash)
 }
 function select(id){detail(id);if(innerWidth<=900)info.scrollIntoView({block:'start'})}
@@ -54,7 +55,7 @@ function render(i,anchor,id){
  }
  let svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('aria-hidden','true');net.append(svg)
  let defs=document.createElementNS(svg.namespaceURI,'defs'),marker=document.createElementNS(svg.namespaceURI,'marker');for(let [k,v] of Object.entries({id:'ev3-arrow',viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:6,markerHeight:6,orient:'auto-start-reverse'}))marker.setAttribute(k,v);let arrow=document.createElementNS(svg.namespaceURI,'path');arrow.setAttribute('d','M 0 0 L 10 5 L 0 10 z');arrow.setAttribute('fill','#78acb4');marker.append(arrow);defs.append(marker);svg.append(defs);
- for(let e of edges){let a=pts[e.from],b=pts[e.to];if(!a||!b)continue;let line=document.createElementNS(svg.namespaceURI,'line');for(let [k,v] of Object.entries({x1:a[0],y1:a[1],x2:b[0],y2:b[1],'stroke-width':3,'vector-effect':'non-scaling-stroke'}))line.setAttribute(k,v);line.dataset.id=e.id;if(e.id.startsWith('ev3-')||e.id.startsWith('mechanism-')){let title=document.createElementNS(svg.namespaceURI,'title');title.textContent=e.label;line.append(title);if(e.end){let dx=b[0]-a[0],dy=b[1]-a[1],cut=1/Math.max(Math.abs(dx)/123,Math.abs(dy)/62);if(cut<0.95){line.setAttribute('x2',b[0]-dx*cut);line.setAttribute('y2',b[1]-dy*cut);line.setAttribute('marker-end','url(#ev3-arrow)')}}}svg.append(line)}
+ for(let e of edges){let a=pts[e.from],b=pts[e.to];if(!a||!b)continue;let line=document.createElementNS(svg.namespaceURI,'line');for(let [k,v] of Object.entries({x1:a[0],y1:a[1],x2:b[0],y2:b[1],'stroke-width':3,'vector-effect':'non-scaling-stroke'}))line.setAttribute(k,v);line.dataset.id=e.id;if(e.end||e.id.startsWith('ev3-')||e.id.startsWith('mechanism-')){let title=document.createElementNS(svg.namespaceURI,'title');title.textContent=e.label;line.append(title);if(e.end){let dx=b[0]-a[0],dy=b[1]-a[1],cut=1/Math.max(Math.abs(dx)/123,Math.abs(dy)/62);if(cut<0.95){line.setAttribute('x2',b[0]-dx*cut);line.setAttribute('y2',b[1]-dy*cut);line.setAttribute('marker-end','url(#ev3-arrow)')}}}svg.append(line)}
  for(let [key,[cx,cy,caption]]of Object.entries(pts)){
   let c=C.get(key),person=P[key]?.img,b=action(net,null,e=>{if(!stopClick||!e.detail)select(key)},person?'person':'');
   b.dataset.id=key;b.dataset.kind=c.kind;b.style.left=(cx-118)+'px';b.style.top=(cy-55)+'px';b.title=c.name+' · '+caption;b.title+='\n'+related(key).sort((a,b)=>Number(b.id.startsWith('mechanism-'))-Number(a.id.startsWith('mechanism-'))).slice(0,18).map(e=>C.get(other(e,key)).name+' — '+(e.label||'Related record')).join('\n');photo(b,key);
@@ -73,10 +74,19 @@ field.oninput=()=>{let v=field.value.trim().toLowerCase();results.replaceChildre
  for(let c of a){let b=action(results,c.name,()=>{results.replaceChildren();field.value='';render(-1,c.id)},'item');b.type='button';make(b,'small',c.kind+' · '+c.caption)}
  if(!a.length)make(results,'div','No matching record. Try fewer words.','empty')};
 $('search').onsubmit=e=>{e.preventDefault();results.querySelector('button')?.click()};field.onkeydown=e=>{if(e.key==='Escape')results.replaceChildren()};document.addEventListener('click',e=>{if(!e.target.closest('form'))results.replaceChildren()})
-$('share').onclick=async()=>{let url=location.protocol==='file:'?'https://prisonrecords.github.io/map.html'+location.hash:location.href;try{await navigator.clipboard.writeText(url);$('share').textContent='Copied';setTimeout(()=>$('share').textContent='Copy link',1800)}catch{prompt('Copy view link',url)}}
-const downloadRequested=location.hash==="#download";
-let params=new URLSearchParams(location.hash.slice(1)),i=routes.indexOf(params.get('view'));
-render(i<0&&!(params.get('view')==='local'&&C.has(params.get('center')))?0:i,params.get('center'),params.get('id'))
+$('share').onclick=async()=>{let url=location.href;try{await navigator.clipboard.writeText(url);$('share').textContent='Copied';setTimeout(()=>$('share').textContent='Copy link',1800)}catch{prompt('Copy view link',url)}}
+function renderLocationHash(){
+ const params=new URLSearchParams(location.hash.slice(1));
+ const index=routes.indexOf(params.get('view'));
+ const local=params.get('view')==='local'&&C.has(params.get('center'));
+ render(index<0&&!local?0:index,params.get('center'),params.get('id'));
+}
+const downloadRequested=location.hash==='#download';
+renderLocationHash();
+window.addEventListener('hashchange',()=>{
+ if(location.hash==='#download'){$('download').scrollIntoView();return}
+ renderLocationHash();
+});
 let narrow=stage.clientWidth<620;
 new ResizeObserver(()=>{if(narrow!==(stage.clientWidth<620)){narrow=!narrow;render(idx,center,chosen)}else fit()}).observe(stage);
 if(downloadRequested)$('download').scrollIntoView()

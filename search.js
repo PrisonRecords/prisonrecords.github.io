@@ -9,7 +9,7 @@ function node(p,tag,text){let x=document.createElement(tag);if(text!=null)x.text
 function source(p,s){
  const row=node(p,'li'),title=s.title || 'Open public register';
  if(/^https?:\/\//i.test(s.url)||s.local){
-  const a=node(row,'a',title+(s.local?' · excerpt':''));a.href=s.local||s.url;a.rel='noreferrer';a.target='_blank';
+  const a=node(row,'a',title+(s.local?' · excerpt':''));a.href=window.mapSourceTarget(s);a.rel='noreferrer';a.target='_blank';
  }else node(row,'b',title);
  if(s.locator)node(row,'div',s.locator)
 }
@@ -36,7 +36,7 @@ function result(r,open=false){
     let ul=node(sub,'ul')
     for(let a of edges){let dest=byId.get(a.from===r.id?a.to:a.from);if(!dest)continue;
       let li=node(ul,'li'),link=node(li,'a',dest.name);link.href=make(dest.id);
-      node(li,'div',(byId.get(a.from)?.name||'')+' · '+(a.label||'related')+' · '+(byId.get(a.to)?.name||''));if(a.notes)node(li,'div',a.notes)
+      node(li,'div',(byId.get(a.from)?.name||'')+' · '+(a.label||'related')+' · '+(byId.get(a.to)?.name||''));if(a.notes)node(li,'div',a.notes);node(li,'a','Review this relationship').href='relationships.html#edge='+encodeURIComponent(a.id)
       if(a.sources?.length){let ul2=node(li,'ul');a.sources.forEach(v=>source(ul2,v))}
     }
    }

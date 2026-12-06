@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+East Carroll Parish Sheriff,FY2025,FINLEY,"Mary Jo Finley, CPA, Inc.",NAMED_AUDIT_FIRM_TEXT,PDF 5,[retained source; see record ID/hash],249e95ebd6866aedac274ae2269182c9a0b55724f007022e8548a97c16b30940,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

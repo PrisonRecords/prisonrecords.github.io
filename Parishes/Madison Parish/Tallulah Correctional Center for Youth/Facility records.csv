@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_tallulah_youth,Tallulah Correctional Center for Youth,Madison,report_named_historical_facility,,"[{""entity"": ""ORG_trans_american_development_associates"", ""date"": ""1994 arrangements; March1995 assignment; September1999 takeover-day conflict"", ""source"": ""ROOT-TCCY2001"", ""pages"": [1, 2, 6, 7, 8, 12]}]",0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.

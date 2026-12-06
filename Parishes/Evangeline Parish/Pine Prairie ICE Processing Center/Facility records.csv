@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_pine_prairie,Pine Prairie ICE Processing Center,Evangeline,ICE_facility_or_unresolved_alias,SITE_8f911aca,"[{""entity"": ""ORG_the_geo_group_or_subsidiary_joint_venture"", ""date"": ""during2025"", ""source"": ""FB-GEO2025"", ""html_parser_block"": 1492}]",4,GEO | Keefe Commissary Network | Talton Communications Inc.,0,"Provider-specific contract/settlement, itemized vendor AP and source bank reconciliation."

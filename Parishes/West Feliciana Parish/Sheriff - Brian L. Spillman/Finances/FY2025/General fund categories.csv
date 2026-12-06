@@ -1,0 +1,2 @@
+entity,scope,period,label,actual_usd,pdf_page,raw_line,source,sha256,qualification
+West Feliciana Parish Sheriff,Sheriff General Fund,FY2025,Operating services,1751093,46,"Operating services                                 2,497,910        1,741,621        1,751,093               (9,472)",[retained source; see record ID/hash],2af371628225e0c9dd6fdf2dc9339dde0521532f01dcbd5a8bd4f93a308bffd9,Broad operating object; may include narrower professional fees or institutional payments; not payroll-specific.

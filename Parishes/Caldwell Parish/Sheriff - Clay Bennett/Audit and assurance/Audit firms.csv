@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Caldwell Parish Sheriff,FY2025,ROZIER,"Rozier, McKay & Willis",NAMED_AUDIT_FIRM_TEXT,PDF 6,[retained source; see record ID/hash],e98d5f13a68138627b8aae10e92c38de6ed1b5eee585beccd5854468fee2c80f,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

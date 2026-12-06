@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+C1U_covington_work_release_2008_2014,Covington work-release program (Company1),St. Tammany,historical_program,,"[{""entity"": ""UNRESOLVED_COVINGTON_COMPANY1"", ""date"": ""about2008–2014"", ""source"": ""R-S002"", ""pages"": [8, 9]}]",0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.

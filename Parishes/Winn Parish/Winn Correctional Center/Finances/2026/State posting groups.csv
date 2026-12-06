@@ -1,0 +1,3 @@
+group_id,unit_id,payer_scope,agency,posting_fiscal_year,vendor,category,expense_type,funding_description,postings,net_usd,positive_usd,adjustments_usd,first_date,last_date
+61c2862350aac575d56e0dde,LAU_winn_correctional,facility-named state agency,WINN CORRECTIONAL CENTER,2026,DOTTIE SYSTEM INC,OTHER CHARGES,MISC-OPERATING SERVICES,GENERAL FUND,4,105.30,105.30,0.00,2025-09-08,2026-06-05
+05f0debca2e9898595fa3f23,LAU_winn_correctional,facility-named state agency,WINN CORRECTIONAL CENTER,2026,WINN CORRECTIONAL CENTER LLC,OTHER CHARGES,MISC-OPERATING SERVICES,GENERAL FUND,14,63805.69,63805.69,0.00,2025-08-21,2026-06-05

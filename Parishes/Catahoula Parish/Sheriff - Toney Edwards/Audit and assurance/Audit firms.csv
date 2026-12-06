@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Catahoula Parish Sheriff,FY2025,VERCHER,The Vercher Group,NAMED_AUDIT_FIRM_TEXT,PDF 3,[retained source; see record ID/hash],aca8a39f6608d69787284fed210b02e5fe88008186aefee52b52d97ff0e3c7c2,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

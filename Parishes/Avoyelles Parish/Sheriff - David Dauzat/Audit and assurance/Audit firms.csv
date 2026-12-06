@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Avoyelles Parish Sheriff,FY2025,CHAMPAGNE,"Champagne & Company, LLC",NAMED_AUDIT_FIRM_TEXT,PDF 4,[retained source; see record ID/hash],44b85b832ff3eab420a9c50e1d6fde8b84bbeb7d88dbb1c58a7ae8e0851abb52,165150,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

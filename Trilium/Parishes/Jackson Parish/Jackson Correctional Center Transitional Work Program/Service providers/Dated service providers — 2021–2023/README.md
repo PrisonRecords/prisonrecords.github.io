@@ -1,0 +1,5 @@
+# Dated service providers — 2021–2023
+
+In June 2023 ICE identified Performance for food service, LaSalle Corrections for medical care and Correct Commissary for the commissary. A separate 2021 phone-rate survey identifies Correct Solutions as the center’s phone provider. Correct Solutions’ directory also lists the correctional center and the parish jail as separate accounts. Applying any fee to a particular facility and year requires its corresponding agreement or settlement. [ICE facility overview](https://www.ice.gov/doclib/foia/odo-compliance-inspections/jacksonParishCorrCntr_JonesboroLA_Jun13-15_2023.pdf#page=4) · [2021 phone-rate survey, Appendix 3](https://www.prisonpolicy.org/phones/appendices2022_3.html) · [Provider directory](https://csgpay.com/facilities).
+
+[Matching evidence folder](../../../../../../Parishes/Jackson%20Parish/Jackson%20Correctional%20Center%20Transitional%20Work%20Program/Service%20providers/Dated%20service%20providers%20%E2%80%94%202021%E2%80%932023/README.md)

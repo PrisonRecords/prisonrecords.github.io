@@ -1,0 +1,208 @@
+{
+  "registry": {
+    "correct_commissary": {
+      "charter": "42063439K",
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1163209_289747CCB2",
+      "source_sha256": "4fb148c4a7acfd7d0aeb7869971d0cc72e2596822a1d6359c2cd0680648de118",
+      "snapshot": "2026-11-11T00:17:37.773651+00:00",
+      "last_report": "10/6/2026",
+      "roles": [
+        {
+          "name": "KPL LLC",
+          "role": "Member"
+        },
+        {
+          "name": "MCCONNELL SOUTHEAST HOLDINGS LLC",
+          "role": "Member"
+        }
+      ]
+    },
+    "correct_solutions": {
+      "charter": "40746025K",
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=971201_CA6876DB05",
+      "source_sha256": "7c2d89487cfa0c6aaf66649d21bd52ce89c26f0e8e93e40fb143840f7059c60a",
+      "snapshot": "2026-11-11T00:17:35.571918+00:00",
+      "last_report": "1/14/2026",
+      "roles": [
+        {
+          "name": "KPL LLC",
+          "role": "Member"
+        },
+        {
+          "name": "MCCONNELL SOUTHEAST HOLDINGS LLC",
+          "role": "Member"
+        },
+        {
+          "name": "P& A TEMPLE PROPERTIES LP",
+          "role": "Member"
+        }
+      ]
+    },
+    "kpl": {
+      "charter": "34906426K",
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=543922_DD80AB8B2C",
+      "source_sha256": "5d3fa0e720f05ed7ef80bd49181fecc8fc6655083774c6d994d1478400a02a1e",
+      "snapshot": "2026-11-11T00:17:50.242696+00:00",
+      "last_report": "3/23/2026",
+      "roles": [
+        {
+          "name": "PATRICK M. TEMPLE",
+          "role": "Member"
+        },
+        {
+          "name": "KELSEY TEMPLE PHILLIPS",
+          "role": "Member"
+        },
+        {
+          "name": "LESLIE TEMPLE HORVATH",
+          "role": "Member"
+        }
+      ]
+    },
+    "lasalle_management": {
+      "charter": "34730937K",
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=517077_C41370FB78",
+      "source_sha256": "69f5e0590d7dc81e3831fe9e258ec0871afcd25c1bcb3c404e77611277d31bed",
+      "snapshot": "2026-11-11T00:17:47.633687+00:00",
+      "last_report": "12/29/2025",
+      "roles": [
+        {
+          "name": "MCCONNELL SOUTHEAST CORRECTIONS, LLC",
+          "role": "Member"
+        },
+        {
+          "name": "P. H. TEMPLE FAMILY INTERESTS, LP",
+          "role": "Member"
+        }
+      ]
+    },
+    "mcconnell_corrections": {
+      "charter": "43850463K",
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1435291_81768E5EB3",
+      "source_sha256": "8fa91e642e0c1f8959513c4be471659c55350a7f9fed3c8cc99363161b790431",
+      "snapshot": "2026-11-11T00:17:45.111263+00:00",
+      "last_report": "5/13/2026",
+      "roles": [
+        {
+          "name": "WILLIAM K. MCCONNELL",
+          "role": "Manager"
+        }
+      ]
+    },
+    "mcconnell_holdings": {
+      "charter": "43851434K",
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1435373_7FB3F8D72C",
+      "source_sha256": "0cd0d7ce652f59d91c80e085ab144e980c0f692e6403d88d9cd49ff26d2eeaf1",
+      "snapshot": "2026-11-11T00:17:42.524271+00:00",
+      "last_report": "5/13/2026",
+      "roles": [
+        {
+          "name": "WILLIAM K. MCCONNELL",
+          "role": "Manager"
+        }
+      ]
+    },
+    "wmc": {
+      "charter": "34906472K",
+      "url": "https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=543926_4262C23DDC",
+      "source_sha256": "9ae4ba940a5c2521989fa00ac3d67eb4df15b998ac2abb21660ae266bcb7dfdd",
+      "snapshot": "2026-11-11T00:17:39.997688+00:00",
+      "last_report": "5/13/2026",
+      "roles": [
+        {
+          "name": "WILLIAM K. MCCONNELL",
+          "role": "Manager"
+        },
+        {
+          "name": "MCCONNELL SOUTHEAST HOLDINGS LLC",
+          "role": "Member"
+        }
+      ]
+    }
+  },
+  "selected_campaign_entries": [
+    {
+      "recipient_campaign": "Dusty Gates",
+      "donor_as_reported": "Richwood Correctional Center, LLC",
+      "date": "11/25/2013",
+      "usd": 1000,
+      "filing": "LA-39402",
+      "page": 12,
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-39402.pdf#page=12",
+      "pdf_sha256": "bbe5b39c0c080caeafc77acb9e7f2894a1edd111782cec0e835b00cf64bb8cdd"
+    },
+    {
+      "recipient_campaign": "Dusty Gates",
+      "donor_as_reported": "Correct Solutions LLC",
+      "date": "09/19/2022",
+      "usd": 2000,
+      "filing": "LA-108952",
+      "page": 5,
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-108952.pdf#page=5",
+      "pdf_sha256": "be299435339bdc3325ae7ec03aa2c0d9815ca053876d4443c50474953cbd0c22"
+    },
+    {
+      "recipient_campaign": "John F. K. Belton",
+      "donor_as_reported": "LaSalle Management Company",
+      "date": "08/20/2019",
+      "usd": 2500,
+      "filing": "LA-88088",
+      "page": 14,
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-88088.pdf#page=14",
+      "pdf_sha256": "d4b8d3a635d54c1efe840a4c5ec3be1e7d099c54dfdc7c3328999935eec14cc6"
+    },
+    {
+      "recipient_campaign": "John F. K. Belton",
+      "donor_as_reported": "Richwood Correctional Center, LLC",
+      "date": "06/02/2021",
+      "usd": 2500,
+      "filing": "LA-102729",
+      "page": 23,
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-102729.pdf#page=23",
+      "pdf_sha256": "76c9dd7b0bc6648185c988391e967f85190a50bd5d8836cebb2d2198c6e2a896"
+    }
+  ],
+  "primary_documents": {
+    "union-owner": {
+      "url": "https://app.lla.la.gov/publicreports.nsf/0/30bbec6acd2db07b8625701900585c8d/%24file/00000a6d.pdf",
+      "sha256": "ab9fe9a68c2218a6f3f24f0696a45af4517d2e5866c82b3eb413745501786aa7"
+    },
+    "union-control": {
+      "url": "https://uppj.org/wp-content/uploads/2024/12/2025-Budget-Message.pdf",
+      "sha256": "65d3acda44b27bbd02cb4451c2aae55ac4db464d458fa525f785da8bfceaaecb"
+    },
+    "phone-ownership": {
+      "url": "https://puc.sd.gov/commission/dockets/telecom/2014/tc14-025/application.pdf",
+      "sha256": "e8345f1393f77c6da17cb2a0a861d8a7ab6399e2d0aeb7d23a3ae7a24bfd2a14"
+    },
+    "lasalle-members": {
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-gamd-7_23-cv-00024/pdf/USCOURTS-gamd-7_23-cv-00024-5.pdf",
+      "sha256": "e6dda621bafefcbb600673bdf9a7209511a9ea4e5b519253dc953529fef441ca"
+    },
+    "richwood-nov24": {
+      "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/richwoodCorrCntr_MonroeLA_Nov5-7_2024.pdf",
+      "sha256": "627340eb616f1a7e608bc1f95d1d7d8a8b59d64e70eae2e649be6b6c064d5cb1"
+    },
+    "richwood-apr24": {
+      "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/richwoodCorrCntr_MonroeLA_Apr30-May2_2024.pdf",
+      "sha256": "3f3a6d38132f083b8a571e56b25ed9c3d22923c5e5b0c4d29462c8823109f253"
+    },
+    "jackson-jun23": {
+      "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/jacksonParishCorrCntr_JonesboroLA_Jun13-15_2023.pdf",
+      "sha256": "ab4f27b27e5d01fca39313064abbffe299bfc6909fa3c707046576286140a1b0"
+    },
+    "winn-jul24": {
+      "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/winnCorrCntr_WinnfieldLA_Jul23-25_2024.pdf",
+      "sha256": "4e181fbb34107ce6eabf41779cef8d33bd0a93f54554eca92e747e857442e5e0"
+    },
+    "union-2026": {
+      "url": "https://uppj.org/wp-content/uploads/2025/12/2026-BUDGET-MESSAGE.pdf",
+      "sha256": "c0552909ee2bf0fd0397b63ec00b761e95cdd4155585be655ac26b08a9471f7c"
+    },
+    "founders": {
+      "url": "https://puc.sd.gov/commission/dockets/telecom/2014/tc14-025/attachment3.pdf",
+      "sha256": "c3f8831fad4d43023a0834f07f48e99f4192c318058215022a79aa6135b40c40"
+    }
+  },
+  "scope": "Selected reported campaign contributions only. No personal payments or reciprocal arrangement established. Registry snapshots postdate the decisions. Manager and member are separate roles."
+}

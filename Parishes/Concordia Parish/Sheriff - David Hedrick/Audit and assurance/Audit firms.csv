@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Concordia Parish Sheriff,FY2025,SILAS,"Silas Simmons, LLP",NAMED_AUDIT_FIRM_TEXT,PDF 5,[retained source; see record ID/hash],6c03626f77df77a06bc896245e7565655ce6cce7544826a628be73cc1a005b48,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

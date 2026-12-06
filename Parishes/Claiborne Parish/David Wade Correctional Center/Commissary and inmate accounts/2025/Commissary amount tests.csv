@@ -1,0 +1,3 @@
+unit_id,facility,fiscal_year,comparison,target_usd,positive_vendor_totals,exact,within_one_percent,nearest_payee,nearest_net_usd,signed_gap_usd,source_pdf_page,budget_sha256
+LAU_david_wade,David Wade Correctional Center,2025,gross canteen revenue,1663456,50,0,0,CLAIBORNE ELECTRIC COOPERATIVE INC,1283292.32,-380163.68,110,bd19f966fba236cc5840d46986966530806a2ea7586c350dea213c8e8471a175
+LAU_david_wade,David Wade Correctional Center,2025,canteen other charges,1340838,50,0,0,CLAIBORNE ELECTRIC COOPERATIVE INC,1283292.32,-57545.68,110,bd19f966fba236cc5840d46986966530806a2ea7586c350dea213c8e8471a175

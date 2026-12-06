@@ -1,0 +1,3 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_claiborne_detention,Claiborne Detention Center Transitional Work Program,Claiborne,TWP_named_program,SITE_6832d693,"[{""entity"": ""ORG_lasalle_corrections_llc"", ""name"": ""LaSalle Corrections, LLC"", ""date"": ""LaSalle through2015-07-31; Sheriff after that date"", ""source"": ""LLA2016_TWP"", ""page"": 53}]",0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.
+LAU_claiborne_twp_current,Claiborne Parish TWP (NC),Claiborne,DOC_named_local_facility_or_program,SITE_6832d693,[],0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.

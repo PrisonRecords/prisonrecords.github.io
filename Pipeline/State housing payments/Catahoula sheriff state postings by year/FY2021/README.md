@@ -1,0 +1,15 @@
+# Catahoula sheriff state postings by year · FY2021
+
+These extracts use the Catahoula sheriff payee label. The paying agency identifies which records were posted to the state's local housing program. Positive entries and adjustments are shown separately.
+
+| Paying agency | Account scope | Rows | Positive USD | Adjustments USD | Net USD |
+|---|---:|---:|---:|---:|---:|
+| LOC HOUSING ST ADULT OFFENDERS | Housing-program account | 74 | $2,161,450.27 | $-4,336.13 | $2,157,114.14 |
+
+To trace a posting through to a facility, match the state workbook row and invoice number to the sheriff's receipt, agreement and onward disbursement. The retained workbook hash and source row are included in the underlying extract.
+
+[Louisiana Checkbook expenditures](https://checkbook.la.gov/expenditures2.cfm) · [Vendor reports](https://checkbook.la.gov/Reports/reports.cfm).
+
+## Source tables
+
+- [Catahoula Correctional Center · FY2021 · State housing transaction extracts.csv](../../../../Parishes/Catahoula%20Parish/Catahoula%20Correctional%20Center/Finances/FY2021/State%20housing%20transaction%20extracts.csv)

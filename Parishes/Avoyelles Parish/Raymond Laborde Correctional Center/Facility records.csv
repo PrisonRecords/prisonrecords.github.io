@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_raymond_laborde,Raymond Laborde Correctional Center,Avoyelles,state_or_historical_facility,SITE_8256872f,[],10,T-NETIX Inc / Securus reporting account,1257,"Provider-specific contract/settlement, itemized vendor AP and source bank reconciliation."

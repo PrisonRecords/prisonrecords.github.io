@@ -1,0 +1,224 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Louisiana procurement screen: independent source review | PrisonRecords</title><style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f7f4eb;color:#192e33;font:16px/1.6 system-ui,sans-serif}header{background:#152f36;color:#fff}nav,main{width:min(1100px,93vw);margin:auto}nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px 23px;padding:15px 0}nav a{color:inherit}nav b{margin-right:auto;letter-spacing:.08em}main{padding:24px 0 60px}h1,h2,h3{font-family:Georgia,serif;line-height:1.16}h1{font-size:clamp(2rem,5.7vw,3.8rem);margin:.4em 0}h2{margin:1.5em 0 .4em}a{color:#135c60;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible{outline:3px solid #bb742b}p,li{max-width:89ch}.crumb{font-size:.88rem;color:#455b5b}.intro{font-size:1.14rem;max-width:82ch}.row{display:flex;gap:10px 24px;flex-wrap:wrap}.paper,.tablewrap{overflow-x:auto}.paper{padding:0 4px}table{border-collapse:collapse;font-size:.94rem;width:100%;background:#fff}th,td{padding:9px 12px;border-bottom:1px solid #ccd9d5;text-align:left;vertical-align:top}th{background:#e2eae3}details{margin:.35em 0}summary{cursor:pointer}td p{margin:0}ul{padding-left:1.5em}footer{border-top:1px solid #afbfba;margin-top:28px;padding:10px 0;color:#526463}img{max-width:100%;height:auto}</style><header><nav><b><a href="../../../../index.html">PRISONRECORDS</a></b><a href="../../../../START-HERE.html">Parishes</a><a href="../../../map.html">Map</a><a href="../../../../Trilium/index.html">Legal notebook</a><a href="../../../../Videos/watch.html">Videos</a></nav></header><main><p class="crumb"><a href="../../../index.html">Map</a> / METHODS_AND_FINDINGS</p><article class="paper"><h1>Louisiana procurement screen: independent source review</h1>
+<p>Review date: December 3, 2026. Version: adaptive source review v2.</p>
+<h2>What this evidence establishes</h2>
+<p>This screen describes report rows. It does not establish that more contracts were exempted from competition, deliberate threshold avoidance, favoritism, personal enrichment, or a causal effect of a particular law. Contract duration, report conventions, procurement method, exemptions and amendments must be resolved for such a finding. The screened vendors are public-record observations, not accused wrongdoers.</p>
+<p>The 2025–2026 comparison is reproducible, but its meaning changes materially when contract duration is handled differently. The sensitivity table and limits are essential to interpreting the 22-versus-4 count.</p>
+<h2>Source corpus and repaired extraction</h2>
+<p>All 34 downloaded Louisiana Office of State Procurement Act 87 monthly reports from January 2024 through October 2026 are now parsed: 234 PDF pages and 8,827 numbered source rows. The previous accepted corpus contained 22 reports and 5,757 rows. The repair recovers 12 omitted reports and 3,070 rows without substituting invented values.</p>
+<p>Recovered report counts:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Report</th>
+<th style="text-align:right">Source rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>January 2024</td>
+<td style="text-align:right">262</td>
+</tr>
+<tr>
+<td>February 2024</td>
+<td style="text-align:right">210</td>
+</tr>
+<tr>
+<td>March 2024</td>
+<td style="text-align:right">227</td>
+</tr>
+<tr>
+<td>April 2024</td>
+<td style="text-align:right">314</td>
+</tr>
+<tr>
+<td>May 2024</td>
+<td style="text-align:right">300</td>
+</tr>
+<tr>
+<td>June 2024</td>
+<td style="text-align:right">324</td>
+</tr>
+<tr>
+<td>July 2024</td>
+<td style="text-align:right">210</td>
+</tr>
+<tr>
+<td>November 2024</td>
+<td style="text-align:right">174</td>
+</tr>
+<tr>
+<td>June 2025</td>
+<td style="text-align:right">337</td>
+</tr>
+<tr>
+<td>August 2026</td>
+<td style="text-align:right">210</td>
+</tr>
+<tr>
+<td>September 2026</td>
+<td style="text-align:right">257</td>
+</tr>
+<tr>
+<td>October 2026</td>
+<td style="text-align:right">245</td>
+</tr>
+</tbody>
+</table></div>
+<p>The new extractor derives grid boundaries from each PDF page rather than assuming one page size and one fixed set of coordinates. It transforms rotated page coordinates, validates field headers, preserves every numeric source row label, and checks each report's unique label set against 1 through its final row. November 2024 displays rows in a nonnumeric order: all 174 labels are present, and the source order is preserved. An external marker column in later reports is distinguished from the numbered table using the actual row-number header.</p>
+<p>The extraction uses the numbered column's own cell boundaries and the table's lower border, which accommodates the differing report layouts.</p>
+<p>Every one of the 5,757 rows accepted by the prior parser matches the new extraction on agency code, agency name, contract ID, amendment field, vendor, type, start date, end date, approval date and amount. This includes all 2,266 report rows in the matched January–May 2025/2026 window. The two extraction implementations use the same PDF text engine but different geometry and row-boundary logic; this is a source-level cross-check, not a claim of wholly independent OCR engines.</p>
+<p>All 26 matched band candidates were additionally inspected as exact PDF row crops with their source page and row references. Their listed funding components sum to their listed total amounts. Original parser and CSV hashes were rechecked unchanged. Original PDFs and prior derivatives were not edited.</p>
+<p>“Complete” means every numbered row in these downloaded PDFs. It does not mean all Louisiana contracts, all amendments or all spending are present. The reports themselves state that some agency-specific contracts can be reported in later monthly reports.</p>
+<h2>Exact screen</h2>
+<p>The unit is a numbered monthly-report row. A row is eligible when:</p>
+<ol>
+<li>Contract type is exactly Consulting after case and surrounding-space normalization.</li>
+<li>Its amendment cell is blank.</li>
+<li>Listed total amount is positive.</li>
+<li>Inclusive start-to-end duration is between 1 and 366 days.</li>
+<li>Approval date falls within the report's calendar month.</li>
+</ol>
+<p>The descriptive face-value band is at least $75,000 and less than $150,000. It uses the report's listed total amount. It is not a calculation of legally applicable annual value. A blank amendment cell does not establish that the entry is an initial award.</p>
+<p>The primary matched comparison is January through May in both 2025 and 2026. Both windows are during Landry's term; this is not a before-Landry/after-Landry comparison. The recovered 2024 comparison is exploratory and was added after the original hypothesis.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>January–May window</th>
+<th style="text-align:right">All report rows</th>
+<th style="text-align:right">Consulting rows</th>
+<th style="text-align:right">Eligible rows</th>
+<th style="text-align:right">Face-value band rows</th>
+<th style="text-align:right">Listed band amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2024, exploratory</td>
+<td style="text-align:right">1,313</td>
+<td style="text-align:right">532</td>
+<td style="text-align:right">300</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">$259,057.00</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align:right">1,154</td>
+<td style="text-align:right">485</td>
+<td style="text-align:right">287</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">$394,088.50</td>
+</tr>
+<tr>
+<td>2026</td>
+<td style="text-align:right">1,112</td>
+<td style="text-align:right">367</td>
+<td style="text-align:right">206</td>
+<td style="text-align:right">22</td>
+<td style="text-align:right">$2,190,968.25</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 2025/2026 band shares are 1.393728% and 10.679612% of eligible report rows. These denominators include small, short engagements such as conference presentations and are not counts of legally comparable awards.</p>
+<h2>Duration sensitivity changes the interpretation</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Definition</th>
+<th style="text-align:right">January–May 2025</th>
+<th style="text-align:right">January–May 2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original face-value band, duration 1–366 days</td>
+<td style="text-align:right">4 / 287 eligible rows</td>
+<td style="text-align:right">22 / 206 eligible rows</td>
+</tr>
+<tr>
+<td>Same band, restrict eligible durations to 365–366 days</td>
+<td style="text-align:right">4 / 57</td>
+<td style="text-align:right">6 / 46</td>
+</tr>
+<tr>
+<td>Listed amount for that 365–366-day subset</td>
+<td style="text-align:right">$394,088.50</td>
+<td style="text-align:right">$607,998.00</td>
+</tr>
+<tr>
+<td>Original screen, exclude exactly $75,000</td>
+<td style="text-align:right">3 band rows</td>
+<td style="text-align:right">19 band rows</td>
+</tr>
+<tr>
+<td>Original band rows with mathematical 365-day rate below $150,000</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">11</td>
+</tr>
+<tr>
+<td>Mathematical 365-day-rate band applied to all original eligible rows</td>
+<td style="text-align:right">51</td>
+<td style="text-align:right">36</td>
+</tr>
+</tbody>
+</table></div>
+<p>The mathematical rate is listed amount × 365 / inclusive duration. It is a sensitivity illustration, not a conclusion about the statute's annual-value rule, expected recurring spending or payment rates. A fixed project fee need not recur for a full year.</p>
+<p>All four 2025 face-value band rows run 365 days. Only six of the 22 in 2026 run 365 or 366 days; the other 16 have shorter terms. Examples include a 31-day $81,225 assessment, a 58-day $77,300 video campaign, and 61-day $100,000 software support. This term mix makes the unqualified 22-versus-4 comparison unsuitable as evidence of newly exempt contracts.</p>
+<p>Two 2026 rows list $149,999 for 365 days: January, Nicholls State University, contract 4400034508; May, Louisiana Department of Health, contract 2001018396. Their amounts are a concrete records-retrieval lead. Amounts alone do not establish how either contract was procured.</p>
+<h2>Duplicates, amendments and award identity</h2>
+<p>All 26 band candidates have distinct nonblank agency/contract-ID pairs within their matched windows. Their numerator is not inflated by a repeated band ID in those windows.</p>
+<p>The eligible denominator is not an award census. In 2026, two pairs outside the band are exact duplicates across all extracted substantive fields: February Board of Regents rows 208/210 and April LSU Health Sciences Center–Shreveport rows 94/96. Removing only those exact duplicates changes the 2026 denominator from 206 to 204, leaving the numerator at 22.</p>
+<p>Other repeated IDs cannot safely be collapsed. Some university IDs are attached to different vendors and different purposes. Two 2025 Public Safety pairs have matching IDs, terms and amounts but different approval dates and capitalization. A 2026 Public Safety pair has matching ID/term/amount with differing vendor labels and approval dates. They need underlying contract records to resolve. Blank IDs appear in 43 eligible 2025 rows and 24 eligible 2026 rows; they must not be treated as one shared ID.</p>
+<p>Blank amendment cells sometimes accompany explicit extension language elsewhere in the denominator. Examples include 2025 emergency-service extensions and a 2026 Health purpose referring to Amendment 1. None of the 26 band purposes contains an explicit amendment/extension signal, but this negative text check does not prove an initial award.</p>
+<p>Five band IDs recur elsewhere in the full corpus as marked amendments, excluded by the screen:</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Initial screened entry</th>
+<th>Later marked entry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Physical Therapy Board, 4400032199, $75,000</td>
+<td>May 2026: $12,000 amendment; purpose states total $87,000</td>
+</tr>
+<tr>
+<td>Thrive Academy, 2000923094, $100,000</td>
+<td>June 2026: $1,000 amendment</td>
+</tr>
+<tr>
+<td>Workforce Commission, 2000991279, $100,000</td>
+<td>May 2026: $10,000 amendment and longer end date</td>
+</tr>
+<tr>
+<td>Nicholls, 4400034508, $149,999</td>
+<td>March 2026: $0 amendment</td>
+</tr>
+<tr>
+<td>Baton Rouge Community College, 4400035002, $80,000</td>
+<td>May 2026: $14,135 amendment and different start date</td>
+</tr>
+</tbody>
+</table></div>
+<p>Do not add every report amount as if all entries were fresh awards or payments. The report sometimes lists an amendment's increment, and the purpose may give a different cumulative total.</p>
+<h2>Agency, timing and program mix</h2>
+<p>The 2026 band appears in January (10 rows), March (8) and May (4), with none in February or April. It spans 15 named agencies; the largest single agency contributes three rows. The four agencies represented in the 2025 band do not recur in the 2026 band. Consequently, the comparison does not hold agency or program mix constant.</p>
+<p>Purposes include education, environmental analysis, insurance media, software, workforce programs, health IT, quality assurance and management consultation. These are not a measured private-prison contract series. They cannot be attributed uniformly to one governor's direction from the report alone.</p>
+<p>Twenty-one of the 22 2026 band rows have starts before approval. One term ends before approval: January's 122-day Pono Ponoi consulting entry ends December 31, 2025 and is approved January 13, 2026. These are source observations requiring context, not findings of illegality.</p>
+<p>The matched reports were submitted after their named months. January–May 2025 submissions range from February 25 through June 30, 2025; the 2026 equivalents run February 27 through June 29, 2026. Use approval dates and report labels consistently. A late report is not necessarily a late award, and a report's file date is not its expenditure date.</p>
+<p>The source itself includes possible classification quirks—for example, the April 2025 Crawfish Promotion and Research Board row describes a soybean-industry research program. The review preserves the source label rather than guessing a corrected agency.</p>
+<h2>What is required before a stronger finding</h2>
+<p>For selected contracts, obtain the signed contract and amendments, solicitation/RFP or other procurement-method record, exemption or sole-source justification if used, authority and approval chain, initial and revised maximum value, payment records, and the applicable period/value calculation. Any claimed related-party benefit separately requires verified entity identity, ownership, relevant official control and an actual financial link.</p>
+<p>A name match, a round or just-below-threshold amount, or a blank amendment cell is not sufficient for those conclusions.</p>
+<h2>Reproduction and files</h2>
+<p>The data files are <a href="public_matched_candidates_v2.csv">public_matched_candidates_v2.csv</a> and <a href="https://github.com/PrisonRecords/prisonrecords.github.io/blob/b38fc9f53b9369c746f43a25fd41bab6db572f42/oversight/evidence/procurement/public_monthly_screen_v2.csv">public_monthly_screen_v2.csv</a>, alongside this methods report. They contain public agency/vendor/contract identifiers, types, amounts, dates, terms, report locations, source URLs and source hashes; no addresses, contact details or account metadata.</p>
+<p>Raw source URLs follow https://checkbook.la.gov/Reports/Act87/YYYY_MM_Act87Report.pdf. Direct sources for the matched band:</p>
+<ul>
+<li><a href="https://checkbook.la.gov/Reports/Act87/2025_04_Act87Report.pdf">April 2025 report</a>, pages 6 (rows 222–223).</li>
+<li><a href="https://checkbook.la.gov/Reports/Act87/2025_05_Act87Report.pdf">May 2025 report</a>, pages 2 and 4 (rows 75, 175).</li>
+<li><a href="https://checkbook.la.gov/Reports/Act87/2026_01_Act87Report.pdf">January 2026 report</a>, pages 1–5.</li>
+<li><a href="https://checkbook.la.gov/Reports/Act87/2026_03_Act87Report.pdf">March 2026 report</a>, pages 1, 4–7.</li>
+<li><a href="https://checkbook.la.gov/Reports/Act87/2026_05_Act87Report.pdf">May 2026 report</a>, pages 1–3 and 6.</li>
+</ul>
+<p>The monthly CSV records every source PDF's SHA-256. The output-hash manifest is an audit aid, not a substitute for the source documents.</p>
+<script>if(location.protocol==="file:"){for(const a of document.querySelectorAll("[data-offline]"))a.href=a.dataset.offline}</script></article></main></html>

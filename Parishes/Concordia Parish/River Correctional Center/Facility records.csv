@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_river_correctional,River Correctional Center,Concordia,ICE_facility_or_unresolved_alias,SITE_46997a4f,[],4,Correct Commissary | Correct Solutions | LaSalle Corrections,0,"Provider-specific contract/settlement, itemized vendor AP and source bank reconciliation."

@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Caddo Parish Sheriff,FY2025,CARR,"Carr, Riggs & Ingram, LLC",NAMED_AUDIT_FIRM_TEXT,PDF 5,[retained source; see record ID/hash],274fcc56d82f6a1e67c6eb2e7ece55875ccfeaf987f1e93586f00dc9f9dfb578,3493260,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

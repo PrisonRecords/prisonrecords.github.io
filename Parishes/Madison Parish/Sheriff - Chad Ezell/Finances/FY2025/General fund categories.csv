@@ -1,0 +1,2 @@
+entity,scope,period,label,actual_usd,pdf_page,raw_line,source,sha256,qualification
+Madison Parish Sheriff,Sheriff General Fund,FY2025,Operating services,676410,48,"Operating services                                 478,100     724,718       676,410           48,308",[retained source; see record ID/hash],6b9be1ef7c0a2f81d90f67661cc802379b9b2de13ae2217fe62e6b1ebe8a81fd,Broad operating object; may include narrower professional fees or institutional payments; not payroll-specific.

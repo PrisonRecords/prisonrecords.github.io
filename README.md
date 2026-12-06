@@ -1,59 +1,39 @@
-# Prison Records
+# PrisonRecords
 
-[**English homepage**](https://prisonrecords.github.io/) · [**Portada en español**](https://prisonrecords.github.io/es.html) · [**Leer este README en español**](README.es.md)
+[English](README.md) · [Español](README.es.md) · [Public site](https://prisonrecords.github.io/)
 
-**[Start here: the seven-mechanism explanatory model](records/mechanisms/model.html)** · [Integrated actor map](https://prisonrecords.github.io/map.html#view=00+%7C+Connected+economic+and+legal+relationships) · [JSON](records/mechanisms/model.json)
+## How detention money reaches public accounts and private companies
 
-## Start here: mechanisms and closure tests
+In Richwood, the town’s accounts show its share of detention revenue. In Jackson, the contract identifies what the operator owed the sheriff’s district. In Tallulah, the auditor examined the companies’ books and identified the owners who received dividends.
 
-[Chapters, master map and research register](records/mechanisms/index.html) · [JSON](records/mechanisms/register.json) · [CSV](records/mechanisms/register.csv)
+[**Open all 20 parish case files**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-evidence-20261205)
 
-[Catahoula: the 2021 acquisition, state payments and 58 sheriff payee labels](records/mechanisms/catahoula-funding/index.html) · [CSV](records/mechanisms/catahoula-funding/sheriff-payee-comparison.csv)
+[![Richwood · ICE · town revenues](assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 
-[Adversarial financial audit](records/mechanisms/ADVERSARIAL_AUDIT.md). Each chapter explains the evidence, relationship and next test. The register separates evidence status from acquisition status.
+**Richwood.** The town reported $568,211 in correctional-center fees and ICE sponsorship in FY2022. That was 26.76% of its General Fund revenue. The same schedule shows a surplus even after removing both receipts. ICE’s separate inspection found over $8.5 million paid for unused space from July 2021 to June 2022. [Source pages](https://prisonrecords.github.io/Parishes/Ouachita%20Parish/Richwood%20Correctional%20Center/Finances/index.html)
 
-Where does Louisiana's jail money go? In fiscal year 2024, the Catahoula Parish sheriff reported **$2,677,865 in disbursements from the commissary account**. The annual statement shows what went in, what went out and the year-end balance. It gives one total for the payments. An itemized ledger would identify the recipients. [Read the financial case files](https://prisonrecords.github.io/records/financial-flows/) · [Read Statement H, PDF page 20](https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=20)
+**Jackson.** The signed operating agreement required the district to forward ICE housing receipts to Jackson Correctional Center LLC. The company owed the district $13,333.33 per month plus $1.59 per ICE detainee-day. The initial term ended March 13, 2024. [Source pages](https://prisonrecords.github.io/Parishes/Jackson%20Parish/LLCs%20and%20providers/Jackson%20sponsor%20agreement.html)
 
-[![The connections map with the Catahoula Parish sheriff selected. Click to explore the original records.](assets/home/map-catahoula.png)](https://prisonrecords.github.io/map.html#view=local&id=public-card-0012&center=public-card-0012)
+**St. Tammany.** Three annual transfers moved $3,729,023 from the institutional commissary fund into the jail fund in FY2023–25. The FY2024 transfer drew down the remaining reserve. The FY2025 transfer took the entire annual surplus. [Source pages](https://prisonrecords.github.io/Parishes/St.%20Tammany%20Parish/Fund%20findings.html)
 
-## Follow a record
+**Caddo.** The center and the sheriff both report $3,043,422 for administrative services in FY2025. The center separately reports $5,875,965 from the Parish Commission for inmate costs. A line-by-line claim of overbilling needs the allocation workpapers. [Source pages](https://prisonrecords.github.io/Parishes/Caddo%20Parish/Fund%20findings.html)
 
-| Question | Start here |
-|---|---|
-| Why does money held for others appear separately from revenue? | [Compare Catahoula's two accounts](https://prisonrecords.github.io/#accounts) · [Open the annual audit](https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=17) |
-| Which companies appear in phone and commissary filings? | [Explore the company map](https://prisonrecords.github.io/map.html#view=Phones+%26+commissary&id=public-card-0048&center=public-card-0048) · [Read the phone company's application](https://tpucdockets.tn.gov/archive/filings/2013/1300135.pdf#page=8) |
-| Who reported a $10,000 contribution from Winn Correctional Center, LLC? | [Follow the committee receipt](https://prisonrecords.github.io/map.html#view=Winn+contribution&id=r-victory&center=r-victory) · [Check the original FEC filing, PDF page 32](https://docquery.fec.gov/pdf/346/202504159755355346/202504159755355346.pdf#page=32) |
-| How did federal money reach the Camp 57 budget? | [Read the state budget office’s $34 million breakdown, PDF page 77](https://lfo.louisiana.gov/files/publications/FY%2027%20Analysis%20of%20HB%201/FY%2027%20HB%201%20Engrossed%20After%20House%20Consideration.pdf#page=77) |
-| Where are the parish records, amounts and source limits? | [Read the cases](https://prisonrecords.github.io/records/financial-flows/) · [Check the 196 state payments](records/union-parish/catahoula-payments.json) · [Download the parish records](records/union-parish/evidence.zip) |
+**Tallulah.** A 2001 Legislative Auditor investigation traced $8,741,249 in salaries and dividends to three owners between January 1995 and April 2001. The $2 million in dividends paid the day after the January 1997 refinancing is included in that total. [Source pages](https://prisonrecords.github.io/Players/Documented%20business%20roles/Tallulah%20owner%20payments/index.html)
 
-[![Connections map of the Winn contribution. Click to open the original campaign records.](assets/home/map-winn.png)](https://prisonrecords.github.io/map.html#view=Winn+contribution&id=r-victory&center=r-victory)
+**Catahoula.** The sheriff reported $2,677,865 in FY2024 commissary disbursements. The audit also found an $89,945 shortfall in cash set aside for inmate balances. The next audit records correction of that finding. The public total still leaves the individual recipients unidentified. [Source pages](https://prisonrecords.github.io/Parishes/Catahoula%20Parish/Fund%20findings.html)
 
-## Explore the collection
+## Notebook and evidence
 
-[**Search the records**](https://prisonrecords.github.io/records-search.html) · [**Open the map**](https://prisonrecords.github.io/map.html) · [**Download the evidence**](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v2/PrisonRecords-Evidence-v2.zip)
+[Parishes](Parishes/README.md) · [LLCs](LLCs/README.md) · [Players](Players/README.md) · [Law](Law/README.md) · [Pipeline](Pipeline/README.md) · [Map](Map/README.md) · [Trilium](Trilium/README.md) · [Videos](Videos/README.md)
 
-Explore prison contracts, campaign finance, state decisions and conditions in custody. Each connection has a direction. Read its label and open the cited record to see who acted, who received money and what the record establishes.
+[Seven mechanisms](https://prisonrecords.github.io/records/mechanisms/model.html) · [CSV](https://prisonrecords.github.io/Map/relationship-review.csv) · [XLSX](Parish-Evidence-Review.xlsx)
 
-[**Where the money trail stops**](https://prisonrecords.github.io/records/union-parish/#visibility) · [16 investigations](records/union-parish/financial-visibility.json) · [196 Louisiana payments](records/union-parish/catahoula-payments.json) · [Download the updated Louisiana evidence](records/union-parish/evidence.zip)
+## Three published episodes
 
-| Explore | Contents |
-|---|---|
-| [One day in six Louisiana jails](https://prisonrecords.github.io/records/union-parish/#scale) · [Data](records/union-parish/scale.json) | The 2021 count, what the state rate covers and the separate Winn sponsorship fee. |
-| [Who paid the jail’s bills?](https://prisonrecords.github.io/records/union-parish/) · [Download the documents](records/union-parish/evidence.zip) | Twelve monthly statements, 29 price observations and separate Catahoula court records. |
-| [Financial ledger](ledger.csv) · [State coverage](records/README.md) | 4,887 rows. Invoices, vouchers and checks can describe the same payment. |
-| [People and organizations](cards.csv) · [Connections](edges.csv) | 709 cards, 1,200 connections and 92 map views. Join by ID. |
-| [December 4 update](INVESTIGATION.md) | Five new routes through transfer decisions, corporate payments and public money. |
-| [Louisiana governor records](https://prisonrecords.github.io/governor.html) | Disclosures, business income, campaign spending and changes to state law. |
-| [Evidence library](evidence-library/README.md) | Topic files, source documents, coverage gaps and the December 3 snapshot. |
+| Episode | English | Español |
+|---|---|---|
+| Is It a Bribe or Is It a Business? | [Watch](https://prisonrecords.github.io/en1/) | [Ver](https://prisonrecords.github.io/es1/) |
+| The LLCs | [Watch](https://prisonrecords.github.io/en2/) | [Ver](https://prisonrecords.github.io/es2/) |
+| The Governor | [Watch](https://prisonrecords.github.io/en3/) | [Ver](https://prisonrecords.github.io/es3/) |
 
-[Offline map](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v2/Legal-Map-Offline.zip) · [Windows app](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v2/Legal-Map-Windows.zip) · [Build from source](desktop/BUILD.md) · [Release files and checksums](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/map-v2)
-
-## Louisiana · staffing and campaign payments
-
-The Advocate reported more than $420,000 in campaign/PAC payments to Landry's own staffing company. His 2020–24 personal disclosures name the same company and report at least $825,000 in income across those five years. The two figures are different measures. The internal allocation remains unresolved.
-
-[Income by year](governor-income.csv) · [What each law changes](governor-rules.csv) · [All new data and sources](governor-data.json)
-
-## Films / Videos
-
-[English and Spanish series](WATCH.md) · [TikTok](https://www.tiktok.com/@nomoreprisonforpr) · [Earlier archive](ARCHIVE.md)
+[Transcripts, captions and TikTok / Transcripciones, subtítulos y TikTok](Videos/README.md) · [Previous editions](ARCHIVE.md)

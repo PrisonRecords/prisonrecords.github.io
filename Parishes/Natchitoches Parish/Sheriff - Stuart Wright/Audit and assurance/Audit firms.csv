@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Natchitoches Parish Sheriff,FY2025,THOMAS,"Thomas, Cunningham, Broadway & Todtenbier",NAMED_AUDIT_FIRM_TEXT,PDF 9,[retained source; see record ID/hash],05f25639443e43bf505336320f977c05705bf75a41dbe1503c84c708c3ad3a51,179547,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

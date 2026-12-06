@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Ouachita Parish Sheriff,FY2025,CAMERON,"Cameron, Hines & Company",NAMED_AUDIT_FIRM_TEXT,PDF 4,[retained source; see record ID/hash],c85121d5b99f9c613f577c8e5b2cb26915ba50e48d2e4a56f3167a0c08f1e601,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

@@ -1,0 +1,28 @@
+# LLCs and providers
+
+Parish-local named providers. Distinguish service observation, state posting and exact corporate role; no cross-parish conclusions.
+
+[Matching evidence folder](../../../../Parishes/Union%20Parish/LLCs%20and%20providers/README.md)
+
+## Evidence files
+
+- [Dated local service observations.csv](../../../../Parishes/Union%20Parish/LLCs%20and%20providers/Dated%20local%20service%20observations.csv) · 25 data rows
+
+| Facility | Provider | Service | Period | Source |
+|---|---|---|---|---|
+| Union Parish Detention Center | Kenneth D. Folden & Co., CPAs, LLC | TWP accounting | 2024-04-24 vote; effective 2024-04-25 per corrective plan | [Open](<https://uppj.org/wp-content/uploads/2024/05/4-24-24-UPDC-Minutes.pdf>) |
+| Union Parish Detention Center | Kenneth D. Folden & Co. (minutes label) | TWP accounting | 2026-01-20 | [Open](<https://uppj.org/wp-content/uploads/2026/02/1-20-26-UPDC-Minutes.pdf>) |
+| Union Parish Detention Center | Invoice payee unnamed in transfer vote | TWP accounting | 2026-08-11 | [Open](<https://uppj.org/wp-content/uploads/2026/08/8-11-26-UPDC-Minutes.pdf>) |
+| Union Parish Detention Center | Louisiana Employment Opportunity, LLC | Work-release and DOC placements | 2025-02-25 motion corrected 2025-03-25 | [Open](<https://uppj.org/wp-content/uploads/2025/03/3-25-25-UPDC-Minutes.pdf>) |
+| Union Parish Detention Center | Tiger | Proposed Commissary Processing Payment | 2019-10-01 | [Open](<https://uppj.org/wp-content/uploads/2020/10/October-1st-2019-DC-Commission-Minutes.pdf>) |
+| Union Parish Detention Center | Correct Commissary | Proposed Phone Sales Profit Bonus | 2019-10-01 | [Open](<https://uppj.org/wp-content/uploads/2020/10/October-1st-2019-DC-Commission-Minutes.pdf>) |
+
+First 6 rows shown. The linked table contains all 25 rows.
+
+- [Dated registry label candidates.csv](../../../../Parishes/Union%20Parish/LLCs%20and%20providers/Dated%20registry%20label%20candidates.csv) · 3 data rows
+
+| Company | Charter | Record date | Verification | Source |
+|---|---|---|---|---|
+| KENNETH D. FOLDEN & CO., CPAS, LLC | 44757972K | — | 2026-11-11 registry snapshot | [Open](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1635642_8C951F68ED>) |
+| KENNETH D. FOLDEN & CO., CPAS, LLC | 44757972K | — | 2026-11-11 registry snapshot | [Open](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1635642_8C951F68ED>) |
+| KENNETH D. FOLDEN & CO., CPAS, LLC | 44757972K | — | 2026-11-11 registry snapshot | [Open](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=1635642_8C951F68ED>) |

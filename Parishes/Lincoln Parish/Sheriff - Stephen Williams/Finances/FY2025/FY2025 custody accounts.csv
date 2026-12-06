@@ -1,0 +1,2 @@
+entity,period,account,event_type,measure,amount_usd,source_pdf_pages,source_url,source_sha256,evidence_limit
+Lincoln Parish Sheriff,FY2025,General Fund,Revenue,Transportation of prisoners,353570,18,https://app.lla.state.la.us/publicreports.nsf/0/e7d936d88130635e86258d620070af6d/$file/00009555.pdf,66929656c00a9644995a0c940a07348a183d381bb2404fc2f00e2e8e72fa73b0,"Reported revenue for the named public account. The amount alone cannot identify a private recipient, individual payer or cash settlement."

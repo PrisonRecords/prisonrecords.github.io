@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_ouachita_twp_female,Ouachita Parish Transitional Work Program - Female,Ouachita,TWP_named_program,SITE_997408c7,"[{""entity"": ""PUBLIC_SHERIFF_OUACHITA"", ""name"": ""Sheriff"", ""date"": ""2015 report snapshot"", ""source"": ""LLA2016_TWP"", ""page"": 55}]",0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.

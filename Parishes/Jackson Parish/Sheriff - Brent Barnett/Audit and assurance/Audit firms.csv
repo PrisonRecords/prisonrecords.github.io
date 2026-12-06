@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Jackson Parish Sheriff,FY2025,THOMAS,"Thomas, Cunningham, Broadway & Todtenbier",NAMED_AUDIT_FIRM_TEXT,PDF 9,[retained source; see record ID/hash],8bde8de4ec1a5558c564beb4cab5f6776200a3134be1d2d16ab4862d4441b08c,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

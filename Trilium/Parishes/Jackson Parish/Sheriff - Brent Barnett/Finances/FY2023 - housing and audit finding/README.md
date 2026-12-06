@@ -1,0 +1,5 @@
+# FY2023 - housing and audit finding
+
+Jackson’s General Fund recorded $33,971,412 for prisoner maintenance, $159,992 in correctional-center commissions and $435,843 in correctional-center reimbursements. Finding 2023-001 attributed failure to amend the General Fund budget to remittances for ICE prisoner maintenance. The fund spent $48,528,371 against a final $44,762,917 budget, a $3,765,454 overrun. The $34,810,931 operating-services line covers the whole office. A payee-level remittance register would isolate the private recipient. [Exhibit E, p. 18](https://app.lla.state.la.us/PublicReports.nsf/0/EA1322310682AF6986258AAD0076E530/%24FILE/00003A59.pdf#page=18) · [Budget schedule, p. 46](https://app.lla.state.la.us/PublicReports.nsf/0/EA1322310682AF6986258AAD0076E530/%24FILE/00003A59.pdf#page=46) · [Finding, p. 59](https://app.lla.state.la.us/PublicReports.nsf/0/EA1322310682AF6986258AAD0076E530/%24FILE/00003A59.pdf#page=59).
+
+[Matching evidence folder](../../../../../../Parishes/Jackson%20Parish/Sheriff%20-%20Brent%20Barnett/Finances/FY2023%20-%20housing%20and%20audit%20finding/README.md)

@@ -1,0 +1,2 @@
+entity,scope,period,label,actual_usd,pdf_page,raw_line,source,sha256,qualification
+Allen Parish Sheriff,Sheriff General Fund,FY2025,Operating services,549089,48,"Operating services                                           511,000           538,090           549,089               (10,999)",[retained source; see record ID/hash],28d4a80ae40628c0b1ea37c38d715da5964530f0ddfe26101c0a3e25ba03220b,Broad operating object; may include narrower professional fees or institutional payments; not payroll-specific.

@@ -1,0 +1,21 @@
+﻿parish,facility_folders,identity_records,unique_parish_review_items,custody_account_rows_added,additional_audit_rows,audit_report,report_sha256,live_pdf_matches,auditor_source_page
+Allen Parish,3,3,1886,0,1,https://app.lla.state.la.us/publicreports.nsf/0/bdc5a8a6e1adeb2186258d8d0075f77d/$file/00009a2e.pdf,28d4a80ae40628c0b1ea37c38d715da5964530f0ddfe26101c0a3e25ba03220b,True,PDF 4
+Avoyelles Parish,5,5,1308,3,1,https://app.lla.state.la.us/publicreports.nsf/0/b7a1874ca1d3b98886258dda0055709e/$file/0000a45f.pdf,44b85b832ff3eab420a9c50e1d6fde8b84bbeb7d88dbb1c58a7ae8e0851abb52,True,PDF 4
+Caddo Parish,2,2,43,2,1,https://app.lla.state.la.us/publicreports.nsf/0/768a7bea6fbaf1d686258d8d0075f7d9/$file/00009a30.pdf,274fcc56d82f6a1e67c6eb2e7ece55875ccfeaf987f1e93586f00dc9f9dfb578,True,PDF 5
+Caldwell Parish,2,3,23,3,1,https://app.lla.state.la.us/publicreports.nsf/0/7366a297e6dea63186258ddb004f4c95/$file/0000a52f.pdf,e98d5f13a68138627b8aae10e92c38de6ed1b5eee585beccd5854468fee2c80f,True,PDF 6
+Catahoula Parish,2,2,511,0,0,https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/$file/0000a008.pdf,aca8a39f6608d69787284fed210b02e5fe88008186aefee52b52d97ff0e3c7c2,True,PDF 3
+Claiborne Parish,3,4,1215,0,0,https://app.lla.state.la.us/publicreports.nsf/0/f1406e6e1c793f4686258d620070ad77/$file/00009554.pdf,cfa5848f471f0654dbc486171a888bb8f2ab4a794d1c877aa30710bfbcefcde8,True,PDF 4
+Concordia Parish,5,5,55,0,1,https://app.lla.state.la.us/publicreports.nsf/0/e50e07f9665d7df786258e1a005c0703/$file/0000ad43.pdf,6c03626f77df77a06bc896245e7565655ce6cce7544826a628be73cc1a005b48,True,PDF 5
+East Carroll Parish,3,3,36,2,4,https://app.lla.state.la.us/publicreports.nsf/0/bff66181a3f0dc8c86258da2004addf0/$file/00009bc2.pdf,249e95ebd6866aedac274ae2269182c9a0b55724f007022e8548a97c16b30940,True,PDF 5
+Evangeline Parish,3,3,55,0,0,https://app.lla.state.la.us/publicreports.nsf/0/07f284f0e1eeeaf186258d230068d796/$file/00008d68.pdf,7068dc5e5bbea9d4c9e60ee20609530b4ebeebd64856c95be05e185bb8eb1899,True,PDF 3
+Jackson Parish,3,3,42,0,0,https://app.lla.state.la.us/publicreports.nsf/0/19e27e842fdd35cc86258d8d0075f9b2/$file/00009a32.pdf,8bde8de4ec1a5558c564beb4cab5f6776200a3134be1d2d16ab4862d4441b08c,True,PDF 9
+LaSalle Parish,3,3,73,0,0,https://app.lla.state.la.us/publicreports.nsf/0/14536872c231c4c486258d86004f528d/$file/0000993a.pdf,6e1998b652b2506aaf1148b02a0770d3dd4e5a793a5419f4509618c553d69dd5,True,PDF 5
+Lincoln Parish,1,1,18,1,0,https://app.lla.state.la.us/publicreports.nsf/0/e7d936d88130635e86258d620070af6d/$file/00009555.pdf,66929656c00a9644995a0c940a07348a183d381bb2404fc2f00e2e8e72fa73b0,True,PDF 4
+Madison Parish,7,7,57,0,2,https://app.lla.state.la.us/publicreports.nsf/0/be8c1a55fd84b3a286258db7006ecaca/$file/0000a009.pdf,6b9be1ef7c0a2f81d90f67661cc802379b9b2de13ae2217fe62e6b1ebe8a81fd,True,PDF 4
+Natchitoches Parish,1,2,35,4,1,https://app.lla.state.la.us/publicreports.nsf/0/2beb2466ec5a6a6086258d8d00571696/$file/000099f6.pdf,05f25639443e43bf505336320f977c05705bf75a41dbe1503c84c708c3ad3a51,True,PDF 9
+Ouachita Parish,6,6,72,0,1,https://app.lla.state.la.us/publicreports.nsf/0/2fb5006bdbb591a886258dc000497709/$file/0000a14a.pdf,c85121d5b99f9c613f577c8e5b2cb26915ba50e48d2e4a56f3167a0c08f1e601,True,PDF 4
+Rapides Parish,5,6,82,0,0,https://app.lla.state.la.us/publicreports.nsf/0/c77ed7ae0c5dd2ed86258d8d0057195c/$file/000099f7.pdf,bed89f8f57c4ef1f14d8ab2f2580cd1afbb17929018c3390a0ca8a09ff5222c0,True,PDF 4
+St. Tammany Parish,3,3,43,2,3,https://app.lla.state.la.us/publicreports.nsf/0/406ddbc9b56a6a5c86258d8d00571a5f/$file/000099fb.pdf,acf7b1224828610db3292d2e2560322501675fd410eca5d478e916747ac5456c,True,PDF 9
+Union Parish,1,1,94,0,0,https://app.lla.state.la.us/publicreports.nsf/0/dd620202a5db0c0386258d5b007702ed/$file/0000932d.pdf,85bf75a1defa22243ec476217e09000d59546b03971a0564c89377b601042e0a,True,PDF 5
+West Feliciana Parish,4,4,3546,1,0,https://app.lla.state.la.us/publicreports.nsf/0/7e620dcadbb4c5f786258d7e00745ab8/$file/00009899.pdf,2af371628225e0c9dd6fdf2dc9339dde0521532f01dcbd5a8bd4f93a308bffd9,True,PDF 6
+Winn Parish,4,4,90,0,1,https://app.lla.state.la.us/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/$file/00009063.pdf,c4d1625846d8ecc2fffdfeeca6626add806322ecda0881e3668d36d50a5f4cbc,True,PDF 8

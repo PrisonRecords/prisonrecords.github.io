@@ -1,0 +1,4 @@
+id,period,event,amount_usd,amount_kind,source,status
+FED-GAO-21-149-P22,Reported 2021; prior procurement,Headquarters agreement negotiated before retrospective field justification; field disagreement documented,,Procurement process,https://www.gao.gov/assets/gao-21-149.pdf#page=26,CONFIRMED
+FED-OIG-21-46-P13-A,CY2020,Guaranteed contractual monthly payment,3950885.89,Monthly contractual amount; not separate actual payment total,https://www.oig.dhs.gov/sites/default/files/assets/2021-07/OIG-21-46-Jul21.pdf#page=16,CONFIRMED
+FED-OIG-21-46-P13-B,CY2020,OIG identified expenditure for unused space,>17000000,Reported actual expenditure; not additive with contractual guarantee,https://www.oig.dhs.gov/sites/default/files/assets/2021-07/OIG-21-46-Jul21.pdf#page=16,CONFIRMED

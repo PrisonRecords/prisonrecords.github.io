@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Evangeline Parish Sheriff,FY2025,KOLDER,"Kolder, Slaven & Company, LLC",NAMED_AUDIT_FIRM_TEXT,PDF 3,[retained source; see record ID/hash],7068dc5e5bbea9d4c9e60ee20609530b4ebeebd64856c95be05e185bb8eb1899,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

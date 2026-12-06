@@ -1,0 +1,2 @@
+entity,period,account,event_type,measure,amount_usd,source_pdf_pages,source_url,source_sha256,evidence_limit
+Winn Parish Sheriff,FY2025,DC Inmate to General Fund,REPORTED_ANNUAL_FLOW,DC Inmate to General Fund,45375,52,https://app.lla.state.la.us/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/$file/00009063.pdf,c4d1625846d8ecc2fffdfeeca6626add806322ecda0881e3668d36d50a5f4cbc,Reported interfund transfer. Bank clearance and downstream use have separate evidence requirements.

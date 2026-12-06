@@ -1,0 +1,5 @@
+# 2005 lease and sponsorship arrangement
+
+The FY2009 sheriff audit describes a November 17, 2005 agreement with Jackson Parish Correctional Center, LLC. The term ran 20 years from state acceptance on October 8, 2007. Housing payments went to the sheriff for remittance to the company. The company owed the office an annual $80,000 sponsorship fee in monthly installments. The audit assigns operating expenses to the company and personnel to the sheriff. A later agreement specifies a different monthly and per-detainee fee. Its contracting period and parties must be kept with its own terms. [FY2009 Note 15, PDF p. 30](https://app2.lla.state.la.us/publicreports.nsf/0/6dfa3e60e8e619a58625768d007d3e19/%24file/0001479a.pdf#page=30) · [Second amended agreement, sponsor fee, PDF p. 3](https://s3.documentcloud.org/documents/28538083/jpso-agreement-lasalle-mgmt-second-amended-restated.pdf#page=3).
+
+[Matching evidence folder](../../../../../../Parishes/Jackson%20Parish/Jackson%20Correctional%20Center%20Transitional%20Work%20Program/Contracts/2005%20lease%20and%20sponsorship%20arrangement/README.md)

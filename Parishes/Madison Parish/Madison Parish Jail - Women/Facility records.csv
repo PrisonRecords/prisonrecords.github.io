@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_madison_ltcw_alias,Madison Parish Jail - Women,Madison,vendor_or_secondary_only_candidate,,[],1,Correct Solutions,0,"Provider-specific contract/settlement, itemized vendor AP and source bank reconciliation."

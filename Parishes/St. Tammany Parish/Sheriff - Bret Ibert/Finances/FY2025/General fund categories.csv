@@ -1,0 +1,2 @@
+entity,scope,period,label,actual_usd,pdf_page,raw_line,source,sha256,qualification
+St. Tammany Parish Sheriff,Sheriff General Fund,FY2025,Operating Expenditures,4944777,60,"Operating Expenditures                                      6,016,401            5,609,957            4,944,777              665,180",[retained source; see record ID/hash],acf7b1224828610db3292d2e2560322501675fd410eca5d478e916747ac5456c,Broad operating object; may include narrower professional fees or institutional payments; not payroll-specific.

@@ -1,0 +1,2 @@
+entity,scope,period,label,actual_usd,pdf_page,raw_line,source,sha256,qualification
+Union Parish Sheriff,Sheriff General Fund,FY2025,Operating services,890549,50,"Operating services                                                915,783       890,549          25,234",[retained source; see record ID/hash],85bf75a1defa22243ec476217e09000d59546b03971a0564c89377b601042e0a,Broad operating object; may include narrower professional fees or institutional payments; not payroll-specific.

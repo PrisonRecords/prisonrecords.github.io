@@ -1,0 +1,4 @@
+group_id,unit_id,payer_scope,agency,posting_fiscal_year,vendor,category,expense_type,funding_description,postings,net_usd,positive_usd,adjustments_usd,first_date,last_date
+80399719adddbbb1dedafe67,LAU_winn_correctional,facility-named state agency,WINN CORRECTIONAL CENTER,2021,DIVISION OF ADMINISTRATION,IAT EXPENSES,IAT-ORM INSURANCE,GENERAL FUND,1,159884.00,159884.00,0.00,2020-08-14,2020-08-14
+7bf820be18a1e1bc51a0baa1,LAU_winn_correctional,facility-named state agency,WINN CORRECTIONAL CENTER,2021,DOTTIE SYSTEM INC,OTHER CHARGES,MISC-OPERATING SERVICES,GENERAL FUND,5,115.00,115.00,0.00,2020-08-28,2021-03-08
+81c44018dc67f589c9402b01,LAU_winn_correctional,facility-named state agency,WINN CORRECTIONAL CENTER,2021,WINN CORRECTIONAL CENTER LLC,OTHER CHARGES,MISC-OPERATING SERVICES,GENERAL FUND,12,208190.71,208190.71,0.00,2020-08-17,2021-06-30

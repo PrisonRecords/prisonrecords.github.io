@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Union Parish Sheriff,FY2025,FINLEY,"Mary Jo Finley, CPA, Inc.",NAMED_AUDIT_FIRM_TEXT,PDF 5,[retained source; see record ID/hash],85bf75a1defa22243ec476217e09000d59546b03971a0564c89377b601042e0a,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

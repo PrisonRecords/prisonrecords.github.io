@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+St. Tammany Parish Sheriff,FY2025,LEBLANC,"LeBlanc & Associates Certified Public Accountants, LLC",EXPLICIT_MANAGEMENT_ATTRIBUTION_OF_AUDITOR,PDF 9,[retained source; see record ID/hash],acf7b1224828610db3292d2e2560322501675fd410eca5d478e916747ac5456c,2814791,4825880,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

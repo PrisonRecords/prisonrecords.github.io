@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Lincoln Parish Sheriff,FY2025,FINLEY,"Mary Jo Finley, CPA, Inc.",NAMED_AUDIT_FIRM_TEXT,PDF 4,[retained source; see record ID/hash],66929656c00a9644995a0c940a07348a183d381bb2404fc2f00e2e8e72fa73b0,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

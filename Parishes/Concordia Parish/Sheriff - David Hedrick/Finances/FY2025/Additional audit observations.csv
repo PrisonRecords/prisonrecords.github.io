@@ -1,0 +1,2 @@
+entity,period,account,event_type,measure,amount_usd,source_pdf_pages,source_url,source_sha256,evidence_limit
+Concordia Parish Sheriff,FY2025,Inmate / Work Release to General Fund,DIRECT_CELL_BLANK,Inmate / Work Release to General Fund,,24,https://app.lla.state.la.us/publicreports.nsf/0/e50e07f9665d7df786258e1a005c0703/$file/0000ad43.pdf,6c03626f77df77a06bc896245e7565655ce6cce7544826a628be73cc1a005b48,"The reviewed direct-transfer cell was blank. Other accounts, periods and indirect routes remain open."

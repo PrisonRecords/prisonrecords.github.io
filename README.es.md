@@ -1,40 +1,39 @@
-# Prison Records
+# PrisonRecords
 
-[**Portada en español**](https://prisonrecords.github.io/es.html) · [**English homepage**](https://prisonrecords.github.io/) · [**Read this README in English**](README.md)
+[English](README.md) · [Español](README.es.md) · [Sitio público](https://prisonrecords.github.io/es.html)
 
-**[Modelo explicativo: siete mecanismos](records/mechanisms/model-es.html)** · [Mapa integrado](https://prisonrecords.github.io/map.html#view=00+%7C+Connected+economic+and+legal+relationships) · [JSON](records/mechanisms/model.json)
+## Cómo llega el dinero de la detención a los fondos públicos y a empresas privadas
 
-## Empieza aquí: mecanismos y pruebas pendientes
+En Richwood se puede medir cuánto recibió el municipio. En Jackson se puede leer el contrato del operador. En Tallulah el auditor llegó hasta los dividendos de los propietarios.
 
-[Capítulos, mapa maestro y registro de pruebas](records/mechanisms/es.html) · [JSON](records/mechanisms/register.json) · [CSV](records/mechanisms/register.csv)
+[**Abrir los 20 expedientes parroquiales**](https://prisonrecords.github.io/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-evidence-20261205)
 
-[Catahoula: propiedad, pagos y comparación de 58 etiquetas](records/mechanisms/catahoula-funding/es.html) · [CSV](records/mechanisms/catahoula-funding/sheriff-payee-comparison.csv)
+[![Richwood · ICE · ingresos municipales](assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 
-[Auditoría crítica (EN)](records/mechanisms/ADVERSARIAL_AUDIT.md). Cada capítulo explica la evidencia, el vínculo y la próxima prueba. Los estados del registro distinguen evidencia y adquisición.
+**Richwood.** El municipio registró $568,211 en cuotas del centro y patrocinio de ICE en el ejercicio 2022, el 26.76% de los ingresos de su fondo general. Aun restando ambas partidas, los ingresos superaron los gastos. Por separado, una inspección federal documentó más de $8.5 millones pagados por plazas vacías entre julio de 2021 y junio de 2022. [Fuentes](https://prisonrecords.github.io/Parishes/Ouachita%20Parish/Richwood%20Correctional%20Center/Finances/index.html)
 
-¿Adónde va el dinero de las cárceles de Luisiana? En el año fiscal 2024, la oficina del sheriff de Catahoula registró **pagos por $2,677,865 en la cuenta de la tienda de la cárcel**. El estado financiero da las entradas, las salidas y el saldo final. Para identificar a cada beneficiario hace falta el registro detallado de pagos. [Consultar los expedientes](https://prisonrecords.github.io/records/financial-flows/es.html) · [Leer el estado H, página 20 del PDF](https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=20)
+**Jackson.** El acuerdo de operación obligaba al distrito a remitir los pagos de alojamiento de ICE a Jackson Correctional Center LLC. La empresa debía al distrito $13,333.33 al mes más $1.59 por cada día de detención de cada persona bajo custodia de ICE. El plazo inicial terminó el 13 de marzo de 2024. [Fuentes](https://prisonrecords.github.io/Parishes/Jackson%20Parish/LLCs%20and%20providers/Jackson%20sponsor%20agreement.html)
 
-[![Vista del mapa con la oficina del sheriff de Catahoula en el centro. Abre el mapa para consultar las fuentes.](assets/home/map-catahoula.png)](https://prisonrecords.github.io/map.html#view=local&id=public-card-0012&center=public-card-0012)
+**St. Tammany.** Durante los ejercicios 2023–25, tres transferencias pasaron $3,729,023 del fondo de la tienda al fondo de la cárcel. La transferencia de 2024 agotó la reserva disponible. La de 2025 absorbió todo el excedente anual. [Fuentes](https://prisonrecords.github.io/Parishes/St.%20Tammany%20Parish/Fund%20findings.html)
 
-## Seguir el dinero
+**Caddo.** El centro y el sheriff registraron el mismo reembolso de $3,043,422 por administración en el ejercicio 2025. Por separado, el centro registró $5,875,965 de la comisión parroquial por gastos de las personas encarceladas. Para determinar si se cobró de más hacen falta los cálculos de imputación. [Fuentes](https://prisonrecords.github.io/Parishes/Caddo%20Parish/Fund%20findings.html)
 
-| Pregunta | Por dónde empezar |
-|---|---|
-| ¿Por qué el dinero bajo custodia se contabiliza aparte? | [Comparar las dos cuentas de Catahoula](https://prisonrecords.github.io/es.html#accounts) · [Consultar la auditoría](https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=17) |
-| ¿Qué empresas figuran en los documentos de telefonía y tiendas? | [Explorar el mapa de empresas](https://prisonrecords.github.io/map.html#view=Phones+%26+commissary&id=public-card-0048&center=public-card-0048) · [Leer la solicitud de la compañía telefónica](https://tpucdockets.tn.gov/archive/filings/2013/1300135.pdf#page=8) |
-| ¿Qué comité declaró una aportación de $10,000 de Winn Correctional Center, LLC? | [Seguir el rastro de la aportación](https://prisonrecords.github.io/map.html#view=Winn+contribution&id=r-victory&center=r-victory) · [Consultar el informe electoral, página 32 del PDF](https://docquery.fec.gov/pdf/346/202504159755355346/202504159755355346.pdf#page=32) |
-| ¿Cómo llegaron los fondos federales al presupuesto del Campamento 57? | [Leer el desglose estatal de $34 millones, página 77 del PDF](https://lfo.louisiana.gov/files/publications/FY%2027%20Analysis%20of%20HB%201/FY%2027%20HB%201%20Engrossed%20After%20House%20Consideration.pdf#page=77) |
-| ¿Dónde están los pagos y las fuentes de cada caso? | [Consultar los expedientes](https://prisonrecords.github.io/records/financial-flows/es.html) · [Consultar los 196 pagos del estado](records/union-parish/catahoula-payments.json) · [Descargar los documentos parroquiales](records/union-parish/evidence.zip) |
+**Tallulah.** El auditor legislativo rastreó $8,741,249 en sueldos y dividendos pagados a tres propietarios entre enero de 1995 y abril de 2001. Ese total incluye los $2 millones en dividendos pagados al día siguiente de la refinanciación de enero de 1997. [Fuentes](https://prisonrecords.github.io/Players/Documented%20business%20roles/Tallulah%20owner%20payments/index.html)
 
-[![Mapa de la aportación de Winn. Abre el mapa para consultar los informes electorales originales.](assets/home/map-winn.png)](https://prisonrecords.github.io/map.html#view=Winn+contribution&id=r-victory&center=r-victory)
+**Catahoula.** El sheriff registró $2,677,865 en salidas de la cuenta de la tienda en el ejercicio 2024. La auditoría también halló que faltaban $89,945 en el efectivo reservado para los saldos individuales. La auditoría siguiente registró la corrección. El total publicado sigue sin identificar a cada beneficiario. [Fuentes](https://prisonrecords.github.io/Parishes/Catahoula%20Parish/Fund%20findings.html)
 
-## Consultar el archivo
+## Cuaderno y documentos
 
-- [Buscar en los registros](https://prisonrecords.github.io/records-search.html) · [Registro financiero](ledger.csv) · [Cobertura por estado](records/README.md)
-- [Buscar personas y empresas](cards.csv) · [Ver las conexiones](edges.csv) · [Abrir el mapa](https://prisonrecords.github.io/map.html)
-- [Abrir el archivo de fuentes y datos](evidence-library/README.md) · [Comparar seis cárceles de Luisiana](https://prisonrecords.github.io/records/union-parish/#scale)
-- [Consultar los registros del gobernador de Luisiana](https://prisonrecords.github.io/governor-es.html) · [Leer los cambios a las leyes](governor-rules.csv)
-- [Descargar el mapa sin conexión y consultar las sumas de verificación](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/map-v2)
-- [Ver la guía de videos en español](https://prisonrecords.github.io/series-guide-es.html) · [Ver la guía bilingüe](WATCH.md) · [Consultar el archivo anterior](ARCHIVE.md)
+[Parishes](Parishes/README.md) · [LLCs](LLCs/README.md) · [Players](Players/README.md) · [Law](Law/README.md) · [Pipeline](Pipeline/README.md) · [Map](Map/README.md) · [Trilium](Trilium/README.md) · [Videos](Videos/README.md)
 
-Los expedientes enlazan los documentos originales. El buscador de registros, el mapa interactivo y gran parte de las fuentes están en inglés. Las cantidades se expresan en dólares estadounidenses.
+[Siete mecanismos](https://prisonrecords.github.io/records/mechanisms/model-es.html) · [CSV](https://prisonrecords.github.io/Map/relationship-review.csv) · [XLSX](Parish-Evidence-Review.xlsx)
+
+## Tres episodios publicados
+
+| Episodio | English | Español |
+|---|---|---|
+| Is It a Bribe or Is It a Business? | [Watch](https://prisonrecords.github.io/en1/) | [Ver](https://prisonrecords.github.io/es1/) |
+| The LLCs | [Watch](https://prisonrecords.github.io/en2/) | [Ver](https://prisonrecords.github.io/es2/) |
+| The Governor | [Watch](https://prisonrecords.github.io/en3/) | [Ver](https://prisonrecords.github.io/es3/) |
+
+[Transcripts, captions and TikTok / Transcripciones, subtítulos y TikTok](Videos/README.md) · [Previous editions](ARCHIVE.md)

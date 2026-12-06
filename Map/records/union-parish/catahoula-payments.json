@@ -1,0 +1,2924 @@
+{
+  "payee": "CATAHOULA PARISH SHERIFF &",
+  "snapshot": "2026-12-05",
+  "scope": "State payment documents. FY2027 partial through November 9, 2026. Agency amounts divide each document total. Count once. FY2022 all-agency detail exceeds the vendor summary by $184.17. Housing is the named agency subset only. The selected audit expenses include capital and debt. Missing separate Other lines in 2022 and 2023 are not evidence of zero cost.",
+  "years": [
+    {
+      "fy": 2022,
+      "documents": 33,
+      "total": "3499417.58",
+      "housing": "3198428.18",
+      "agency_totals": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "amount": "1004.40"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "amount": "3198428.18"
+        },
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "amount": "195010.00"
+        },
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "amount": "104975.00"
+        }
+      ],
+      "source_sha256": "1e4190e7ff603ecec7ca2aba981a30d03aa99cdbe5c8e432125987a48015409b",
+      "source": "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2022",
+      "partial": false
+    },
+    {
+      "fy": 2023,
+      "documents": 38,
+      "total": "5643099.66",
+      "housing": "5018518.64",
+      "agency_totals": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "amount": "741.08"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "amount": "5018518.64"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "OFFICE OF STATE POLICE",
+          "amount": "2270.52"
+        },
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "amount": "190762.00"
+        },
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "HOMELAND SECURITY AND EMERG PREP",
+          "amount": "9715.42"
+        },
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "amount": "73354.00"
+        },
+        {
+          "department": "OTHER REQUIREMENTS",
+          "agency": "MISCELLANEOUS STATE AID",
+          "amount": "347738.00"
+        }
+      ],
+      "source_sha256": "1ada06efa9a8089f3604c93ea13c53f18e530d8fe01bca2dd1c6584a8694f0f1",
+      "source": "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2023",
+      "partial": false
+    },
+    {
+      "fy": 2024,
+      "documents": 35,
+      "total": "6749898.52",
+      "housing": "6529396.93",
+      "agency_totals": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "amount": "798.59"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "amount": "6529396.93"
+        },
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "amount": "185127.00"
+        },
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "amount": "34576.00"
+        }
+      ],
+      "source_sha256": "533a1b2f2490797542dacf4b4e0300cdd807dd991d0b96ee9c6f8f1e37e6d2ee",
+      "source": "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2024",
+      "partial": false
+    },
+    {
+      "fy": 2025,
+      "documents": 34,
+      "total": "7908104.54",
+      "housing": "7693655.34",
+      "agency_totals": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "amount": "1082.20"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "amount": "7693655.34"
+        },
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "amount": "182905.00"
+        },
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "amount": "30462.00"
+        }
+      ],
+      "source_sha256": "87eea4b34fc6d7be6a2f08b0b198177f2cd5d0bc55f3ac911f0b91f28df6d076",
+      "source": "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2025",
+      "partial": false
+    },
+    {
+      "fy": 2026,
+      "documents": 46,
+      "total": "9086563.94",
+      "housing": "8620389.90",
+      "agency_totals": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "amount": "1046.04"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "amount": "8620389.90"
+        },
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "amount": "180611.00"
+        },
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "amount": "34517.00"
+        },
+        {
+          "department": "OTHER REQUIREMENTS",
+          "agency": "MISCELLANEOUS STATE AID",
+          "amount": "250000.00"
+        }
+      ],
+      "source_sha256": "53951f1c0c1ada22e9bcaabc89d2e66c368d68c702d991ed5540fef932e3b06e",
+      "source": "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2026",
+      "partial": false
+    },
+    {
+      "fy": 2027,
+      "documents": 10,
+      "total": "2618145.77",
+      "housing": "2609324.77",
+      "agency_totals": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "amount": "2609324.77"
+        },
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "amount": "8821.00"
+        }
+      ],
+      "source_sha256": "e6d14396c5e3286edba779d06ee91f962cb4cbecb7541317c7a3e4389b108207",
+      "source": "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2027",
+      "partial": true
+    }
+  ],
+  "documents": [
+    {
+      "fy": 2022,
+      "date": "7/23/2021",
+      "document": "2000787138",
+      "total_usd": "184.17",
+      "allocations": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "usd": "184.17"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "8/10/2021",
+      "document": "2000795950",
+      "total_usd": "275155.09",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "275155.09"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "8/20/2021",
+      "document": "2000802994",
+      "total_usd": "44682.41",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "28347.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "16335.41"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "9/17/2021",
+      "document": "2000816433",
+      "total_usd": "19159.42",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "19159.42"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "9/21/2021",
+      "document": "2000818344",
+      "total_usd": "261120.51",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "14581.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "246539.51"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "10/15/2021",
+      "document": "2000835984",
+      "total_usd": "251201.72",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "251201.72"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "11/5/2021",
+      "document": "2000850218",
+      "total_usd": "15817.81",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "5949.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "9868.81"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "11/16/2021",
+      "document": "2000856912",
+      "total_usd": "226271.11",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "226271.11"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "11/23/2021",
+      "document": "2000862576",
+      "total_usd": "65004.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "65004.00"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "12/3/2021",
+      "document": "2000867063",
+      "total_usd": "5360.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "5360.00"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "12/14/2021",
+      "document": "2000874955",
+      "total_usd": "191154.69",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "191154.69"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "12/17/2021",
+      "document": "2000878073",
+      "total_usd": "9500.40",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "9500.40"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "1/7/2022",
+      "document": "2000888005",
+      "total_usd": "35201.18",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "35201.18"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "1/14/2022",
+      "document": "2000893584",
+      "total_usd": "247131.40",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "247131.40"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "1/25/2022",
+      "document": "2000899339",
+      "total_usd": "667.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "667.00"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "2/11/2022",
+      "document": "2000911714",
+      "total_usd": "8655.92",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "8655.92"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "2/15/2022",
+      "document": "2000913823",
+      "total_usd": "230686.58",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "230686.58"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "2/25/2022",
+      "document": "2000921575",
+      "total_usd": "8608.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "8608.00"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "3/8/2022",
+      "document": "2000928173",
+      "total_usd": "686.70",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "686.70"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "3/11/2022",
+      "document": "2000931474",
+      "total_usd": "65003.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "65003.00"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "3/18/2022",
+      "document": "2000936628",
+      "total_usd": "283046.61",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "283046.61"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "4/19/2022",
+      "document": "2000957490",
+      "total_usd": "250784.55",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "250784.55"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "4/26/2022",
+      "document": "2000962420",
+      "total_usd": "17279.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "17279.00"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "5/10/2022",
+      "document": "2000972496",
+      "total_usd": "70336.61",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "5360.00"
+        },
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "65003.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "-26.39"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "5/20/2022",
+      "document": "2000981440",
+      "total_usd": "6333.60",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "6333.60"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "5/27/2022",
+      "document": "2000986173",
+      "total_usd": "245775.42",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "245775.42"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "6/17/2022",
+      "document": "2001000209",
+      "total_usd": "15897.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "15897.00"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "6/24/2022",
+      "document": "2001005883",
+      "total_usd": "820.23",
+      "allocations": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "usd": "820.23"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "6/29/2022",
+      "document": "2001009007",
+      "total_usd": "303007.52",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "303007.52"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "7/8/2022",
+      "document": "2001013215",
+      "total_usd": "10080.98",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "10080.98"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "7/19/2022",
+      "document": "2001020971",
+      "total_usd": "2927.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "2927.00"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "7/22/2022",
+      "document": "2001023707",
+      "total_usd": "323485.93",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "323485.93"
+        }
+      ]
+    },
+    {
+      "fy": 2022,
+      "date": "7/26/2022",
+      "document": "2001026251",
+      "total_usd": "8392.02",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "8392.02"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "8/5/2022",
+      "document": "2001036197",
+      "total_usd": "2270.52",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "OFFICE OF STATE POLICE",
+          "usd": "2270.52"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "8/19/2022",
+      "document": "2001045898",
+      "total_usd": "358577.44",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "10720.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "347857.44"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "8/26/2022",
+      "document": "2001051226",
+      "total_usd": "12045.25",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "12045.25"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "9/13/2022",
+      "document": "2001062693",
+      "total_usd": "5626.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "5626.00"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "9/16/2022",
+      "document": "2001065667",
+      "total_usd": "371962.27",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "11465.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "360497.27"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "9/23/2022",
+      "document": "2001070444",
+      "total_usd": "4393.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "4393.00"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "10/14/2022",
+      "document": "2001085045",
+      "total_usd": "21323.12",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "21323.12"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "10/28/2022",
+      "document": "2001095059",
+      "total_usd": "350086.24",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "350086.24"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "11/4/2022",
+      "document": "2001099844",
+      "total_usd": "9715.42",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "HOMELAND SECURITY AND EMERG PREP",
+          "usd": "9715.42"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "11/15/2022",
+      "document": "2001105874",
+      "total_usd": "347738.00",
+      "allocations": [
+        {
+          "department": "OTHER REQUIREMENTS",
+          "agency": "MISCELLANEOUS STATE AID",
+          "usd": "347738.00"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "11/22/2022",
+      "document": "2001111614",
+      "total_usd": "8998.99",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "8998.99"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "12/2/2022",
+      "document": "2001116852",
+      "total_usd": "63588.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "63588.00"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "12/6/2022",
+      "document": "2001119830",
+      "total_usd": "370132.21",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "370132.21"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "12/16/2022",
+      "document": "2001128520",
+      "total_usd": "13168.61",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "13168.61"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "12/20/2022",
+      "document": "2001131179",
+      "total_usd": "371630.87",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "7068.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "364562.87"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "1/13/2023",
+      "document": "2001146582",
+      "total_usd": "12825.54",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "12825.54"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "1/20/2023",
+      "document": "2001151302",
+      "total_usd": "392557.48",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "392557.48"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "2/21/2023",
+      "document": "2001174714",
+      "total_usd": "8442.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "8442.00"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "2/24/2023",
+      "document": "2001177660",
+      "total_usd": "419500.58",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "419500.58"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "3/10/2023",
+      "document": "2001188496",
+      "total_usd": "16599.31",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "16599.31"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "3/14/2023",
+      "document": "2001190808",
+      "total_usd": "63587.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "63587.00"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "3/21/2023",
+      "document": "2001196011",
+      "total_usd": "384920.62",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "384920.62"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "4/7/2023",
+      "document": "2001209163",
+      "total_usd": "7928.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "7928.00"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "4/11/2023",
+      "document": "2001211340",
+      "total_usd": "1977.78",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1977.78"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "4/21/2023",
+      "document": "2001219042",
+      "total_usd": "26521.47",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "8761.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "17760.47"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "4/25/2023",
+      "document": "2001221528",
+      "total_usd": "437414.46",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "437414.46"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "5/5/2023",
+      "document": "2001230243",
+      "total_usd": "55565.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "63587.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "-8022.00"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "5/23/2023",
+      "document": "2001241320",
+      "total_usd": "452780.58",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "452780.58"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "6/2/2023",
+      "document": "2001248650",
+      "total_usd": "1293.11",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1293.11"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "6/6/2023",
+      "document": "2001251980",
+      "total_usd": "824.04",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "824.04"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "6/13/2023",
+      "document": "2001257323",
+      "total_usd": "73862.11",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "73862.11"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "6/16/2023",
+      "document": "2001260513",
+      "total_usd": "466187.34",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "4876.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "461311.34"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "6/23/2023",
+      "document": "2001265457",
+      "total_usd": "8791.06",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "1150.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "7641.06"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "6/27/2023",
+      "document": "2001268224",
+      "total_usd": "9358.08",
+      "allocations": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "usd": "741.08"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "8617.00"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "7/14/2023",
+      "document": "2001279344",
+      "total_usd": "458089.45",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "458089.45"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "7/21/2023",
+      "document": "2001285375",
+      "total_usd": "19713.33",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "19713.33"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "8/1/2023",
+      "document": "2001293591",
+      "total_usd": "10180.38",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "10180.38"
+        }
+      ]
+    },
+    {
+      "fy": 2023,
+      "date": "8/11/2023",
+      "document": "2001301141",
+      "total_usd": "2925.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "2925.00"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "8/11/2023",
+      "document": "2001302309",
+      "total_usd": "450369.92",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "450369.92"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "8/18/2023",
+      "document": "2001307098",
+      "total_usd": "25750.39",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "7251.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "18499.39"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "9/8/2023",
+      "document": "2001321621",
+      "total_usd": "4974.27",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "4974.27"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "9/12/2023",
+      "document": "2001324915",
+      "total_usd": "20135.57",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "20135.57"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "9/15/2023",
+      "document": "2001328013",
+      "total_usd": "463869.98",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "463869.98"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "9/26/2023",
+      "document": "2001336062",
+      "total_usd": "1451.45",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1451.45"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "10/13/2023",
+      "document": "2001348241",
+      "total_usd": "462748.16",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "462748.16"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "11/10/2023",
+      "document": "2001368611",
+      "total_usd": "13720.19",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "12697.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1023.19"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "11/14/2023",
+      "document": "2001370458",
+      "total_usd": "471809.11",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "1810.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "469999.11"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "11/17/2023",
+      "document": "2001373606",
+      "total_usd": "11247.53",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "11247.53"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "11/28/2023",
+      "document": "2001380406",
+      "total_usd": "61709.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "61709.00"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "12/1/2023",
+      "document": "2001382702",
+      "total_usd": "1795.01",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1795.01"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "12/12/2023",
+      "document": "2001390462",
+      "total_usd": "262.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "262.00"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "12/15/2023",
+      "document": "2001393552",
+      "total_usd": "477765.61",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "477765.61"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "1/12/2024",
+      "document": "2001410342",
+      "total_usd": "17496.57",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "17496.57"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "1/16/2024",
+      "document": "2001411969",
+      "total_usd": "511385.35",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "511385.35"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "1/23/2024",
+      "document": "2001415982",
+      "total_usd": "4154.29",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "4154.29"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "1/26/2024",
+      "document": "2001420139",
+      "total_usd": "3501.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "3501.00"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "2/13/2024",
+      "document": "2001434799",
+      "total_usd": "12271.35",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "12271.35"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "2/16/2024",
+      "document": "2001436857",
+      "total_usd": "526525.30",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "526525.30"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "2/20/2024",
+      "document": "2001438887",
+      "total_usd": "12561.64",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "12561.64"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "3/5/2024",
+      "document": "2001449089",
+      "total_usd": "538299.86",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "538299.86"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "3/8/2024",
+      "document": "2001452659",
+      "total_usd": "9692.69",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "9692.69"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "3/15/2024",
+      "document": "2001458393",
+      "total_usd": "61709.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "61709.00"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "4/9/2024",
+      "document": "2001476168",
+      "total_usd": "632324.28",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "632324.28"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "4/16/2024",
+      "document": "2001480976",
+      "total_usd": "5829.25",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "5829.25"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "4/30/2024",
+      "document": "2001491384",
+      "total_usd": "403.41",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "403.41"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "5/7/2024",
+      "document": "2001496543",
+      "total_usd": "613015.20",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "613015.20"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "5/14/2024",
+      "document": "2001501680",
+      "total_usd": "64570.25",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "61709.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "2861.25"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "5/17/2024",
+      "document": "2001504529",
+      "total_usd": "3434.23",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "1930.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1504.23"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "6/7/2024",
+      "document": "2001519529",
+      "total_usd": "640438.82",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "640438.82"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "6/28/2024",
+      "document": "2001536192",
+      "total_usd": "798.59",
+      "allocations": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "usd": "798.59"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "7/5/2024",
+      "document": "2001539002",
+      "total_usd": "614326.37",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "614326.37"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "7/23/2024",
+      "document": "2001553242",
+      "total_usd": "2427.88",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "2427.88"
+        }
+      ]
+    },
+    {
+      "fy": 2024,
+      "date": "8/2/2024",
+      "document": "2001560809",
+      "total_usd": "7125.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "7125.00"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "8/6/2024",
+      "document": "2001564654",
+      "total_usd": "618364.67",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "618364.67"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "8/23/2024",
+      "document": "2001576731",
+      "total_usd": "3824.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "3824.00"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "9/17/2024",
+      "document": "2001591709",
+      "total_usd": "633174.50",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "633174.50"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "9/27/2024",
+      "document": "2001600638",
+      "total_usd": "7389.20",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "7389.20"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "10/4/2024",
+      "document": "2001605339",
+      "total_usd": "620951.03",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "620951.03"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "10/25/2024",
+      "document": "2001662727",
+      "total_usd": "16572.92",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "16572.92"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "10/29/2024",
+      "document": "2001664992",
+      "total_usd": "3097.08",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "3097.08"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "11/5/2024",
+      "document": "2001669959",
+      "total_usd": "645271.48",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "645271.48"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "11/26/2024",
+      "document": "2001685366",
+      "total_usd": "60969.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "60969.00"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "12/6/2024",
+      "document": "2001691564",
+      "total_usd": "630512.68",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "630512.68"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "1/7/2025",
+      "document": "2001710775",
+      "total_usd": "643558.51",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "643558.51"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "1/21/2025",
+      "document": "2001722552",
+      "total_usd": "4723.81",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "4723.81"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "2/4/2025",
+      "document": "2001730639",
+      "total_usd": "12226.40",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "13282.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "-1055.60"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "2/7/2025",
+      "document": "2001733300",
+      "total_usd": "642288.85",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "642288.85"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "2/11/2025",
+      "document": "2001736245",
+      "total_usd": "12535.25",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "12535.25"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "2/28/2025",
+      "document": "2001750279",
+      "total_usd": "3703.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "3703.00"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "3/4/2025",
+      "document": "2001751967",
+      "total_usd": "3298.75",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "3298.75"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "3/7/2025",
+      "document": "2001754734",
+      "total_usd": "591865.89",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "591865.89"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "3/14/2025",
+      "document": "2001760480",
+      "total_usd": "60968.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "60968.00"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "4/1/2025",
+      "document": "2001773697",
+      "total_usd": "2243.15",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "2243.15"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "4/4/2025",
+      "document": "2001776308",
+      "total_usd": "668412.08",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "668412.08"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "4/25/2025",
+      "document": "2001792460",
+      "total_usd": "2568.23",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "3703.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "-1134.77"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "4/29/2025",
+      "document": "2001795046",
+      "total_usd": "3430.70",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "3430.70"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "5/6/2025",
+      "document": "2001800018",
+      "total_usd": "633752.14",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "633752.14"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "5/9/2025",
+      "document": "2001803400",
+      "total_usd": "105.56",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "105.56"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "5/13/2025",
+      "document": "2001806089",
+      "total_usd": "60968.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "60968.00"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "5/30/2025",
+      "document": "2001819373",
+      "total_usd": "7969.78",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "7969.78"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "6/3/2025",
+      "document": "2001821153",
+      "total_usd": "2861.25",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "2861.25"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "6/6/2025",
+      "document": "2001824348",
+      "total_usd": "656925.43",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "656925.43"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "6/27/2025",
+      "document": "2001842484",
+      "total_usd": "1082.20",
+      "allocations": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "usd": "1082.20"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "7/8/2025",
+      "document": "2001848385",
+      "total_usd": "639510.20",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "639510.20"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "7/11/2025",
+      "document": "2001851891",
+      "total_usd": "7030.80",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "7030.80"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "7/29/2025",
+      "document": "2001865361",
+      "total_usd": "1232.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "1232.00"
+        }
+      ]
+    },
+    {
+      "fy": 2025,
+      "date": "8/1/2025",
+      "document": "2001867710",
+      "total_usd": "4718.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "4718.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "8/8/2025",
+      "document": "2001873087",
+      "total_usd": "703138.27",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "703138.27"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "8/22/2025",
+      "document": "2001882596",
+      "total_usd": "131.39",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "131.39"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "8/25/2025",
+      "document": "2001884901",
+      "total_usd": "3703.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "3703.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "9/4/2025",
+      "document": "2001891123",
+      "total_usd": "715408.94",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "715408.94"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "9/8/2025",
+      "document": "2001894184",
+      "total_usd": "1587.06",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1587.06"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "9/24/2025",
+      "document": "2001907991",
+      "total_usd": "705.36",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "705.36"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "10/6/2025",
+      "document": "2001916434",
+      "total_usd": "696290.67",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "696290.67"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "10/8/2025",
+      "document": "2001918622",
+      "total_usd": "250000.00",
+      "allocations": [
+        {
+          "department": "OTHER REQUIREMENTS",
+          "agency": "MISCELLANEOUS STATE AID",
+          "usd": "250000.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "10/15/2025",
+      "document": "2001923662",
+      "total_usd": "3183.03",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "2720.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "463.03"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "10/16/2025",
+      "document": "2001924110",
+      "total_usd": "6396.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "6396.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "11/4/2025",
+      "document": "2001936355",
+      "total_usd": "732186.46",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "732186.46"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "11/6/2025",
+      "document": "2001937983",
+      "total_usd": "1240.00",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1240.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "11/20/2025",
+      "document": "2001948269",
+      "total_usd": "5995.56",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "5995.56"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "11/25/2025",
+      "document": "2001952019",
+      "total_usd": "60203.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "60203.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "12/3/2025",
+      "document": "2001957228",
+      "total_usd": "720499.22",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "720499.22"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "12/12/2025",
+      "document": "2001963923",
+      "total_usd": "1086.00",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1086.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "1/7/2026",
+      "document": "2001978678",
+      "total_usd": "747956.38",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "747956.38"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "1/14/2026",
+      "document": "2001985810",
+      "total_usd": "7376.89",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "7376.89"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "1/26/2026",
+      "document": "2001994873",
+      "total_usd": "14328.67",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "4088.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "10240.67"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "2/3/2026",
+      "document": "2001999657",
+      "total_usd": "6180.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "6180.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "2/4/2026",
+      "document": "2002001092",
+      "total_usd": "740853.73",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "740853.73"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "2/10/2026",
+      "document": "2002005345",
+      "total_usd": "386.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "386.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "2/12/2026",
+      "document": "2002007696",
+      "total_usd": "1650.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "1650.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "2/20/2026",
+      "document": "2002012400",
+      "total_usd": "1476.00",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1476.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "3/5/2026",
+      "document": "2002021857",
+      "total_usd": "671592.67",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "671592.67"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "3/9/2026",
+      "document": "2002025095",
+      "total_usd": "1612.00",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1612.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "3/13/2026",
+      "document": "2002028378",
+      "total_usd": "60204.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "60204.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "3/17/2026",
+      "document": "2002031754",
+      "total_usd": "1522.00",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1522.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "3/23/2026",
+      "document": "2002036813",
+      "total_usd": "1594.00",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1594.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "4/7/2026",
+      "document": "2002046598",
+      "total_usd": "721762.94",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "721762.94"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "4/9/2026",
+      "document": "2002047874",
+      "total_usd": "1766.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "1766.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "4/14/2026",
+      "document": "2002052117",
+      "total_usd": "2520.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "1100.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1420.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "5/6/2026",
+      "document": "2002069433",
+      "total_usd": "685035.07",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "685035.07"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "5/7/2026",
+      "document": "2002069960",
+      "total_usd": "6083.73",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "6083.73"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "5/12/2026",
+      "document": "2002073802",
+      "total_usd": "60204.00",
+      "allocations": [
+        {
+          "department": "DEPT OF TREASURY",
+          "agency": "STATE REVENUE SHARING FUND",
+          "usd": "60204.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "5/21/2026",
+      "document": "2002081420",
+      "total_usd": "1376.00",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1376.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "5/27/2026",
+      "document": "2002084631",
+      "total_usd": "1650.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "1650.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "6/4/2026",
+      "document": "2002089639",
+      "total_usd": "6970.32",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "6970.32"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "6/5/2026",
+      "document": "2002090318",
+      "total_usd": "1672.00",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1672.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "6/9/2026",
+      "document": "2002092871",
+      "total_usd": "727040.01",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "727040.01"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "6/29/2026",
+      "document": "2002110897",
+      "total_usd": "1046.04",
+      "allocations": [
+        {
+          "department": "DEPT OF JUSTICE",
+          "agency": "OFFICE OF THE ATTORNEY GENERAL",
+          "usd": "1046.04"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "7/8/2026",
+      "document": "2002116348",
+      "total_usd": "704116.44",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "704116.44"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "7/15/2026",
+      "document": "2002122828",
+      "total_usd": "4378.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "4378.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "7/21/2026",
+      "document": "2002126880",
+      "total_usd": "500.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "500.00"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "7/29/2026",
+      "document": "2002133707",
+      "total_usd": "897.09",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "897.09"
+        }
+      ]
+    },
+    {
+      "fy": 2026,
+      "date": "8/7/2026",
+      "document": "2002139328",
+      "total_usd": "1060.00",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1060.00"
+        }
+      ]
+    },
+    {
+      "fy": 2027,
+      "date": "8/7/2026",
+      "document": "2002139654",
+      "total_usd": "822.92",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "822.92"
+        }
+      ]
+    },
+    {
+      "fy": 2027,
+      "date": "8/10/2026",
+      "document": "2002141820",
+      "total_usd": "704473.18",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "704473.18"
+        }
+      ]
+    },
+    {
+      "fy": 2027,
+      "date": "8/18/2026",
+      "document": "2002147997",
+      "total_usd": "2763.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "2763.00"
+        }
+      ]
+    },
+    {
+      "fy": 2027,
+      "date": "8/20/2026",
+      "document": "2002149939",
+      "total_usd": "5404.06",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "5404.06"
+        }
+      ]
+    },
+    {
+      "fy": 2027,
+      "date": "9/3/2026",
+      "document": "2002159530",
+      "total_usd": "976.00",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "976.00"
+        }
+      ]
+    },
+    {
+      "fy": 2027,
+      "date": "9/10/2026",
+      "document": "2002163946",
+      "total_usd": "653750.93",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "653750.93"
+        }
+      ]
+    },
+    {
+      "fy": 2027,
+      "date": "10/5/2026",
+      "document": "2002183632",
+      "total_usd": "612715.74",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "612715.74"
+        }
+      ]
+    },
+    {
+      "fy": 2027,
+      "date": "10/20/2026",
+      "document": "2002194349",
+      "total_usd": "3200.00",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "1220.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "1980.00"
+        }
+      ]
+    },
+    {
+      "fy": 2027,
+      "date": "11/5/2026",
+      "document": "2002205141",
+      "total_usd": "620667.49",
+      "allocations": [
+        {
+          "department": "EXECUTIVE DEPARTMENT",
+          "agency": "LA COMM LAW ENFORCE ADM CRM JS",
+          "usd": "4838.00"
+        },
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "615829.49"
+        }
+      ]
+    },
+    {
+      "fy": 2027,
+      "date": "11/9/2026",
+      "document": "2002207298",
+      "total_usd": "13372.45",
+      "allocations": [
+        {
+          "department": "DEPT OF PUBLIC SAFETY AND CORRECTIONS",
+          "agency": "LOC HOUSING ST ADULT OFFENDERS",
+          "usd": "13372.45"
+        }
+      ]
+    }
+  ],
+  "selected_statement_E": [
+    {
+      "year": 2022,
+      "source_url": "https://app.lla.state.la.us/PublicReports.nsf/0/DAB9B4A0FEF8DFE986258949007F2B7C/$FILE/00000A30.pdf",
+      "source_sha256": "4b8431e2b657d8e5c39aeebde81cfa4d0c9e2190fefa3e2b30641749cd0b66ed",
+      "source_pdf_page": 16,
+      "identified_revenue": 9020779,
+      "current_expense": 4796411,
+      "capital": 449603,
+      "debt": 1058824,
+      "all_correctional_expense": 6304838
+    },
+    {
+      "year": 2023,
+      "source_url": "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/$FILE/00003331.pdf",
+      "source_sha256": "4739d256a2ba95dfbef4209406ca8d67973db9a16bc4655408db3f6023be1f49",
+      "source_pdf_page": 17,
+      "identified_revenue": 9109703,
+      "current_expense": 8347903,
+      "capital": 184075,
+      "debt": 1057683,
+      "all_correctional_expense": 9589661
+    },
+    {
+      "year": 2024,
+      "source_url": "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf",
+      "source_sha256": "21f4e5c91a82c4438c89680eaac3947a96b7dea1f06c1cd1ab329ae1a4cc6e2b",
+      "source_pdf_page": 17,
+      "identified_revenue": 8896977,
+      "current_expense": 10540601,
+      "capital": 44618,
+      "debt": 533926,
+      "all_correctional_expense": 11119145
+    },
+    {
+      "year": 2025,
+      "source_url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250032APPP-DS3RNS",
+      "source_sha256": "aca8a39f6608d69787284fed210b02e5fe88008186aefee52b52d97ff0e3c7c2",
+      "source_pdf_page": 16,
+      "identified_revenue": 10313972,
+      "current_expense": 9607540,
+      "capital": 5000,
+      "debt": 719593,
+      "all_correctional_expense": 10332133
+    }
+  ]
+}

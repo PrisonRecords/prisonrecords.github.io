@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_la_salle_parish_jail,La Salle Parish Jail,LaSalle,DOC_named_local_facility_or_program,SITE_ab731331,[],0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.

@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_concordia_parish_jail,Concordia Parish Jail,Concordia,DOC_named_local_facility_or_program,SITE_c0602236,[],1,Correct Solutions,0,"Provider-specific contract/settlement, itemized vendor AP and source bank reconciliation."

@@ -1,0 +1,5 @@
+# Owner and operator — dated inspection
+
+ICE’s June 2023 inspection identified LaSalle Management as owner and operator of the correctional center. The earlier signed agreement identifies Jackson Correctional Center LLC as the property-owning counterparty, represented by William K. McConnell. A dated deed and management agreement would resolve how the inspection’s label maps to the legal title holder. The state lists the center and transitional work program separately. [Inspection, facility overview](https://www.ice.gov/doclib/foia/odo-compliance-inspections/jacksonParishCorrCntr_JonesboroLA_Jun13-15_2023.pdf#page=4) · [Executed agreement, p. 1](https://s3.documentcloud.org/documents/28538083/jpso-agreement-lasalle-mgmt-second-amended-restated.pdf#page=1) · [State directory](https://doc.la.gov/location/jackson-parish/).
+
+[Matching evidence folder](../../../../../../Parishes/Jackson%20Parish/Jackson%20Correctional%20Center%20Transitional%20Work%20Program/Operating%20entity%20and%20ownership/Owner%20and%20operator%20%E2%80%94%20dated%20inspection/README.md)

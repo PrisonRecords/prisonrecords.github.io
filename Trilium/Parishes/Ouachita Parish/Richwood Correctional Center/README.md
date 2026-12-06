@@ -1,0 +1,28 @@
+# Richwood Correctional Center
+
+Known site ID: SITE_8a446830
+
+## What the records establish
+
+DHS OIG found over $8.5 million paid for unused capacity. The contract paid for 677 beds at $95 per day and $55 for each occupied bed above the minimum. Occupancy fell below the guarantee in 10 of the 12 months reviewed. [PDF p. 20, printed p. 17](https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=20)
+
+[All documented relationships for this parish](../../../../Parishes/Ouachita%20Parish/Review%20checklist/Facility%20relationships.md)
+
+[Matching evidence folder](../../../../Parishes/Ouachita%20Parish/Richwood%20Correctional%20Center/README.md)
+
+## Evidence files
+
+- [Facility records.csv](../../../../Parishes/Ouachita%20Parish/Richwood%20Correctional%20Center/Facility%20records.csv) · 1 data rows
+
+| Facility | Record type | Site ID | Historical operator observations | Service observations | State posting groups |
+|---|---|---|---|---|---|
+| Richwood Correctional Center | TWP_named_program | SITE_8a446830 | [{"entity": "ORG_lasalle_corrections_llc", "name": "LaSalle Corrections, LLC", "date": "2015 report snapshot", "source": "LLA2016_TWP", "page": 55}] | 6 | 0 |
+
+## Child notes
+
+- [Commissary and inmate accounts](Commissary%20and%20inmate%20accounts/README.md)
+- [Contracts](Contracts/README.md)
+- [Evidence gaps](Evidence%20gaps/README.md)
+- [Finances](Finances/README.md)
+- [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
+- [Service providers](Service%20providers/README.md)

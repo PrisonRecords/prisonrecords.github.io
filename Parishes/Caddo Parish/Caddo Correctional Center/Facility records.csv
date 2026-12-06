@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_caddo_correctional_center,Caddo Correctional Center,Caddo,DOC_named_local_facility_or_program,SITE_7b18d4e0,[],1,City Tele Coin,0,"Provider-specific contract/settlement, itemized vendor AP and source bank reconciliation."

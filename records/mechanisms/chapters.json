@@ -1,9 +1,9 @@
 {
   "version": "2026-12-05",
   "graph": {
-    "cards": 709,
-    "edges": 1200,
-    "routes": 92,
+    "cards": 1083,
+    "edges": 1542,
+    "routes": 132,
     "ledger": 4887
   },
   "chapters": [

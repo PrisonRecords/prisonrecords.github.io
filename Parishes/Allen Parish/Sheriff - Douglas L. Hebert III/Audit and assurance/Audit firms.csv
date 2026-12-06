@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Allen Parish Sheriff,FY2025,DEROUEN,"Steven M. DeRouen & Associates, LLC",VISUALLY_VERIFIED_AUDIT_REPORT_HEADER,PDF 4,[retained source; see record ID/hash],28d4a80ae40628c0b1ea37c38d715da5964530f0ddfe26101c0a3e25ba03220b,57802,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

@@ -1,0 +1,26 @@
+# Catahoula Parish
+
+**Sheriff:** Toney Edwards
+
+LaSalle historical; sheriff acquisition and audit trail retained
+
+Candidate scope; local and relevant state facilities are retained. [Official sheriff directory](https://lsa.org/sheriffs-directory/).
+
+## Dated public accounts
+
+The financial relationship changes over time. The sheriff first served as an intermediary for ICE payments, later recorded the center's assets, and now reports its housing and service revenue in public accounts. The audits also identify when spending left too little cash set aside to cover inmate balances.
+
+[Read the dated figures and the original source pages](Fund%20findings.md).
+
+## Open the evidence
+
+- [Facility inventory.csv](Facility%20inventory.csv)
+- [Catahoula Correctional Center](Catahoula%20Correctional%20Center/README.md)
+- [Catahoula Parish Jail](Catahoula%20Parish%20Jail/README.md)
+- [LLCs and providers](LLCs%20and%20providers/README.md)
+- [Other relevant records](Other%20relevant%20records/README.md)
+- [Sheriff - Toney Edwards](Sheriff%20-%20Toney%20Edwards/README.md)
+
+[Review checklist](Review%20checklist/README.md) · [Item register](Review%20checklist/Item%20register.csv) · [Evidence tables](Review%20checklist/Evidence%20tables.md)
+
+[What the accounts show: amounts, dates and source pages](Fund%20findings.md)

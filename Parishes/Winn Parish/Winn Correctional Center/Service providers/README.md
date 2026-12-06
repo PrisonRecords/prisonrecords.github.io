@@ -1,0 +1,54 @@
+# Service providers
+
+- LaSalle Corrections | Food service | 2025-01-14 to 16 | https://www.ice.gov/doclib/foia/odo-compliance-inspections/winnCorrCntr_WinnfieldLA_Jan14-16_2025.pdf | Facility overview, printed p. 4
+- LaSalle Corrections | Medical care | 2025-01-14 to 16 | https://www.ice.gov/doclib/foia/odo-compliance-inspections/winnCorrCntr_WinnfieldLA_Jan14-16_2025.pdf | Facility overview, printed p. 4
+- Correct Commissary | Commissary | 2025-01-14 to 16 | https://www.ice.gov/doclib/foia/odo-compliance-inspections/winnCorrCntr_WinnfieldLA_Jan14-16_2025.pdf | Facility overview, printed p. 4
+- Correct Commissary | Food service | 2021-08-17 to 19 | https://www.ice.gov/doclib/foia/odo-compliance-inspections/2021-WinnCC-WinnfieldLA-Aug-2021.pdf | Facility overview, printed p. 4
+- LaSalle Management | Medical care | 2021-08-17 to 19 | https://www.ice.gov/doclib/foia/odo-compliance-inspections/2021-WinnCC-WinnfieldLA-Aug-2021.pdf | Facility overview, printed p. 4
+- Correct Commissary | Commissary | 2021-08-17 to 19 | https://www.ice.gov/doclib/foia/odo-compliance-inspections/2021-WinnCC-WinnfieldLA-Aug-2021.pdf | Facility overview, printed p. 4
+- Tech Friends | Tablet service | 2024-01-11 snapshot | https://www.ice.gov/doclib/detention/tabletLOPinitiative.pdf | PDF 1
+- T-NETIX Inc / Securus reporting account | Telephone commission | 2014-11 | https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf | PDF3 facility WINN
+- T-NETIX Inc / Securus reporting account | Telephone commission | 2014-10 | https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf | PDF6 facility WINN
+- T-NETIX Inc / Securus reporting account | Telephone commission | 2014-09 | https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf | PDF9 facility WINN
+- T-NETIX Inc / Securus reporting account | Telephone commission | 2014-08 | https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf | PDF12 facility WINN
+- T-NETIX Inc / Securus reporting account | Telephone commission | 2014-07 | https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf | PDF15 facility WINN
+- T-NETIX Inc / Securus reporting account | Telephone commission | 2014-06 | https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf | PDF18 facility WINN
+- T-NETIX Inc / Securus reporting account | Telephone commission | 2014-05 | https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf | PDF21 facility WINN
+- T-NETIX Inc / Securus reporting account | Telephone commission | 2014-04 | https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf | PDF25 facility WINN
+- T-NETIX Inc / Securus reporting account | Telephone commission | 2014-03 | https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf | PDF28 facility WINN
+- T-NETIX Inc / Securus reporting account | Telephone commission | 2014-02 | https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf | PDF31 facility WINN
+- Correct Solutions | Telephone calls | 2021 phone rate survey | https://www.prisonpolicy.org/phones/appendices2022_3.html | Appendix 3, HTML row 1271
+
+## Open the evidence
+
+- [Dated service observations.csv](Dated%20service%20observations.csv)
+
+## Documented relationships
+
+**2025-01-14 to 16.** LaSalle Corrections is identified for food service at Winn Correctional Center. The record establishes a service role for the cited period. [Facility overview, printed p. 4](https://www.ice.gov/doclib/foia/odo-compliance-inspections/winnCorrCntr_WinnfieldLA_Jan14-16_2025.pdf)
+
+**Record needed.** Executed service contract, applicable rates, revenue shares and remittance. Custodian: Facility contracting authority and named provider.
+
+**2025-01-14 to 16.** LaSalle Corrections is identified for medical care at Winn Correctional Center. The record establishes a service role for the cited period. [Facility overview, printed p. 4](https://www.ice.gov/doclib/foia/odo-compliance-inspections/winnCorrCntr_WinnfieldLA_Jan14-16_2025.pdf)
+
+**Record needed.** Executed service contract, applicable rates, revenue shares and remittance. Custodian: Facility contracting authority and named provider.
+
+**2025-01-14 to 16.** Correct Commissary is identified for commissary at Winn Correctional Center. The record establishes a service role for the cited period. [Facility overview, printed p. 4](https://www.ice.gov/doclib/foia/odo-compliance-inspections/winnCorrCntr_WinnfieldLA_Jan14-16_2025.pdf)
+
+**Record needed.** Executed service contract, applicable rates, revenue shares and remittance. Custodian: Facility contracting authority and named provider.
+
+**2021-08-17 to 19.** Correct Commissary is identified for food service at Winn Correctional Center. The record establishes a service role for the cited period. [Facility overview, printed p. 4](https://www.ice.gov/doclib/foia/odo-compliance-inspections/2021-WinnCC-WinnfieldLA-Aug-2021.pdf)
+
+**Record needed.** Executed service contract, applicable rates, revenue shares and remittance. Custodian: Facility contracting authority and named provider.
+
+**2021-08-17 to 19.** LaSalle Management is identified for medical care at Winn Correctional Center. The record establishes a service role for the cited period. [Facility overview, printed p. 4](https://www.ice.gov/doclib/foia/odo-compliance-inspections/2021-WinnCC-WinnfieldLA-Aug-2021.pdf)
+
+**Record needed.** Executed service contract, applicable rates, revenue shares and remittance. Custodian: Facility contracting authority and named provider.
+
+**2021-08-17 to 19.** Correct Commissary is identified for commissary at Winn Correctional Center. The record establishes a service role for the cited period. [Facility overview, printed p. 4](https://www.ice.gov/doclib/foia/odo-compliance-inspections/2021-WinnCC-WinnfieldLA-Aug-2021.pdf)
+
+**Record needed.** Executed service contract, applicable rates, revenue shares and remittance. Custodian: Facility contracting authority and named provider.
+
+**2024-01-11 snapshot.** Tech Friends is identified for tablet service at Winn Correctional Center. The record establishes a service role for the cited period. [PDF 1](https://www.ice.gov/doclib/detention/tabletLOPinitiative.pdf)
+
+**Record needed.** Executed service contract, applicable rates, revenue shares and remittance. Custodian: Facility contracting authority and named provider.

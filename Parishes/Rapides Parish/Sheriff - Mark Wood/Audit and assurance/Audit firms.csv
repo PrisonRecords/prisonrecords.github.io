@@ -1,0 +1,2 @@
+entity,period,firm_id,firm,status,locator,report_source,source_sha256,verified_broad_gf_cost,verified_broad_jail_cost,limit
+Rapides Parish Sheriff,FY2025,PAYNE,"Payne, Moore & Herrington, LLP",NAMED_AUDIT_FIRM_TEXT,PDF 4,[retained source; see record ID/hash],bed89f8f57c4ef1f14d8ab2f2580cd1afbb17929018c3390a0ca8a09ff5222c0,,,"Audit firm identity, not vendor payment or separate management scope. Unnamed broad expense categories cannot be attributed to the auditor."

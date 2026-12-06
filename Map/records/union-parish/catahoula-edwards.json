@@ -1,0 +1,751 @@
+{
+  "filer": "Toney Jeff Edwards",
+  "office": "Sheriff, Catahoula Parish",
+  "campaign_filer": 3699,
+  "disclosure_year": 2025,
+  "interests": [
+    {
+      "name": "Saso LLC",
+      "interest_percent": 100,
+      "description": "Hunting land / CRP",
+      "income_description": "CRP annual rental"
+    },
+    {
+      "name": "Toney’s Lawn Mowing Service",
+      "interest_percent": 100,
+      "description": "Mowing and lawn care",
+      "legal_form": null
+    }
+  ],
+  "schedule_H_aggregate_usd": [
+    10000,
+    49999
+  ],
+  "filings": [
+    {
+      "id": "PFD26006155A1",
+      "url": "https://ethics.la.gov/PFDisclosure/PFD26006155A1/EthicsDisclosureDownload.pdf#page=3",
+      "page": 3,
+      "sha256": "37f0440bcf0329bd049b652fbf1dd671bc6a0ac7563f399dd790dd58a5948e9a"
+    },
+    {
+      "id": "PFD26006155",
+      "url": "https://ethics.la.gov/PFDisclosure/PFD26006155/EthicsDisclosureDownload.pdf#page=3",
+      "page": 3,
+      "sha256": "fa10b589bebc8762c68e600ec2046452d46af6051e13c1a948a996dec4d2f21b"
+    },
+    {
+      "id": "PFD25005613A1",
+      "url": "https://ethics.la.gov/PFDisclosure/PFD25005613A1/EthicsDisclosureDownload.pdf#page=3",
+      "page": 3,
+      "sha256": "c52b3ff18c6b47218c3b56852cf9c2dbf6a9894053daaa151747650c292a41e5"
+    },
+    {
+      "id": "PFD25005613",
+      "url": "https://ethics.la.gov/PFDisclosure/PFD25005613/EthicsDisclosureDownload.pdf#page=3",
+      "page": 3,
+      "sha256": "32b1020270d26c1d653ec14eb17c16fa22431c95ebbe4a59fba9a2a926819d12"
+    }
+  ],
+  "individual_income": {
+    "id": "PFD26006155A1",
+    "url": "https://ethics.la.gov/PFDisclosure/PFD26006155A1/EthicsDisclosureDownload.pdf#page=9",
+    "page": 9,
+    "sha256": "37f0440bcf0329bd049b652fbf1dd671bc6a0ac7563f399dd790dd58a5948e9a"
+  },
+  "comparison": "The amended 2024 Schedule B lists only mowing. Both 2025 Schedule B versions list both interests. Schedule H in the August amendment adds mowing to the rental entry.",
+  "campaign_contributions_selected": [
+    {
+      "id": "LA-78742",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-78742.pdf#page=5",
+      "page": 5,
+      "sha256": "6f343aea88daea1d80c863a8743a27ce67ba475126bd033e341edf74f685cbe5",
+      "donor_as_reported": "Catahoula Correction Center",
+      "usd": 2500,
+      "date": "02/27/2019",
+      "reported_business_location": "192 Bastille Lane, Ruston"
+    },
+    {
+      "id": "LA-83120",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-83120.pdf#page=4",
+      "page": 4,
+      "sha256": "c00af99f3bed5e2e9d44fbfac340604d99c05bc8bf10095697844717279d0b5c",
+      "donor_as_reported": "LaSalle Management",
+      "usd": 2500,
+      "date": "10/14/2019",
+      "reported_business_location": "192 Bastille Lane, Ruston"
+    },
+    {
+      "id": "LA-108558",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-108558.pdf#page=4",
+      "page": 4,
+      "sha256": "c82a69c700ac57755123232880827a6c997e816425fc835a3c7e4525fcf5c331",
+      "donor_as_reported": "Correct Solutions Group",
+      "usd": 1000,
+      "date": "07/14/2022",
+      "reported_business_location": "182 Bastille Lane, Ruston"
+    },
+    {
+      "id": "LA-108558",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-108558.pdf#page=4",
+      "page": 4,
+      "sha256": "c82a69c700ac57755123232880827a6c997e816425fc835a3c7e4525fcf5c331",
+      "donor_as_reported": "Inmate Financial Services",
+      "usd": 2500,
+      "date": "09/12/2022"
+    },
+    {
+      "id": "LA-112701",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-112701.pdf#page=4",
+      "page": 4,
+      "sha256": "434c03644d84ce1583d05556de2f8dbb0da187bde67bc12ddfbb7808c4aaae6d",
+      "donor_as_reported": "Britt’s Distributing, LLC",
+      "usd": 2500,
+      "date": "05/08/2023"
+    },
+    {
+      "id": "LA-112701",
+      "url": "https://eap.ethics.la.gov/CFSearch/LA-112701.pdf#page=5",
+      "page": 5,
+      "sha256": "434c03644d84ce1583d05556de2f8dbb0da187bde67bc12ddfbb7808c4aaae6d",
+      "donor_as_reported": "City Tele-Coin Company, Inc.",
+      "usd": 2500,
+      "date": "06/13/2023"
+    }
+  ],
+  "scope": "The office and the campaign are separate from personal business interests. No prison payment or labor assignment to either business established. The mowing service legal form is unverified.",
+  "filing_changes": [
+    {
+      "year": 2024,
+      "original": {
+        "id": "PFD25005613",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD25005613/EthicsDisclosureDownload.pdf#page=9",
+        "page": 9,
+        "sha256": "32b1020270d26c1d653ec14eb17c16fa22431c95ebbe4a59fba9a2a926819d12"
+      },
+      "amended": {
+        "id": "PFD25005613A1",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD25005613A1/EthicsDisclosureDownload.pdf#page=9",
+        "page": 9,
+        "sha256": "c52b3ff18c6b47218c3b56852cf9c2dbf6a9894053daaa151747650c292a41e5"
+      },
+      "change": "Schedule H changed from N/A to mowing income below $10,000. Schedule B lists mowing in both."
+    },
+    {
+      "year": 2024,
+      "original": {
+        "id": "PFD25005613",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD25005613/EthicsDisclosureDownload.pdf#page=12",
+        "page": 12,
+        "sha256": "32b1020270d26c1d653ec14eb17c16fa22431c95ebbe4a59fba9a2a926819d12"
+      },
+      "amended": {
+        "id": "PFD25005613A1",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD25005613A1/EthicsDisclosureDownload.pdf#page=12",
+        "page": 12,
+        "sha256": "c52b3ff18c6b47218c3b56852cf9c2dbf6a9894053daaa151747650c292a41e5"
+      },
+      "change": "Schedule K changed from N/A to a July 23, 2024 land transaction above $100,000. Parcel link to SASO unresolved."
+    },
+    {
+      "year": 2025,
+      "original": {
+        "id": "PFD26006155",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD26006155/EthicsDisclosureDownload.pdf#page=9",
+        "page": 9,
+        "sha256": "fa10b589bebc8762c68e600ec2046452d46af6051e13c1a948a996dec4d2f21b"
+      },
+      "amended": {
+        "id": "PFD26006155A1",
+        "url": "https://ethics.la.gov/PFDisclosure/PFD26006155A1/EthicsDisclosureDownload.pdf#page=9",
+        "page": 9,
+        "sha256": "37f0440bcf0329bd049b652fbf1dd671bc6a0ac7563f399dd790dd58a5948e9a"
+      },
+      "change": "Mowing added to CRP rental. Aggregate range unchanged."
+    }
+  ],
+  "fsa": {
+    "url": "https://www.fsa.usda.gov/sites/default/files/2025-01/state%20ia-mi.foia_.na_.pmt24.final_.dt25002.xlsx",
+    "sha256": "2fac5ffe0d896c36057ee880b78ee1dbcb9acb7255cd2efa31e6fe5c2bbc18e1",
+    "row": 411713,
+    "payee": "SASO LLC",
+    "parish": "Catahoula",
+    "date": "2024-10-09",
+    "usd": 1027,
+    "program_code": 3132,
+    "program": "CRP annual rental",
+    "accounting_program_year": 2010,
+    "match": "Payee name, mailing details and program agree with the 2025 disclosure. No unique identifier or proof of ownership on the payment date.",
+    "comparison_url": "https://www.fsa.usda.gov/sites/default/files/2026-02/state%20la-mn.foia_.na_.pmt25.finaldt25365.xlsx",
+    "comparison_sha256": "2e5b045ecd3ed2d951c609a8bf8b9278d077098aae37f779699a8e0e30c341f8",
+    "comparison": "No matching SASO LLC payee identified in Louisiana in this 2025 file."
+  },
+  "sheriff_reports": {
+    "72241048": {
+      "url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72241048APPP-DCFJV7",
+      "locator": "PDF pp. 9, 13, 19, 30, 63",
+      "sha256": "21f4e5c91a82c4438c89680eaac3947a96b7dea1f06c1cd1ab329ae1a4cc6e2b"
+    },
+    "72250032": {
+      "url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250032APPP-DS3RNS",
+      "locator": "Statements A, G and H, prior finding 2024-2 and procedure 16",
+      "sha256": "aca8a39f6608d69787284fed210b02e5fe88008186aefee52b52d97ff0e3c7c2"
+    },
+    "72254414": {
+      "url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72254414APPP-DSGQWX",
+      "locator": "PDF p. 6, procedure 18",
+      "sha256": "907a811317f19f7758cf84b412a99cc95cc39d09887d9f11465c9f139f7bd09b"
+    },
+    "2022": {
+      "url": "https://app.lla.state.la.us/PublicReports.nsf/0/DAB9B4A0FEF8DFE986258949007F2B7C/%24FILE/00000A30.pdf",
+      "locator": "PDF pages 12, 18, 19",
+      "sha256": "4b8431e2b657d8e5c39aeebde81cfa4d0c9e2190fefa3e2b30641749cd0b66ed"
+    },
+    "2023": {
+      "url": "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/%24FILE/00003331.pdf",
+      "locator": "PDF pages 13, 15, 19, 20",
+      "sha256": "4739d256a2ba95dfbef4209406ca8d67973db9a16bc4655408db3f6023be1f49"
+    },
+    "72243926": {
+      "url": "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72243926APPP-DCFJV5",
+      "locator": "PDF pages 4–6",
+      "sha256": "dc12643700944ad7f9b947124a3e248259204d8c637cc1c7004e0a94d9864b9f"
+    }
+  },
+  "commissary_balances_usd": [
+    {
+      "june_30": 2022,
+      "office_receivable": 858683,
+      "commissary_payable": 858684,
+      "statement_g_total": 948026,
+      "statement_h_total": 948026,
+      "source": "2022"
+    },
+    {
+      "june_30": 2023,
+      "office_receivable": 931060,
+      "commissary_payable": 1011129,
+      "statement_g_total": 1081672,
+      "statement_h_total": 1055389,
+      "held_for_others": 70543,
+      "source": "2023"
+    },
+    {
+      "june_30": 2024,
+      "cash": 39156,
+      "due_from_sheriff": 89945,
+      "held_for_others": 129101,
+      "source": "72241048"
+    },
+    {
+      "june_30": 2025,
+      "cash": 283585,
+      "due_to_sheriff": 197041,
+      "held_for_others": 86544,
+      "source": "72250032"
+    }
+  ],
+  "balance_analysis": "2025 commissary additions $1,773,564 less disbursements $1,619,080 increased the closing balance by $154,484. Amounts due to the office rose from zero to $197,041 and amounts held for others fell $42,557. The prior $89,945 receivable also went to zero. The $286,986 swing in signed interfund balances is not a payment.",
+  "labor_sources": [
+    "https://law.justia.com/cases/louisiana/third-circuit-court-of-appeal/2015/ca-14-1034.html",
+    "https://www.legis.la.gov/legis/LawPrint.aspx?d=79305",
+    "https://www.legis.la.gov/legis/Law.aspx?d=1016254"
+  ],
+  "commissary_checks_usd": {
+    "fy2023_opening": 948026,
+    "additions": 1506608,
+    "disbursements": 1399245,
+    "closing_H": 1055389,
+    "closing_G": 1081672,
+    "fy2024_opening_H": 1109318,
+    "fy2024_additions": 1697648,
+    "fy2024_disbursements": 2677865,
+    "fy2024_closing": 129101,
+    "interfund_difference_2023": 80069,
+    "G_minus_H": 26283,
+    "next_open_minus_H": 53929,
+    "next_open_minus_G": 27646,
+    "interpretation": "Overlapping comparisons. Do not sum. No payee is identified by these differences."
+  },
+  "authority_sources": [
+    {
+      "url": "https://uppj.org/wp-content/uploads/2020/09/August-10th-2017-DC-Commission-Minutes.pdf#page=2",
+      "sha256": "b1917c2bd6b93fc70658c9a0e3919fb6a8d3daa2f0355c0eae5b6319e12092dd"
+    },
+    {
+      "url": "https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000014_P00001_CatahoulaParish_HarrisonburgLA.pdf#page=3",
+      "sha256": "2946943db26e7c5ac3028300548645b910c6a25905f1b2084b210849b8fadfdf"
+    }
+  ],
+  "vendor_sources": {
+    "current_portal": "https://catahoulaso.com/catahoula-correctional-center/",
+    "reporting": "https://louisianavoice.com/2024/05/17/inmate-killings-and-beatings-questionable-expenditures-deputy-firings-seem-to-be-the-norm-for-catahoula-parish-s-o/",
+    "scope": "The sheriff links to inmatefinancial.com. Louisiana Voice describes a Britt supply relationship in May 2024. No signed FY24 Catahoula supply agreement or vendor settlement obtained."
+  },
+  "official_role": {
+    "budget": "FY24 PDF pp. 22 and 50. Sheriff administers jail system and controls budget by expenditure object.",
+    "corrective_action": "FY24 PDF pp. 67–68. Edwards is the named contact for findings 1 through 6. FY25 pp. 64–65 list him for findings 1 through 5.",
+    "ice": "Signed P00002 covering temporary phone billing, pp. 3–4.",
+    "salary_usd": {
+      "FY24": 189533,
+      "FY25": 219379
+    },
+    "scope": "Agency head schedules on FY24 p. 57 and FY25 p. 55. No commissary source assigned."
+  },
+  "fy24_disbursements": {
+    "opening": 1109318,
+    "additions": 1697648,
+    "deductions": 2677865,
+    "closing": 129101,
+    "net_drawdown": 980217,
+    "source": "Statement H, PDF p. 20. Custodial accrual accounting p. 24.",
+    "identified_payees_from_statement_H": null,
+    "combined_phone_commissary_governmental_revenue": 845057,
+    "source_limit": "Statement E, PDF p. 17 combines services and uses a separate reporting boundary. Do not subtract this revenue from custodial deductions."
+  },
+  "office_controls": {
+    "fy24": {
+      "missing_purpose_sample": [
+        4,
+        25
+      ],
+      "old_checks": 14147,
+      "old_deposits": 52487,
+      "source_pages": [
+        64,
+        65,
+        67,
+        68
+      ]
+    },
+    "fy25": {
+      "missing_purpose_sample": [
+        5,
+        25
+      ],
+      "old_checks": 14147,
+      "old_deposits": 52487,
+      "source_pages": [
+        62,
+        63,
+        64,
+        65,
+        67,
+        68,
+        69
+      ]
+    },
+    "scope": "Department-wide findings. The instruments, account and payees are not specified by these totals."
+  },
+  "expense_comparison": {
+    "fy24_other_by_function": [
+      906891,
+      3534241
+    ],
+    "fy24_operating_services_and_other": [
+      1599837,
+      2841295
+    ],
+    "fy25_other_by_function": [
+      1109095,
+      4858411
+    ],
+    "fy25_operating_services_and_other": [
+      5911263,
+      0
+    ],
+    "fy25_adjustment": 56243,
+    "scope": "Governmental Statement E and Schedule 1, both functions combined. FY25 gap equals note 18 adjustment in amount. Account attribution requires the journal."
+  },
+  "campaign_comparison": [
+    {
+      "parish": "Catahoula",
+      "filings": [
+        {
+          "name": "Toney Edwards",
+          "donor": "INMATE FINANCIAL SERVICES",
+          "date": "09/12/2022",
+          "usd": 2500,
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-108558.pdf#page=4",
+          "page": 4,
+          "sha256": "c82a69c700ac57755123232880827a6c997e816425fc835a3c7e4525fcf5c331"
+        },
+        {
+          "name": "Toney Edwards",
+          "donor": "BRITT'S DISTRIBUTING, LLC",
+          "date": "05/08/2023",
+          "usd": 2500,
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-112701.pdf#page=4",
+          "page": 4,
+          "sha256": "434c03644d84ce1583d05556de2f8dbb0da187bde67bc12ddfbb7808c4aaae6d"
+        }
+      ]
+    },
+    {
+      "parish": "Avoyelles",
+      "filings": [
+        {
+          "name": "David Dauzat",
+          "donor": "INMATE FINANCIAL SERVICES, LLC",
+          "date": "10/25/2022",
+          "usd": 2500,
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-107753.pdf#page=4",
+          "page": 4,
+          "sha256": "4d186abf7aa61a44cea248c25e44ff4075a5ef04732215c74e54b8dcacfbe83f"
+        },
+        {
+          "name": "David Dauzat",
+          "donor": "BRITT'S DISTRIBUTING, LLC",
+          "date": "06/16/2023",
+          "usd": 2500,
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-112048.pdf#page=4",
+          "page": 4,
+          "sha256": "19e6e4d730e8be49ee73f5cf1f1213f5a07d7cb0aed9827bb426b09edbcb4aea"
+        }
+      ]
+    },
+    {
+      "parish": "Caldwell",
+      "filings": [
+        {
+          "name": "William Clay Bennett",
+          "donor": "INMATE FINANCIAL SERVICE OF LA, LLC",
+          "date": "12/08/2022",
+          "usd": 2500,
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-108823.pdf#page=4",
+          "page": 4,
+          "sha256": "485a0087da0bed1f19daf6a89298646d560b519824023ec7f6e65796e7c3ce3e"
+        },
+        {
+          "name": "William Clay Bennett",
+          "donor": "BRITT'S DISTRIBUTING, LLC",
+          "date": "07/13/2023",
+          "usd": 2500,
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-112838.pdf#page=4",
+          "page": 4,
+          "sha256": "8f3e548dfc4106d6155ed245129d8a6a84d4ac8d056b1204e7ced85d7334d95b"
+        }
+      ]
+    },
+    {
+      "parish": "Richland",
+      "filings": [
+        {
+          "name": "Gary Gilley",
+          "donor": "INMATE FINANCIAL SERVICES OF LA,  LLC",
+          "date": "10/17/2022",
+          "usd": 2500,
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-108519.pdf#page=4",
+          "page": 4,
+          "sha256": "58d856e2ed10c5208e4ca36c481cabb08ff27ef4728254cf455b1ee151a620de"
+        },
+        {
+          "name": "Gary Gilley",
+          "donor": "BRITTS DISTRIBUTION",
+          "date": "07/10/2023",
+          "usd": 2500,
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-112521.pdf#page=4",
+          "page": 4,
+          "sha256": "ede9aa45cfbe0e114ae0d9405cb838ed5c41a1d97082f3e72eb8e36cb4b07f75"
+        }
+      ]
+    }
+  ],
+  "comparison_scope": "Selected campaigns with a $2,500 Inmate Financial Services name in 2022 and a $2,500 Britt distributing name in 2023. Spelling and entity suffixes vary by filing. Includes the Edwards pair already counted above.",
+  "work_release": {
+    "fy24_projected_60_places_usd": [
+      415800,
+      457000,
+      361920
+    ],
+    "fy24_annual_program_count": 28,
+    "fy25_annual_program_count": 16,
+    "scope": "FY24 Note 18 and TWP procedure 14. Annual counts differ from simultaneous capacity. The projection is not actual income."
+  },
+  "four_parish_trace": {
+    "sources": {
+      "avoy22": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/9C471A1B3CF696DD862588FC0058DEA2/%24FILE/00000126.pdf",
+        "sha256": "80cea34515bd3ef9156e97cc9754e3a435d75f2efa4f7157981f2fb880d7c773",
+        "pages": 86
+      },
+      "avoy23": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/37901ADAC2DECA3F86258A7C007404CB/%24FILE/000035FD.pdf",
+        "sha256": "364613ea75ec3ff66829de39ec1b6a76f86fa616ff0dd6f2f0e7d8f55ecd52f4",
+        "pages": 86
+      },
+      "avoy24": {
+        "url": "https://app.lla.la.gov/publicreports.nsf/0/2552a85b64a89ebe86258bfc0051d6be/%24file/000067cb.pdf",
+        "sha256": "8c0a99f6fe091bff2125a300f77f73887b1041653371fb2061d4892542ebae24",
+        "pages": 86
+      },
+      "avoy25": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/b7a1874ca1d3b98886258dda0055709e/%24file/0000a45f.pdf",
+        "sha256": "44b85b832ff3eab420a9c50e1d6fde8b84bbeb7d88dbb1c58a7ae8e0851abb52",
+        "pages": 88
+      },
+      "cald24": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/da93eb74de60550d86258c67005ddef3/%24file/0000734f.pdf",
+        "sha256": "4e011b2c4cc58bea195c56936d638eb0d20e8a6be56379cb247c9fb3bd70f684",
+        "pages": 76
+      },
+      "cald25": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/7366a297e6dea63186258ddb004f4c95/%24file/0000a52f.pdf",
+        "sha256": "e98d5f13a68138627b8aae10e92c38de6ed1b5eee585beccd5854468fee2c80f",
+        "pages": 74
+      },
+      "rich24": {
+        "url": "https://app.lla.la.gov/publicreports.nsf/0/23425ba1c5395c5886258c21006f2d87/%24file/00006b4e.pdf",
+        "sha256": "c9b2fe45f6c227b497ce06ed585c440d0a681ad5d311f93efeec34a963aafd34",
+        "pages": 87
+      },
+      "rich25": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/27fe5a2bb0391df786258da9005db482/%24file/00009d16.pdf",
+        "sha256": "5658b52b5f020535a4653d6d9aa607bfa644b87c5986168b0d1e043fc5d7146e",
+        "pages": 83
+      },
+      "caldinv": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/8efe5fbbb818b4798625885300744cc5/%24file/00026f4a2.pdf",
+        "sha256": "a4937df84d8bbb06ceec79096fe1b304c9e5120662289ac38f181a43e5edfa39",
+        "pages": 19
+      },
+      "cald22": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/4fae05703a84955d86258a600062b4a0/%24file/00003239.pdf",
+        "sha256": "40f53a42a7626d17dcbd9e920ff363048d2df7b31b0fbfa70aea592fe6f32b25",
+        "pages": 79
+      },
+      "cald23": {
+        "url": "https://app.lla.state.la.us/publicreports.nsf/0/7e07ef3e63cc1c5e86258b100063fdf6/%24file/00004640.pdf",
+        "sha256": "ffaeac068462df4fbc5a1692c8f63a39a3d8227e819d74aabfab69923f3116fb",
+        "pages": 73
+      }
+    },
+    "unit": "USD, years ending June 30",
+    "Avoyelles": {
+      "rows": [
+        {
+          "year": 2022,
+          "sales": 560646,
+          "cost_of_goods_sold": 276080,
+          "cash_paid_to_all_suppliers": 288492,
+          "income_before_transfers": 229334,
+          "commissary_transfer": 8000,
+          "general_fund_transfers_in": 1148000,
+          "sales_tax_fund_transfer": 1140000,
+          "closing_cash": 420954,
+          "source": "avoy22"
+        },
+        {
+          "year": 2023,
+          "sales": 667993,
+          "cost_of_goods_sold": 272048,
+          "cash_paid_to_all_suppliers": 420547,
+          "income_before_transfers": 213913,
+          "commissary_transfer": 121550,
+          "general_fund_transfers_in": 1321550,
+          "sales_tax_fund_transfer": 1200000,
+          "closing_cash": 511046,
+          "source": "avoy23"
+        },
+        {
+          "year": 2024,
+          "sales": 655241,
+          "cost_of_goods_sold": 271729,
+          "cash_paid_to_all_suppliers": 422303,
+          "income_before_transfers": 191650,
+          "commissary_transfer": 496388,
+          "general_fund_transfers_in": 3096388,
+          "sales_tax_fund_transfer": 2600000,
+          "closing_cash": 209582,
+          "source": "avoy24"
+        },
+        {
+          "year": 2025,
+          "sales": 619481,
+          "cost_of_goods_sold": 260270,
+          "cash_paid_to_all_suppliers": 382245,
+          "income_before_transfers": 201586,
+          "commissary_transfer": 301759,
+          "general_fund_transfers_in": 4701759,
+          "sales_tax_fund_transfer": 4400000,
+          "closing_cash": 106779,
+          "source": "avoy25"
+        }
+      ],
+      "totals": {
+        "sales": 2503361,
+        "cost_of_goods_sold": 1080127,
+        "cash_paid_to_all_suppliers": 1513587,
+        "income_before_transfers": 836483,
+        "commissary_transfer": 927697,
+        "general_fund_transfers_in": 10267697,
+        "sales_tax_fund_transfer": 9340000
+      },
+      "pages": "13, 16, 19, 20, 33 and 50 in each audit. FY24 pp. 54 and 72. FY25 pp. 73–74.",
+      "authority": "Sheriff David Dauzat. Accounting policy recognizes nonrepayable transfers on sheriff authorization. No individual payment signature established.",
+      "fee": 7.95,
+      "fee_source": "https://avoyellesso.com/inmate-banking/",
+      "terms": "https://inmatefinancial.com/#/TermsOfUse",
+      "terms_sections": [
+        2,
+        5,
+        6,
+        9
+      ],
+      "fees_scope": "Published card fee only. Purchaser pays IFS. Unknown volumes, changes, processor and facility split. No historical assumption.",
+      "terms_text_capture_sha256": "598ea4ef831ae5ffe1a2fbd9edb4622459c2d031fcc8b60efe3709be982adb7b",
+      "vendor_control": "FY24 p. 79 and FY25 p. 81. Same employee responsible for payment processing and vendor file changes. No periodic change review. FY24 p. 86 management response."
+    },
+    "Catahoula": {
+      "combined_phone_and_commissary_revenue": [
+        845057,
+        1379551
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "references": "72241048 and 72250032 in sheriff_reports",
+      "portal": "https://catahoulaso.com/catahoula-correctional-center/",
+      "correct_solutions_ids": {
+        "Correctional Center": 24132,
+        "Parish Jail": 24134
+      }
+    },
+    "Caldwell": {
+      "combined_phone_and_commissary_commissions": [
+        1533135,
+        1698492
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "pages": "FY24 pp. 14, 27, 37–38. FY25 pp. 11, 24, 35–36.",
+      "correct_solutions_id": 24057,
+      "vendor_control": "FY24 p. 61, FY25 p. 59. Outside bookkeeper reviews vendor files. Two signers separate from payment processing.",
+      "earlier_transfers": {
+        "source": "caldinv PDF pp. 7, 13, 19",
+        "from_date": "2017-07-01",
+        "through": "2021-06-30",
+        "source_accounts": [
+          "Sheriff general fund",
+          "Caldwell Correctional Center general fund"
+        ],
+        "source_split": null,
+        "property_tax": {
+          "count": 93,
+          "usd": 147309
+        },
+        "fines_and_fees": {
+          "count": 23,
+          "usd": 53575
+        },
+        "combined": {
+          "count": 116,
+          "usd": 200884
+        },
+        "separate_deposit_gap_usd": 586811,
+        "scope": "Bank records support aggregate transfers. Former chief civil deputy described their purpose. The report does not allocate each transfer to one source, or establish a commissary origin. Do not add transfers to the deposit gap."
+      },
+      "outside_bookkeeping": {
+        "engaged_for_fy": 2022,
+        "identity": null,
+        "fees_usd": null,
+        "continuous_identity_verified": false,
+        "source_pages": {
+          "cald22": [
+            54,
+            71,
+            72,
+            77,
+            78,
+            79
+          ],
+          "cald23": [
+            51,
+            52,
+            65,
+            67,
+            73
+          ],
+          "cald24": [
+            47,
+            57,
+            59,
+            61,
+            62,
+            68
+          ],
+          "cald25": [
+            34,
+            45,
+            47,
+            55,
+            57,
+            59,
+            60,
+            66
+          ]
+        },
+        "independent_auditors": [
+          "Bosch & Statham (FY22–23)",
+          "Rozier, McKay & Willis (FY24–25)"
+        ],
+        "scope": "Outside CPA engagement, subsequent third-party bookkeeper and independent auditor are separate roles. No signed engagement linking either role to a candidate identified.",
+        "screen": "Text search of 2022 investigation and FY22–25 reports plus Bennett campaign filer 3481, 251 expenditure, 65 contribution and 4 loan rows including refilings. No Landry, Kidder, Champagne or Folden match in those retained names or accessible report text. Campaign extracts do not contain office accounts payable.",
+        "direct_evidence_needed": [
+          "First FY22 bookkeeping engagement, amendments, contractor name and payment history",
+          "Bank reconciliation preparation and review signoffs, vendor changes and approval trail",
+          "Dated adjusting entries and audit extension correspondence with preparer identity"
+        ]
+      },
+      "separate_business_records": {
+        "irs": "https://www.irs.gov/tax-professionals/ptin-information-and-the-freedom-of-information-act",
+        "la_extract_sha256": "50c135d49b22b97b337c961628a78953455d996e28307103170e0f60396b93b6",
+        "record_including_header": 3120,
+        "extract_observation": "Benjamin Landry, BL LANDRY, LLC, Broussard, CPA field. Rolling extract. No historical license, client list or ownership inference.",
+        "landry_campaign": "https://eap.ethics.la.gov/cfsearch/LA-122218.pdf#page=540",
+        "bennett_campaign_reporting": {
+          "id": "LA-116222",
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-116222.pdf#page=5",
+          "page": 5,
+          "sha256": "3a677a76add885106e7c64cfb5bf6cbaf00bcdf031443e0675129e15240b3b02",
+          "payee": "Guidry-Maloy Group, LLC",
+          "usd": 500,
+          "date": "2023-10-17"
+        },
+        "correct_solutions_campaign_contribution": {
+          "id": "LA-112838",
+          "url": "https://eap.ethics.la.gov/CFSearch/LA-112838.pdf#page=4",
+          "page": 4,
+          "sha256": "8f3e548dfc4106d6155ed245129d8a6a84d4ac8d056b1204e7ced85d7334d95b",
+          "usd": 2500,
+          "date": "2023-02-03"
+        }
+      }
+    },
+    "Richland": {
+      "years": [
+        2024,
+        2025
+      ],
+      "welfare_revenue": [
+        81420,
+        149135
+      ],
+      "welfare_materials_and_supplies": [
+        73444,
+        114577
+      ],
+      "welfare_ending": [
+        198513,
+        233071
+      ],
+      "pages": "Both reports pp. 19–20, 23–24 and 57. FY25 p. 63 for change of sheriff.",
+      "vendor_control": "FY24 pp. 78–81. Sheriff approves contracts and vendor additions, reviews invoices. Two check signatures required from three authorized officers."
+    },
+    "directory": "https://csgpay.com/facilities",
+    "limits": "The directory does not identify the service, contract period or payment. No signed local Britt supply agreement, vendor-level disbursement, credit transaction count or settlement split identified for these four parishes. Unknown amounts are not zero."
+  }
+}

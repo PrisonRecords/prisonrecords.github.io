@@ -1,0 +1,2 @@
+unit_id,facility,parish,unit_kind,site_id,historical_operator_observations,service_observations,provider_labels,state_posting_groups,next_record
+LAU_catahoula_correctional,Catahoula Correctional Center,Catahoula,TWP_named_program,,"[{""entity"": ""ORG_lasalle_corrections_llc"", ""name"": ""LaSalle Corrections, LLC"", ""date"": ""2015 report snapshot"", ""source"": ""LLA2016_TWP"", ""page"": 53}]",0,,0,Identify fiscal custodian and find site-specific award and vendor ledger.

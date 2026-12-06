@@ -1,0 +1,2 @@
+entity,period,account,event_type,measure,amount_usd,source_pdf_pages,source_url,source_sha256,evidence_limit
+Allen Parish Sheriff,FY2025,GF,Budget actual,Professional fees,57802,49,https://app.lla.state.la.us/publicreports.nsf/0/bdc5a8a6e1adeb2186258d8d0075f77d/$file/00009a2e.pdf,28d4a80ae40628c0b1ea37c38d715da5964530f0ddfe26101c0a3e25ba03220b,"Reported budget actual; not payroll-only, named payee, or proven improper payment."

@@ -1,0 +1,2 @@
+entity,period,account,event_type,measure,amount_usd,source_pdf_pages,source_url,source_sha256,evidence_limit
+Caddo Parish Sheriff,FY2025,GF,Budget actual,Contractual services,3493260,54,https://app.lla.state.la.us/publicreports.nsf/0/768a7bea6fbaf1d686258d8d0075f7d9/$file/00009a30.pdf,274fcc56d82f6a1e67c6eb2e7ece55875ccfeaf987f1e93586f00dc9f9dfb578,"Reported budget actual; not payroll-only, named payee, or proven improper payment."
