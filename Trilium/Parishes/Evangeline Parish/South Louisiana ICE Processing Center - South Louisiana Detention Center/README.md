@@ -36,3 +36,13 @@ The Project On Government Oversight indexed the one-page DHS memorandum after DH
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### South Louisiana ICE Processing Center / South Louisiana Detention Center
+
+ICE’s October 2025 agreement with the Evangeline Parish Sheriff lists a facility operating charge and bed-day rate for Basile in line 0004; the public rates are redacted. For an applicable guaranteed minimum the invoice instructions waive bed-detail support at or below the floor and require it above the floor. Match funded order, CLIN, aggregate bed days, invoice period and sheriff receipt to the GEO disbursement. [Source / Fuente](<https://www.ice.gov/doclib/foia/detFacContracts/rfp2025_AOR_NOL_EvangelineParishLA.pdf#page=5>).
+
+La línea 0004 del convenio de 2025 corresponde a Basile. Las tarifas están tachadas. Se necesitan la orden financiada, la factura de ese centro y la liquidación a GEO.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_basile_ice>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_basile_ice>)

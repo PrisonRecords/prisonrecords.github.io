@@ -17,3 +17,13 @@ Known site ID: SITE_07bbab7c
 The state's parish directory lists Madison Parish Jail as a local jail or program. The listing identifies the site or program; assigning its receipts requires an executed agreement and a separate account. [Local Jails and Programs, named entry](https://doc.la.gov/location/madison-parish/)
 
 [All documented relationships for this parish](../Review%20checklist/Facility%20relationships.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Madison Parish Jail
+
+The 2021 phone-rate survey lists Correct Solutions for Madison Parish Jail, with per-minute rates of $0.21 and $0.25 in the two published categories. Obtain vendor facility code, contract dates, call volumes, redacted usage and the two-sided monthly settlement. [Source / Fuente](<https://www.prisonpolicy.org/phones/appendices2022_3.html>).
+
+En 2021 una encuesta identificó a Correct Solutions y dos tarifas por minuto en la cárcel parroquial. El contrato y la liquidación mensual permitirían identificar quién cobró.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_madison_parish_jail>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_madison_parish_jail>)

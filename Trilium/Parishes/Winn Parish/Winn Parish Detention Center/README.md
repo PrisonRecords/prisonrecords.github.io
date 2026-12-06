@@ -26,3 +26,13 @@ Known site ID: SITE_9882367f
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Winn Parish Detention Center
+
+The FY2025 sheriff financial report lists a $45,375 DC Inmate transfer to General Fund. The named account is direct; its exact physical-site exclusivity and the receipts comprising it need the subledger. Obtain the sheriff’s cost-center chart confirming the DC Inmate account maps exclusively to the parish detention center, transfer journal and the first General Fund expense reimbursement. [Source / Fuente](<https://app.lla.la.gov/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/%24file/00009063.pdf#page=52>).
+
+En 2025 la cuenta DC Inmate transfirió $45,375 al fondo general. El catálogo contable y el auxiliar permitirían determinar qué centros y qué cobros alimentaron esa cuenta.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_winn_parish_detention_center>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_winn_parish_detention_center>)

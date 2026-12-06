@@ -17,3 +17,13 @@ Unresolved site/program identity; not necessarily a separate prison building.
 **State directory reviewed 2026-12-05.** The state lists Madison Bayou Correctional Center Transitional Work Program in its state facility profile. The entry gives a distinct name under which to reconcile the custody contract, invoices and deposits. [State facility profile, named entry](https://doc.la.gov/location/madison-bayou-correctional-center-transitional-work-program/)
 
 **Next record.** Dated operating instrument, billable count and recipient remittances for this unit.
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Madison Bayou Correctional Center TWP
+
+On November 30, 2026, CorrectPay listed tech deposits, messaging and video for the Bayou Correctional Center in Madison. The service list identifies the host center, with no separate TWP label. Get the program’s effective transfer date and provider code, aggregate payroll and separate remittance. Trace that unit’s portion by service month. [Source / Fuente](<https://correctpay.zendesk.com/hc/en-us/articles/56689945498387-Available-Services-by-Facility>).
+
+CorrectPay ofrece depósitos, mensajes y video en Bayou Correctional Center. Se necesitan códigos del programa y registros de pago para atribuir una parte al programa de trabajo.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_madison_bayou>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_madison_bayou>)

@@ -26,3 +26,13 @@ The 2015 facility return put the average hourly wage at $7.30 and average saving
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Ouachita Parish Transitional Work Program - Female
+
+Louisiana’s 2015 transitional-work audit identified the Ouachita Sheriff’s women’s work program, 35 authorized places, all occupied on June 26; family support totaled $33,235 during CY2015. The statewide provider schedule paid either $11.25 or $15.39 per housed participant-day according to placement priority. Match dated TWP agreement and daily count to state remittance; reconcile gross payroll to room and board, support, restitution and savings. [Source / Fuente](<https://app.lla.la.gov/PublicReports.nsf/0/87D9DDAEC96EFE3A86257F94007293F3/%24FILE/0000E78F.pdf#page=55>).
+
+Las 35 plazas del programa de mujeres estaban ocupadas el 26 de junio de 2015. La auditoría registró $33,235 en apoyo familiar durante ese año. Las nóminas y facturas permiten separar cada flujo.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_ouachita_twp_female>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_ouachita_twp_female>)

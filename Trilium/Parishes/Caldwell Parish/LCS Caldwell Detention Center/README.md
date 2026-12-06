@@ -28,3 +28,13 @@ Known site ID: SITE_9d4c407b
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### LCS Caldwell Detention Center
+
+The FY2006 audit says Caldwell Detention Center owners assumed operating costs and management effective December 29, 2003. The sheriff’s fee equaled revenue from 14 beds, then about $9,400 monthly, for an initial 42-month term. The audit omits the owners’ names and street address. Match 701 Highway 845 to the legal descriptions in the 2003 contract, LCS/GEO transfer, 2016 closing and deed before joining these transactions. [Source / Fuente](<https://app.lla.state.la.us/publicreports.nsf/0/663087b35acdabdd86257266006ef568/%24file/0000099c.pdf#page=28>).
+
+Una auditoría describe una comisión del sheriff equivalente a 14 camas en un contrato de 2003. La escritura y el contrato deben identificar al propietario y el predio antes de atribuir esa comisión a esta sede.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_lcs_caldwell_candidate>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_lcs_caldwell_candidate>)

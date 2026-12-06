@@ -26,3 +26,13 @@ The Office of Juvenile Justice publishes a final facility-level PREA audit for C
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Christian Acres Youth Center
+
+The state auditor’s June 2013 register gives Christian Acres Youth Center Inc. 56 non-secure residential beds at $206.34 per youth-day and a contract amount of $11,900,040. Pull the two 2025 scopes and cost units; match placements and service dates to the two payment streams and any credits. [Source / Fuente](<https://app.lla.la.gov/PublicReports.nsf/776FE3C0E413134986257C6100708D05/%24FILE/00036F35.pdf#page=6>).
+
+En 2013 el registro estatal asignaba a Christian Acres 56 plazas residenciales y una tarifa de $206.34 por joven y día. Las órdenes de colocación y facturas permitirían verificar los pagos efectivos.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_christian_acres_youth_center>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_christian_acres_youth_center>)

@@ -26,3 +26,13 @@ Known site ID: SITE_c0602236
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Concordia Parish Jail
+
+A 2021 survey identifies Correct Solutions at this named jail, at $0.25/minute in-state and $0.21/minute out of state. Reconcile each housing invoice to service days, period, payer, terminal or facility ID, and the sheriff deposit. [Source / Fuente](<https://www.prisonpolicy.org/phones/appendices2022_3.html>).
+
+La encuesta telefónica de 2021 también identifica a Correct Solutions en la cárcel parroquial. Los códigos de instalación permitirían distinguir las dos sedes y sus cobros.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_concordia_parish_jail>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_concordia_parish_jail>)

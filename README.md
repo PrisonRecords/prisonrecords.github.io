@@ -1,5 +1,8 @@
 # PrisonRecords
 
+[**Who gets paid across 70 facilities and programs?**](Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html) · [Open the map](Map/map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
+Compare housing rates, operating transfers, vendor fees and campaign records across 20 parishes.
+
 [English](README.md) · [Español](README.es.md) · [Public site](https://prisonrecords.github.io/)
 
 <!--contract-account-review-->

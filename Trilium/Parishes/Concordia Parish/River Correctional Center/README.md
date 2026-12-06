@@ -26,3 +26,13 @@ ICE's follow-up inspection identifies LaSalle as owner and operator of River, an
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### River Correctional Center
+
+ICE’s released Concordia/River agreement states a fixed detainee-day rate; the published agreement version describes actual detainee days. Obtain debtor aging, service-specific invoices, sheriff deposits, operator settlements and donor check documentation. [Source / Fuente](<https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000004_P00001_ConcordiaParishRiverCorrCtr_IGSA_VidaliaLA.pdf#page=86>).
+
+El convenio de ICE con Concordia establece el pago por día de detención. Las facturas de cada mes y la liquidación al operador permitirían comprobar los importes y el reparto.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_river_correctional>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_river_correctional>)

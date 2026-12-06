@@ -1,5 +1,8 @@
 # PrisonRecords
 
+[**Quién cobra y por qué en 70 centros y programas**](Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html) · [Ver el mapa](Map/map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
+Compare los contratos, las cuentas y las excepciones en 20 parroquias.
+
 [English](README.md) · [Español](README.es.md) · [Sitio público](https://prisonrecords.github.io/es.html)
 
 <!--contract-account-review-->

@@ -26,3 +26,13 @@ Unresolved site/program identity; not necessarily a separate prison building.
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Allen Parish Public Safety Complex
+
+ICE agreement 70CDCR25DIG000029 lists a $347,000 operating charge for its August 2025–July 2026 base period, plus $21.95 per bed-day for beds 1–170 and $29.75 for 171+. It lists $0 obligated on the scheduling line. Under the ICE profit-sharing agreement, the sheriff reported $335,953 paid to the Police Jury in FY2017–20 and zero in FY2021–25. Match each fiscal year to the profit-sharing worksheet, detention cost center, unredacted monthly billing and sheriff warrant/Police Jury receipt. [Source / Fuente](<https://s3.documentcloud.org/documents/28134759/sf-1449-70cdcr25dig000029-fe-1.pdf#page=3>).
+
+El convenio de ICE combina un cargo operativo y tarifas por día. Los pagos del sheriff al gobierno parroquial sumaron $335,953 entre 2017 y 2020 y fueron cero en los cinco ejercicios siguientes. Falta la hoja de costos que determina la ganancia repartible.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_allen_public_safety>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_allen_public_safety>)

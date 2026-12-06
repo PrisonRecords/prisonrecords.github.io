@@ -89,3 +89,7 @@ Added a [facility comparison and longitudinal analysis](https://prisonrecords.gi
 ## Financial records and timing tests · December 5, 2026
 
 The Union Parish operating statements, foundation contributor schedules and both sides of the Edwards campaign comparison are now linked in the parish notes and the connections map. Each source row identifies the transaction type and the record needed to trace the next payment.
+
+## Facility incentives across 20 parishes
+
+[Compare 70 facility and program entries](Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html). Includes primary records, a 355-day Richwood reconstruction, nine matched years of Allen audits, and contemporary and historical counterexamples. [Español](Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html).

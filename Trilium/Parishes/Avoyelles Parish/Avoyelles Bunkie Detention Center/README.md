@@ -26,3 +26,13 @@ The 2015 facility return put the average hourly wage at $7.93 and average saving
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Avoyelles Bunkie Detention Center
+
+The 2015 state work-release program paid providers a daily rate for each participant housed. Bunkie had 150 approved slots shared in the table with the women’s center, 61% occupancy and $7.93 mean hourly wages. Compare facility-specific monthly rolls, approved bed-days, employer remittances, gross payroll deductions, participant balances and deposits. [Source / Fuente](<https://app.lla.state.la.us/publicreports.nsf/87d9ddaec96efe3a86257f94007293f3/%24file/0000e78f.pdf#page=53>).
+
+En 2015 Bunkie compartía con el centro de mujeres un cupo aprobado de 150 plazas. Se necesitan las nóminas y los días facturados por centro para distribuir los importes.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_avoyelles_bunkie>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_avoyelles_bunkie>)

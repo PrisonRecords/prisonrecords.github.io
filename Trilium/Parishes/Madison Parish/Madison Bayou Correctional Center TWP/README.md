@@ -26,3 +26,13 @@ Unresolved site/program identity; not necessarily a separate prison building.
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Madison Bayou Correctional Center TWP
+
+On November 30, 2026, CorrectPay listed tech deposits, messaging and video for the Bayou Correctional Center in Madison. The service list identifies the host center, with no separate TWP label. Get the program’s effective transfer date and provider code, aggregate payroll and separate remittance. Trace that unit’s portion by service month. [Source / Fuente](<https://correctpay.zendesk.com/hc/en-us/articles/56689945498387-Available-Services-by-Facility>).
+
+CorrectPay ofrece depósitos, mensajes y video en Bayou Correctional Center. Se necesitan códigos del programa y registros de pago para atribuir una parte al programa de trabajo.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_madison_bayou>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_madison_bayou>)

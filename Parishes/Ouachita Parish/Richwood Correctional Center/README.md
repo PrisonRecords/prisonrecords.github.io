@@ -23,3 +23,13 @@ The jury found that Richwood Correctional Center LLC and LaSalle Management Comp
 DHS OIG found over $8.5 million paid for unused capacity. The contract paid for 677 beds at $95 per day and $55 for each occupied bed above the minimum. Occupancy fell below the guarantee in 10 of the 12 months reviewed. [PDF p. 20, printed p. 17](https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=20)
 
 [All documented relationships for this parish](../Review%20checklist/Facility%20relationships.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Richwood Correctional Center
+
+DHS OIG found more than $8.5m paid for unused capacity in its July 2021–June 2022 review. ICE guaranteed 677 beds at $95 a day, with $55 for each occupied bed above the minimum; occupancy fell below it in 10 of 12 reviewed months. The reconstruction using 355 daily records puts the value of unused guaranteed beds at $8,503,260 using midnight counts. Match the federal monthly remittance, sponsor retained fee, onward operator payment and each supplier’s settlement by service period. [Source / Fuente](<https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=20>).
+
+ICE garantizó 677 plazas a $95 diarios. La población quedó por debajo del mínimo en diez de los doce meses examinados. Las liquidaciones mensuales permitirían distinguir la retención municipal del pago al operador.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_richwood_correctional>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_richwood_correctional>)

@@ -26,3 +26,13 @@ Inspectors counted 278 people against a fire-marshal operating capacity of 196. 
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Allen Parish Jail
+
+A 2021 survey identifies NCIC/Ally Telecom at this named jail, at $0.21/minute in-state and $0.21/minute out of state. Match the sheriff’s telecom contract, installation/terminal IDs and facility-coded monthly statements to the historical roster. [Source / Fuente](<https://www.prisonpolicy.org/phones/appendices2022_3.html>).
+
+En 2021 una encuesta registró llamadas de NCIC/Ally Telecom a $0.21 por minuto. El contrato y la liquidación mensual permitirían determinar si el sheriff recibió una comisión.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_allen_parish_jail>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_allen_parish_jail>)

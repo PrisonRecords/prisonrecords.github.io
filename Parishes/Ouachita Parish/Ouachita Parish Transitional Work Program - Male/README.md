@@ -17,3 +17,13 @@ Unresolved site/program identity; not necessarily a separate prison building.
 The 2015 facility return put the average hourly wage at $7.28 and average savings upon release at $992. The program reported $352,457 paid in child and family support in calendar 2015. The June 26 snapshot shows 250 approved places and 83% occupancy. These figures come from program returns compiled by the auditor. [Appendix C, PDF p. 55, named facility row](https://app.lla.la.gov/PublicReports.nsf/0/87D9DDAEC96EFE3A86257F94007293F3/%24FILE/0000E78F.pdf#page=55)
 
 [All documented relationships for this parish](../Review%20checklist/Facility%20relationships.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Ouachita Parish Transitional Work Program - Male
+
+Louisiana’s 2015 transitional-work audit identified the Ouachita Sheriff’s men’s work program, 250 authorized places, 83% occupied on June 26; CY2015 family support was $352,457. The statewide provider schedule paid either $11.25 or $15.39 per housed participant-day according to placement priority. Match dated TWP agreement and daily count to state remittance; reconcile gross payroll to room and board, support, restitution and savings. [Source / Fuente](<https://app.lla.la.gov/PublicReports.nsf/0/87D9DDAEC96EFE3A86257F94007293F3/%24FILE/0000E78F.pdf#page=55>).
+
+El programa de hombres tenía 250 plazas y una ocupación del 83 % el 26 de junio de 2015. Las facturas, nóminas y pagos a familiares permitirían reconstruir el reparto.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_ouachita_twp_male>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_ouachita_twp_male>)

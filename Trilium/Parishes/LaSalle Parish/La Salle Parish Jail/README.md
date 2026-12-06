@@ -26,3 +26,13 @@ Known site ID: SITE_ab731331
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### La Salle Parish Jail
+
+DPS&C identifies the courthouse jail separately from the correctional center/TWP. The sheriff’s FY2025 corrections clearing account is unallocated by facility. Match location-coded invoices and warrants to county jail operations. [Source / Fuente](<https://doc.la.gov/location/la-salle-parish/>).
+
+El directorio distingue la cárcel del edificio judicial del centro correccional. El fondo del sheriff agrupa varias sedes. Faltan facturas con el identificador de esta cárcel.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_la_salle_parish_jail>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_la_salle_parish_jail>)

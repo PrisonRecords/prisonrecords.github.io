@@ -26,3 +26,13 @@ DPS&C reported unusually high inmate-on-inmate assaults during the reporting per
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### LaSalle Correctional Center
+
+Louisiana’s 2015 transitional-work audit identified LaSalle Correctional Center’s private LaSalle Corrections program, 54 approved places and 37% occupied on June 26; workers averaged $11.77/hour. The statewide provider schedule paid either $11.25 or $15.39 per housed participant-day according to placement priority. Match dated TWP agreement and daily count to state remittance; reconcile gross payroll to room and board, support, restitution and savings. [Source / Fuente](<https://app.lla.la.gov/PublicReports.nsf/0/87D9DDAEC96EFE3A86257F94007293F3/%24FILE/0000E78F.pdf#page=54>).
+
+La auditoría de 2015 identificó 54 plazas de trabajo administradas por LaSalle y una ocupación del 37 %. Las facturas estatales y las nóminas mostrarían los pagos y las deducciones.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_lasalle_correctional>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_lasalle_correctional>)

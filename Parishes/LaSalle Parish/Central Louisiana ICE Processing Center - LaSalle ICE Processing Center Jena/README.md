@@ -23,3 +23,13 @@ The LaSalle Economic Development District sponsors the Jena facility operated by
 The agreement expressly names the district as ICE's government counterparty. The district's ICE fund and its sheriff's accounts have separate reporting boundaries. [IGSA cover and Art. I](https://www.ice.gov/doclib/foia/isa/lasalledetentionfacilityla-igsa07-0015.pdf#page=1)
 
 [All documented relationships for this parish](../Review%20checklist/Facility%20relationships.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Central Louisiana ICE Processing Center / LaSalle ICE Processing Center Jena
+
+The services agreement obliges the LaSalle Economic Development District to pass the ICE per diem to GEO under the same arrival/departure billing rule. Join funded order and site-line invoices to district remittance, GEO’s administration fee and General Fund credit. [Source / Fuente](<https://www.ice.gov/doclib/foia/isa/lasalledetentionfacilityla-igsa07-0015.pdf#page=57>).
+
+El convenio exige que el distrito de desarrollo económico transfiera a GEO la tarifa diaria recibida de ICE. Las facturas y los abonos de ambas partes permitirían comprobar la comisión que conserva el distrito.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_jena_ice>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_jena_ice>)

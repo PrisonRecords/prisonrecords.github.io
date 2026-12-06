@@ -20,3 +20,13 @@ Known site ID: SITE_4dcd25ad
 - [Finances](Finances/README.md)
 - [Operating entity and ownership](Operating%20entity%20and%20ownership/README.md)
 - [Service providers](Service%20providers/README.md)
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Riverbend Detention Center (Male)
+
+The combined Riverbend Commissary Fund sent $800,000 in FY2025: $700,000 to the sheriff General Fund and $100,000 to the detention fund. Riverbend separately sent $450,000 to the General Fund for detention expenses. The detention fund services the acquisition debt, with about $103,000 required monthly. Separate the two units using dated location identifiers, occupancy, vendor settlements and debt/transfer vouchers. [Source / Fuente](<https://app.lla.state.la.us/PublicReports.nsf/0/BFF66181A3F0DC8C86258DA2004ADDF0/%24FILE/00009BC2.pdf#page=48>).
+
+El fondo común del economato de Riverbend transfirió $800,000 en 2025. Es la misma transferencia que figura en la unidad femenina. El desglose por sede permitiría asignarla.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_riverbend_detention_center_male>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_riverbend_detention_center_male>)

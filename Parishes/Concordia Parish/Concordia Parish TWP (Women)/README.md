@@ -17,3 +17,13 @@ Unresolved site/program identity; not necessarily a separate prison building.
 **State directory reviewed 2026-12-05.** The state lists Concordia Parish Transitional Work Program (Females) in its transitional work program facilities. The entry gives a distinct name under which to reconcile the custody contract, invoices and deposits. [Transitional Work Program Facilities, named entry](https://doc.la.gov/about-the-dpsc/facility-locations/)
 
 **Next record.** Dated operating instrument, billable count and recipient remittances for this unit.
+
+## Facility payment evidence / Evidencia sobre los pagos
+
+### Concordia Parish TWP (Women)
+
+The women’s facility is separately named. The 2015 legislative audit identifies a single Concordia program, without a sex split and without separate financials. Obtain monthly women’s roster, pay deductions, approved state per diem and reconciled provider returns. [Source / Fuente](<https://doc.la.gov/location/concordia-parish-transitional-work-program-females/>).
+
+El directorio identifica un programa de mujeres. La auditoría de 2015 presenta una sola fila para Concordia. El código del programa y los pagos estatales permitirían separar sus ingresos.
+
+[Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_concordia_twp_female>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_concordia_twp_female>)
