@@ -10,6 +10,9 @@ Entre 2010 y 2025, el distrito de desarrollo económico de LaSalle registró 2,6
 [Contratos y cuentas de Jena](Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/es.html) · [Expediente de Catahoula](Parishes/Catahoula%20Parish/ICE%20and%20Edwards/es.html) · [Descargar la edición](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-contracts-and-accounts-20261206)
 <!--end-contract-account-review-->
 
+[**Documentos pendientes**](review-questions/es.html) — 271 apartados; la descarga es una edición archivada.
+
+
 ## ¿A quién llegó el dinero de ICE en Catahoula?
 
 ICE pagó a través de la oficina del sheriff. LaSalle operaba la cárcel y aportó a la campaña del sheriff Toney Edwards. Los documentos identifican a cada destinatario y el punto donde se pierde el rastro del dinero. La campaña declaró seis aportes vinculados al sector por un total de 13.500 dólares. Un pago federal de 1.027 dólares a Saso LLC, propiedad de Edwards, provino del programa de conservación de tierras del Departamento de Agricultura.

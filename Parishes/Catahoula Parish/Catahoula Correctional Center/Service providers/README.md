@@ -10,3 +10,8 @@ ICE identified Correct Solutions Group as the telephone provider in October 2020
 
 ## Open the evidence
 
+## Published service routes: dated snapshot
+
+The CorrectPay facility directory lists technology deposits, remote visits, video chat and messaging for Catahoula Correctional Center. The sheriff’s public site separately links SmartInmate communications and Inmate Financial commissary services. These are service-channel disclosures, not executed agreements or evidence of exclusivity, commissions, legal-entity ownership or fees actually retained. Obtain service contracts, dates, rates and aggregate settlement reports before attributing money to a provider.
+
+Sources (checked 5 December 2026): [CorrectPay facility directory, Louisiana section; sheriff homepage navigation](https://correctpay.zendesk.com/hc/en-us/articles/56689945498387-Available-Services-by-Facility); [Catahoula sheriff homepage; communications and commissary links](https://catahoulaso.com/).

@@ -10,6 +10,9 @@ From 2010 through 2025, the LaSalle Economic Development District recorded $2.68
 [Jena contracts and accounts](Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/index.html) · [Catahoula case file](Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html) · [Download this edition](https://github.com/PrisonRecords/prisonrecords.github.io/releases/tag/parish-contracts-and-accounts-20261206)
 <!--end-contract-account-review-->
 
+[**Open evidence questions**](review-questions/index.html) — 271 sections; the downloadable edition is a dated snapshot.
+
+
 ## Who received the ICE money in Catahoula?
 
 ICE paid through the sheriff’s office. LaSalle operated the jail and contributed to Sheriff Toney Edwards’s campaign. The records identify each recipient and show where the payment trail stops. The campaign reported six detention-linked contributions totaling $13,500. A separate $1,027 federal payment to Edwards-owned Saso LLC came from USDA’s conservation program.
