@@ -17,3 +17,9 @@ body.hud-min .minimap{display:none}
 body.hud-min #identity .account-block,body.hud-min #identity .rule-block{display:none}
 body.hud-min #identity{grid-template-columns:minmax(220px,1fr) minmax(140px,.6fr) minmax(110px,.45fr);right:auto;width:min(640px,86vw)}
 @media (max-width:700px){#hud-toggle kbd{display:none}}
+/* 0.10.0 overcrowding */
+.roster-summary.over>b,#income-beds.over{color:#f2907f}
+.roster-floor{margin:-4px 0 10px;padding:7px 8px;max-width:360px;border:1px dashed #be8178aa;border-radius:6px;background:#2a1c1d55}
+.roster-floor small{display:block;font-size:11px;font-weight:700;letter-spacing:.04em;color:#f3b5a9;margin-bottom:5px}
+.roster-floor-row{display:flex;flex-wrap:wrap;gap:3px}
+.roster-floor-row .roster-mat{display:block;width:15px;height:7px;border-radius:3px;background:linear-gradient(90deg,var(--skin) 0 34%,#8b7c66 34%);border:1px solid #3f4b46}

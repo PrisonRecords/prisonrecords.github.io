@@ -29,7 +29,7 @@ function jailBunkBeds(b,state){
  return [0,1].map(tier=>{
   const local=b.index<2&&tier===0,localId=j.reviewed?.[b.wing*2+b.index];
   let resident=null;
-  if(local)resident=j.released?.includes(localId)?null:D.jail.residents.find(n=>n.id===localId)||null;
+  if(local)resident=j.released?.includes(localId)?((localId===D.jail.paroleId&&j.extras?.length)?j.extras[0]:null):D.jail.residents.find(n=>n.id===localId)||null;
   else if(j.imported){const slot=b.index<2?b.index:b.index*2+tier-2;resident=D.jail.transferRoster[b.wing*48+slot]||null;}
   return {id:b.id+"-"+tier,bunkId:b.id,x:b.x,y:b.y,w:b.w,h:b.h,tier,z:tier?39:7,resident};
  });
@@ -39,11 +39,41 @@ function jailBayBeds(cell,state){return jailBunks.filter(b=>b.wing===cell.wing).
 function dormPeople(state){
  return D.jail.cells.flatMap(cell=>jailBayBeds(cell,state)).filter(b=>b.resident).map(b=>({...b.resident,x:b.x+1.52,y:b.y+(b.tier===0?.35:1.46),color:"#cc9b66",dorm:true,moving:false}));
 }
+const SUSPECT_FIRST=["Andre","Calvin","Darius","Isaac","Jerome","Kevin","Lionel","Malcolm","Nathan","Owen","Reggie","Samuel","Terrell","Victor","Wesley","Curtis","Derek","Gerald","Howard","Julian"];
+const SUSPECT_LAST=["Allen","Banks","Carter","Dawson","Ellis","Foster","Grant","Hayes","Irving","Jordan","Keller","Lane","Monroe","Nash","Owens","Porter","Rhodes","Simmons","Tate","Wells"];
+const SUSPECT_FILES=[["reason not recorded","motivo sin registrar"],["review pending","revisión pendiente"],["missing supporting record","falta documento de respaldo"],["on the club's list","en la lista del club"]];
+function suspectProfile(seq){
+ const s=Math.max(0,Math.floor(seq)||0),f=SUSPECT_FIRST[(s*7+3)%SUSPECT_FIRST.length],l=SUSPECT_LAST[(s*11+5)%SUSPECT_LAST.length],file=SUSPECT_FILES[s%SUSPECT_FILES.length],no=String(s+5).padStart(2,"0");
+ const skins=["#8d5a3f","#ad7854","#a56e4c","#76503b","#6b4533","#956347"],hair=["#302e2d","#47382d","#302c2a","#3a2f28"],cloth=["#856c54","#567c7b","#986c69","#6d778e","#7a6f55","#5f6f68"];
+ return {id:"suspect-"+s,name:D.tr(f+" "+l,f+" "+l),file:D.tr("File "+no+" · "+file[0],"Expediente "+no+" · "+file[1]),skin:skins[s%skins.length],hair:hair[s%hair.length],color:cloth[(s*5+1)%cloth.length],castRace:"Black",castGender:"male",company:false};
+}
+function floorSleepers(state){
+ const j=state?.jail||{},ex=j.extras||[];
+ return ex.slice((j.released||[]).includes(D.jail.paroleId)&&ex.length?1:0);
+}
+const wander={};
+function suspectsOnStreet(state){return state?.rank===1&&state.jail?.imported&&!(state.jail.released?.length&&!state.jail.paroleRefused)?(state.jail.suspects||[]):[]}
+function wanderXY(n){const w=wander[n.id];return w?{x:w.x,y:w.y,moving:w.moving,facing:w.facing}:{}}
+function clearPath(a,tx,ty){for(let k=1;k<=6;k++){const u=k/6;if(!passable("town",a.x+(tx-a.x)*u,a.y+(ty-a.y)*u,.3))return false}return true}
+function updateWander(dt,state,frozen){
+ if(!state||state.area!=="town")return;
+ for(const n of [...D.extras,...suspectsOnStreet(state)]){
+  let w=wander[n.id];if(!w||w.hx!==n.x||w.hy!==n.y)w=wander[n.id]={hx:n.x,hy:n.y,x:n.x,y:n.y,tx:n.x,ty:n.y,wait:1+Math.random()*3,moving:false,facing:1};
+  if(frozen||Math.hypot(state.x-w.x,state.y-w.y)<3){w.moving=false;continue}
+  if(w.wait>0){w.wait-=dt;w.moving=false;continue}
+  const dx=w.tx-w.x,dy=w.ty-w.y,d=Math.hypot(dx,dy);
+  if(d<.05){
+   for(let k=0;k<8;k++){const a=Math.random()*Math.PI*2,r=.4+Math.random()*1.2,tx=n.x+Math.cos(a)*r,ty=n.y+Math.sin(a)*r;if(passable("town",tx,ty,.3)&&!D.offices.some(o=>Math.hypot(o.door.x-tx,o.door.y-ty)<1.2)&&clearPath(w,tx,ty)){w.tx=tx;w.ty=ty;break}}
+   w.wait=1.5+Math.random()*3.5;w.moving=false;continue;
+  }
+  const step=Math.min(d,.75*dt);w.x+=dx/d*step;w.y+=dy/d*step;w.moving=true;w.facing=(dx-dy)>=0?1:-1;
+ }
+}
 function streetPeople(state){
  const cases=state&&state.rank>=1&&state.jail?.started?D.jail.residents
  .filter(n=>!state.jail.reviewed.includes(n.id)||(state.jail.released?.includes(n.id)&&state.jail.releaseWalk?.area!=="sheriff"))
  .map(n=>{const released=!!state.jail.released?.includes(n.id),walk=released&&n.id===D.jail.paroleId?state.jail.releaseWalk:null;return {...n,...(walk?{x:walk.x,y:walk.y,moving:!walk.done,facing:walk.facing||1}:{}),released,custodyCase:!released}}): [];
- return state?.rank===1&&state.jail?.imported&&state.jail?.released?.length&&!state.jail.paroleRefused?cases.filter(n=>n.id===D.jail.paroleId):[...D.extras,...cases];
+ return state?.rank===1&&state.jail?.imported&&state.jail?.released?.length&&!state.jail.paroleRefused?cases.filter(n=>n.id===D.jail.paroleId):[...D.extras.map(n=>({...n,...wanderXY(n)})),...cases,...suspectsOnStreet(state).map(n=>({...n,...wanderXY(n),suspect:true,custodyCase:false}))];
 }
 // Conservative screen-space visibility bounds, independent of camera and zoom.
 // Every interactive actor uses the same geometry; character identity is irrelevant.
@@ -408,7 +438,7 @@ class World{
  marker(t,state,active,lang,near=false){
   const p=this.project(t.x,t.y);if(!this.visible(p,80))return;
   const c=this.ctx,locked=t.type==="door"&&t.rank>state.rank,cur=active===t.id;
-  const docket=state.rank===1&&state.jail?.started&&(t.custodyCase||(t.released&&state.jail.imported&&!state.jail.returned));
+  const docket=state.rank===1&&state.jail?.started&&(t.custodyCase||t.suspect||(t.released&&state.jail.imported&&!state.jail.returned));
   const color=docket?"#ff565a":cur?"#e6c47c":locked?"#7f928d":t.type==="exit"?"#9dccc0":"#a9c1b1",s=this.zoom;
   this.ellipse(p.x,p.y,16*s,8*s,docket?"#b72b333b":cur?"#e9c67e22":"#09242d33",color,docket?3.5:cur?2:1);
   if(docket)this.ellipse(p.x,p.y,21*s,11*s,null,"#f14b5566",1.7);
@@ -516,5 +546,5 @@ class World{
   c.beginPath();c.arc(p.x*sx,p.y*sy,3.8,0,Math.PI*2);c.fillStyle="#f8e5c2";c.fill();c.strokeStyle="#152d31";c.lineWidth=1.5;c.stroke();
  }
 }
-window.GOL_WORLD={World,costumeProfiles,dormPeople,jailBayBeds,jailBunkBeds,jailBunks,passable,route,targets,dims,room,nearestCell,buildingCoversActor,furnitureCoversActor,interiorFurniture:area=>area==="sheriff"?jailFurniture:roomFurniture};
+window.GOL_WORLD={suspectProfile,floorSleepers,updateWander,World,costumeProfiles,dormPeople,jailBayBeds,jailBunkBeds,jailBunks,passable,route,targets,dims,room,nearestCell,buildingCoversActor,furnitureCoversActor,interiorFurniture:area=>area==="sheriff"?jailFurniture:roomFurniture};
 })();

@@ -9,7 +9,7 @@ const copy=x=>JSON.parse(JSON.stringify(x));
 const esc=s=>String(s??"").replace(/[&<>"']/g,k=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[k]);
 const L=(a,b)=>state.locale==="es"?b:a;
 const T=o=>typeof o==="string"?o:o?.[state.locale]??"";
-const defaultState=()=>({format:SAVE,version:6,pendingPromotion:null,pendingGrowth:null,presidencyStep:0,legacyCommerce:null,layoutRevision:2,legislation:{pushed:[],signed:[],order:false},jail:{started:false,reviewed:[],released:[],turns:[],countSeen:false,mealReviewed:false,imported:false,returned:false,mealMemo:false,paroleRefused:false,paroleCycles:0,releaseWalk:null,returnScene:false,pendingIntake:null,auditWarnings:0,auditDodged:false,legacy:false,auditChoice:null,auditFeePosted:false},character:{gender:"male",race:"white"},locale:"en",area:"town",x:D.world.start.x,y:D.world.start.y,rank:0,llcs:0,completed:{},facing:1,moving:false,sound:true,exchangeAttempt:false,exchangeDemoSeen:false,coins:3,exchanges:0,interactions:{}});
+const defaultState=()=>({format:SAVE,version:6,pendingPromotion:null,pendingGrowth:null,presidencyStep:0,legacyCommerce:null,layoutRevision:2,legislation:{pushed:[],signed:[],order:false},jail:{started:false,reviewed:[],released:[],turns:[],countSeen:false,mealReviewed:false,imported:false,returned:false,mealMemo:false,paroleRefused:false,paroleCycles:0,releaseWalk:null,returnScene:false,pendingIntake:null,auditWarnings:0,auditDodged:false,legacy:false,auditChoice:null,auditFeePosted:false,extras:[],suspects:[],matSeen:false,suspectSeq:0},character:{gender:"male",race:"white"},locale:"en",area:"town",x:D.world.start.x,y:D.world.start.y,rank:0,llcs:0,completed:{},facing:1,moving:false,sound:true,exchangeAttempt:false,exchangeDemoSeen:false,coins:3,exchanges:0,interactions:{}});
 let state=defaultState(),started=false,points=[],queued=null,pressed=new Set(),modal=null,toastTimer=0,last=performance.now(),saveTime=0,lastHint="",audio=null;
 function currentOffice(){return state.completed.president?null:D.offices[state.rank]||null;}
 function activeId(){
@@ -66,8 +66,13 @@ function readSave(raw){
    s.jail.legacy=raw.jail.legacy===true||(!s.jail.imported&&(s.rank>=2||s.jail.released.length>0));
    s.jail.countSeen=!!raw.jail.countSeen||s.jail.released.length>0||s.rank>1;
    s.jail.mealReviewed=raw.jail.mealReviewed===true||s.rank>=2||raw.pendingPromotion==="auditor";
+   const sid=v=>typeof v==="string"&&/^suspect-\d{1,4}$/.test(v)?Number(v.slice(8)):-1;
+   s.jail.extras=s.jail.imported?(Array.isArray(raw.jail.extras)?raw.jail.extras:[]).map(n=>sid(n?.id)).filter(k=>k>=0).filter((k,i,a)=>a.indexOf(k)===i).slice(0,400).map(k=>G.suspectProfile(k)):[];
+   s.jail.suspects=s.rank===1&&s.jail.imported?(Array.isArray(raw.jail.suspects)?raw.jail.suspects:[]).filter(q=>q&&sid(q.id)>=0&&Number.isFinite(q.x)&&Number.isFinite(q.y)&&G.passable("town",q.x,q.y)&&!s.jail.extras.some(e=>e.id===q.id)).slice(0,2).map(q=>({...G.suspectProfile(sid(q.id)),x:q.x,y:q.y})):[];
+   s.jail.matSeen=raw.jail.matSeen===true;
+   s.jail.suspectSeq=Math.max(Number.isInteger(raw.jail.suspectSeq)&&raw.jail.suspectSeq>=0?Math.min(raw.jail.suspectSeq,9999):0,...[...s.jail.extras,...s.jail.suspects].map(n=>sid(n.id)+1),0);
    const seen=new Set();
-   s.jail.turns=(Array.isArray(raw.jail.turns)?raw.jail.turns:[]).filter(t=>t&&typeof t.id==="string"&&!seen.has(t.id)&&seen.add(t.id)&&Number.isInteger(t.beds)&&t.beds>=0&&t.beds<=s.jail.reviewed.length+(s.jail.imported?D.jail.transferRoster.length:0)&&(/^(case:resident-|office:|parole:release$|transfer:contract$)/).test(t.id)).slice(0,32).map(t=>({id:t.id.slice(0,64),beds:t.beds}));
+   s.jail.turns=(Array.isArray(raw.jail.turns)?raw.jail.turns:[]).filter(t=>t&&typeof t.id==="string"&&!seen.has(t.id)&&seen.add(t.id)&&Number.isInteger(t.beds)&&t.beds>=0&&t.beds<=s.jail.reviewed.length+(s.jail.imported?D.jail.transferRoster.length:0)+s.jail.extras.length&&(/^(case:resident-|office:|parole:release$|transfer:contract$)/).test(t.id)).slice(0,32).map(t=>({id:t.id.slice(0,64),beds:t.beds}));
    s.jail.auditChoice=["there","buddy","independent","pass","warn"].includes(raw.jail.auditChoice)?raw.jail.auditChoice:null;
    s.jail.auditFeePosted=s.rank>=2&&!!s.jail.auditChoice&&raw.jail.auditFeePosted===true;
  }
@@ -97,11 +102,12 @@ function voicePlan(m){
  if(!m)return [];
  switch(m.kind){
  case "promotion":return [m.stage==="sheriff-intro"?"sheriff-intro":"sheriff-badge"];
- case "auditor-promotion":return [jailTotals().people===100&&state.jail.paroleRefused?"full-jail-audit":"audit-offer"];
+ case "auditor-promotion":return [jailTotals().people>=100&&state.jail.paroleRefused?"full-jail-audit":"audit-offer"];
  case "office-promotion":return [m.office==="senator"?"senator-offer":"governor-offer"];
  case "jail-desk":return !state.jail.started?["jail-empty"]:[];
  case "intake-escort":return ["arrest-"+(D.jail.residents.findIndex(n=>n.id===m.id)+1)];
  case "transfer":return [m.stage==="offer"?"transfer-offer":"transfer-full"];
+ case "suspect":return ["arrest-"+(1+(Number(String(m.id).slice(8))||0)%4)];
  case "meal-review":return ["food"];
  case "parole":return [m.stage==="walking"?"parole-empty":state.jail.paroleCycles?"parole-again":"parole-first"];
  case "return-case":return ["elias","beds"];
@@ -180,7 +186,7 @@ function jailOccupants(){
  return state.jail.reviewed.filter(id=>!state.jail.released.includes(id));
 }
 function jailTotals(){
- const people=jailOccupants().length+(state.jail.imported?D.jail.transferRoster.length:0);
+ const people=jailOccupants().length+(state.jail.imported?D.jail.transferRoster.length:0)+(state.jail.extras||[]).length;
  const bedDays=state.jail.turns.reduce((n,t)=>n+t.beds,0);
  const services=bedDays*D.jail.serviceReceipt,audit=state.jail.auditFeePosted?D.jail.auditFee:0;
  return {people,days:state.jail.turns.length,bedDays,gross:bedDays*D.jail.dailyReceipt,services,audit,company:services+audit,perDay:people*D.jail.dailyReceipt};
@@ -208,7 +214,7 @@ function refreshIncome(j){
  $("income-units").textContent=L("facility receipts","ingresos de cárcel");
  $("income-rate-label").textContent=L("Next story day","Próximo día");
  $("income-rate").textContent="+"+j.perDay;
- $("income-beds-label").textContent=L("Occupied beds","Plazas ocupadas");
+ $("income-beds-label").textContent=j.people>D.jail.capacity?L("People held","Personas retenidas"):L("Occupied beds","Plazas ocupadas");$("income-beds").classList.toggle("over",j.people>D.jail.capacity);
  $("income-beds").textContent=j.people+" / "+D.jail.capacity;
  $("income-service-label").textContent=L("Service receipts","Ingresos de servicios");
  $("income-services").textContent=j.services;
@@ -426,6 +432,7 @@ function update(dt){
   state.moving=false;
   if(queued){const t=G.targets(state.area,state).find(v=>v.id===queued.id&&v.type===queued.type);queued=null;if(t){if(Math.hypot(t.x-state.x,t.y-state.y)<1.55)interact(t);else if(t.released)go(t,t)}}
  }
+ G.updateWander(dt,state,!!points.length||!!queued);crowdTick(dt);
  const near=nearTarget();
  const hint=near?L("E  ·  ","E  ·  ")+T(near.name)+(near.type==="door"&&near.rank>state.rank?L(" (locked)"," (cerrado)"):""):"";
  if(hint!==lastHint){$("hint").textContent=hint;lastHint=hint;placeHint()}
@@ -433,6 +440,49 @@ function update(dt){
 }
 function placeHint(){const id=$("identity"),h=$("hint");if(!id||!h)return;const r=id.getBoundingClientRect();if(r.height&&r.top>innerHeight*.5)h.style.bottom=Math.round(innerHeight-r.top+14)+"px";else h.style.bottom=""}
 window.addEventListener("resize",placeHint);
+let spawnClock=0;
+function crowdTick(dt){
+ const j=state.jail;
+ if(state.rank!==1||!j.imported||state.area!=="town"||(j.released.length&&!j.paroleRefused)||j.suspects.length>=2){spawnClock=0;return}
+ spawnClock+=dt;if(spawnClock<(j.suspectSeq?18:6))return;spawnClock=0;spawnSuspect();
+}
+function spawnSuspect(){
+ const j=state.jail,people=G.targets("town",state).filter(t=>t.type==="npc");
+ for(let k=0;k<60;k++){
+  const x=5.5+Math.floor(Math.random()*29),y=3.5+Math.floor(Math.random()*22);
+  if(!G.passable("town",x,y,.45)||D.offices.some(o=>Math.hypot(o.door.x-x,o.door.y-y)<3)||Math.hypot(state.x-x,state.y-y)<4||people.some(n=>Math.hypot(n.x-x,n.y-y)<2))continue;
+  j.suspects.push({...G.suspectProfile(j.suspectSeq),x,y});j.suspectSeq++;
+  toast(L("The club added a new name to the list.","El club añadió un nombre nuevo a la lista."));refresh();save();return;
+ }
+}
+function suspectDialog(id){
+ const n=state.jail.suspects.find(s=>s.id===id);if(!n)return;
+ const v=D.voices["arrest-"+(1+(Number(id.slice(8))||0)%4)];
+ openModal({kind:"suspect",id},'<div class="body"><div class="eyebrow">'+esc(L("THE CLUB'S LIST","LA LISTA DEL CLUB"))+'</div><h2>'+esc(T(n.name))+'</h2><p>'+esc(T(n.file))+'</p>'+(v?'<p class="sheriff-quip">“'+esc(state.locale==="es"?v.es:v.en)+'”</p>':'')+'<p>'+esc(L("He is on the club's list. The supporting review is unfinished.","Está en la lista del club. La revisión de respaldo está sin terminar."))+'</p>'+jailMeter()+'<div class="choices"><button class="primary" data-action="suspect-arrest" data-value="'+esc(id)+'">'+esc(L("Arrest","Arrestar"))+'</button><button data-action="close">'+esc(L("Leave him be","Dejarlo en paz"))+'</button></div></div>');
+}
+function bookSuspect(id){
+ const j=state.jail,i=j.suspects.findIndex(s=>s.id===id);if(i<0)return null;
+ const before=jailTotals().people,n=j.suspects.splice(i,1)[0];delete n.x;delete n.y;j.extras.push(n);
+ refresh();save();return before>=D.jail.capacity;
+}
+function suspectArrest(id){
+ if(state.rank!==1||!state.jail.suspects.some(s=>s.id===id))return;
+ if(jailTotals().people>=D.jail.capacity&&!state.jail.matSeen){noBedsDialog(id);return}
+ const onMat=bookSuspect(id);sound();closeModal();
+ toast(onMat?L("No bed. Another mat on the floor. Receipts +"+D.jail.dailyReceipt+" a day.","Sin cama. Otra colchoneta en el piso. Ingresos +"+D.jail.dailyReceipt+" al día."):L("Booked into the empty bed.","Ingresado en la cama libre."));
+}
+function noBedsDialog(id){
+ const n=state.jail.suspects.find(s=>s.id===id);if(!n)return;const j=jailTotals();
+ openModal({kind:"no-beds",id},'<div class="body"><div class="eyebrow">'+esc(L("NO BEDS","SIN CAMAS"))+'</div><h2>'+esc(j.people+" / "+D.jail.capacity+L(". Every bed is taken.",". Todas las camas están ocupadas."))+'</h2><p class="sheriff-quip">'+esc(L("“We're out of beds, Sheriff. Where do I put "+T(n.name)+"?”","“Nos quedamos sin camas, sheriff. ¿Dónde pongo a "+T(n.name)+"?”"))+'</p><div class="choices"><button class="primary" data-action="mat-yes" data-value="'+esc(id)+'">'+esc(L("Give him a mat. Jail ain't supposed to be fun.","Dale una colchoneta. La cárcel no tiene que ser divertida."))+'</button><button data-action="mat-no" data-value="'+esc(id)+'">'+esc(L("Let him go","Déjalo ir"))+'</button></div></div>');
+}
+function matBooked(id){
+ const before=jailTotals().perDay;state.jail.matSeen=true;bookSuspect(id);const j=jailTotals();sound();
+ openModal({kind:"mat-booked"},'<div class="body"><div class="eyebrow">'+esc(L("A MAT ON THE FLOOR","UNA COLCHONETA EN EL PISO"))+'</div><h2>'+esc(L("He sleeps on the floor.","Duerme en el piso."))+'</h2><p class="sheriff-quip">'+esc(L("“Jail ain't supposed to be fun.”","“La cárcel no tiene que ser divertida.”"))+'</p><p>'+esc(L("Facility receipts per day: "+before+" → "+j.perDay+". The crowding falls on the people inside. For the jail it is one more paid body, and you can keep booking.","Ingresos de la cárcel por día: "+before+" → "+j.perDay+". El hacinamiento recae en quienes están dentro. Para la cárcel es un cuerpo más que paga, y puedes seguir ingresando gente."))+'</p>'+jailMeter()+'<div class="footer"><span class="note">'+esc(L("Satire of a real practice; the records are below.","Sátira de una práctica real; los documentos están abajo."))+'</span><button class="primary" data-action="close">'+esc(L("Continue","Continuar"))+'</button></div></div>');
+}
+function matRefused(id){
+ const j=state.jail,i=j.suspects.findIndex(s=>s.id===id);if(i>=0)j.suspects.splice(i,1);refresh();save();closeModal();
+ toast(L("He walks home. The clerk sighs: “That's money walking out the door.”","Se va a casa. El secretario suspira: “Ahí se va el dinero por la puerta.”"));
+}
 function interact(t){
  if(!started||modal)return;
  if(t)t=G.targets(state.area,state).find(v=>v.type===t.type&&v.id===t.id);else t=nearTarget();
@@ -448,6 +498,7 @@ function interact(t){
   if(!G.passable("town",state.x,state.y)){state.x=o.door.x;state.y=o.door.y}
   world.resetCamera(state,"town");refresh();save();
  }else if(t.type==="npc"){
+  if(t.suspect&&state.rank===1){suspectDialog(t.id);return;}
   if(t.released&&state.rank===1&&state.jail.imported&&!state.jail.paroleRefused)returnDialog("encounter");
   else if(t.released)openModal({kind:"talk"},'<div class="body"><div class="eyebrow">'+esc(L("BACK IN TOWN","DE VUELTA EN EL DISTRITO"))+'</div><h2>'+esc(T(t.name))+'</h2><p>'+esc(L("I am back home now.","Ya estoy en casa."))+'</p><button data-action="close">'+esc(L("Continue","Continuar"))+'</button></div>');
   else if(t.custodyCase&&state.rank===1&&state.jail.started)custodyDialog(t.id,false);
@@ -502,6 +553,8 @@ function hintsForModal(m){
  if(m.kind==="legislation")rec.push(state.rank>=4?"rec-camp57":"rec-threshold");
  if((m.kind==="case"||m.kind==="receipt")&&m.id==="senate")rec.push("rec-federal");
  if(m.kind==="presidency")rec.push("rec-president","rec-guarantee");
+ if(m.kind==="no-beds"||m.kind==="mat-booked")rec.push("rec-overcrowd");
+ if(m.kind==="suspect")rec.push("disparity","club");
  return rec.filter(id=>D.hints?.[id]).concat(hintsForModalBase(m));
 }
 function hintsForModalBase(m){
@@ -557,8 +610,8 @@ function formation(beat=0){
 }
 function rosterGrid(){
  const all=D.jail.cells.flatMap(c=>G.jailBayBeds(c,state)).map(b=>b.resident);
- const occupied=all.filter(Boolean),black=occupied.filter(n=>n.castRace==="Black").length,white=occupied.filter(n=>n.castRace==="White").length;
- return '<div class="roster-summary"><b>'+occupied.length+' / '+D.jail.capacity+'</b><span>'+esc(L("Black","Personas negras"))+': '+black+' · '+esc(L("White","Personas blancas"))+': '+white+'</span></div><div class="roster-grid" role="img" aria-label="'+esc(L("Fictional jail roster: ","Registro ficticio: ")+black+' '+L("Black, ","negras, ")+white+' '+L("white","blancas"))+'">'+Array.from({length:D.jail.capacity},(_,i)=>all[i]?'<i class="roster-person" data-cast="'+all[i].castRace+'" style="--skin:'+all[i].skin+'"></i>':'<i class="roster-vacant" aria-hidden="true"></i>').join("")+'</div>';
+ const occupied=all.filter(Boolean),floor=G.floorSleepers(state),black=occupied.filter(n=>n.castRace==="Black").length+floor.filter(n=>n.castRace==="Black").length,white=occupied.filter(n=>n.castRace==="White").length+floor.filter(n=>n.castRace==="White").length;
+ return '<div class="roster-summary'+(floor.length?' over':'')+'"><b>'+(occupied.length+floor.length)+' / '+D.jail.capacity+'</b><span>'+esc(L("Black","Personas negras"))+': '+black+' · '+esc(L("White","Personas blancas"))+': '+white+'</span></div><div class="roster-grid" role="img" aria-label="'+esc(L("Fictional jail roster: ","Registro ficticio: ")+black+' '+L("Black, ","negras, ")+white+' '+L("white","blancas"))+'">'+Array.from({length:D.jail.capacity},(_,i)=>all[i]?'<i class="roster-person" data-cast="'+all[i].castRace+'" style="--skin:'+all[i].skin+'"></i>':'<i class="roster-vacant" aria-hidden="true"></i>').join("")+'</div>'+(floor.length?'<div class="roster-floor"><small>'+esc(L("On floor mats: ","En colchonetas en el piso: "))+floor.length+'</small><div class="roster-floor-row">'+floor.slice(0,80).map(n=>'<i class="roster-person roster-mat" style="--skin:'+n.skin+'"></i>').join("")+'</div></div>':'');
 }
 let sheriffEvidenceKey="";
 function refreshSheriffEvidence(){
@@ -741,7 +794,7 @@ function auditorPromotion(stage="offer"){
  stop();state.pendingPromotion="auditor";save();
  modal={kind:"auditor-promotion",stage:"offer"};
  $("overlay").classList.remove("compact");$("overlay").classList.add("promotion");$("overlay").hidden=false;
- const panel=$("panel"),full=jailTotals().people===100&&state.jail.paroleRefused;
+ const panel=$("panel"),full=jailTotals().people>=100&&state.jail.paroleRefused;
  panel.innerHTML='<section class="promotion-stage ceremony auditor-ceremony'+(full?' audit-story-ceremony':'')+'"><div class="promotion-art"></div><div class="promotion-shade"></div><div class="promotion-glow"></div><div class="promotion-reveal"><div class="promotion-label">'+esc(L("THE CLUB","EL CLUB"))+'</div><h2>'+esc(full?L("Congratulations! A full jail!","¡Felicidades! ¡La cárcel está llena!"):L("Hey! We’re in trouble!","¡Oye! ¡Estamos en problemas!"))+'</h2>'+(full?fullJailTransition():'<h3>'+esc(L("We need oversight. How would you like to be the auditor?","Necesitamos supervisión. ¿Quieres ser el auditor?"))+'</h3>')+'<div class="promotion-award"><div class="promotion-outfit"><canvas id="promotion-avatar" width="280" height="310"></canvas><small>'+esc(L("NEW UNIFORM","NUEVO UNIFORME"))+'</small></div><div class="badge-tray"><div class="auditor-clipboard" aria-hidden="true"><i></i><b>✓</b><span></span><span></span><span></span></div><span>'+esc(L("AUDITOR","AUDITOR"))+'</span></div></div><button class="primary promotion-return" data-action="auditor-accept">'+esc(L("Become auditor","Convertirse en auditor"))+'</button></div></section>';
  const v=Object.create(G.World.prototype);v.ctx=$("promotion-avatar").getContext("2d");v.zoom=3.55;v.W=280;v.H=310;v.t=0;v.project=()=>({x:140,y:285});v.visible=()=>true;
  v.human({x:0,y:0},true,{...state,rank:2,area:"auditor",moving:false,facing:1});
@@ -1152,6 +1205,9 @@ $("panel").addEventListener("click",e=>{
   case "journal-case":if(v==="president"&&state.completed.president)presidencyDialog(0);else if(state.completed[v])receipt(v,state.completed[v].choice,null);break;
   case "journal-route":case "map-route":routeOffice(v);break;
   case "trail":moneyTrail();break;
+  case "suspect-arrest":if(m.kind==="suspect")suspectArrest(v);break;
+  case "mat-yes":if(m.kind==="no-beds")matBooked(v);break;
+  case "mat-no":if(m.kind==="no-beds")matRefused(v);break;
   case "export":exportSave();break;
   case "import":$("load-file").click();break;
   case "sound":state.sound=!state.sound;if(!state.sound){stopVoice();stopSiren();}save();menu();break;
@@ -1241,6 +1297,6 @@ function tick(now){
  updateSiren();paintIncome(dt);world.render(state,dt,points,activeId(),state.locale);
 }
 // Read-only inspection surface for browser-based smoke tests; no mutation or teleport.
-window.GOL_RPG={snapshot:()=>copy({state,started,modal,route:points,queued:queued?.id||null}),screen:(x,y)=>world.project(x,y),targets:()=>copy(G.targets(state.area,state)),version:"0.9.1"};
-document.title="Game of Loans — The Harbor District (0.9.1)";document.querySelector(".version").textContent="WALKABLE RPG · 0.9.1 · OFFLINE";refresh();requestAnimationFrame(tick);
+window.GOL_RPG={snapshot:()=>copy({state,started,modal,route:points,queued:queued?.id||null}),screen:(x,y)=>world.project(x,y),targets:()=>copy(G.targets(state.area,state)),version:"0.10.0"};
+document.title="Game of Loans — The Harbor District (0.10.0)";document.querySelector(".version").textContent="WALKABLE RPG · 0.10.0 · OFFLINE";refresh();requestAnimationFrame(tick);
 })();

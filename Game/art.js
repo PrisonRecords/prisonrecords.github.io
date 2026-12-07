@@ -94,9 +94,26 @@ W.drawGround=function(state){
   this.poly([P(0,0,0),P(0,h,0),P(0,h,22),P(0,0,22)],state.area==="sheriff"?"#3e5052":"#553e30");
   this.line(P(0,0,22),P(w,0,22),"#c9b58a",1.4);this.line(P(0,0,22),P(0,h,22),"#c9b58a",1.4);
   for(let i=1;i<w;i+=2.8)this.wallWindow(i,0,1.25,28,60,"x");
+  if(state.area==="sheriff")this.floorMats(state);
  }
 };
 
+// Overcrowding: people sleeping on thin mats in the aisles between bunks. No pillow.
+const MAT_SPOTS=(()=>{const out=[];for(let y=14.4;y>=1.2;y-=1.0)for(const x of [11.25,12.45,13.65])out.push({x,y});for(const cell of D.jail.cells)for(let x=cell.x+.1;x<cell.x+cell.w-1;x+=1.2)out.push({x,y:15.05});return out})();
+W.floorMats=function(state){
+ const list=(G.floorSleepers?G.floorSleepers(state):[]).slice(0,MAT_SPOTS.length),s=this.zoom,P=(x,y,z)=>this.project(x,y,z||0);
+ list.forEach((n,i)=>{
+  const m=MAT_SPOTS[i],x=m.x,y=m.y,w=1.05,h=.8;
+  this.poly([P(x+.04,y+.08),P(x+w+.06,y+.08),P(x+w+.06,y+h+.08),P(x+.04,y+h+.08)],"#0e1c1d44");
+  this.poly([P(x,y),P(x+w,y),P(x+w,y+h),P(x,y+h)],"#76837a","#3f4b46",1);
+  this.poly([P(x+.04,y+.05,1),P(x+w-.04,y+.05,1),P(x+w-.04,y+h-.05,1),P(x+.04,y+h-.05,1)],"#8a978d");
+  const head=P(x+.2,y+.42,4),a=P(x+.36,y+.42,5),b=P(x+.98,y+.42,5);
+  this.line(a,b,"#6d6152",11*s);this.line(a,b,"#8b7c66",8*s);
+  this.line({x:a.x,y:a.y-1.5*s},{x:b.x,y:b.y-1.5*s},"#a39276",2*s);
+  this.ellipse(head.x,head.y,4.6*s,4*s,n.skin||"#8d5a3f","#3a2b22",.8);
+  this.ellipse(head.x-1*s,head.y-2*s,3.4*s,2*s,n.hair||"#302e2d");
+ });
+};
 W.winArt=function(x,y,w,lo,hi,axis,lit){
  const P=(t,z)=>axis==="x"?this.project(x+t,y,z):this.project(x,y+t,z);
  if(lit)this.poly([P(-.1,lo-4),P(w+.1,lo-4),P(w+.1,hi+4),P(-.1,hi+4)],"rgba(255,196,110,0.13)");
