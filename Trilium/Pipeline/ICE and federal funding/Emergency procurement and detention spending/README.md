@@ -1,5 +1,12 @@
 # Emergency procurement and detention spending
 
+## Priority cases: two distinct money trails
+
+The focal investigation is now the lead-up, award and subsequent disbursement of **two transactions**, not a general list of LLCs. The federal case tracks direct ICE contracts to CoreCivic, subsequent purchases of the same properties, and use of sale proceeds. The Louisiana case tracks the Camp J repair emergency, the two ICE-funded interagency agreements, and the separate operating LLC payment register. Both cases involve emergency procurement and significant public expenditure; do not combine their recipients or accounting totals.
+
+- [01 - Federal CoreCivic awards and subsequent distributions](01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/index.html)
+- [02 - Louisiana Camp J renovation and ICE47 operations](02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/index.html)
+
 Reviewed December 7, 2026. Cross-reference M06 (laws and safeguards) and M07 (federal funding and operator interests).
 
 ## The documented pattern: emergency procurement, oversight failures and financial conflicts
