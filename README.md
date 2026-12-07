@@ -1,8 +1,65 @@
-# PrisonRecords — Multistate and Federal Accountability Investigation
+# PrisonRecords — Two money trails through emergency detention procurement
 
 [![PrisonRecords — Follow the money in detention](Map/Site/assets/home/prisonrecords-social-preview-20261207.jpg)](https://prisonrecords.github.io/)
 
 [Español](Map/Site/README.es.md) · [Public website](https://prisonrecords.github.io/) · [Interactive map](Map/map.html) · [**▶ Play Game of Loans**](https://prisonrecords.github.io/Game/)
+
+**Public records investigation · Updated December 7, 2026**
+
+In 2025, the federal detention expansion opened two distinct funding routes: direct ICE contracting with private detention companies, and ICE-funded renovation and operation of a Louisiana state prison site. The records connect emergency authorities to contracting decisions, substantial public expenditures and identifiable corporate recipients. Our investigation now follows those two transactions from the decisions that enabled them to the subsequent disbursements.
+
+[**Federal case: CoreCivic**](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/README.md) · [**Louisiana case: Camp J / ICE47**](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/README.md) · [Complete emergency-procurement evidence](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/README.md)
+
+## The two money trails at a glance
+
+| Federal — CoreCivic | Louisiana — Camp J / Camp 57 |
+|---|---|
+| January 20, 2025: presidential border emergency | July 25, 2025: governor's state prison repair emergency |
+| January 30: disclosed CoreCivic and GEO stock purchases | July 25: effective date of ICE-funded renovation agreement |
+| February 4: DHS suspends specified acquisition reporting requirements | August 25: effective date of separate ICE-funded operations agreement |
+| March 7: emergency-linked ICE class award | August 29: federal IGSA and ICE47 state operating agreement |
+| **$121.12M** reported outlays across four selected CoreCivic task orders | **$15.43M** recorded in ten state vendor payment documents |
+| **$971M** gross federal purchases of the two focal properties in 2026 | **$10M** renovation authorization; ultimate repair vendors not identified |
+| CoreCivic reports stock repurchases and debt repayment using proceeds of four property sales | Returned state records omit invoices supporting the identified operator payments |
+
+These are separate authorities and contractual routes. The federal property sales are distinct from the operating outlays. Louisiana's renovation cap, operating ceiling, budget authority and vendor payments cannot be added as independent expenditures.
+
+## 1. Federal: emergency-linked contracts, corporate proceeds and presidential financial disclosures
+
+The chronology begins **before** the March awards. On January 20, 2025, Trump declared the border emergency. His financial disclosure records CoreCivic purchases of $1,001–$15,000 and GEO purchases of $15,001–$50,000 on January 30. DHS Class Deviation 25-02 suspended specified single-bid questionnaires and acquisition-planning forecast requirements on February 4. ICE's JA-20-0057 subsequently identifies March 7 class awards under the urgency exception for CoreCivic's Midwest and California City facilities and GEO's North Lake facility.
+
+Four selected CoreCivic orders record $182.50M in obligations and **$121.12M in outlays**. In July and August 2026, the federal government acquired Midwest and California City for **$971M** gross. Two additional CoreCivic property sales raised the four-property total to approximately $2.206B. CoreCivic reports using sale proceeds to fund a $500M accelerated share repurchase and more than $700M in debt repayment.
+
+This documents a corporate financial benefit and a conflict-of-interest question. The Trump Organization attributes the trades to outside brokers. The records do not establish presidential direction of individual trades or awards, an individual's realized gain, or a payment of contract proceeds to the president.
+
+**Read the evidence:** [Full federal timeline and disbursement reconciliation](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/README.md) · [Selected task orders](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/selected-federal-orders.csv) · [Presidential financial disclosure, p. 465](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=465) · [DHS deviation 25-02](https://www.dhs.gov/sites/default/files/2025-02/25_0204_cpo_hsamdeviation25_02.pdf) · [ICE award justification](https://sam.gov/opp/f9ed1ff98e9e47f091ae5aaa75ff6ac2/view) · [CoreCivic SEC filing](https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm)
+
+## 2. Louisiana: state repair emergency, federal funding and private operation
+
+Camp J had been closed since 2018. Governor Jeff Landry's July 25, 2025 emergency order suspended applicable state procurement and bidding rules for necessary emergency work. The December 7, 2026 public-records production supplies two signed interagency agreements: the renovation agreement invokes JML 25-084; the operations agreement invokes JML 25-094 and 25-105. **Both cite ICE task order 70CDCR25FIGR00248.**
+
+The documented route is ICE → Governor's Office of Homeland Security and Emergency Preparedness (GOHSEP) → Department of Public Safety and Corrections (DPS&C). The renovation agreement sets a $10M maximum. A separate cooperative endeavor agreement with ICE 47 Processing Center LLC sets a $50.31M maximum and a $949,000 fixed monthly operating fee. State Checkbook records ten payment documents totaling **$15,428,097.47** to that LLC. The $10M renovation allowance is not evidence of a payment to ICE47 or LaSalle.
+
+The state agreement requires monthly revenue accounting, itemized invoices and supporting records. The December 7 production included the agreements but no identified supporting invoices for those ten postings or renovation vendor-payee records. The federal per-diem rates are redacted in the returned agreement. The exact order ID produced no hits in the team's December 7 USAspending searches. The recipient of the renovation expenditures and final distribution of operating proceeds remain open accounting questions.
+
+**Read the evidence:** [Full Louisiana timeline and disbursement reconciliation](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/README.md) · [Original emergency order](https://gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Exective-Order-25-084.pdf) · [Renovation IAA, pp. 1–2](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-CampJ-Renovations-IAA.pdf#page=1) · [Operations IAA, pp. 1–2](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-CampJ-Operations-IAA.pdf#page=1) · [Signed operator CEA, pp. 6–7](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPS-ICE47-CEA-Executed-20250829.pdf#page=6) · [Interagency transfer forms](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-Transfers-BR19B.pdf) · [Payment register](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Finances/Camp57%20payment%20document%20register.csv) · [December 7 return inventory](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPSC-PRR-Return-Inventory-20261207.csv)
+
+## 3. What the records establish — and what must be reconciled
+
+The July 2025 federal law provided $45B in additional detention funding. The March emergency awards preceded that appropriation. Louisiana's fiscal records link Camp 57's budget expansion to the later appropriation. GAO's November 2026 report documents inadequate spending-plan updates and cost-effectiveness assessment, along with an average of 9,733 unused guaranteed beds per day during October 2025–April 2026.
+
+The evidence shows **emergency procurement exceptions, large private-sector financial benefits, documented oversight deficiencies and incomplete downstream accounting**. It supports scrutiny of award decisions and conflicts of interest, not a conclusion that every exception was illegal or that money missing from a public record was stolen.
+
+The priority records are the federal selection and approval files, facility acquisition appraisals and closing records, Louisiana's funded task order and unredacted rates, renovation invoices and vendor payments, and the operator's required monthly accounts. These records can connect the authorized sums to accepted services, actual receipts, expenses and distributions.
+
+[GAO findings](https://files.gao.gov/reports/GAO-27-108665/index.html) · [Federal competition rules](https://www.acquisition.gov/far/6.301) · [Louisiana emergency procurement statute](https://www.legis.la.gov/Legis/LawPrint.aspx?d=96080) · [Open evidence questions](Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/index.html)
+
+## 4. Explore the supporting investigation
+
+The broader parish, corporate, legislative and federal evidence remains available as context and comparison. Follow the source-linked [interactive map](Map/map.html), [investigative notebook](Trilium/index.html) and [seven mechanisms](Map/records/mechanisms/model.html). Each contract, audit finding and corporate relationship retains its own source and accounting basis.
+
+<details>
+<summary>Earlier overview: how detention payments, local accounts and oversight work</summary>
 
 A person loses freedom when they are detained. A government agency or contractor may receive money for the time that person is held. PrisonRecords follows this money from federal and state decisions to local institutions and private businesses, then asks what the public can actually verify.
 
@@ -73,6 +130,8 @@ The government authorizes the spending and is also responsible for enforcing the
 [Open the interactive evidence map](Map/map.html) · [Evidence questions](Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/index.html) · [Seven connected mechanisms](Map/records/mechanisms/model.html)
 
 [Emergency procurement, oversight failures and disclosed financial interests: Louisiana, Florida and federal records](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/index.html)
+
+</details>
 
 ## Repository folders
 

@@ -1,8 +1,65 @@
-# PrisonRecords — Investigación multiestatal y federal sobre la rendición de cuentas
+# PrisonRecords — Dos rutas del dinero en la contratación de emergencia para la detención
 
 [![PrisonRecords — Sigue el dinero de la detención](../../Map/Site/assets/home/prisonrecords-social-preview-20261207.jpg)](https://prisonrecords.github.io/Map/Site/es.html)
 
 [English](../../README.md) · [Sitio público](https://prisonrecords.github.io/Map/Site/es.html) · [Mapa interactivo](../map.html) · [**▶ Jugar a Game of Loans**](https://prisonrecords.github.io/Game/)
+
+**Investigación de documentos públicos · Actualización: 7 de diciembre de 2026**
+
+En 2025, la expansión federal de la detención abrió dos rutas de financiación distintas: contratos directos de ICE con empresas privadas de detención, y la renovación y operación de un centro penitenciario estatal de Luisiana con fondos de ICE. Los documentos conectan las facultades de emergencia con decisiones de contratación, grandes desembolsos públicos y destinatarios empresariales identificados. La investigación sigue ahora esas dos operaciones desde las decisiones iniciales hasta el destino posterior del dinero.
+
+[**Caso federal: CoreCivic**](../../Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/README.md) · [**Caso de Luisiana: Camp J / ICE47**](../../Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/README.md) · [Expediente completo de contratación de emergencia (inglés)](../../Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/README.md)
+
+## Las dos rutas del dinero
+
+| Federal — CoreCivic | Luisiana — Camp J / Camp 57 |
+|---|---|
+| 20 de enero de 2025: emergencia fronteriza presidencial | 25 de julio de 2025: emergencia estatal por reparaciones penitenciarias |
+| 30 de enero: compras declaradas de acciones de CoreCivic y GEO | 25 de julio: entrada en vigor del convenio de renovación financiado por ICE |
+| 4 de febrero: DHS suspende determinados requisitos de documentación de adquisiciones | 25 de agosto: entrada en vigor del convenio separado de operación financiado por ICE |
+| 7 de marzo: adjudicación de ICE vinculada a la emergencia | 29 de agosto: convenio federal IGSA y contrato estatal de operación con ICE47 |
+| **121,12 millones de dólares** en desembolsos declarados de cuatro órdenes seleccionadas de CoreCivic | **15,43 millones de dólares** registrados en diez documentos de pago estatales |
+| **971 millones de dólares** en compras federales brutas de los dos inmuebles investigados en 2026 | **10 millones de dólares** de autorización para renovación; faltan los beneficiarios de las reparaciones |
+| CoreCivic declara recompras de acciones y amortización de deuda con el producto de cuatro ventas de inmuebles | La entrega estatal no incluye las facturas que respaldan los pagos identificados al operador |
+
+Son facultades y rutas contractuales distintas. Las ventas de inmuebles son independientes de los desembolsos operativos federales. No se deben sumar los límites contractuales, las autorizaciones presupuestarias y los pagos de Luisiana como si fueran gastos independientes.
+
+## 1. Caso federal: contratos de emergencia, ingresos empresariales e intereses financieros presidenciales
+
+El 20 de enero de 2025, Trump declaró la emergencia fronteriza. Su declaración financiera registra compras de CoreCivic por 1.001–15.000 dólares y de GEO por 15.001–50.000 dólares el 30 de enero. La excepción administrativa HSAM 25-02 de DHS suspendió determinados cuestionarios sobre adjudicaciones con una sola oferta y registros de previsión de adquisiciones el 4 de febrero. El aviso JA-20-0057 de ICE identifica las adjudicaciones del 7 de marzo bajo la excepción de urgencia para Midwest y California City, de CoreCivic, y North Lake, de GEO.
+
+Cuatro órdenes seleccionadas de CoreCivic registran 182,50 millones de dólares en obligaciones y **121,12 millones en desembolsos**. En julio y agosto de 2026, el gobierno federal adquirió Midwest y California City por **971 millones de dólares** brutos. Otras dos ventas de inmuebles de CoreCivic elevan el total de las cuatro a aproximadamente 2.206 millones. CoreCivic declara haber destinado parte del producto de las ventas a una recompra acelerada de acciones por 500 millones y al pago de más de 700 millones de deuda.
+
+Esto documenta un beneficio financiero empresarial y plantea una cuestión de conflicto de intereses. La Organización Trump atribuye las operaciones bursátiles a intermediarios externos. Los documentos no establecen que el presidente dirigiera las operaciones o adjudicaciones individuales, cuánto ganó personalmente ni que recibiera ingresos de esos contratos.
+
+**Documentos:** [Cronología y conciliación federal (inglés)](../../Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/README.md) · [Órdenes seleccionadas](../../Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/selected-federal-orders.csv) · [Declaración financiera presidencial, p. 465](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=465) · [Excepción DHS 25-02](https://www.dhs.gov/sites/default/files/2025-02/25_0204_cpo_hsamdeviation25_02.pdf) · [Justificación de adjudicación de ICE](https://sam.gov/opp/f9ed1ff98e9e47f091ae5aaa75ff6ac2/view) · [Informe de CoreCivic a la SEC](https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm)
+
+## 2. Caso de Luisiana: emergencia por reparaciones, financiación federal y operación privada
+
+Camp J llevaba cerrado desde 2018. La orden de emergencia del gobernador Jeff Landry del 25 de julio de 2025 suspendió las normas estatales de contratación y licitación aplicables a las obras de emergencia necesarias. La entrega de documentos públicos del 7 de diciembre de 2026 incluye dos convenios interinstitucionales firmados: el de renovación invoca JML 25-084 y el de operación invoca JML 25-094 y 25-105. **Ambos citan la orden de ICE 70CDCR25FIGR00248.**
+
+La ruta documentada es ICE → oficina estatal de seguridad nacional y emergencias (GOHSEP) → departamento estatal de seguridad pública y correcciones (DPS&C). El convenio de renovación fija un máximo de 10 millones de dólares. El contrato separado con ICE 47 Processing Center LLC fija un máximo de 50,31 millones y una cuota mensual fija de 949.000 dólares. El registro estatal Checkbook identifica diez documentos de pago a esa LLC por **15.428.097,47 dólares**. La autorización de 10 millones para renovación no prueba un pago de ese importe a ICE47 ni a LaSalle.
+
+El contrato exige contabilidad mensual de ingresos, facturas detalladas y comprobantes. La entrega del 7 de diciembre incluyó los convenios, pero no se identificaron las facturas de respaldo de esos diez registros de pago ni los beneficiarios de las obras de renovación. Las tarifas federales por día están censuradas en el convenio entregado. La búsqueda del equipo en USAspending el 7 de diciembre no encontró resultados para el número exacto de la orden. Siguen pendientes los destinatarios de los gastos de renovación y la distribución final de los ingresos operativos.
+
+**Documentos:** [Cronología y conciliación de Luisiana (inglés)](../../Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/README.md) · [Orden de emergencia original](https://gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Exective-Order-25-084.pdf) · [Convenio de renovación, pp. 1–2](../../Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-CampJ-Renovations-IAA.pdf#page=1) · [Convenio de operación, pp. 1–2](../../Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-CampJ-Operations-IAA.pdf#page=1) · [Contrato firmado con el operador, pp. 6–7](../../Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPS-ICE47-CEA-Executed-20250829.pdf#page=6) · [Formularios de transferencia](../../Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-Transfers-BR19B.pdf) · [Registro de pagos](../../Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Finances/Camp57%20payment%20document%20register.csv) · [Inventario de la entrega del 7 de diciembre](../../Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPSC-PRR-Return-Inventory-20261207.csv)
+
+## 3. Qué demuestran los documentos y qué falta conciliar
+
+La ley federal de julio de 2025 asignó 45.000 millones de dólares adicionales a la detención. Las adjudicaciones de emergencia de marzo son anteriores a esa asignación. Los registros fiscales de Luisiana conectan la ampliación presupuestaria de Camp 57 con la asignación posterior. El informe de GAO de noviembre de 2026 documenta deficiencias en la actualización de los planes de gasto y la evaluación de costes, además de un promedio de 9.733 plazas garantizadas sin utilizar por día entre octubre de 2025 y abril de 2026.
+
+Los documentos muestran **excepciones de contratación de emergencia, importantes beneficios financieros empresariales, deficiencias documentadas de supervisión y contabilidad posterior incompleta**. Justifican examinar las adjudicaciones y los conflictos de intereses, pero no demuestran que todas las excepciones fueran ilegales ni que los fondos sin respaldo público hayan sido robados.
+
+La prioridad son los expedientes federales de selección y aprobación, las tasaciones y los documentos de compraventa de inmuebles, la orden financiada y las tarifas federales sin censura de Luisiana, las facturas y pagos de renovación y la contabilidad mensual exigida al operador. Permitirán conciliar las autorizaciones con los servicios aceptados, los ingresos efectivos, los gastos y las distribuciones.
+
+[Informe GAO](https://files.gao.gov/reports/GAO-27-108665/index.html) · [Normas federales de competencia](https://www.acquisition.gov/far/6.301) · [Ley de contratación de emergencia de Luisiana](https://www.legis.la.gov/Legis/LawPrint.aspx?d=96080) · [Preguntas de investigación pendientes (inglés)](../../Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/index.html)
+
+## 4. Explorar la investigación complementaria
+
+Los expedientes parroquiales, empresariales, legislativos y federales siguen disponibles como contexto y comparación. Consulte el [mapa interactivo](../map.html), el [cuaderno de investigación](../../Trilium/index.html) y los [siete mecanismos](../records/mechanisms/model-es.html). Cada contrato, hallazgo de auditoría y relación empresarial mantiene su fuente y base contable.
+
+<details>
+<summary>Panorama anterior: pagos de detención, cuentas locales y supervisión</summary>
 
 Una persona pierde su libertad cuando es detenida. Una institución pública o empresa puede recibir dinero por el tiempo que permanece bajo custodia. PrisonRecords sigue ese dinero desde las decisiones federales y estatales hasta las instituciones locales y empresas privadas, y examina qué puede comprobar el público.
 
@@ -71,6 +128,8 @@ El gobierno autoriza el gasto y también debe exigir el cumplimiento de los cont
 **Autorizar no equivale a rendir cuentas.** Una votación puede aprobar un contrato sin revelar todos los pagos, costes o distribuciones posteriores. Los documentos establecen grandes compromisos de gasto, pagos concretos, incentivos económicos y deficiencias de supervisión. No demuestran que haya desaparecido la mayor parte del dinero federal ni que un incentivo económico haya causado una detención o sentencia particular. El siguiente paso es cotejar el convenio aprobado, la factura, el pago efectuado, la cuenta receptora y el uso final. Se trata del dinero público y de las personas cuya libertad está en juego.
 
 [Abrir el mapa interactivo](../../Map/map.html) · [Documentos pendientes](../../Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/es.html) · [Siete mecanismos conectados](../../Map/records/mechanisms/model-es.html)
+
+</details>
 
 ## Carpetas del repositorio y documentación
 
