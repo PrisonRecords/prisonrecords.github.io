@@ -18,3 +18,9 @@ At Richwood, testimony identified who ran payroll and paid invoices. Regulatory 
 - [Formation and legal identity](Formation%20and%20legal%20identity/README.md)
 - [Limited liability](Limited%20liability/README.md)
 - [Ownership and management](Ownership%20and%20management/README.md)
+
+## December 7 evidence / Pruebas del 7 de diciembre
+
+Recorded Montana collateral and the limits of the beneficial-ownership evidence. / Garantías registradas en Montana y límites de la prueba sobre la propiedad efectiva.
+
+[Louisiana](../Law/Louisiana/Laws%20and%20executive%20actions/README.md) · [Montana](../Law/Louisiana/Disclosed%20interests/Montana%20financing/README.md) · [GAO](../Law/Federal%20oversight/Government%20Accountability%20Office/README.md) · [CoreCivic](../Players/Corporate%20entities/CoreCivic/README.md) · [GEO](../Players/Corporate%20entities/GEO%20Group/README.md) · [Financial disclosures / Declaraciones](../Map/government-data/business-interests/README.md)

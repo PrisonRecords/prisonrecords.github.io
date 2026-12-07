@@ -18,3 +18,9 @@ An agreement identifies the company entitled to receive a payment. Company books
 ## How one detention contract reaches several sets of books
 
 At Catahoula the federal agreement names a public sheriff, LaSalle identified itself to Congress as operator, and an ICE inspection names Correct Solutions Group as telephone provider. Each name leads to a different record. The sheriff’s accepted invoice and remittance establish the public payment. The operator’s vendor ledger identifies a charge to the facility. The vendor’s own books distinguish retained revenue, fees paid to affiliates and distributions to owners. [ICE agreement, art. 2(C)](https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000014_P00001_CatahoulaParish_HarrisonburgLA.pdf#page=47) · [Congressional response, printed p. 134](https://www.govinfo.gov/content/pkg/CHRG-116hhrg43192/pdf/CHRG-116hhrg43192.pdf#page=138) · [ICE inspection, p. 3](https://www.ice.gov/doclib/facilityInspections/CatahoulaCorrCntr_CL_11-9-2020.pdf#page=3) · [Company and court records](https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html).
+
+## December 7 evidence / Pruebas del 7 de diciembre
+
+Recorded Montana collateral and the limits of the beneficial-ownership evidence. / Garantías registradas en Montana y límites de la prueba sobre la propiedad efectiva.
+
+[Louisiana](../../Law/Louisiana/Laws%20and%20executive%20actions/README.md) · [Montana](../../Law/Louisiana/Disclosed%20interests/Montana%20financing/README.md) · [GAO](../../Law/Federal%20oversight/Government%20Accountability%20Office/README.md) · [CoreCivic](../../Players/Corporate%20entities/CoreCivic/README.md) · [GEO](../../Players/Corporate%20entities/GEO%20Group/README.md) · [Financial disclosures / Declaraciones](../../Map/government-data/business-interests/README.md)

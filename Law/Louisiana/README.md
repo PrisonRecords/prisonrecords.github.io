@@ -20,3 +20,7 @@ Domestic annual reports identify managers or members, depending on how the compa
 Start with [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md) (OV-01–OV-05), then the existing Budgets and contracts, Public disclosures, and Contrary evidence and open questions children. The question is whether approval, reporting, audit, ethics and remedies function independently, not whether a formal rule exists. Evidence from each financial lane is linked below in those children.
 
 - [Montana: disclosed ownership and SBA loan reconciliation](Disclosed%20interests/Montana%20financing/README.md)
+
+## Financial filings / Declaraciones financieras
+
+See the dated [seat-by-seat changes](../../Map/government-data/business-interests/coverage-changes-20261207.csv) and [original-filing register](../../Map/government-data/business-interests/state-original-register.csv). Cada fila conserva la fuente y el alcance de la revisión.
