@@ -47,6 +47,24 @@ function suspectProfile(seq){
  const skins=["#8d5a3f","#ad7854","#a56e4c","#76503b","#6b4533","#956347"],hair=["#302e2d","#47382d","#302c2a","#3a2f28"],cloth=["#856c54","#567c7b","#986c69","#6d778e","#7a6f55","#5f6f68"];
  return {id:"suspect-"+s,name:D.tr(f+" "+l,f+" "+l),file:D.tr("File "+no+" · "+file[0],"Expediente "+no+" · "+file[1]),skin:skins[s%skins.length],hair:hair[s%hair.length],color:cloth[(s*5+1)%cloth.length],castRace:"Black",castGender:"male",company:false};
 }
+const floorComplaints=[
+ ["Floor again. The concrete's cold all night.","Otra vez el piso. El concreto está frío toda la noche."],
+ ["No pillow. Not even a real blanket.","Sin almohada. Ni una manta de verdad."],
+ ["They keep packing us in like sardines.","Nos siguen amontonando como sardinas."],
+ ["My back's done. A week on this mat.","Tengo la espalda destrozada. Una semana en esta colchoneta."],
+ ["Somebody stepped on me going to the toilet.","Alguien me pisó camino al baño."],
+ ["They get paid for a bed I ain't got.","Les pagan por una cama que no tengo."],
+ ["Lights never go off out here in the aisle.","Aquí en el pasillo nunca apagan la luz."],
+ ["I asked for a bed. They said jail ain't supposed to be fun.","Pedí una cama. Me dijeron que la cárcel no tiene que ser divertida."],
+ ["Filed a grievance. Still on the floor.","Puse una queja. Sigo en el piso."]
+].map(([en,es])=>D.tr(en,es));
+const staffReplies=[
+ ["Jail ain't supposed to be fun.","La cárcel no tiene que ser divertida."],
+ ["You'll be okay.","Vas a estar bien."],
+ ["It's only temporary.","Es solo temporal."],
+ ["Should've thought about that before you did what you did.","Lo hubieras pensado antes de hacer lo que hiciste."],
+ ["No beds. Tough luck.","No hay camas. Mala suerte."]
+].map(([en,es])=>D.tr(en,es));
 function floorSleepers(state){
  const j=state?.jail||{},ex=j.extras||[];
  return ex.slice((j.released||[]).includes(D.jail.paroleId)&&ex.length?1:0);
@@ -546,5 +564,5 @@ class World{
   c.beginPath();c.arc(p.x*sx,p.y*sy,3.8,0,Math.PI*2);c.fillStyle="#f8e5c2";c.fill();c.strokeStyle="#152d31";c.lineWidth=1.5;c.stroke();
  }
 }
-window.GOL_WORLD={suspectProfile,floorSleepers,updateWander,World,costumeProfiles,dormPeople,jailBayBeds,jailBunkBeds,jailBunks,passable,route,targets,dims,room,nearestCell,buildingCoversActor,furnitureCoversActor,interiorFurniture:area=>area==="sheriff"?jailFurniture:roomFurniture};
+window.GOL_WORLD={staffReplies,floorComplaints,suspectProfile,floorSleepers,updateWander,World,costumeProfiles,dormPeople,jailBayBeds,jailBunkBeds,jailBunks,passable,route,targets,dims,room,nearestCell,buildingCoversActor,furnitureCoversActor,interiorFurniture:area=>area==="sheriff"?jailFurniture:roomFurniture};
 })();

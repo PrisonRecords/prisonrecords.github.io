@@ -469,19 +469,15 @@ function suspectArrest(id){
  if(state.rank!==1||!state.jail.suspects.some(s=>s.id===id))return;
  if(jailTotals().people>=D.jail.capacity&&!state.jail.matSeen){noBedsDialog(id);return}
  const onMat=bookSuspect(id);sound();closeModal();
- toast(onMat?L("No bed. Another mat on the floor. Receipts +"+D.jail.dailyReceipt+" a day.","Sin cama. Otra colchoneta en el piso. Ingresos +"+D.jail.dailyReceipt+" al día."):L("Booked into the empty bed.","Ingresado en la cama libre."));
+ toast(onMat?L("No bed. Another mat on the floor. Receipts +"+D.jail.dailyReceipt+" a day. “Man, the floor?”","Sin cama. Otra colchoneta en el piso. Ingresos +"+D.jail.dailyReceipt+" al día. “¿En serio, el piso?”"):L("Booked into the empty bed.","Ingresado en la cama libre."));
 }
 function noBedsDialog(id){
  const n=state.jail.suspects.find(s=>s.id===id);if(!n)return;const j=jailTotals();
- openModal({kind:"no-beds",id},'<div class="body"><div class="eyebrow">'+esc(L("NO BEDS","SIN CAMAS"))+'</div><h2>'+esc(j.people+" / "+D.jail.capacity+L(". Every bed is taken.",". Todas las camas están ocupadas."))+'</h2><p class="sheriff-quip">'+esc(L("“We're out of beds, Sheriff. Where do I put "+T(n.name)+"?”","“Nos quedamos sin camas, sheriff. ¿Dónde pongo a "+T(n.name)+"?”"))+'</p><div class="choices"><button class="primary" data-action="mat-yes" data-value="'+esc(id)+'">'+esc(L("Give him a mat. Jail ain't supposed to be fun.","Dale una colchoneta. La cárcel no tiene que ser divertida."))+'</button><button data-action="mat-no" data-value="'+esc(id)+'">'+esc(L("Let him go","Déjalo ir"))+'</button></div></div>');
+ openModal({kind:"no-beds",id},'<div class="body"><div class="eyebrow">'+esc(L("NO BEDS","SIN CAMAS"))+'</div><h2>'+esc(j.people+" / "+D.jail.capacity+L(". Every bed is taken.",". Todas las camas están ocupadas."))+'</h2><p class="sheriff-quip">'+esc(L("“We're out of beds, Sheriff. Where do I put "+T(n.name)+"?”","“Nos quedamos sin camas, sheriff. ¿Dónde pongo a "+T(n.name)+"?”"))+'</p><div class="choices"><button class="primary" data-action="mat-yes" data-value="'+esc(id)+'">'+esc(L("Give him a mat. Jail ain't supposed to be fun.","Dale una colchoneta. La cárcel no tiene que ser divertida."))+'</button><button data-action="mat-no" data-value="'+esc(id)+'">'+esc(L("Turn him away","Rechazarlo"))+'</button></div></div>');
 }
-function matBooked(id){
+function matBooked(id,turned){
  const before=jailTotals().perDay;state.jail.matSeen=true;bookSuspect(id);const j=jailTotals();sound();
- openModal({kind:"mat-booked"},'<div class="body"><div class="eyebrow">'+esc(L("A MAT ON THE FLOOR","UNA COLCHONETA EN EL PISO"))+'</div><h2>'+esc(L("He sleeps on the floor.","Duerme en el piso."))+'</h2><p class="sheriff-quip">'+esc(L("“Jail ain't supposed to be fun.”","“La cárcel no tiene que ser divertida.”"))+'</p><p>'+esc(L("Facility receipts per day: "+before+" → "+j.perDay+". The crowding falls on the people inside. For the jail it is one more paid body, and you can keep booking.","Ingresos de la cárcel por día: "+before+" → "+j.perDay+". El hacinamiento recae en quienes están dentro. Para la cárcel es un cuerpo más que paga, y puedes seguir ingresando gente."))+'</p>'+jailMeter()+'<div class="footer"><span class="note">'+esc(L("Satire of a real practice; the records are below.","Sátira de una práctica real; los documentos están abajo."))+'</span><button class="primary" data-action="close">'+esc(L("Continue","Continuar"))+'</button></div></div>');
-}
-function matRefused(id){
- const j=state.jail,i=j.suspects.findIndex(s=>s.id===id);if(i>=0)j.suspects.splice(i,1);refresh();save();closeModal();
- toast(L("He walks home. The clerk sighs: “That's money walking out the door.”","Se va a casa. El secretario suspira: “Ahí se va el dinero por la puerta.”"));
+ openModal({kind:"mat-booked"},'<div class="body"><div class="eyebrow">'+esc(L("A MAT ON THE FLOOR","UNA COLCHONETA EN EL PISO"))+'</div><h2>'+esc(L("He sleeps on the floor.","Duerme en el piso."))+'</h2>'+(turned?'<p class="sheriff-quip">'+esc(L("Clerk: “We don't turn anybody away, Sheriff. Floor it is.”","Secretario: “Aquí no rechazamos a nadie, sheriff. Al piso.”"))+'</p>':'')+'<p class="sheriff-quip">'+esc(L("“Jail ain't supposed to be fun.”","“La cárcel no tiene que ser divertida.”"))+'<small class="firsthand">'+esc(L("A line heard firsthand inside the system.","Una frase oída de primera mano dentro del sistema."))+'</small></p><p class="inmate-quip">'+esc(L("From the floor: “On the floor? No pillow, nothing?”","Desde el piso: “¿En el piso? ¿Sin almohada, sin nada?”"))+'</p><p class="sheriff-quip">'+esc(L("Deputy: “You'll be okay. It's only temporary.”","Agente: “Vas a estar bien. Es solo temporal.”"))+'</p><p>'+esc(L("Facility receipts per day: "+before+" → "+j.perDay+". The crowding falls on the people inside. For the jail it is one more paid body, and you can keep booking.","Ingresos de la cárcel por día: "+before+" → "+j.perDay+". El hacinamiento recae en quienes están dentro. Para la cárcel es un cuerpo más que paga, y puedes seguir ingresando gente."))+'</p>'+jailMeter()+'<div class="footer"><span class="note">'+esc(L("The practice and the phrase are real; the records are below.","La práctica y la frase son reales; los documentos están abajo."))+'</span><button class="primary" data-action="close">'+esc(L("Continue","Continuar"))+'</button></div></div>');
 }
 function interact(t){
  if(!started||modal)return;
@@ -611,7 +607,7 @@ function formation(beat=0){
 function rosterGrid(){
  const all=D.jail.cells.flatMap(c=>G.jailBayBeds(c,state)).map(b=>b.resident);
  const occupied=all.filter(Boolean),floor=G.floorSleepers(state),black=occupied.filter(n=>n.castRace==="Black").length+floor.filter(n=>n.castRace==="Black").length,white=occupied.filter(n=>n.castRace==="White").length+floor.filter(n=>n.castRace==="White").length;
- return '<div class="roster-summary'+(floor.length?' over':'')+'"><b>'+(occupied.length+floor.length)+' / '+D.jail.capacity+'</b><span>'+esc(L("Black","Personas negras"))+': '+black+' · '+esc(L("White","Personas blancas"))+': '+white+'</span></div><div class="roster-grid" role="img" aria-label="'+esc(L("Fictional jail roster: ","Registro ficticio: ")+black+' '+L("Black, ","negras, ")+white+' '+L("white","blancas"))+'">'+Array.from({length:D.jail.capacity},(_,i)=>all[i]?'<i class="roster-person" data-cast="'+all[i].castRace+'" style="--skin:'+all[i].skin+'"></i>':'<i class="roster-vacant" aria-hidden="true"></i>').join("")+'</div>'+(floor.length?'<div class="roster-floor"><small>'+esc(L("On floor mats: ","En colchonetas en el piso: "))+floor.length+'</small><div class="roster-floor-row">'+floor.slice(0,80).map(n=>'<i class="roster-person roster-mat" style="--skin:'+n.skin+'"></i>').join("")+'</div></div>':'');
+ return '<div class="roster-summary'+(floor.length?' over':'')+'"><b>'+(occupied.length+floor.length)+' / '+D.jail.capacity+'</b><span>'+esc(L("Black","Personas negras"))+': '+black+' · '+esc(L("White","Personas blancas"))+': '+white+'</span></div><div class="roster-grid" role="img" aria-label="'+esc(L("Fictional jail roster: ","Registro ficticio: ")+black+' '+L("Black, ","negras, ")+white+' '+L("white","blancas"))+'">'+Array.from({length:D.jail.capacity},(_,i)=>all[i]?'<i class="roster-person" data-cast="'+all[i].castRace+'" style="--skin:'+all[i].skin+'"></i>':'<i class="roster-vacant" aria-hidden="true"></i>').join("")+'</div>'+(floor.length?'<div class="roster-floor"><small>'+esc(L("On floor mats: ","En colchonetas en el piso: "))+floor.length+'</small><div class="roster-floor-row">'+floor.slice(0,80).map(n=>'<i class="roster-person roster-mat" style="--skin:'+n.skin+'"></i>').join("")+'</div><p class="roster-complaint">“'+esc(T(G.floorComplaints[floor.length%G.floorComplaints.length]))+'”</p><small class="roster-note">'+esc(L("Complaints from the floor: "+floor.length+". They change nothing on the ledger.","Quejas desde el piso: "+floor.length+". No cambian nada en las cuentas."))+'</small></div>':'');
 }
 let sheriffEvidenceKey="";
 function refreshSheriffEvidence(){
@@ -1207,7 +1203,7 @@ $("panel").addEventListener("click",e=>{
   case "trail":moneyTrail();break;
   case "suspect-arrest":if(m.kind==="suspect")suspectArrest(v);break;
   case "mat-yes":if(m.kind==="no-beds")matBooked(v);break;
-  case "mat-no":if(m.kind==="no-beds")matRefused(v);break;
+  case "mat-no":if(m.kind==="no-beds")matBooked(v,true);break;
   case "export":exportSave();break;
   case "import":$("load-file").click();break;
   case "sound":state.sound=!state.sound;if(!state.sound){stopVoice();stopSiren();}save();menu();break;
@@ -1297,6 +1293,6 @@ function tick(now){
  updateSiren();paintIncome(dt);world.render(state,dt,points,activeId(),state.locale);
 }
 // Read-only inspection surface for browser-based smoke tests; no mutation or teleport.
-window.GOL_RPG={snapshot:()=>copy({state,started,modal,route:points,queued:queued?.id||null}),screen:(x,y)=>world.project(x,y),targets:()=>copy(G.targets(state.area,state)),version:"0.10.0"};
-document.title="Game of Loans — The Harbor District (0.10.0)";document.querySelector(".version").textContent="WALKABLE RPG · 0.10.0 · OFFLINE";refresh();requestAnimationFrame(tick);
+window.GOL_RPG={snapshot:()=>copy({state,started,modal,route:points,queued:queued?.id||null}),screen:(x,y)=>world.project(x,y),targets:()=>copy(G.targets(state.area,state)),version:"0.10.1"};
+document.title="Game of Loans — The Harbor District (0.10.1)";document.querySelector(".version").textContent="WALKABLE RPG · 0.10.1 · OFFLINE";refresh();requestAnimationFrame(tick);
 })();

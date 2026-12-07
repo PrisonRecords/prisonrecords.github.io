@@ -23,3 +23,7 @@ body.hud-min #identity{grid-template-columns:minmax(220px,1fr) minmax(140px,.6fr
 .roster-floor small{display:block;font-size:11px;font-weight:700;letter-spacing:.04em;color:#f3b5a9;margin-bottom:5px}
 .roster-floor-row{display:flex;flex-wrap:wrap;gap:3px}
 .roster-floor-row .roster-mat{display:block;width:15px;height:7px;border-radius:3px;background:linear-gradient(90deg,var(--skin) 0 34%,#8b7c66 34%);border:1px solid #3f4b46}
+.roster-complaint{margin:7px 0 2px!important;font-size:12px!important;font-style:italic;color:#f1d9c9!important}
+.roster-note{display:block;font-size:10.5px;color:#c9a49c}
+.sheriff-quip .firsthand{display:block;margin-top:5px;font-size:11px;font-weight:600;letter-spacing:.03em;color:#c9b48a;font-style:normal}
+.inmate-quip{font-style:italic;color:#f1d9c9!important;border-left:3px solid #be8178;padding-left:10px}

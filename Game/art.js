@@ -29,7 +29,7 @@ W.glow=function(x,y,rx,ry,col,a){const c=this.ctx,g=c.createRadialGradient(x,y,0
 
 // Keep the language and state available to drawing methods.
 const baseRender=W.render;
-W.render=function(state,dt,routePoints,active,lang){this.lang=lang||"en";this.st=state;return baseRender.call(this,state,dt,routePoints,active,lang)};
+W.render=function(state,dt,routePoints,active,lang){this.lang=lang||"en";this.st=state;const r=baseRender.call(this,state,dt,routePoints,active,lang);if(state.area==="sheriff")this.matBubbles(state);return r};
 
 W.drawGround=function(state){
  const c=this.ctx,s=this.zoom,d=G.dims(state.area),indoor=state.area!=="town";
@@ -113,6 +113,28 @@ W.floorMats=function(state){
   this.ellipse(head.x,head.y,4.6*s,4*s,n.skin||"#8d5a3f","#3a2b22",.8);
   this.ellipse(head.x-1*s,head.y-2*s,3.4*s,2*s,n.hair||"#302e2d");
  });
+};
+W.bubble=function(px,py,text,dark){
+ const c=this.ctx,s=this.zoom,fs=Math.max(10,Math.round(11*Math.min(1.2,s+.25)));
+ c.save();c.font="600 "+fs+"px system-ui,sans-serif";
+ const lines=[];let cur="";for(const w of text.split(" ")){const tryS=cur?cur+" "+w:w;if(c.measureText(tryS).width>200&&cur){lines.push(cur);cur=w}else cur=tryS}lines.push(cur);
+ const bw=Math.max(...lines.map(l=>c.measureText(l).width))+16,bh=lines.length*(fs+3)+10,x=px-bw/2,y=py-18-bh;
+ c.beginPath();c.roundRect(x,y,bw,bh,7);c.moveTo(px-6,y+bh);c.lineTo(px,y+bh+8);c.lineTo(px+6,y+bh);c.closePath();
+ c.fillStyle=dark?"#1d3a3ef2":"#f4ecdcf2";c.fill();c.strokeStyle=dark?"#c9a663":"#7b5a45";c.lineWidth=1.2;c.stroke();
+ c.fillStyle=dark?"#f1dfb4":"#2b2420";c.textAlign="center";c.textBaseline="top";lines.forEach((l,j)=>c.fillText(l,px,y+5+j*(fs+3)));
+ c.restore();
+};
+W.matBubbles=function(state){
+ const list=(G.floorSleepers?G.floorSleepers(state):[]).slice(0,MAT_SPOTS.length),pool=G.floorComplaints||[];if(!list.length||!pool.length)return;
+ const lang=this.lang==="es"?"es":"en",phase=this.t/3.5,beat=Math.floor(phase),late=phase-beat>.5,shown=Math.min(2,list.length);
+ const safe=list.map((_,i)=>i).filter(i=>{const m=MAT_SPOTS[i],h=this.project(m.x+.2,m.y+.42,4);return h.x>300&&h.x<this.W-300&&h.y>190&&h.y<this.H-190});
+ if(late&&G.staffReplies?.length){const d=G.dims("sheriff").desk,q=this.project(d.x,d.y,70);this.bubble(q.x,q.y,(lang==="es"?"Agente: ":"Deputy: ")+G.staffReplies[beat%G.staffReplies.length][lang],true)}
+ for(let k=0;k<shown;k++){
+  if(late&&k>0)break;
+  if(!safe.length)break;
+  const i=safe[(beat*3+k*Math.max(1,Math.floor(safe.length/2)))%safe.length],m=MAT_SPOTS[i],head=this.project(m.x+.2,m.y+.42,4);
+  this.bubble(head.x,head.y,pool[(beat+k*4+i)%pool.length][lang],false);
+ }
 };
 W.winArt=function(x,y,w,lo,hi,axis,lit){
  const P=(t,z)=>axis==="x"?this.project(x+t,y,z):this.project(x,y+t,z);
