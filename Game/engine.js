@@ -239,7 +239,7 @@ function refresh(){
  $("id-initials").hidden=!!role.portrait;
  $("id-initials").textContent=role.initials;
  if(role.portrait){$("id-photo").src="assets/portraits/"+role.portrait;$("id-photo").alt=state.rank===0?L("Fictional player portrait","Retrato del jugador ficticio"):L("Reference photo: ","Foto de referencia: ")+role.name;}
- $("id-hat").hidden=state.llcs===0;
+ $("id-hat").hidden=state.llcs===0||state.rank>=2;
  $("id-hat").textContent=state.rank===1?"★":"LLC";
  $("id-party").textContent=T(role.party);
  $("accounts-label").textContent=L("GAME ACCOUNTS","CUENTAS DEL JUEGO");
@@ -269,7 +269,7 @@ function refresh(){
  $("coin-count").textContent=state.coins;
  $("trade-count").textContent=state.jail.started?jt.perDay:state.exchanges;
  $("role").textContent=T(D.ranks[state.rank]);$("llcs").textContent=state.llcs.toLocaleString(state.locale==="es"?"es-MX":"en-US");$("files").textContent=Object.keys(state.completed).length+" / "+D.offices.length;
- $("journal-btn").innerHTML=esc(L("Journal","Diario"))+" <kbd>J</kbd>";if($("trail-btn"))$("trail-btn").innerHTML=esc(L("Money trail","Ruta del dinero"))+" <kbd>T</kbd>";$("map-btn").innerHTML=esc(L("Map","Mapa"))+" <kbd>M</kbd>";$("lang-btn").textContent=state.locale==="en"?"ES":"EN";
+ $("journal-btn").innerHTML=esc(L("Journal","Diario"))+" <kbd>J</kbd>";if($("trail-btn"))$("trail-btn").innerHTML=esc(L("Money trail","Ruta del dinero"))+" <kbd>T</kbd>";if($("hud-toggle"))$("hud-toggle").innerHTML=esc(document.body.classList.contains("hud-min")?L("Show panels","Mostrar paneles"):L("Hide panels","Ocultar paneles"))+" <kbd>H</kbd>";$("map-btn").innerHTML=esc(L("Map","Mapa"))+" <kbd>M</kbd>";$("lang-btn").textContent=state.locale==="en"?"ES":"EN";
  $("district").textContent=state.area==="town"?L("HARBOR DISTRICT","DISTRITO DEL PUERTO"):T(D.offices.find(o=>o.id===state.area).name).toUpperCase();
  $("quest-label").textContent=L("CURRENT OBJECTIVE","OBJETIVO ACTUAL");$("map-label").textContent=L("HARBOR DISTRICT","DISTRITO DEL PUERTO");$("map-legend").textContent=L("Current objective","Objetivo actual");
  $("controls").textContent=L("WASD / arrows • Click to walk • E interact • J journal","WASD / flechas • Clic para caminar • E interactuar • J diario");
@@ -1164,6 +1164,9 @@ $("overlay").addEventListener("pointerdown",e=>{if(e.target===$("overlay")&&!sce
 $("continue-btn").addEventListener("click",()=>{const s=loadLocal();if(s)begin(s)});
 $("new-btn").addEventListener("click",()=>{if(loadLocal()&&!confirm(L("Start a new RPG game? This replaces its autosave.","¿Empezar una nueva partida? Sustituye el guardado automático.")))return;openCreator()});
 $("start-lang").addEventListener("click",chooseLang);$("lang-btn").addEventListener("click",chooseLang);
+const HUD_KEY="game-of-loans.hud-min";
+function toggleHud(force){const on=typeof force==="boolean"?force:!document.body.classList.contains("hud-min");document.body.classList.toggle("hud-min",on);try{localStorage.setItem(HUD_KEY,on?"1":"0")}catch(e){}const b=$("hud-toggle");if(b)b.innerHTML=esc(on?L("Show panels","Mostrar paneles"):L("Hide panels","Ocultar paneles"))+" <kbd>H</kbd>";placeHint()}
+{const b=document.createElement("button");b.id="hud-toggle";b.type="button";$("identity").appendChild(b);b.addEventListener("click",()=>toggleHud());let on=innerWidth<=700;try{const v=localStorage.getItem(HUD_KEY);if(v!==null)on=v==="1"}catch(e){}toggleHud(on)}
 $("journal-btn").addEventListener("click",()=>requestScene(journal));$("trail-btn")?.addEventListener("click",()=>requestScene(moneyTrail));$("map-btn").addEventListener("click",()=>requestScene(mapDialog));$("menu-btn").addEventListener("click",()=>requestScene(menu));$("route-btn").addEventListener("click",setRoute);
 $("touch-interact").addEventListener("click",()=>interact());
 $("status-btn").addEventListener("click",()=>requestScene(dossier));$("portrait-btn").addEventListener("click",()=>requestScene(dossier));
@@ -1202,7 +1205,7 @@ window.addEventListener("keydown",e=>{
  if(modal||sceneLocked())return;
  if(keys[k]){e.preventDefault();pressed.add(keys[k]);return}
  if(e.repeat)return;
- if(k==="e"){e.preventDefault();interact()}else if(k==="j"){e.preventDefault();journal()}else if(k==="m"){e.preventDefault();mapDialog()}else if(k==="i"){e.preventDefault();dossier()}else if(k==="t"){e.preventDefault();moneyTrail()}
+ if(k==="e"){e.preventDefault();interact()}else if(k==="j"){e.preventDefault();journal()}else if(k==="m"){e.preventDefault();mapDialog()}else if(k==="i"){e.preventDefault();dossier()}else if(k==="t"){e.preventDefault();moneyTrail()}else if(k==="h"){e.preventDefault();toggleHud()}
 });
 window.addEventListener("keyup",e=>{const k=keys[e.key.toLowerCase()];if(k)pressed.delete(k)});
 window.addEventListener("blur",()=>{pressed.clear();save()});
@@ -1238,6 +1241,6 @@ function tick(now){
  updateSiren();paintIncome(dt);world.render(state,dt,points,activeId(),state.locale);
 }
 // Read-only inspection surface for browser-based smoke tests; no mutation or teleport.
-window.GOL_RPG={snapshot:()=>copy({state,started,modal,route:points,queued:queued?.id||null}),screen:(x,y)=>world.project(x,y),targets:()=>copy(G.targets(state.area,state)),version:"0.8.0"};
-document.title="Game of Loans — The Harbor District (0.8.0)";document.querySelector(".version").textContent="WALKABLE RPG · 0.8.0 · OFFLINE";refresh();requestAnimationFrame(tick);
+window.GOL_RPG={snapshot:()=>copy({state,started,modal,route:points,queued:queued?.id||null}),screen:(x,y)=>world.project(x,y),targets:()=>copy(G.targets(state.area,state)),version:"0.9.0"};
+document.title="Game of Loans — The Harbor District (0.9.0)";document.querySelector(".version").textContent="WALKABLE RPG · 0.9.0 · OFFLINE";refresh();requestAnimationFrame(tick);
 })();

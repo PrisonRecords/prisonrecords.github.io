@@ -13,7 +13,7 @@ The jail, its ledger, the companies and the player are fictional. The records ar
 - **Controls:** WASD or arrow keys to walk, click or tap a destination, E to interact, J for the journal, M for the map. On a phone, use the on-screen pad.
 - **Language:** choose Español on the start screen. Spoken English uses recorded voices. Spoken Spanish uses your browser's Spanish voice when one is installed; Spanish captions always appear.
 - **Saving:** progress is saved in your own browser. Nothing is sent anywhere.
-- **Version:** 0.8.0, 7 December 2026. Every figure was checked against its primary source on that date.
+- **Version:** 0.9.0, 7 December 2026. Every figure was checked against its primary source on that date.
 
 Official portraits are public-domain U.S. government works, credited in [PORTRAIT-SOURCES.json](PORTRAIT-SOURCES.json).
 
@@ -28,7 +28,7 @@ La cárcel, su libro contable, las empresas y el jugador son ficticios. Los docu
 - **Controles:** WASD o flechas para caminar, clic o toque en un destino, E para interactuar, J para el diario, M para el mapa. En el teléfono, usa los botones en pantalla.
 - **Idioma:** elige Español en la pantalla de inicio. Las voces en inglés están grabadas. En español se usa la voz española del navegador si está instalada; los subtítulos en español siempre aparecen.
 - **Guardado:** el progreso se guarda en tu propio navegador. No se envía nada.
-- **Versión:** 0.8.0, 7 de diciembre de 2026. Cada cifra se verificó con su fuente primaria en esa fecha.
+- **Versión:** 0.9.0, 7 de diciembre de 2026. Cada cifra se verificó con su fuente primaria en esa fecha.
 
 Los retratos oficiales son obras de dominio público del gobierno de EE. UU., acreditadas en [PORTRAIT-SOURCES.json](PORTRAIT-SOURCES.json).
 
