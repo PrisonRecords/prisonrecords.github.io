@@ -52,3 +52,30 @@ La factura de mayo de 2024 llegó el día 17 y vencía el 10. El 3 de febrero de
 Para los otros cuatro ciclos se revisaron actas posteriores de finanzas y detención. Mencionan informes financieros sin identificar los meses facturados. El registro orienta la búsqueda del comprobante y del pagador. Los enlaces anteriores llevan a las actas de cada período.
 
 [Evidence rows / Registros de evidencia](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/Source%20and%20timing%20tests.csv). [Monthly accounts / Cuentas mensuales](https://prisonrecords.github.io/Parishes/Union%20Parish/Union%20Parish%20Prison%20-%20Detention%20Center/Finances/Monthly%20operating%20accounts.csv). [Monthly chart / Gráfico mensual](https://prisonrecords.github.io/Parishes/Union%20Parish/Union%20Parish%20Prison%20-%20Detention%20Center/Finances/Monthly%20state%20detention%20receipts.png).
+<!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+November 5 Finance minutes authorize $320,890.53 from welfare for operations. The November commissary receipt was $321,890.53, exactly $1,000 more. FY2024’s annual audited welfare transfer out was $85,338. Subtracting it from the authorization gives $235,552.53. The two figures measure authorization and annual booked transfer. FY2025’s separate $138,546 transfer out does not identify the disposition of that difference. [Original record](<https://uppj.org/wp-content/uploads/2024/11/11-5-24-Finance-Minutes.pdf#page=2>)
+
+[Payment reconciliation, original pages and outstanding records](<../../../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 --><!-- historical-parish-20261207 -->
+
+## Dated facility and program records
+
+The legislative auditor’s 2015 program appendix names the sheriff as operator. The program reported an average hourly wage of $7.91, average release savings of $142, and $6,907 in aggregate child and family support payments. Wages and release savings are participant measures. Support payments concern calendar 2015. Operator revenue requires its own statement. [Original PDF, p. 56](<https://app.lla.state.la.us/publicreports.nsf/87d9ddaec96efe3a86257f94007293f3/%24file/0000e78f.pdf#page=56>)
+
+<!-- /historical-parish-20261207 --><!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Union Parish Detention Commission minutes and vote.** November 5, 2024 commissioners approved $320,890.53 from pooled inmate welfare to jail operations. The November report records $321,890.53 to the operating account including the routine $1,000. In 2026 a separate vote made 25% of each monthly TWP accounting invoice reimbursable from welfare. [November 5, 2024, operating deficit and welfare transfer](<https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf#page=2>)
+
+**Union Detention Commission minutes, May 10, 2018.** The warden reported that April 2018 phone-card profit from Correct Solutions was $8,783.31 and commissary profit from Britts Distributing was $10,307.25, both entering inmate welfare. Approximately $25,000 of eligible payroll had been reimbursed from the combined fund. [PDF p. 2, warden report](<https://uppj.org/wp-content/uploads/2020/09/May-10th-2018-DC-Commission-Minutes.pdf#page=2>)
+
+**Union Detention Commission minutes, January 20, 2026.** Commissioners discussed roughly $1,400 in monthly room-and-board receipts per work participant and $190 monthly accounting cost per participant in January 2026. [PDF pp. 1–2, per-participant economics](<https://uppj.org/wp-content/uploads/2026/02/1-20-26-UPDC-Minutes.pdf#page=2>)
+
+[Facility source search register](<../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

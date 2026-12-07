@@ -9,3 +9,14 @@ Executed agreement, amendments, contracting party, and term are separate from pa
 **Record needed.** Effective date of any capacity restoration or contract amendment, followed by billing for that interval. Custodian: ICE contracting office.
 
 [Matching evidence folder](../../../../../Parishes/Ouachita%20Parish/Richwood%20Correctional%20Center/Contracts/README.md)
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Ouachita facility record: PDF p. 20, printed p. 17.** DHS OIG found more than $8.5m paid for unused capacity in its July 2021–June 2022 review. ICE guaranteed 677 beds at $95 a day, with $55 for each occupied bed above the minimum; occupancy fell below it in 10 of 12 reviewed months. [PDF p. 20, printed p. 17](<https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=20>)
+
+**DHS Office of the Immigration Detention Ombudsman, Richwood inspection.** DHS identifies the Town of Richwood as ICE’s contractual counterparty and LaSalle Corrections as operator. [PDF p. 5, facility and contract parties](<https://www.dhs.gov/sites/default/files/2024-12/24_1120_oido_inspection-report-richwood-correctional-center.pdf#page=5>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

@@ -27,3 +27,8 @@ Across 70 inventory entries in 20 parishes, the contract or fund identifies who 
 En 70 entradas de 20 parroquias, los contratos y las cuentas identifican quién cobra por alojamiento, servicios o transferencias. En Richwood, 355 registros de población a medianoche y la tarifa garantizada de $95 permiten reconstruir $8,503,260 en plazas vacías. En Allen, las auditorías del sheriff registran $335,953 pagados al gobierno parroquial por el reparto de ganancias de ICE entre 2017 y 2020, seguidos de cinco ejercicios con pagos de cero. En Slidell, la fiscalía federal identificó $2,500 de la empresa destinados a la campaña del sheriff Strain. En Catahoula, los datos de campaña de Toney Edwards y los ingresos federales por detención constan en registros distintos. Para enlazarlos faltan el cargo en la cuenta de origen, el instrumento de pago y el depósito cobrado por la campaña.
 
 [Facility comparison and supporting records](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html>) · [Comparación de centros y documentos de respaldo](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html>)
+<!-- parish-payments-20261207 -->
+
+[Parish payment reconciliation](<Parish%20payment%20reconciliation/README.md>) · [Section evidence review](<Section%20evidence%20review.csv>) · [Facility source search register](<Facility%20public%20source%20checks.csv>)
+
+<!-- /parish-payments-20261207 -->

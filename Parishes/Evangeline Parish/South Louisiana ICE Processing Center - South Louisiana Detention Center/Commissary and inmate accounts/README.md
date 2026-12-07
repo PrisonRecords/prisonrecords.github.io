@@ -2,8 +2,6 @@
 
 Separate price list, trust account, supplier settlement and commission records. Missing records are not zero.
 
-## Open the evidence
-
 ## South Louisiana commissary, November 2019
 
 The November 2019 inspection identified Union Supply as the commissary provider at the South Louisiana ICE Processing Center in Basile. The report names the provider for the inspection period. It gives no prices, commissions or settlement amounts. [Inspection, PDF p. 3](https://www.ice.gov/doclib/facilityInspections/southLouisianaProcCenter_CL_11-07-2019.pdf#page=3)

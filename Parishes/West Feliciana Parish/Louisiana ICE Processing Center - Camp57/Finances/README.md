@@ -2,8 +2,6 @@
 
 Facility-coded state postings and independently scoped records. A grouped state posting is not a complete local or private AP ledger.
 
-## Open the evidence
-
 ## Documented relationships
 
 **2025-12-03 budget adjustment.** Louisiana's fiscal office traces $34 million in ICE funding through GOHSEP to Corrections for Camp 57 in the December 3 adjustment. Its FY2027 budget analysis describes $46.3 million of interagency funding, including annualization. Adding the two amounts double-counts their overlap. [HB 1 engrossed analysis, PDF p. 77, schedule 08A-400](https://lfo.louisiana.gov/files/publications/FY%2027%20Analysis%20of%20HB%201/FY%2027%20HB%201%20Engrossed.pdf#page=77)
@@ -28,3 +26,14 @@ Actual bank settlement, operating cost, retained project revenue and profit rema
 ### Related evidence tables
 
 - [Ten payment documents](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Finances/Camp57%20payment%20document%20register.csv)
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Louisiana Division of Administration, December FY2026 BA-7 package.** The official $34 million FY2026 budget adjustment includes $17,398,333 for 208 guaranteed places and $5,101,667 for 208 optional places, plus $10 million mobilization, $779,317 fixed transport, $653,585 guard transport and $67,098 sack lunches. [PDF p. 22, headquarters, revenue and six expenditure entries; pp. 23–24 IAT forms](<https://www.doa.la.gov/media/ckaoa15p/december-inhouse-ba7s.pdf#page=22>)
+
+**Louisiana Division of Administration, December FY2026 BA-7 package.** The budget traces the source from ICE through GOHSEP to state Corrections. Axios inspected an August 29, 2025 state contract with LaSalle Corrections, reporting a $949,000 monthly base and $125 per person-day above 208. The assembled budget line does not specify the operator’s receipts. [PDF p. 22, headquarters, revenue and six expenditure entries; pp. 23–24 IAT forms](<https://www.doa.la.gov/media/ckaoa15p/december-inhouse-ba7s.pdf#page=22>)
+
+[Facility source search register](<../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

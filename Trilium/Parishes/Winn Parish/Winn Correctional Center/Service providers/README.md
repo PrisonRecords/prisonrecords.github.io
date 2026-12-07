@@ -65,3 +65,26 @@
 | Correct Commissary | Commissary | 2021-08-17 to 19 | Facility overview, printed p. 4 | [Open](<https://www.ice.gov/doclib/foia/odo-compliance-inspections/2021-WinnCC-WinnfieldLA-Aug-2021.pdf>) |
 
 First 6 rows shown. The linked table contains all 18 rows.
+<!-- parish-review-20261207 -->
+
+## Records checked
+
+**Site.** ICE’s January 2025 inspection identified LaSalle Corrections for meals and medical care and Correct Commissary for commissary services. The inspectors identify service roles. Supplier invoices and commissary settlements would quantify them. [Source](<https://www.ice.gov/doclib/foia/odo-compliance-inspections/winnCorrCntr_WinnfieldLA_Jan14-16_2025.pdf#page=4>)
+
+**Public reporting boundary.** General Fund prisoner-maintenance revenue for the correctional center. The recorded amount is $64,986,367. [Source](<https://app.lla.state.la.us/publicreports.nsf/0/0d46e57e640181aa86258d380070a5da/$file/00009063.pdf#page=19>)
+
+**Record needed.** Winn Correctional Center, FY2025: signed service roster or purchase order and a supplier invoice carrying the site or program code.
+
+**Custodian.** ICE contracting office and the public entity holding the site agreement, with the operator for private detail.
+
+**Scope of disclosure.** Louisiana R.S. 44:31 addresses access to existing nonexempt public records held by the public custodian. A private operator’s duty to supply a site ledger depends on its executed reporting clause. [LLA guidance, p. 18](<https://app.lla.la.gov/llala.nsf/vwFAQsPublicRecordsLawFAQ/Public_Records_Law_FAQ/%24FILE/Public%20Records%20Law%20FAQ.pdf#page=18>)
+
+<!-- /parish-review-20261207 --><!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**ICE Office of Detention Oversight, Winn January 2025.** January 2025 federal inspectors named Correct Commissary for commissary and LaSalle Corrections for food and medical. In August 2021 the food provider was listed as Correct Commissary. [January 14–16, 2025, facility overview, p. 4](<https://www.ice.gov/doclib/foia/odo-compliance-inspections/winnCorrCntr_WinnfieldLA_Jan14-16_2025.pdf#page=4>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

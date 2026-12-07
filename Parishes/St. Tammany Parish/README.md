@@ -25,3 +25,12 @@ The jail had a deficit before commissary transfers became part of how the sherif
 [Review checklist](Review%20checklist/README.md) · [Item register](Review%20checklist/Item%20register.csv) · [Evidence tables](Review%20checklist/Evidence%20tables.md)
 
 [What the accounts show: amounts, dates and source pages](Fund%20findings.md)
+<!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+Institutional commissary transfers to the Jail Fund were $968,643 in FY2024 and $502,014 in FY2025. The FY2025 transfer equals $500,030 of commissions plus $1,984 of interest. The journal traces an institutional transfer. Each person’s custodial balance is separately accounted for. [Original record](<https://app.lla.state.la.us/publicreports.nsf/0/406ddbc9b56a6a5c86258d8d00571a5f/$file/000099fb.pdf#page=120>)
+
+[Payment reconciliation, original pages and outstanding records](<../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 -->

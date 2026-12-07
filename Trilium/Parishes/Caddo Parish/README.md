@@ -58,3 +58,12 @@ The center recognized $2,230,285 from commissary commissions and telephone reven
 - [Other relevant records](Other%20relevant%20records/README.md)
 - [Review checklist](Review%20checklist/README.md)
 - [Sheriff - Henry Whitehorn Sr](Sheriff%20-%20Henry%20Whitehorn%20Sr/README.md)
+<!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+The sheriff and correctional center independently recorded the $3,043,422 administrative reimbursement. The sheriff’s whole General Fund contractual-services line was $3,493,260. The records support the reimbursement between the two public entities. Allocation to ultimate vendors requires accounts payable. [Original record](<https://app.lla.state.la.us/publicreports.nsf/0/768a7bea6fbaf1d686258d8d0075f7d9/$file/00009a30.pdf#page=51>)
+
+[Payment reconciliation, original pages and outstanding records](<../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 -->

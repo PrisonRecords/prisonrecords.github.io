@@ -13,3 +13,16 @@ Facility-coded state postings and independently scoped records. A grouped state 
 - [2025](2025/README.md)
 - [2026](2026/README.md)
 - [Other periods](Other%20periods/README.md)
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Louisiana Division of Administration, FY2026–27 corrections supporting budget.** The FY2024–25 canteen account reported $1,369,966 in self-generated financing, including $200,955 spent on personnel. [FY2024–25 actual column, auxiliary canteen account, PDF p. 76](<https://www.doa.la.gov/media/wlrhsaua/correctionsservices.pdf#page=76>)
+
+**Vendor commission statement supplied to Louisiana DOC.** The November 2014 telecommunications report recorded $34,281.15 in earned/due telephone commissions from T-NETIX/Securus in DOC’s ALLEN facility account. [November 2014 facility row ALLEN, PDF p. 3](<https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf#page=3>)
+
+**Louisiana legislative fiscal presentation.** The state reduced GEO’s per diem from $31.52 to $24.39 in 2016. GEO terminated the contract, and the state took over in August/September 2017. [Page 17, Allen takeover](<https://senate.la.gov/FiscalServices/Presentations/2019/Final%20Corrections%20LHSAO%20FY19.pdf#page=17>)
+
+[Facility source search register](<../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

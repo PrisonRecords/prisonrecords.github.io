@@ -28,3 +28,14 @@ Actual bank settlement, operating cost, retained project revenue and profit rema
 ### Related evidence tables
 
 - [Ten payment documents](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Finances/Camp57%20payment%20document%20register.csv)
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Louisiana Division of Administration, December FY2026 BA-7 package.** The official $34 million FY2026 budget adjustment includes $17,398,333 for 208 guaranteed places and $5,101,667 for 208 optional places, plus $10 million mobilization, $779,317 fixed transport, $653,585 guard transport and $67,098 sack lunches. [PDF p. 22, headquarters, revenue and six expenditure entries; pp. 23–24 IAT forms](<https://www.doa.la.gov/media/ckaoa15p/december-inhouse-ba7s.pdf#page=22>)
+
+**Louisiana Division of Administration, December FY2026 BA-7 package.** The budget traces the source from ICE through GOHSEP to state Corrections. Axios inspected an August 29, 2025 state contract with LaSalle Corrections, reporting a $949,000 monthly base and $125 per person-day above 208. The assembled budget line does not specify the operator’s receipts. [PDF p. 22, headquarters, revenue and six expenditure entries; pp. 23–24 IAT forms](<https://www.doa.la.gov/media/ckaoa15p/december-inhouse-ba7s.pdf#page=22>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

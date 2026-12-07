@@ -10,3 +10,18 @@
 **Record needed.** Aggregate payroll, deductions and closing balances to reconcile the figures to actual participant accounts. Custodian: Louisiana DPS&C and the program's fiscal custodian.
 
 [Matching evidence folder](../../../../../Parishes/Ouachita%20Parish/City%20of%20Faith%20-%20Monroe/Evidence%20gaps/README.md)
+<!-- historical-parish-20261207 -->
+
+## Dated facility and program records
+
+The legislative auditor’s 2015 program appendix names City of Faith Prison Ministries as operator. The program reported an average hourly wage of $8.51, average release savings of $3,729, and $69,941 in aggregate child and family support payments. Wages and release savings are participant measures. Support payments concern calendar 2015. Operator revenue requires its own statement. [Original PDF, p. 53](<https://app.lla.state.la.us/publicreports.nsf/87d9ddaec96efe3a86257f94007293f3/%24file/0000e78f.pdf#page=53>)
+
+<!-- /historical-parish-20261207 --><!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Louisiana Legislative Auditor, Oversight and Benefits of the Transitional Work Program (2016).** In calendar 2015 City of Faith Prison Ministries had one site and reported $373,534 in state per diem and $1,067,701 in participant fees. The table reported no commissary amount; year-end participant count was 98. [Exhibit 14, City of Faith row; Appendix C, Monroe row, PDF p. 53](<https://app.lla.la.gov/PublicReports.nsf/0/87D9DDAEC96EFE3A86257F94007293F3/%24FILE/0000E78F.pdf#page=25>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

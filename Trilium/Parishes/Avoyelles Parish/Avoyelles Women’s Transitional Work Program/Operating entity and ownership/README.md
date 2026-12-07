@@ -15,3 +15,12 @@ Dated operator records; current status and exact legal party require a separate 
 | Name | Record type | Operator observations | Identity note | Comparison limit |
 |---|---|---|---|---|
 | Avoyelles Women’s Transitional Work Program | DOC_named_local_facility_or_program | [] | Inherited C2 ID | Do not infer ownership or operating dates outside source observation; sheriff report alone does not establish private site account. No independent site-level loss or bonus finding. |
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Louisiana DOC, Avoyelles directory.** The state lists the women’s TWP separately and gives it the same contact numbers and box as the women’s correctional center. The sheriff’s FY2025 $327,197 work-release income covers the office. [Women’s TWP and correctional center share contact numbers and mailing box](<https://doc.la.gov/location/avoyelles-parish/>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

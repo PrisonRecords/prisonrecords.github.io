@@ -54,3 +54,12 @@ Reconcile the sheriff's two facility ledgers with each vendor's gross sales, com
 - [Other relevant records](Other%20relevant%20records/README.md)
 - [Review checklist](Review%20checklist/README.md)
 - [Sheriff - Clay Bennett](Sheriff%20-%20Clay%20Bennett/README.md)
+<!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+The FY2023 audit describes a CPA assisting with bookkeeping during the change in controls after theft by the former chief civil deputy. The audit identifies the deputy as the person convicted. The engagement, fee and individual invoices remain separate questions. [Original record](<https://app.lla.state.la.us/publicreports.nsf/0/7e07ef3e63cc1c5e86258b100063fdf6/%24file/00004640.pdf#page=52>)
+
+[Payment reconciliation, original pages and outstanding records](<../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 -->

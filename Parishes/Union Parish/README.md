@@ -23,3 +23,12 @@ The commission approved spending accumulated commissary profit on detention oper
 [Review checklist](Review%20checklist/README.md) · [Item register](Review%20checklist/Item%20register.csv) · [Evidence tables](Review%20checklist/Evidence%20tables.md)
 
 [What the accounts show: amounts, dates and source pages](Fund%20findings.md)
+<!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+November 5 Finance minutes authorize $320,890.53 from welfare for operations. The November commissary receipt was $321,890.53, exactly $1,000 more. FY2024’s annual audited welfare transfer out was $85,338. Subtracting it from the authorization gives $235,552.53. The two figures measure authorization and annual booked transfer. FY2025’s separate $138,546 transfer out does not identify the disposition of that difference. [Original record](<https://uppj.org/wp-content/uploads/2024/11/11-5-24-Finance-Minutes.pdf#page=2>)
+
+[Payment reconciliation, original pages and outstanding records](<../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 -->

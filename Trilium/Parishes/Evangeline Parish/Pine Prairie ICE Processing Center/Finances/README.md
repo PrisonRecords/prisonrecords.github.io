@@ -18,3 +18,12 @@ Facility-coded state postings and independently scoped records. A grouped state 
 | Evangeline Parish Sheriff | FY2024 | REPORTED_PAYABLE_STOCK | 5648971 | Prisoner Maintenance Fund liability; cash plus receivable reconciles to payable. | [Open](<https://app.lla.state.la.us/publicreports.nsf/0/54a26038f84da60486258ba2006324ac/$file/00006009.pdf?openelement&.7773098>) |
 
 First 6 rows shown. The linked table contains all 10 rows.
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**ICE IGSA 70CDCR25DIG000033.** ICE’s October 2025 agreement with the Evangeline Parish Sheriff lists a facility operating charge and bed-day rate for Pine Prairie in line 0001; the public rates are redacted. For an applicable guaranteed minimum the invoice instructions waive bed-detail support at or below the floor and require it above the floor. [Agreement pp. 2–5, CLIN 0001; invoicing pp. 7–8](<https://www.ice.gov/doclib/foia/detFacContracts/rfp2025_AOR_NOL_EvangelineParishLA.pdf#page=4>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

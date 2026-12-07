@@ -14,5 +14,12 @@ The sheriff’s annual report supplies a cutoff date for an earlier sharing arra
 
 [Check the parish source rows](../../Other%20relevant%20records/Source%20follow-up.csv).
 
-## Open the evidence
+<!-- facility-source-20261207 -->
 
+## Facility records and search scope
+
+**Caddo Correctional Center FY2025 audit.** The center reported FY2025 state housing revenue of $3,791,417 and federal housing revenue of $1,410,375. The Parish Commission separately reimbursed $5,875,965 for feeding, housing and medical costs. In its 2016 audit the state auditor gives a Caddo example with a $15.39 state work-release per diem. [PDF pp. 22 and 43 (Note 9)](<https://app.lla.state.la.us/publicreports.nsf/0/64df78ad1950b08e86258db7005976f0/%24file/00009ffb.pdf#page=22>)
+
+[Facility source search register](<../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

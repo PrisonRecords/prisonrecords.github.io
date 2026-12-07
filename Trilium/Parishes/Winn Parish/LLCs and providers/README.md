@@ -18,3 +18,10 @@ Parish-local named providers. Distinguish service observation, state posting and
 | Winn Correctional Center | Correct Commissary | Commissary | 2021-08-17 to 19 | [Open](<https://www.ice.gov/doclib/foia/odo-compliance-inspections/2021-WinnCC-WinnfieldLA-Aug-2021.pdf>) |
 
 First 6 rows shown. The linked table contains all 20 rows.
+<!-- parish-pfd-20261207 -->
+
+## Annual officeholder disclosure
+
+Joshua Cole "Josh" McAllister filed the CY2025 annual Tier 2 disclosure on 5/13/2026 (PFD26005817). The filer marked Schedule B, Positions – Business, not applicable. The form covers specified business positions where individual or combined ownership exceeds 10%. A contract and dated ledger entry are needed to connect a disclosed business interest with a detention expenditure. [Schedule B, Positions – Business, PDF p. 3](<https://ethics.la.gov/PFDisclosure/PFD26005817/EthicsDisclosureDownload.pdf#page=3>)
+
+<!-- /parish-pfd-20261207 -->

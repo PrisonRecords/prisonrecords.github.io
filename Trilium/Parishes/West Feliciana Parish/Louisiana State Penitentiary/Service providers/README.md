@@ -27,3 +27,12 @@
 | T-NETIX Inc / Securus reporting account | Telephone commission | 2014-06 | PDF18 facility LSP | [Open](<https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf>) |
 
 First 6 rows shown. The linked table contains all 10 rows.
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Louisiana DOC telephone commission worksheets, T-NETIX/Securus.** Ten monthly T-NETIX/Securus reports for the Louisiana DOC LSP phone commission account total $1,467,554.80 earned/due for February–November 2014. November alone was $143,901.22. [LSP facilities lines on PDF pp. 3, 6, 9, 12, 15, 18, 21, 24, 27 and 30](<https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf#page=3>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

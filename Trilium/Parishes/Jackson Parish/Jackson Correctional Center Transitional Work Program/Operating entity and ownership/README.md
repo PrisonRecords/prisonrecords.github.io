@@ -21,3 +21,10 @@ Dated operator records; current status and exact legal party require a separate 
 ## Child notes
 
 - [Owner and operator — dated inspection](Owner%20and%20operator%20%E2%80%94%20dated%20inspection/README.md)
+<!-- historical-parish-20261207 -->
+
+## Dated facility and program records
+
+The legislative auditor’s 2015 program appendix names LaSalle Corrections, LLC as operator. The program reported an average hourly wage of $8.43, average release savings of $1,553, and $36,997 in aggregate child and family support payments. Wages and release savings are participant measures. Support payments concern calendar 2015. Operator revenue requires its own statement. [Original PDF, p. 54](<https://app.lla.state.la.us/publicreports.nsf/87d9ddaec96efe3a86257f94007293f3/%24file/0000e78f.pdf#page=54>)
+
+<!-- /historical-parish-20261207 -->

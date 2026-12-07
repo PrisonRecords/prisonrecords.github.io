@@ -42,3 +42,8 @@ The live USAspending API detail (checked December 5) reports parent base-and-all
 The earlier search limitation applies to this review lane only. The existing [foundation-donor view](../../../../Map/map.html#view=Rapides+%7C+Foundation+donors+and+affiliate+balance) contains source-linked 2022, 2023 and 2024 Schedule B entries. Those dated records remain intact. The 2025 contributions and affiliate balance in this supplement are not additional transactions to be summed with the existing map.
 
 La limitación de la búsqueda anterior corresponde únicamente a esta revisión. Se conservan los registros previos de 2022, 2023 y 2024 en el mapa. No se deben contar dos veces las aportaciones ni el saldo de 2025.
+<!-- pargap-entity-check -->
+
+Louisiana charter 43717798N belongs to the nonprofit now named Bastille Outreach. The state records the name change on August 19 and the latest annual report on December 2, 2026. The July 13 local CEA separately names a Delaware LLC as the operator. The nonprofit’s Louisiana filing does not identify the LLC’s membership or establish a receipt under the CEA. [Louisiana SOS · 43717798N](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails_Print.aspx?CharterID=1415434_2A354A9114>)
+
+<!-- /pargap-entity-check -->

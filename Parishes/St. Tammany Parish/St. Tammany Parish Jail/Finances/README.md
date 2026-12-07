@@ -31,3 +31,16 @@ The two reporting entities use different year-ends. Read the sheriff’s allowan
 - [FY2024](FY2024/README.md)
 
 - [FY2025](FY2025/README.md)
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**St. Tammany Sheriff FY2025 annual report.** The commissary transferred $2,258,366 in FY2023, $968,643 in FY2024 and $502,014 in FY2025 to cover the Jail Special Revenue Fund deficit. Combined, $3,729,023. General Fund support rose to $6,720,005 in FY2025. [PDF p. 120, Note 20](<https://app.lla.state.la.us/publicreports.nsf/0/406ddbc9b56a6a5c86258d8d00571a5f/%24file/000099fb.pdf#page=120>)
+
+**St. Tammany Sheriff FY2025 annual report.** FY2025 commissary accounts show $500,030 in commissions and $1,984 interest, yielding exactly the $502,014 surplus after offsetting $30,000 reimbursement and expense. [PDF p. 141, commissary fund detailed schedule](<https://app.lla.state.la.us/publicreports.nsf/0/406ddbc9b56a6a5c86258d8d00571a5f/%24file/000099fb.pdf#page=141>)
+
+**PPI Appendix 4, facility-level tabulation of USMS FOIA and ICE detention data.** Federal Marshals data show 106.2 average persons in January and 118.0 in April 2025 and a Marshals rate of $74.15 per day. The ICE columns for both months are blank. [St. Tammany Parish Jail row; January and April 2025. Study methodology under Federal pretrial detention.](<https://www.prisonpolicy.org/reports/jails_immigration_appendix4.html>)
+
+[Facility source search register](<../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

@@ -22,3 +22,14 @@ First 6 rows shown. The linked table contains all 26 rows.
 ## How the 2023 special ICE fund balanced
 
 The LaSalle Economic Development District recorded $39,802,562 in ICE revenue, $180,000 in GEO administrative fees and $232 in interest for calendar 2023. The special fund spent $39,802,794 on operator fees and transferred $180,000 to the district general fund. The audited exhibit identifies the public amount retained and the account where it landed. The underlying agreement note separately identifies the counterparties operating at Jena. [Special fund, PDF p. 17](https://app.lla.state.la.us/publicreports.nsf/0/6fef8ffe87f626c086258b6a0053836f/%24file/00005485.pdf#page=17) · [Agreement note, PDF p. 25](https://app.lla.state.la.us/publicreports.nsf/0/6fef8ffe87f626c086258b6a0053836f/%24file/00005485.pdf#page=25).
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**ICE and LaSalle Economic Development District IGSA and GEO services contract.** Under the original agreement GEO owed the district $5,000 monthly after the first ICE placement and $15,000 monthly after the site reached 1,000 ICE detainees, with adjustments linked to per-diem changes. [Services contract sections 7–9, PDF pp. 57–58](<https://www.ice.gov/doclib/foia/isa/lasalledetentionfacilityla-igsa07-0015.pdf#page=57>)
+
+**LaSalle Economic Development District CY2024 audit.** The district’s 2024 Special ICE Fund had $180,000 in administrative income and an equal transfer to the district General Fund. Jena and Alexandria appear on the same agreement. [Special ICE Fund, actual column p. 17](<https://app.lla.state.la.us/PublicReports.nsf/0/C47020957BAD1A4B86258CD6006A2C68/%24FILE/0000832F.pdf#page=17>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

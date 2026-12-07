@@ -10,3 +10,12 @@
 ## Open the evidence
 
 - [Dated service observations.csv](Dated%20service%20observations.csv)
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Natchitoches facility record: Printed p. 23, items 1–2; PDF p. 25.** The audit found the detention center paid ARAMARK for meals that were never provided between January 2008 and February 2009. It also found purchases of medicines and supplies from vendors above the then-applicable annual threshold without advertised bids in 2006–08. [Printed p. 23, items 1–2; PDF p. 25](<https://app.lla.la.gov/PublicReports.nsf/4757075D698B7D0C862576B80052B15B/%24FILE/00014C3C.pdf#page=25>)
+
+[Facility source search register](<../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

@@ -60,3 +60,12 @@ Request general-ledger detail by cost center from the sheriff, invoices for DC-2
 - [Rapides Parish Detention Center III](Rapides%20Parish%20Detention%20Center%20III/README.md)
 - [Review checklist](Review%20checklist/README.md)
 - [Sheriff - Mark Wood](Sheriff%20-%20Mark%20Wood/README.md)
+<!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+The 15 annual amounts across three leased properties total $2,844,955.44. The executive’s three five-year totals sum to $3,044,955.44. The $200,000 difference falls in the ground lease. Both amounts describe scheduled rent. [Original record](<https://s3.documentcloud.org/documents/28819105/cea-between-eeidd-and-lasalle-family-foundation-fully-executed.pdf#page=15>)
+
+[Payment reconciliation, original pages and outstanding records](<../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 -->

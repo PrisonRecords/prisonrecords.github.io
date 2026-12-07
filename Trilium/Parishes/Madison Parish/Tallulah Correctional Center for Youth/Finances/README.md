@@ -17,3 +17,14 @@ Facility-coded state postings and independently scoped records. A grouped state 
 **Record needed.** Reconciliation of yearly appropriation, trustee distributions and actual payments over the remaining contract term. Custodian: DPS&C and financing trustee.
 
 [Matching evidence folder](../../../../../Parishes/Madison%20Parish/Tallulah%20Correctional%20Center%20for%20Youth/Finances/README.md)
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Madison facility record: LLA report p. 8 and calculation footnote.** The state auditor found DPS&C paying for 686 places with only 440 placements authorized in FY2000–01. It valued the 246 excess places at $1,535,409 per year. A January 1997 contract amendment guaranteed payment for vacancies. [LLA report p. 8 and calculation footnote](<https://app1.lla.la.gov/PublicReports.nsf/6C3118F4FD5D885986256EF7000824C2/%24FILE/40841a85.PDF#page=8>)
+
+**Madison facility record: LLA report of May 16, 2001, pp. 4 and 8.** The state auditor reported refinancing proceeds exceeding $7.6m on January 28, 1997, and a $2m dividend to three owners on January 29. It identified $8,741,249 in combined owner salary and dividends from January 1995 through April 2001. [LLA report of May 16, 2001, pp. 4 and 8](<https://app1.lla.la.gov/PublicReports.nsf/6C3118F4FD5D885986256EF7000824C2/%24FILE/40841a85.PDF#page=8>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

@@ -11,3 +11,10 @@ Dated operator records; current status and exact legal party require a separate 
 **2015 report snapshot.** The legislative auditor names Avoyelles Parish Sheriff as the operator of this transitional work program in its 2015 facility comparison. [Appendix C, PDF p. 53, named facility row](https://app.lla.la.gov/PublicReports.nsf/0/87D9DDAEC96EFE3A86257F94007293F3/%24FILE/0000E78F.pdf#page=53)
 
 **Record needed.** Dated instrument for subsequent periods and any change of operator. Custodian: DPS&C and parish contracting custodian.
+<!-- historical-parish-20261207 -->
+
+## Dated facility and program records
+
+The legislative auditor’s 2015 program appendix names the sheriff as operator. The program reported an average hourly wage of $7.93, average release savings of $1,907, and $69,689 in aggregate child and family support payments. Wages and release savings are participant measures. Support payments concern calendar 2015. Operator revenue requires its own statement. [Original PDF, p. 53](<https://app.lla.state.la.us/publicreports.nsf/87d9ddaec96efe3a86257f94007293f3/%24file/0000e78f.pdf#page=53>)
+
+<!-- /historical-parish-20261207 -->
