@@ -49,3 +49,7 @@ The April 9, 2026 [FWD.us analysis of a leaked ICE ledger](https://www.fwd.us/ne
 [Oct. 16, 2025 LFO BA-7 analysis](https://jlcb.legis.la.gov/Docs/2025/oct2025/JLCB%2010-16-25%20Meeting%20File.pdf#page=10), State Police, p.10: requested $3,162,394 FY26 DHS authority, with anticipated $9,437,835 across FY26–29. These are planned authority/reimbursements. [Axios, Aug. 11, 2026](https://www.axios.com/local/new-orleans/2026/08/11/kenner-police-287g-immigration-payment) reports $440,296.56 of ICE/DHS payments to Kenner between February and May; purpose not fully established. Never add the ledger estimates, budget requests and reported receipts together. Join each agency's federal award/modification, municipal/state grant receipt, reimbursement claims, and actual institutional expenditures. Determine whether the same accounts or fiscal periods are involved; separate detention-related awards from law-enforcement cooperation.
 
 [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md). Continue existing Catahoula, Jackson, Jena and comparator work, not just this facility.
+
+## Emergency procurement review — December 7, 2026
+
+- [Emergency procurement and detention spending](Emergency%20procurement%20and%20detention%20spending/index.html)

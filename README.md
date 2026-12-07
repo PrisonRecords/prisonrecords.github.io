@@ -72,6 +72,8 @@ The government authorizes the spending and is also responsible for enforcing the
 
 [Open the interactive evidence map](Map/map.html) · [Evidence questions](Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/index.html) · [Seven connected mechanisms](Map/records/mechanisms/model.html)
 
+[Emergency procurement and detention spending: Louisiana, Florida and federal records](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/index.html)
+
 ## Repository folders
 
 - [Parishes](Parishes/README.md)

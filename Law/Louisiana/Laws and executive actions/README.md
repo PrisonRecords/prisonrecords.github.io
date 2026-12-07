@@ -76,3 +76,7 @@ Act 755 extended conditional sole-source authority to consulting and social serv
 In *Hawkins v. Besson*, 19th Judicial District Court, C-785392, the reporter sought spending records for a specific Greenland trip. Counsel reports an October 19, 2026 trial-court ruling for State Police. The record concerns the security spending at issue. The statute and decision do not establish payment diversion. [Petition, case chronology and ruling report](https://www.rcfp.org/litigation/hawkins-v-besson/)
 
 **Español.** Los informes identifican dos contratos de consultoría de $149,999. El expediente de Nicholls identifica el método de selección y el trabajo curricular. Tres pagos de Salud a Mohammad Ali suman exactamente el monto adjudicado, aunque el registro de pagos omite el número del contrato. La Ley 417 modificó el deber de remisión del Inspector General. Para medir su efecto hacen falta recuentos comparables de esa misma oficina.
+
+## Emergency procurement and detention spending — December 7, 2026
+
+[Compare the Louisiana, Florida and federal procurement and payment records](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/index.html).

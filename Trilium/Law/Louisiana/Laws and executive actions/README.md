@@ -58,3 +58,7 @@ The proposed mechanism is a difference between formal authority, independence, s
 - [Evidence and continuation register](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/Oversight%20and%20money-flow%20evidence%20register.csv)
 - [Bounded firm comparison](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/Bounded%20public%20discipline%20comparison.csv)
 - [Discipline source receipts](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/Discipline%20source%20receipts.csv)
+
+## Emergency procurement and detention spending — December 7, 2026
+
+[Compare the Louisiana, Florida and federal procurement and payment records](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/index.html).
