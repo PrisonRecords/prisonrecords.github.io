@@ -144,7 +144,7 @@ In Richwood, the town’s accounts show its share of detention revenue. In Jacks
 
 **Tallulah.** A 2001 Legislative Auditor investigation traced $8,741,249 in salaries and dividends to three owners between January 1995 and April 2001. The $2 million in dividends paid the day after the January 1997 refinancing is included in that total. [Source pages](https://prisonrecords.github.io/Players/Documented%20business%20roles/Tallulah%20owner%20payments/index.html)
 
-**Catahoula.** The sheriff reported $2,677,865 in FY2024 commissary disbursements. The audit also found an $89,945 shortfall in cash set aside for inmate balances. The next audit records correction of that finding. The public total still leaves the individual recipients unidentified. [Source pages](https://prisonrecords.github.io/Parishes/Catahoula%20Parish/Fund%20findings.html)
+**Catahoula.** The sheriff reported $2,677,865 in FY2024 commissary disbursements against $1,697,648 of commissary income, so the balance the fund held fell from $1,109,318 to $129,101 in one year. The auditor attributed the resulting $89,945 shortfall in cash set aside for inmate balances to "overspending in the commissary fund." The next audit records correction of that finding. The public total still leaves the individual recipients unidentified. [Source pages](https://prisonrecords.github.io/Parishes/Catahoula%20Parish/Fund%20findings.html) · [FY2024 audit, Statement H (PDF p. 20)](https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=20) · [Finding 2024-2 (PDF p. 63)](https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=63)
 
 ## Notebook and evidence
 
