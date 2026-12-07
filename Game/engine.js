@@ -1241,6 +1241,6 @@ function tick(now){
  updateSiren();paintIncome(dt);world.render(state,dt,points,activeId(),state.locale);
 }
 // Read-only inspection surface for browser-based smoke tests; no mutation or teleport.
-window.GOL_RPG={snapshot:()=>copy({state,started,modal,route:points,queued:queued?.id||null}),screen:(x,y)=>world.project(x,y),targets:()=>copy(G.targets(state.area,state)),version:"0.9.0"};
-document.title="Game of Loans — The Harbor District (0.9.0)";document.querySelector(".version").textContent="WALKABLE RPG · 0.9.0 · OFFLINE";refresh();requestAnimationFrame(tick);
+window.GOL_RPG={snapshot:()=>copy({state,started,modal,route:points,queued:queued?.id||null}),screen:(x,y)=>world.project(x,y),targets:()=>copy(G.targets(state.area,state)),version:"0.9.1"};
+document.title="Game of Loans — The Harbor District (0.9.1)";document.querySelector(".version").textContent="WALKABLE RPG · 0.9.1 · OFFLINE";refresh();requestAnimationFrame(tick);
 })();
