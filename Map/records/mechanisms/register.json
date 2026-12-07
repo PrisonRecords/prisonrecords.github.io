@@ -15,7 +15,7 @@
     "MONITOR": "Check when new data appear.",
     "HOLD": "Resume only on the specified evidence."
   },
-  "entry_count": 53,
+  "entry_count": 54,
   "entries": [
     {
       "id": "CAT-STATE-22-27",
@@ -3339,6 +3339,46 @@
         ],
         "title": "Montana recorded collateral, financing and member shares"
       }
+    },
+    {
+      "id": "CAMP57-INVOICES",
+      "title": "Camp 57 Task Order 70CDCR25FIGR00248, $4.25 sack meals and omitted $15.43M invoices",
+      "chapter": "funding",
+      "scope": "Dec. 7, 2026 DPS&C 24-file PRR return (IGSA 70CDCR25DIG000037, July 25 Renovations IAA, Aug. 25 Operations IAA, 3 BR-19Bs, McConnell-signed CEA, blank ICE Excel template) and 10 Checkbook vouchers ($15,428,097.47)",
+      "checked_scope": "Dec. 7, 2026 DPS&C 24-file PRR return (IGSA 70CDCR25DIG000037, July 25 Renovations IAA, Aug. 25 Operations IAA, 3 BR-19Bs, McConnell-signed CEA, blank ICE Excel template) and 10 Checkbook vouchers ($15,428,097.47)",
+      "observed": "Executed IAAs reveal ICE Task Order 70CDCR25FIGR00248 (0 hits on USAspending.gov), a July 25, 2025 $10M Renovations IAA under EO JML 25-084, a signed $46,277,564 FY27 BR-19B, an original $32,595,137 FY26 BR-19B, and the McConnell-signed CEA ($50.31M cap, $949k/mo base, $4.25 sack meals routed to LLC under §6.4(c), R.S. 39:366.1 accountability). DPS&C blacked out IGSA p. 4 CLIN 0001 bed rates, supplied a blank 0-dollar Excel template, and omitted all invoices and §6.7 vendor checks.",
+      "missing": "Populated monthly Task Order 70CDCR25FIGR00248 billing workbooks, unredacted CLIN 0001 bed rates, monthly contractor invoices and attached §6.7 subcontractor/food-supplier checks behind $15,428,097.47 in Checkbook payments and $4.25 sack meals, §§6.3–6.4 Project-Revenue reports, §6.5 officer/bus reimbursements, and $10M renovation vendor payees.",
+      "barrier": "DPS&C omitted all accounting/invoice records from its Dec. 7, 2026 partial return without citing an R.S. 44:32(D) exemption; Task Order 70CDCR25FIGR00248 is unreported on USAspending.gov.",
+      "status": "OBFUSCATED",
+      "action": "PURSUE",
+      "evidence_status": "OBFUSCATED",
+      "acquisition_status": "PURSUE",
+      "custodian": "DPS&C, GOHSEP, Louisiana Military Department (Fiscal Dir. Timothy Chastain), JLCB, ICE OAQ, and ICE 47 Processing Center LLC (under R.S. 39:366.1 & CEA §§6.7/11.1)",
+      "disclosure_duty": "La. R.S. 44:31–32, R.S. 39:1800.4(E)–(G), R.S. 39:366.1, CEA §§6.3–6.7 & §11.1 (5-day contractor document turnover), and 5 U.S.C. §552.",
+      "public_access": "La. R.S. 44:31–32, R.S. 39:1800.4(E)–(G), R.S. 39:366.1, CEA §§6.3–6.7 & §11.1 (5-day contractor document turnover), and 5 U.S.C. §552.",
+      "required": "Populated monthly Task Order 70CDCR25FIGR00248 invoices, Checkbook voucher backup (2001958379–2002200492) with §6.7 vendor/food-supplier checks, §§6.3–6.4 revenue reports, §6.5 reimbursements, and $10M renovation payee ledger (Dec. 7 follow-up demands sent).",
+      "route": "Dec. 7, 2026 R.S. 44:32(D) / CEA §11.1 follow-up demands to DPS&C, GOHSEP, LMD, JLCB, and ICE FOIA.",
+      "map_id": "camp57-prr-invoice-gap",
+      "edge_ids": [
+        "camp57-prr-e-ice-to0248",
+        "camp57-prr-e-to0248-renov",
+        "camp57-prr-e-to0248-ops",
+        "camp57-prr-e-renov-doc",
+        "camp57-prr-e-ops-doc",
+        "camp57-prr-e-doc-cea",
+        "camp57-prr-e-cea-sacks",
+        "camp57-prr-e-cea-gap"
+      ],
+      "sources": [
+        "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPS-ICE47-CEA-Executed-20250829.pdf",
+        "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-CampJ-Renovations-IAA.pdf",
+        "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-CampJ-Operations-IAA.pdf",
+        "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-Transfers-BR19B.pdf",
+        "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/IGSA-70CDCR25DIG000037-AttachmentB-Redacted.pdf",
+        "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPSC-PRR-Return-Inventory-20261207.csv"
+      ],
+      "last_review": "2026-12-07",
+      "origin": "December 7, 2026 DPS&C Public Records Return"
     }
   ]
 }

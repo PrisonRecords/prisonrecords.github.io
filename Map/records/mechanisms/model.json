@@ -647,7 +647,8 @@
         "Richwood - provider distribution gap",
         "Parish | Jackson Parish",
         "Corporate clusters | Newmark and ICE brokerage question",
-        "Parish payment reconciliation | December 2026 follow-up"
+        "Parish payment reconciliation | December 2026 follow-up",
+        "Governor · ICE / Camp 57"
       ],
       "register": [
         "LLC-FEES",
@@ -655,7 +656,8 @@
         "CAT-LLC",
         "JACKSON-SPONSOR",
         "FED-CLUSTER-FEE",
-        "pargap-20261207-unionfour"
+        "pargap-20261207-unionfour",
+        "CAMP57-INVOICES"
       ],
       "links": [
         [
@@ -740,7 +742,21 @@
         "pargap-20261207-christian-housing",
         "prv2-node-2ffad78406d1d3",
         "public-card-0011",
-        "la-pattern-node-2d5d09d7d5aaac"
+        "la-pattern-node-2d5d09d7d5aaac",
+        "gov26-ice-funding",
+        "gov26-gohsep",
+        "public-card-0060",
+        "gov26-camp57",
+        "gov26-camp-contract",
+        "gov26-camp-fy26",
+        "gov26-camp-fy27",
+        "gov26-camp-gap",
+        "public-card-0038",
+        "camp57-prr-taskorder-0248",
+        "camp57-prr-renov-iaa",
+        "camp57-prr-ops-iaa",
+        "camp57-prr-sack-meals",
+        "camp57-prr-invoice-gap"
       ],
       "map_edges": [
         "public-edge-0079",
@@ -811,7 +827,24 @@
         "pargap-20261207-cat-corrects",
         "pargap-20261207-ter-receipt",
         "pargap-20261207-christian-rev",
-        "pargap-20261207-union-counter"
+        "pargap-20261207-union-counter",
+        "gov26-camp-link-0",
+        "gov26-camp-link-1",
+        "gov26-camp-link-2",
+        "gov26-camp-link-3",
+        "gov26-camp-link-4",
+        "gov26-camp-link-5",
+        "gov26-camp-link-6",
+        "gov26-camp-link-7",
+        "gov26-camp-link-8",
+        "camp57-prr-e-ice-to0248",
+        "camp57-prr-e-to0248-renov",
+        "camp57-prr-e-to0248-ops",
+        "camp57-prr-e-renov-doc",
+        "camp57-prr-e-ops-doc",
+        "camp57-prr-e-doc-cea",
+        "camp57-prr-e-cea-sacks",
+        "camp57-prr-e-cea-gap"
       ],
       "parish_evidence": {
         "finding": "The district agreed to forward ICE housing receipts to Jackson Correctional Center LLC. The operator owed a fixed monthly fee and a $1.59 fee per ICE detainee-day.",
@@ -894,7 +927,21 @@
         "pargap-20261207-christian-housing",
         "prv2-node-2ffad78406d1d3",
         "public-card-0011",
-        "la-pattern-node-2d5d09d7d5aaac"
+        "la-pattern-node-2d5d09d7d5aaac",
+        "gov26-ice-funding",
+        "gov26-gohsep",
+        "public-card-0060",
+        "gov26-camp57",
+        "gov26-camp-contract",
+        "gov26-camp-fy26",
+        "gov26-camp-fy27",
+        "gov26-camp-gap",
+        "public-card-0038",
+        "camp57-prr-taskorder-0248",
+        "camp57-prr-renov-iaa",
+        "camp57-prr-ops-iaa",
+        "camp57-prr-sack-meals",
+        "camp57-prr-invoice-gap"
       ],
       "edge_ids": [
         "public-edge-0079",
@@ -965,7 +1012,24 @@
         "pargap-20261207-cat-corrects",
         "pargap-20261207-ter-receipt",
         "pargap-20261207-christian-rev",
-        "pargap-20261207-union-counter"
+        "pargap-20261207-union-counter",
+        "gov26-camp-link-0",
+        "gov26-camp-link-1",
+        "gov26-camp-link-2",
+        "gov26-camp-link-3",
+        "gov26-camp-link-4",
+        "gov26-camp-link-5",
+        "gov26-camp-link-6",
+        "gov26-camp-link-7",
+        "gov26-camp-link-8",
+        "camp57-prr-e-ice-to0248",
+        "camp57-prr-e-to0248-renov",
+        "camp57-prr-e-to0248-ops",
+        "camp57-prr-e-renov-doc",
+        "camp57-prr-e-ops-doc",
+        "camp57-prr-e-doc-cea",
+        "camp57-prr-e-cea-sacks",
+        "camp57-prr-e-cea-gap"
       ],
       "typed_edge_ids": {
         "accounting_entry": [
@@ -982,13 +1046,34 @@
         ],
         "authority": [
           "CL26-E-WAIVER",
-          "CL26-INQ-ICE"
+          "CL26-INQ-ICE",
+          "gov26-camp-link-3"
+        ],
+        "authorization": [
+          "camp57-prr-e-renov-doc",
+          "camp57-prr-e-ops-doc"
+        ],
+        "award": [
+          "camp57-prr-e-ice-to0248"
+        ],
+        "billing": [
+          "camp57-prr-e-cea-sacks"
+        ],
+        "budget": [
+          "gov26-camp-link-2",
+          "gov26-camp-link-5",
+          "gov26-camp-link-6",
+          "gov26-camp-link-7"
         ],
         "comparison": [
-          "NET-c107b32cb6276372"
+          "NET-c107b32cb6276372",
+          "gov26-camp-link-8"
         ],
         "contract_executed": [
-          "prv2-observation-LA-JACKSON-FED-AGREEMENT"
+          "prv2-observation-LA-JACKSON-FED-AGREEMENT",
+          "camp57-prr-e-to0248-renov",
+          "camp57-prr-e-to0248-ops",
+          "camp57-prr-e-doc-cea"
         ],
         "contract_proposal": [
           "pargap-20261207-union-counter"
@@ -1003,7 +1088,9 @@
           "prv2-observation-LA-JACKSON-VARIABLE-FEE",
           "prv2-observation-LA-JACKSON-BEDS",
           "trace-fed-fed-jack-sponsor",
-          "trace-fed-fed-jack-reimburse"
+          "trace-fed-fed-jack-reimburse",
+          "gov26-camp-link-1",
+          "gov26-camp-link-4"
         ],
         "custodial_transfer": [
           "pargap-20261207-ter-receipt"
@@ -1016,12 +1103,16 @@
           "CL26-E-CLOSE",
           "CL26-NEW-CLOSE"
         ],
+        "executive_direction": [
+          "gov26-camp-link-0"
+        ],
         "gap": [
           "public-edge-0079",
           "mechanism-llc-fees-0",
           "route-property--ga-scale",
           "ev3-gap-link-richwood-llc",
-          "CL26-INQ-NEW"
+          "CL26-INQ-NEW",
+          "camp57-prr-e-cea-gap"
         ],
         "litigation": [
           "route-se--ice",
@@ -1323,7 +1414,8 @@
         "Catahoula - custodial accounts and discrepancies",
         "Avoyelles - commissary transfers and suppliers",
         "Parish | St. Tammany Parish",
-        "Parish payment reconciliation | December 2026 follow-up"
+        "Parish payment reconciliation | December 2026 follow-up",
+        "Governor · ICE / Camp 57"
       ],
       "register": [
         "CAT-IDENTITY",
@@ -1337,7 +1429,8 @@
         "pargap-20261207-catoccupancy",
         "pargap-20261207-unioncontract",
         "pargap-20261207-unionfour",
-        "pargap-20261207-raprent"
+        "pargap-20261207-raprent",
+        "CAMP57-INVOICES"
       ],
       "links": [
         [
@@ -1417,7 +1510,22 @@
         "pargap-20261207-christian-housing",
         "prv2-node-2ffad78406d1d3",
         "public-card-0011",
-        "la-pattern-node-2d5d09d7d5aaac"
+        "la-pattern-node-2d5d09d7d5aaac",
+        "gov26-doc",
+        "gov26-ice-funding",
+        "gov26-gohsep",
+        "public-card-0060",
+        "gov26-camp57",
+        "gov26-camp-contract",
+        "gov26-camp-fy26",
+        "gov26-camp-fy27",
+        "gov26-camp-gap",
+        "public-card-0038",
+        "camp57-prr-taskorder-0248",
+        "camp57-prr-renov-iaa",
+        "camp57-prr-ops-iaa",
+        "camp57-prr-sack-meals",
+        "camp57-prr-invoice-gap"
       ],
       "map_edges": [
         "route-cat--sitecat",
@@ -1491,7 +1599,24 @@
         "pargap-20261207-cat-corrects",
         "pargap-20261207-ter-receipt",
         "pargap-20261207-christian-rev",
-        "pargap-20261207-union-counter"
+        "pargap-20261207-union-counter",
+        "gov26-camp-link-0",
+        "gov26-camp-link-1",
+        "gov26-camp-link-2",
+        "gov26-camp-link-3",
+        "gov26-camp-link-4",
+        "gov26-camp-link-5",
+        "gov26-camp-link-6",
+        "gov26-camp-link-7",
+        "gov26-camp-link-8",
+        "camp57-prr-e-ice-to0248",
+        "camp57-prr-e-to0248-renov",
+        "camp57-prr-e-to0248-ops",
+        "camp57-prr-e-renov-doc",
+        "camp57-prr-e-ops-doc",
+        "camp57-prr-e-doc-cea",
+        "camp57-prr-e-cea-sacks",
+        "camp57-prr-e-cea-gap"
       ],
       "parish_evidence": {
         "finding": "St. Tammany moved $3,729,023 from commissary to the jail fund across FY2023–25. FY2024 exhausted the remaining reserve. FY2025 transferred the annual surplus.",
@@ -1571,7 +1696,22 @@
         "pargap-20261207-christian-housing",
         "prv2-node-2ffad78406d1d3",
         "public-card-0011",
-        "la-pattern-node-2d5d09d7d5aaac"
+        "la-pattern-node-2d5d09d7d5aaac",
+        "gov26-doc",
+        "gov26-ice-funding",
+        "gov26-gohsep",
+        "public-card-0060",
+        "gov26-camp57",
+        "gov26-camp-contract",
+        "gov26-camp-fy26",
+        "gov26-camp-fy27",
+        "gov26-camp-gap",
+        "public-card-0038",
+        "camp57-prr-taskorder-0248",
+        "camp57-prr-renov-iaa",
+        "camp57-prr-ops-iaa",
+        "camp57-prr-sack-meals",
+        "camp57-prr-invoice-gap"
       ],
       "edge_ids": [
         "route-cat--sitecat",
@@ -1645,7 +1785,24 @@
         "pargap-20261207-cat-corrects",
         "pargap-20261207-ter-receipt",
         "pargap-20261207-christian-rev",
-        "pargap-20261207-union-counter"
+        "pargap-20261207-union-counter",
+        "gov26-camp-link-0",
+        "gov26-camp-link-1",
+        "gov26-camp-link-2",
+        "gov26-camp-link-3",
+        "gov26-camp-link-4",
+        "gov26-camp-link-5",
+        "gov26-camp-link-6",
+        "gov26-camp-link-7",
+        "gov26-camp-link-8",
+        "camp57-prr-e-ice-to0248",
+        "camp57-prr-e-to0248-renov",
+        "camp57-prr-e-to0248-ops",
+        "camp57-prr-e-renov-doc",
+        "camp57-prr-e-ops-doc",
+        "camp57-prr-e-doc-cea",
+        "camp57-prr-e-cea-sacks",
+        "camp57-prr-e-cea-gap"
       ],
       "typed_edge_ids": {
         "accounting_entry": [
@@ -1670,6 +1827,25 @@
         "audit_finding": [
           "ev3-ice-cat-historical"
         ],
+        "authority": [
+          "gov26-camp-link-3"
+        ],
+        "authorization": [
+          "camp57-prr-e-renov-doc",
+          "camp57-prr-e-ops-doc"
+        ],
+        "award": [
+          "camp57-prr-e-ice-to0248"
+        ],
+        "billing": [
+          "camp57-prr-e-cea-sacks"
+        ],
+        "budget": [
+          "gov26-camp-link-2",
+          "gov26-camp-link-5",
+          "gov26-camp-link-6",
+          "gov26-camp-link-7"
+        ],
         "case_test": [
           "mechanism-cat-peers-0",
           "mechanism-cat-peers-1",
@@ -1684,11 +1860,21 @@
           "mechanism-cat-4yr-cost-ref-0",
           "mechanism-cat-4yr-cost-ref-3"
         ],
+        "comparison": [
+          "gov26-camp-link-8"
+        ],
         "contract_executed": [
-          "mechanism-ice-cat-igsa"
+          "mechanism-ice-cat-igsa",
+          "camp57-prr-e-to0248-renov",
+          "camp57-prr-e-to0248-ops",
+          "camp57-prr-e-doc-cea"
         ],
         "contract_proposal": [
           "pargap-20261207-union-counter"
+        ],
+        "contract_reported": [
+          "gov26-camp-link-1",
+          "gov26-camp-link-4"
         ],
         "custodial_transfer": [
           "ev3-obs-link-av-commissary_transfer",
@@ -1718,6 +1904,9 @@
           "LA-PFD-PFD20002089",
           "LA-PFD-PFD26003072"
         ],
+        "executive_direction": [
+          "gov26-camp-link-0"
+        ],
         "gap": [
           "ev3-gap-link-cat-other-24-25",
           "ev3-gap-link-cat-comm-24",
@@ -1732,7 +1921,8 @@
           "mechanism-cat-closing-ref-0",
           "mechanism-cat-closing-ref-1",
           "mechanism-cat-closing-ref-2",
-          "ev3-gap-link-av-gf"
+          "ev3-gap-link-av-gf",
+          "camp57-prr-e-cea-gap"
         ],
         "name_match": [
           "route-cat--sitecat"
@@ -2401,13 +2591,15 @@
         "December 7 | executive filings",
         "December 7 | Louisiana contracts",
         "December 7 | Louisiana payments",
-        "December 7 | Louisiana safeguards"
+        "December 7 | Louisiana safeguards",
+        "Governor · ICE / Camp 57"
       ],
       "register": [
         "LAW-ACT5",
         "LAW-AWARDS",
         "LAW-OVERSIGHT",
-        "RICHWOOD-CAPACITY"
+        "RICHWOOD-CAPACITY",
+        "CAMP57-INVOICES"
       ],
       "links": [
         [
@@ -2544,7 +2736,21 @@
         "gap26-card-dc195fc213e63ff4",
         "gap26-card-dffad50a07d963fd",
         "gap26-card-ee9b52d51f37e55a",
-        "gap26-card-f648219e73b51412"
+        "gap26-card-f648219e73b51412",
+        "gov26-doc",
+        "gov26-ice-funding",
+        "gov26-gohsep",
+        "gov26-camp57",
+        "gov26-camp-contract",
+        "gov26-camp-fy26",
+        "gov26-camp-fy27",
+        "gov26-camp-gap",
+        "public-card-0038",
+        "camp57-prr-taskorder-0248",
+        "camp57-prr-renov-iaa",
+        "camp57-prr-ops-iaa",
+        "camp57-prr-sack-meals",
+        "camp57-prr-invoice-gap"
       ],
       "map_edges": [
         "gov26-rollback-link",
@@ -2641,7 +2847,24 @@
         "gap26-edge-1c4c3e9ea68084b8",
         "gap26-edge-7f52e8e1d78cf08b",
         "gap26-edge-60c7ad86647d4e8d",
-        "gap26-edge-00634ec5c1d08036"
+        "gap26-edge-00634ec5c1d08036",
+        "gov26-camp-link-0",
+        "gov26-camp-link-1",
+        "gov26-camp-link-2",
+        "gov26-camp-link-3",
+        "gov26-camp-link-4",
+        "gov26-camp-link-5",
+        "gov26-camp-link-6",
+        "gov26-camp-link-7",
+        "gov26-camp-link-8",
+        "camp57-prr-e-ice-to0248",
+        "camp57-prr-e-to0248-renov",
+        "camp57-prr-e-to0248-ops",
+        "camp57-prr-e-renov-doc",
+        "camp57-prr-e-ops-doc",
+        "camp57-prr-e-doc-cea",
+        "camp57-prr-e-cea-sacks",
+        "camp57-prr-e-cea-gap"
       ],
       "parish_evidence": {
         "finding": "On April 29, 2022 ICE reduced allowable capacity at Richwood to 660. Its contract still guaranteed 677 places. DHS OIG documented the conflict between the physical standard and the payment term.",
@@ -2772,7 +2995,21 @@
         "gap26-card-dc195fc213e63ff4",
         "gap26-card-dffad50a07d963fd",
         "gap26-card-ee9b52d51f37e55a",
-        "gap26-card-f648219e73b51412"
+        "gap26-card-f648219e73b51412",
+        "gov26-doc",
+        "gov26-ice-funding",
+        "gov26-gohsep",
+        "gov26-camp57",
+        "gov26-camp-contract",
+        "gov26-camp-fy26",
+        "gov26-camp-fy27",
+        "gov26-camp-gap",
+        "public-card-0038",
+        "camp57-prr-taskorder-0248",
+        "camp57-prr-renov-iaa",
+        "camp57-prr-ops-iaa",
+        "camp57-prr-sack-meals",
+        "camp57-prr-invoice-gap"
       ],
       "edge_ids": [
         "gov26-rollback-link",
@@ -2869,7 +3106,24 @@
         "gap26-edge-1c4c3e9ea68084b8",
         "gap26-edge-7f52e8e1d78cf08b",
         "gap26-edge-60c7ad86647d4e8d",
-        "gap26-edge-00634ec5c1d08036"
+        "gap26-edge-00634ec5c1d08036",
+        "gov26-camp-link-0",
+        "gov26-camp-link-1",
+        "gov26-camp-link-2",
+        "gov26-camp-link-3",
+        "gov26-camp-link-4",
+        "gov26-camp-link-5",
+        "gov26-camp-link-6",
+        "gov26-camp-link-7",
+        "gov26-camp-link-8",
+        "camp57-prr-e-ice-to0248",
+        "camp57-prr-e-to0248-renov",
+        "camp57-prr-e-to0248-ops",
+        "camp57-prr-e-renov-doc",
+        "camp57-prr-e-ops-doc",
+        "camp57-prr-e-doc-cea",
+        "camp57-prr-e-cea-sacks",
+        "camp57-prr-e-cea-gap"
       ],
       "typed_edge_ids": {
         "accounting_entry": [
@@ -2877,7 +3131,12 @@
           "RICH-TOWN-FEES"
         ],
         "authority": [
-          "NET-3f1c2f8991fac88f"
+          "NET-3f1c2f8991fac88f",
+          "gov26-camp-link-3"
+        ],
+        "authorization": [
+          "camp57-prr-e-renov-doc",
+          "camp57-prr-e-ops-doc"
         ],
         "award": [
           "gap26-edge-ae92eff7c90b70c3",
@@ -2891,10 +3150,26 @@
           "gap26-edge-093517dc88d6f50e",
           "gap26-edge-64095b761212fad3",
           "gap26-edge-fa054c0d722c0529",
-          "gap26-edge-31b05b1d2f1fc0de"
+          "gap26-edge-31b05b1d2f1fc0de",
+          "camp57-prr-e-ice-to0248"
+        ],
+        "billing": [
+          "camp57-prr-e-cea-sacks"
+        ],
+        "budget": [
+          "gov26-camp-link-2",
+          "gov26-camp-link-5",
+          "gov26-camp-link-6",
+          "gov26-camp-link-7"
+        ],
+        "comparison": [
+          "gov26-camp-link-8"
         ],
         "contract_executed": [
-          "RICH-TOWN-IGSA"
+          "RICH-TOWN-IGSA",
+          "camp57-prr-e-to0248-renov",
+          "camp57-prr-e-to0248-ops",
+          "camp57-prr-e-doc-cea"
         ],
         "contract_reported": [
           "gap26-edge-7a2ada14be3171d6",
@@ -2902,7 +3177,9 @@
           "gap26-edge-e731b3a7fe8e5ec2",
           "gap26-edge-9a3b1ce5809f4a77",
           "gap26-edge-3edf866061d8b0e5",
-          "gap26-edge-75246f81d01ac912"
+          "gap26-edge-75246f81d01ac912",
+          "gov26-camp-link-1",
+          "gov26-camp-link-4"
         ],
         "disbursement": [
           "gap26-edge-e21f609d4322ec3e",
@@ -2948,10 +3225,12 @@
         ],
         "executive_direction": [
           "gov26-signed-purchases",
-          "gov26-signed-small"
+          "gov26-signed-small",
+          "gov26-camp-link-0"
         ],
         "gap": [
-          "mechanism-law-awards-0"
+          "mechanism-law-awards-0",
+          "camp57-prr-e-cea-gap"
         ],
         "legislative": [
           "gov26-rollback-link",
@@ -3071,7 +3350,8 @@
         "EEIDD-REMIT",
         "FED-CLUSTER-FEE",
         "pargap-20261207-rapigsa",
-        "pargap-20261207-raprent"
+        "pargap-20261207-raprent",
+        "CAMP57-INVOICES"
       ],
       "links": [
         [
@@ -3125,6 +3405,12 @@
         "la-pattern-node-8cda901e5c5067",
         "la-pattern-node-210e9dc7988ce4",
         "ENG26-IGSA",
+        "public-card-0038",
+        "camp57-prr-taskorder-0248",
+        "camp57-prr-renov-iaa",
+        "camp57-prr-ops-iaa",
+        "camp57-prr-sack-meals",
+        "camp57-prr-invoice-gap",
         "prv2-node-60a187cdb65c03",
         "prv2-node-3f9668cb3dde6c",
         "prv2-node-814b96c14787c3",
@@ -3418,6 +3704,14 @@
         "mechanism-corecivic-dhs-asr",
         "la-pattern-england-cea",
         "ENG26-E-IGSA",
+        "camp57-prr-e-ice-to0248",
+        "camp57-prr-e-to0248-renov",
+        "camp57-prr-e-to0248-ops",
+        "camp57-prr-e-renov-doc",
+        "camp57-prr-e-ops-doc",
+        "camp57-prr-e-doc-cea",
+        "camp57-prr-e-cea-sacks",
+        "camp57-prr-e-cea-gap",
         "mechanism-trump-trades-0",
         "mechanism-trump-trades-1",
         "mechanism-corecivic-dhs-0",
@@ -3756,6 +4050,12 @@
         "la-pattern-node-8cda901e5c5067",
         "la-pattern-node-210e9dc7988ce4",
         "ENG26-IGSA",
+        "public-card-0038",
+        "camp57-prr-taskorder-0248",
+        "camp57-prr-renov-iaa",
+        "camp57-prr-ops-iaa",
+        "camp57-prr-sack-meals",
+        "camp57-prr-invoice-gap",
         "prv2-node-60a187cdb65c03",
         "prv2-node-3f9668cb3dde6c",
         "prv2-node-814b96c14787c3",
@@ -4049,6 +4349,14 @@
         "mechanism-corecivic-dhs-asr",
         "la-pattern-england-cea",
         "ENG26-E-IGSA",
+        "camp57-prr-e-ice-to0248",
+        "camp57-prr-e-to0248-renov",
+        "camp57-prr-e-to0248-ops",
+        "camp57-prr-e-renov-doc",
+        "camp57-prr-e-ops-doc",
+        "camp57-prr-e-doc-cea",
+        "camp57-prr-e-cea-sacks",
+        "camp57-prr-e-cea-gap",
         "mechanism-trump-trades-0",
         "mechanism-trump-trades-1",
         "mechanism-corecivic-dhs-0",
@@ -4381,7 +4689,12 @@
           "CL26-BES-LATE",
           "CL26-BES-FINAL"
         ],
+        "authorization": [
+          "camp57-prr-e-renov-doc",
+          "camp57-prr-e-ops-doc"
+        ],
         "award": [
+          "camp57-prr-e-ice-to0248",
           "gap26-edge-cede667f7191e25f",
           "gap26-edge-7831af43ec490cba",
           "gap26-edge-373e558baa0d926b",
@@ -4408,6 +4721,9 @@
           "gap26-edge-26b94e86fd37ff0e",
           "gap26-edge-6d8f6b7c7360ada1"
         ],
+        "billing": [
+          "camp57-prr-e-cea-sacks"
+        ],
         "budget": [
           "gov26-camp-link-2",
           "gov26-camp-link-5",
@@ -4428,6 +4744,9 @@
         ],
         "contract_executed": [
           "la-pattern-england-cea",
+          "camp57-prr-e-to0248-renov",
+          "camp57-prr-e-to0248-ops",
+          "camp57-prr-e-doc-cea",
           "FED-ADAMS-CONTRACT"
         ],
         "contract_proposal": [
@@ -4687,6 +5006,7 @@
         ],
         "gap": [
           "ENG26-E-IGSA",
+          "camp57-prr-e-cea-gap",
           "ENG26-E-RECEIPT",
           "CL26-INQ-NEW"
         ],
@@ -4725,8 +5045,8 @@
   ],
   "master_view": "00 | Connected economic and legal relationships",
   "graph": {
-    "cards": 6371,
-    "edges": 8894,
+    "cards": 6376,
+    "edges": 8902,
     "views": 534,
     "ledger": 4887
   },

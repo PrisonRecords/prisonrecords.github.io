@@ -77,8 +77,8 @@ LLCs/Contracting and related parties/Ethics obligations survive entity separatio
 LLCs/Contracting and related parties/Ethics obligations survive entity separation/index.html,3892,af4fed70164aba4dc6dfdc017e5c4c4ce7ebdd01f10f0ca65787122e11da9dfb
 LLCs/Contracting and related parties/LLC-registry-snapshot.csv,5913,7372e5b4ff93f8f72ffeb8e679aad5addb591917ea5981b7a272bbf84ad9dccb
 LLCs/Contracting and related parties/LLC-relationships.csv,22163,09c48f9ee408199e659e4c3a85f45892dbc34adfbdb71ccfcc7767be294aeea6
-LLCs/Contracting and related parties/Private correctional contractor safeguards/Documented oversight and the 2025 Camp 57 test/README.md,6925,a3d59c535bc3ccf82610af78f8b22d0c2e1777f16273112a4294f1078a76093c
-LLCs/Contracting and related parties/Private correctional contractor safeguards/Documented oversight and the 2025 Camp 57 test/index.html,9466,2d3ebe4bc2e81b34a851fe3718338f3ed2d4490174b9945cc1fe9ee650a76734
+LLCs/Contracting and related parties/Private correctional contractor safeguards/Documented oversight and the 2025 Camp 57 test/README.md,14188,9241e18e155230a97df689849074eb5b95978824789d922c80a8453add85f4d2
+LLCs/Contracting and related parties/Private correctional contractor safeguards/Documented oversight and the 2025 Camp 57 test/index.html,18730,d61543ffe7ac2abc0acb4401f3fb68015a3b735c49690801fe8faaa353a5bf78
 LLCs/Contracting and related parties/Private correctional contractor safeguards/README.md,1877,0e0169addf3a0b702ea6459cae3972b3fabc115c651f6321f006cddf4c1d57e7
 LLCs/Contracting and related parties/Private correctional contractor safeguards/index.html,4142,56ced52561a21354849ce62c058de0508b7e071876148327047ed00841577980
 LLCs/Contracting and related parties/README.md,32591,0e6cb50c8da2bed11dc31c1cafc48398b3623577e35f3db79d39de2a36dfafe6
@@ -509,8 +509,8 @@ Law/Georgia/State legislature/Senate/index.html,18758,28c742f2460a20a9e85cfd7b94
 Law/Georgia/State legislature/index.html,951,35fcdd5dd2ccfb3b5f65a0bf3b9453d8318968c98722fc85fa98fbcd96dc06e8
 Law/Georgia/index.html,3110,982520a4b3949fd853e3a88ebcc0fdfd156437d3afd9fedacf02c1f7eb1f3c3a
 Law/Jurisdiction relationships.csv,11871,146ecd61c79a41eefdf17d191e9420ef450aa9862a53150c0c4261daac0e5dc9
-Law/Louisiana/Budgets and contracts/README.md,7114,7cbaedd160fd682dfb9ccd1daa75f28b82eeabb52befea41e19e611194bb8eb5
-Law/Louisiana/Budgets and contracts/index.html,9513,11b6c352317a3643974d408eddb8c0b971d377303846af65f9fb4ce0df467fee
+Law/Louisiana/Budgets and contracts/README.md,14359,665c409177b660d611321f2d487e5ce655fd4f69825c58d80c4a2b15768c8701
+Law/Louisiana/Budgets and contracts/index.html,18759,c4379d9220e3138b753267cd81df160cde09f91632d3aa8566669e4470e9b836
 Law/Louisiana/Contrary evidence and open questions/README.md,1069,f529725501160505b30cf15e8eebe8ce834777da53e7863600362906d8cca801
 Law/Louisiana/Contrary evidence and open questions/Retained evidence boundaries/README.md,764,f23f238769f826e6a2c7b6679d6837d683b0f5e7f12fdd4968f7331e514fa6c7
 Law/Louisiana/Contrary evidence and open questions/Retained evidence boundaries/index.html,2949,e74a59a5c8e2d4bab112db58d597e7cb675106cc9992dd5db8912789905e356d
@@ -661,6 +661,7 @@ Map/Site/assets/home/map-catahoula.png,60951,0050d7f91335fcc9f717448f2c579e9d66f
 Map/Site/assets/home/map-phones.png,90210,48c7a1b7ccbe7c0d3fd662a5dac8b9cb73b6e5bb0cc3cfc9a73a568297510bd0
 Map/Site/assets/home/map-richwood-v2.png,49590,e59ec5165e36a56a51fdb8b3bed64e85837ad5177cb1fe9991930da0ee43acec
 Map/Site/assets/home/map-winn.png,71286,0f56033ee59cc19927559d7194af08ee0ed9773da18ca62d08be27cd371cf65d
+Map/Site/assets/home/prisonrecords-social-preview-20261207.jpg,134338,7163083047e98df9c7837ab29c081b672c011f5d08d0f5994f7eccc8fc963e2d
 Map/Site/assets/home/public-money-routes-20261206-es.svg,3654,2b98c7893094be6ec8ea4f00dab4ffbc7471ee6e95af30cdcb06219d693e80e9
 Map/Site/assets/home/public-money-routes-20261206.svg,3591,d2aa5f58e4c2f6080a088a66361c0f087919b06a0a6f39d838fe50e86ef72fdf
 Map/Site/assets/share.png,47318,dffb295c678f0bb3a1bed862edfc4f73f343434615d7acd06afc97ccf648ac29
@@ -672,8 +673,8 @@ Map/Site/sitemap.xml,1271,4ff944343c4f47c786a1dfde3a763f15c6050a61fd6c2bacdac79a
 Map/Site/verify.py,7850,f24081bf87ee0dd3ce2a36b5a2367054c29626c55500b1ad33be2c461bf24af4
 Map/Source registers/PDF source index.csv,37537,6eddd28396c1a6cb14f374a54896cc3b97f5e0a6ec0176a4ffa69461b5fc1d85
 Map/Source registers/map-source-links.csv,1698715,a387581525fc93335e8e9aee1b2f5573057f8625bb68d4e81b0c0de5b0de2c75
-Map/cards.csv,5019183,c4ef8e88fb614cf92598cce60ab91cc1a5b5825f14058a9cadbcc90978e45f41
-Map/citation-review.csv,4589842,85697f7b2a9d6a54e02ab1a2b21f53f9588b1bf76d11970cf6c83287274e0c5e
+Map/cards.csv,5025444,2a9dd7461ab0c9122b01c3fe93a4a9d7740fbe5367a3b19f9aa996869f5542c1
+Map/citation-review.csv,4595523,34e09fc84a778ab004450582680d51cca059b9cddf650a5a7a6dc05f5f5debf9
 Map/desktop/BUILD.md,4177,796edde2bed7fb6c0d9ddb53b160f6448de166e97bc271cd9b280e4f6af08174
 Map/desktop/build_native.py,4570,cc3e34bd7e65ba16d155b1c75a4cbdadcc602eeda73b6cfee9b1e7e524b68a50
 Map/desktop/canvas.py,18813,1f95d7711b7e8b7542cb0dd03a659538c6339285f58ff84dec2d9d388d837960
@@ -686,7 +687,7 @@ Map/desktop/native_runtime.py,2850,5677fbbcfb34259ce45322bd628dcbac1da37b99ec73a
 Map/desktop/pack_map.py,7075,84b5a134ad1594ae33f5c74d10c944dc6b745884b87ac1523631232a019c25ac
 Map/desktop/register_view.py,3540,18aa1d3c976032a4aa55dacc8f11fba1b31c4faf3326655afd441da306c0a487
 Map/desktop/router.py,5107,cabe84fd9029d4429632fce994c446960822a885ab3ad993d17c1a4e10036a68
-Map/edges.csv,4582448,49a98d3b43874b69baa688760c0fc16b00648f245484f07d034f72514f42301d
+Map/edges.csv,4587901,e94518aeb3289dd90668262a4d67f792bf2517de5f76c66872e4b25a1e932107
 Map/evidence-library/FILES.md,25779,b58a332447ccb81e3b2e8df6e61569994f26edd1ec29168513e0b68db05fa54e
 Map/evidence-library/FILES.sha256,2067,e7abc357eaf7144d03ab6a79f37e72ba952547053f4543f1935dcbc6c34cd50f
 Map/evidence-library/MIGRATION.md,810,2b2c00391574855c27fa982652a61f56bcce5aad65aebeb544764048cab59ea3
@@ -769,7 +770,7 @@ Map/oversight/evidence/procurement/public_matched_candidates_v2.csv,5378,4ddc1b4
 Map/parish-lookups.csv,3510,c593dc17f48662b2a807964887c9783309ea8a0be3797b080b0140e0ed3d3e8c
 Map/portraits.js,1061497,d99da827e13c9266ea1cf8780e859f0a63c5ac732aaced03d590038e6e5be44e
 Map/records-search.html,11062,659b630500d95de0daae3ce7388680208603e45bffce3a5ce715a9c9ea10add8
-Map/records.js,13302788,cd20ebdcb65c07d66d1bd53e590fa263f474b68bd2e8a16630c21e9a4669fda2
+Map/records.js,13315758,444a5e360bea724da076d610c4c8d90eea322bc082fc5948d2da4bcc3459a63a
 Map/records/evidence-20261205/README.md,6097,cb8406801cf0eef3a448869c25143023c2d9557bdceba5958bf8d9b87a3e59e5
 Map/records/evidence-20261205/index.html,8802,7a4d60d44a1a261c85dfb8d3039698a3803721915b6e969ab435ef9c1d66c03d
 Map/records/evidence-20261205/ledd-annual.csv,7028,be735d82fd00e70e65394006ae8eab4ff33685a15bcbb1c72c15dfb20f893595
@@ -778,21 +779,21 @@ Map/records/mechanisms/catahoula-funding/audited-reconstruction.csv,1833,c322e53
 Map/records/mechanisms/catahoula-funding/index.html,13236,3b577de48f783b702a299138c9147bf1bbb9ddac19870089b900f31e64819997
 Map/records/mechanisms/catahoula-funding/peer-summary.json,1966,c56d0e06b5ca2c7776e517215385c2ccc26a3322934479fcb4f8cf36c7efbb4d
 Map/records/mechanisms/catahoula-funding/sheriff-payee-comparison.csv,5989,108dacc48ad6775f69c2a768e86c3b81acb876e04696185be745344c0b3a8d4d
-Map/records/mechanisms/chapters.json,75638,f829c4f71ecb6d46c8642b8a952668e1aad493b97c7c7fc5c304d287cb04f61e
-Map/records/mechanisms/es.html,124967,8e491f1017b9f3a5065e8619dd5a7a4217cab680120262ab4a8cc7c2a623720a
-Map/records/mechanisms/index.html,124678,66b2325b6a2ff8cd8f0e35d0aedf388fd134779ad03ed97d9ee70d5f6a399309
-Map/records/mechanisms/model-es.html,64324,23862d67d1417a87b738eee2841a6b8972ea5644ce95e003eec35a8e3953dca5
-Map/records/mechanisms/model.html,64441,c29d364902915fac199ac2dfc9f81c3821b56ddaea61eaf9d060d2370afa4b64
-Map/records/mechanisms/model.json,181328,bb800ee4d2ea52750d2d01604cfa11d9b411993a9ce73292e697f6974c4321e0
-Map/records/mechanisms/register.csv,90739,81445894390ce7d3dae1abf5e89928428704c6967dca8ae7afbc9cdd84c0aabc
-Map/records/mechanisms/register.json,221483,0d68d7189d228d17e474a9af1cf9e8a2979fa0ac617f8837e8a8fdad1af8db4c
+Map/records/mechanisms/chapters.json,79275,c17f894626d533a08c1947e907a706158eecb99943992330e0d639750f781473
+Map/records/mechanisms/es.html,128376,f2ab6fed5202746eb001fc5926a0dc9209cc0bc0dffb7ac79f6ca713f5b6ba81
+Map/records/mechanisms/index.html,128156,f05774b4ce7eb03fd3abe4ce3a8c85b66dde5da68c1eb4ff2e81f4d5dcde7f23
+Map/records/mechanisms/model-es.html,66828,f0b41b60668d6ca1dcb0ffcb7fd2d725ac9b9735a01ef80905ec3a401a439dd0
+Map/records/mechanisms/model.html,66921,1c8575ac3b554005da425f668392fcf3a5a9f42a61a9d0b8349c2a82239a539b
+Map/records/mechanisms/model.json,190790,af93aecfd0da2f6d87c3ce83b8f37bde877b5e1ea55f32178171bb5361d8e5aa
+Map/records/mechanisms/register.csv,94046,cec2df56651e3306ae0c4a1de9cc7dbc32b8467721ca7af11e4167e6683c852a
+Map/records/mechanisms/register.json,226020,07de7f93503b2c316232b92ef020e4789fca870ef073589d2b5b6f3db38746f8
 Map/records/union-parish/catahoula-edwards.json,28650,4d941246bd3680729a31312e8607a3bedcc7da8f596d2328a127fbad7fecc739
 Map/records/union-parish/catahoula-payments.json,73693,55e6758d3f1af475f8c2a273baa0993e7740f92c8512f1231f2b58622018cc39
 Map/records/union-parish/financial-visibility.json,24653,ccf4edd84f06c58197d9355652d4fd433163ee4cd361f1f69669c209f9e1de2e
 Map/records/union-parish/index.html,105942,e7a33fa00c7151a9591e3189a2eace2681403f66d9849f9fc9f028c5f845f50f
 Map/records/union-parish/ownership.json,7942,8ad5ba5c6a0289df7f72cead7826e511afeeff32eca1c70ef69112becc6bc0af
 Map/records/union-parish/richwood.json,7729,f1d3a210322ea2d0cc13a64404fe25bce849ee4963d8f1adfb57f2262533dfea
-Map/relationship-review.csv,2900524,71851aba0aca200b3ef994fb8469e533ae86eae00e78c6ea9e4bf18d44e8e674
+Map/relationship-review.csv,2901405,57b082e2b781262ccdf94b2157b3fda00949a09e0be53bdbe2fa8b902e66d24a
 Map/relationships.html,3361,25bc0e83b62757be068032ecc8d5c9579d1108a0066ccdd065a0b8f50053fbec
 Map/relationships.js,4942,887f2fa9785844fc5a5054d4fed32c9bb99ee119eaaa243d1af6e3e6a57d4cdd
 Map/search.js,5437,526af24cee5f51b8d54a9de0435651fda31ed7d202d89c05d67f8d0cd8941ce6
@@ -3367,22 +3368,28 @@ Parishes/West Feliciana Parish/LLCs and providers/README.md,890,5ec5ed5da381ad7e
 Parishes/West Feliciana Parish/LLCs and providers/index.html,2982,80465d538606aa9c60ab062cc1b048f0515da319f9c2c040d01afcaa331ddada
 Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Commissary and inmate accounts/README.md,2621,eca534223bcf2ba1ef8d4aea8db7695c273790bd4ca80f2251ba754c5399493a
 Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Commissary and inmate accounts/index.html,5051,cae620325ab73da56cf0bd20c3112ed184c990d02c3859194df184a9e33b2b3e
-Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/README.md,5121,db173c2d05e2a1a2be455b4cd200c7aeae5aa6c12fb931ecf07c6c6335f15aa6
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/DPS-ICE47-CEA-Executed-20250829.pdf,2469839,a903cbda615590a6fc4903a55eb8fbd26242ee133acdf20eebe12b7f5a12719b
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/DPSC-PRR-Return-Inventory-20261207.csv,7393,c66bf95981937011d3aff065a1d91653667cf2cebc258fa59df19cd31da7081b
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/GOHSEP-DPS-CampJ-Operations-IAA.pdf,682726,8f4278b64d5ca51faf54fd2b871efdcfae326eee4a187029fb08ce987f400b8d
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/GOHSEP-DPS-CampJ-Renovations-IAA.pdf,874681,1feb9708f0434547c02c8d1626c38b4af55419aeddf4484e668fd522cdce4900
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/GOHSEP-DPS-Transfers-BR19B.pdf,127096,c7b0ce7ee5c6e8fd3c82154ad1c4a9372e39f5e86ecce86989f3bbbc5b2e9dc8
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/IGSA-70CDCR25DIG000037-AttachmentB-Redacted.pdf,782330,cc81821737012ac2345b7242f9bc84af79e193999e8252f01cb1ffe58de25e83
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/README.md,11737,91a09db267b455fc9b881ca4fe3000a3e870b90c7f9c61326428a12109ab2bc4
 Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/Related parish contract leads - unallocated.csv,516,ab7c9b47bdff0adad2b1e439d5b9e4af8ab32b94695e580ff4d76426c367707b
-Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/index.html,7549,b98e8e749c4b36de64e2c40cef1a3b409e1a4460bf4d5b8ea457fe1987c8a3ba
-Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Evidence gaps/README.md,3427,9558d792ea8835a6226f18f1c420e1a46ee985848ddd099e5b677e474bd27a87
-Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Evidence gaps/index.html,5875,1e6a7c95c435538746d78d28547a31c20dd9e168b75a41bd60fc431e6e9b8c60
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/index.html,16165,7ad0e5ab67d0d6e00fb478aa254580177b797c3d5cae88349fa01e0ca3436981
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Evidence gaps/README.md,10121,0a28c853b6fed23a41cba1fca281d8ce089ec20ecd2ef2208185c84bb59b8005
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Evidence gaps/index.html,14569,b45613b155e1cebae7461f39d0b1f387cfc4517f7091141ae2d09e00f2f485de
 Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Facility records.csv,330,ca42ce9a44627e24f53b628a69c0d2dc1dc0b1e905e3ab3dd3c482d012310d26
 Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/Camp57 payment document register.csv,2513,104847fbf98d7fbacabc9536798f6ff016de928efd7d16d865c6fb9cb088515c
-Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/README.md,6121,18b4d25b22207574c81692da810e2d802fa88ea021b2ecb34da5093c36c53b6e
-Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/index.html,8611,6ad3834582c3fd0364457389ca81a61509d7219af216c6cb019c291d7192ddb1
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/README.md,12815,d2ddab91b06e5cbef8a15718ca6187cdc4e66543501e8b863fab2b74bc450073
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/index.html,17305,18f23be894836167df7e9273b468c95727003bb130d0f099631a77b7e659a818
 Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Operating entity and ownership/Dated operator records.csv,553,c00337d5f7a678795aa18499604026fbdd14a3cf8a1fd18702b69d5882876fdc
-Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Operating entity and ownership/README.md,979,6924ad9058cbcdf435be633a9be54013d9a777789b643554c1b78bca8fe6c1ed
-Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Operating entity and ownership/index.html,3215,1dbb762ddac31ab7bdf14c7b4edafb37b355888167ae0d93ae5ee49bcf42d8a1
-Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/README.md,2949,c9aaf69bc67fa79a9c867212d84100aaa7a43a6d0dc9202a43c7965a7bc88034
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Operating entity and ownership/README.md,7673,f39e859e2950e6185413e2c5e00874c08b66bd66fe147924b0d283cab0c60550
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Operating entity and ownership/index.html,11909,b2bf8d30277ee9d7d4a29f5a5998e5e07c4288824f19746f12f6c3a3dcb3477f
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/README.md,9805,bbe47ca7dbe73c103cb2f3e78ea39d814496791b0a4991d437663c65f1bfd796
 Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Service providers/README.md,1635,dcf6cb6514020763a8e45021db1cabfe9b5addfdb8cad59c9c9bb368c51a8727
 Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Service providers/index.html,3903,b1d9f215065d487a7efb7d64e3add04fc74a04ea6f776ff792451cd8510b456f
-Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/index.html,5385,88b9c914c0436a450f2a83ec5fb2133d6157f9b892ce26105acb84ef6f26c308
+Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/index.html,14248,ce8bd894e3221beabbf4e573d800c99120d5cc54d53ea46255e2783ae57a3bfd
 Parishes/West Feliciana Parish/Louisiana State Penitentiary/Commissary and inmate accounts/2025/Commissary amount tests.csv,568,299e89dd45e20a54f81a4d6058695621885c4c78c5913ff3c06586af19f8282e
 Parishes/West Feliciana Parish/Louisiana State Penitentiary/Commissary and inmate accounts/2025/README.md,228,33558ea172560f40b6f49bb5b9731edf10321ba0271d82d2d5a470a1d0496f4f
 Parishes/West Feliciana Parish/Louisiana State Penitentiary/Commissary and inmate accounts/2025/index.html,2436,0e43ae7ff2e01d7f85027317d10aaeb009d82e832a8a8a1a9dd2af827e7073fa
@@ -3681,6 +3688,9 @@ Pipeline/ICE and federal funding/Adams County - procurement and unused space/Con
 Pipeline/ICE and federal funding/Adams County - procurement and unused space/Evidence register.csv,779,c04537574a0f67d5b69bf376f9671c7142349749afd3034b8fac4fec59e23242
 Pipeline/ICE and federal funding/Adams County - procurement and unused space/README.md,4349,494b703dff73ea4f56623552c1d7e8c82a3ee319dc232492437f3f4c08f19537
 Pipeline/ICE and federal funding/Adams County - procurement and unused space/index.html,6693,fb5c92674ef0c90d5d027f5b7e2917ffcf222951e9513d6eb035b1b6cc60fdd6
+Pipeline/ICE and federal funding/Emergency procurement and detention spending/README.md,21611,97bda8a0c60171322538343b9114851a71bfee9af0a7a0a6a533e3e3af706371
+Pipeline/ICE and federal funding/Emergency procurement and detention spending/index.html,25032,65e0da88274a657f9f5e315c5cb9b2185f10944b0bb0df3a48a4ad74c5eddbfa
+Pipeline/ICE and federal funding/Emergency procurement and detention spending/selected-federal-orders.csv,1099,d20c7bd831f9d0685ebd75d996d703984d02f311d66cee613064fbeb420a9ae6
 Pipeline/ICE and federal funding/ICE contracts and payments/Jena-Special-ICE-Fund-2018-2025.pdf,1032114,8fdcc1ec6e135cd569bb9ae97a7454c3bfa8d3c4afb0b14a8b4eb83629e20dd9
 Pipeline/ICE and federal funding/ICE contracts and payments/Jena-sources.csv,1570,c2fa7c998658f7533fa1fda1e0b28619c07c7e468f8aa406e34e23be1a35cdc3
 Pipeline/ICE and federal funding/ICE contracts and payments/Priority payment tests.csv,4797,0775272c981c441578a07953a42a50a29079ae379f3dd41cfbc30f6bd0b91985
@@ -3928,8 +3938,8 @@ Players/index.html,5436,877b04152676b5e47609b7751d36b5076c2cfe8288233e0db698a871
 README.md,19062,86728df6be5665dbcdc4febd0631488c97bd45ba94dc61f2fd263b216b9d1c3f
 Trilium/LLCs/Contracting and related parties/Ethics obligations survive entity separation/README.md,1719,40793f8e786c160af9c142d79ed2bc996dd4a533eed460a1f850cd2d6f33f132
 Trilium/LLCs/Contracting and related parties/Ethics obligations survive entity separation/index.html,4105,30652b851c6a60be31b48268b38b92ae567bb30a302d28bae3df5bb4b0558c27
-Trilium/LLCs/Contracting and related parties/Private correctional contractor safeguards/Documented oversight and the 2025 Camp 57 test/README.md,7115,c85a3bf6c5a23902bee7111de72c1613f8c1c702472627f12b2c337ef6dc3015
-Trilium/LLCs/Contracting and related parties/Private correctional contractor safeguards/Documented oversight and the 2025 Camp 57 test/index.html,9742,23aaa054394f323a81d8836a714e9e5b79ef6fe79c885ac78cd2645bc6ff64b7
+Trilium/LLCs/Contracting and related parties/Private correctional contractor safeguards/Documented oversight and the 2025 Camp 57 test/README.md,14378,e30abdfc2223d845aafdf7e72745f88875fe1af1cb5396db7f9d1edb91ac2889
+Trilium/LLCs/Contracting and related parties/Private correctional contractor safeguards/Documented oversight and the 2025 Camp 57 test/index.html,19006,b8964946314c7bd82886ad6703e5e1d56f7b6a52f23c01b74c4b90bb64664d04
 Trilium/LLCs/Contracting and related parties/Private correctional contractor safeguards/README.md,2152,fd12d2cafbf914275a4b29d65615b42a52ab02571a424d8e9ef9e5b706a3e36f
 Trilium/LLCs/Contracting and related parties/Private correctional contractor safeguards/index.html,4525,c5dd163caaffca3b27fc73d23970699e88eb44220f0dbf6b6029d13d53b68626
 Trilium/LLCs/Contracting and related parties/README.md,18989,5d8678d6ec1fa0042acd4f746f9bd80193ea95f0ac3738bd91762620a3490495
@@ -4220,8 +4230,8 @@ Trilium/Law/Georgia/State legislature/Senate/README.md,16103,f724706d300bd60466a
 Trilium/Law/Georgia/State legislature/Senate/index.html,18758,28c742f2460a20a9e85cfd7b94f18c1c6f0aa0ce3c53860b1c67b47370b012f8
 Trilium/Law/Georgia/State legislature/index.html,951,35fcdd5dd2ccfb3b5f65a0bf3b9453d8318968c98722fc85fa98fbcd96dc06e8
 Trilium/Law/Georgia/index.html,2864,5ea539b44ad3a17c39fa9421164bae1b1554539f4d11dfb12d22112b5cd0733e
-Trilium/Law/Louisiana/Budgets and contracts/README.md,7170,baca51197e0be21ad1bad9d9808bfacd73fc5c33bcdd80c3c49691fc784b5cf1
-Trilium/Law/Louisiana/Budgets and contracts/index.html,9644,720b62fa67a5fc7fe427203a498d608e40ccafa528337d2d8093eb1d9ad87e69
+Trilium/Law/Louisiana/Budgets and contracts/README.md,14415,0ef7f7ea84d5f732d6218d6516504d4a2e6db73744dc367539c8531c2e469e11
+Trilium/Law/Louisiana/Budgets and contracts/index.html,18890,dc54790a263baf68207d1adcfd503f8984a804579b2331188353a52e2528efdb
 Trilium/Law/Louisiana/Contrary evidence and open questions/README.md,1167,157d53b5e092132f9eb160714628c179ccee5bba8593469bacb92adf9f13c4bd
 Trilium/Law/Louisiana/Contrary evidence and open questions/Retained evidence boundaries/README.md,874,72d9c76d317afbab5e029b52b09418b03b4fdcd3b0601f2182fe475505fb193c
 Trilium/Law/Louisiana/Contrary evidence and open questions/Retained evidence boundaries/index.html,3137,4c44f65257009953b841548d02ee449d8039f9eb72ea090761e04f30c5d4d685
@@ -4306,7 +4316,7 @@ Trilium/Law/Texas/State legislature/Senate/index.html,9277,fb16d4df8c74749245d3d
 Trilium/Law/Texas/State legislature/index.html,949,5e2f57504d922eefdf9fd8b154ae68eb03a45537a94779fa392d8246426fbbb1
 Trilium/Law/Texas/index.html,2856,dcf65d9b316aee8586b0d009fd8b0636e826122c0c073512b47463cfc4bc733c
 Trilium/Law/index.html,6933,2efa21e205fed8be1141604ef489cdd7d99081a8a3bf88750a1154dc8e9be886
-Trilium/NOTE_INDEX.csv,295801,06799fbec1ca8d3c8b06435cd82a86636bf327cbb8ee96ce5612e923ffbd74bd
+Trilium/NOTE_INDEX.csv,296086,1a81aa1ffc9ccd72ff013f7c675d43ecc991c53d0ae052e6d70042cb3c36effd
 Trilium/Parishes/Allen Parish/Allen Correctional Center/Commissary and inmate accounts/2025/README.md,500,abd6beaba1864dda4347834715bf38f5ec761b5e7b14344b3e106864dc78a901
 Trilium/Parishes/Allen Parish/Allen Correctional Center/Commissary and inmate accounts/2025/index.html,2775,a91844ff55427c505c76ecb07fd0fe0802803fac636c54aec3349d6134370c25
 Trilium/Parishes/Allen Parish/Allen Correctional Center/Commissary and inmate accounts/README.md,913,59b78d8991a29a48a7a4707e4119b35f4400ceacc98e21d775e974038fc64343
@@ -6062,18 +6072,24 @@ Trilium/Parishes/West Feliciana Parish/LLCs and providers/README.md,2476,a0c2966
 Trilium/Parishes/West Feliciana Parish/LLCs and providers/index.html,5066,6b7e88bcbaf2bf2d54cc7a6fb19c391363b890148d11c3d23c54cd8d6dec37ea
 Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Commissary and inmate accounts/README.md,2801,bdc9be4b036836a9a5a041803e04134c2038f2c86f3c2e596a33a12fc2d46fb9
 Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Commissary and inmate accounts/index.html,5300,b5ab4ae342f5c51397c9fd3ca5e26b992bd47064c37fecca51c0b8a4a3a87303
-Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/README.md,5872,2de7f6a712cc64e80f2c75f61938c41b557203a40892fe050ca721728c7738df
-Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/index.html,8539,eacf0781fcfc844de35b7961c78cdfa1f887892d9c6ae9247e17d0ad7b49a501
-Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Evidence gaps/README.md,3586,f895f3abc182c36cd2057ee2dfd78b360b6e3009bb8f2eae932aa0b4f7411f06
-Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Evidence gaps/index.html,6103,c72af806d09529b155f887afbf765d4b938a698c86b5b50c3ce073d9ec4cc2fa
-Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/README.md,6273,7b947b7cb7559f53d6b46d52324130ccd1b5a38a6a02caa8c83a580c6fc775e6
-Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/index.html,8832,ed7e7d81f74a8c8179e5860159f53a3af651d430f635bcb08be022cd4fb6e09c
-Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Operating entity and ownership/README.md,1693,09297fa3e0576c0c04d3dac787e71cd9fe717821ddc8af6633b3d817b12723d6
-Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Operating entity and ownership/index.html,4150,a7b56963f658597b611dfbd275757bd5d98a3edfc505b168c6f44622c51bcad5
-Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/README.md,3482,e7c3a64c33624fa93fbb1c3b72fc9f0f76a6ea3e66e5c78252c313022dc08444
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/DPS-ICE47-CEA-Executed-20250829.pdf,2469839,a903cbda615590a6fc4903a55eb8fbd26242ee133acdf20eebe12b7f5a12719b
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/DPSC-PRR-Return-Inventory-20261207.csv,7393,c66bf95981937011d3aff065a1d91653667cf2cebc258fa59df19cd31da7081b
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/GOHSEP-DPS-CampJ-Operations-IAA.pdf,682726,8f4278b64d5ca51faf54fd2b871efdcfae326eee4a187029fb08ce987f400b8d
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/GOHSEP-DPS-CampJ-Renovations-IAA.pdf,874681,1feb9708f0434547c02c8d1626c38b4af55419aeddf4484e668fd522cdce4900
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/GOHSEP-DPS-Transfers-BR19B.pdf,127096,c7b0ce7ee5c6e8fd3c82154ad1c4a9372e39f5e86ecce86989f3bbbc5b2e9dc8
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/IGSA-70CDCR25DIG000037-AttachmentB-Redacted.pdf,782330,cc81821737012ac2345b7242f9bc84af79e193999e8252f01cb1ffe58de25e83
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/README.md,12488,b0c19527288de08b7f49f05bb32fa875eb2cc090dcdbcf083aa655607b171136
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/index.html,17155,f0c0a41144bba999b845d52508b7f4c04a3c3eedc1bb29ff8e640566785fdaa5
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Evidence gaps/README.md,10280,771c354eb121203bbfc6f72d2b8c937a4910dccf486206d5342ca8c255d904aa
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Evidence gaps/index.html,14797,7a4d1e6952aafe2c658b573197ad9a4ccbc7dffb95a3cf84ba73ed1665a32dfa
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/README.md,12967,c01bedbd2cb808555e2df2185c99d30ebd25279e6e31f6801c873afb2f9167c0
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/index.html,17526,b0791db34e08b3e6cf0076d23c5d5d00410bb8295b8f758b05c4e73d7b1c02f8
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Operating entity and ownership/README.md,8387,6ce9e676e2ee87105529eab941c3cb411b1e7debf7c7a6c65728037292768aa0
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Operating entity and ownership/index.html,12844,9bfb6935b460e2c26913ac738f4a4a642ca963beccf9c3a4b738e28c6f86133b
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/README.md,10366,3ff052c801b492e34b7bdb96cf9face7df3ac04d4b6e385c1e5b4317cd26d6d9
 Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Service providers/README.md,1797,8d4dbd64b7678445359ada23c92e1065c2ef039f71afea30b5dac51955d52dd5
 Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Service providers/index.html,4135,c9db5f8373a6990c78b1f1ff5c6a9e060382562cac8d8125524070a178cd1bd3
-Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/index.html,6173,e08a4157cc52d37de265ef14d679e5220c5d811e3bca8d6071f9421337f25ce1
+Trilium/Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/index.html,15062,21f5b948e97d8a622bd1c34658f2f9e1e09b1b010bb531c1d94d908aa0628341
 Trilium/Parishes/West Feliciana Parish/Louisiana State Penitentiary/Commissary and inmate accounts/2025/README.md,528,755b262d597c468bfb23a757307bbfc8ddf050fcd996a680b2e6eced73342063
 Trilium/Parishes/West Feliciana Parish/Louisiana State Penitentiary/Commissary and inmate accounts/2025/index.html,2815,8b72fc4ef34e460202ad8b4874947efa758973cc92ad5031221a183e9acce97c
 Trilium/Parishes/West Feliciana Parish/Louisiana State Penitentiary/Commissary and inmate accounts/README.md,1070,87168897651d26314d7ce4eee9c95ad384bb89fec81336a58e192d525955cf0c
@@ -6277,6 +6293,8 @@ Trilium/Pipeline/Facility disbursements/State agency expenditures by year/index.
 Trilium/Pipeline/Facility disbursements/index.html,2373,5cddd8e55366002bebeb8cf44ca34b9b24e5434f70046132cce5b133315ff7a4
 Trilium/Pipeline/ICE and federal funding/Adams County - procurement and unused space/README.md,5580,4f8419210be7fa794d06daae23b3f5304a80484b0039596cb9455ed738ccb604
 Trilium/Pipeline/ICE and federal funding/Adams County - procurement and unused space/index.html,8316,6661830466aa85bb2bcb6e87b87a1dfb6a776e332bfd16f2c9038527df2f81ad
+Trilium/Pipeline/ICE and federal funding/Emergency procurement and detention spending/README.md,21611,97bda8a0c60171322538343b9114851a71bfee9af0a7a0a6a533e3e3af706371
+Trilium/Pipeline/ICE and federal funding/Emergency procurement and detention spending/index.html,25032,65e0da88274a657f9f5e315c5cb9b2185f10944b0bb0df3a48a4ad74c5eddbfa
 Trilium/Pipeline/ICE and federal funding/README.md,12617,afd2919577f776b27f3fa47d8593377151c69abe26c3d1512ffbd52c4524632d
 Trilium/Pipeline/ICE and federal funding/index.html,10378,42bddb3200792dd6ad049613f0eea112e8ffd3a2a76e2599a12d372caa837a87
 Trilium/Pipeline/Intermediary contracts/LaSalle district ICE fund by year/CY2010/README.md,1581,7812889bd7ae4b70466dcfa2386f4d823b3f04acb852dfdc9f80f8f0457760da

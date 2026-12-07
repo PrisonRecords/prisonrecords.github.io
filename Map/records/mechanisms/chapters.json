@@ -1,8 +1,8 @@
 {
   "version": "2026-12-07",
   "graph": {
-    "cards": 6371,
-    "edges": 8894,
+    "cards": 6376,
+    "edges": 8902,
     "views": 534,
     "ledger": 4887,
     "routes": 534
@@ -431,7 +431,21 @@
           "pargap-20261207-christian-housing",
           "prv2-node-2ffad78406d1d3",
           "public-card-0011",
-          "la-pattern-node-2d5d09d7d5aaac"
+          "la-pattern-node-2d5d09d7d5aaac",
+          "gov26-ice-funding",
+          "gov26-gohsep",
+          "public-card-0060",
+          "gov26-camp57",
+          "gov26-camp-contract",
+          "gov26-camp-fy26",
+          "gov26-camp-fy27",
+          "gov26-camp-gap",
+          "public-card-0038",
+          "camp57-prr-taskorder-0248",
+          "camp57-prr-renov-iaa",
+          "camp57-prr-ops-iaa",
+          "camp57-prr-sack-meals",
+          "camp57-prr-invoice-gap"
         ],
         "edge_ids": [
           "public-edge-0079",
@@ -502,7 +516,24 @@
           "pargap-20261207-cat-corrects",
           "pargap-20261207-ter-receipt",
           "pargap-20261207-christian-rev",
-          "pargap-20261207-union-counter"
+          "pargap-20261207-union-counter",
+          "gov26-camp-link-0",
+          "gov26-camp-link-1",
+          "gov26-camp-link-2",
+          "gov26-camp-link-3",
+          "gov26-camp-link-4",
+          "gov26-camp-link-5",
+          "gov26-camp-link-6",
+          "gov26-camp-link-7",
+          "gov26-camp-link-8",
+          "camp57-prr-e-ice-to0248",
+          "camp57-prr-e-to0248-renov",
+          "camp57-prr-e-to0248-ops",
+          "camp57-prr-e-renov-doc",
+          "camp57-prr-e-ops-doc",
+          "camp57-prr-e-doc-cea",
+          "camp57-prr-e-cea-sacks",
+          "camp57-prr-e-cea-gap"
         ],
         "last_supported_edge": {
           "edge_id": "public-edge-0096",
@@ -528,7 +559,8 @@
           "CAT-LLC",
           "JACKSON-SPONSOR",
           "FED-CLUSTER-FEE",
-          "pargap-20261207-unionfour"
+          "pargap-20261207-unionfour",
+          "CAMP57-INVOICES"
         ]
       },
       {
@@ -680,7 +712,22 @@
           "pargap-20261207-christian-housing",
           "prv2-node-2ffad78406d1d3",
           "public-card-0011",
-          "la-pattern-node-2d5d09d7d5aaac"
+          "la-pattern-node-2d5d09d7d5aaac",
+          "gov26-doc",
+          "gov26-ice-funding",
+          "gov26-gohsep",
+          "public-card-0060",
+          "gov26-camp57",
+          "gov26-camp-contract",
+          "gov26-camp-fy26",
+          "gov26-camp-fy27",
+          "gov26-camp-gap",
+          "public-card-0038",
+          "camp57-prr-taskorder-0248",
+          "camp57-prr-renov-iaa",
+          "camp57-prr-ops-iaa",
+          "camp57-prr-sack-meals",
+          "camp57-prr-invoice-gap"
         ],
         "edge_ids": [
           "route-cat--sitecat",
@@ -754,7 +801,24 @@
           "pargap-20261207-cat-corrects",
           "pargap-20261207-ter-receipt",
           "pargap-20261207-christian-rev",
-          "pargap-20261207-union-counter"
+          "pargap-20261207-union-counter",
+          "gov26-camp-link-0",
+          "gov26-camp-link-1",
+          "gov26-camp-link-2",
+          "gov26-camp-link-3",
+          "gov26-camp-link-4",
+          "gov26-camp-link-5",
+          "gov26-camp-link-6",
+          "gov26-camp-link-7",
+          "gov26-camp-link-8",
+          "camp57-prr-e-ice-to0248",
+          "camp57-prr-e-to0248-renov",
+          "camp57-prr-e-to0248-ops",
+          "camp57-prr-e-renov-doc",
+          "camp57-prr-e-ops-doc",
+          "camp57-prr-e-doc-cea",
+          "camp57-prr-e-cea-sacks",
+          "camp57-prr-e-cea-gap"
         ],
         "last_supported_edge": {
           "edge_id": "ev3-claim-link-cat-05",
@@ -786,7 +850,8 @@
           "pargap-20261207-catoccupancy",
           "pargap-20261207-unioncontract",
           "pargap-20261207-unionfour",
-          "pargap-20261207-raprent"
+          "pargap-20261207-raprent",
+          "CAMP57-INVOICES"
         ]
       },
       {
@@ -1152,7 +1217,21 @@
           "gap26-card-dc195fc213e63ff4",
           "gap26-card-dffad50a07d963fd",
           "gap26-card-ee9b52d51f37e55a",
-          "gap26-card-f648219e73b51412"
+          "gap26-card-f648219e73b51412",
+          "gov26-doc",
+          "gov26-ice-funding",
+          "gov26-gohsep",
+          "gov26-camp57",
+          "gov26-camp-contract",
+          "gov26-camp-fy26",
+          "gov26-camp-fy27",
+          "gov26-camp-gap",
+          "public-card-0038",
+          "camp57-prr-taskorder-0248",
+          "camp57-prr-renov-iaa",
+          "camp57-prr-ops-iaa",
+          "camp57-prr-sack-meals",
+          "camp57-prr-invoice-gap"
         ],
         "edge_ids": [
           "gov26-rollback-link",
@@ -1249,7 +1328,24 @@
           "gap26-edge-1c4c3e9ea68084b8",
           "gap26-edge-7f52e8e1d78cf08b",
           "gap26-edge-60c7ad86647d4e8d",
-          "gap26-edge-00634ec5c1d08036"
+          "gap26-edge-00634ec5c1d08036",
+          "gov26-camp-link-0",
+          "gov26-camp-link-1",
+          "gov26-camp-link-2",
+          "gov26-camp-link-3",
+          "gov26-camp-link-4",
+          "gov26-camp-link-5",
+          "gov26-camp-link-6",
+          "gov26-camp-link-7",
+          "gov26-camp-link-8",
+          "camp57-prr-e-ice-to0248",
+          "camp57-prr-e-to0248-renov",
+          "camp57-prr-e-to0248-ops",
+          "camp57-prr-e-renov-doc",
+          "camp57-prr-e-ops-doc",
+          "camp57-prr-e-doc-cea",
+          "camp57-prr-e-cea-sacks",
+          "camp57-prr-e-cea-gap"
         ],
         "last_supported_edge": {
           "edge_id": "gov26-signed-small",
@@ -1273,7 +1369,8 @@
           "LAW-ACT5",
           "LAW-AWARDS",
           "LAW-OVERSIGHT",
-          "RICHWOOD-CAPACITY"
+          "RICHWOOD-CAPACITY",
+          "CAMP57-INVOICES"
         ]
       },
       {
@@ -1311,6 +1408,12 @@
           "la-pattern-node-8cda901e5c5067",
           "la-pattern-node-210e9dc7988ce4",
           "ENG26-IGSA",
+          "public-card-0038",
+          "camp57-prr-taskorder-0248",
+          "camp57-prr-renov-iaa",
+          "camp57-prr-ops-iaa",
+          "camp57-prr-sack-meals",
+          "camp57-prr-invoice-gap",
           "prv2-node-60a187cdb65c03",
           "prv2-node-3f9668cb3dde6c",
           "prv2-node-814b96c14787c3",
@@ -1604,6 +1707,14 @@
           "mechanism-corecivic-dhs-asr",
           "la-pattern-england-cea",
           "ENG26-E-IGSA",
+          "camp57-prr-e-ice-to0248",
+          "camp57-prr-e-to0248-renov",
+          "camp57-prr-e-to0248-ops",
+          "camp57-prr-e-renov-doc",
+          "camp57-prr-e-ops-doc",
+          "camp57-prr-e-doc-cea",
+          "camp57-prr-e-cea-sacks",
+          "camp57-prr-e-cea-gap",
           "mechanism-trump-trades-0",
           "mechanism-trump-trades-1",
           "mechanism-corecivic-dhs-0",
@@ -1928,7 +2039,8 @@
           "EEIDD-REMIT",
           "FED-CLUSTER-FEE",
           "pargap-20261207-rapigsa",
-          "pargap-20261207-raprent"
+          "pargap-20261207-raprent",
+          "CAMP57-INVOICES"
         ]
       }
     ]
