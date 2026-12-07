@@ -103,3 +103,4 @@ Open the saved view in the map, then use the review sheet to inspect individual 
 ## Montana business financing
 
 - [Montana | Slate financing and ownership](map.html#view=Montana+%7C+Slate+financing+and+ownership) — [verified loan records and remaining document targets](../Law/Louisiana/Disclosed%20interests/Montana%20financing/README.md).
+- [Louisiana | Landry disclosure crosswalk](map.html#view=Louisiana+%7C+Landry+disclosure+crosswalk) — identity cross-references; these are not additional assets or payments.
