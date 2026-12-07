@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><title>Game of Loans — The Harbor District (0.4.1)</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="promotion.css"></head>
+<body>
+<main id="game" aria-label="Game of Loans RPG">
+<canvas id="world" aria-label="Walkable isometric world"></canvas>
+<div class="vignette"></div>
+<header class="hud"><div class="brand"><span class="crest">♜</span><span><b>GAME OF LOANS</b><small id="district">HARBOR DISTRICT</small></span></div>
+<div class="stats"><div><span id="role-label">OFFICE</span><b id="role">Outsider</b></div><div><span id="llcs-label">GAME LLCs</span><b id="llcs">0</b></div><div><span id="files-label">CASE FILES</span><b id="files">0 / 8</b></div></div>
+<nav><button id="journal-btn" title="J">Journal <kbd>J</kbd></button><button id="map-btn" title="M">Map <kbd>M</kbd></button><button id="lang-btn">ES</button><button id="menu-btn" title="Escape">☰</button></nav></header>
+<aside class="identity" id="identity" aria-label="Character status">
+<div class="id-block">
+ <div class="id-top"><span id="id-label">PLAYER ID</span><span id="id-status">INDIVIDUAL</span></div>
+ <div class="id-main"><button id="portrait-btn" class="portrait-btn" title="Character dossier"><img id="id-photo" src="assets/portraits/vale.webp" alt="Fictional player portrait"><span id="id-initials" hidden>V</span><span class="hat-label" id="id-hat" hidden>LLC</span></button><div class="id-name"><strong id="id-name">Vale</strong><span id="id-entity">Private individual</span><small id="id-party">No party</small></div></div>
+</div>
+<div class="hud-block account-block"><div class="id-top" id="accounts-label">GAME ACCOUNTS</div><div class="mini-stat"><span id="coin-label">Wallet</span><b id="coin-count">3</b></div><div class="mini-stat"><span id="company-label">Company balance</span><b id="company-value">—</b></div><div class="mini-stat"><span id="trade-label">Encounters</span><b id="trade-count">0</b></div></div>
+<div class="hud-block level-block"><div class="id-top" id="level-label">LLC LEVEL · FICTIONAL</div><div class="level-number"><b id="id-level">0</b><span id="level-next">NEXT: 1</span></div><div class="level-track"><i id="level-fill"></i></div><small id="level-caption">Outsider</small></div>
+<div class="hud-block rule-block"><div class="id-top" id="rule-label">RULE IN VIEW</div><span id="rule-name">Public bribery law</span><strong id="rule-value">R.S. 14:118</strong><small id="rule-note">Public record</small></div>
+<div class="hud-block dossier-block"><div class="id-top" id="files-label-bottom">CASE LEDGER</div><b id="id-file-count">0 / 8</b><button id="status-btn">Dossier <kbd>I</kbd></button></div>
+</aside><aside class="quest" id="quest"><div class="eyebrow" id="quest-label">CURRENT OBJECTIVE</div><h2 id="quest-name"></h2><p id="quest-text"></p><button id="route-btn">Set route <span>◆</span></button></aside>
+<aside class="minimap" id="minimap"><div class="map-head"><span id="map-label">HARBOR DISTRICT</span><span>◆</span></div><canvas id="mini" width="240" height="168" aria-label="Map of offices"></canvas><div class="map-legend"><i></i><span id="map-legend">Current objective</span></div></aside>
+<div class="hint" id="hint" role="status"></div>
+<div id="touch-pad" aria-label="Movement controls"><button data-dir="up">▲</button><div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div></div><button id="touch-interact">E</button>
+<div class="controls" id="controls">WASD / arrows • Click to walk • E interact • J journal</div>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="overlay" class="overlay" hidden><div id="panel" class="panel" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+<section class="start" id="start"><div class="start-art"></div><div class="start-copy"><div class="edition">A HARBOR DISTRICT ADVENTURE</div><h1>GAME OF<br><span>LOANS</span></h1><h2>A Song of I.C.E. and Liars</h2><p id="start-desc">An explorable, bilingual narrative RPG.</p><div class="start-buttons"><button class="primary" id="continue-btn">Continue</button><button id="new-btn">New game</button><button id="start-lang">Español</button></div><p class="small" id="start-help">Move with WASD, arrow keys, or tap a destination. Approach a person or doorway to interact.</p><div class="version">WALKABLE RPG · 0.4.1 · OFFLINE</div></div></section>
+<section id="creator" class="creator" hidden aria-label="Fictional character selection"><div class="creator-back"></div><div class="creator-card">
+ <header class="creator-header"><div><small id="creator-kicker">THE CLUB · CHARACTER SELECT</small><h1 id="creator-title">Create your character</h1></div><button id="creator-lang">ES</button></header>
+ <div class="creator-layout"><div class="creator-profile"><div class="creator-picture"><img src="assets/portraits/vale.webp" alt="Original fictional character Vale"></div><strong>VALE</strong><small id="creator-start-role">Outsider · 0 LLCs · 3 coins</small></div>
+ <div class="creator-fields"><h2 id="gender-label">Select gender</h2><div class="creator-options" id="gender-options"></div>
+ <h2 id="race-label">Select race / ethnicity</h2><div class="creator-options races" id="race-options"></div>
+ <p id="creator-message" role="status"></p></div></div>
+ <p id="creator-context" class="note">A fictional club's rigged menu. Satire of exclusion, not a real qualification rule.</p>
+ <footer class="creator-footer"><button id="creator-cancel">Back</button><button class="primary" id="creator-play" disabled>Enter the game</button></footer>
+ </div></section>
+<input type="file" id="load-file" accept="application/json,.json" hidden>
+</main><script src="data.js"></script><script src="roles.js"></script><script src="world.js"></script><script src="engine.js"></script></body></html>

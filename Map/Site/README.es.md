@@ -1,6 +1,6 @@
 # PrisonRecords — Investigación multiestatal y federal sobre la rendición de cuentas
 
-[English](../../README.md) · [Sitio público](https://prisonrecords.github.io/Map/Site/es.html) · [Mapa interactivo](../map.html)
+[English](../../README.md) · [Sitio público](https://prisonrecords.github.io/Map/Site/es.html) · [Mapa interactivo](../map.html) · [**▶ Jugar a Game of Loans**](https://prisonrecords.github.io/Game/)
 
 Una persona pierde su libertad cuando es detenida. Una institución pública o empresa puede recibir dinero por el tiempo que permanece bajo custodia. PrisonRecords sigue ese dinero desde las decisiones federales y estatales hasta las instituciones locales y empresas privadas, y examina qué puede comprobar el público.
 
@@ -10,15 +10,15 @@ El 20 de enero de 2025, Donald Trump ordenó al Departamento de Seguridad Nacion
 
 [Orden ejecutiva](https://www.govinfo.gov/content/pkg/DCPD-202500132/html/DCPD-202500132.htm) · [Ley de financiación de 2025](https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf#page=288) · [GAO, noviembre de 2026](https://files.gao.gov/reports/GAO-27-108665/index.html) · [Documentos federales](../../Law/Federal%20executive/Budgets%20and%20contracts/README.md)
 
-### Los intereses financieros del presidente: la cronolog?a importa
+### Los intereses financieros del presidente: la cronología importa
 
-La declaraci?n anual de Trump de 2025 registra compras de acciones de **CoreCivic (1.001?15.000 d?lares) y GEO Group (15.001?50.000 d?lares) el 30 de enero de 2025**, diez d?as despu?s de su orden de detenci?n y m?s de cinco meses antes de la nueva ley de financiaci?n de 45.000 millones de d?lares. Seg?n GAO, el n?mero de personas detenidas por ICE aument? de 39.314 a 67.204 hasta el 1 de abril de 2026. El 13 de abril de 2026 se declar? otra compra de acciones de CoreCivic por 15.001?50.000 d?lares.
+La declaración anual de Trump de 2025 registra compras de acciones de **CoreCivic (1.001–15.000 dólares) y GEO Group (15.001–50.000 dólares) el 30 de enero de 2025**, diez días después de su orden de detención y más de cinco meses antes de la nueva ley de financiación de 45.000 millones de dólares. Según GAO, el número de personas detenidas por ICE aumentó de 39.314 a 67.204 hasta el 1 de abril de 2026. El 13 de abril de 2026 se declaró otra compra de acciones de CoreCivic por 15.001–50.000 dólares.
 
-En julio y agosto de 2026, CoreCivic vendi? cuatro centros de detenci?n al gobierno federal por aproximadamente **2.200 millones de d?lares** y continu? administr?ndolos mediante contratos con ICE, seg?n su informe a la SEC. El an?lisis de CREW del 21 de julio identific? 29 compras y ventas de acciones de CoreCivic y GEO en conjunto, por un valor total de entre 281.029 y 990.000 d?lares. Por separado, su an?lisis del 27 de agosto identific? al menos 34 empresas constituidas durante el segundo mandato de Trump.
+En julio y agosto de 2026, CoreCivic vendió cuatro centros de detención al gobierno federal por aproximadamente **2.200 millones de dólares** y continuó administrándolos mediante contratos con ICE, según su informe a la SEC. El análisis de CREW del 21 de julio identificó 29 compras y ventas de acciones de CoreCivic y GEO en conjunto, por un valor total de entre 281.029 y 990.000 dólares. Por separado, su análisis del 27 de agosto identificó al menos 34 empresas constituidas durante el segundo mandato de Trump.
 
-Esta cronolog?a plantea una cuesti?n concreta de conflicto de intereses: las pol?ticas y los contratos p?blicos pueden afectar el valor de las empresas en la cartera de inversiones de un presidente. La Organizaci?n Trump afirma que intermediarios externos deciden las operaciones burs?tiles. Los documentos no demuestran que Trump ordenara cada operaci?n, cu?nto gan?, si conservaba las acciones en cada venta de centros ni que las nuevas empresas recibieran pagos por detenci?n.
+Esta cronología plantea una cuestión concreta de conflicto de intereses: las políticas y los contratos públicos pueden afectar el valor de las empresas en la cartera de inversiones de un presidente. La Organización Trump afirma que intermediarios externos deciden las operaciones bursátiles. Los documentos no demuestran que Trump ordenara cada operación, cuánto ganó, si conservaba las acciones en cada venta de centros ni que las nuevas empresas recibieran pagos por detención.
 
-[Compra de CoreCivic del 30 de enero (declaraci?n anual, p. 465)](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=465) ? [Compra de GEO del 30 de enero (p. 422)](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=422) ? [Compra de abril de 2026](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-Periodic-Transaction-Report-0.6.25.26-1.pdf#page=15) ? [GAO: aumento de la detenci?n](https://files.gao.gov/reports/GAO-26-108886/index.html) ? [Informe de CoreCivic a la SEC](https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm) ? [An?lisis burs?til de CREW](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-has-made-29-private-prison-stock-trades-since-taking-office/) ? [An?lisis de nuevas empresas de CREW](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-incorporated-dozens-of-new-companies-in-lead-up-to-second-term-and-never-stopped/) ? [Financiaci?n federal y relaciones empresariales](../../Map/map.html#view=05+%7C+Federal+funding%2C+guarantees+and+public+payees)
+[Compra de CoreCivic del 30 de enero (declaración anual, p. 465)](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=465) · [Compra de GEO del 30 de enero (p. 422)](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=422) · [Compra de abril de 2026](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-Periodic-Transaction-Report-0.6.25.26-1.pdf#page=15) · [GAO: aumento de la detención](https://files.gao.gov/reports/GAO-26-108886/index.html) · [Informe de CoreCivic a la SEC](https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm) · [Análisis bursátil de CREW](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-has-made-29-private-prison-stock-trades-since-taking-office/) · [Análisis de nuevas empresas de CREW](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-incorporated-dozens-of-new-companies-in-lead-up-to-second-term-and-never-stopped/) · [Financiación federal y relaciones empresariales](../../Map/map.html#view=05+%7C+Federal+funding%2C+guarantees+and+public+payees)
 
 CREW explica también cómo identificó las empresas de 2026. Nuestro registro verifica 38 nombres de entidades de la declaración anual de 2025 y distingue sus fechas de constitución de las cuestiones de pagos.
 
@@ -72,7 +72,7 @@ El gobierno autoriza el gasto y también debe exigir el cumplimiento de los cont
 
 ## Carpetas del repositorio y documentación
 
-[Parishes](../../Parishes/README.md) · [LLCs](../../LLCs/README.md) · [Players](../../Players/README.md) · [Law](../../Law/README.md) · [Pipeline](../../Pipeline/README.md) · [Map](../../Map/README.md) · [Trilium](../../Trilium/README.md) · [Videos](../../Videos/README.md)
+[Parishes](../../Parishes/README.md) · [LLCs](../../LLCs/README.md) · [Players](../../Players/README.md) · [Law](../../Law/README.md) · [Pipeline](../../Pipeline/README.md) · [Map](../../Map/README.md) · [Trilium](../../Trilium/README.md) · [Videos](../../Videos/README.md) · [Juego / Game](../../Game/README.md) — [jugar en el navegador](https://prisonrecords.github.io/Game/)
 
 Los expedientes de Luisiana son estudios de caso dentro de una investigación multiestatal y federal más amplia.
 
@@ -118,7 +118,7 @@ ICE pagó a través de la oficina del sheriff. LaSalle operaba la cárcel y apor
 
 En Richwood se puede medir cuánto recibió el municipio. En Jackson se puede leer el contrato del operador. En Tallulah el auditor llegó hasta los dividendos de los propietarios.
 
-[**Abrir los 20 expedientes parroquiales**](https://prisonrecords.github.io/Map/Site/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [Descargas de la ?ltima edici?n](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
+[**Abrir los 20 expedientes parroquiales**](https://prisonrecords.github.io/Map/Site/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [Descargas de la última edición](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
 
 [![Richwood · ICE · ingresos municipales](assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 
@@ -136,7 +136,7 @@ En Richwood se puede medir cuánto recibió el municipio. En Jackson se puede le
 
 ## Cuaderno y documentos
 
-[Parishes](../../Parishes/README.md) · [LLCs](../../LLCs/README.md) · [Players](../../Players/README.md) · [Law](../../Law/README.md) · [Pipeline](../../Pipeline/README.md) · [Map](../README.md) · [Trilium](../../Trilium/README.md) · [Videos](../../Videos/README.md)
+[Parishes](../../Parishes/README.md) · [LLCs](../../LLCs/README.md) · [Players](../../Players/README.md) · [Law](../../Law/README.md) · [Pipeline](../../Pipeline/README.md) · [Map](../README.md) · [Trilium](../../Trilium/README.md) · [Videos](../../Videos/README.md) · [Juego / Game](../../Game/README.md)
 
 [Siete mecanismos](https://prisonrecords.github.io/Map/records/mechanisms/model-es.html) · [CSV](https://prisonrecords.github.io/Map/relationship-review.csv) · [XLSX](../../Parishes/Parish-Evidence-Review.xlsx)
 

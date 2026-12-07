@@ -1,6 +1,6 @@
 # PrisonRecords — Multistate and Federal Accountability Investigation
 
-[Español](Map/Site/README.es.md) · [Public website](https://prisonrecords.github.io/) · [Interactive map](Map/map.html)
+[Español](Map/Site/README.es.md) · [Public website](https://prisonrecords.github.io/) · [Interactive map](Map/map.html) · [**▶ Play Game of Loans**](https://prisonrecords.github.io/Game/)
 
 A person loses freedom when they are detained. A government agency or contractor may receive money for the time that person is held. PrisonRecords follows this money from federal and state decisions to local institutions and private businesses, then asks what the public can actually verify.
 
@@ -12,13 +12,13 @@ On January 20, 2025, Donald Trump directed DHS to use detention to the fullest e
 
 ### The president's financial interests: the timing matters
 
-Trump's 2025 annual disclosure records purchases of **CoreCivic ($1,001?$15,000) and GEO Group ($15,001?$50,000) on January 30, 2025**, ten days after his detention order and more than five months before the new $45 billion funding law. By April 1, 2026, ICE's detained population had increased from 39,314 to 67,204, according to GAO. On April 13, 2026, another CoreCivic purchase of $15,001?$50,000 was reported.
+Trump's 2025 annual disclosure records purchases of **CoreCivic ($1,001–$15,000) and GEO Group ($15,001–$50,000) on January 30, 2025**, ten days after his detention order and more than five months before the new $45 billion funding law. By April 1, 2026, ICE's detained population had increased from 39,314 to 67,204, according to GAO. On April 13, 2026, another CoreCivic purchase of $15,001–$50,000 was reported.
 
-In July and August 2026, CoreCivic completed sales of four detention facilities to the federal government for approximately **$2.2 billion**, while continuing to operate them under ICE contracts, according to its SEC filing. CREW's July 21 review counted 29 CoreCivic and GEO purchases and sales combined, with transaction values totaling $281,029?$990,000. Separately, its August 27 review identified at least 34 companies formed during Trump's second term.
+In July and August 2026, CoreCivic completed sales of four detention facilities to the federal government for approximately **$2.2 billion**, while continuing to operate them under ICE contracts, according to its SEC filing. CREW's July 21 review counted 29 CoreCivic and GEO purchases and sales combined, with transaction values totaling $281,029–$990,000. Separately, its August 27 review identified at least 34 companies formed during Trump's second term.
 
 The chronology raises a concrete conflict-of-interest question: public policy and contracts can affect the value of companies in a president's investment portfolio. The Trump Organization says outside brokers make the trading decisions. The records do not establish that Trump directed the individual trades, how much he gained, whether he held the shares at each facility sale, or that the new companies received detention payments.
 
-[January 30 CoreCivic purchase (annual disclosure, p. 465)](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=465) ? [January 30 GEO purchase (p. 422)](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=422) ? [April 2026 purchase](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-Periodic-Transaction-Report-0.6.25.26-1.pdf#page=15) ? [GAO detention growth](https://files.gao.gov/reports/GAO-26-108886/index.html) ? [CoreCivic SEC filing](https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm) ? [CREW stock review](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-has-made-29-private-prison-stock-trades-since-taking-office/) ? [CREW company-formation review](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-incorporated-dozens-of-new-companies-in-lead-up-to-second-term-and-never-stopped/) ? [Federal funding and corporate relationships](Map/map.html#view=05+%7C+Federal+funding%2C+guarantees+and+public+payees)
+[January 30 CoreCivic purchase (annual disclosure, p. 465)](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=465) · [January 30 GEO purchase (p. 422)](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=422) · [April 2026 purchase](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-Periodic-Transaction-Report-0.6.25.26-1.pdf#page=15) · [GAO detention growth](https://files.gao.gov/reports/GAO-26-108886/index.html) · [CoreCivic SEC filing](https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm) · [CREW stock review](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-has-made-29-private-prison-stock-trades-since-taking-office/) · [CREW company-formation review](https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-incorporated-dozens-of-new-companies-in-lead-up-to-second-term-and-never-stopped/) · [Federal funding and corporate relationships](Map/map.html#view=05+%7C+Federal+funding%2C+guarantees+and+public+payees)
 
 CREW also explains how the 2026 company names were identified. Our separate register verifies 38 selected legal-entity names in the 2025 annual disclosure and keeps their formation dates and payment questions separate.
 
@@ -80,6 +80,7 @@ The government authorizes the spending and is also responsible for enforcing the
 - [Map](Map/README.md)
 - [Trilium](Trilium/README.md)
 - [Videos](Videos/README.md)
+- [Game](Game/README.md) — [play in your browser](https://prisonrecords.github.io/Game/)
 
 [Repository structure](Map/Publication%20records/Repository%20structure.md) · [Previous public edition](Map/Publication%20records/Previous%20public%20edition.md)
 
@@ -147,7 +148,7 @@ In Richwood, the town’s accounts show its share of detention revenue. In Jacks
 
 ## Notebook and evidence
 
-[Parishes](Parishes/README.md) · [LLCs](LLCs/README.md) · [Players](Players/README.md) · [Law](Law/README.md) · [Pipeline](Pipeline/README.md) · [Map](Map/README.md) · [Trilium](Trilium/README.md) · [Videos](Videos/README.md)
+[Parishes](Parishes/README.md) · [LLCs](LLCs/README.md) · [Players](Players/README.md) · [Law](Law/README.md) · [Pipeline](Pipeline/README.md) · [Map](Map/README.md) · [Trilium](Trilium/README.md) · [Videos](Videos/README.md) · [Game](Game/README.md)
 
 [Seven mechanisms](https://prisonrecords.github.io/Map/records/mechanisms/model.html) · [CSV](https://prisonrecords.github.io/Map/relationship-review.csv) · [XLSX](Parishes/Parish-Evidence-Review.xlsx)
 

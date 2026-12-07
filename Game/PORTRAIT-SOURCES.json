@@ -1,0 +1,46 @@
+[
+  {
+    "name": "vale",
+    "status": "local",
+    "license": "Original fictional character artwork",
+    "source": "assets/start.webp",
+    "path": "assets/portraits/vale.webp",
+    "sha256": "8abbbacde072ad756feaa054f652c6ed75aabb19ecf0e2ce0e6869963bacdce0"
+  },
+  {
+    "name": "landry",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Jeff_Landry_2025.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Jeff_Landry_2025.jpg",
+    "license": "Public domain (U.S. federal government work)",
+    "status": "downloaded",
+    "sha256": "7c6f041e875ca7523472ddcf02d90d748cbac4d52dede4024db86135ebf08a83",
+    "path": "assets/portraits/landry.webp"
+  },
+  {
+    "name": "kennedy",
+    "source_page": "https://commons.wikimedia.org/wiki/File:John_N._Kennedy_official_portrait.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/John_N._Kennedy_official_portrait.jpg",
+    "license": "Public domain (U.S. federal government work)",
+    "status": "downloaded",
+    "sha256": "57bebfdd1a30cbe08e617789a066a27c6cb5fea8953dd12789c1fa3476e77111",
+    "path": "assets/portraits/kennedy.webp"
+  },
+  {
+    "name": "trump",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+    "license": "Public domain (U.S. federal government work)",
+    "status": "downloaded",
+    "sha256": "796c9dd7e453fdb71dcd57e9f6f34aebd06aed34fe03de19e55a183fc9959a9b",
+    "path": "assets/portraits/trump.webp"
+  },
+  {
+    "name": "lutnick",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg",
+    "license": "Public domain (U.S. federal government work)",
+    "status": "downloaded",
+    "sha256": "531c1abf2b0992b9c0e6e8f60b20a340faadb5eb4213d9e3f828c27c27573e94",
+    "path": "assets/portraits/lutnick.webp"
+  }
+]
