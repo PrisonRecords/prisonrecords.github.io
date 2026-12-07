@@ -99,3 +99,7 @@ Open the saved view in the map, then use the review sheet to inspect individual 
 - [Union | Payment timing and work release](map.html#view=Union+%7C+Payment+timing+and+work+release)
 - [Union | Audited purchasing controls](map.html#view=Union+%7C+Audited+purchasing+controls)
 - [Rapides | The England Airpark revenue clause](map.html#view=Rapides+%7C+The+England+Airpark+revenue+clause)
+
+## Montana business financing
+
+- [Montana | Slate financing and ownership](map.html#view=Montana+%7C+Slate+financing+and+ownership) — [verified loan records and remaining document targets](../Law/Louisiana/Disclosed%20interests/Montana%20financing/README.md).

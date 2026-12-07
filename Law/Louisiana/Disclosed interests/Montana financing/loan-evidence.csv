@@ -1,0 +1,4 @@
+sba_borrower,federal_recipient,award_id,county,approval_date,first_disbursement_date,sba_gross_approval,federal_loan_value,third_party_lender,third_party_loan_amount,cdc,term_months,reported_jobs,sba_status,subsidy_cost_reported,source_url
+C Jaimeson Properties LLC,C JAIMESON PROPERTIES LLC,4080969109,GALLATIN,2022-05-20,2022-08-17,1742000,1742000,Bank Five Nine,2420000,Dakota Business Lending,300,1,EXEMPT,0.0,https://www.usaspending.gov/award/ASST_NON_4080969109_073
+Slate Storage,SLATE STORAGE,5095399101,GALLATIN,2023-05-31,2024-05-15,2153000,2091000,Citizens Alliance Bank,2945950,Dakota Business Lending,300,1,EXEMPT,0.0,https://www.usaspending.gov/award/ASST_NON_5095399101_073
+Slate Storage Billings West,"ROCKY MOUNTAIN HOLDINGS, LLC",7694749100,YELLOWSTONE,2025-08-01,2026-09-16,3386000,3386000,Bank Five Nine,4731400,Dakota Business Lending,300,1,EXEMPT,0.0,https://www.usaspending.gov/award/ASST_NON_7694749100_073

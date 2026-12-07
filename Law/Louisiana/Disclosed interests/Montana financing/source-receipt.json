@@ -1,0 +1,80 @@
+{
+  "review_date": "2026-12-06",
+  "base_commit": "8ee7de40bf9926daed472880764e41f964cabc4e",
+  "sba_source": "https://data.sba.gov/dataset/7a-504-foia",
+  "sba_snapshot": "2026-09-30",
+  "sba_csv_sha256": "1cceda0eae5398576ccd45773d0f8f77d8ea528e69db0783fcee2e7697ca548e",
+  "dictionary_sha256": "777ba97a6f92e325f79905610816cb59d41f1971cd964c54dc30ef02730a3941",
+  "sba_universe_rows": 119599,
+  "comparison": {
+    "all_rows": 119599,
+    "funded_storage": {
+      "n": 1038,
+      "median_sba": 660500.0,
+      "one_job": 311,
+      "median_jobs": 1.0,
+      "ge_3386000": 38
+    },
+    "mt_storage": {
+      "n": 7,
+      "median_sba": 724000.0,
+      "one_job": 5,
+      "median_jobs": 1.0,
+      "ge_3386000": 1
+    },
+    "recent_storage": {
+      "n": 261,
+      "median_sba": 824000.0,
+      "one_job": 104,
+      "median_jobs": 1.0,
+      "ge_3386000": 21
+    },
+    "recent_mt_storage": {
+      "n": 4,
+      "median_sba": 1947500.0,
+      "one_job": 4,
+      "median_jobs": 1.0,
+      "ge_3386000": 1
+    },
+    "same_lender_funded_storage": {
+      "n": 8,
+      "median_sba": 1233000.0,
+      "one_job": 5,
+      "median_jobs": 1.0,
+      "ge_3386000": 1
+    }
+  },
+  "award_queries": [
+    {
+      "award_id": "4080969109",
+      "detail_url": "https://api.usaspending.gov/api/v2/awards/ASST_NON_4080969109_073/",
+      "http_status": 200
+    },
+    {
+      "award_id": "5095399101",
+      "detail_url": "https://api.usaspending.gov/api/v2/awards/ASST_NON_5095399101_073/",
+      "http_status": 200
+    },
+    {
+      "award_id": "7694749100",
+      "detail_url": "https://api.usaspending.gov/api/v2/awards/ASST_NON_7694749100_073/",
+      "http_status": 200
+    }
+  ],
+  "transaction_query": {
+    "endpoint": "https://api.usaspending.gov/api/v2/transactions/",
+    "award_internal_ids": [
+      76759751,
+      84330776
+    ],
+    "all_pages": true
+  },
+  "ownership_source_hashes": {
+    "articles_2021_initial.pdf": "6daeec8db3cf00da69edcb1ce2179adcab4badeded22fdee6f93b9b4d0c9a09f",
+    "amendment_2022.pdf": "8e00fea8d14cd2f3097ac6b595903990d298ee74dcc8d89448339eee7580fbcc",
+    "annual_2026.pdf": "92db15e13d7f3ec6335b1d9868591120fc038ab9b1c37c5788c5bfee8e3d4ce0"
+  },
+  "ownership_pdf_access": "Original scans retained privately; no personal contact fields republished. The blank December 2021 form pp. 3,6,13,14 was visually verified; November 2022 version text retrieved, screenshot service did not render it. Completed loan applications not obtained.",
+  "requests_sent": false,
+  "classification": "Documented financing and disclosed ownership; no prison payment, personal distribution, or preferential treatment established."
+}
