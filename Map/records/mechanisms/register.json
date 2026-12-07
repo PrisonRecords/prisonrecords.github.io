@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-07",
   "coverage": "Existing financial visibility questions and seven additions with cited parish and contract findings. Each item identifies the scope of the conclusion and the next record needed.",
   "definitions": {
     "CONFIRMED": "The cited record supports this step.",
@@ -15,7 +15,7 @@
     "MONITOR": "Check when new data appear.",
     "HOLD": "Resume only on the specified evidence."
   },
-  "entry_count": 44,
+  "entry_count": 47,
   "entries": [
     {
       "id": "CAT-STATE-22-27",
@@ -44,7 +44,9 @@
       "public_access": "Required detail absent from the public material reviewed.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-state-22-27",
-      "chapter": "funding"
+      "chapter": "funding",
+      "checked_scope": "Catahoula FY22-27",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-OTHER-24-25",
@@ -75,7 +77,9 @@
       "public_access": "Required detail absent from the public material reviewed.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-other-24-25",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Catahoula FY24-25",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-COMM-24",
@@ -103,7 +107,9 @@
       "public_access": "Required detail absent from the public material reviewed.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-comm-24",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Catahoula FY24",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-2023-RECIP",
@@ -132,7 +138,9 @@
       "public_access": "Required detail absent from the public material reviewed.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-2023-recip",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Catahoula FY23",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-CASH-24-25",
@@ -161,7 +169,9 @@
       "public_access": "Required detail absent from the public material reviewed.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-cash-24-25",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Catahoula FY24-25",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-BED-MARGIN",
@@ -192,7 +202,9 @@
       "public_access": "A public counterpart or related exhibit remains to check.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-bed-margin",
-      "chapter": "prisons"
+      "chapter": "prisons",
+      "checked_scope": "Catahoula FY22-25",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-EMS",
@@ -220,7 +232,9 @@
       "public_access": "A public counterpart or related exhibit remains to check.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-ems",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Catahoula 2022-23",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-CEA-22",
@@ -251,7 +265,9 @@
       "public_access": "Check a later public release.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-cea-22",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Catahoula 2022 grant",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-CEA-25",
@@ -281,7 +297,9 @@
       "public_access": "Check a later public release.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-cea-25",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Catahoula 2025 grant",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-CEA-26",
@@ -311,7 +329,9 @@
       "public_access": "Check a later public release.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-cea-26",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Catahoula 2026 appropriation",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-STEEL",
@@ -339,7 +359,9 @@
       "public_access": "Required detail absent from the public material reviewed.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-steel",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Catahoula 2022",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-LLC",
@@ -368,7 +390,9 @@
       "public_access": "Required detail absent from the public material reviewed.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cat-llc",
-      "chapter": "companies"
+      "chapter": "companies",
+      "checked_scope": "Edwards business interests",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "UP-WELFARE-24",
@@ -398,7 +422,9 @@
       "public_access": "A public counterpart or related exhibit remains to check.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-up-welfare-24",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Union Parish November 2024",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "AV-GF",
@@ -429,7 +455,9 @@
       "public_access": "A public counterpart or related exhibit remains to check.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-av-gf",
-      "chapter": "accounts"
+      "chapter": "accounts",
+      "checked_scope": "Avoyelles FY22-25",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CALD-CPA",
@@ -458,7 +486,9 @@
       "public_access": "A public counterpart or related exhibit remains to check.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-cald-cpa",
-      "chapter": "companies"
+      "chapter": "companies",
+      "checked_scope": "Caldwell FY22-25",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "RICHWOOD-LLC",
@@ -487,7 +517,9 @@
       "public_access": "Required detail absent from the public material reviewed.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-richwood-llc",
-      "chapter": "companies"
+      "chapter": "companies",
+      "checked_scope": "Richwood provider network 2014/2019-26",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-IDENTITY",
@@ -512,7 +544,12 @@
         "public-card-0012",
         "r-cat"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Catahoula sheriff, facility and historical operator",
+      "checked_scope": "Sheriff FY2024 audit and private LLC name in 2019 FR Y-6 distinguish public office from private entity.",
+      "scope": "Sheriff FY2024 audit and private LLC name in 2019 FR Y-6 distinguish public office from private entity.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-PRIVATE",
@@ -540,7 +577,12 @@
         "r-cat",
         "public-card-0012"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Catahoula private operating accounts before and after acquisition",
+      "checked_scope": "2019 FR Y-6 identifies a partner. Retained FY2004 public audit documents a historical private management relationship. Public LLA exact-name index screen did not locate current separate LLC financial statements. FY2021 public sheriff audit records $11,927,547 in new correctional-center capital assets and a $12.4M loan. May 2024 reporting describes sheriff operation following purchase from LaSalle.",
+      "scope": "2019 FR Y-6 identifies a partner. Retained FY2004 public audit documents a historical private management relationship. Public LLA exact-name index screen did not locate current separate LLC financial statements. FY2021 public sheriff audit records $11,927,547 in new correctional-center capital assets and a $12.4M loan. May 2024 reporting describes sheriff operation following purchase from LaSalle.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "LLC-CONTROL",
@@ -568,7 +610,12 @@
         "public-card-0065",
         "public-card-0064"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "LaSalle membership and the scope of court findings",
+      "checked_scope": "March 31 2025 Barahona jurisdictional order names equal members and documents centralized accounting and management fees for LaSalle Southeast. Wooten reached a different jurisdictional result.",
+      "scope": "March 31 2025 Barahona jurisdictional order names equal members and documents centralized accounting and management fees for LaSalle Southeast. Wooten reached a different jurisdictional result.",
+      "disclosure_duty": "The published federal court orders record dated findings. A private fee or distribution ledger requires a separate public filing, contractual audit right or other production basis.",
+      "public_access": "The published federal court orders record dated findings. A private fee or distribution ledger requires a separate public filing, contractual audit right or other production basis."
     },
     {
       "id": "LLC-FEES",
@@ -595,7 +642,12 @@
         "public-card-0048",
         "public-card-0046"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "LaSalle service fees and owner distributions",
+      "checked_scope": "Court documents central service and management fees; phone company filings establish dated ownership relationships.",
+      "scope": "Court documents central service and management fees; phone company filings establish dated ownership relationships.",
+      "disclosure_duty": "The published federal court orders record dated findings. A private fee or distribution ledger requires a separate public filing, contractual audit right or other production basis.",
+      "public_access": "The published federal court orders record dated findings. A private fee or distribution ledger requires a separate public filing, contractual audit right or other production basis."
     },
     {
       "id": "LAW-ACT5",
@@ -620,7 +672,12 @@
         "gov26-rule-consulting",
         "public-card-0060"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Act 5 and the consulting competition threshold",
+      "checked_scope": "Act 5 of 2025 raised the competition threshold for covered state consulting contracts from $75,000 to $150,000 per 12 months. Retained review recovered 8,827 rows in 34 monthly reports. Matched Jan-May band: 4/287 (2025) vs 22/206 (2026); full-year sensitivity 4/57 vs 6/46.",
+      "scope": "Act 5 of 2025 raised the competition threshold for covered state consulting contracts from $75,000 to $150,000 per 12 months. Retained review recovered 8,827 rows in 34 monthly reports. Matched Jan-May band: 4/287 (2025) vs 22/206 (2026); full-year sensitivity 4/57 vs 6/46.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "LAW-AWARDS",
@@ -644,7 +701,12 @@
       "related_map_ids": [
         "gov26-rule-consulting"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Procurement method, contract award and payment",
+      "checked_scope": "Two 365-day 2026 consulting rows at $149,999: Nicholls 4400034508 and LDH 2001018396. Both observed in the retained monthly-report review.",
+      "scope": "Two 365-day 2026 consulting rows at $149,999: Nicholls 4400034508 and LDH 2001018396. Both observed in the retained monthly-report review.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "LAW-OVERSIGHT",
@@ -670,7 +732,12 @@
         "gov26-rule-sole",
         "public-card-0060"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Oversight referrals and award justifications",
+      "checked_scope": "Act 417 removes the mandatory corruption referral provision; retained investigative authority. Act 755 changes conditional procurement authority; prior rule crosswalk and sources retained.",
+      "scope": "Act 417 removes the mandatory corruption referral provision; retained investigative authority. Act 755 changes conditional procurement authority; prior rule crosswalk and sources retained.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "ICE-UNDERUSE",
@@ -694,7 +761,12 @@
         "public-card-0028",
         "ev3-claim-us-03"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Guaranteed beds and documented underuse",
+      "checked_scope": "GAO-27-108665 (Nov 19 2026) reports 9,733 unused fixed beds on an average day Oct 2025–Apr 2026; four sampled facilities total estimated $13,032,520 per month for unused beds.",
+      "scope": "GAO-27-108665 (Nov 19 2026) reports 9,733 unused fixed beds on an average day Oct 2025–Apr 2026; four sampled facilities total estimated $13,032,520 per month for unused beds.",
+      "disclosure_duty": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules.",
+      "public_access": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules."
     },
     {
       "id": "ICE-PAYMENT",
@@ -722,7 +794,12 @@
         "ev3-claim-cat-14",
         "ev3-claim-pay-2026"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Federal payment through the sheriff to the operator",
+      "checked_scope": "2020 Catahoula audit identifies $1,919,790 historical ICE pass-through budget variance; separate state payee series FY22–FY26 is published.",
+      "scope": "2020 Catahoula audit identifies $1,919,790 historical ICE pass-through budget variance; separate state payee series FY22–FY26 is published.",
+      "disclosure_duty": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules.",
+      "public_access": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules."
     },
     {
       "id": "ICE-TIMING",
@@ -749,7 +826,12 @@
         "ev3-claim-pay-2025",
         "ev3-claim-pay-2026"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Timing of federal appropriations and earlier growth",
+      "checked_scope": "Federal $45B detention appropriation is dated July 4 2025. Louisiana FY2025 ended June 30 2025.",
+      "scope": "Federal $45B detention appropriation is dated July 4 2025. Louisiana FY2025 ended June 30 2025.",
+      "disclosure_duty": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules.",
+      "public_access": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules."
     },
     {
       "id": "LEDD-REPORT",
@@ -776,7 +858,12 @@
         "ev3-obs-ledd-ice_revenue",
         "ev3-obs-ledd-geo_reported_expense"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "LaSalle district ICE and GEO accounts",
+      "checked_scope": "Sixteen annual public district statements CY2010–25 total $548,751,563 ICE revenue and $548,722,056 GEO-named expenses. Separate $2,680,000 GEO admin income and $2,582,617 transfer to General Fund.",
+      "scope": "Sixteen annual public district statements CY2010–25 total $548,751,563 ICE revenue and $548,722,056 GEO-named expenses. Separate $2,680,000 GEO admin income and $2,582,617 transfer to General Fund.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "INTERSTATE",
@@ -804,7 +891,12 @@
         "public-card-0042",
         "public-card-0028"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Interstate placements, paid days and payer shares",
+      "checked_scope": "Existing eight-state map includes dated contract, ownership, public accounting, vendor and placement records; Arkansas purchases of out-of-state capacity appear separately from national ICE funding.",
+      "scope": "Existing eight-state map includes dated contract, ownership, public accounting, vendor and placement records; Arkansas purchases of out-of-state capacity appear separately from national ICE funding.",
+      "disclosure_duty": "Agency-specific state public records rules and federal FOIA apply to records held by each sending or receiving agency. The register has no single interstate filing mandate.",
+      "public_access": "Agency-specific state public records rules and federal FOIA apply to records held by each sending or receiving agency. The register has no single interstate filing mandate."
     },
     {
       "id": "TRUMP-TRADES",
@@ -829,7 +921,12 @@
         "public-card-0049",
         "public-card-0050"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Reported CoreCivic and GEO securities transactions",
+      "checked_scope": "CREW July 21 2026 analysis reports 29 CoreCivic/GEO brokerage trades during second term, $281,029–$990,000 in combined purchases and sales. First purchases on tenth day in office. Trump Organization attributes decisions to outside brokers.",
+      "scope": "CREW July 21 2026 analysis reports 29 CoreCivic/GEO brokerage trades during second term, $281,029–$990,000 in combined purchases and sales. First purchases on tenth day in office. Trump Organization attributes decisions to outside brokers.",
+      "disclosure_duty": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules.",
+      "public_access": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules."
     },
     {
       "id": "TRUMP-COMPANIES",
@@ -852,7 +949,12 @@
       "related_map_ids": [
         "mechanism-trump"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Reported new companies and their disclosed activities",
+      "checked_scope": "CREW Aug 27 2026 counts at least 34 new companies formed while in office in second term; 24 more between election and inauguration.",
+      "scope": "CREW Aug 27 2026 counts at least 34 new companies formed while in office in second term; 24 more between election and inauguration.",
+      "disclosure_duty": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules.",
+      "public_access": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules."
     },
     {
       "id": "CORECIVIC-DHS",
@@ -876,7 +978,12 @@
         "public-card-0028",
         "public-card-0049"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "DHS facility purchases and continuing management",
+      "checked_scope": "CoreCivic Q3 2026 earnings release reports four facility sales to DHS for approximately $2.2B gross, $1.8B aggregate gain and $1.6B net proceeds; expected continuing management under existing ICE contracts.",
+      "scope": "CoreCivic Q3 2026 earnings release reports four facility sales to DHS for approximately $2.2B gross, $1.8B aggregate gain and $1.6B net proceeds; expected continuing management under existing ICE contracts.",
+      "disclosure_duty": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules.",
+      "public_access": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules."
     },
     {
       "id": "CAT-IGSA",
@@ -903,7 +1010,12 @@
         "public-card-0042",
         "r-cat"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Catahoula’s 2019 federal detention agreement",
+      "checked_scope": "ICE released agreement 70CDCR19DIG000014 names Catahoula Parish as contractor and identifies sheriff office as government service provider. The agreement states the base action obligates $0; funded task orders authorize services. 2020 congressional hearing statement identifies LaSalle as historical operator.",
+      "scope": "ICE released agreement 70CDCR19DIG000014 names Catahoula Parish as contractor and identifies sheriff office as government service provider. The agreement states the base action obligates $0; funded task orders authorize services. 2020 congressional hearing statement identifies LaSalle as historical operator.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-PEERS",
@@ -933,7 +1045,12 @@
         "ev3-claim-pay-2025",
         "ev3-claim-pay-2026"
       ],
-      "origin": "source-linked mechanism review"
+      "origin": "source-linked mechanism review",
+      "title": "Catahoula housing payments and peer comparison",
+      "checked_scope": "State dated adult-housing postings to sheriff payee FY22 $3,198,428.18; FY25 $7,693,655.34; FY26 $8,620,389.90. FY22–25 growth $4,495,227.16 (140.54%); statewide same-scope dated program growth 12.28%. FY25–26 increased $926,734.56 (12.05%). Complete FY2022–25 dated screen: 58 normalized labels containing SHERIFF; 43 increased, 15 decreased. Their net increase is $21,231,722.14. All 19,556 dated program rows use GENERAL FUND in both funding fields.",
+      "scope": "State dated adult-housing postings to sheriff payee FY22 $3,198,428.18; FY25 $7,693,655.34; FY26 $8,620,389.90. FY22–25 growth $4,495,227.16 (140.54%); statewide same-scope dated program growth 12.28%. FY25–26 increased $926,734.56 (12.05%). Complete FY2022–25 dated screen: 58 normalized labels containing SHERIFF; 43 increased, 15 decreased. Their net increase is $21,231,722.14. All 19,556 dated program rows use GENERAL FUND in both funding fields.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-ASSET-2021",
@@ -961,7 +1078,12 @@
         "r-cat",
         "mechanism-cat-private"
       ],
-      "origin": "2026-12-05 supervisor funding and ownership review"
+      "origin": "2026-12-05 supervisor funding and ownership review",
+      "title": "Catahoula’s 2021 public acquisition",
+      "checked_scope": "FY2021 sheriff audit PDF pp. 30–31: correctional center assets rose from zero to $11,927,547; new $12,400,000 Delta Bank note dated May 5, 2021. FY2020 press reporting describes LaSalle as private operator; 2024 reporting describes subsequent sheriff purchase and operation.",
+      "scope": "FY2021 sheriff audit PDF pp. 30–31: correctional center assets rose from zero to $11,927,547; new $12,400,000 Delta Bank note dated May 5, 2021. FY2020 press reporting describes LaSalle as private operator; 2024 reporting describes subsequent sheriff purchase and operation.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-CLOSING",
@@ -987,7 +1109,12 @@
         "r-cat",
         "mechanism-cat-asset-2021"
       ],
-      "origin": "2026-12-05 supervisor funding and ownership review"
+      "origin": "2026-12-05 supervisor funding and ownership review",
+      "title": "Catahoula sale, closing payment and later contracts",
+      "checked_scope": "Public audit establishes the 2021 assets and borrowing. Historical purchase proposal is indexed as L21-125 in the State Bond Commission archive.",
+      "scope": "Public audit establishes the 2021 assets and borrowing. Historical purchase proposal is indexed as L21-125 in the State Bond Commission archive.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-RATE-26",
@@ -1016,7 +1143,12 @@
         "ev3-claim-pay-2026",
         "gov26-rule-rates"
       ],
-      "origin": "2026-12-05 supervisor funding and ownership review"
+      "origin": "2026-12-05 supervisor funding and ownership review",
+      "title": "Catahoula’s FY2026 rate sensitivity",
+      "checked_scope": "FY2027 executive budget adjustments PDF p66 report $17.4M state General Fund one-time FY2026 appropriation for $26.39 to $29.39 rate increase. At fixed FY2025 equivalent units the $3 change implies $874,610.31 of FY2026 actual $926,734.56 increase (94.38%).",
+      "scope": "FY2027 executive budget adjustments PDF p66 report $17.4M state General Fund one-time FY2026 appropriation for $26.39 to $29.39 rate increase. At fixed FY2025 equivalent units the $3 change implies $874,610.31 of FY2026 actual $926,734.56 increase (94.38%).",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CAT-4YR-COST",
@@ -1046,7 +1178,12 @@
         "ev3-claim-cat-11",
         "ev3-gap-cat-other-24-25"
       ],
-      "origin": "2026-12-05 supervisor funding and ownership review"
+      "origin": "2026-12-05 supervisor funding and ownership review",
+      "title": "Four years of Catahoula correctional costs",
+      "checked_scope": "FY2022–25 sheriff audit Statement E crosswalk: identified correctional revenue $37,341,431; identified expenses including capital/debt $37,345,777; difference -$4,346. Government revenue alone less identified current expenses = -$580,415. FY2024 Other $3,534,241; FY2025 $4,858,411.",
+      "scope": "FY2022–25 sheriff audit Statement E crosswalk: identified correctional revenue $37,341,431; identified expenses including capital/debt $37,345,777; difference -$4,346. Government revenue alone less identified current expenses = -$580,415. FY2024 Other $3,534,241; FY2025 $4,858,411.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "TALLULAH-OWNERS",
@@ -1070,7 +1207,12 @@
         "prv2-node-d8a19b43568f4e",
         "prv2-node-a39720708fe067"
       ],
-      "origin": "Parish evidence review"
+      "origin": "Parish evidence review",
+      "title": "Tallulah owner salaries and dividends",
+      "checked_scope": "Company books identified three owners as recipients of salaries and dividends totaling $8,741,249 in 1995–2001. The January 1997 $2 million dividend is included.",
+      "scope": "Company books identified three owners as recipients of salaries and dividends totaling $8,741,249 in 1995–2001. The January 1997 $2 million dividend is included.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "JACKSON-SPONSOR",
@@ -1094,7 +1236,12 @@
         "prv2-node-8e635595006d69",
         "prv2-node-55695f9a47ad4f"
       ],
-      "origin": "Parish evidence review"
+      "origin": "Parish evidence review",
+      "title": "Jackson sponsor fees and remittances",
+      "checked_scope": "The district agreed to forward ICE housing receipts to Jackson Correctional Center LLC. The operator owed a fixed monthly fee and a $1.59 fee per ICE detainee-day.",
+      "scope": "The district agreed to forward ICE housing receipts to Jackson Correctional Center LLC. The operator owed a fixed monthly fee and a $1.59 fee per ICE detainee-day.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "RICHWOOD-TOWN",
@@ -1118,7 +1265,12 @@
         "prv2-node-9dadb649d9207c",
         "prv2-node-aa0ae5175189e3"
       ],
-      "origin": "Parish evidence review"
+      "origin": "Parish evidence review",
+      "title": "Richwood detention revenue in the town accounts",
+      "checked_scope": "Richwood reported $458,211 in ICE sponsorship and $110,000 in other center fees, together 26.76% of FY2022 General Fund revenue. Holding spending fixed leaves a $69,177 surplus without either revenue line.",
+      "scope": "Richwood reported $458,211 in ICE sponsorship and $110,000 in other center fees, together 26.76% of FY2022 General Fund revenue. Holding spending fixed leaves a $69,177 surplus without either revenue line.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "STT-COMMISSARY",
@@ -1144,7 +1296,12 @@
         "prv2-node-bca7f3ab6e4e18",
         "prv2-node-f3d085d55c66b7"
       ],
-      "origin": "Parish evidence review"
+      "origin": "Parish evidence review",
+      "title": "St. Tammany commissary transfers",
+      "checked_scope": "St. Tammany moved $3,729,023 from commissary to the jail fund across FY2023–25. FY2024 exhausted the remaining reserve. FY2025 transferred the annual surplus.",
+      "scope": "St. Tammany moved $3,729,023 from commissary to the jail fund across FY2023–25. FY2024 exhausted the remaining reserve. FY2025 transferred the annual surplus.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "CADDO-COUNTERPART",
@@ -1169,7 +1326,12 @@
         "prv2-node-26dddb543f2745",
         "public-card-0016"
       ],
-      "origin": "Parish evidence review"
+      "origin": "Parish evidence review",
+      "title": "Caddo reimbursement across two reporting entities",
+      "checked_scope": "Both Caddo reports identify a $3,043,422 reimbursement for administrative services in FY2025. The center separately identifies $5,875,965 from the Parish Commission for inmate costs.",
+      "scope": "Both Caddo reports identify a $3,043,422 reimbursement for administrative services in FY2025. The center separately identifies $5,875,965 from the Parish Commission for inmate costs.",
+      "disclosure_duty": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books.",
+      "public_access": "Louisiana R.S. 44:31–32 governs access to existing public-body records, subject to applicable exceptions. Separate authority is needed for private company books."
     },
     {
       "id": "RICHWOOD-CAPACITY",
@@ -1193,7 +1355,12 @@
         "public-card-0028",
         "model-richwood-facility"
       ],
-      "origin": "Parish evidence review"
+      "origin": "Parish evidence review",
+      "title": "Richwood capacity and the contractual minimum",
+      "checked_scope": "On April 29, 2022 ICE reduced allowable capacity at Richwood to 660. Its contract still guaranteed 677 places. DHS OIG documented the conflict between the physical standard and the payment term.",
+      "scope": "On April 29, 2022 ICE reduced allowable capacity at Richwood to 660. Its contract still guaranteed 677 places. DHS OIG documented the conflict between the physical standard and the payment term.",
+      "disclosure_duty": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules.",
+      "public_access": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules."
     },
     {
       "id": "ADAMS-CONTRACT",
@@ -1220,7 +1387,113 @@
         "public-card-0028",
         "prv2-node-3f9668cb3dde6c"
       ],
-      "origin": "Parish evidence review"
+      "origin": "Parish evidence review",
+      "title": "Adams County agreement and billing responsibility",
+      "checked_scope": "GAO documents field objections and a justification requested after terms were negotiated. ICE agreement 70CDCR19DIG000016 names Adams County and the subcontractor CoreCivic. DHS OIG found more than $17 million spent for unused places in 2020.",
+      "scope": "GAO documents field objections and a justification requested after terms were negotiated. ICE agreement 70CDCR19DIG000016 names Adams County and the subcontractor CoreCivic. DHS OIG found more than $17 million spent for unused places in 2020.",
+      "disclosure_duty": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules.",
+      "public_access": "Federal agency-held records are subject to 5 U.S.C. §552 and its exemptions. Published financial filings and court records follow their own filing and access rules."
+    },
+    {
+      "id": "EEIDD-REMIT",
+      "title": "England Airpark revenue clause and remittance",
+      "chapter": "funding",
+      "scope": "Executed 2026 cooperative agreement §2.1.14, district written reply and FY2025 accounts",
+      "checked_scope": "Executed 2026 cooperative agreement §2.1.14, district written reply and FY2025 accounts",
+      "observed": "The signed clause allocates IGSA revenue. The district describes its billing and receipt process.",
+      "missing": "The accepted federal invoice, district deposit and onward remittance have no matched transaction in this review.",
+      "status": "VEILED",
+      "action": "PURSUE",
+      "evidence_status": "VEILED",
+      "acquisition_status": "PURSUE",
+      "custodian": "EEIDD finance and ICE contracting and finance offices",
+      "disclosure_duty": "Louisiana public records access applies to releasable EEIDD records. Federal FOIA applies to releasable ICE agency records.",
+      "required": "Signed IGSA and rate schedule, one accepted invoice, federal payment ID, district journal and matched remittance.",
+      "barrier": "The accepted federal invoice, district deposit and onward remittance have no matched transaction in this review.",
+      "route": "Signed IGSA and rate schedule, one accepted invoice, federal payment ID, district journal and matched remittance.",
+      "map_id": "ENG26-IGSA",
+      "edge_ids": [
+        "la-pattern-england-cea",
+        "ENG26-E-IGSA",
+        "ENG26-E-RECEIPT"
+      ],
+      "sources": [
+        "https://s3.documentcloud.org/documents/28819105/cea-between-eeidd-and-lasalle-family-foundation-fully-executed.pdf#page=10",
+        "https://englandairpark.org/wp-content/uploads/2026/11/1.3-Regular-Session-Minutes-10.22.2026.pdf#page=3",
+        "https://media.kingfish.la/2026/08/EEIDD-ICE/EEIDD-ICE_IGSA_HennesyResponse.pdf#page=2",
+        "https://www.usaspending.gov/"
+      ],
+      "last_review": "2026-12-07",
+      "origin": "Source-linked institutional register",
+      "public_access": "Louisiana public records access applies to releasable EEIDD records. Federal FOIA applies to releasable ICE agency records."
+    },
+    {
+      "id": "MT-504-SPLIT",
+      "title": "Montana SBA 504 financing and RMH member shares",
+      "chapter": "companies",
+      "scope": "Three SBA loan approvals and third-party financing records, 2021 articles, 2022 amendment and 2026 annual report",
+      "checked_scope": "Three SBA loan approvals and third-party financing records, 2021 articles, 2022 amendment and 2026 annual report",
+      "observed": "SBA names financing counterparties. The Montana filings name founding members and subsequent managers.",
+      "missing": "The reviewed documents stop before the current member percentages, closing amounts and allocations.",
+      "status": "VEILED",
+      "action": "PURSUE",
+      "evidence_status": "VEILED",
+      "acquisition_status": "PURSUE",
+      "custodian": "SBA, Montana Secretary of State and RMH company record holder",
+      "disclosure_duty": "SBA releases loan approval data. Public charter filings establish filed roles. Any company duty to disclose a private operating agreement requires separate authority.",
+      "required": "Dated member schedule and amendments, project closing statement, and disbursement allocation for each of the three approvals.",
+      "barrier": "The reviewed documents stop before the current member percentages, closing amounts and allocations.",
+      "route": "Dated member schedule and amendments, project closing statement, and disbursement allocation for each of the three approvals.",
+      "map_id": "public-card-0134",
+      "edge_ids": [
+        "MT-RMH-MEMBER-E1",
+        "MT-RMH-MEMBER-E2",
+        "MT-RMH-MEMBER-E3",
+        "MT-504-BANK-4080969109",
+        "MT-504-BANK-5095399101",
+        "MT-504-BANK-7694749100"
+      ],
+      "sources": [
+        "https://biz.sosmt.gov/search/business",
+        "https://prisonrecords.github.io/Law/Louisiana/Disclosed%20interests/Montana%20financing/index.html",
+        "https://data.sba.gov/dataset/7a-504-foia",
+        "https://data.sba.gov/sites/default/files/uploaded_resources/7a_504_foia_data_dictionary.xlsx"
+      ],
+      "last_review": "2026-12-07",
+      "origin": "Source-linked institutional register",
+      "public_access": "SBA releases loan approval data. Public charter filings establish filed roles. Any company duty to disclose a private operating agreement requires separate authority."
+    },
+    {
+      "id": "FED-CLUSTER-FEE",
+      "title": "Federal corporate roles, divestiture and brokerage fees",
+      "chapter": "federal",
+      "scope": "Commerce and Treasury public position records, Commerce waiver, Newmark SEC filing and congressional warehouse inquiry",
+      "checked_scope": "Commerce and Treasury public position records, Commerce waiver, Newmark SEC filing and congressional warehouse inquiry",
+      "observed": "The records identify professional positions and a dated waiver and closing. The congressional letter asks about the brokerage role.",
+      "missing": "A commission and its recipient require an executed engagement and transaction documents.",
+      "status": "OPEN_LEAD",
+      "action": "PURSUE",
+      "evidence_status": "OPEN_LEAD",
+      "acquisition_status": "PURSUE",
+      "custodian": "ICE acquisition office, contracting public body, and filing company",
+      "disclosure_duty": "Public SEC filings and agency acquisition records have separate disclosure routes. Federal FOIA exemptions can apply to agency-held commercial information.",
+      "required": "Executed brokerage engagement, closing statement, commission invoice and dated payee disbursement.",
+      "barrier": "A commission and its recipient require an executed engagement and transaction documents.",
+      "route": "Executed brokerage engagement, closing statement, commission invoice and dated payee disbursement.",
+      "map_id": "CL26-NEWMARK-INQUIRY",
+      "edge_ids": [
+        "CL26-E-WAIVER",
+        "CL26-NEW-CLOSE",
+        "CL26-INQ-NEW"
+      ],
+      "sources": [
+        "https://www.whitehouse.gov/wp-content/uploads/2025/07/Howard-W.-Lutnick-Limited-Waiver-Pursuant-to-18-U.S.C.-208b1.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1690680/000162828026054877/nmrk-20260630.htm",
+        "https://www.warren.senate.gov/wp-content/uploads/media/doc/letter_from_sen_warren_repraskinlawmakerstogosingrouponinvolvementindetentionwarehousesystem.pdf"
+      ],
+      "last_review": "2026-12-07",
+      "origin": "Source-linked institutional register",
+      "public_access": "Public SEC filings and agency acquisition records have separate disclosure routes. Federal FOIA exemptions can apply to agency-held commercial information."
     }
   ]
 }

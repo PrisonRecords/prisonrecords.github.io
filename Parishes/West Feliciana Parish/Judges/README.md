@@ -1,0 +1,25 @@
+# Judges
+
+This branch lists judicial officeholder roles from the official disclosure portal and specifically sourced historical additions. It is a provisional roster, not a certification of current service or exhaustive historical coverage. All matching roles are retained, including missing filings and unresolved status. Shared districts appear under more than one parish; the same role ID identifies the same court/person record and the same court report must be counted only once.
+
+## Court jurisdiction
+
+20th Judicial District Court.
+
+[Official court guide](https://www.lasc.org/press_room/annual_reports/reports/2025_Guide_to_Louisiana_Courts.pdf) · [Judicial financial disclosures](https://www.lasc.org/JudicialFinancialDisclosure) · [Court revenue and expense reports](https://www.lasc.org/BudgetDocuments).
+
+## Officeholders in this review
+
+*   Kathryn E. Jones — 20th Judicial District Court (JR-95fde6957d2f)
+*   Sydney Picou Walker — 20th Judicial District Court (JR-bb47da46996e)
+
+## Evidence distinctions
+
+Each judge has a separate note, identifying the available official filing years, what has actually been reviewed, the public-business-interest classification and sentencing-data coverage. Court finances are separate from judges’ personal finances. Disclosure of an LLC does not establish a detention-sector connection. No inferred individual sentencing motive or coordination is recorded. Cases and sources not yet obtained remain open, not negative findings.
+
+## In this section
+
+- [Court finances](Court%20finances/index.html)
+- [Judge - Kathryn E. Jones](Judge%20-%20Kathryn%20E.%20Jones/index.html)
+- [Judge - Sydney Picou Walker](Judge%20-%20Sydney%20Picou%20Walker/index.html)
+- [Sentencing record coverage](Sentencing%20record%20coverage/index.html)

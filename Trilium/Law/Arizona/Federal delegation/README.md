@@ -1,0 +1,19 @@
+# Federal delegation
+
+Roster snapshot: December 6, 2026. Named seats, explicit vacancies, provisional secondary-source entries and unresolved identities are distinct. Not a finding of wrongdoing.
+
+Campaign committee disbursements are not personal payments. A public role, appointment, campaign contribution, or disclosed business position alone establishes neither control nor improper influence. No missing filing is treated as zero holdings or noncompliance.
+
+*   **US-AZ-H-01** — Schweikert, David; official roster named. [Roster](https://schweikert.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 2 House Clerk index records matched; contents unreviewed. PAC-reported candidate-committee transactions: 1 totaling $1,000.00; strict name/office match, independent ID crosswalk pending. [FEC record 1](https://docquery.fec.gov/cgi-bin/fecimg/?202409209675684317).
+*   **US-AZ-H-02** — Crane, Elijah; official roster named. [Roster](https://crane.house.gov). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: Not individually reviewed.
+*   **US-AZ-H-03** — Ansari, Yassamin; official roster named. [Roster](https://ansari.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 2 House Clerk index records matched; contents unreviewed.
+*   **US-AZ-H-04** — Stanton, Greg; official roster named. [Roster](https://stanton.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 4 House Clerk index records matched; contents unreviewed.
+*   **US-AZ-H-05** — Biggs, Andy; official roster named. [Roster](https://biggs.house.gov). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 1 House Clerk index records matched; contents unreviewed.
+*   **US-AZ-H-06** — Ciscomani, Juan; official roster named. [Roster](https://ciscomani.house.gov). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 2 House Clerk index records matched; contents unreviewed. PAC-reported candidate-committee transactions: 4 totaling $11,000.00; strict name/office match, independent ID crosswalk pending. [FEC record 1](https://docquery.fec.gov/cgi-bin/fecimg/?202608259903394539), [FEC record 2](https://docquery.fec.gov/cgi-bin/fecimg/?202410169698575720), [FEC record 3](https://docquery.fec.gov/cgi-bin/fecimg/?202310099597435263), [FEC record 4](https://docquery.fec.gov/cgi-bin/fecimg/?202409209675684313).
+*   **US-AZ-H-07** — Grijalva, Adelita; official roster named. [Roster](https://grijalva.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 2 House Clerk index records matched; contents unreviewed.
+*   **US-AZ-H-08** — Hamadeh, Abraham; official roster named. [Roster](https://hamadeh.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 2 House Clerk index records matched; contents unreviewed.
+*   **US-AZ-H-09** — Gosar, Paul; official roster named. [Roster](https://gosar.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 1 House Clerk index records matched; contents unreviewed.
+*   **US-AZ-S-1** — Gallego, Ruben; official roster named. [Roster](https://www.gallego.senate.gov/). [Disclosure portal](https://efdsearch.senate.gov/search/). Financial review: Not individually reviewed.
+*   **US-AZ-S-3** — Kelly, Mark; official roster named. [Roster](https://www.kelly.senate.gov). [Disclosure portal](https://efdsearch.senate.gov/search/). Financial review: Not individually reviewed.
+
+Canonical national register: Law / Federal Congress / Arizona.

@@ -1,0 +1,24 @@
+# Federal delegation
+
+Roster snapshot: December 6, 2026. Named seats, explicit vacancies, provisional secondary-source entries and unresolved identities are distinct. Not a finding of wrongdoing.
+
+Campaign committee disbursements are not personal payments. A public role, appointment, campaign contribution, or disclosed business position alone establishes neither control nor improper influence. No missing filing is treated as zero holdings or noncompliance.
+
+*   **US-GA-H-01** — Carter, Earl; official roster named. [Roster](https://buddycarter.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 6 House Clerk index records matched; contents unreviewed.
+*   **US-GA-H-02** — Bishop, Sanford; official roster named. [Roster](https://bishop.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 1 House Clerk index records matched; contents unreviewed. PAC-reported candidate-committee transactions: 1 totaling $2,500.00; strict name/office match, independent ID crosswalk pending. [FEC record 1](https://docquery.fec.gov/cgi-bin/fecimg/?202412059720508197).
+*   **US-GA-H-03** — Jack, Brian; official roster named. [Roster](https://jack.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 2 House Clerk index records matched; contents unreviewed.
+*   **US-GA-H-04** — Johnson, Henry; official roster named. [Roster](https://hankjohnson.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 2 House Clerk index records matched; contents unreviewed.
+*   **US-GA-H-05** — Williams, Nikema; official roster named. [Roster](https://nikemawilliams.house.gov). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 2 House Clerk index records matched; contents unreviewed.
+*   **US-GA-H-06** — McBath, Lucy; official roster named. [Roster](https://mcbath.house.gov). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: Not individually reviewed.
+*   **US-GA-H-07** — McCormick, Richard; official roster named. [Roster](https://mccormick.house.gov). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: Not individually reviewed.
+*   **US-GA-H-08** — Scott, Austin; official roster named. [Roster](https://austinscott.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 5 House Clerk index records matched; contents unreviewed.
+*   **US-GA-H-09** — Clyde, Andrew; official roster named. [Roster](https://clyde.house.gov). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 2 House Clerk index records matched; contents unreviewed. PAC-reported candidate-committee transactions: 2 totaling $5,000.00; strict name/office match, independent ID crosswalk pending. [FEC record 1](https://docquery.fec.gov/cgi-bin/fecimg/?202406209649343027), [FEC record 2](https://docquery.fec.gov/cgi-bin/fecimg/?202603209853660000).
+*   **US-GA-H-10** — Collins, Mike; official roster named. [Roster](https://collins.house.gov). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: Not individually reviewed.
+*   **US-GA-H-11** — Loudermilk, Barry; official roster named. [Roster](https://loudermilk.house.gov). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 1 House Clerk index records matched; contents unreviewed.
+*   **US-GA-H-12** — Allen, Rick; official roster named. [Roster](https://allen.house.gov). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: Not individually reviewed.
+*   **US-GA-H-13** — Blair, Everton; official roster named. [Roster](https://blair.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 2 House Clerk index records matched; contents unreviewed.
+*   **US-GA-H-14** — Fuller, Clay; official roster named. [Roster](https://fuller.house.gov/). [Disclosure portal](https://disclosures-clerk.house.gov/FinancialDisclosure). Financial review: 1 House Clerk index records matched; contents unreviewed.
+*   **US-GA-S-2** — Ossoff, Jon; official roster named. [Roster](https://www.ossoff.senate.gov). [Disclosure portal](https://efdsearch.senate.gov/search/). Financial review: Not individually reviewed.
+*   **US-GA-S-3** — Warnock, Raphael G.; official roster named. [Roster](https://www.warnock.senate.gov). [Disclosure portal](https://efdsearch.senate.gov/search/). Financial review: Not individually reviewed.
+
+Canonical national register: Law / Federal Congress / Georgia.

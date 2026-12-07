@@ -34,3 +34,8 @@ The 20 parish folders define this investigation’s current review cohort. The s
 ## Sheriff disclosure records
 
 The Louisiana Board of Ethics register below contains 22 personal financial disclosure filings across 20 parishes. Each row identifies the filer, office, year, filing date, filing ID and source PDF. The map table contains 13 business interests attributed by filers to themselves individually or jointly. The reported percentage for a joint entry belongs to the combined interest. [Disclosure register](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Sheriff%20disclosure%20register.csv). [Disclosed business relationships](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Players/Sheriff%20disclosure%20relationships.csv).
+
+## Indexed institutional records
+
+- [East Baton Rouge Parish](East%20Baton%20Rouge%20Parish/index.html)
+- [Livingston Parish](Livingston%20Parish/index.html)

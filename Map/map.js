@@ -6,13 +6,22 @@ const routes=Object.keys(D.routes),other=(e,id)=>e.from===id?e.to:e.from;
 const adjacency=new Map();for(const e of D.edges){for(const k of new Set([e.from,e.to])){if(!adjacency.has(k))adjacency.set(k,[]);adjacency.get(k).push(e)}}
 const related=id=>[...(adjacency.get(id)||[])];
 let lens='all',localPage=0,detailPage=0;
-const relationType=e=>e.relation_type||'legacy';
-const eligible=e=>lens==='all'||(lens==='campaign'&&['campaign','campaign_identity','committee_association'].includes(relationType(e)))||relationType(e)===lens;
+const relationType=e=>e.relation_type;
+const families=META.relation_groups;
+const formerLegacy=new Set(META.former_legacy_ids);
+const familyFor=type=>Object.values(families).find(group=>group.types.includes(type));
+function eligible(e){
+ const type=relationType(e);
+ if(lens==='all')return true;
+ if(lens==='legacy')return formerLegacy.has(e.id);
+ if(lens==='campaign')return ['campaign','campaign_identity','committee_association'].includes(type);
+ return lens===type || (families[lens]?.types.includes(type) ?? false);
+}
 const groupNames=[...new Set(routes.map(k=>META.groups[k]||'Existing research views'))].sort((a,b)=>Number(!a.startsWith('Government overview'))-Number(!b.startsWith('Government overview'))||a.localeCompare(b));
 const cats=$('category'),lenses=$('lens');
 function setupViews(group,value){views.replaceChildren();const names=group==='all'?groupNames:[group];for(const name of names){let gr=document.createElement('optgroup');gr.label=name;for(const k of routes.filter(k=>(META.groups[k]||'Existing research views')===name)){let op=document.createElement('option');op.value=k;op.textContent=k.replace(/^Government review - /,'');gr.append(op)}if(gr.childNodes.length)views.append(gr)}let op=document.createElement('option');op.value='local';op.textContent='Selected record and neighbors';views.append(op);if([...views.options].some(o=>o.value===value))views.value=value}
 function setCategory(group,value){cats.value=group;setupViews(group,value)}
-function colorFor(e){return ({campaign:'#54bfac',authority:'#83b3e8',campaign_identity:'#83b3e8',committee_association:'#83b3e8',disclosure:'#c6a5e6',award:'#eac57b',gap:'#a6b0b4',legacy:'#a6b0b4'})[relationType(e)]||'#a6b0b4'}
+function colorFor(e){return familyFor(relationType(e)).color}
 
 function make(p,t,s,cls){let a=document.createElement(t);if(cls)a.className=cls;if(s!=null)a.textContent=s;p.append(a);return a}
 function link(p,t,u){if(!u)return make(p,'span',t);let a=make(p,'a',t);a.href=u;a.rel='noreferrer';return a}
@@ -56,7 +65,7 @@ function detail(id){
  }
  info.scrollTop=0;
  for(let b of net.querySelectorAll('button')){let on=b.dataset.id===id;b.classList.toggle('current',on);b.setAttribute('aria-pressed',String(on))}
- for(let path of net.querySelectorAll('line')){let e=E.get(path.dataset.id);path.setAttribute('stroke',colorFor(e));path.setAttribute('opacity',[e.from,e.to].includes(id)?'1':'.55');path.setAttribute('stroke-width',[e.from,e.to].includes(id)?'3':'2');if(relationType(e)==='gap'||!e.sources.length||['authority','campaign_identity','committee_association'].includes(relationType(e)))path.setAttribute('stroke-dasharray','5 5')}
+ for(let path of net.querySelectorAll('line')){let e=E.get(path.dataset.id);path.setAttribute('stroke',colorFor(e));path.setAttribute('opacity',[e.from,e.to].includes(id)?'1':'.55');path.setAttribute('stroke-width',[e.from,e.to].includes(id)?'3':'2');if(relationType(e)==='gap')path.setAttribute('stroke-dasharray','9 5');else if(!e.sources.length||['authority','roster','campaign_identity','committee_association'].includes(relationType(e)))path.setAttribute('stroke-dasharray','2 4')}
  const hash=new URLSearchParams({view:idx<0?'local':routes[idx],id,center,lens,localPage:String(localPage)});history.replaceState(null,'','#'+hash)
 }
 function select(id){detail(id);if(innerWidth<=900)info.scrollIntoView({block:'start'})}
@@ -92,7 +101,7 @@ function render(i,anchor,id){
  evidence.replaceChildren();evidence.hidden=!note;
  if(note){evidence.append(document.createTextNode(note.description+' '));link(evidence,note.label,evidence.dataset.prefix+note.page)}
  fit();detail(pts[id]?id:center);
- $('tip').textContent=Object.keys(pts).length+' records · '+edges.length+' visible connections · '+(lens==='all'?'All relationship types':(META.relation_types[lens]||lens))+'. Drag to move. Use + to zoom. Select a record for the source and other connections.'
+ $('tip').textContent=Object.keys(pts).length+' records · '+edges.length+' visible connections · '+(lens==='all'?'All relationship types':(META.relation_groups[lens]?.label||META.relation_types[lens]||lens))+'. Drag to move. Use + to zoom. Select a record for the source and other connections.'
 }
 views.onchange=()=>{localPage=0;detailPage=0;render(routes.indexOf(views.value),chosen)};
 cats.onchange=()=>{let group=cats.value;setupViews(group);localPage=0;detailPage=0;if(views.value!=='local')render(routes.indexOf(views.value),chosen);else render(-1,chosen)};

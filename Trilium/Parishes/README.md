@@ -77,3 +77,8 @@ The Louisiana Board of Ethics register below contains 22 personal financial disc
 - [Union Parish](Union%20Parish/README.md)
 - [West Feliciana Parish](West%20Feliciana%20Parish/README.md)
 - [Winn Parish](Winn%20Parish/README.md)
+
+## Indexed institutional records
+
+- [East Baton Rouge Parish](East%20Baton%20Rouge%20Parish/index.html)
+- [Livingston Parish](Livingston%20Parish/index.html)
