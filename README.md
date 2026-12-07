@@ -1,5 +1,7 @@
 # PrisonRecords — Multistate and Federal Accountability Investigation
 
+[![PrisonRecords — Follow the money in detention](Map/Site/assets/home/prisonrecords-social-preview-20261207.jpg)](https://prisonrecords.github.io/)
+
 [Español](Map/Site/README.es.md) · [Public website](https://prisonrecords.github.io/) · [Interactive map](Map/map.html) · [**▶ Play Game of Loans**](https://prisonrecords.github.io/Game/)
 
 A person loses freedom when they are detained. A government agency or contractor may receive money for the time that person is held. PrisonRecords follows this money from federal and state decisions to local institutions and private businesses, then asks what the public can actually verify.
@@ -97,8 +99,8 @@ The detailed figures and case studies below remain available. Each belongs to it
 
 [Expanded government and evidence map](Map/map.html) · [Source registers](Map/government-data/index.html)
 
-[**Who gets paid across 70 facilities and programs?**](Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html) · [Open the map](Map/map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
-Louisiana case-study comparison: housing rates, operating transfers, vendor fees and campaign records across 20 parishes.
+[**Who gets paid across detention facilities and programs?**](Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html) · [Open the map](Map/map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
+Louisiana case-study comparison: housing rates, operating transfers, vendor fees and campaign records across the reviewed Louisiana parishes.
 
 [English](README.md) · [Español](Map/Site/README.es.md) · [Public site](https://prisonrecords.github.io/)
 
@@ -117,7 +119,7 @@ From 2010 through 2025, the LaSalle Economic Development District recorded $2.68
 [Jena contracts and accounts](Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/index.html) · [Catahoula case file](Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html) · [Download this edition](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
 <!--end-contract-account-review-->
 
-[**Open evidence questions**](Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/index.html) — 271 sections; the downloadable edition is a dated snapshot.
+[**Open evidence questions**](Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/index.html) — review the current register; the downloadable edition is a dated snapshot.
 
 
 ## Who received the ICE money in Catahoula?
@@ -130,7 +132,7 @@ ICE paid through the sheriff’s office. LaSalle operated the jail and contribut
 
 In Richwood, the town’s accounts show its share of detention revenue. In Jackson, the contract identifies what the operator owed the sheriff’s district. In Tallulah, the auditor examined the companies’ books and identified the owners who received dividends.
 
-[**Open all 20 parish case files**](https://prisonrecords.github.io/Map/Site/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [Latest release downloads](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
+[**Open all parish case files**](https://prisonrecords.github.io/Map/Site/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [Latest release downloads](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
 
 [![Richwood · ICE · town revenues](Map/Site/assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 

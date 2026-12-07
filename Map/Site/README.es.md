@@ -1,5 +1,7 @@
 # PrisonRecords — Investigación multiestatal y federal sobre la rendición de cuentas
 
+[![PrisonRecords — Sigue el dinero de la detención](../../Map/Site/assets/home/prisonrecords-social-preview-20261207.jpg)](https://prisonrecords.github.io/Map/Site/es.html)
+
 [English](../../README.md) · [Sitio público](https://prisonrecords.github.io/Map/Site/es.html) · [Mapa interactivo](../map.html) · [**▶ Jugar a Game of Loans**](https://prisonrecords.github.io/Game/)
 
 Una persona pierde su libertad cuando es detenida. Una institución pública o empresa puede recibir dinero por el tiempo que permanece bajo custodia. PrisonRecords sigue ese dinero desde las decisiones federales y estatales hasta las instituciones locales y empresas privadas, y examina qué puede comprobar el público.
@@ -85,8 +87,8 @@ Las cifras y los estudios de caso detallados siguen disponibles. Cada uno tiene 
 
 [Mapa ampliado del gobierno y las pruebas](../map.html) · [Registros de fuentes](../government-data/index.html)
 
-[**Quién cobra y por qué en 70 centros y programas**](../../Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html) · [Ver el mapa](../map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
-Estudio comparativo de Luisiana: contratos, cuentas y excepciones en 20 parroquias.
+[**Quién cobra y por qué en los centros y programas de detención**](../../Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html) · [Ver el mapa](../map.html#view=East+Carroll+and+Madison+%7C+Two+75%2F25+housing+agreements)
+Estudio comparativo de Luisiana: contratos, cuentas y excepciones en las parroquias de Luisiana revisadas.
 
 [English](../../README.md) · [Español](README.es.md) · [Sitio público](https://prisonrecords.github.io/Map/Site/es.html)
 
@@ -105,7 +107,7 @@ Entre 2010 y 2025, el distrito de desarrollo económico de LaSalle registró 2,6
 [Contratos y cuentas de Jena](../../Pipeline/Intermediary%20contracts/LaSalle%20district%20ICE%20fund%20by%20year/contract-and-accounts/es.html) · [Expediente de Catahoula](../../Parishes/Catahoula%20Parish/ICE%20and%20Edwards/es.html) · [Descargar la edición](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
 <!--end-contract-account-review-->
 
-[**Documentos pendientes**](../../Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/es.html) — 271 apartados; la descarga es una edición archivada.
+[**Documentos pendientes**](../../Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/es.html) — consulte el registro actualizado; la descarga es una edición archivada.
 
 
 ## ¿A quién llegó el dinero de ICE en Catahoula?
@@ -118,7 +120,7 @@ ICE pagó a través de la oficina del sheriff. LaSalle operaba la cárcel y apor
 
 En Richwood se puede medir cuánto recibió el municipio. En Jackson se puede leer el contrato del operador. En Tallulah el auditor llegó hasta los dividendos de los propietarios.
 
-[**Abrir los 20 expedientes parroquiales**](https://prisonrecords.github.io/Map/Site/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [Descargas de la última edición](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
+[**Abrir los expedientes parroquiales**](https://prisonrecords.github.io/Map/Site/START-HERE.html) · [Legal / Trilium](https://prisonrecords.github.io/Trilium/index.html) · [Mapa / Map](https://prisonrecords.github.io/Map/map.html) · [Descargas de la última edición](https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest)
 
 [![Richwood · ICE · ingresos municipales](assets/home/map-richwood-v2.png)](https://prisonrecords.github.io/Map/map.html#view=Richwood+%7C+The+town%2C+ICE+and+unused+beds)
 
