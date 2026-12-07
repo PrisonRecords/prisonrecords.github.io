@@ -17,3 +17,10 @@ Dated operator records; current status and exact legal party require a separate 
 | Name | Record type | Operator observations | Identity note | Comparison limit |
 |---|---|---|---|---|
 | Ouachita Parish Transitional Work Program - Male | TWP_named_program | [{"entity": "PUBLIC_SHERIFF_OUACHITA", "name": "Sheriff", "date": "2015 report snapshot", "source": "LLA2016_TWP", "page": 55}] | Inherited C2 ID | Do not infer ownership or operating dates outside source observation; sheriff report alone does not establish private site account. No independent site-level loss or bonus finding. |
+<!-- historical-parish-20261207 -->
+
+## Dated facility and program records
+
+The legislative auditor’s 2015 program appendix names the sheriff as operator. The program reported an average hourly wage of $7.28, average release savings of $992, and $352,457 in aggregate child and family support payments. Wages and release savings are participant measures. Support payments concern calendar 2015. Operator revenue requires its own statement. [Original PDF, p. 55](<https://app.lla.state.la.us/publicreports.nsf/87d9ddaec96efe3a86257f94007293f3/%24file/0000e78f.pdf#page=55>)
+
+<!-- /historical-parish-20261207 -->

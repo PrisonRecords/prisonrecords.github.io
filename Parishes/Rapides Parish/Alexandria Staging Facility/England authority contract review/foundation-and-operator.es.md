@@ -15,3 +15,8 @@ Las [actas del 24 de septiembre](https://englandairpark.org/wp-content/uploads/2
 The earlier search limitation applies to this review lane only. The existing [foundation-donor view](../../../../Map/map.html#view=Rapides+%7C+Foundation+donors+and+affiliate+balance) contains source-linked 2022, 2023 and 2024 Schedule B entries. Those dated records remain intact. The 2025 contributions and affiliate balance in this supplement are not additional transactions to be summed with the existing map.
 
 La limitación de la búsqueda anterior corresponde únicamente a esta revisión. Se conservan los registros previos de 2022, 2023 y 2024 en el mapa. No se deben contar dos veces las aportaciones ni el saldo de 2025.
+<!-- pargap-entity-check -->
+
+El registro de Luisiana identifica el cambio de nombre de la entidad sin fines de lucro a Bastille Outreach, el 19 de agosto, y la presentación de su informe el 2 de diciembre de 2026. El convenio nombra a una sociedad de responsabilidad limitada de Delaware. [Louisiana SOS · 43717798N](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails_Print.aspx?CharterID=1415434_2A354A9114>)
+
+<!-- /pargap-entity-check -->

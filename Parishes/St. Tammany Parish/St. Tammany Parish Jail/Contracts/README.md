@@ -14,5 +14,3 @@ The sheriff’s FY2025 audit describes two changes in the parish–sheriff fundi
 
 [Check the parish source rows](../../Other%20relevant%20records/Source%20follow-up.csv).
 
-## Open the evidence
-

@@ -52,3 +52,8 @@ El estado E distingue dos partidas de ingresos identificadas con el centro y sus
 ### Economato y bienes personales
 
 La página del centro remite a las familias a SmartInmate para comunicaciones y a Inmate Financial Services para depósitos de economato. Para identificar al proveedor que cobró la venta y la comisión se necesita la liquidación correspondiente. En julio de 2020 los inspectores de ICE señalaron dos deficiencias en los registros de bienes personales y objetos de valor. El déficit de efectivo del economato de 2024 figura por separado en la auditoría de ese ejercicio. [Servicios según el sheriff](https://catahoulaso.com/catahoula-correctional-center/) · [Hallazgos de 2020, pág. 10](https://www.ice.gov/doclib/foia/odo-compliance-inspections/CatahoulaCCHarrisonburgLAJuly2020.pdf#page=10) · [Registro de fuentes y cuentas](ICE-program-and-account-checks.csv)
+<!-- parish-payments-20261207 -->
+
+[Conciliación de pagos, fuentes y documentos pendientes](<../../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/es.md>)
+
+<!-- /parish-payments-20261207 -->

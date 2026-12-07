@@ -26,3 +26,10 @@ Dated operator records; current status and exact legal party require a separate 
 |---|---|---|---|---|
 | Claiborne Parish TWP (NC) | DOC_named_local_facility_or_program | [] | Inherited C2 ID | Do not infer ownership or operating dates outside source observation; sheriff report alone does not establish private site account. No independent site-level loss or bonus finding. |
 | Claiborne Detention Center Transitional Work Program | TWP_named_program | [{"entity": "ORG_lasalle_corrections_llc", "name": "LaSalle Corrections, LLC", "date": "LaSalle through2015-07-31; Sheriff after that date", "source": "LLA2016_TWP", "page": 53}] | Inherited C2 ID | Do not infer ownership or operating dates outside source observation; sheriff report alone does not establish private site account. No independent site-level loss or bonus finding. |
+<!-- historical-parish-20261207 -->
+
+## Dated facility and program records
+
+The legislative auditor’s 2015 program appendix names LaSalle Corrections, LLC as operator. The program reported an average hourly wage of $7.78, average release savings of $2,222, and $22,819 in aggregate child and family support payments. Wages and release savings are participant measures. Support payments concern calendar 2015. Operator revenue requires its own statement. [Original PDF, p. 53](<https://app.lla.state.la.us/publicreports.nsf/87d9ddaec96efe3a86257f94007293f3/%24file/0000e78f.pdf#page=53>)
+
+<!-- /historical-parish-20261207 -->

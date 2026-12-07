@@ -15,3 +15,14 @@
 **Record needed.** Completed corrective actions and next inspection records. Custodian: Louisiana Department of Public Safety and Corrections and facility custodian.
 
 [Matching evidence folder](../../../../../Parishes/Natchitoches%20Parish/Natchitoches%20Parish%20Detention%20Center/Evidence%20gaps/README.md)
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Natchitoches facility record: Printed p. 23, items 1–2; PDF p. 25.** The audit found the detention center paid ARAMARK for meals that were never provided between January 2008 and February 2009. It also found purchases of medicines and supplies from vendors above the then-applicable annual threshold without advertised bids in 2006–08. [Printed p. 23, items 1–2; PDF p. 25](<https://app.lla.la.gov/PublicReports.nsf/4757075D698B7D0C862576B80052B15B/%24FILE/00014C3C.pdf#page=25>)
+
+**Natchitoches Sheriff FY2025 audit.** The sheriff’s FY2025 General Fund separately recognized $1,485,757 of detention-center revenue and $64,717 in inmate fees and commissions. The detention-center food expense was $156,822. [Statement of revenues and expenditures, p. 17](<https://app.lla.state.la.us/publicreports.nsf/0/2beb2466ec5a6a6086258d8d00571696/$file/000099f6.pdf#page=17>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

@@ -15,3 +15,10 @@ Dated operator records; current status and exact legal party require a separate 
 | Name | Record type | Operator observations | Identity note | Comparison limit |
 |---|---|---|---|---|
 | Allen Parish Public Safety Complex | ICE_facility_or_unresolved_alias | [] | Inherited C2 ID | Do not infer ownership or operating dates outside source observation; sheriff report alone does not establish private site account. No independent site-level loss or bonus finding. |
+<!-- historical-parish-20261207 -->
+
+## Dated facility and program records
+
+In April 2023 ICE identified Allen Parish as owner and the sheriff as operator. Staff provided food and medical care. Brother’s Commissary provided commissary service. A supplier settlement would identify rates and money received. [Original PDF, p. 4](<https://www.ice.gov/doclib/foia/odo-compliance-inspections/allenParishPSC_OberlinLA_Apr25-27_2023.pdf#page=4>)
+
+<!-- /historical-parish-20261207 -->

@@ -29,3 +29,8 @@ En 70 entradas de 20 parroquias, los contratos y las cuentas identifican quién 
 [Facility comparison and supporting records](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html>) · [Comparación de centros y documentos de respaldo](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html>)
 
 [Evidence status, custodians and next records](../../Map/records/mechanisms/index.html)
+<!-- parish-payments-20261207 -->
+
+[Parish payment reconciliation](<Parish%20payment%20reconciliation/README.md>) · [Section evidence review](<Section%20evidence%20review.csv>) · [Facility source search register](<Facility%20public%20source%20checks.csv>)
+
+<!-- /parish-payments-20261207 -->

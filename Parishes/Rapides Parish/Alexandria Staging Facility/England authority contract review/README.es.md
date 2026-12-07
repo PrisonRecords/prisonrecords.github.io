@@ -18,3 +18,12 @@ Los artículos VI, VIII y IX reconocen acceso a documentos entregados sujeto a e
 [Pagos y acceso a documentos](payment-trace.es.md)
 
 [Aportaciones empresariales y Anovaeon](foundation-and-operator.es.md)
+<!-- parish-payments-20261207 -->
+
+[Conciliación de pagos, fuentes y documentos pendientes](<../../../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/es.md>)
+
+<!-- /parish-payments-20261207 --><!-- pargap-entity-check -->
+
+El registro de Luisiana identifica el cambio de nombre de la entidad sin fines de lucro a Bastille Outreach, el 19 de agosto, y la presentación de su informe el 2 de diciembre de 2026. El convenio nombra a una sociedad de responsabilidad limitada de Delaware. [Louisiana SOS · 43717798N](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails_Print.aspx?CharterID=1415434_2A354A9114>)
+
+<!-- /pargap-entity-check -->

@@ -36,3 +36,10 @@ The district's FY2025 receivable for prisoner feeding and keeping covers a broad
 ## The district’s collection and sponsorship agreement
 
 The district’s agreement directs housing receipts for multiple payer classes through a public account and onward to Jackson Correctional Center, L.L.C. The company owes the district a $13,333.33 monthly sponsor fee and a conditional $1.59 per ICE detainee-day. An additional temporary formula for 112 beds at $26.39 per day had its own sunset. The FY2023 audit reports $159,992 of correctional-center commissions and separately records prisoner maintenance and reimbursements. Finding 2023-001 identifies ICE prisoner-maintenance remittances as the reason the budget needed amendment. [Signed agreement, pp. 2–4](https://s3.documentcloud.org/documents/28538083/jpso-agreement-lasalle-mgmt-second-amended-restated.pdf#page=2) · [Audit, p. 18](https://app.lla.state.la.us/PublicReports.nsf/0/EA1322310682AF6986258AAD0076E530/%24FILE/00003A59.pdf#page=18) · [Budget finding, p. 59](https://app.lla.state.la.us/PublicReports.nsf/0/EA1322310682AF6986258AAD0076E530/%24FILE/00003A59.pdf#page=59).
+<!-- parish-pfd-20261207 -->
+
+## Annual officeholder disclosure
+
+Andrew N. "Andy" Brown filed the CY2025 annual Tier 2 disclosure on 8/2/2026 (PFD26002984). Schedule B identifies Six Point Consulting and Labs (33.3% joint interest reported under Both; consulting business and Clinical lab testing; part owner). A contract and dated ledger entry are needed to connect a disclosed business interest with a detention expenditure. [Schedule B, Positions – Business, PDF p. 3](<https://ethics.la.gov/PFDisclosure/PFD26002984/EthicsDisclosureDownload.pdf#page=3>)
+
+<!-- /parish-pfd-20261207 -->

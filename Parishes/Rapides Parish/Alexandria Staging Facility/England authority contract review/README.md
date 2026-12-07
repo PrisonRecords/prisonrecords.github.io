@@ -27,3 +27,16 @@ Source integrity: 54-page CEA, SHA-256 cc2e819c9b99a2de8f3183e89276c60f0456a9a41
 ## Related nonprofit financing and Anovaeon
 
 [2025 Schedule B and corporate donor reconciliation](foundation-and-operator.md) | [Español](foundation-and-operator.es.md) | [Financial relationships](foundation-and-operator-relationships.csv)
+<!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+The 15 annual amounts across three leased properties total $2,844,955.44. The executive’s three five-year totals sum to $3,044,955.44. The $200,000 difference falls in the ground lease. Both amounts describe scheduled rent. [Original record](<https://s3.documentcloud.org/documents/28819105/cea-between-eeidd-and-lasalle-family-foundation-fully-executed.pdf#page=15>)
+
+[Payment reconciliation, original pages and outstanding records](<../../../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 --><!-- pargap-entity-check -->
+
+Louisiana charter 43717798N belongs to the nonprofit now named Bastille Outreach. The state records the name change on August 19 and the latest annual report on December 2, 2026. The July 13 local CEA separately names a Delaware LLC as the operator. The nonprofit’s Louisiana filing does not identify the LLC’s membership or establish a receipt under the CEA. [Louisiana SOS · 43717798N](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails_Print.aspx?CharterID=1415434_2A354A9114>)
+
+<!-- /pargap-entity-check -->

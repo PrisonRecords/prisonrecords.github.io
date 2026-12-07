@@ -34,3 +34,9 @@ The central case analysis now lives in [Law: oversight independence, authority a
 - [Federal Congress - all House and Senate positions](https://prisonrecords.github.io/Law/Federal%20Congress/index.html)
 - [Federal executive - officeholders and agencies](https://prisonrecords.github.io/Law/Federal%20executive/index.html)
 - [Federal oversight institutions](https://prisonrecords.github.io/Law/Federal%20oversight/index.html)
+
+## December 7 evidence / Pruebas del 7 de diciembre
+
+Louisiana contracts, statutory oversight and federal detention decisions. / Contratos de Luisiana, supervisión legal y decisiones federales.
+
+[Louisiana](Louisiana/Laws%20and%20executive%20actions/README.md) · [Montana](Louisiana/Disclosed%20interests/Montana%20financing/README.md) · [GAO](Federal%20oversight/Government%20Accountability%20Office/README.md) · [CoreCivic](../Players/Corporate%20entities/CoreCivic/README.md) · [GEO](../Players/Corporate%20entities/GEO%20Group/README.md) · [Financial disclosures / Declaraciones](../Map/government-data/business-interests/README.md)

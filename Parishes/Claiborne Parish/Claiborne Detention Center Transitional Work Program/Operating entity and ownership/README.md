@@ -19,3 +19,10 @@ Dated operator records; current status and exact legal party require a separate 
 **State directory reviewed 2026-12-05.** The state's parish directory lists Claiborne Parish TWP (NC) as a local jail or program. The listing identifies the site or program; assigning its receipts requires an executed agreement and a separate account. [Local Jails and Programs, named entry](https://doc.la.gov/location/claiborne-parish/)
 
 **Record needed.** Agreement identifying the legal operator and fund responsible for the named unit. Custodian: DPS&C and parish contracting custodian.
+<!-- historical-parish-20261207 -->
+
+## Dated facility and program records
+
+The legislative auditor’s 2015 program appendix names LaSalle Corrections, LLC as operator. The program reported an average hourly wage of $7.78, average release savings of $2,222, and $22,819 in aggregate child and family support payments. Wages and release savings are participant measures. Support payments concern calendar 2015. Operator revenue requires its own statement. [Original PDF, p. 53](<https://app.lla.state.la.us/publicreports.nsf/87d9ddaec96efe3a86257f94007293f3/%24file/0000e78f.pdf#page=53>)
+
+<!-- /historical-parish-20261207 -->

@@ -23,3 +23,10 @@ Parish-local named providers. Distinguish service observation, state posting and
 |---|---|---|---|---|
 | LaSalle Management Company, L.L.C. | 34730937K | 2025-12-29 | 2026-11-11 registry snapshot | [Open](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=517077_C41370FB78>) |
 | LaSalle Management Company, L.L.C. | 34730937K | 2025-12-29 | 2026-11-11 registry snapshot | [Open](<https://coraweb.sos.la.gov/CommercialSearch/CommercialSearchDetails.aspx?CharterID=517077_C41370FB78>) |
+<!-- parish-pfd-20261207 -->
+
+## Annual officeholder disclosure
+
+Marcus "Marc" David Mashaw filed the CY2025 annual Tier 2 disclosure on 5/11/2026 (PFD26004566). Schedule B lists no interest attributed to this filer individually or jointly. A contract and dated ledger entry are needed to connect a disclosed business interest with a detention expenditure. [Schedule B, Positions – Business, PDF p. 3](<https://ethics.la.gov/PFDisclosure/PFD26004566/EthicsDisclosureDownload.pdf#page=3>)
+
+<!-- /parish-pfd-20261207 -->

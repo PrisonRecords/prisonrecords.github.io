@@ -17,3 +17,12 @@
 | Provider | Service | Period | Locator | Source |
 |---|---|---|---|---|
 | Talton Communications Inc. | Tablet service | 2024-01-11 snapshot | PDF 1 | [Open](<https://www.ice.gov/doclib/detention/tabletLOPinitiative.pdf>) |
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Evangeline facility record: PDF 1.** ICE’s January 2024 tablet-service roster identifies Talton at South Louisiana. [PDF 1](<https://www.ice.gov/doclib/detention/tabletLOPinitiative.pdf>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

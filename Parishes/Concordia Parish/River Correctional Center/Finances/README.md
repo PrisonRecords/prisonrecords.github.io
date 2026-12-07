@@ -2,8 +2,6 @@
 
 Facility-coded state postings and independently scoped records. A grouped state posting is not a complete local or private AP ledger.
 
-## Open the evidence
-
 ## The million-dollar balance River owed the sheriff’s office
 
 Concordia’s sheriff booked $126,557 as due from “River Corrections Prison” at June 30, 2018. A year later the same named receivable stood at $1,264,470, a $1,137,913 increase. The first figure predates ICE occupancy. A December 2018 inspection recorded that River housed no ICE detainees then and that LaSalle had provided operating services under a partnership dating to 2006. For six consecutive June closings from 2019 through 2024 the named balance stayed between $1,177,539 and $1,264,470. The campaign donations in September 2023 fell between balances of $1,216,320 and $1,219,361, a $3,041 net change across the year. That difference measures the change in an outstanding balance after new billings, collections and adjustments. [2018, p. 31](https://app.lla.state.la.us/publicreports.nsf/6a5416744a226323862583a60063474d/%24file/0001bcaa.pdf#page=31) · [2019, p. 32](https://app.lla.state.la.us/publicreports.nsf/0/20a553207b7d16d18625851300579d51/%24file/0001f777.pdf#page=32) · [ICE pre-occupancy inspection, p. 2](https://www.ice.gov/doclib/facilityInspections/RiverCorrectionalCenter_CL_12-06-2018.pdf#page=2) · [2023, p. 33](https://app.lla.state.la.us/publicreports.nsf/0/ba9b0c591d8ab2c186258bd300549c2d/%24file/00006362.pdf#page=33) · [2024, p. 33](https://app.lla.state.la.us/publicreports.nsf/0/f7bc83cee012706b86258c370054b6f6/%24file/00006e64.pdf#page=33)
@@ -21,3 +19,26 @@ En 2025 la misma nota agrupó los saldos por servicio. Consignó $2,621,664 por 
 Un cambio anterior muestra cómo millones de dólares pueden desaparecer del estado de operaciones mientras queda un saldo por cobrar. La administración atribuyó a River $2,828,653 de ingresos y $2,692,523 de gastos en 2014, con una diferencia de $136,130. Indicó que en 2015 no incluyó ninguno de esos ingresos o gastos. El saldo por cobrar registrado por separado fue de $209,771 en 2014, $126,918 en 2015 y $135,638 en 2016. En 2012 y 2013 las notas solo identificaban comisiones telefónicas y otros importes. Las partidas brutas desaparecieron antes del convenio federal de 2019. Para aclararlo hacen falta los asientos que trasladaron la contabilidad de las operaciones y el auxiliar de las cantidades que el sheriff siguió registrando por cobrar. [Comparación de la administración, p. 9](https://app.lla.state.la.us/publicreports.nsf/0/d97dd200037a3ea086257f1500545fc7/%24file/0000b6d8.pdf#page=9) · [Informe de 2014](https://app.lla.state.la.us/publicreports.nsf/0/2fcbe6a521a1865f86257daf00662ba3/%24file/000041e2.pdf#page=29) · [Informe de 2015](https://app.lla.state.la.us/publicreports.nsf/0/d97dd200037a3ea086257f1500545fc7/%24file/0000b6d8.pdf#page=31) · [Informe de 2016](https://app.lla.state.la.us/publicreports.nsf/0/6b9022bb05c43f18862580ba00554ff4/%24file/00012452.pdf#page=31) · [Informe de 2013](https://app.lla.state.la.us/publicreports.nsf/0/4f917fb976b70f9a86257cb40072c99d/%24file/00038e66.pdf#page=30)
 
 [Evidence rows / Registros de evidencia](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/Source%20and%20timing%20tests.csv).
+<!-- parish-review-20261207 -->
+
+## Records checked
+
+**Public reporting boundary.** The General Fund identifies prisoner feeding and keeping at CPCF separately from the parish jail. The recorded amount is $10,001,690. [Source](<https://app.lla.state.la.us/publicreports.nsf/0/e50e07f9665d7df786258e1a005c0703/$file/0000ad43.pdf#page=20>)
+
+**Record needed.** River Correctional Center, FY2025: facility-coded trial balance, vendor check register and a matched invoice with clearing reference.
+
+**Custodian.** ICE contracting office and the public entity holding the site agreement, with the operator for private detail.
+
+**Scope of disclosure.** Louisiana R.S. 44:31 addresses access to existing nonexempt public records held by the public custodian. A private operator’s duty to supply a site ledger depends on its executed reporting clause. [LLA guidance, p. 18](<https://app.lla.la.gov/llala.nsf/vwFAQsPublicRecordsLawFAQ/Public_Records_Law_FAQ/%24FILE/Public%20Records%20Law%20FAQ.pdf#page=18>)
+
+<!-- /parish-review-20261207 --><!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**ICE, IGSA 70CDCR19DIG000004.** ICE’s released Concordia/River agreement states a fixed detainee-day rate; the published agreement version describes actual detainee days. [Agreement art. I, PDF p. 86; reimbursement, p. 104](<https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000004_P00001_ConcordiaParishRiverCorrCtr_IGSA_VidaliaLA.pdf#page=86>)
+
+**ICE IGSA, contracting parties.** Concordia Parish is ICE’s public counterparty. ICE’s November 2019 inspection calls LaSalle the owner and operator. The 2019 sheriff audit records $1,264,470 due from River, versus $126,557 in 2018. [Named facility and public party, PDF p. 81; inspector confirms operating identity](<https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000004_P00001_ConcordiaParishRiverCorrCtr_IGSA_VidaliaLA.pdf#page=81>)
+
+[Facility source search register](<../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

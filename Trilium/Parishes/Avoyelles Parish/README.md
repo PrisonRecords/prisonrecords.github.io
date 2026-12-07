@@ -64,3 +64,12 @@ Obtain the commissary ledger, work-release withholding schedule and interfund vo
 ## Indexed institutional records
 
 - [Judges](Judges/index.html)
+<!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+FY2025 enterprise cash flow reports $619,481 from customers, $382,245 to suppliers, $40,189 to employees, and $301,759 transferred to other funds. Net operating cash was $197,047. The four-year comparison separates $927,697 transferred to the General Fund from $1,513,587 paid to suppliers. [Original record](<https://app.lla.state.la.us/publicreports.nsf/0/9C471A1B3CF696DD862588FC0058DEA2/%24FILE/00000126.pdf#page=20>)
+
+[Payment reconciliation, original pages and outstanding records](<../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 -->

@@ -31,3 +31,11 @@ These rules miss indirect connections, amendments, unnamed subsidiaries, activit
 [Observations](observations.csv) · [Office coverage](coverage.csv) · [Individual source checks](source-checks.csv) · [House source filings](house-filings.csv) · [Bill counts, terms, results and archive checksums](legislative-screen.json) · [Full data](data.json)
 
 To reproduce the bill screen, download the two GovInfo archives whose URLs and SHA-256 hashes appear in the output JSON. Save them as hr.zip and s.zip in the same directory. From this checkout run `python screen_bills.py /path/to/archives` with Python 3 and lxml installed.
+
+## Original filings and access coverage · December 7, 2026
+
+The register records 769 changed coverage entries among 1,880 roster rows. The change log retains each prior source and status. A jurisdiction-wide access rule, an unnamed office, a matched filing and a transcribed schedule each carry a different status. The federal register identifies 49 originals across 22 executive or nominee rows. Its 330 selected entries are schedule appearances. Repeated names, transaction ranges, positions, vehicles and amendment appearances cannot be summed as distinct companies or net gains.
+
+[Custodians and access rules](jurisdiction-access-register.csv) · [State original reviews](state-original-register.csv) · [Georgia archive request locators](georgia-original-locators.csv) · [House scan hashes](house-scan-originals.csv) · [Federal form register](federal-schedule-register.csv) · [Federal schedules and ranges](federal-schedule-lines.csv) · [Coverage changes](coverage-changes-20261207.csv)
+
+**Español.** Cada fila conserva el cargo, el período y la fuente. Un asiento sin titular identificado, una barrera de acceso y una declaración revisada tienen significados distintos. Los nombres repetidos en anexos y enmiendas no prueban el número de empresas ni su propiedad efectiva.

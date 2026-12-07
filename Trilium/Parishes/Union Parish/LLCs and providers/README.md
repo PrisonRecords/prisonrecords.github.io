@@ -30,3 +30,10 @@ First 6 rows shown. The linked table contains all 25 rows.
 ## Who stood behind two vendor names
 
 Union’s detention commission recorded in 2017 that the presenters jointly owned Britt’s Commissary and Inmate Financial Services. The commission conditionally approved a commissary proposal that would cover $3,950 in annual software maintenance while Britt’s remained supplier. At Catahoula the sheriff’s public commissary link directs families to inmatefinancial.com. Inmate Financial Services and Britt’s Distributing later reported under their respective names as contributors to Edwards’s campaign. The 2017 partnership, referral and campaign receipts are distinct, dated connections. [Union minutes, p. 2](https://uppj.org/wp-content/uploads/2020/09/August-10th-2017-DC-Commission-Minutes.pdf#page=2) · [Catahoula sheriff’s commissary link](https://catahoulaso.com/) · [September 2022 receipt](https://ethics.la.gov/CampaignFinanceSearch/ShowEFormPDF.aspx?Save=PDF&ReportID=108558#page=4) · [May 2023 receipt](https://ethics.la.gov/CampaignFinanceSearch/ShowEFormPDF.aspx?Save=PDF&ReportID=112701#page=4).
+<!-- parish-pfd-20261207 -->
+
+## Annual officeholder disclosure
+
+Dusty J. Gates filed the CY2025 annual Tier 2 disclosure on 4/23/2026 (PFD26002330). The filer marked Schedule B, Positions – Business, not applicable. The form covers specified business positions where individual or combined ownership exceeds 10%. A contract and dated ledger entry are needed to connect a disclosed business interest with a detention expenditure. [Schedule B, Positions – Business, PDF p. 3](<https://ethics.la.gov/PFDisclosure/PFD26002330/EthicsDisclosureDownload.pdf#page=3>)
+
+<!-- /parish-pfd-20261207 -->

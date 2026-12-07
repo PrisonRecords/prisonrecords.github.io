@@ -28,3 +28,9 @@ The jury in Moore v. LaSalle found that Richwood Correctional Center, LLC and La
 ## December 6, 2026 — oversight independence and financial accountability
 
 Track Waguespack's public historical institutional and professional roles in Law/Louisiana/Public disclosures and [Law: oversight independence, authority and enforcement](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Law/Louisiana/Laws%20and%20executive%20actions/README.md): sheriff 2000–16, elected Legislative Auditor 2021, 2008 historical prison finance consulting interview. Do not treat those roles as proof of current corporate control or personal benefit. Existing documented business actor and vendor evidence remains preserved.
+
+## December 7 evidence / Pruebas del 7 de diciembre
+
+SEC sales, federal operating awards and reported financial interests. / Ventas declaradas a la SEC, contratos operativos e intereses financieros declarados.
+
+[Louisiana](../../Law/Louisiana/Laws%20and%20executive%20actions/README.md) · [Montana](../../Law/Louisiana/Disclosed%20interests/Montana%20financing/README.md) · [GAO](../../Law/Federal%20oversight/Government%20Accountability%20Office/README.md) · [CoreCivic](../../Players/Corporate%20entities/CoreCivic/README.md) · [GEO](../../Players/Corporate%20entities/GEO%20Group/README.md) · [Financial disclosures / Declaraciones](../../Map/government-data/business-interests/README.md)

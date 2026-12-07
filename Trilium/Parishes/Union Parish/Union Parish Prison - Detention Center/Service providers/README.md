@@ -74,3 +74,26 @@ Correct Solutions aparece con el identificador de cobro 24055 en Union. El contr
 En septiembre de 2019 Foster Farms empleaba a 102 de los 105 participantes en el programa de trabajo. Su gerente atribuyó una falta de unos 100 trabajadores a que otros centros empezaron a alojar a personas bajo custodia de ICE. En noviembre de 2026 la directora identificó a House of Raeford como principal empleador y declaró 97 trabajadores en total. El testimonio de 2019 permite contrastar el efecto laboral con registros fechados de colocaciones y población. No aporta un monto pagado por el gobierno federal.
 
 [Evidence rows / Registros de evidencia](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/Source%20and%20timing%20tests.csv).
+<!-- parish-review-20261207 -->
+
+## Records checked
+
+**Site.** UPDC authorized a conditional HomeWAV counteroffer. The minute uses C-5424 in its litigation recital and C-52424 in the motion. Both signed instruments and commission approval are conditions. The source states neither a paid settlement amount nor an executed replacement contract. [Source](<https://uppj.org/wp-content/uploads/2026/11/11-10-26-UPDC-Minutes.pdf#page=2>)
+
+**Public reporting boundary.** Nov. 5, 2024 finance minutes report the commission's authorized transfer of excess commissary profit to detention operations. The recorded amount is $320,890.53. [Source](<https://uppj.org/wp-content/uploads/2024/11/11-5-24-Finance-Minutes.pdf#page=2>)
+
+**Record needed.** Union Parish Prison - Detention Center, FY2025: signed service roster or purchase order and a supplier invoice carrying the site or program code.
+
+**Custodian.** UPDC Commission and Union Parish Police Jury secretary/treasurer.
+
+**Scope of disclosure.** Louisiana R.S. 44:31 addresses access to existing nonexempt public records held by the public custodian. A private operator’s duty to supply a site ledger depends on its executed reporting clause. [LLA guidance, p. 18](<https://app.lla.la.gov/llala.nsf/vwFAQsPublicRecordsLawFAQ/Public_Records_Law_FAQ/%24FILE/Public%20Records%20Law%20FAQ.pdf#page=18>)
+
+<!-- /parish-review-20261207 --><!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Union Detention Commission minutes, May 10, 2018.** The warden reported that April 2018 phone-card profit from Correct Solutions was $8,783.31 and commissary profit from Britts Distributing was $10,307.25, both entering inmate welfare. Approximately $25,000 of eligible payroll had been reimbursed from the combined fund. [PDF p. 2, warden report](<https://uppj.org/wp-content/uploads/2020/09/May-10th-2018-DC-Commission-Minutes.pdf#page=2>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

@@ -34,3 +34,12 @@ The ICE contract, sheriff’s audit and LaSalle’s testimony identify the feder
 ## Indexed institutional records
 
 - [Judges](Judges/index.html)
+<!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+$3,534,241 of correctional facility Other plus $906,891 of public safety Other equals $4,441,132. Schedule 1 reports $1,599,837 of Operating Services and $2,841,295 of Other Expenditures, also $4,441,132. Both schedules total $15,404,020. [Original record](<https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=17>)
+
+[Payment reconciliation, original pages and outstanding records](<../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 -->

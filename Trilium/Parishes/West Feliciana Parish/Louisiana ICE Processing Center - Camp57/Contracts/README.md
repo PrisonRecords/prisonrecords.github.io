@@ -23,3 +23,14 @@ The [federal IGSA](https://raw.githubusercontent.com/RelevantResearch/param-repo
 [Louisiana Checkbook](https://checkbook.la.gov/vendorSearch.cfm) exact vendor search ICE 47 PROCESSING CENTER LLC: ten unique agency-allocated payment documents, FY2026 $11,737,362.68 (8) and FY2027 partial $3,690,734.79 (2), total $15,428,097.47, all Corrections Administration. IDs 2001958379, 2001999357, 2002001156, 2002054403, 2002089282, 2002096115, 2002108521, 2002136802, 2002169664, 2002200492. Earlier five payment documents exactly match nine archived IAT expenditure postings totaling $8,156,728.72. Use source-assigned fiscal year rather than assigning from payment date. These records do not establish bank clearing or actual federal receipts.
 
 [The Lens v. Mahfouz, C-782658 dismissal](https://www.rcfp.org/wp-content/uploads/2026/10/2026-10-12-The-Lens-v.-Mahfouz-Notice-of-dismissal-.pdf) records that the agreement's unredacted terms were provided September 29, 2026. Inquiry to The Lens and three requests to GOHSEP, DPS&C and ICE reported sent December 6, 2026; awaiting actual responses. Exact searches for IGSA/recipient returned no federal contract/IDV matches, but known ICE control and 82 unrelated FEMA assistance records for the UEI returned; no federal outlay absence inferred. 20 state agency vendor queries did not identify specific Camp 57 transfer journals. Next obtain unredacted terms, orders/outlays, receipt/journal pairs, monthly revenue reports and actual invoices/reimbursements. Do not double count budgets, ceilings or payments.
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Louisiana Division of Administration, December FY2026 BA-7 package.** The official $34 million FY2026 budget adjustment includes $17,398,333 for 208 guaranteed places and $5,101,667 for 208 optional places, plus $10 million mobilization, $779,317 fixed transport, $653,585 guard transport and $67,098 sack lunches. [PDF p. 22, headquarters, revenue and six expenditure entries; pp. 23–24 IAT forms](<https://www.doa.la.gov/media/ckaoa15p/december-inhouse-ba7s.pdf#page=22>)
+
+**Louisiana Division of Administration, December FY2026 BA-7 package.** The budget traces the source from ICE through GOHSEP to state Corrections. Axios inspected an August 29, 2025 state contract with LaSalle Corrections, reporting a $949,000 monthly base and $125 per person-day above 208. The assembled budget line does not specify the operator’s receipts. [PDF p. 22, headquarters, revenue and six expenditure entries; pp. 23–24 IAT forms](<https://www.doa.la.gov/media/ckaoa15p/december-inhouse-ba7s.pdf#page=22>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

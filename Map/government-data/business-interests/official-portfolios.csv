@@ -1,51 +1,58 @@
 seat_id,person,state,scope,labels,observations,positions,vehicles,periods
-EX-US-34bc6e4c317a,Howard Lutnick,United States,Federal executive,529,529,529,0,2026
+EX-US-34bc6e4c317a,Howard Lutnick,United States,Federal executive,529,532,529,0,2026
 EX-US-WITKOFF,Steve Witkoff,United States,Federal executive,59,59,59,0,2026
 STATE-TN-H-029,Greg Vital,Tennessee,State House,54,75,1,0,2026
+EX-US-67595fb38ebb,Doug Burgum,United States,Federal executive,29,37,13,0,2026
 STATE-LA-H-014,"Echols, Michael Charles",Louisiana,State House,23,24,0,0,2024
 US-FL-H-16,"Buchanan, Vern",Florida,US House,20,29,14,6,2025
 US-NH-H-02,"Goodlander, Maggie",New Hampshire,US House,17,25,0,8,2025
 US-WV-H-01,"Miller, Carol",West Virginia,US House,17,20,0,9,2025
 US-PA-H-08,"Bresnahan, Robert",Pennsylvania,US House,16,31,14,10,2025
 EX-GA-061a401b2dc9,Brian Kemp,Georgia,Governor,16,36,10,0,2020 / 2024
+EX-US-0bba85c7f9a3,Markwayne Mullin,United States,Federal executive,15,21,11,0,2026
 STATE-LA-S-022,"Miguez, Blake",Louisiana,State Senate,15,15,0,0,2025
 EX-LA-de2d855843e2,John Fleming,Louisiana,State executive,14,14,1,0,2025
 US-SC-H-05,"Norman, Ralph",South Carolina,US House,14,14,0,14,2025
 US-SD-S-2,"Rounds, Mike",South Dakota,US Senate,14,15,0,13,2025
 US-IL-H-10,"Schneider, Bradley",Illinois,US House,14,16,0,0,2025
 US-MT-S-1,"Sheehy, Tim",Montana,US Senate,14,19,0,13,2025
-EX-US-67595fb38ebb,Doug Burgum,United States,Federal executive,13,13,13,0,2026
 STATE-GA-H-166,Jesse Petrea,Georgia,State House,13,21,1,0,2015 cohort / 2024 / 2025 / 2026
 US-KS-H-01,"Mann, Tracey",Kansas,US House,13,24,6,8,2025
 US-OH-S-1,"Moreno, Bernie",Ohio,US Senate,13,25,0,9,2025
 US-CA-H-11,"Pelosi, Nancy",California,US House,13,13,0,0,2025
+STATE-LA-H-071,"Wilder, III, Roger William",Louisiana,State House,13,13,13,0,2025
 US-AK-H-00,"Begich, Nicholas",Alaska,US House,12,15,0,9,2025
 US-VA-H-08,"Beyer, Donald",Virginia,US House,11,31,9,0,2025
+EX-US-7e981bcfe7c3,Chris Wright,United States,Federal executive,11,15,4,0,2025
 STATE-GA-S-027,Greg Dolezal,Georgia,State Senate,11,15,4,0,2024
 STATE-AZ-S-015,Jake Hoffman,Arizona,State Senate,11,11,0,0,2023
-EX-US-0bba85c7f9a3,Markwayne Mullin,United States,Federal executive,11,11,11,0,2026
 US-IN-H-02,"Yakym, Rudy",Indiana,US House,11,11,5,6,2025
 US-NY-H-03,"Suozzi, Thomas R.",New York,US House,10,10,0,0,2025
 US-MA-H-03,"Trahan, Lori",Massachusetts,US House,10,11,1,1,2025
 US-CA-H-31,"Cisneros, Gilbert",California,US House,9,9,0,6,2025
 US-UT-S-1,"Curtis, John R.",Utah,US Senate,9,9,0,6,2025
 US-MT-H-02,"Downing, Troy",Montana,US House,9,16,5,7,2025
+EX-US-11645ecee687,Scott Bessent,United States,Federal executive,9,25,7,0,2026
 US-OK-H-01,"Tedford, Mark",Oklahoma,US House,9,9,0,0,2026
 STATE-LA-H-028,"Deshotel, Daryl Andrew",Louisiana,State House,8,8,0,0,2025
+STATE-LA-S-020,"Fesi, Michael ""Big Mike""",Louisiana,State Senate,8,8,8,0,2025
 US-NE-H-01,"Flood, Mike",Nebraska,US House,8,17,8,0,2025
 STATE-GA-H-125,Gary Richardson,Georgia,State House,8,8,0,0,2025
 EX-LA-061a401b2dc9,Jeff Landry,Louisiana,Governor,8,8,0,0,2025
 US-MD-H-06,"McClain Delaney, April",Maryland,US House,8,12,2,6,2025
+STATE-LA-S-035,"Morris, John C. ""Jay""",Louisiana,State Senate,8,8,8,0,2025
+STATE-LA-S-030,"Reese, Mike",Louisiana,State Senate,8,8,8,0,2025
 US-NY-H-10,"Goldman, Daniel",New York,US House,7,10,0,1,2025
 STATE-LA-H-018,"LaCombe, Jeremy",Louisiana,State House,7,8,0,0,2025
 US-CA-H-50,"Peters, Scott",California,US House,7,7,0,0,2025
 US-NE-S-2,"Ricketts, Pete",Nebraska,US Senate,7,7,0,7,2025
-EX-US-11645ecee687,Scott Bessent,United States,Federal executive,7,7,7,0,2026
 US-OR-S-3,"Wyden, Ron",Oregon,US Senate,7,9,0,5,2025
 US-AL-H-04,"Aderholt, Robert",Alabama,US House,6,8,0,4,2025
 US-CO-S-3,"Bennet, Michael F.",Colorado,US Senate,6,8,0,1,2025
+STATE-FL-H-006,"Berry, Tricia E.",Florida,State House,6,13,0,0,2025
 US-AL-S-3,"Britt, Katie Boyd",Alabama,US Senate,6,6,0,5,2025
 US-OH-H-08,"Davidson, Warren",Ohio,US House,6,8,0,2,2025
+EX-US-36f5cca3f16c,Kelly Loeffler,United States,Federal executive,6,7,2,0,2026
 STATE-LA-H-086,"Muscarello, Nicholas",Louisiana,State House,6,6,0,0,2025
 STATE-FL-H-075,"Nix Jr., Danny",Florida,State House,6,6,0,0,2025
 US-TX-H-11,"Pfluger, August",Texas,US House,6,8,1,2,2025
@@ -54,6 +61,7 @@ STATE-TN-H-017,Andrew Farmer,Tennessee,State House,5,7,2,0,2015 cohort / 2026
 STATE-GA-H-024,Carter Barrett,Georgia,State House,5,8,0,0,2024 / 2025
 STATE-LA-H-072,"Carter, Robby",Louisiana,State House,5,5,0,0,2025
 US-CO-H-05,"Crank, Jeff",Colorado,US House,5,8,3,3,2025
+STATE-LA-H-104,"Gallé, Jr., Jack ""Jay"" William",Louisiana,State House,5,5,5,0,2025
 US-TX-H-34,"Gonzalez, Vicente",Texas,US House,5,5,5,0,2025
 US-NJ-H-05,"Gottheimer, Josh",New Jersey,US House,5,5,0,1,2025
 US-TN-S-2,"Hagerty, Bill",Tennessee,US Senate,5,15,0,4,2025
@@ -65,19 +73,20 @@ US-PA-H-09,"Meuser, Daniel",Pennsylvania,US House,5,5,0,0,2025
 STATE-TN-S-015,Paul Bailey,Tennessee,State Senate,5,11,0,0,2015 cohort / 2026
 US-FL-S-1,"Scott, Rick",Florida,US Senate,5,5,0,3,2025
 STATE-GA-H-122,Spencer Frye,Georgia,State House,5,9,2,0,2024 / 2025
+EX-TN-2933e329d6ed,Stuart McWhorter,Tennessee,State executive,5,5,0,0,2026
 US-SC-H-04,"Timmons, William",South Carolina,US House,5,11,2,3,2025
 STATE-FL-S-002,"Trumbull, Jay",Florida,State Senate,5,5,0,0,2025
 STATE-GA-H-010,Victor Anderson,Georgia,State House,5,7,0,0,2024 / 2025 / 2026
 STATE-AL-S-003,Arthur Orr,Alabama,State Senate,4,4,0,0,2015 cohort
 US-NC-S-3,"Budd, Ted",North Carolina,US Senate,4,4,0,3,2025
 STATE-LA-H-043,"Carlson, Josh",Louisiana,State House,4,4,0,0,2025
-EX-US-7e981bcfe7c3,Chris Wright,United States,Federal executive,4,4,4,0,2025
 US-WA-H-01,"DelBene, Suzan",Washington,US House,4,4,0,2,2025
 US-FL-H-02,"Dunn, Neal",Florida,US House,4,4,4,0,2025
 US-ID-H-01,"Fulcher, Russ",Idaho,US House,4,4,3,0,2025
 US-TX-H-12,"Goldman, Craig",Texas,US House,4,6,2,1,2025
 US-CA-H-13,"Gray, Adam",California,US House,4,6,2,2,2025
 US-OH-S-3,"Husted, Jon",Ohio,US Senate,4,4,0,0,2025
+EX-US-ca1fc4859d5c,JD Vance,United States,Federal executive,4,5,1,0,"2025, 2026"
 STATE-GA-H-170,Jaclyn Ford,Georgia,State House,4,4,0,0,2025
 STATE-AL-H-094,Jennifer Fidler,Alabama,State House,4,7,0,0,2025
 STATE-TN-H-069,Jody Barrett,Tennessee,State House,4,7,4,0,2026
@@ -87,10 +96,12 @@ STATE-LA-H-006,"Melerine, Michael",Louisiana,State House,4,4,0,0,2025
 STATE-LA-H-054,"Orgeron, Joseph A.",Louisiana,State House,4,4,0,0,2025
 STATE-GA-H-058,Park Cannon,Georgia,State House,4,5,0,0,2024 / 2025
 STATE-GA-S-055,Randal Mangham,Georgia,State Senate,4,4,0,0,2025
+EX-US-1feefe9e79d4,"Robert F. Kennedy, Jr.",United States,Federal executive,4,9,1,0,2026
 STATE-GA-H-164,Ron Stephens,Georgia,State House,4,4,0,0,2015 cohort
 US-NH-S-2,"Shaheen, Jeanne",New Hampshire,US Senate,4,16,0,2,2025
 US-MO-H-08,"Smith, Jason",Missouri,US House,4,7,3,2,2025
 STATE-GA-H-043,Solomon Adesanya,Georgia,State House,4,8,0,0,2024 / 2025
+STATE-LA-H-045,"Spell, Annie",Louisiana,State House,4,4,4,0,2025
 US-MN-H-08,"Stauber, Pete",Minnesota,US House,4,12,3,2,2025
 STATE-GA-S-018,Steven McNeel,Georgia,State Senate,4,4,0,0,2025
 STATE-TN-H-003,Timothy Hill,Tennessee,State House,4,6,0,0,2015 cohort / 2026
@@ -100,6 +111,7 @@ US-MT-H-01,"Zinke, Ryan",Montana,US House,4,6,3,0,2025
 US-GA-H-12,"Allen, Rick",Georgia,US House,3,6,0,1,2025
 US-NJ-S-2,"Booker, Cory A.",New Jersey,US Senate,3,3,0,1,2025
 US-OH-H-15,"Carey, Mike",Ohio,US House,3,8,0,0,2025
+STATE-LA-S-007,"Carter, Gary",Louisiana,State Senate,3,6,6,0,2024
 STATE-TN-H-037,Charlie Baum,Tennessee,State House,3,4,3,0,2026
 STATE-LA-S-028,"Cloud, Heather",Louisiana,State Senate,3,3,0,0,2025
 US-KY-H-01,"Comer, James",Kentucky,US House,3,10,2,1,2025
@@ -111,6 +123,7 @@ US-TX-H-04,"Fallon, Pat",Texas,US House,3,3,3,0,2025
 US-AL-H-02,"Figures, Shomari",Alabama,US House,3,4,0,1,2025
 US-NC-H-10,"Harrigan, Pat",North Carolina,US House,3,3,0,0,2025
 US-TN-H-01,"Harshbarger, Diana",Tennessee,US House,3,4,2,0,2025
+STATE-FL-H-053,"Hawkins, Brian",Florida,State House,3,5,0,0,2025
 STATE-LA-H-042,"Henry, Chance Keith",Louisiana,State House,3,3,0,0,2025
 US-MI-H-04,"Huizenga, Bill",Michigan,US House,3,6,3,0,2025
 US-CA-H-51,"Jacobs, Sara",California,US House,3,4,1,1,2025
@@ -120,10 +133,12 @@ US-NJ-H-07,"Kean, Thomas",New Jersey,US House,3,5,1,2,2025
 STATE-GA-H-040,Kimberly New,Georgia,State House,3,10,2,0,2024 / 2025
 STATE-LA-H-093,"Knox, Alonzo L.",Louisiana,State House,3,3,0,0,2025
 STATE-LA-S-018,"Lambert, Eddie J.",Louisiana,State Senate,3,3,0,0,2025
+STATE-LA-H-049,"Landry, Jacob Jules",Louisiana,State House,3,3,3,0,2024
 US-IN-H-08,"Messmer, Mark",Indiana,US House,3,7,3,2,2025
 STATE-LA-S-019,"Miller, Gregory A.",Louisiana,State Senate,3,3,0,0,2025
 US-FL-H-07,"Mills, Cory",Florida,US House,3,5,1,2,2025
 US-FL-S-3,"Moody, Ashley",Florida,US Senate,3,3,0,3,2025
+STATE-FL-H-074,"Pachota, Nick",Florida,State House,3,3,0,0,2025
 US-FL-H-01,"Patronis, Jimmy",Florida,US House,3,3,1,2,2025
 STATE-AL-S-013,Randy Price,Alabama,State Senate,3,5,0,0,2025
 STATE-AL-H-022,Ritchie Whorton,Alabama,State House,3,3,0,0,2025
@@ -143,6 +158,7 @@ US-MI-H-07,"Barrett, Tom",Michigan,US House,2,2,0,1,2025
 STATE-LA-S-036,"Bass, Adam",Louisiana,State Senate,2,2,0,0,2025
 US-OR-H-02,"Bentz, Cliff",Oregon,US House,2,2,0,2,2025
 STATE-LA-H-076,"Berault, Stephanie H.",Louisiana,State House,2,2,0,0,2025
+EX-FL-8bbf8e048b87,Blaise Ingoglia,Florida,State executive,2,2,0,0,2025
 STATE-GA-S-042,Brian Strickland,Georgia,State Senate,2,4,2,0,2024
 STATE-GA-H-139,Carmen Rice,Georgia,State House,2,3,0,0,2024 / 2025
 STATE-LA-H-034,"Carter, Sr., Wilford",Louisiana,State House,2,2,0,0,2025
@@ -152,20 +168,26 @@ STATE-GA-H-032,Chris Erwin,Georgia,State House,2,5,2,0,2024 / 2025
 STATE-TN-H-082,Chris Hurt,Tennessee,State House,2,4,1,0,2026
 STATE-AL-S-030,Clyde Chambliss,Alabama,State Senate,2,5,2,0,2015 cohort / 2025
 US-NJ-H-03,"Conaway, Herbert",New Jersey,US House,2,4,2,0,2025
+STATE-LA-S-008,"Connick, Patrick",Louisiana,State Senate,2,2,2,0,2025
 US-DE-S-2,"Coons, Christopher A.",Delaware,US Senate,2,3,0,2,2025
 US-AR-S-2,"Cotton, Tom",Arkansas,US Senate,2,2,0,0,2025
 STATE-LA-H-008,"Crews, Raymond J.",Louisiana,State House,2,2,0,0,2025
 US-TX-H-30,"Crockett, Jasmine",Texas,US House,2,2,2,0,2025
 STATE-GA-H-095,Dar'shun Kendrick,Georgia,State House,2,2,0,0,2024
 STATE-GA-H-153,David Sampson,Georgia,State House,2,2,0,0,2025
+STATE-LA-H-025,"DeWitt, Jason Brian",Louisiana,State House,2,2,2,0,2024
 EX-US-f51c35b516d9,Donald Trump,United States,Federal executive,2,2,2,0,2026
 US-NC-H-11,"Edwards, Chuck",North Carolina,US House,2,5,2,2,2025
 STATE-LA-H-074,"Egan, Sr., Peter F.",Louisiana,State House,2,2,0,0,2025
+STATE-LA-H-016,"Fisher, Adrian",Louisiana,State House,2,3,3,0,2025
 US-CA-H-01,"Gallagher, James",California,US House,2,8,2,0,2026
+STATE-LA-H-090,"Glorioso, Brian Leonard",Louisiana,State House,2,2,2,0,2025
 US-MO-H-06,"Graves, Sam",Missouri,US House,2,3,2,0,2025
 STATE-GA-S-022,Harold Jones,Georgia,State Senate,2,2,0,0,2015 cohort / 2025
 US-NC-H-08,"Harris, Mark",North Carolina,US House,2,3,0,0,2025
 STATE-LA-H-031,"Hebert, Troy Jude",Louisiana,State House,2,2,0,0,2025
+STATE-LA-S-009,"Henry, Cameron",Louisiana,State Senate,2,3,3,0,2025
+STATE-LA-S-026,"Hensgens, Bob",Louisiana,State Senate,2,2,2,0,2025
 US-AR-H-02,"Hill, J.",Arkansas,US House,2,3,1,1,2025
 US-CA-H-48,"Issa, Darrell",California,US House,2,4,2,0,2025
 US-GA-H-03,"Jack, Brian",Georgia,US House,2,3,1,0,2025
@@ -173,13 +195,13 @@ STATE-GA-S-035,Jaha Howard,Georgia,State Senate,2,2,0,0,2025
 STATE-AL-H-018,Jamie Kiel,Alabama,State House,2,4,2,0,2025
 STATE-TN-S-016,Janice Bowling,Tennessee,State Senate,2,2,0,0,2026
 STATE-GA-H-174,John Corbett,Georgia,State House,2,2,0,0,2025
-EX-US-d8be5e1df77e,John Ratcliffe,United States,Federal executive,2,2,2,0,2026
+EX-US-d8be5e1df77e,John Ratcliffe,United States,Federal executive,2,4,2,0,2026
 STATE-LA-H-029,"Jordan, Edmond",Louisiana,State House,2,2,0,0,2025
 US-WV-S-1,"Justice, James C.",West Virginia,US Senate,2,2,0,1,2025
-EX-US-36f5cca3f16c,Kelly Loeffler,United States,Federal executive,2,2,2,0,2026
 US-UT-H-03,"Kennedy, Mike",Utah,US House,2,2,0,0,2025
 US-ME-S-1,"King, Angus S., Jr.",Maine,US Senate,2,2,0,1,2025
 US-FL-H-15,"Lee, Laurel",Florida,US House,2,2,0,0,2025
+STATE-FL-S-007,"Leek, Thomas J. ""Tom""",Florida,State Senate,2,2,0,0,2025
 STATE-GA-H-156,Leesa Hagan,Georgia,State House,2,2,0,0,2025
 STATE-TX-S-018,Lois Kolkhorst,Texas,State Senate,2,2,0,0,2015 cohort
 STATE-LA-S-029,"Luneau, Jay",Louisiana,State Senate,2,2,0,0,2025
@@ -191,12 +213,15 @@ US-NY-H-06,"Meng, Grace",New York,US House,2,2,0,0,2025
 US-MN-H-05,"Omar, Ilhan",Minnesota,US House,2,2,0,0,2025
 STATE-LA-H-030,"Owen, Charles",Louisiana,State House,2,2,0,0,2025
 STATE-TX-S-007,Paul Bettencourt,Texas,State Senate,2,3,1,0,2015 cohort / 2026
+EX-US-27e8f1a70d82,Pete Hegseth,United States,Federal executive,2,3,0,0,2026
+US-MD-H-08,"Raskin, Jamie",Maryland,US House,2,2,0,0,2025
 US-ID-S-2,"Risch, James E.",Idaho,US Senate,2,2,0,2,2025
 STATE-AR-S-010,Ron Caldwell,Arkansas,State Senate,2,2,0,0,2026
 US-TX-H-21,"Roy, Chip",Texas,US House,2,2,1,0,2025
 US-HI-S-3,"Schatz, Brian",Hawaii,US Senate,2,2,0,1,2025
 US-GA-H-08,"Scott, Austin",Georgia,US House,2,6,0,1,2025
 STATE-LA-S-031,"Seabaugh, Alan",Louisiana,State Senate,2,2,0,0,2025
+EX-US-eb8a50acfb73,Sean Duffy,United States,Federal executive,2,2,1,0,2026
 STATE-GA-H-052,Shea Roberts,Georgia,State House,2,2,1,0,2024 / 2025
 US-NE-H-03,"Smith, Adrian",Nebraska,US House,2,5,2,2,2025
 STATE-GA-H-103,Soo Hong,Georgia,State House,2,4,2,0,2025
@@ -205,10 +230,12 @@ STATE-AL-H-045,Susan DuBose,Alabama,State House,2,4,1,0,2025
 STATE-TN-H-057,Susan Lynn,Tennessee,State House,2,2,0,0,2026
 STATE-TN-H-076,Tandy Darby,Tennessee,State House,2,2,0,0,2026
 US-MS-H-02,"Thompson, Bennie",Mississippi,US House,2,2,0,0,2025
+STATE-LA-H-079,"Villio, Debbie",Louisiana,State House,2,2,2,0,2025
 STATE-LA-S-025,"Abraham, Mark",Louisiana,State Senate,1,1,0,0,2025
 STATE-TN-H-051,Aftyn Behn,Tennessee,State House,1,2,1,0,2026
 STATE-LA-H-051,"Amedée, Beryl",Louisiana,State House,1,1,0,0,2025
 STATE-AR-H-073,Andrew Collins,Arkansas,State House,1,1,0,0,2026
+STATE-AL-H-006,Andy Whitt,Alabama,State House,1,1,0,0,2025
 US-AZ-H-03,"Ansari, Yassamin",Arizona,US House,1,1,0,1,2025
 STATE-TN-H-098,Antonio Parkinson,Tennessee,State House,1,3,1,0,2015 cohort / 2026
 STATE-GA-H-096,Arlene Beckles,Georgia,State House,1,1,0,0,2024
@@ -216,6 +243,7 @@ STATE-LA-H-007,"Bagley, Larry A.",Louisiana,State House,1,1,0,0,2025
 US-VT-H-00,"Balint, Becca",Vermont,US House,1,2,0,0,2025
 STATE-LA-H-005,"Bamburg, Jr., Dennis",Louisiana,State House,1,1,0,0,2025
 STATE-FL-H-029,"Barnaby, Webster",Florida,State House,1,1,0,0,2025
+STATE-LA-H-048,"Beaullieu, IV, Gerald ""Beau""",Louisiana,State House,1,1,1,0,2023
 STATE-GA-S-001,Ben Watson,Georgia,State Senate,1,1,0,0,2015 cohort
 STATE-FL-S-024,"Bernard, Mack",Florida,State Senate,1,1,0,0,2025
 STATE-GA-H-135,Beth Camp,Georgia,State House,1,1,0,0,2026
@@ -224,19 +252,25 @@ STATE-TN-S-022,Bill Powers,Tennessee,State Senate,1,1,1,0,2026
 STATE-GA-S-019,Blake Tillery,Georgia,State Senate,1,1,0,0,2024
 STATE-TN-H-050,Bo Mitchell,Tennessee,State House,1,2,0,0,2026
 US-OR-H-01,"Bonamici, Suzanne",Oregon,US House,1,1,0,0,2025
+STATE-FL-H-085,"Bonna, Anthony",Florida,State House,1,1,0,0,2025
 STATE-FL-H-111,"Borrero, David",Florida,State House,1,1,0,0,2025
 STATE-LA-H-102,"Boyd, Delisha",Louisiana,State House,1,1,0,0,2025
+STATE-FL-S-020,"Boyd, Jim",Florida,State Senate,1,1,0,0,2025
+STATE-FL-H-034,"Brackett, Robert A. Robbie",Florida,State House,1,2,0,0,2025
 STATE-LA-H-105,"Braud, Jacob",Louisiana,State House,1,1,0,0,2025
 STATE-GA-H-028,Brent Cox,Georgia,State House,1,2,0,0,2024 / 2025
+EX-US-b7bb97814828,Brooke Rollins,United States,Federal executive,1,1,0,0,2026
 STATE-LA-H-037,"Broussard, Reese ""Skip""",Louisiana,State House,1,1,0,0,2025
 STATE-GA-H-112,Bruce Williamson,Georgia,State House,1,1,0,0,2026
+STATE-FL-S-023,"Burgess, Danny",Florida,State Senate,1,1,0,0,2025
 US-OR-H-05,"Bynum, Janelle",Oregon,US House,1,1,0,0,2025
 STATE-TX-H-128,"Cain, Briscoe",Texas,State House,1,1,0,0,2026
 STATE-TN-H-059,Caleb Hemmer,Tennessee,State House,1,1,0,0,2026
 STATE-FL-H-024,"Chamberlin, Ryan",Florida,State House,1,1,0,0,2025
 STATE-TN-S-019,Charlane Oliver,Tennessee,State Senate,1,1,1,0,2026
 STATE-LA-H-044,"Chassion, Tehmi Jahi",Louisiana,State House,1,1,0,0,2025
-STATE-AL-H-101,Chris Pringle,Alabama,State House,1,1,0,0,2015 cohort
+STATE-LA-H-066,"Chenevert, Emily",Louisiana,State House,1,1,1,0,2025
+STATE-AL-H-101,Chris Pringle,Alabama,State House,1,2,0,0,"2015, 2025"
 US-CA-H-28,"Chu, Judy",California,US House,1,4,0,1,2025
 STATE-GA-H-049,Chuck Martin,Georgia,State House,1,1,1,0,2026
 US-AZ-H-06,"Ciscomani, Juan",Arizona,US House,1,2,0,0,2025
@@ -244,6 +278,7 @@ STATE-TN-H-046,Clark Boyd,Tennessee,State House,1,2,1,0,2026
 STATE-GA-S-045,Clint Dixon,Georgia,State Senate,1,2,1,0,2025
 STATE-LA-H-073,"Coates, Kimberly Landry",Louisiana,State House,1,1,0,0,2025
 US-GA-H-10,"Collins, Mike",Georgia,US House,1,2,1,0,2025
+STATE-FL-H-072,"Conerly, William Bill",Florida,State House,1,1,0,0,2025
 STATE-TX-H-082,"Craddick, Tom",Texas,State House,1,1,0,0,2026
 STATE-AL-H-030,Craig Lipscomb,Alabama,State House,1,2,0,0,2025
 US-ID-S-3,"Crapo, Mike",Idaho,US Senate,1,1,0,1,2025
@@ -300,11 +335,13 @@ STATE-LA-S-013,"Hodges, Valarie",Louisiana,State Senate,1,1,0,0,2025
 US-NV-H-04,"Horsford, Steven",Nevada,US House,1,1,1,0,2025
 US-CO-H-03,"Hurd, Jeff",Colorado,US House,1,2,1,0,2025
 STATE-AZ-S-013,J.D. Mesnard,Arizona,State Senate,1,1,0,0,2023
-EX-US-ca1fc4859d5c,JD Vance,United States,Federal executive,1,1,1,0,2026
 STATE-TN-S-027,Jack Johnson,Tennessee,State Senate,1,2,0,0,2026
 STATE-GA-H-176,James Burchett,Georgia,State House,1,1,0,0,2025
 STATE-AL-H-020,James Lomax,Alabama,State House,1,1,0,0,2025
+EX-FL-ecc7ff06496d,James Uthmeier,Florida,State executive,1,1,0,0,2025
+EX-TN-7f6c790f3b24,Jason Mumpower,Tennessee,State executive,1,1,0,0,2026
 STATE-TN-S-008,Jessie Seal,Tennessee,State Senate,1,1,0,0,2026
+STATE-AL-H-079,Joe Lovvorn,Alabama,State House,1,1,0,0,2025
 STATE-GA-S-056,John Albers,Georgia,State Senate,1,1,0,0,2015 cohort
 STATE-GA-H-046,John Carson,Georgia,State House,1,1,0,0,2025
 STATE-TN-H-055,John Clemmons,Tennessee,State House,1,1,0,0,2026
@@ -330,12 +367,14 @@ STATE-LA-H-091,"Landry, Mandie",Louisiana,State House,1,1,0,0,2025
 US-OH-H-01,"Landsman, Greg",Ohio,US House,1,1,1,0,2025
 STATE-TN-H-088,Larry Miller,Tennessee,State House,1,1,0,0,2015 cohort
 STATE-GA-H-027,Lee Hawkins,Georgia,State House,1,1,0,0,2015 cohort
-EX-US-8fbe71998128,Lee Zeldin,United States,Federal executive,1,1,1,0,2026
+EX-US-8fbe71998128,Lee Zeldin,United States,Federal executive,1,2,1,0,2026
 US-NV-H-03,"Lee, Susie",Nevada,US House,1,1,1,0,2025
 EX-US-bdfd2ca27d1c,Linda McMahon,United States,Federal executive,1,1,1,0,2026
 US-FL-H-13,"Luna, Anna Paulina",Florida,US House,1,1,0,0,2025
 US-SC-H-01,"Mace, Nancy",South Carolina,US House,1,1,0,0,2025
+STATE-FL-H-054,"Maggard, Randall Scott Randy",Florida,State House,1,2,0,0,2025
 US-NY-H-22,"Mannion, John",New York,US House,1,2,1,1,2025
+STATE-AL-H-100,Mark Shirey,Alabama,State House,1,2,0,0,2025
 US-MA-S-2,"Markey, Edward J.",Massachusetts,US Senate,1,1,0,1,2025
 US-KS-S-2,"Marshall, Roger",Kansas,US Senate,1,1,0,1,2025
 STATE-GA-H-017,Martin Momtahan,Georgia,State House,1,1,0,0,2025
@@ -378,13 +417,12 @@ US-CO-H-07,"Pettersen, Brittany",Colorado,US House,1,2,0,0,2025
 STATE-TX-H-021,"Phelan, Dade",Texas,State House,1,1,0,0,2015 cohort
 US-WI-H-02,"Pocan, Mark",Wisconsin,US House,1,1,1,0,2025
 US-IL-H-03,"Ramirez, Delia",Illinois,US House,1,2,0,0,2025
-US-MD-H-08,"Raskin, Jamie",Maryland,US House,1,1,0,0,2025
 STATE-TX-H-042,"Raymond, Richard Peña",Texas,State House,1,1,0,0,2015 cohort
 STATE-GA-H-092,Rhonda Taylor,Georgia,State House,1,4,0,0,2024 / 2025 / 2026
 US-NY-H-19,"Riley, Josh",New York,US House,1,1,0,0,2025
+STATE-FL-H-112,"Rizo, Alex",Florida,State House,1,2,0,0,2025
 STATE-GA-H-065,Robert Dawson,Georgia,State House,1,1,0,0,2025
 STATE-GA-H-134,Robert Dickey,Georgia,State House,1,2,1,0,2025
-EX-US-1feefe9e79d4,"Robert F. Kennedy, Jr.",United States,Federal executive,1,1,1,0,2026
 STATE-AR-H-018,Robin Lundstrum,Arkansas,State House,1,1,1,0,2026
 STATE-AL-S-018,Rodger Smitherman,Alabama,State Senate,1,1,0,0,2015 cohort
 STATE-TX-H-102,"Rodr&iacute;guez Ramos, Ana-Mar&iacute;a ",Texas,State House,1,1,0,0,2026
@@ -403,18 +441,19 @@ US-KS-H-02,"Schmidt, Derek",Kansas,US House,1,2,1,1,2025
 US-MO-S-3,"Schmitt, Eric",Missouri,US Senate,1,1,0,0,2025
 US-NY-S-3,"Schumer, Charles E.",New York,US Senate,1,2,0,0,2025
 STATE-GA-H-048,Scott Hilton,Georgia,State House,1,4,1,0,2024 / 2025
-EX-US-bd8085cbe2be,Scott Turner,United States,Federal executive,1,1,1,0,2026
-EX-US-eb8a50acfb73,Sean Duffy,United States,Federal executive,1,1,1,0,2026
+EX-US-bd8085cbe2be,Scott Turner,United States,Federal executive,1,2,1,0,2026
 STATE-FL-H-007,"Shoaf, Jason",Florida,State House,1,1,0,0,2025
 US-MN-S-2,"Smith, Tina",Minnesota,US Senate,1,1,0,1,2025
 STATE-AR-H-003,Stetson Painter,Arkansas,State House,1,1,0,0,2026
 US-FL-H-17,"Steube, W.",Florida,US House,1,1,1,0,2025
 US-VA-H-10,"Subramanyam, Suhas",Virginia,US House,1,2,0,1,2025
 US-OH-H-13,"Sykes, Emilia",Ohio,US House,1,1,0,0,2025
+STATE-LA-H-036,"Tarver, Phillip Eric",Louisiana,State House,1,1,1,0,2025
 STATE-LA-H-057,"Taylor, Sylvia Elaine",Louisiana,State House,1,1,0,0,2025
+STATE-FL-H-089,"Tendrich, Debra",Florida,State House,1,1,0,0,2025
 STATE-AZ-S-016,"Thomas ""T.J."" Shope",Arizona,State Senate,1,1,0,0,2023
 STATE-LA-H-019,"Thompson, Francis C.",Louisiana,State House,1,1,0,0,2025
-EX-US-ecc7ff06496d,Todd Blanche,United States,Federal executive,1,1,1,0,2026
+EX-US-ecc7ff06496d,Todd Blanche,United States,Federal executive,1,3,1,0,2026
 STATE-TN-H-092,Todd Warner,Tennessee,State House,1,1,0,0,2026
 US-HI-H-02,"Tokuda, Jill",Hawaii,US House,1,1,0,1,2025
 STATE-GA-H-016,Trey Kelley,Georgia,State House,1,2,0,0,2024 / 2025

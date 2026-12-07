@@ -31,3 +31,26 @@ En septiembre de 2019 Correct Commissary ofreció aumentar en un 10% la ganancia
 En enero de 2025 Union votó para sustituir a Tiger por Correct Commissary en el economato tras recibir cinco propuestas. En marzo el sheriff declaró que otros posibles proveedores de comidas también exigían el economato. La comisión votó por un acuerdo separado de comidas con Correct Commissary sujeto a aprobación jurídica, del 9 de junio de 2025 al 8 de junio de 2028. Los precios consignados eran $1.51 por comida para 276 personas o más y $1.75 con menos de 250. Falta la tarifa intermedia. El contrato firmado, los recuentos diarios y las facturas permiten verificar los importes cobrados.
 
 [Evidence rows / Registros de evidencia](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/ICE%20contracts%20and%20payments/Source%20and%20timing%20tests.csv).
+<!-- parish-review-20261207 -->
+
+## Records checked
+
+**Site.** UPDC authorized a conditional HomeWAV counteroffer. The minute uses C-5424 in its litigation recital and C-52424 in the motion. Both signed instruments and commission approval are conditions. The source states neither a paid settlement amount nor an executed replacement contract. [Source](<https://uppj.org/wp-content/uploads/2026/11/11-10-26-UPDC-Minutes.pdf#page=2>)
+
+**Public reporting boundary.** Sheriff General Fund actuals in the FY2025 budget comparison. Statement D on PDF 19 prints a FY2024 header; the figures for this fund agree with the independently labeled FY2025 schedule. The recorded amount is $5,819,001. [Source](<https://app.lla.state.la.us/publicreports.nsf/0/dd620202a5db0c0386258d5b007702ed/$file/0000932d.pdf#page=50>)
+
+**Record needed.** Union Parish Prison - Detention Center, FY2025: signed facility agreement, schedule of rates, effective dates, amendments and operator signature.
+
+**Custodian.** UPDC Commission and Union Parish Police Jury secretary/treasurer.
+
+**Scope of disclosure.** Louisiana R.S. 44:31 addresses access to existing nonexempt public records held by the public custodian. A private operator’s duty to supply a site ledger depends on its executed reporting clause. [LLA guidance, p. 18](<https://app.lla.la.gov/llala.nsf/vwFAQsPublicRecordsLawFAQ/Public_Records_Law_FAQ/%24FILE/Public%20Records%20Law%20FAQ.pdf#page=18>)
+
+<!-- /parish-review-20261207 --><!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+November 5 Finance minutes authorize $320,890.53 from welfare for operations. The November commissary receipt was $321,890.53, exactly $1,000 more. FY2024’s annual audited welfare transfer out was $85,338. Subtracting it from the authorization gives $235,552.53. The two figures measure authorization and annual booked transfer. FY2025’s separate $138,546 transfer out does not identify the disposition of that difference. [Original record](<https://uppj.org/wp-content/uploads/2024/11/11-5-24-Finance-Minutes.pdf#page=2>)
+
+[Payment reconciliation, original pages and outstanding records](<../../../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 -->

@@ -14,3 +14,12 @@
 ## Open the evidence
 
 - [Dated service observations.csv](Dated%20service%20observations.csv)
+<!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Vendor commission statement supplied to Louisiana DOC.** The November 2014 telecommunications report recorded $39,195.43 in earned/due telephone commissions from T-NETIX/Securus in DOC’s AVC facility account. [November 2014 facility row AVC, PDF p. 3](<https://www.prisonphonejustice.org/media/phonejustice/Louisiana%20-%20kickbacks%20FY2014.pdf#page=3>)
+
+[Facility source search register](<../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

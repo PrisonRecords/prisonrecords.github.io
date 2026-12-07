@@ -9,3 +9,28 @@ Executed agreement, amendments, contracting party, and term are separate from pa
 The 2019 agreement designates the sheriff’s office as ICE’s detention payee. An approved subcontract is a different payment relationship. The 2026 task force agreement concerns eligible personnel costs. Its submission and reimbursement process cannot explain an earlier detention payment. Match the 2019 bed-day invoice to the public remittance before tracing it to an operator. For a later task force payment, match the approved agency claim to the Treasury payment and local ledger.
 
 [Detention agreement, article 2(C)](https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000014_P00001_CatahoulaParish_HarrisonburgLA.pdf#page=47) · [Task force agreement, section X](https://www.ice.gov/doclib/287gMOA/CatahoulaParishSOLA_TFM_MOA_08052026.pdf#page=4)
+<!-- parish-review-20261207 -->
+
+## Records checked
+
+**Site.** The April 2021 bond analysis names LaSalle Management Company LLC as proposed seller of the facility at $11,800,000. The district already owned the land and leased it for $1 per year. The recorded conveyance and closing statement would establish execution and consideration. [Source](<https://2f007538-3837-4a35-be18-662aad2204aa.usrfiles.com/ugd/4e639b_9823e264789948eda3cef890fb81ebb3.pdf#page=62>)
+
+**Site.** The financing analysis cites a July 16, 1997 state agreement to maintain 40% state-prisoner occupancy. It describes $2 million and $5 million bank commitments with $5.4 million to be solicited. These are financing-stage representations. [Source](<https://2f007538-3837-4a35-be18-662aad2204aa.usrfiles.com/ugd/4e639b_9823e264789948eda3cef890fb81ebb3.pdf#page=63>)
+
+**Public reporting boundary.** FY2020 Finding 2020-3 ties the 9% unfavorable revenue variance to budgeting ICE payments passed through the sheriff's office to the prison. The recorded amount is $1,919,790. [Source](<https://app.lla.state.la.us/publicreports.nsf/0/93c2333ac3de362d8625864c0059048b/%24file/00022271.pdf#page=60>)
+
+**Record needed.** Catahoula Correctional Center, FY2025: signed facility agreement, schedule of rates, effective dates, amendments and operator signature.
+
+**Custodian.** Catahoula Parish sheriff fiscal office for public entries and the named facility or program operator for its supplier records.
+
+**Scope of disclosure.** Louisiana R.S. 44:31 addresses access to existing nonexempt public records held by the public custodian. A private operator’s duty to supply a site ledger depends on its executed reporting clause. [LLA guidance, p. 18](<https://app.lla.la.gov/llala.nsf/vwFAQsPublicRecordsLawFAQ/Public_Records_Law_FAQ/%24FILE/Public%20Records%20Law%20FAQ.pdf#page=18>)
+
+<!-- /parish-review-20261207 --><!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**DHS ICE congressional budget justification.** DHS listed 431 detained and a 625-bed guarantee at $75.01 on September 30, 2019. The April 2020 modification signed by the sheriff removed the floor. [PDF p. 163, facility row](<https://www.dhs.gov/sites/default/files/publications/u.s._immigration_and_customs_enforcement_0.pdf#page=163>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

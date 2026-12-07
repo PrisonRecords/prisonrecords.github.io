@@ -10,3 +10,18 @@
 **Record needed.** Aggregate payroll, deductions and closing balances to reconcile the figures to actual participant accounts. Custodian: Louisiana DPS&C and the program's fiscal custodian.
 
 [Matching evidence folder](../../../../../Parishes/Ouachita%20Parish/Ouachita%20Parish%20Transitional%20Work%20Program%20-%20Male/Evidence%20gaps/README.md)
+<!-- historical-parish-20261207 -->
+
+## Dated facility and program records
+
+The legislative auditor’s 2015 program appendix names the sheriff as operator. The program reported an average hourly wage of $7.28, average release savings of $992, and $352,457 in aggregate child and family support payments. Wages and release savings are participant measures. Support payments concern calendar 2015. Operator revenue requires its own statement. [Original PDF, p. 55](<https://app.lla.state.la.us/publicreports.nsf/87d9ddaec96efe3a86257f94007293f3/%24file/0000e78f.pdf#page=55>)
+
+<!-- /historical-parish-20261207 --><!-- facility-source-20261207 -->
+
+## Facility records and search scope
+
+**Louisiana Legislative Auditor, Oversight and Benefits of the Transitional Work Program (2016).** Louisiana’s 2015 transitional-work audit identified the Ouachita Sheriff’s men’s work program, 250 authorized places, 83% occupied on June 26; CY2015 family support was $352,457. The statewide provider schedule paid either $11.25 or $15.39 per housed participant-day according to placement priority. [Appendix C, named facility row 23; system rate options and footnote 4, PDF p. 6](<https://app.lla.la.gov/PublicReports.nsf/0/87D9DDAEC96EFE3A86257F94007293F3/%24FILE/0000E78F.pdf#page=55>)
+
+[Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
+
+<!-- /facility-source-20261207 -->

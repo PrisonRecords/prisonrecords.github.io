@@ -36,3 +36,12 @@ DHS OIG found more than $8.5m paid for unused capacity in its July 2021–June 2
 ICE garantizó 677 plazas a $95 diarios. La población quedó por debajo del mínimo en diez de los doce meses examinados. Las liquidaciones mensuales permitirían distinguir la retención municipal del pago al operador.
 
 [Compare this facility](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/index.html#LAU_richwood_correctional>) · [Comparar este centro](<https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/facility-comparison/es.html#LAU_richwood_correctional>)
+<!-- parish-payments-20261207 -->
+
+## Account reconciliation
+
+Richwood’s General Fund reported $458,211 in ICE sponsorship revenue and $110,000 in center fees, jointly 26.76% of its FY2022 revenue. Its FY2024 year-end sponsorship receivable was $36,948. The municipality and operating company maintain separate accounts. [Original record](<https://app.lla.la.gov/publicreports.nsf/0/d72fff3df48e28e486258a4b007a9da5/%24file/00003072.pdf#page=53>)
+
+[Payment reconciliation, original pages and outstanding records](<../../../Pipeline/Reconciliation%20and%20gaps/Parish%20payment%20reconciliation/README.md>)
+
+<!-- /parish-payments-20261207 -->

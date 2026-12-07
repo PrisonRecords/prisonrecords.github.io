@@ -6,5 +6,3 @@ Require dated official disclosures or filings establishing specific roles. No na
 
 **Samuel A. Dowies · CY2025.** Tier 2 annual statement, filed May 6, 2026. Schedule B identifies Red Rock Rentals LLC (25% interest reported under Filer; Oilfield Rental Company; co-owner). [Louisiana Board of Ethics, PFD26003872, PDF p. 3](https://ethics.la.gov/PFDisclosure/PFD26003872/EthicsDisclosureDownload.pdf#page=3).
 
-## Open the evidence
-
