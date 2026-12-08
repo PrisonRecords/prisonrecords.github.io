@@ -31,7 +31,9 @@
         "LLC-FEES",
         "TALLULAH-OWNERS",
         "MT-504-SPLIT",
-        "M01-MT-COLLATERAL"
+        "M01-MT-COLLATERAL",
+        "LASALLE-5500-GROUP",
+        "BASTILLE-990PF-FLOWS"
       ],
       "links": [
         [
@@ -59,6 +61,10 @@
         "public-card-0046",
         "ev3-claim-rus-01",
         "ev3-claim-rus-02",
+        "llc-5500-controlled-group-19",
+        "la-pattern-node-6b3ca39999fcd3",
+        "llc-mcconnell-southeast-holding",
+        "r-wmc",
         "r-kpl",
         "r-kpl2",
         "r-ruston-owners",
@@ -164,6 +170,13 @@
         "model-hold-cs",
         "model-kpl-cc",
         "model-hold-cc",
+        "llc26-e-lasalle-group19",
+        "llc26-e-group19-csg",
+        "llc26-e-group19-commissary",
+        "llc26-e-group19-foundation",
+        "llc26-e-kpl-foundation",
+        "llc26-e-wmc-foundation",
+        "llc26-e-msh-foundation",
         "route-kpl--cs",
         "route-kpl--kpl2",
         "route-kpl2--cc",
@@ -281,6 +294,10 @@
         "public-card-0046",
         "ev3-claim-rus-01",
         "ev3-claim-rus-02",
+        "llc-5500-controlled-group-19",
+        "la-pattern-node-6b3ca39999fcd3",
+        "llc-mcconnell-southeast-holding",
+        "r-wmc",
         "r-kpl",
         "r-kpl2",
         "r-ruston-owners",
@@ -386,6 +403,13 @@
         "model-hold-cs",
         "model-kpl-cc",
         "model-hold-cc",
+        "llc26-e-lasalle-group19",
+        "llc26-e-group19-csg",
+        "llc26-e-group19-commissary",
+        "llc26-e-group19-foundation",
+        "llc26-e-kpl-foundation",
+        "llc26-e-wmc-foundation",
+        "llc26-e-msh-foundation",
         "route-kpl--cs",
         "route-kpl--kpl2",
         "route-kpl2--cc",
@@ -523,6 +547,8 @@
           "gap26-edge-ec1aef3ddc2eb2e5"
         ],
         "entity_structure": [
+          "llc26-e-lasalle-group19",
+          "llc26-e-group19-foundation",
           "route-lmc--office",
           "route-west--office",
           "route-cc--office",
@@ -582,6 +608,8 @@
           "model-hold-cs",
           "model-kpl-cc",
           "model-hold-cc",
+          "llc26-e-group19-csg",
+          "llc26-e-group19-commissary",
           "route-kpl--cs",
           "route-kpl2--cc",
           "route-hold--ruston-owners",
@@ -597,6 +625,9 @@
           "route-billy--cc"
         ],
         "reported_payment": [
+          "llc26-e-kpl-foundation",
+          "llc26-e-wmc-foundation",
+          "llc26-e-msh-foundation",
           "PR-7cae02063ae5",
           "PR-9a6b483d5d34",
           "PR-dd2be041454d",
@@ -657,7 +688,9 @@
         "JACKSON-SPONSOR",
         "FED-CLUSTER-FEE",
         "pargap-20261207-unionfour",
-        "CAMP57-INVOICES"
+        "CAMP57-INVOICES",
+        "LASALLE-5500-GROUP",
+        "BASTILLE-990PF-FLOWS"
       ],
       "links": [
         [
@@ -684,6 +717,13 @@
         "model-richwood-facility",
         "model-richwood-food-2024",
         "model-richwood-jailatm",
+        "llc-5500-controlled-group-19",
+        "llc-correct-med-affiliate",
+        "llc-5500-guaranty-delhi-trust",
+        "llc-5500-contractors-sca-plan",
+        "llc-ice-idv-lasalle-v-0049",
+        "la-pattern-node-2d5d09d7d5aaac",
+        "llc-fcc-sec-homewav-csg-2026",
         "public-card-0065",
         "public-card-0041",
         "mechanism-llc-fees",
@@ -742,7 +782,6 @@
         "pargap-20261207-christian-housing",
         "prv2-node-2ffad78406d1d3",
         "public-card-0011",
-        "la-pattern-node-2d5d09d7d5aaac",
         "gov26-ice-funding",
         "gov26-gohsep",
         "public-card-0060",
@@ -773,6 +812,15 @@
         "model-hold-cs",
         "model-kpl-cc",
         "model-hold-cc",
+        "llc26-e-lasalle-group19",
+        "llc26-e-group19-csg",
+        "llc26-e-group19-commissary",
+        "llc26-e-group19-med",
+        "llc26-e-med-richwood",
+        "llc26-e-lasalle-plan501",
+        "llc26-e-lasalle-scaplan",
+        "llc26-e-group19-icev",
+        "llc26-e-homewav-fccsec",
         "public-edge-0096",
         "mechanism-llc-fees-0",
         "public-edge-0066",
@@ -869,6 +917,13 @@
         "model-richwood-facility",
         "model-richwood-food-2024",
         "model-richwood-jailatm",
+        "llc-5500-controlled-group-19",
+        "llc-correct-med-affiliate",
+        "llc-5500-guaranty-delhi-trust",
+        "llc-5500-contractors-sca-plan",
+        "llc-ice-idv-lasalle-v-0049",
+        "la-pattern-node-2d5d09d7d5aaac",
+        "llc-fcc-sec-homewav-csg-2026",
         "public-card-0065",
         "public-card-0041",
         "mechanism-llc-fees",
@@ -927,7 +982,6 @@
         "pargap-20261207-christian-housing",
         "prv2-node-2ffad78406d1d3",
         "public-card-0011",
-        "la-pattern-node-2d5d09d7d5aaac",
         "gov26-ice-funding",
         "gov26-gohsep",
         "public-card-0060",
@@ -958,6 +1012,15 @@
         "model-hold-cs",
         "model-kpl-cc",
         "model-hold-cc",
+        "llc26-e-lasalle-group19",
+        "llc26-e-group19-csg",
+        "llc26-e-group19-commissary",
+        "llc26-e-group19-med",
+        "llc26-e-med-richwood",
+        "llc26-e-lasalle-plan501",
+        "llc26-e-lasalle-scaplan",
+        "llc26-e-group19-icev",
+        "llc26-e-homewav-fccsec",
         "public-edge-0096",
         "mechanism-llc-fees-0",
         "public-edge-0066",
@@ -1033,6 +1096,7 @@
       ],
       "typed_edge_ids": {
         "accounting_entry": [
+          "llc26-e-lasalle-plan501",
           "prv2-observation-LA-JACKSON-AUDIT-01",
           "prv2-observation-LA-JACKSON-AUDIT-02",
           "prv2-observation-LA-JACKSON-AUDIT-03",
@@ -1042,6 +1106,7 @@
           "pargap-20261207-christian-rev"
         ],
         "audit_finding": [
+          "llc26-e-lasalle-scaplan",
           "NET-c32d1cb70b88df8e"
         ],
         "authority": [
@@ -1054,6 +1119,7 @@
           "camp57-prr-e-ops-doc"
         ],
         "award": [
+          "llc26-e-group19-icev",
           "camp57-prr-e-ice-to0248"
         ],
         "billing": [
@@ -1096,12 +1162,16 @@
           "pargap-20261207-ter-receipt"
         ],
         "disclosure": [
+          "llc26-e-homewav-fccsec",
           "LA-PFD-PFD26000456A1",
           "LA-PFD-PFD26002984",
           "DISC-481091a0ac575e",
           "DISC-454863610e7088",
           "CL26-E-CLOSE",
           "CL26-NEW-CLOSE"
+        ],
+        "entity_structure": [
+          "llc26-e-lasalle-group19"
         ],
         "executive_direction": [
           "gov26-camp-link-0"
@@ -1138,6 +1208,9 @@
           "model-hold-cs",
           "model-kpl-cc",
           "model-hold-cc",
+          "llc26-e-group19-csg",
+          "llc26-e-group19-commissary",
+          "llc26-e-group19-med",
           "public-edge-0059",
           "public-edge-0060",
           "ev3-claim-link-rus-01",
@@ -1156,6 +1229,7 @@
           "model-richwood-phone",
           "model-richwood-food-24",
           "model-richwood-kiosk",
+          "llc26-e-med-richwood",
           "public-edge-0096",
           "public-edge-0066",
           "LA-JACKSON-FED-AGREEMENT",
@@ -1430,7 +1504,8 @@
         "pargap-20261207-unioncontract",
         "pargap-20261207-unionfour",
         "pargap-20261207-raprent",
-        "CAMP57-INVOICES"
+        "CAMP57-INVOICES",
+        "LASALLE-5500-GROUP"
       ],
       "links": [
         [
@@ -3351,7 +3426,8 @@
         "FED-CLUSTER-FEE",
         "pargap-20261207-rapigsa",
         "pargap-20261207-raprent",
-        "CAMP57-INVOICES"
+        "CAMP57-INVOICES",
+        "BASTILLE-990PF-FLOWS"
       ],
       "links": [
         [
@@ -5045,8 +5121,8 @@
   ],
   "master_view": "00 | Connected economic and legal relationships",
   "graph": {
-    "cards": 6376,
-    "edges": 8902,
+    "cards": 6383,
+    "edges": 8915,
     "views": 534,
     "ledger": 4887
   },

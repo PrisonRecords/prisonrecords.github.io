@@ -10243,3 +10243,16 @@ camp57-prr-e-ops-doc,,,,,,,Governor · ICE / Camp 57,,camp57-prr-ops-iaa,gov26-d
 camp57-prr-e-doc-cea,,,,,,,Governor · ICE / Camp 57,,gov26-doc,public-card-0038,,,,contract_executed
 camp57-prr-e-cea-sacks,,,,,,,Governor · ICE / Camp 57,,public-card-0038,camp57-prr-sack-meals,,,,billing
 camp57-prr-e-cea-gap,,,,,,,Governor · ICE / Camp 57,,public-card-0038,camp57-prr-invoice-gap,,,,gap
+llc26-e-lasalle-group19,,,,,,,M01 | LLC ownership and roles; M02 | Related companies and service relationships,,public-card-0033,llc-5500-controlled-group-19,,,,entity_structure
+llc26-e-group19-csg,,,,,,,M01 | LLC ownership and roles; M02 | Related companies and service relationships,,llc-5500-controlled-group-19,public-card-0048,,,,ownership
+llc26-e-group19-commissary,,,,,,,M01 | LLC ownership and roles; M02 | Related companies and service relationships,,llc-5500-controlled-group-19,public-card-0046,,,,ownership
+llc26-e-group19-med,,,,,,,M02 | Related companies and service relationships,,llc-5500-controlled-group-19,llc-correct-med-affiliate,,,,ownership
+llc26-e-med-richwood,,,,,,,M02 | Related companies and service relationships,,llc-correct-med-affiliate,public-card-0035,,,,service
+llc26-e-group19-foundation,,,,,,,M01 | LLC ownership and roles,,llc-5500-controlled-group-19,la-pattern-node-6b3ca39999fcd3,,,,entity_structure
+llc26-e-kpl-foundation,,,,,,,M01 | LLC ownership and roles,,model-kpl-34906426k,la-pattern-node-6b3ca39999fcd3,,,,reported_payment
+llc26-e-wmc-foundation,,,,,,,M01 | LLC ownership and roles,,r-wmc,la-pattern-node-6b3ca39999fcd3,,,,reported_payment
+llc26-e-msh-foundation,,,,,,,M01 | LLC ownership and roles,,llc-mcconnell-southeast-holding,la-pattern-node-6b3ca39999fcd3,,,,reported_payment
+llc26-e-lasalle-plan501,,,,,,,M02 | Related companies and service relationships,,public-card-0033,llc-5500-guaranty-delhi-trust,,,,accounting_entry
+llc26-e-lasalle-scaplan,,,,,,,M02 | Related companies and service relationships,,public-card-0033,llc-5500-contractors-sca-plan,,,,audit_finding
+llc26-e-group19-icev,,,,,,,M02 | Related companies and service relationships,,llc-5500-controlled-group-19,llc-ice-idv-lasalle-v-0049,,,,award
+llc26-e-homewav-fccsec,,,,,,,M02 | Related companies and service relationships,,la-pattern-node-2d5d09d7d5aaac,llc-fcc-sec-homewav-csg-2026,,,,disclosure

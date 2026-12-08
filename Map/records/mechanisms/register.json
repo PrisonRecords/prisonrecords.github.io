@@ -15,7 +15,7 @@
     "MONITOR": "Check when new data appear.",
     "HOLD": "Resume only on the specified evidence."
   },
-  "entry_count": 54,
+  "entry_count": 56,
   "entries": [
     {
       "id": "CAT-STATE-22-27",
@@ -3379,6 +3379,74 @@
       ],
       "last_review": "2026-12-07",
       "origin": "December 7, 2026 DPS&C Public Records Return"
+    },
+    {
+      "id": "LASALLE-5500-GROUP",
+      "title": "19-entity LaSalle common-control CPA certification, $10.78M Guaranty Bank trust cash & 82-loan EPCRS defect",
+      "chapter": "companies",
+      "scope": "FY2023–2025 DOL EFAST2 Form 5500 filings and attached CPA audits for LaSalle Southwest 401(k) Plan (ACK 20261012130558NAL0002311089001), Plan #501 (ACK 20260710103141NAL0001530112002), and Contractors Retirement Plan (ACK 20261015135455NAL0007712609005)",
+      "checked_scope": "FY2023–2025 DOL EFAST2 Form 5500 filings and attached CPA audits for LaSalle Southwest 401(k) Plan (ACK 20261012130558NAL0002311089001), Plan #501 (ACK 20260710103141NAL0001530112002), and Contractors Retirement Plan (ACK 20261015135455NAL0007712609005)",
+      "observed": "Oct. 12, 2026 CPA Audit Note 1 (signed by Patrick M. Temple; Cochran, Clark, & Thomason) certifies 19 adopting employers—including LaSalle operators, Correct Solutions, Correct Commissary, Correct Med, LaSalle Family Foundation, B.A.S. Construction, BGC Advantage, M&T Property Management, Natchitoches Solutions, and LaSalle Corrections V (holder of ICE Emergency IDV 70CDCR25D00000040)—share common ownership and common control. Plan #501 ($11.84M FY25 employer contributions, 1,454 active workers) holds $10,783,446 in Guaranty Bank & Trust (Delhi, LA) checking ($11.38M uninsured above FDIC limit) and attached a 2024/2023 audit to its July 2026 filing; Contractors Plan ($17.48M assets) Note G discloses 82 loans (~$311k) lacking spousal QJSA consent.",
+      "missing": "Facility-level intercompany invoice ledgers, per-employer contribution breakdowns, and the missing calendar-year 2025 IQPA audit report for Plan #501.",
+      "barrier": "ERISA Form 5500 consolidates participating controlled-group employers at the plan level without itemizing facility-by-facility commercial service margins.",
+      "status": "CONFIRMED",
+      "action": "COMPLETE",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "COMPLETE",
+      "custodian": "U.S. Department of Labor EBSA (EFAST2), Cochran, Clark, & Thomason, and Broussard & Company CPA's LLC",
+      "disclosure_duty": "29 U.S.C. §1024(b) (ERISA public inspection of Form 5500 and attached IQPA audited financial statements) and 26 U.S.C. §6058.",
+      "public_access": "29 U.S.C. §1024(b) (ERISA public inspection of Form 5500 and attached IQPA audited financial statements) and 26 U.S.C. §6058.",
+      "required": "Common-ownership/control boundary closed across all 19 named entities; use separate LLC-FEES and CAMP57-INVOICES tests for facility-level vendor invoices and owner distributions.",
+      "route": "Verified directly from signed Oct. 2026 & July 2026 DOL EFAST2 Form 5500 PDFs.",
+      "map_id": "llc-5500-controlled-group-19",
+      "edge_ids": [
+        "llc26-e-lasalle-group19",
+        "llc26-e-group19-csg",
+        "llc26-e-group19-commissary",
+        "llc26-e-group19-med",
+        "llc26-e-lasalle-plan501",
+        "llc26-e-lasalle-scaplan",
+        "llc26-e-group19-icev"
+      ],
+      "sources": [
+        "https://prisonrecords.github.io/LLCs/Ownership%20and%20management/Public%20filings%20versus%20private%20books/Regulatory%20Filings%202026-12-07/LaSalle-19-Entity-Controlled-Group-20261012.csv",
+        "https://prisonrecords.github.io/LLCs/Ownership%20and%20management/Public%20filings%20versus%20private%20books/Regulatory%20Filings%202026-12-07/DOL-Form5500-Benefit-Plans-Summary.csv",
+        "https://prisonrecords.github.io/LLCs/Ownership%20and%20management/Public%20filings%20versus%20private%20books/Regulatory%20Filings%202026-12-07/FCC-SEC-RECAP-Labor-Footprints-20261207.csv"
+      ],
+      "last_review": "2026-12-07",
+      "origin": "December 7, 2026 DOL EFAST2 Form 5500 & CPA Audit Harvest"
+    },
+    {
+      "id": "BASTILLE-990PF-FLOWS",
+      "title": "LaSalle Family Foundation (Bastille Outreach) $1.85M owner-LLC funding, in-prison payroll & $50k affiliate payable",
+      "chapter": "companies",
+      "scope": "TY2019–TY2025 IRS Form 990-PF returns and Schedule B e-files (ObjectIds 202310209349100301 through 202601359349101045, filed May 15, 2026) for The LaSalle Family Foundation (LA charter 43717798N, renamed Bastille Outreach Aug. 19, 2026)",
+      "checked_scope": "TY2019–TY2025 IRS Form 990-PF returns and Schedule B e-files (ObjectIds 202310209349100301 through 202601359349101045, filed May 15, 2026) for The LaSalle Family Foundation (LA charter 43717798N, renamed Bastille Outreach Aug. 19, 2026)",
+      "observed": "Administered % Payroll Dept at 192 Bastille Ln Ste 200 (Officers: Wesley, William & Clay McConnell, Patrick Temple, Kelsey Phillips, Ryan Horvath; preparer: Cochran, Clark, & Thomason). Schedule B (2020–2025) shows 100% of contributions came from KPL LLC ($775,000 across 2022–25) and WMC Enterprises / McConnell Southeast Holding ($950,000 across 2020–25, plus $125,000 in 2019 = $1,850,000). Across 2022–25 it spent $1,600,130 on internal chaplain/counselor salaries and benefits inside correctional facilities while paying $0 charitable grants in 2024 and 2025 ($12,816 total 2019–25) and booking a $50,000 'DUE TO AFFILIATE' liability.",
+      "missing": "Identity of the counterparty affiliate owed $50,000, Delaware ownership schedule of commercial counterparty 'The LaSalle Family Foundation, LLC' on the July 13, 2026 England Airpark CEA, and TY2026 Form 990-PF following the Aug. 19, 2026 Bastille Outreach rename.",
+      "barrier": "Form 990-PF OtherLiabilitiesSchedule labels the $50,000 balance 'DUE TO AFFILIATE' without naming the specific controlled-group LLC; Delaware does not publish LLC member schedules.",
+      "status": "CONFIRMED",
+      "action": "PURSUE",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "PURSUE",
+      "custodian": "IRS TEOS / ProPublica Nonprofit Explorer, Bastille Outreach (192 Bastille Ln Ste 200), and England Airpark (EEIDD)",
+      "disclosure_duty": "26 U.S.C. §6104(b) & (d) (mandatory public inspection of Form 990-PF, Schedule B contributors, and Form 1023 exemption application) and La. R.S. 44:31 (EEIDD records).",
+      "public_access": "26 U.S.C. §6104(b) & (d) (mandatory public inspection of Form 990-PF, Schedule B contributors, and Form 1023 exemption application) and La. R.S. 44:31 (EEIDD records).",
+      "required": "EEIDD PRR return (sent Dec. 7, 2026) for W-9/remittance bank identity of Delaware's The LaSalle Family Foundation, LLC and 26 U.S.C. §6104(d) Form 1023 inspection of Bastille Outreach.",
+      "route": "Compare EEIDD vendor W-9/TIN against the 501(c)(3) foundation record and inspect TY2026 Form 990-PF upon filing.",
+      "map_id": "la-pattern-node-6b3ca39999fcd3",
+      "edge_ids": [
+        "llc26-e-group19-foundation",
+        "llc26-e-kpl-foundation",
+        "llc26-e-wmc-foundation",
+        "llc26-e-msh-foundation"
+      ],
+      "sources": [
+        "https://prisonrecords.github.io/LLCs/Ownership%20and%20management/Public%20filings%20versus%20private%20books/Regulatory%20Filings%202026-12-07/LaSalle-Family-Foundation-990PF-2019-2025.csv",
+        "https://projects.propublica.org/nonprofits/organizations/844142081"
+      ],
+      "last_review": "2026-12-07",
+      "origin": "December 7, 2026 IRS Form 990-PF & Schedule B e-File Harvest"
     }
   ]
 }
