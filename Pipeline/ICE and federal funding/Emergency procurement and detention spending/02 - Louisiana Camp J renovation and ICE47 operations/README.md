@@ -106,6 +106,20 @@ Sources: [JML 25-084, p.3](https://gov.louisiana.gov/assets/ExecutiveOrders/2025
 
 **Service delivery:** Axios reported that state officials described repairs after the private operator began leasing the facility and that the facility housed detainees; the state remained responsible for repairs, capital improvements and several operating costs. This is evidence of some activity, not independently verified completion or a match to all charges. [Axios report, Jan. 8 2026](https://www.axios.com/local/new-orleans/2026/01/08/angola-prison-ice-facility-cost-immigration).
 
+## Accounting reconciliation — independent check, December 8, 2026
+
+The ten unique state payment documents total **$15,428,097.47**: FY2026 $11,737,362.68 and partial FY2027 $3,690,734.79. Fiscal years are those assigned in the source register, not inferred from posting dates. These are payment-register postings; invoice periods, bank settlement and federal receipts are not established by the register.
+
+The executed CEA, pp. 6–7, requires monthly revenue accounting and state audits (§6.3), a state-managed project-revenue account and remittance within 14 days after receipt from GOHSEP (§6.4), state counter-reimbursements and retention of other revenue for its services/building costs (§6.5), itemized invoices within ten days after each month (§6.6), and supporting expense documents (§6.7). Additional costs need a written amendment (§6.8). This creates a concrete accounting test, not an inference that the difference between the federal and contractor rates is missing money.
+
+**Next reconciliation:** opening balance + federal receipts + contractor reimbursements − remittances − documented state costs − other supported adjustments = closing balance. Match by service period and voucher, not by posting month alone. The unredacted IGSA and funded task order, federal invoices/receipts, the $10M renovation vendor ledger, monthly revenue reports and voucher backup remain the decisive missing records. Unknown amounts are blank, never zero.
+
+- [Transaction-level reconciliation CSV](records/camp57-payment-reconciliation-20261208.csv)
+- [Reproducible accounting audit and source hashes](records/camp57-accounting-audit-20261208.json)
+- [Executed CEA pp. 6–7](https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPS-ICE47-CEA-Executed-20250829.pdf#page=6)
+
+**Español:** Los diez registros estatales suman $15,428,097.47. El acuerdo exige contabilidad mensual, una cuenta administrada por el estado, facturas detalladas y justificantes. Todavía faltan los ingresos federales efectivos, las facturas y la conciliación bancaria. Las partidas desconocidas permanecen en blanco.
+
 ## First unresolved links and decisive records
 
 1. GOHSEP/ICE: exact funded task order 70CDCR25FIGR00248, award date, modifications, unredacted rates, accepted invoices and federal outlays. Explain why the renovation IAA has a July effective date and cites an August base agreement and a funded order whose actual award date remains unknown.

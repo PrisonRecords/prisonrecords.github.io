@@ -1,0 +1,45 @@
+{
+  "baseline": "77daeca55ff0d02b8889f142a8f0427a7fa84346",
+  "source_hashes": {
+    "Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/Camp57 payment document register.csv": "104847fbf98d7fbacabc9536798f6ff016de928efd7d16d865c6fb9cb088515c",
+    "Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/DPS-ICE47-CEA-Executed-20250829.pdf": "a903cbda615590a6fc4903a55eb8fbd26242ee133acdf20eebe12b7f5a12719b",
+    "Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/GOHSEP-DPS-CampJ-Renovations-IAA.pdf": "1feb9708f0434547c02c8d1626c38b4af55419aeddf4484e668fd522cdce4900",
+    "Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/GOHSEP-DPS-CampJ-Operations-IAA.pdf": "8f4278b64d5ca51faf54fd2b871efdcfae326eee4a187029fb08ce987f400b8d",
+    "Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/IGSA-70CDCR25DIG000037-AttachmentB-Redacted.pdf": "cc81821737012ac2345b7242f9bc84af79e193999e8252f01cb1ffe58de25e83",
+    "Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Contracts/DPSC PRR Return 2026-12-07/DPSC-PRR-Return-Inventory-20261207.csv": "c66bf95981937011d3aff065a1d91653667cf2cebc258fa59df19cd31da7081b"
+  },
+  "payment_document_count": 10,
+  "posting_total_usd": "15428097.47",
+  "by_source_fy": {
+    "2026": "11737362.68",
+    "2027": "3690734.79"
+  },
+  "by_posting_month": {
+    "2025-12": "2102065.66",
+    "2026-02": "2359409.56",
+    "2026-04": "2496244.44",
+    "2026-06": "3637387.45",
+    "2026-08": "1142255.57",
+    "2026-09": "1192366.73",
+    "2026-10": "2498368.06"
+  },
+  "cea_text_checks": {
+    "949,000": false,
+    "50,308,064": false,
+    "6.3": false,
+    "6.4": false,
+    "6.5": false,
+    "6.6": false,
+    "6.7": false,
+    "Project Revenue": false
+  },
+  "verification_limit": "Ten unique public payment-register postings recomputed. Original scanned CEA pp. 6-7 visually checked; prior text-layer extraction failed. Actual invoice months, incoming receipts, settlement, state expenses, and downstream distributions remain unknown.",
+  "next_record": "Unredacted federal IGSA, funded order, accepted federal invoices and receipts, operator monthly revenue reports, voucher backup, state counter-reimbursements, renovation payee ledger; source-matched closing balances.",
+  "cea_visual_review": {
+    "pages": [
+      6,
+      7
+    ],
+    "result": "Reviewed actual scanned page images: section 6.1 $50,308,064 conditional maximum; 6.3 monthly accounting and state audits; 6.4 state-managed account and 14 days after GOHSEP receipt; 6.5 reimbursements and state retention of other revenues; 6.6 invoice within 10 days after month-end; 6.7 supporting documentation; 6.8 additional costs require written amendment; 6.11 approved eligible expenses paid by EFT. No new signature authenticity finding."
+  }
+}

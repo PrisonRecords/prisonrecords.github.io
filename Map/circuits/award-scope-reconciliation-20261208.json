@@ -1,0 +1,24 @@
+{
+  "as_of": "2026-12-08",
+  "baseline": "77daeca55ff0d02b8889f142a8f0427a7fa84346",
+  "source": "retained USAspending award sample and local indexed SQLite table",
+  "raw_sample_sha256": "0e052149aa9d0002cb0db665874013d9017e62ee37cdcf5444749b1253bc26c4",
+  "raw_sample_rows": 647,
+  "raw_distinct_award_family_keys": 647,
+  "scopes": {
+    "all_agencies": {
+      "count": 647,
+      "amount_usd": "30587396196.27"
+    },
+    "dhs_doj": {
+      "count": 311,
+      "amount_usd": "19882079162.13"
+    },
+    "ice": {
+      "count": 133,
+      "amount_usd": "11714517120.67"
+    }
+  },
+  "qualification": "Award Amount field, not verified cash outlays, not all detention awards, not a reconciliation to PL 119-21 section 90003. Agency subsets overlap. No appropriation/TAS identifiers were present in the indexed award table. One manually seeded row is separately flagged. No new API retrieval or universal verification asserted.",
+  "public_control": "https://files.gao.gov/reports/GAO-27-108665/index.html"
+}

@@ -1,0 +1,648 @@
+award_id,contractor_family,awarding_agency,awarding_subagency,award_amount_usd,source_basis
+11316018P0003OAS,LEXISNEXIS_RELX,Executive Office of the President,Executive Office of the President,6910482.07,retained API award sample
+11316023P0003OAS,LEXISNEXIS_RELX,Executive Office of the President,Executive Office of the President,5233982.96,retained API award sample
+12314423P0068,ARAMARK,Department of Agriculture,Office of the Chief Financial Officer,45674.10,retained API award sample
+12314426F0126,PALANTIR,Department of Agriculture,Office of the Chief Financial Officer,94687811.42,retained API award sample
+12314426F0217,PALANTIR,Department of Agriculture,Office of the Chief Financial Officer,27921024.00,retained API award sample
+1331L525F13OS0008,LEXISNEXIS_RELX,Department of Commerce,Office of the Secretary,5858351.00,retained API award sample
+1333BJ19F00131001,AKIMA_MVM,Department of Commerce,U.S. Patent and Trademark Office,2665470.86,retained API award sample
+1333BJ19F00132001,LEXISNEXIS_RELX,Department of Commerce,U.S. Patent and Trademark Office,12183436.00,retained API award sample
+1333BJ19F00151003,AKIMA_MVM,Department of Commerce,U.S. Patent and Trademark Office,15579006.04,retained API award sample
+1333BJ19F00151004,AKIMA_MVM,Department of Commerce,U.S. Patent and Trademark Office,1075891.66,retained API award sample
+1333BJ19F00281013,AKIMA_MVM,Department of Commerce,U.S. Patent and Trademark Office,753074.72,retained API award sample
+1333BJ19F01151002,AKIMA_MVM,Department of Commerce,U.S. Patent and Trademark Office,1584314.62,retained API award sample
+1333BJ21C00151002,LEXISNEXIS_RELX,Department of Commerce,U.S. Patent and Trademark Office,912901573.67,retained API award sample
+1333BJ22F00000004,AKIMA_MVM,Department of Commerce,U.S. Patent and Trademark Office,7529646.21,retained API award sample
+1333BJ22F00131001,AKIMA_MVM,Department of Commerce,U.S. Patent and Trademark Office,1154974.16,retained API award sample
+1333BJ23P00150002,AKIMA_MVM,Department of Commerce,U.S. Patent and Trademark Office,3886495.19,retained API award sample
+1333BJ25C00150001,LEXISNEXIS_RELX,Department of Commerce,U.S. Patent and Trademark Office,10125951.81,retained API award sample
+1333BJ25F00012001,LEXISNEXIS_RELX,Department of Commerce,U.S. Patent and Trademark Office,8232563.99,retained API award sample
+140A1218P0013,ARAMARK,Department of the Interior,Bureau of Indian Affairs and Bureau of Indian Education,20548.19,retained API award sample
+140D0425C0060,DEPLOYED_RESOURCES,Department of the Interior,Departmental Offices,1140616.00,retained API award sample
+140F0422C0011,ARAMARK,Department of the Interior,U.S. Fish and Wildlife Service,19566852.97,retained API award sample
+140L3924F0002,TARGET_HOSPITALITY,Department of the Interior,Bureau of Land Management,87719.10,retained API award sample
+140L3924F0056,TARGET_HOSPITALITY,Department of the Interior,Bureau of Land Management,24594.00,retained API award sample
+140L3925P0027,TARGET_HOSPITALITY,Department of the Interior,Bureau of Land Management,74487.00,retained API award sample
+140L3926P0001,TARGET_HOSPITALITY,Department of the Interior,Bureau of Land Management,29263.80,retained API award sample
+140P1523P0034,ARAMARK,Department of the Interior,National Park Service,20990.97,retained API award sample
+140P1524P0016,ARAMARK,Department of the Interior,National Park Service,31850.00,retained API award sample
+140P8522P0020,ARAMARK,Department of the Interior,National Park Service,1119015.50,retained API award sample
+140P8524P0039,ARAMARK,Department of the Interior,National Park Service,886489.12,retained API award sample
+140P8525P0012,ARAMARK,Department of the Interior,National Park Service,1045465.92,retained API award sample
+140P8526C0002,ARAMARK,Department of the Interior,National Park Service,1608046.99,retained API award sample
+15B10923P00000039,SECURUS_VIAPATH,Department of Justice,Federal Prison System / Bureau of Prisons,7800.00,retained API award sample
+15B11423P00000079,SECURUS_VIAPATH,Department of Justice,Federal Prison System / Bureau of Prisons,15600.00,retained API award sample
+15B11424P00000065,SECURUS_VIAPATH,Department of Justice,Federal Prison System / Bureau of Prisons,7800.00,retained API award sample
+15B11425P00000116,SECURUS_VIAPATH,Department of Justice,Federal Prison System / Bureau of Prisons,4573.15,retained API award sample
+15B30224P00000111,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,1943137.70,retained API award sample
+15B30224P00000112,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2365939.52,retained API award sample
+15B30225P00000079,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2050799.77,retained API award sample
+15B30225P00000230,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2264706.60,retained API award sample
+15B30225P00000235,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2492854.84,retained API award sample
+15B30225P00000243,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2876144.44,retained API award sample
+15B30225P00000265,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,1954788.32,retained API award sample
+15B30225P00000339,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,1932912.53,retained API award sample
+15B30226P00000001,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2418373.59,retained API award sample
+15B30226P00000077,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2589630.36,retained API award sample
+15B30226P00000099,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2020227.61,retained API award sample
+15B30226P00000101,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,3325057.55,retained API award sample
+15B30226P00000175,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2074428.88,retained API award sample
+15B30226P00000177,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2846360.59,retained API award sample
+15B30226P00000180,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,3967563.46,retained API award sample
+15B30226P00000183,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,3512966.39,retained API award sample
+15B30226P00000186,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,3401197.11,retained API award sample
+15B30226P00000189,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2990351.80,retained API award sample
+15B30226P00000192,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2940272.74,retained API award sample
+15B30226P00000195,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2177534.83,retained API award sample
+15B30227P00000075,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2600000.00,retained API award sample
+15B30227P00000076,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2600000.00,retained API award sample
+15B30227P00000077,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2600000.00,retained API award sample
+15B40623P00000052,CSI_AVIATION,Department of Justice,Federal Prison System / Bureau of Prisons,38800.00,retained API award sample
+15B40623P00000059,CSI_AVIATION,Department of Justice,Federal Prison System / Bureau of Prisons,36700.00,retained API award sample
+15B40623P00000063,CSI_AVIATION,Department of Justice,Federal Prison System / Bureau of Prisons,43150.00,retained API award sample
+15B40623P00000122,CSI_AVIATION,Department of Justice,Federal Prison System / Bureau of Prisons,14873.00,retained API award sample
+15B40624F00000026,CSI_AVIATION,Department of Justice,Federal Prison System / Bureau of Prisons,23500.00,retained API award sample
+15B40624F00000183,CSI_AVIATION,Department of Justice,Federal Prison System / Bureau of Prisons,14245.00,retained API award sample
+15B40624P00000097,CSI_AVIATION,Department of Justice,Federal Prison System / Bureau of Prisons,33965.00,retained API award sample
+15B40823F00000014,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2340108.72,retained API award sample
+15B41723P00000058,SECURUS_VIAPATH,Department of Justice,Federal Prison System / Bureau of Prisons,15600.00,retained API award sample
+15B41723P00000137,SECURUS_VIAPATH,Department of Justice,Federal Prison System / Bureau of Prisons,15600.00,retained API award sample
+15B41725P00000122,SECURUS_VIAPATH,Department of Justice,Federal Prison System / Bureau of Prisons,11700.00,retained API award sample
+15B50123P00000037,SECURUS_VIAPATH,Department of Justice,Federal Prison System / Bureau of Prisons,5500.00,retained API award sample
+15B50124P00000035,SECURUS_VIAPATH,Department of Justice,Federal Prison System / Bureau of Prisons,0.00,retained API award sample
+15B50324F00000167,CSI_AVIATION,Department of Justice,Federal Prison System / Bureau of Prisons,14934.00,retained API award sample
+15B50325F00000087,CSI_AVIATION,Department of Justice,Federal Prison System / Bureau of Prisons,38775.00,retained API award sample
+15B50723F00000028,CSI_AVIATION,Department of Justice,Federal Prison System / Bureau of Prisons,41940.00,retained API award sample
+15B61625F00000066,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2418638.42,retained API award sample
+15BBR024P00000023,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,3271909.81,retained API award sample
+15BBR024P00000041,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,1944298.46,retained API award sample
+15BBR025P00000035,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,3247844.74,retained API award sample
+15BCTS23F00000099,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,1970908.00,retained API award sample
+15BCTS24F00000080,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2678667.00,retained API award sample
+15BCTS24F00000325,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,6839435.00,retained API award sample
+15BCTS25F00000485,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,10186684.00,retained API award sample
+15BPCC19C00000029,GEO_GROUP,Department of Justice,Federal Prison System / Bureau of Prisons,114668922.82,retained API award sample
+15BPCC22F00000014,CORECIVIC,Department of Justice,Federal Prison System / Bureau of Prisons,39008900.66,retained API award sample
+15BPCC23F00000006,CORECIVIC,Department of Justice,Federal Prison System / Bureau of Prisons,6062836.46,retained API award sample
+15BRRC19FURC10002,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,10199990.73,retained API award sample
+15BRRC21FWRC10001,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,11636979.40,retained API award sample
+15BRRC21FWRE10001,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,14778529.90,retained API award sample
+15BRRC21FWRW10001,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,15838844.85,retained API award sample
+15BRRC22F00000237,CORECIVIC,Department of Justice,Federal Prison System / Bureau of Prisons,14056940.60,retained API award sample
+15BRRC22F00000401,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,44486475.10,retained API award sample
+15BRRC23F00000001,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,49089276.95,retained API award sample
+15BRRC23F00000053,CORECIVIC,Department of Justice,Federal Prison System / Bureau of Prisons,9017668.12,retained API award sample
+15BRRC24F00000036,CORECIVIC,Department of Justice,Federal Prison System / Bureau of Prisons,12716432.66,retained API award sample
+15BRRC24F00000044,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,9424873.27,retained API award sample
+15BRRC24F00000147,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,30769796.86,retained API award sample
+15BRRC24F00000235,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,24693349.95,retained API award sample
+15BRRC25F00000003,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,12269927.74,retained API award sample
+15BRRC25F00000060,CORECIVIC,Department of Justice,Federal Prison System / Bureau of Prisons,12777480.17,retained API award sample
+15BRRC25F00000130,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,55644230.13,retained API award sample
+15BRRC25F00000354,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,13725499.13,retained API award sample
+15BRRC26F00000001,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,60629494.91,retained API award sample
+15BRRC26F00000007,CORECIVIC,Department of Justice,Federal Prison System / Bureau of Prisons,5835481.28,retained API award sample
+15BRRC26F00000039,CORECIVIC,Department of Justice,Federal Prison System / Bureau of Prisons,13992532.03,retained API award sample
+15BRRC26F00000353,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,13400000.00,retained API award sample
+15BRRC27F00000022,CORECIVIC,Department of Justice,Federal Prison System / Bureau of Prisons,16023998.64,retained API award sample
+15DDHQ23F00000882,LEXISNEXIS_RELX,Department of Justice,Drug Enforcement Administration,4217317.83,retained API award sample
+15DDHQ26P00000419,SECURUS_VIAPATH,Department of Justice,Drug Enforcement Administration,2000.00,retained API award sample
+15DDHQ26P00000631,SECURUS_VIAPATH,Department of Justice,Drug Enforcement Administration,2000.00,retained API award sample
+15F06718C0008214,AKIMA_MVM,Department of Justice,Federal Bureau of Investigation,1500088.94,retained API award sample
+15F06724P0000515,ARAMARK,Department of Justice,Federal Bureau of Investigation,33450.00,retained API award sample
+15F06726F0001554,LEXISNEXIS_RELX,Department of Justice,Federal Bureau of Investigation,6442739.00,retained API award sample
+15F06726P0000255,ARAMARK,Department of Justice,Federal Bureau of Investigation,47891.75,retained API award sample
+15JA0518F00000352,AKIMA_MVM,Department of Justice,"Offices, Boards and Divisions",1407253.95,retained API award sample
+15JA0519F00000332,AKIMA_MVM,Department of Justice,"Offices, Boards and Divisions",5286674.05,retained API award sample
+15JPSS20F00000285,LEXISNEXIS_RELX,Department of Justice,"Offices, Boards and Divisions",4084827.08,retained API award sample
+15JPSS20F00001117,LEXISNEXIS_RELX,Department of Justice,"Offices, Boards and Divisions",4388319.04,retained API award sample
+15JPSS22F00000005,LEXISNEXIS_RELX,Department of Justice,"Offices, Boards and Divisions",4576214.00,retained API award sample
+15JPSS22F00000006,LEXISNEXIS_RELX,Department of Justice,"Offices, Boards and Divisions",5970944.00,retained API award sample
+15JPSS23F00000843,LEXISNEXIS_RELX,Department of Justice,"Offices, Boards and Divisions",8148962.40,retained API award sample
+15JPSS23F00000844,LEXISNEXIS_RELX,Department of Justice,"Offices, Boards and Divisions",8148585.52,retained API award sample
+15JPSS23F00000849,LEXISNEXIS_RELX,Department of Justice,"Offices, Boards and Divisions",8207456.62,retained API award sample
+15JPSS25F00000911,PALANTIR,Department of Justice,"Offices, Boards and Divisions",19009762.84,retained API award sample
+15JPSS26C00000280,LEXISNEXIS_RELX,Department of Justice,"Offices, Boards and Divisions",15098078.00,retained API award sample
+15M40022FA3500014,CORECIVIC,Department of Justice,U.S. Marshals Service,33559690.21,retained API award sample
+15M40023FA3500002,GEO_GROUP,Department of Justice,U.S. Marshals Service,54552305.69,retained API award sample
+15M40023FA3500004,CORECIVIC,Department of Justice,U.S. Marshals Service,29427388.61,retained API award sample
+15M40023FA3500005,GEO_GROUP,Department of Justice,U.S. Marshals Service,66149460.33,retained API award sample
+15M40023FA3500029,GEO_GROUP,Department of Justice,U.S. Marshals Service,61162285.08,retained API award sample
+15M40024FA3500002,GEO_GROUP,Department of Justice,U.S. Marshals Service,63207556.03,retained API award sample
+15M40024FA3500003,CORECIVIC,Department of Justice,U.S. Marshals Service,24322916.14,retained API award sample
+15M40025FA3500001,CORECIVIC,Department of Justice,U.S. Marshals Service,30700648.73,retained API award sample
+15M40025FA3500009,GEO_GROUP,Department of Justice,U.S. Marshals Service,56706884.69,retained API award sample
+15M40026FA3500002,GEO_GROUP,Department of Justice,U.S. Marshals Service,57413465.35,retained API award sample
+15M40026FA3500008,CORECIVIC,Department of Justice,U.S. Marshals Service,30428950.51,retained API award sample
+15M40026FA3500014,CORECIVIC,Department of Justice,U.S. Marshals Service,8702978.66,retained API award sample
+15M70121PA3100039,ARAMARK,Department of Justice,U.S. Marshals Service,44831.15,retained API award sample
+1605JE22C0014,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,84708309.83,retained API award sample
+1605JE23C0003,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,42611509.75,retained API award sample
+1605JE24C0010,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,97961394.39,retained API award sample
+1605JW21C0019,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,98037167.26,retained API award sample
+1605JW22C0007,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,72692694.76,retained API award sample
+1605JW22C0009,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,25578424.07,retained API award sample
+1605JW22C0014,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,79186288.04,retained API award sample
+1605JW22C0015,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,121635723.49,retained API award sample
+1605JW24C0002,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,71608859.78,retained API award sample
+1605JW24C0004,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,70221300.70,retained API award sample
+1605JW25C0004,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,19987336.89,retained API award sample
+1630DC17C0013,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,79063394.00,retained API award sample
+1630DC17H0002,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,66753277.64,retained API award sample
+1630DC17H0005,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,102130345.55,retained API award sample
+1630J117C0001,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,39802369.64,retained API award sample
+1630J118C0003,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,86135524.18,retained API award sample
+1630J118C0007,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,62377461.00,retained API award sample
+1630J219C0001,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,137108905.00,retained API award sample
+1630J219C0003,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,67229356.89,retained API award sample
+1630J317C0002,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,106828143.92,retained API award sample
+1630J317C0006,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,53321264.92,retained API award sample
+1630J417C0009,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,147082637.00,retained API award sample
+1630J519C0001,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,103809022.45,retained API award sample
+1630J519C0003,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,80607867.43,retained API award sample
+19AQMM19F3349,LEXISNEXIS_RELX,Department of State,Department of State,4755958.41,retained API award sample
+19AQMM21F3671,LEXISNEXIS_RELX,Department of State,Department of State,3829703.00,retained API award sample
+19AQMM22F7768,PALANTIR,Department of State,Department of State,40064940.00,retained API award sample
+19AQMM23F0826,LEXISNEXIS_RELX,Department of State,Department of State,15291332.86,retained API award sample
+19AQMM24F7490,PALANTIR,Department of State,Department of State,22672919.00,retained API award sample
+19AQMM25F7270,PALANTIR,Department of State,Department of State,22524670.83,retained API award sample
+19AQMM25F7362,PALANTIR,Department of State,Department of State,23632090.20,retained API award sample
+19AQMM26F7166,PALANTIR,Department of State,Department of State,20439958.00,retained API award sample
+19CH5027P2122,ARAMARK,Department of State,Department of State,75539.57,retained API award sample
+19RP3822F1740,SECURUS_VIAPATH,Department of State,Department of State,27001.52,retained API award sample
+19RP3822F1749,SECURUS_VIAPATH,Department of State,Department of State,172713.97,retained API award sample
+19RP3822P0787,SECURUS_VIAPATH,Department of State,Department of State,12392.69,retained API award sample
+19RP3822P1346,SECURUS_VIAPATH,Department of State,Department of State,37166.22,retained API award sample
+19RP3822P1367,SECURUS_VIAPATH,Department of State,Department of State,38448.56,retained API award sample
+19RP3823F1204,SECURUS_VIAPATH,Department of State,Department of State,32163.52,retained API award sample
+19RP3823F1379,SECURUS_VIAPATH,Department of State,Department of State,194320.90,retained API award sample
+19RP3823P1213,SECURUS_VIAPATH,Department of State,Department of State,43253.08,retained API award sample
+19RP3823P1409,SECURUS_VIAPATH,Department of State,Department of State,28931.81,retained API award sample
+19RP3824F1050,SECURUS_VIAPATH,Department of State,Department of State,34713.77,retained API award sample
+19RP3824F1079,SECURUS_VIAPATH,Department of State,Department of State,197954.20,retained API award sample
+19RP3824P1424,SECURUS_VIAPATH,Department of State,Department of State,44645.91,retained API award sample
+19RP3824P1467,SECURUS_VIAPATH,Department of State,Department of State,25698.89,retained API award sample
+19RP3825F0933,SECURUS_VIAPATH,Department of State,Department of State,10794.19,retained API award sample
+19RP3825F0981,SECURUS_VIAPATH,Department of State,Department of State,10662.53,retained API award sample
+19RP3825F1019,SECURUS_VIAPATH,Department of State,Department of State,19856.18,retained API award sample
+19RP3825F1087,SECURUS_VIAPATH,Department of State,Department of State,29439.14,retained API award sample
+19RP3825F1094,SECURUS_VIAPATH,Department of State,Department of State,57027.57,retained API award sample
+19RP3825P1122,SECURUS_VIAPATH,Department of State,Department of State,29403.85,retained API award sample
+19RP3825P1129,SECURUS_VIAPATH,Department of State,Department of State,13050.04,retained API award sample
+19RP3825P1272,SECURUS_VIAPATH,Department of State,Department of State,11517.09,retained API award sample
+19RP3826F0843,SECURUS_VIAPATH,Department of State,Department of State,19228.10,retained API award sample
+19RP3826F0861,SECURUS_VIAPATH,Department of State,Department of State,28808.99,retained API award sample
+19RP3826F0862,SECURUS_VIAPATH,Department of State,Department of State,55223.22,retained API award sample
+19RP3826P1070,SECURUS_VIAPATH,Department of State,Department of State,27830.22,retained API award sample
+2032H519F00270,PALANTIR,Department of the Treasury,Internal Revenue Service,32728532.48,retained API award sample
+205AE926F00100,PALANTIR,Department of the Treasury,Internal Revenue Service,21707685.05,retained API award sample
+2082AA22P00087,ARAMARK,Department of the Treasury,United States Mint,44288.40,retained API award sample
+28321321FDX030295,LEXISNEXIS_RELX,Social Security Administration,Social Security Administration,5113806.46,retained API award sample
+28321322FDX030228,LEXISNEXIS_RELX,Social Security Administration,Social Security Administration,5359513.79,retained API award sample
+28321323FDX030157,LEXISNEXIS_RELX,Social Security Administration,Social Security Administration,5522696.52,retained API award sample
+28321324FDX030240,LEXISNEXIS_RELX,Social Security Administration,Social Security Administration,17202265.40,retained API award sample
+29FTC117G0001,LEXISNEXIS_RELX,Federal Trade Commission,Federal Trade Commission,5218608.00,retained API award sample
+29FTC122C0065,LEXISNEXIS_RELX,Federal Trade Commission,Federal Trade Commission,4399092.00,retained API award sample
+36C10B21F0353,PALANTIR,Department of Veterans Affairs,Department of Veterans Affairs,93288095.85,retained API award sample
+36C10B25F0313,PALANTIR,Department of Veterans Affairs,Department of Veterans Affairs,75412466.95,retained API award sample
+36C10X26C0022,ARAMARK,Department of Veterans Affairs,Department of Veterans Affairs,206330.00,retained API award sample
+36C25220C0057,ARAMARK,Department of Veterans Affairs,Department of Veterans Affairs,42069.24,retained API award sample
+47QMCH22C0001,AKIMA_MVM,General Services Administration,Federal Acquisition Service,380124267.00,retained API award sample
+47QMCH23C0001,AKIMA_MVM,General Services Administration,Federal Acquisition Service,122484897.00,retained API award sample
+47QMCH24C0001,AKIMA_MVM,General Services Administration,Federal Acquisition Service,93499047.00,retained API award sample
+47QPCA24F0002,LEXISNEXIS_RELX,General Services Administration,Federal Acquisition Service,8449260.37,retained API award sample
+47QPCA24F0029,LEXISNEXIS_RELX,General Services Administration,Federal Acquisition Service,5947187.04,retained API award sample
+47QPCA25F0012,LEXISNEXIS_RELX,General Services Administration,Federal Acquisition Service,12560312.88,retained API award sample
+47QPCA26F0002,LEXISNEXIS_RELX,General Services Administration,Federal Acquisition Service,7397441.44,retained API award sample
+47QPCA26F0017,LEXISNEXIS_RELX,General Services Administration,Federal Acquisition Service,10694874.84,retained API award sample
+50310219F0144,LEXISNEXIS_RELX,Securities and Exchange Commission,Securities and Exchange Commission,17035438.90,retained API award sample
+50310224F0089,LEXISNEXIS_RELX,Securities and Exchange Commission,Securities and Exchange Commission,12535200.00,retained API award sample
+693JK424C500005,ARAMARK,Department of Transportation,Immediate Office of the Secretary of Transportation,48657.47,retained API award sample
+693KA921C00009,PALANTIR,Department of Transportation,Federal Aviation Administration,24682089.00,retained API award sample
+70B01C21F00000301,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,132425634.03,retained API award sample
+70B01C21F00000342,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,84763407.58,retained API award sample
+70B01C21F00001097,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,199613578.27,retained API award sample
+70B01C22F00000128,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,74772.00,retained API award sample
+70B01C22F00000349,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,131430.00,retained API award sample
+70B01C22F00000406,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,336991837.54,retained API award sample
+70B01C22F00000711,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,332701522.75,retained API award sample
+70B01C22F00000721,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,263542634.51,retained API award sample
+70B01C22F00000778,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,365335077.82,retained API award sample
+70B01C22F00001073,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,515470.80,retained API award sample
+70B01C23F00000067,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,1260570510.94,retained API award sample
+70B01C23F00000070,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,51068137.20,retained API award sample
+70B01C23F00000312,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,214046891.82,retained API award sample
+70B01C23F00000423,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,34950.00,retained API award sample
+70B01C23F00000468,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,1111711.52,retained API award sample
+70B01C24F00000054,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,224430.00,retained API award sample
+70B01C24F00000097,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,63360.00,retained API award sample
+70B01C24F00000321,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,162000.00,retained API award sample
+70B01C24F00000327,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,67570367.43,retained API award sample
+70B01C24F00000354,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,103732511.65,retained API award sample
+70B01C24F00000416,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,5276326.07,retained API award sample
+70B01C24F00000529,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,77188275.12,retained API award sample
+70B01C24F00000737,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,45711134.16,retained API award sample
+70B01C25F00000010,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,1994535.00,retained API award sample
+70B01C25F00000105,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,14166000.47,retained API award sample
+70B01C25F00000132,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,6647791.41,retained API award sample
+70B01C25F00000152,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,130280.00,retained API award sample
+70B02C23F00000363,ANDURIL,Department of Homeland Security,U.S. Customs and Border Protection,33013825.05,retained API award sample
+70B02C23F00000674,ANDURIL,Department of Homeland Security,U.S. Customs and Border Protection,38030175.00,retained API award sample
+70B02C24F00000395,ANDURIL,Department of Homeland Security,U.S. Customs and Border Protection,50268325.57,retained API award sample
+70B02C24F00000684,ANDURIL,Department of Homeland Security,U.S. Customs and Border Protection,37029942.63,retained API award sample
+70B02C25F00000422,ANDURIL,Department of Homeland Security,U.S. Customs and Border Protection,42066939.56,retained API award sample
+70B02C25F00000662,ANDURIL,Department of Homeland Security,U.S. Customs and Border Protection,44002097.87,retained API award sample
+70B02C25F00000926,ANDURIL,Department of Homeland Security,U.S. Customs and Border Protection,47646857.78,retained API award sample
+70B02C25P00000003,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,87500.00,retained API award sample
+70B02C26F00000035,ANDURIL,Department of Homeland Security,U.S. Customs and Border Protection,362974500.00,retained API award sample
+70B02C26F00000480,ANDURIL,Department of Homeland Security,U.S. Customs and Border Protection,61699632.97,retained API award sample
+70B03C22F00000341,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,87920.24,retained API award sample
+70B03C22F00000430,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,57625026.49,retained API award sample
+70B03C22F00001091,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Customs and Border Protection,6363500.00,retained API award sample
+70B03C24P00000003,ARAMARK,Department of Homeland Security,U.S. Customs and Border Protection,31471.68,retained API award sample
+70B04C23F00000043,LEXISNEXIS_RELX,Department of Homeland Security,U.S. Customs and Border Protection,20516439.27,retained API award sample
+70CDCR18FR0000002,GLOBALX_AIR,Department of Homeland Security,U.S. Immigration and Customs Enforcement,794320929.55,retained API award sample
+70CDCR20C00000001,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,787784042.21,retained API award sample
+70CDCR20FIGR00208,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,49875590.02,retained API award sample
+70CDCR20FR0000008,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,90645214.38,retained API award sample
+70CDCR20FR0000023,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,151182337.45,retained API award sample
+70CDCR21FR0000004,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,110740019.25,retained API award sample
+70CDCR21FR0000018,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,25999896.92,retained API award sample
+70CDCR21FR0000025,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,50049269.75,retained API award sample
+70CDCR21FR0000031,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,4493041.47,retained API award sample
+70CDCR21FR0000038,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,10283156.29,retained API award sample
+70CDCR21FR0000044,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,300396838.93,retained API award sample
+70CDCR21FR0000048,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,21994750.68,retained API award sample
+70CDCR21FR0000049,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,5534566.44,retained API award sample
+70CDCR21FR0000051,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,52818941.99,retained API award sample
+70CDCR21FR0000055,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,38609598.50,retained API award sample
+70CDCR21FR0000063,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,31458038.26,retained API award sample
+70CDCR22FR0000002,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,65941447.91,retained API award sample
+70CDCR22FR0000008,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,73919247.62,retained API award sample
+70CDCR22FR0000009,MTC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,41214863.44,retained API award sample
+70CDCR22FR0000010,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,122464905.00,retained API award sample
+70CDCR22FR0000012,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,52913469.21,retained API award sample
+70CDCR22FR0000016,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,25728828.04,retained API award sample
+70CDCR22FR0000021,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,55071139.25,retained API award sample
+70CDCR22FR0000033,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,22782909.63,retained API award sample
+70CDCR22FR0000034,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,440305597.58,retained API award sample
+70CDCR22FR0000041,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,54162847.22,retained API award sample
+70CDCR22FR0000046,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,39478106.04,retained API award sample
+70CDCR22FR0000056,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,33247208.53,retained API award sample
+70CDCR22P00000026,SECURUS_VIAPATH,Department of Homeland Security,U.S. Immigration and Customs Enforcement,732633.74,retained API award sample
+70CDCR23C00000001,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,8628945.17,retained API award sample
+70CDCR23FR0000002,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,69539507.19,retained API award sample
+70CDCR23FR0000009,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,54862887.20,retained API award sample
+70CDCR23FR0000012,MTC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,43531566.60,retained API award sample
+70CDCR23FR0000014,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,116595853.53,retained API award sample
+70CDCR23FR0000015,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,87937059.32,retained API award sample
+70CDCR23FR0000016,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,2635755.91,retained API award sample
+70CDCR23FR0000019,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,27883908.48,retained API award sample
+70CDCR23FR0000026,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,120377302.86,retained API award sample
+70CDCR23FR0000030,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,16924174.76,retained API award sample
+70CDCR23FR0000035,CSI_AVIATION,Department of Homeland Security,U.S. Immigration and Customs Enforcement,258529725.25,retained API award sample
+70CDCR23FR0000036,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,4792950.69,retained API award sample
+70CDCR23FR0000041,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,23248432.54,retained API award sample
+70CDCR23FR0000042,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,286112087.46,retained API award sample
+70CDCR23FR0000045,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,57272944.90,retained API award sample
+70CDCR23FR0000050,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,55228688.50,retained API award sample
+70CDCR23FR0000051,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,43343652.72,retained API award sample
+70CDCR23FR0000065,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,35424263.20,retained API award sample
+70CDCR24FR0000001,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,56009252.93,retained API award sample
+70CDCR24FR0000003,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,72727938.31,retained API award sample
+70CDCR24FR0000007,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,103696871.68,retained API award sample
+70CDCR24FR0000008,MTC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,45858510.27,retained API award sample
+70CDCR24FR0000010,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,57183778.57,retained API award sample
+70CDCR24FR0000011,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,83367984.37,retained API award sample
+70CDCR24FR0000019,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,31255216.34,retained API award sample
+70CDCR24FR0000024,CSI_AVIATION,Department of Homeland Security,U.S. Immigration and Customs Enforcement,324216615.92,retained API award sample
+70CDCR24FR0000026,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,142022108.11,retained API award sample
+70CDCR24FR0000036,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,6051761.49,retained API award sample
+70CDCR24FR0000037,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,19259520.82,retained API award sample
+70CDCR24FR0000038,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,60523845.63,retained API award sample
+70CDCR24FR0000039,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,24394912.37,retained API award sample
+70CDCR24FR0000049,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,270442488.54,retained API award sample
+70CDCR24FR0000051,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,52488893.00,retained API award sample
+70CDCR24FR0000056,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,61884954.77,retained API award sample
+70CDCR24FR0000065,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,37409835.00,retained API award sample
+70CDCR25FR0000004,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,117430749.50,retained API award sample
+70CDCR25FR0000005,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,59993453.20,retained API award sample
+70CDCR25FR0000009,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,120393306.26,retained API award sample
+70CDCR25FR0000011,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,114347542.62,retained API award sample
+70CDCR25FR0000012,MTC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,46792854.44,retained API award sample
+70CDCR25FR0000013,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,61491466.00,retained API award sample
+70CDCR25FR0000019,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,27851249.83,retained API award sample
+70CDCR25FR0000022,CSI_AVIATION,Department of Homeland Security,U.S. Immigration and Customs Enforcement,562049742.00,retained API award sample
+70CDCR25FR0000026,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,159674812.23,retained API award sample
+70CDCR25FR0000029,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,58637673.24,retained API award sample
+70CDCR25FR0000033,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,9056689.50,retained API award sample
+70CDCR25FR0000039,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,13658622.28,retained API award sample
+70CDCR25FR0000041,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,27602800.00,retained API award sample
+70CDCR25FR0000044,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,6581201.08,retained API award sample
+70CDCR25FR0000049,LASALLE,Department of Homeland Security,U.S. Immigration and Customs Enforcement,250.00,retained API award sample
+70CDCR25FR0000064,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Immigration and Customs Enforcement,250.00,retained API award sample
+70CDCR25FR0000066,TARGET_HOSPITALITY,Department of Homeland Security,U.S. Immigration and Customs Enforcement,250.00,retained API award sample
+70CDCR25FR0000090,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,26171130.40,retained API award sample
+70CDCR25FR0000091,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,63007446.93,retained API award sample
+70CDCR25FR0000095,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,50023999.86,retained API award sample
+70CDCR25FR0000096,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,91860421.00,retained API award sample
+70CDCR25FR0000097,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,60035628.00,retained API award sample
+70CDCR25FR0000110,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,42218256.18,retained API award sample
+70CDCR25FR0000111,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,85103576.30,retained API award sample
+70CDCR25FR0000122,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,112137175.37,retained API award sample
+70CDCR25FR0000123,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,47646574.12,retained API award sample
+70CDCR25FR0000127,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,228516114.69,retained API award sample
+70CDCR25P00000010,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Immigration and Customs Enforcement,7466580.00,retained API award sample
+70CDCR26FC0000001,CSI_AVIATION,Department of Homeland Security,U.S. Immigration and Customs Enforcement,1290404814.91,retained API award sample
+70CDCR26FR0000010,MTC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,41210383.33,retained API award sample
+70CDCR26FR0000028,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,107738200.00,retained API award sample
+70CDCR26FR0000030,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,84654774.95,retained API award sample
+70CDCR26FR0000042,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,77625819.39,retained API award sample
+70CDCR26FR0000050,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,71277826.00,retained API award sample
+70CDCR26FR0000052,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,12446000.00,retained API award sample
+70CDCR26FR0000053,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,182076200.00,retained API award sample
+70CDCR26FR0000055,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,63236838.99,retained API award sample
+70CDCR26FR0000058,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,14085950.00,retained API award sample
+70CDCR26FR0000060,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,8783769.24,retained API award sample
+70CDCR26FR0000069,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,8378302.57,retained API award sample
+70CDCR26FR0000099,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,23493786.00,retained API award sample
+70CDCR26FR0000100,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,2378883.00,retained API award sample
+70CDCR26FR0000101,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,58653711.99,retained API award sample
+70CDCR26FR0000110,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,18564210.00,retained API award sample
+70CDCR26FR0000114,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,9000000.00,retained API award sample
+70CDCR26FR0000118,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,39812137.31,retained API award sample
+70CDCR26FR0000123,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,56601900.00,retained API award sample
+70CDCR26FR0000124,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,4455933.15,retained API award sample
+70CDCR26FR0000131,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,53590841.12,retained API award sample
+70CDCR26FR0000135,MTC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,25808435.00,retained API award sample
+70CDCR27FC0000001,CSI_AVIATION,Department of Homeland Security,U.S. Immigration and Customs Enforcement,277971276.00,retained API award sample
+70CMSD18P00000146,LEXISNEXIS_RELX,Department of Homeland Security,U.S. Immigration and Customs Enforcement,6962280.00,retained API award sample
+70CMSD21C00000001,LEXISNEXIS_RELX,Department of Homeland Security,U.S. Immigration and Customs Enforcement,24509116.00,retained API award sample
+70CMSD23C00000004,LEXISNEXIS_RELX,Department of Homeland Security,U.S. Immigration and Customs Enforcement,6979167.12,retained API award sample
+70CMSD27P00000004,DEPLOYED_RESOURCES,Department of Homeland Security,U.S. Immigration and Customs Enforcement,139400.00,retained API award sample
+70CTD019C00000001,PALANTIR,Department of Homeland Security,U.S. Immigration and Customs Enforcement,37839725.17,retained API award sample
+70CTD019FR0000268,PALANTIR,Department of Homeland Security,U.S. Immigration and Customs Enforcement,43565619.03,retained API award sample
+70CTD022FR0000170,PALANTIR,Department of Homeland Security,U.S. Immigration and Customs Enforcement,170765322.37,retained API award sample
+70CTD026FC0000012,PALANTIR,Department of Homeland Security,U.S. Immigration and Customs Enforcement,86271599.30,retained API award sample
+70CTD026FC0000018,PALANTIR,Department of Homeland Security,U.S. Immigration and Customs Enforcement,45848616.80,retained API award sample
+70FB7023F00000090,CSI_AVIATION,Department of Homeland Security,Federal Emergency Management Agency,650000.00,retained API award sample
+70FB7023F00000131,CSI_AVIATION,Department of Homeland Security,Federal Emergency Management Agency,387500.00,retained API award sample
+70FB7024F00000100,LEXISNEXIS_RELX,Department of Homeland Security,Federal Emergency Management Agency,4019190.13,retained API award sample
+70FB7024F00000121,CSI_AVIATION,Department of Homeland Security,Federal Emergency Management Agency,52131.00,retained API award sample
+70FB7025F00000002,CSI_AVIATION,Department of Homeland Security,Federal Emergency Management Agency,875532.00,retained API award sample
+70FB7025F00000014,CSI_AVIATION,Department of Homeland Security,Federal Emergency Management Agency,787500.00,retained API award sample
+70FB7025F00000026,CSI_AVIATION,Department of Homeland Security,Federal Emergency Management Agency,488660.00,retained API award sample
+70FBR422F00000104,DEPLOYED_RESOURCES,Department of Homeland Security,Federal Emergency Management Agency,16811218.42,retained API award sample
+70FBR423F00000057,DEPLOYED_RESOURCES,Department of Homeland Security,Federal Emergency Management Agency,723180.30,retained API award sample
+70FBR425F00000025,DEPLOYED_RESOURCES,Department of Homeland Security,Federal Emergency Management Agency,1099751.80,retained API award sample
+70RCSJ26FC0000028,PALANTIR,Department of Homeland Security,Office of Procurement Operations,32106349.78,retained API award sample
+70SBUR25F00000065,LEXISNEXIS_RELX,Department of Homeland Security,U.S. Citizenship and Immigration Services,5434485.00,retained API award sample
+70US0926F2GSA2288,LEXISNEXIS_RELX,Department of Homeland Security,U.S. Secret Service,7402710.18,retained API award sample
+70US0926F2GSA2328,PALANTIR,Department of Homeland Security,U.S. Secret Service,18653251.80,retained API award sample
+70Z02824FMIAM0040,CSI_AVIATION,Department of Homeland Security,U.S. Coast Guard,209641.10,retained API award sample
+70Z08420FBB700800,CSI_AVIATION,Department of Homeland Security,U.S. Coast Guard,1245813.55,retained API award sample
+7571MN26C00028,DEPLOYED_RESOURCES,Department of Health and Human Services,Office of the Assistant Secretary for Financial Resources,2645119.00,retained API award sample
+75A50118F33030,CSI_AVIATION,Department of Health and Human Services,Office of Assistant Secretary for Preparedness and Response,15338.71,retained API award sample
+75ACF121C00023,AKIMA_MVM,Department of Health and Human Services,Administration for Children and Families,369516064.71,retained API award sample
+75ACF121P00006,DEPLOYED_RESOURCES,Department of Health and Human Services,Administration for Children and Families,273676996.00,retained API award sample
+75ACF122C00004,AKIMA_MVM,Department of Health and Human Services,Administration for Children and Families,116972465.00,retained API award sample
+75ACF122F59001,DEPLOYED_RESOURCES,Department of Health and Human Services,Office of the Assistant Secretary for Financial Resources,39338956.80,retained API award sample
+75ACF122F59002,DEPLOYED_RESOURCES,Department of Health and Human Services,Office of the Assistant Secretary for Financial Resources,30070.71,retained API award sample
+75ACF123F59003,DEPLOYED_RESOURCES,Department of Health and Human Services,Office of the Assistant Secretary for Administration,48029803.31,retained API award sample
+75D30123P15897,LEXISNEXIS_RELX,Department of Health and Human Services,Centers for Disease Control and Prevention,6640528.55,retained API award sample
+75F40121F80001,PALANTIR,Department of Health and Human Services,Food and Drug Administration,48154420.02,retained API award sample
+75H71222P00009,ARAMARK,Department of Health and Human Services,Indian Health Service,44270.67,retained API award sample
+75N90022F00001,ARAMARK,Department of Health and Human Services,National Institutes of Health,672384.27,retained API award sample
+75N90023F00001,ARAMARK,Department of Health and Human Services,National Institutes of Health,150000.00,retained API award sample
+75N90023F00002,ARAMARK,Department of Health and Human Services,National Institutes of Health,75000.00,retained API award sample
+75N90023F00003,ARAMARK,Department of Health and Human Services,National Institutes of Health,75000.00,retained API award sample
+75N91018F00002,ARAMARK,Department of Health and Human Services,National Institutes of Health,22340.07,retained API award sample
+75N92A23F00002,ARAMARK,Department of Health and Human Services,National Institutes of Health,28737.90,retained API award sample
+75N92A23F00003,ARAMARK,Department of Health and Human Services,National Institutes of Health,27455.66,retained API award sample
+75N92A23F00004,ARAMARK,Department of Health and Human Services,National Institutes of Health,23478.56,retained API award sample
+75N92A23F00005,ARAMARK,Department of Health and Human Services,National Institutes of Health,23681.04,retained API award sample
+75N92A23F00006,ARAMARK,Department of Health and Human Services,National Institutes of Health,22497.96,retained API award sample
+75N92A23F00007,ARAMARK,Department of Health and Human Services,National Institutes of Health,31938.98,retained API award sample
+75N92A23F00008,ARAMARK,Department of Health and Human Services,National Institutes of Health,27494.29,retained API award sample
+75N92A24F00001,ARAMARK,Department of Health and Human Services,National Institutes of Health,26618.66,retained API award sample
+75N95024F00003,PALANTIR,Department of Health and Human Services,National Institutes of Health,20372013.33,retained API award sample
+75P00125F37006,PALANTIR,Department of Health and Human Services,Office of the Assistant Secretary for Financial Resources,19778616.00,retained API award sample
+80MSFC26F0010,PALANTIR,National Aeronautics and Space Administration,National Aeronautics and Space Administration,27516722.65,retained API award sample
+89233119FNA400206,CSI_AVIATION,Department of Energy,Department of Energy,239196.00,retained API award sample
+89233121FNA400352,PALANTIR,Department of Energy,Department of Energy,90967788.61,retained API award sample
+89233124CNA000369,CSI_AVIATION,Department of Energy,Department of Energy,840776.00,retained API award sample
+89233126FNA400748,ANDURIL,Department of Energy,Department of Energy,13864074.40,retained API award sample
+DJB200SRE10014,MEDICAL_VENDORS,Department of Justice,Federal Prison System / Bureau of Prisons,2006149.77,retained API award sample
+DJF171200D0003021,PALANTIR,Department of Justice,Federal Bureau of Investigation,30292091.00,retained API award sample
+DJJODT5C0003,CORECIVIC,Department of Justice,U.S. Marshals Service,313369467.99,retained API award sample
+DJJODT7C0003,GEO_GROUP,Department of Justice,U.S. Marshals Service,811355480.94,retained API award sample
+DJJODT8C0001,CORECIVIC,Department of Justice,U.S. Marshals Service,566806118.25,retained API award sample
+DJJODT8C0005,GEO_GROUP,Department of Justice,U.S. Marshals Service,568055447.37,retained API award sample
+DJJODT9C0004,MTC,Department of Justice,U.S. Marshals Service,16074976.83,retained API award sample
+DJODT10C0001,CORECIVIC,Department of Justice,U.S. Marshals Service,45144546.97,retained API award sample
+DOC56PAPT1500569,AKIMA_MVM,Department of Commerce,U.S. Patent and Trademark Office,1106021.84,retained API award sample
+DOLETA15C0036,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,19026024.00,retained API award sample
+DOLETA15C0042,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,50722770.00,retained API award sample
+DOLETA15C0076,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,16861065.00,retained API award sample
+DOLETA15H0007,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,82587738.00,retained API award sample
+DOLETA16C0003,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,47398152.00,retained API award sample
+DOLETA16C0028,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,41325862.00,retained API award sample
+DOLETA16C0049,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,78088200.00,retained API award sample
+DOLETA17C0035,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,32965612.51,retained API award sample
+DOLETA17C0036,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,16951239.25,retained API award sample
+DOLJ07SA00002,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,79630278.00,retained API award sample
+DOLJ11F6TX018,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,220108334.00,retained API award sample
+DOLJ11PA00004,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,24276910.00,retained API award sample
+DOLJ11PA00005,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,36012695.11,retained API award sample
+DOLJ11SA00002,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,59281846.00,retained API award sample
+DOLJ11SA00010,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,84964831.00,retained API award sample
+DOLJ11SA00012,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,81944710.00,retained API award sample
+DOLJ12RA00036,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,41618834.05,retained API award sample
+DOLJ141A22161,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,17108071.00,retained API award sample
+DOLJ141A22177,MTC,Department of Labor,Office of the Assistant Secretary for Administration and Management,20658905.00,retained API award sample
+FA228023C0007,ANDURIL,Department of Defense,Department of the Air Force,17721000.00,retained API award sample
+FA228025F0035,ANDURIL,Department of Defense,Department of the Air Force,19425000.00,retained API award sample
+FA330020C0022,LEXISNEXIS_RELX,Department of Defense,Department of the Air Force,5491974.40,retained API award sample
+FA440716C0002,ARAMARK,Department of Defense,Department of the Air Force,45961.62,retained API award sample
+FA440723P0014,ARAMARK,Department of Defense,Department of the Air Force,32198.12,retained API award sample
+FA440724P0007,ARAMARK,Department of Defense,Department of the Air Force,50288.55,retained API award sample
+FA520917P0170,ARAMARK,Department of Defense,Department of the Air Force,99047.09,retained API award sample
+FA714624C0030,PALANTIR,Department of Defense,Department of the Air Force,21176330.00,retained API award sample
+FA714625C0037,PALANTIR,Department of Defense,Department of the Air Force,52843655.63,retained API award sample
+FA862023C4002,ANDURIL,Department of Defense,Department of the Air Force,13600014.00,retained API award sample
+FA880621C0010,PALANTIR,Department of Defense,Department of the Air Force,195724055.50,retained API award sample
+FA880623C0001,PALANTIR,Department of Defense,Department of the Air Force,85208358.36,retained API award sample
+FA880623C0002,PALANTIR,Department of Defense,Department of the Air Force,130042463.00,retained API award sample
+FA880623C0003,PALANTIR,Department of Defense,Department of the Air Force,24000000.00,retained API award sample
+FA880625FB009,PALANTIR,Department of Defense,Department of the Air Force,122224386.20,retained API award sample
+FA880625FB011,PALANTIR,Department of Defense,Department of the Air Force,76110311.25,retained API award sample
+FA882024FB003,ANDURIL,Department of Defense,Department of the Air Force,27864366.23,retained API award sample
+FA882321C0002,ANDURIL,Department of Defense,Department of the Air Force,33586934.00,retained API award sample
+H9229526FE002,DEPLOYED_RESOURCES,Department of Defense,U.S. Special Operations Command,2390384.41,retained API award sample
+H9240223F0014,ANDURIL,Department of Defense,U.S. Special Operations Command,12500000.00,retained API award sample
+H9240224F0002,ANDURIL,Department of Defense,U.S. Special Operations Command,19582177.00,retained API award sample
+H9240224F0014,ANDURIL,Department of Defense,U.S. Special Operations Command,17237731.20,retained API award sample
+H9240224F0042,ANDURIL,Department of Defense,U.S. Special Operations Command,20375899.00,retained API award sample
+H9240224F0044,ANDURIL,Department of Defense,U.S. Special Operations Command,62572104.40,retained API award sample
+H9240224F0055,ANDURIL,Department of Defense,U.S. Special Operations Command,20917455.21,retained API award sample
+H9240224F0057,ANDURIL,Department of Defense,U.S. Special Operations Command,249978466.39,retained API award sample
+H9240225F0002,ANDURIL,Department of Defense,U.S. Special Operations Command,19653457.03,retained API award sample
+H9240225F0005,ANDURIL,Department of Defense,U.S. Special Operations Command,18538268.42,retained API award sample
+H9240225F0009,ANDURIL,Department of Defense,U.S. Special Operations Command,19202461.05,retained API award sample
+H9240225FE003,ANDURIL,Department of Defense,U.S. Special Operations Command,13018232.85,retained API award sample
+H9240225FE017,ANDURIL,Department of Defense,U.S. Special Operations Command,41406340.40,retained API award sample
+H9240225FE022,ANDURIL,Department of Defense,U.S. Special Operations Command,14158924.00,retained API award sample
+H9240225FE024,ANDURIL,Department of Defense,U.S. Special Operations Command,29181978.00,retained API award sample
+H9240225FE031,ANDURIL,Department of Defense,U.S. Special Operations Command,13278763.70,retained API award sample
+H9240226FE002,ANDURIL,Department of Defense,U.S. Special Operations Command,13179159.00,retained API award sample
+H9240226FE009,ANDURIL,Department of Defense,U.S. Special Operations Command,16981160.00,retained API award sample
+H9240226FE027,ANDURIL,Department of Defense,U.S. Special Operations Command,85785300.00,retained API award sample
+H9240226FE032,ANDURIL,Department of Defense,U.S. Special Operations Command,44961797.00,retained API award sample
+H9240226FE039,ANDURIL,Department of Defense,U.S. Special Operations Command,36900000.00,retained API award sample
+H9240226FE044,ANDURIL,Department of Defense,U.S. Special Operations Command,32943828.00,retained API award sample
+H9240226FE045,ANDURIL,Department of Defense,U.S. Special Operations Command,14863823.00,retained API award sample
+HHSO10033001,CSI_AVIATION,Department of Health and Human Services,Office of Assistant Secretary for Preparedness and Response,122291.00,retained API award sample
+HHSO10033002,CSI_AVIATION,Department of Health and Human Services,Office of Assistant Secretary for Preparedness and Response,21221.00,retained API award sample
+HHSO10033003,CSI_AVIATION,Department of Health and Human Services,Office of Assistant Secretary for Preparedness and Response,8932.00,retained API award sample
+HHSO10033006,CSI_AVIATION,Department of Health and Human Services,Office of Assistant Secretary for Preparedness and Response,5136.00,retained API award sample
+HHSO10033007,CSI_AVIATION,Department of Health and Human Services,Office of Assistant Secretary for Preparedness and Response,14519.50,retained API award sample
+HHSO10033008,CSI_AVIATION,Department of Health and Human Services,Office of Assistant Secretary for Preparedness and Response,21127.00,retained API award sample
+HHSO10033011,CSI_AVIATION,Department of Health and Human Services,Office of Assistant Secretary for Preparedness and Response,18000.00,retained API award sample
+HHSO10033027,CSI_AVIATION,Department of Health and Human Services,Office of Assistant Secretary for Preparedness and Response,18156.00,retained API award sample
+HHSO10033030,CSI_AVIATION,Department of Health and Human Services,Office of Assistant Secretary for Preparedness and Response,4935.00,retained API award sample
+HQC00522F0011,ARAMARK,Department of Defense,Defense Commissary Agency,152234.62,retained API award sample
+HQC00523F0005,ARAMARK,Department of Defense,Defense Commissary Agency,154825.00,retained API award sample
+HQC00524F0044,ARAMARK,Department of Defense,Defense Commissary Agency,76292.31,retained API award sample
+HS002119F0009,LEXISNEXIS_RELX,Department of Defense,Defense Counterintelligence and Security Agency,44670231.64,retained API award sample
+HS002124F0006,LEXISNEXIS_RELX,Department of Defense,Defense Counterintelligence and Security Agency,20144196.00,retained API award sample
+HS002124F0071,PALANTIR,Department of Defense,Defense Counterintelligence and Security Agency,24891748.35,retained API award sample
+HS002126FE018,LEXISNEXIS_RELX,Department of Defense,Defense Counterintelligence and Security Agency,8193339.40,retained API award sample
+HSCECR11F00022,CSI_AVIATION,Department of Homeland Security,U.S. Immigration and Customs Enforcement,47900143.07,retained API award sample
+HSCECR11F00024,CSI_AVIATION,Department of Homeland Security,U.S. Immigration and Customs Enforcement,27713227.57,retained API award sample
+HSCEDM11F00017,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,2813282.45,retained API award sample
+HSCEDM12F00005,CORECIVIC,Department of Homeland Security,U.S. Immigration and Customs Enforcement,12799093.62,retained API award sample
+HSCEDM14J00035,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,19862146.14,retained API award sample
+HSCEDM15F00037,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,2963131.16,retained API award sample
+HSCEDM16F00008,AKIMA_MVM,Department of Homeland Security,U.S. Immigration and Customs Enforcement,2936293.39,retained API award sample
+HSCEDM16J00052,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,61117009.31,retained API award sample
+HSCEDM17J00032,GEO_GROUP,Department of Homeland Security,U.S. Immigration and Customs Enforcement,65718510.49,retained API award sample
+HSCG8416CAA1441,ARAMARK,Department of Homeland Security,U.S. Coast Guard,31931880.96,retained API award sample
+HSFE4017C0001,ARAMARK,Department of Homeland Security,Federal Emergency Management Agency,1226392.00,retained API award sample
+HSFE7017J0229,CSI_AVIATION,Department of Homeland Security,Federal Emergency Management Agency,200006.23,retained API award sample
+HSFE7017J0278,CSI_AVIATION,Department of Homeland Security,Federal Emergency Management Agency,1595198.61,retained API award sample
+HSFE8017J0360,DEPLOYED_RESOURCES,Department of Homeland Security,Federal Emergency Management Agency,0.00,retained API award sample
+HSHQE214J00004,AKIMA_MVM,Department of Homeland Security,Office of Procurement Operations,2389450.79,retained API award sample
+HTC71119F1565,CSI_AVIATION,Department of Defense,USTRANSCOM,1466424.43,retained API award sample
+HTC71120F1322,CSI_AVIATION,Department of Defense,USTRANSCOM,8097718.36,retained API award sample
+HTC71123F2195,CSI_AVIATION,Department of Defense,USTRANSCOM,40886.00,retained API award sample
+HTC71123F3468,CSI_AVIATION,Department of Defense,USTRANSCOM,38389.44,retained API award sample
+HTC71123FC030,CSI_AVIATION,Department of Defense,USTRANSCOM,8188864.00,retained API award sample
+HTC71124F2721,GLOBALX_AIR,Department of Defense,USTRANSCOM,117750.00,retained API award sample
+HTC71124F2806,GLOBALX_AIR,Department of Defense,USTRANSCOM,139500.00,retained API award sample
+HTC71124F2830,GLOBALX_AIR,Department of Defense,USTRANSCOM,124000.00,retained API award sample
+HTC71124F2902,GLOBALX_AIR,Department of Defense,USTRANSCOM,103000.00,retained API award sample
+HTC71124F2970,GLOBALX_AIR,Department of Defense,USTRANSCOM,109200.00,retained API award sample
+HTC71124F2971,GLOBALX_AIR,Department of Defense,USTRANSCOM,228504.00,retained API award sample
+HTC71124F2994,GLOBALX_AIR,Department of Defense,USTRANSCOM,123400.00,retained API award sample
+HTC71124F3021,GLOBALX_AIR,Department of Defense,USTRANSCOM,179000.00,retained API award sample
+HTC71124F3063,GLOBALX_AIR,Department of Defense,USTRANSCOM,133345.00,retained API award sample
+HTC71124F3067,GLOBALX_AIR,Department of Defense,USTRANSCOM,195000.00,retained API award sample
+HTC71124F3109,GLOBALX_AIR,Department of Defense,USTRANSCOM,108000.00,retained API award sample
+HTC71124F3199,GLOBALX_AIR,Department of Defense,USTRANSCOM,115649.05,retained API award sample
+HTC71124F3200,GLOBALX_AIR,Department of Defense,USTRANSCOM,104813.95,retained API award sample
+HTC71124F3203,GLOBALX_AIR,Department of Defense,USTRANSCOM,115649.05,retained API award sample
+HTC71124F3229,GLOBALX_AIR,Department of Defense,USTRANSCOM,133500.00,retained API award sample
+HTC71124FC005,CSI_AVIATION,Department of Defense,USTRANSCOM,6192151.59,retained API award sample
+HTC71125CE122,CSI_AVIATION,Department of Defense,USTRANSCOM,2801479.36,retained API award sample
+HTC71125F1036,GLOBALX_AIR,Department of Defense,USTRANSCOM,503000.00,retained API award sample
+HTC71125F1123,GLOBALX_AIR,Department of Defense,USTRANSCOM,120688.00,retained API award sample
+HTC71125F1199,GLOBALX_AIR,Department of Defense,USTRANSCOM,179819.00,retained API award sample
+HTC71125F1405,GLOBALX_AIR,Department of Defense,USTRANSCOM,98970.50,retained API award sample
+HTC71125F1727,GLOBALX_AIR,Department of Defense,USTRANSCOM,111962.00,retained API award sample
+HTC71125F1729,GLOBALX_AIR,Department of Defense,USTRANSCOM,141817.00,retained API award sample
+HTC71125F1848,GLOBALX_AIR,Department of Defense,USTRANSCOM,120000.00,retained API award sample
+HTC71125F1955,GLOBALX_AIR,Department of Defense,USTRANSCOM,101072.60,retained API award sample
+HTC71125F2039,GLOBALX_AIR,Department of Defense,USTRANSCOM,247164.00,retained API award sample
+HTC71125F2123,GLOBALX_AIR,Department of Defense,USTRANSCOM,149000.00,retained API award sample
+HTC71125F2142,GLOBALX_AIR,Department of Defense,USTRANSCOM,685851.13,retained API award sample
+HTC71125F2148,GLOBALX_AIR,Department of Defense,USTRANSCOM,645000.00,retained API award sample
+HTC71125F2465,GLOBALX_AIR,Department of Defense,USTRANSCOM,310000.00,retained API award sample
+HTC71125F2575,GLOBALX_AIR,Department of Defense,USTRANSCOM,310000.00,retained API award sample
+HTC71125F2597,GLOBALX_AIR,Department of Defense,USTRANSCOM,117828.00,retained API award sample
+HTC71125P0001,CSI_AVIATION,Department of Defense,USTRANSCOM,22332.72,retained API award sample
+HTC71125P0002,CSI_AVIATION,Department of Defense,USTRANSCOM,47665.44,retained API award sample
+HTC71125P0005,CSI_AVIATION,Department of Defense,USTRANSCOM,47665.44,retained API award sample
+HTC71126F1036,GLOBALX_AIR,Department of Defense,USTRANSCOM,203000.00,retained API award sample
+HTC71126F1044,GLOBALX_AIR,Department of Defense,USTRANSCOM,225880.50,retained API award sample
+HTC71126F1165,GLOBALX_AIR,Department of Defense,USTRANSCOM,99400.00,retained API award sample
+HTC71126F1172,GLOBALX_AIR,Department of Defense,USTRANSCOM,132700.00,retained API award sample
+HTC71126F1271,GLOBALX_AIR,Department of Defense,USTRANSCOM,184798.40,retained API award sample
+HTC71126F1363,GLOBALX_AIR,Department of Defense,USTRANSCOM,120479.98,retained API award sample
+HTC71126F1717,GLOBALX_AIR,Department of Defense,USTRANSCOM,115000.00,retained API award sample
+HTC71126F1749,GLOBALX_AIR,Department of Defense,USTRANSCOM,164405.00,retained API award sample
+HTC71126F1863,GLOBALX_AIR,Department of Defense,USTRANSCOM,121000.00,retained API award sample
+HTC71126F1947,GLOBALX_AIR,Department of Defense,USTRANSCOM,950000.00,retained API award sample
+HTC71126F2281,GLOBALX_AIR,Department of Defense,USTRANSCOM,193500.00,retained API award sample
+HTC71126F2316,GLOBALX_AIR,Department of Defense,USTRANSCOM,107500.00,retained API award sample
+HTC71126F2529,GLOBALX_AIR,Department of Defense,USTRANSCOM,562000.00,retained API award sample
+HTC71126F2657,GLOBALX_AIR,Department of Defense,USTRANSCOM,205000.00,retained API award sample
+HTC71126F2743,GLOBALX_AIR,Department of Defense,USTRANSCOM,149500.00,retained API award sample
+HTC71126F2744,GLOBALX_AIR,Department of Defense,USTRANSCOM,149500.00,retained API award sample
+HTC71126F2745,GLOBALX_AIR,Department of Defense,USTRANSCOM,365750.00,retained API award sample
+HTC71126F2752,GLOBALX_AIR,Department of Defense,USTRANSCOM,149500.00,retained API award sample
+HTC71126F2753,GLOBALX_AIR,Department of Defense,USTRANSCOM,149500.00,retained API award sample
+HTC71126P0005,CSI_AVIATION,Department of Defense,USTRANSCOM,50048.32,retained API award sample
+INF17PC00022,ARAMARK,Department of the Interior,U.S. Fish and Wildlife Service,15896360.16,retained API award sample
+M6785426F0020,ANDURIL,Department of Defense,Department of the Navy,12043587.33,retained API award sample
+M6785426F0022,ANDURIL,Department of Defense,Department of the Navy,16068300.37,retained API award sample
+M6785426F0032,ANDURIL,Department of Defense,Department of the Navy,19476264.39,retained API award sample
+M6785426F0051,ANDURIL,Department of Defense,Department of the Navy,81896255.68,retained API award sample
+M6785426F1012,ANDURIL,Department of Defense,Department of the Navy,25793773.21,retained API award sample
+M9549423C0005,ANDURIL,Department of Defense,Department of the Navy,19838125.00,retained API award sample
+N0002325F0025,DEPLOYED_RESOURCES,Department of Defense,Department of the Navy,500.00,retained API award sample
+N0002326F0078,TARGET_HOSPITALITY,Department of Defense,Department of the Navy,500.00,retained API award sample
+N0016425CJR94,ANDURIL,Department of Defense,Department of the Navy,93994917.00,retained API award sample
+N0017323P2023,LEXISNEXIS_RELX,Department of Defense,Department of the Navy,5704267.96,retained API award sample
+N0018922PZ127,ARAMARK,Department of Defense,Department of the Navy,22731.68,retained API award sample
+N0018923PZ007,ARAMARK,Department of Defense,Department of the Navy,30880.00,retained API award sample
+N0018923PZ166,ARAMARK,Department of Defense,Department of the Navy,62723.65,retained API award sample
+N0018923PZ594,ARAMARK,Department of Defense,Department of the Navy,34067.00,retained API award sample
+N0018925PZ009,ARAMARK,Department of Defense,Department of the Navy,63092.00,retained API award sample
+N0018926FZ079,PALANTIR,Department of Defense,Department of the Navy,64614721.38,retained API award sample
+N4034519P0195,SECURUS_VIAPATH,Department of Defense,Department of the Navy,2180.60,retained API award sample
+N4034519P0196,SECURUS_VIAPATH,Department of Defense,Department of the Navy,8066.60,retained API award sample
+N4034519P0197,SECURUS_VIAPATH,Department of Defense,Department of the Navy,899.46,retained API award sample
+N6264925FM021,DEPLOYED_RESOURCES,Department of Defense,Department of the Navy,69436.11,retained API award sample
+N6264925FM047,DEPLOYED_RESOURCES,Department of Defense,Department of the Navy,165566.88,retained API award sample
+N6264925FP012,DEPLOYED_RESOURCES,Department of Defense,Department of the Navy,586098.24,retained API award sample
+N6833525C0047,LEXISNEXIS_RELX,Department of Defense,Department of the Navy,5745191.00,retained API award sample
+SAQMMA14F2681,LEXISNEXIS_RELX,Department of State,Department of State,4763740.00,retained API award sample
+SAQMMA16F5108,LEXISNEXIS_RELX,Department of State,Department of State,4351363.88,retained API award sample
+VA26117F2510,MEDICAL_VENDORS,Department of Veterans Affairs,Department of Veterans Affairs,5557745.38,retained API award sample
+W519TC25C0008,PALANTIR,Department of Defense,Department of the Army,103425091.06,retained API award sample
+W519TC25F0331,PALANTIR,Department of Defense,Department of the Army,134588091.85,retained API award sample
+W519TC26F0012,PALANTIR,Department of Defense,Department of the Army,145033091.20,retained API award sample
+W519TC26F0042,PALANTIR,Department of Defense,Department of the Army,45193775.00,retained API award sample
+W52P1J20F0210,MEDICAL_VENDORS,Department of Defense,Department of the Army,3680875.05,retained API award sample
+W56KGY22F0029,PALANTIR,Department of Defense,Department of the Army,36658071.03,retained API award sample
+W56KGY23F0029,PALANTIR,Department of Defense,Department of the Army,34534395.88,retained API award sample
+W56KGY24F0045,PALANTIR,Department of Defense,Department of the Army,35203406.82,retained API award sample
+W56KGY26FA004,PALANTIR,Department of Defense,Department of the Army,115881106.09,retained API award sample
+W56KGY26FA006,ANDURIL,Department of Defense,Department of the Army,65180316.00,retained API award sample
+W58RGZ26F0247,ANDURIL,Department of Defense,Department of the Army,16788000.00,retained API award sample
+W900KK25FA125,PALANTIR,Department of Defense,Department of the Army,26743465.76,retained API award sample
+W911QX24F0007,PALANTIR,Department of Defense,Department of the Army,45908506.60,retained API award sample
+W911QX24F0053,PALANTIR,Department of Defense,Department of the Army,292680689.24,retained API award sample
+W911QX24F0113,PALANTIR,Department of Defense,Department of the Army,70668314.50,retained API award sample
+W911QX24P0029,LEXISNEXIS_RELX,Department of Defense,Department of the Army,3651176.32,retained API award sample
+W911W622F704A,ANDURIL,Department of Defense,Department of the Army,14565585.57,retained API award sample
+W9124D23P0137,ARAMARK,Department of Defense,Department of the Army,198355.00,retained API award sample
+W9124J25FA026,DEPLOYED_RESOURCES,Department of Defense,Department of the Army,99709225.68,retained API award sample
+W9124P26FA042,PALANTIR,Department of Defense,Department of the Army,24129982.40,retained API award sample
+W9128Z26FA001,PALANTIR,Department of Defense,Department of the Army,742957252.86,retained API award sample
+W9128Z26FA005,ANDURIL,Department of Defense,Department of the Army,142039256.09,retained API award sample
+W9128Z26FA022,ANDURIL,Department of Defense,Department of the Army,17311215.00,retained API award sample
+W912CH26FA127,ANDURIL,Department of Defense,Department of the Army,14936036.96,retained API award sample
+W912D223P0022,MEDICAL_VENDORS,Department of Defense,Department of the Army,7050989.28,retained API award sample
+W912L724P0011,ARAMARK,Department of Defense,Department of the Army,44970.00,retained API award sample
+W912LP20P0003,ARAMARK,Department of Defense,Department of the Army,33006.50,retained API award sample

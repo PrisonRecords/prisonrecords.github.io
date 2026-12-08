@@ -116,6 +116,7 @@ footer{border-top:1px solid #b8c7c2;margin-top:34px;padding-top:14px;font-size:.
   <p class="sub" id="uiSub">Point at any U.S. Senator, U.S. Representative, Presidential candidate, or Louisiana official to test whether a documented financial circuit links federal or state detention, transport, telecom, medical, or surveillance contractors to their campaign committees, Joint Fundraising Committees, Leadership PACs, or aligned Super PACs / IRS 527 funds.</p>
 
   <div class="stats-bar" id="statsBar"></div>
+<p class="notice"><b>Accounting scope, December 8, 2026:</b> 647 indexed award rows across all agencies; DHS/DOJ is a 311-row, $19.88B subset; ICE is a 133-row, $11.71B subset. Award amounts are not cash outlays or a trace of the $45B appropriation. An unmatched official is not proof of no connections. <a href="award-scope-reconciliation-20261208.csv">Reproduce the scope from the sampled award ledger</a> &middot; <a href="award-scope-reconciliation-20261208.json">Method and limitations</a>.</p>
 
   <div class="notice" id="uiNotice">
     <b>Evidentiary &amp; Legal Standard (52 U.S.C. &sect; 30119):</b> Every circuit below is generated directly from primary Federal Election Commission (<code>FEC.gov</code>) Schedule A/B/E filings, IRS Form 8872 disclosures, OGE Form 278e / state ethics disclosures, <code>USAspending.gov</code> contract obligation records, and Louisiana Checkbook / LLA public records (<a href="Verified-Politician-Contractor-Circuits-20261207.csv">download full CSV register</a>). Federal law bars direct federal contractors from making campaign contributions; employee-funded corporate PACs and separately incorporated non-contracting subsidiaries operate under distinct FEC rules. Documented financial paths and <code>&Delta;</code>-day contract-to-donation proximity establish verifiable structural circuits—not proof of an unlawful quid pro quo agreement. When zero circuits exist in the reviewed filings, this tool reports <b>0 circuits found</b>.
@@ -223,9 +224,9 @@ footer{border-top:1px solid #b8c7c2;margin-top:34px;padding-top:14px;font-size:.
     const s = DATA.summary || {};
     document.getElementById("statsBar").innerHTML = [
       [Number(s.indexed_politicians || 0).toLocaleString(), "Indexed Federal & LA Officials"],
-      [Number(s.politicians_with_circuits || 0).toLocaleString(), "Officials With Verified Circuits"],
-      [Number(s.politicians_zero_circuits || 0).toLocaleString(), "Verified 0-Circuit Officials"],
-      ["$19.63B", "Sampled DHS/ICE/DOJ Contractor Awards"],
+      [Number(s.politicians_with_circuits || 0).toLocaleString(), "Officials With Indexed Matches"],
+      [Number(s.politicians_zero_circuits || 0).toLocaleString(), "Officials Without Indexed Matches"],
+      ["$"+(Number(s.sampled_federal_awards_usd||0)/1e9).toFixed(2)+"B", "Indexed award amounts (all agencies)"],
       ["39.45M", "Streamed FEC Schedule A Rows Checked"]
     ].map(([v, l]) => `<div class="stat-card"><strong>${esc(v)}</strong><span>${esc(l)}</span></div>`).join("");
 
@@ -367,7 +368,7 @@ footer{border-top:1px solid #b8c7c2;margin-top:34px;padding-top:14px;font-size:.
         <div class="c-head"><span class="c-type">${esc(title)}</span><span class="c-hop">Disclosure</span></div>
         <div class="c-body">
           <div class="flow-chain">
-            <div class="f-node contract"><small>Federal Contractor</small><b>${esc(c.contractor)}</b><br>Sampled DHS/DOJ Awards: <b>${fmtUSD(c.awards_sum)}</b></div>
+            <div class="f-node contract"><small>Federal Contractor</small><b>${esc(c.contractor)}</b><br>Sampled awards (all agencies): <b>${fmtUSD(c.awards_sum)}</b></div>
             <div class="f-arrow">&rarr;</div>
             <div class="f-node pol"><small>${esc(d.disclosure_type)}</small><b>${esc(d.asset)}</b> (${esc(d.amount_range)}) on <b>${esc(d.date)}</b><br><span style="font-size:.8rem;color:#4a6062">${esc(d.note)}</span></div>
           </div>
