@@ -30,6 +30,7 @@
 **How the gifts were found:** the Louisiana Board of Ethics [e-filed contributions search](https://www.ethics.la.gov/CampaignFinanceSearch/SearchEfilingContributors.aspx), filer "Landry, Jeff", city Ruston: all 157 entries read on December 8, 2026. Statewide contributor searches for "LaSalle" and "Correct" found no other LaSalle-linked entries. Paper reports filed before electronic filing are not in this search. Correct Solutions LLC, a jail phone company at 182 Bastille Lane, gave another $5,000 on May 24, 2023; it is not counted in the $39,500. Two contributions from individuals at 192 Bastille Lane ($1,300 in 2016 and 2023) are not counted or listed. The rows are saved in [records/landry-contributions-from-192-bastille-lane.csv](records/landry-contributions-from-192-bastille-lane.csv).
 
 **What this does not show:**
+
 - Who owns ICE 47. Louisiana does not require an LLC to list its owners. The agreement is signed for the company by a "Co-Owner", and the Secretary of State lists two managers.
 - That LaSalle owns or controls ICE 47. The shared office suite is a fact; shared ownership is not proven.
 - That any contribution was tied to the agreement. LaSalle companies were giving to Landry in 2021, years before Camp 57.
