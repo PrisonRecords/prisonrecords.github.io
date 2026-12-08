@@ -1,6 +1,43 @@
 # Louisiana focal case — Camp J renovation and ICE47 operations
 
-**Scope:** Two separate spending streams within the Louisiana transaction: state-administered renovation work and the private ICE detention operating contract. Trace the same federal task order into each stream without conflating budget authority with actual disbursement. Reviewed December 7, 2026.
+[← Emergency procurement investigation](../README.md) · [Español](#resumen-en-español)
+
+**Scope:** Two separate spending streams within the Louisiana transaction: state-administered renovation work and the private ICE detention operating contract. Trace the same federal task order into each stream without conflating budget authority with actual disbursement. Also: campaign contributions to the governor from companies at the operator's office address. Reviewed December 8, 2026.
+
+## The full circle: emergency, no bids required, money back
+
+[![Full circle in Louisiana: (1) Aug. 25, 2025, Landry's emergency order suspends Louisiana's bid laws for Camp J at Angola. (2) Four days later, on Aug. 29, 2025, the state signs the Camp 57 deal with ICE 47 Processing Center LLC, formed 24 days earlier. (3) $15.43 million paid by the state to ICE 47. (4) $39,500 to Landry in 8 contributions from LaSalle companies at the same office suite, 2021 to 2025; $12,000 came Nov. 3, 2025. ICE 47 and LaSalle list one address: 192 Bastille Lane, Suite 200, Ruston.](../../../../Map/Site/assets/home/prisonrecords-landry-full-circle-20261208.jpg)](../../../../Map/Site/assets/home/prisonrecords-landry-full-circle-20261208.jpg)
+
+1. **The emergency.** Governor Jeff Landry declared the Camp J emergency on July 25, 2025 (JML 25-084). His order JML 25-094 renewed it from August 25 to September 22, 2025. Section 4 suspends the Louisiana Procurement Code and the Public Bid Law for goods and services "necessary to respond to this emergency, including emergency contracts, cooperative endeavor agreements". The order gives state prison needs as the reason. It does not mention ICE, immigration or federal detainees.
+2. **No bids required.** Four days later, on August 29, 2025, the Department of Public Safety and Corrections signed the Camp 57 cooperative endeavor agreement with ICE 47 Processing Center LLC. It allows up to $50,308,064, with a fixed fee of $949,000 a month. The Secretary of State lists the company's registration date as August 5, 2025, 24 days before the agreement. No bid, quote or selection file showing how ICE 47 was chosen has been produced so far.
+3. **Paid.** Ten state payment documents, from December 5, 2025 to October 28, 2026, record **$15,428,097.47** to ICE 47.
+4. **Money back.** The Secretary of State lists ICE 47's address as 192 Bastille Lane, Suite 200, Ruston. LaSalle Management Company and four LaSalle jail companies give that same suite on **8 contributions to Landry's campaign, $39,500 in all**. The latest two came on November 3, 2025, 66 days after the agreement: $12,000 from LaSalle Management.
+
+| Date | Contributor, as filed (all at 192 Bastille Lane, Suite 200, Ruston) | Amount | Ethics report |
+|---|---|---:|---|
+| Apr. 23, 2021 | LaSalle Management Company | $2,500 | [LA-103262](https://www.ethics.la.gov/CampaignFinanceSearch/ShowEForm.aspx?ReportID=103262) |
+| May 24, 2023 | Winn Correctional Center LLC | $5,000 | [LA-122217](https://www.ethics.la.gov/CampaignFinanceSearch/ShowEForm.aspx?ReportID=122217) |
+| May 24, 2023 | Richwood Correctional Center LLC | $5,000 | [LA-122217](https://www.ethics.la.gov/CampaignFinanceSearch/ShowEForm.aspx?ReportID=122217) |
+| May 24, 2023 | LaSalle Correctional Center LLC | $5,000 | [LA-122217](https://www.ethics.la.gov/CampaignFinanceSearch/ShowEForm.aspx?ReportID=122217) |
+| May 24, 2023 | Jackson Parish Correctional Center | $5,000 | [LA-122217](https://www.ethics.la.gov/CampaignFinanceSearch/ShowEForm.aspx?ReportID=122217) |
+| Aug. 27, 2024 | LaSalle Management Company | $5,000 | [LA-131397](https://www.ethics.la.gov/CampaignFinanceSearch/ShowEForm.aspx?ReportID=131397) |
+| Nov. 3, 2025 | LaSalle Management Company | $5,000 | [LA-132570](https://www.ethics.la.gov/CampaignFinanceSearch/ShowEForm.aspx?ReportID=132570) |
+| Nov. 3, 2025 | LaSalle Management Company | $7,000 | [LA-132570](https://www.ethics.la.gov/CampaignFinanceSearch/ShowEForm.aspx?ReportID=132570) |
+| | **8 contributions** | **$39,500** | |
+
+**Why "LaSalle companies":** a 2026 audit note in a LaSalle retirement-plan filing lists LaSalle Management and the four jail companies among 19 companies under "common ownership and common control" ([Form 5500 filing, audit note 1, p. 37](https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/12/20261012130558NAL0002311089001.pdf) · [the 19 companies](../../../../LLCs/Ownership%20and%20management/Public%20filings%20versus%20private%20books/Regulatory%20Filings%202026-12-07/LaSalle-19-Entity-Controlled-Group-20261012.csv)). The jail company filed as "Jackson Parish Correctional Center" appears there as Jackson Correctional Center, L.L.C. ICE 47 is not on that list.
+
+**How the gifts were found:** the Louisiana Board of Ethics [e-filed contributions search](https://www.ethics.la.gov/CampaignFinanceSearch/SearchEfilingContributors.aspx), filer "Landry, Jeff", city Ruston: all 157 entries read on December 8, 2026. Statewide contributor searches for "LaSalle" and "Correct" found no other LaSalle-linked entries. Paper reports filed before electronic filing are not in this search. Correct Solutions LLC, a jail phone company at 182 Bastille Lane, gave another $5,000 on May 24, 2023; it is not counted in the $39,500. Two contributions from individuals at 192 Bastille Lane ($1,300 in 2016 and 2023) are not counted or listed. The rows are saved in [records/landry-contributions-from-192-bastille-lane.csv](records/landry-contributions-from-192-bastille-lane.csv).
+
+**What this does not show:**
+- Who owns ICE 47. Louisiana does not require an LLC to list its owners. The agreement is signed for the company by a "Co-Owner", and the Secretary of State lists two managers.
+- That LaSalle owns or controls ICE 47. The shared office suite is a fact; shared ownership is not proven.
+- That any contribution was tied to the agreement. LaSalle companies were giving to Landry in 2021, years before Camp 57.
+- That the award broke the law. The emergency order allowed contracts without bidding. Whether this agreement was needed for that emergency, and how ICE 47 was picked, are open questions.
+
+The records that would answer them: the DPS&C selection file for ICE 47, including any other quotes and its communications with ICE 47 from July 1 to August 29, 2025, and ICE 47's full Secretary of State filings.
+
+Sources: [JML 25-094, §4](https://gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Executive-Order-25-094.pdf) · [JML 25-084](https://gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Exective-Order-25-084.pdf) · [Signed agreement, p. 1 (address) and pp. 6–7 (fees)](https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPS-ICE47-CEA-Executed-20250829.pdf#page=1) · [Secretary of State business search, charter 46598254K](https://coraweb.sos.la.gov/commercialsearch/CommercialSearch.aspx) · [Payment register](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Finances/Camp57%20payment%20document%20register.csv) · [Ethics reports, linked in the table](https://www.ethics.la.gov/CampaignFinanceSearch/SearchEfilingContributors.aspx).
 
 ## Lead-up and authority
 
@@ -57,3 +94,13 @@ Sources: [JML 25-084, p.3](https://gov.louisiana.gov/assets/ExecutiveOrders/2025
 The existing records requests and December 7 follow-up activity are tracked by their owner; no new requests were sent in this pass.
 
 **Finding:** Signed documents establish that the Camp J state emergency was used as authority for ICE-funded renovation and operations agreements, and identify a private operating LLC receiving recorded state payments. Missing invoice, vendor and federal-rate records prevent completion of the downstream money trail. Evidence of intentional favoritism or illicit distributions would require those records and the contemporaneous award decisions.
+
+## Resumen en español
+
+[![Círculo completo en Luisiana: (1) 25 ago 2025, la orden de emergencia de Landry suspende las leyes de licitación para Camp J en Angola. (2) Cuatro días después, el 29 ago 2025, el estado firma el contrato de Camp 57 con ICE 47 Processing Center LLC, creada 24 días antes. (3) $15.43 millones pagados por el estado a ICE 47. (4) $39,500 a Landry en 8 aportes de empresas de LaSalle en la misma oficina, de 2021 a 2025; $12,000 llegaron el 3 nov 2025. ICE 47 y LaSalle dan una misma dirección: 192 Bastille Lane, Suite 200, Ruston.](../../../../Map/Site/assets/home/prisonrecords-landry-full-circle-20261208-es.jpg)](../../../../Map/Site/assets/home/prisonrecords-landry-full-circle-20261208-es.jpg)
+
+- **Emergencia:** el 25 de agosto de 2025, la orden JML 25-094 del gobernador Jeff Landry renovó la emergencia de Camp J. Su sección 4 suspende las leyes estatales de contratación y licitación, incluidos los acuerdos de cooperación. La orden no menciona a ICE.
+- **Sin licitación obligatoria:** cuatro días después, el 29 de agosto, el estado firmó el acuerdo de Camp 57 con ICE 47 Processing Center LLC: hasta 50.308.064 dólares, con una cuota fija de 949.000 dólares al mes. La empresa se registró 24 días antes. No se ha entregado ningún expediente que muestre cómo se eligió a ICE 47.
+- **Pagos:** diez documentos de pago estatales suman 15.428.097,47 dólares a ICE 47.
+- **Dinero de vuelta:** el registro estatal ubica a ICE 47 en 192 Bastille Lane, Suite 200, Ruston. Empresas de LaSalle con esa misma oficina hicieron 8 contribuciones a la campaña de Landry entre 2021 y 2025, por 39.500 dólares. Las dos últimas, 12.000 dólares, llegaron el 3 de noviembre de 2025, 66 días después del acuerdo.
+- **Límites:** la oficina compartida no prueba que LaSalle sea dueña de ICE 47, y ningún documento vincula las contribuciones con el contrato. Faltan el expediente de selección y los datos de propiedad de ICE 47.
