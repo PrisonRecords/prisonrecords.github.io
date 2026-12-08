@@ -6,6 +6,7 @@ The focal investigation is now the lead-up, award and subsequent disbursement of
 
 - [01 - Federal CoreCivic awards and subsequent distributions](01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/index.html)
 - [02 - Louisiana Camp J renovation and ICE47 operations](02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/index.html)
+- [03 - GEO Group ICE funding and political contributions](03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/index.html): $16.4M in ICE orders to GEO on Aug. 31, 2026; $1M from a GEO subsidiary dated Sept. 1 on two MAGA groups' reports
 
 Reviewed December 7, 2026. Cross-reference M06 (laws and safeguards) and M07 (federal funding and operator interests).
 

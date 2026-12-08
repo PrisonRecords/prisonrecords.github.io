@@ -1,14 +1,35 @@
-# PrisonRecords — Two money trails through emergency detention procurement
+# PrisonRecords — Detention money, followed both ways
 
-[![PrisonRecords — Follow the money in detention](Map/Site/assets/home/prisonrecords-social-preview-20261207.jpg)](https://prisonrecords.github.io/)
+[![The money went both ways: ICE committed $16.4 million to GEO Group on Aug. 31, 2026; a GEO subsidiary's $1 million to two MAGA groups is dated the next day; one group pays White House event costs; Trump's disclosure lists a GEO stock purchase on Jan. 30, 2025.](Map/Site/assets/home/prisonrecords-money-both-ways-20261207.jpg)](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/README.md)
 
 [Español](Map/Site/README.es.md) · [Public website](https://prisonrecords.github.io/) · [Interactive map](Map/map.html) · [**▶ Play Game of Loans**](https://prisonrecords.github.io/Game/)
 
 **Public records investigation · Updated December 7, 2026**
 
-In 2025, the federal detention expansion opened two distinct funding routes: direct ICE contracting with private detention companies, and ICE-funded renovation and operation of a Louisiana state prison site. The records connect emergency authorities to contracting decisions, substantial public expenditures and identifiable corporate recipients. Our investigation now follows those two transactions from the decisions that enabled them to the subsequent disbursements.
+## What the evidence shows
 
-[**Federal case: CoreCivic**](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/README.md) · [**Louisiana case: Camp J / ICE47**](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/README.md) · [Complete emergency-procurement evidence](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/README.md)
+Under emergency rules, public money went out to private detention companies. Money from one of those companies then went to two MAGA political groups. Each step below is a dated public record, linked to its source.
+
+| | What the records show | Records |
+|---|---|---|
+| **1. Emergencies cleared the way** | Trump declared a border emergency on January 20, 2025. DHS relaxed some contracting rules on February 4. On March 7, ICE made awards for CoreCivic and GEO facilities under the urgency exception to competition. In Louisiana, the governor's 2025 emergency orders suspended state bidding rules. ICE 47 Processing Center LLC was registered on August 5, 2025, and received the state's operating agreement 24 days later. | [Proclamation](https://www.govinfo.gov/content/pkg/DCPD-202500111/html/DCPD-202500111.htm) · [DHS deviation](https://www.dhs.gov/sites/default/files/2025-02/25_0204_cpo_hsamdeviation25_02.pdf) · [ICE justification](https://sam.gov/opp/f9ed1ff98e9e47f091ae5aaa75ff6ac2/view) · [Emergency order](https://gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Exective-Order-25-084.pdf) · [Secretary of State registry, charter 46598254K](https://coraweb.sos.la.gov/commercialsearch/CommercialSearch.aspx) · [Signed agreement](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPS-ICE47-CEA-Executed-20250829.pdf#page=6) |
+| **2. Private companies were paid** | Four selected CoreCivic orders record **$121.12 million** in outlays. The federal government bought two CoreCivic facilities for **$971 million**. Louisiana recorded **$15.43 million** in payments to ICE 47 Processing Center LLC. | [Federal orders](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/selected-federal-orders.csv) · [CoreCivic SEC filing](https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm) · [Louisiana payments](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Finances/Camp57%20payment%20document%20register.csv) |
+| **3. Money went back** | ICE committed **$16.4 million** to GEO Group on **August 31, 2026**. A **$1 million** contribution from a GEO subsidiary is dated **September 1** on the reports of MAGA Inc. and MAGA Political Fund. The subsidiary has given MAGA Inc. $5.41 million since October 2025. MAGA Political Fund pays the White House for event catering and rental. | [GEO evidence page](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/README.md) · [USAspending](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000111_7012_HSCEDM17D00009_7012) · [FEC](https://docquery.fec.gov/cgi-bin/fecimg/?202610209921420920) · [IRS Form 8872](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/records/IRS-8872-MAGA-Political-Fund-2026Q3.pdf) |
+| **4. The president holds a stake** | Trump's financial disclosure records purchases of CoreCivic and GEO stock on January 30, 2025, ten days after the emergency. | [Disclosure, p. 465](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=465) · [p. 422](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=422) |
+| **5. The accounting is missing** | Louisiana's records return did not include the invoices behind the $15.43 million. GAO found ICE paid for an average of 9,733 empty beds a day and did not keep its spending plan current. In 2019, ICE headquarters negotiated a guaranteed deal worth nearly $4 million a month for a facility its own field office strongly opposed. It then had the field office write the justification afterward. | [Louisiana return inventory](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPSC-PRR-Return-Inventory-20261207.csv) · [GAO 2026](https://files.gao.gov/reports/GAO-27-108665/index.html) · [GAO 2021, p. 22](https://www.gao.gov/assets/gao-21-149.pdf#page=26) |
+
+**What the records do not show.** They don't show:
+- an agreement trading contracts for contributions;
+- that the president directed any award or stock trade;
+- where Louisiana's undocumented money went.
+
+They show who decided, who was paid, who sent money back, and on what dates. The missing invoices, approval files and accounts are the records requested next.
+
+## The cases
+
+In 2025, the federal detention expansion opened two distinct funding routes: direct ICE contracting with private detention companies, and ICE-funded renovation and operation of a Louisiana state prison site. A third set of records follows money in the other direction: from a GEO Group subsidiary to two MAGA political groups.
+
+[**Federal case: CoreCivic**](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/README.md) · [**Louisiana case: Camp J / ICE47**](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/README.md) · [**Money back: GEO Group**](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/README.md) · [Complete emergency-procurement evidence](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/README.md)
 
 ## The two money trails at a glance
 
@@ -44,7 +65,19 @@ The state agreement requires monthly revenue accounting, itemized invoices and s
 
 **Read the evidence:** [Full Louisiana timeline and disbursement reconciliation](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/README.md) · [Original emergency order](https://gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Exective-Order-25-084.pdf) · [Renovation IAA, pp. 1–2](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-CampJ-Renovations-IAA.pdf#page=1) · [Operations IAA, pp. 1–2](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-CampJ-Operations-IAA.pdf#page=1) · [Signed operator CEA, pp. 6–7](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPS-ICE47-CEA-Executed-20250829.pdf#page=6) · [Interagency transfer forms](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-Transfers-BR19B.pdf) · [Payment register](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Finances/Camp57%20payment%20document%20register.csv) · [December 7 return inventory](Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPSC-PRR-Return-Inventory-20261207.csv)
 
-## 3. What the records establish — and what must be reconciled
+## 3. GEO Group: ICE funding, then political money
+
+On August 31, 2026, ICE signed two task orders committing **$16,396,056.17** to The GEO Group, Inc.: one for the Montgomery Processing Center in Houston and one for the Broward Transitional Center in Florida. GEO Reentry Services LLC uses GEO's Boca Raton headquarters address. A **$1,000,000** contribution from it, dated **September 1, 2026**, appears on two filings:
+- MAGA Political Fund's IRS report;
+- MAGA Inc.'s FEC report.
+
+GEO Reentry has given MAGA Inc. **$5,413,000** since October 2025. MAGA Political Fund reimburses the White House for events. Its third-quarter report shows $100,000 for "facility rental/catering services" on August 27, and a $224,605 refund for an "overpayment" on September 24.
+
+The August 31 orders fund another year of detention under existing contracts. Federal contractors are barred from federal political contributions; these came from GEO subsidiaries that hold no ICE contracts. The filings don't show whether the September 1 entries are one check reported twice or two checks. No record here shows an agreement linking the contributions to the orders.
+
+**Read the evidence:** [GEO chronology, records and limits](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/README.md) · [All rows (CSV)](Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/records/GEO-ICE-orders-and-political-money.csv) · [Scripps News](https://www.scrippsnews.com/investigations/ice-inc/ice-detention-center-owner-gives-another-1-million-to-pro-trump-maga-inc) · [Washington Sun](https://www.washingtonsun.com/influence/white-house-events-geo-group-maga-political-fund-trump)
+
+## 4. What the records establish — and what must be reconciled
 
 The July 2025 federal law provided $45B in additional detention funding. The March emergency awards preceded that appropriation. Louisiana's fiscal records link Camp 57's budget expansion to the later appropriation. GAO's November 2026 report documents inadequate spending-plan updates and cost-effectiveness assessment, along with an average of 9,733 unused guaranteed beds per day during October 2025–April 2026.
 
@@ -54,7 +87,7 @@ The priority records are the federal selection and approval files, facility acqu
 
 [GAO findings](https://files.gao.gov/reports/GAO-27-108665/index.html) · [Federal competition rules](https://www.acquisition.gov/far/6.301) · [Louisiana emergency procurement statute](https://www.legis.la.gov/Legis/LawPrint.aspx?d=96080) · [Open evidence questions](Pipeline/Reconciliation%20and%20gaps/Evidence%20questions/index.html)
 
-## 4. Explore the supporting investigation
+## 5. Explore the supporting investigation
 
 The broader parish, corporate, legislative and federal evidence remains available as context and comparison. Follow the source-linked [interactive map](Map/map.html), [investigative notebook](Trilium/index.html) and [seven mechanisms](Map/records/mechanisms/model.html). Each contract, audit finding and corporate relationship retains its own source and accounting basis.
 

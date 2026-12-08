@@ -17,3 +17,11 @@ python tools/capture_home_maps.py
 ```
 
 The script opens each view from the local checkout, checks the active record and captures the map area at a 1190 × 815 CSS-pixel viewport with a 1.45 device scale factor. Fonts and browser versions can change rasterization. Verify each image against its linked map before publishing it.
+
+## Share images
+
+| File | Used for | What it states |
+|---|---|---|
+| [prisonrecords-money-both-ways-20261207.jpg](prisonrecords-money-both-ways-20261207.jpg) | English homepage, README and GEO evidence page (og:image, 1280 × 640) | ICE committed $16.4M to GEO Group on Aug. 31, 2026 (USAspending); a GEO subsidiary's $1M to MAGA Inc. and MAGA Political Fund is dated Sept. 1, 2026 (FEC, IRS Form 8872); MAGA Political Fund pays White House event catering and rental (IRS Form 8872); Trump's disclosure lists a GEO stock purchase on Jan. 30, 2025. Sources: [GEO evidence page](../../../../Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/README.md). |
+| [prisonrecords-money-both-ways-20261207-es.jpg](prisonrecords-money-both-ways-20261207-es.jpg) | Spanish homepage and README | The same statements in Spanish. |
+| [prisonrecords-social-preview-20261207.jpg](prisonrecords-social-preview-20261207.jpg) | Earlier general share image (replaced December 7, 2026) | Project name and topics only. |
