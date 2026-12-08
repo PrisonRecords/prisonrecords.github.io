@@ -1,0 +1,111 @@
+{
+  "source_sha256": "1cceda0eae5398576ccd45773d0f8f77d8ea528e69db0783fcee2e7697ca548e",
+  "universe_rows": 119599,
+  "scope": "FY2022 onward, first disbursement date present, EXEMPT/PIF/CHGOFF status, NAICS 531130 for sector comparisons. Counts are loan records; approvals are not actual cash outlays. Exact normalized lender or CDC label, not corporate affiliate census.",
+  "national_storage": {
+    "rows": 261,
+    "sba_approval_usd": "322001000.0",
+    "median_approval_usd": "824000.0",
+    "at_least_3386000": 21,
+    "reported_chargeoff": 0
+  },
+  "montana_storage": {
+    "rows": 4,
+    "sba_approval_usd": "7791000.0",
+    "median_approval_usd": "1947500.0",
+    "at_least_3386000": 1,
+    "reported_chargeoff": 0
+  },
+  "lenders": {
+    "BANK FIVE NINE": {
+      "all_sectors_national": {
+        "rows": 288,
+        "sba_approval_usd": "496655000.0",
+        "median_approval_usd": "1384500.0",
+        "at_least_3386000": 28,
+        "reported_chargeoff": 1
+      },
+      "all_sectors_montana": {
+        "rows": 2,
+        "sba_approval_usd": "5128000.0",
+        "median_approval_usd": "2564000.0",
+        "at_least_3386000": 1,
+        "reported_chargeoff": 0
+      },
+      "storage_national": {
+        "rows": 64,
+        "sba_approval_usd": "112468000.0",
+        "median_approval_usd": "1231500.0",
+        "at_least_3386000": 10,
+        "reported_chargeoff": 0
+      },
+      "storage_montana": {
+        "rows": 2,
+        "sba_approval_usd": "5128000.0",
+        "median_approval_usd": "2564000.0",
+        "at_least_3386000": 1,
+        "reported_chargeoff": 0
+      }
+    },
+    "CITIZENS ALLIANCE BANK": {
+      "all_sectors_national": {
+        "rows": 4,
+        "sba_approval_usd": "8693000.0",
+        "median_approval_usd": "1407500.0",
+        "at_least_3386000": 1,
+        "reported_chargeoff": 0
+      },
+      "all_sectors_montana": {
+        "rows": 1,
+        "sba_approval_usd": "2153000.0",
+        "median_approval_usd": "2153000.0",
+        "at_least_3386000": 0,
+        "reported_chargeoff": 0
+      },
+      "storage_national": {
+        "rows": 1,
+        "sba_approval_usd": "2153000.0",
+        "median_approval_usd": "2153000.0",
+        "at_least_3386000": 0,
+        "reported_chargeoff": 0
+      },
+      "storage_montana": {
+        "rows": 1,
+        "sba_approval_usd": "2153000.0",
+        "median_approval_usd": "2153000.0",
+        "at_least_3386000": 0,
+        "reported_chargeoff": 0
+      }
+    },
+    "DAKOTA BUSINESS LENDING": {
+      "all_sectors_national": {
+        "rows": 164,
+        "sba_approval_usd": "110529000.0",
+        "median_approval_usd": "396000.0",
+        "at_least_3386000": 5,
+        "reported_chargeoff": 0
+      },
+      "all_sectors_montana": {
+        "rows": 44,
+        "sba_approval_usd": "34045000.0",
+        "median_approval_usd": "503500.0",
+        "at_least_3386000": 2,
+        "reported_chargeoff": 0
+      },
+      "storage_national": {
+        "rows": 6,
+        "sba_approval_usd": "8814000.0",
+        "median_approval_usd": "1201500.0",
+        "at_least_3386000": 1,
+        "reported_chargeoff": 0
+      },
+      "storage_montana": {
+        "rows": 4,
+        "sba_approval_usd": "7791000.0",
+        "median_approval_usd": "1947500.0",
+        "at_least_3386000": 1,
+        "reported_chargeoff": 0
+      }
+    }
+  }
+}
