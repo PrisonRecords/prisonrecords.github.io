@@ -2,9 +2,30 @@
 
 [← Emergency procurement investigation](../README.md) · [Español](#resumen-en-español)
 
-**Scope:** ICE funding orders to The GEO Group, Inc., and political contributions from GEO companies to two MAGA political groups, August–October 2026, with the earlier contributions for context. Every figure below comes from a federal record saved in [`records/`](records/) or linked to its official source. Reviewed December 7, 2026.
+**Scope:** ICE's emergency no-bid contract with The GEO Group, Inc. for the North Lake detention center in Michigan (March 2025 to now), ICE's August–September 2026 orders to GEO, and political contributions from GEO companies to two MAGA political groups since October 2025. Every figure below comes from a federal record saved in [`records/`](records/) or linked to its official source. Reviewed December 8, 2026.
 
-![The money went both ways: ICE committed $16.4 million to GEO Group on Aug. 31, 2026; a GEO subsidiary's $1 million to two MAGA groups is dated the next day; one group pays White House event costs; Trump's disclosure lists a GEO stock purchase on Jan. 30, 2025.](../../../../Map/Site/assets/home/prisonrecords-money-both-ways-20261207.jpg)
+![Full circle: (1) Jan. 20, 2025, Trump declares a national emergency at the border. (2) Mar. 18, 2025, ICE skips competition under the urgency rule; one offer, GEO. (3) $93 million paid so far to GEO for the North Lake detention center in Michigan; $122 million committed. (4) $5.6 million from GEO subsidiaries to pro-Trump super PAC MAGA Inc. since Oct. 2025. Trump also bought GEO stock on Jan. 30, 2025.](../../../../Map/Site/assets/home/prisonrecords-full-circle-20261208.jpg)
+
+## The full circle: emergency, no-bid contract, money back
+
+1. **The emergency.** On **January 20, 2025**, Trump declared a national emergency at the southern border ([Proclamation 10886, 90 FR 8327](https://www.federalregister.gov/documents/2025/01/29/2025-01948/declaring-a-national-emergency-at-the-southern-border-of-the-united-states)).
+2. **No bidding.** On **March 18, 2025**, ICE signed an undefinitized letter contract with The GEO Group, Inc. for the North Lake detention facility in Baldwin, Michigan ([contract 70CDCR25D00000009](https://www.usaspending.gov/award/CONT_IDV_70CDCR25D00000009_7012)). The federal contract record lists it as **not competed**, under the **"urgency" exception** to competition (FAR 6.302-2), with **one offer** received. Its listed potential value is $223,690,882.68.
+3. **The emergency is cited.** The first order under that contract ([70CDCR25FR0000037](https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000037_7012_70CDCR25D00000009_7012), April 1, 2025) states its purpose: "to establish a detention facility within the North Lake Correctional Facility in support of the President's declaration of a national emergency at the southern border."
+4. **Paid.** Three orders under the contract commit **$122,035,792.31**. USAspending records **$93,090,838.16** in outlays, money actually paid out, on the first two. The third order, from July 2026, shows no outlays yet.
+5. **Money back around.** GEO subsidiaries have given the pro-Trump super PAC MAGA Inc. **$5,628,000** since October 2025: $5,413,000 from GEO Reentry Services LLC and $215,000 from GEO International Holdings, LLC. Details are in the chronology below.
+6. **More no-bid orders in 2026.** ICE issued three more 2026 orders to GEO that the record lists as not competed. These cite "only one source" (FAR 6.302-1), not urgency:
+   - [Northwest ICE detention center, Tacoma, WA](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000055_7012_70CDCR26D00000026_7012): $63,236,838.99, May 8, 2026;
+   - [Big Horn Detention Facility, Hudson, CO](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000101_7012_70CDCR26D00000049_7012): $58,653,711.99, July 15, 2026;
+   - [Rivers Detention Center, Winton, NC](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000108_7012_70CDCR26D00000001_7012): $25,436,468.00, July 30, 2026.
+
+North Lake orders, as recorded by USAspending on December 8, 2026:
+
+| Order | Signed | Committed | Paid out (outlays) | Competition |
+|---|---|---|---|---|
+| [70CDCR25FR0000037](https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000037_7012_70CDCR25D00000009_7012) | 2025-04-01 | $7,350,371.31 | $7,350,371.31 | Not competed, urgency |
+| [70CDCR25FR0000096](https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000096_7012_70CDCR25D00000009_7012) | 2025-08-01 | $91,860,421.00 | $85,740,466.85 | Not competed, urgency |
+| [70CDCR26FR0000105](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000105_7012_70CDCR25D00000009_7012) | 2026-07-21 | $22,825,000.00 | none reported | Not competed, urgency |
+| **Total** | | **$122,035,792.31** | **$93,090,838.16** | |
 
 ## What the records show
 
@@ -48,8 +69,9 @@ All rows: [GEO-ICE-orders-and-political-money.csv](records/GEO-ICE-orders-and-po
 ## What the records do not show
 
 - **No documented agreement.** No record here shows that the contributions were made because of the orders, or that the orders were signed because of the contributions. The records show the dates, the amounts and who received the money. Scripps News: "There is no evidence directly linking GEO Group's donations to the awarding of contracts."
-- **Renewals, not new wins.** The August 31 orders fund another year of detention under existing contracts from 2017 and 2021. They are not new contract awards.
-- **Committed, not yet paid.** A task order commits money. USAspending obligations are not proof that every dollar was paid out on that date.
+- **Renewals, not new wins.** The August 31 orders fund another year of detention under existing contracts from 2017 and 2021. They are not new contract awards, and USAspending lists them as full and open competition. The no-bid contract on this page is the North Lake contract.
+- **An urgency contract is a legal route.** Federal rules let an agency skip competition when a need is urgent. The records show ICE used that route for GEO's North Lake contract after the emergency. They don't show who chose GEO, why, or that any contribution was connected to it. ICE's written justification for the contract is not yet in hand.
+- **Committed, not yet paid.** A task order commits money. USAspending obligations are not proof that every dollar was paid out on that date. The North Lake "paid" figures use outlays, which record payments.
 - **One gift or two?** The same $1,000,000 from GEO Reentry, dated September 1, appears on both groups' reports. The filings alone don't show whether these were two checks or one gift reported twice.
 - **Not only events.** MAGA Political Fund also pays for polling. The Washington Sun reports over $530,000 to the pollster Tony Fabrizio between January and May 2026.
 
@@ -59,6 +81,7 @@ Federal law bars government contractors from making federal political contributi
 
 ## Records still needed
 
+- ICE's justification and approval for the North Lake urgency contract 70CDCR25D00000009 (FAR 6.303), and the definitized contract (FOIA).
 - MAGA Inc.'s and MAGA Political Fund's deposit records for September 1, 2026 (one check or two).
 - GEO's transfers to GEO Reentry Services LLC that funded the contributions (GEO SEC filings and its political-contribution policy).
 - ICE's approval and funding documents for task orders 70CDCR26FR0000111 and 70CDCR26FR0000119 (FOIA).
@@ -66,7 +89,9 @@ Federal law bars government contractors from making federal political contributi
 
 ## Sources
 
-- USAspending: [70CDCR26FR0000111](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000111_7012_HSCEDM17D00009_7012) · [70CDCR26FR0000119](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000119_7012_70CDCR21D00000004_7012) · [70CDCR26FR0000131](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000131_7012_70CDCR20D00000009_7012). API snapshots are in [`records/`](records/).
+- [Proclamation 10886, Declaring a National Emergency at the Southern Border (Federal Register)](https://www.federalregister.gov/documents/2025/01/29/2025-01948/declaring-a-national-emergency-at-the-southern-border-of-the-united-states)
+- USAspending, North Lake: [contract 70CDCR25D00000009](https://www.usaspending.gov/award/CONT_IDV_70CDCR25D00000009_7012) · [70CDCR25FR0000037](https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000037_7012_70CDCR25D00000009_7012) · [70CDCR25FR0000096](https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000096_7012_70CDCR25D00000009_7012) · [70CDCR26FR0000105](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000105_7012_70CDCR25D00000009_7012). Other not-competed 2026 orders: [70CDCR26FR0000055](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000055_7012_70CDCR26D00000026_7012) · [70CDCR26FR0000101](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000101_7012_70CDCR26D00000049_7012) · [70CDCR26FR0000108](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000108_7012_70CDCR26D00000001_7012).
+- USAspending, August–September 2026: [70CDCR26FR0000111](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000111_7012_HSCEDM17D00009_7012) · [70CDCR26FR0000119](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000119_7012_70CDCR21D00000004_7012) · [70CDCR26FR0000131](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000131_7012_70CDCR20D00000009_7012). API snapshots are in [`records/`](records/).
 - FEC: [MAGA Inc. receipts from GEO Reentry Services](https://www.fec.gov/data/receipts/?committee_id=C00892471&contributor_name=GEO+REENTRY) · [MAGA Inc. committee page](https://www.fec.gov/data/committee/C00892471/). API snapshots are in [`records/`](records/).
 - IRS Form 8872, MAGA Political Fund, July 1 – September 30, 2026: [copy in this folder](records/IRS-8872-MAGA-Political-Fund-2026Q3.pdf) · [copy published by the Washington Sun](https://static.washingtonsun.com/9f/a5/0783a5164fe8977d690cc860fb53/8872-169091.pdf)
 - [Presidential annual financial disclosure, p. 422](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=422)
@@ -77,6 +102,8 @@ Federal law bars government contractors from making federal political contributi
 
 ## Resumen en español
 
+- **El círculo completo.** El 20 de enero de 2025, Trump declaró una emergencia nacional en la frontera. El 18 de marzo de 2025, ICE firmó con GEO un contrato sin licitación para el centro de detención North Lake en Baldwin, Michigan: sin competencia, con la excepción de "urgencia" y una sola oferta. Su primera orden dice que apoya "la declaración del Presidente de una emergencia nacional en la frontera sur". Tres órdenes comprometen **$122,035,792.31**; USAspending registra **$93,090,838.16** pagados.
+- **De vuelta.** Filiales de GEO han dado **$5,628,000** al súper PAC pro-Trump MAGA Inc. desde octubre de 2025.
 - **Dinero de ICE a GEO.** El **31 de agosto de 2026**, ICE firmó dos órdenes que comprometen **$16,396,056.17** para The GEO Group, Inc.:
   - Montgomery Processing Center, en Houston;
   - Broward Transitional Center, en Florida.
@@ -87,4 +114,4 @@ Federal law bars government contractors from making federal political contributi
 - **Aportes constantes.** GEO Reentry ha dado **$5,413,000** a MAGA Inc. desde octubre de 2025.
 - **Eventos de la Casa Blanca.** MAGA Political Fund paga a la Tesorería de Estados Unidos costos de eventos de la Casa Blanca: $100,000 el 27 de agosto por "alquiler de instalaciones y catering".
 - **La participación del presidente.** La declaración financiera de Trump registra una compra de acciones de GEO el 30 de enero de 2025.
-- **Lo que los registros no muestran.** No muestran un acuerdo que cambie contratos por donaciones. Muestran las fechas, los montos y quién recibió el dinero. Las órdenes del 31 de agosto renuevan contratos existentes. No se sabe si el $1 millón del 1 de septiembre fue un cheque reportado dos veces o dos cheques.
+- **Lo que los registros no muestran.** No muestran un acuerdo que cambie contratos por donaciones. Muestran las fechas, los montos y quién recibió el dinero. Las órdenes del 31 de agosto renuevan contratos existentes y figuran con competencia abierta. La excepción de urgencia es legal; los registros no muestran quién eligió a GEO ni por qué. No se sabe si el $1 millón del 1 de septiembre fue un cheque reportado dos veces o dos cheques.
