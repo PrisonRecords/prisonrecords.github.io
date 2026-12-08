@@ -15,7 +15,7 @@
     "MONITOR": "Check when new data appear.",
     "HOLD": "Resume only on the specified evidence."
   },
-  "entry_count": 56,
+  "entry_count": 57,
   "entries": [
     {
       "id": "CAT-STATE-22-27",
@@ -3447,6 +3447,47 @@
       ],
       "last_review": "2026-12-07",
       "origin": "December 7, 2026 IRS Form 990-PF & Schedule B e-File Harvest"
+    },
+    {
+      "id": "POLITICIAN-CIRCUITS-2026",
+      "title": "Nationwide Politician Money-Circuit Finder (837 officials, 39.45M FEC Schedule A rows, IRS 8872 & $19.63B DHS/DOJ awards)",
+      "chapter": "funding",
+      "scope": "2024–2026 FEC bulk Schedule A/B/E & JFC transfer tables (39,446,135 indiv26 rows, 884,324 pas2 rows, 332,508 oth26 transfers), IRS Form 8872 Q3 2026, OGE Form 278e, and 647 USAspending DHS/DOJ awards ($19.63B) across 15 detention, aviation, camp, telecom, medical & surveillance contractor families",
+      "checked_scope": "2024–2026 FEC bulk Schedule A/B/E & JFC transfer tables (39,446,135 indiv26 rows, 884,324 pas2 rows, 332,508 oth26 transfers), IRS Form 8872 Q3 2026, OGE Form 278e, and 647 USAspending DHS/DOJ awards ($19.63B) across 15 detention, aviation, camp, telecom, medical & surveillance contractor families",
+      "observed": "Indexes 837 federal and Louisiana officials (639 with verified circuits; 198 verified 0-circuit controls) in an interactive Circuit Finder (Map/circuits/index.html). Uncovers: (1) LaSalle/192 Bastille Lane same-day checks on Aug. 5, 2025 (ICE 47 LLC formation date: $5k Winn Correctional partnership check to Rep. Clay Higgins's JFC, $10k total) and Aug. 29, 2025 (Camp 57 CEA signing date: William K. McConnell check to Rep. Julia Letlow, followed by $20k to Letlow Victory Fund and $25,000 corporate check from LaSalle Management Company to pro-Letlow Senate Super PAC Accountability Project Inc C00940957); (2) $4.13M flowing into Speaker Mike Johnson's Grow the Majority JFC, Johnson Leadership Fund, campaign, and CLF from GEO subsidiaries ($2.00M CLF) & George Zoley ($107k), Palantir executives ($1.78M, incl. Δ=0d $500k on $56M award day), Anduril's Palmer Luckey ($201k), MTC PAC ($28.3k), and Winn Correctional ($18.5k); and (3) all 4 major private ICE prison operators (GEO PAC $11.5k, CoreCivic PAC $10k Δ=0d, MTC PAC $10k, and LaSalle's William K. McConnell $5k) converging on House Homeland Security Chair Andrew Garbarino.",
+      "missing": "Internal parent-to-subsidiary treasury transfer records funding non-contracting LLC political checks (e.g., GEO Group -> GEO Reentry Services LLC) and state/municipal lobbyist bundling logs.",
+      "barrier": "Under 52 U.S.C. §30119 and current FEC precedent, separately incorporated non-contracting subsidiaries and employee PACs do not disclose internal corporate treasury transfers or contract-specific lobbying nexus on Schedule A.",
+      "status": "CONFIRMED",
+      "action": "COMPLETE",
+      "evidence_status": "CONFIRMED",
+      "acquisition_status": "COMPLETE",
+      "custodian": "Federal Election Commission (FEC.gov), Internal Revenue Service (Section 527 Form 8872), U.S. Office of Government Ethics, and USAspending.gov",
+      "disclosure_duty": "52 U.S.C. §§30104, 30119 (FEC campaign/Super PAC reporting & federal contractor prohibition), 26 U.S.C. §527(j) (IRS Form 8872), and FFATA (USAspending.gov).",
+      "public_access": "52 U.S.C. §§30104, 30119 (FEC campaign/Super PAC reporting & federal contractor prohibition), 26 U.S.C. §527(j) (IRS Form 8872), and FFATA (USAspending.gov).",
+      "required": "Interactive lookup and primary CSV register published at Map/circuits/index.html; update periodically as post-election FEC and state ethics filings post.",
+      "route": "Query any politician directly in Map/circuits/index.html or via local CLI Find-PoliticianCircuit.cmd with --live-usaspending.",
+      "map_id": "circuit-lasalle-accountability-c00940957",
+      "edge_ids": [
+        "circ26-e-geo-sub-superpacs",
+        "circ26-e-lasalle-circuits",
+        "circ26-e-winn-circuits",
+        "circ26-e-lasalle-letlow",
+        "circ26-e-lasalle-higgins",
+        "circ26-e-lasalle-johnson",
+        "circ26-e-geo-johnson",
+        "circ26-e-johnson-node",
+        "circ26-e-geo-garbarino",
+        "circ26-e-corecivic-garbarino",
+        "circ26-e-lasalle-garbarino",
+        "circ26-e-garbarino-node"
+      ],
+      "sources": [
+        "https://prisonrecords.github.io/Map/circuits/index.html",
+        "https://prisonrecords.github.io/Map/circuits/Verified-Politician-Contractor-Circuits-20261207.csv",
+        "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/index.html"
+      ],
+      "last_review": "2026-12-07",
+      "origin": "December 7, 2026 Politician Money-Circuit Finder Build & 39.45M-Row FEC Bulk Scan"
     }
   ]
 }

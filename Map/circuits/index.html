@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Politician Money-Circuit Finder | PrisonRecords</title>
+<meta name="description" content="Point at any federal or Louisiana politician to trace documented money circuits between federal/state detention contractors (USAspending, Checkbook) and campaign, JFC, Super PAC, or IRS 527 filings (FEC, IRS Form 8872, OGE 278e).">
+<link rel="canonical" href="https://prisonrecords.github.io/Map/circuits/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PrisonRecords">
+<meta property="og:title" content="Politician Money-Circuit Finder | PrisonRecords">
+<meta property="og:description" content="Search 1,000+ federal and Louisiana officials for documented 1-hop, 2-hop, and 3-hop financial circuits linking detention & surveillance contracts to campaign and Super PAC filings.">
+<meta property="og:url" content="https://prisonrecords.github.io/Map/circuits/index.html">
+<meta property="og:image" content="https://prisonrecords.github.io/Map/Site/assets/home/prisonrecords-money-both-ways-20261207.jpg">
+<style>
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:#f7f4eb;color:#192e33;font:15.5px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:#152f36;color:#fff;border-bottom:3px solid #bb742b}
+nav,.wrap{width:min(1260px,94vw);margin:auto}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px;padding:14px 0}
+nav a{color:#e6f0ee;text-decoration:none;font-size:.95rem}
+nav a:hover{text-decoration:underline;color:#fff}
+nav b{margin-right:auto;letter-spacing:.08em;font-size:1.02rem}
+nav b a{color:#fff}
+.lang-btn{background:#214650;color:#fff;border:1px solid #4e7a84;border-radius:4px;padding:4px 10px;cursor:pointer;font-size:.86rem}
+.lang-btn:hover{background:#2b5965}
+main.wrap{padding:22px 0 64px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.18;margin:0 0 .45em}
+h1{font-size:clamp(1.85rem,4.2vw,2.9rem);color:#12282e}
+a{color:#135c60;text-decoration-thickness:1px;text-underline-offset:3px}
+.sub{font-size:1.05rem;color:#2e474c;max-width:92ch;margin:0 0 14px}
+.stats-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px;margin:14px 0 18px}
+.stat-card{background:#fff;border:1px solid #cbdad5;border-left:4px solid #152f36;padding:10px 13px;border-radius:4px}
+.stat-card strong{display:block;font-size:1.35rem;font-variant-numeric:tabular-nums;color:#12282e}
+.stat-card span{font-size:.82rem;color:#4a6163}
+.notice{background:#eef3ef;border:1px solid #c3d4ce;border-left:4px solid #135c60;padding:10px 14px;font-size:.89rem;color:#233b3f;margin-bottom:18px;border-radius:4px}
+.controls{background:#fff;border:1px solid #c8d6d1;padding:14px;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.04);margin-bottom:14px}
+.ctrl-grid{display:grid;grid-template-columns:2.2fr 1fr 1.2fr 1.2fr;gap:10px}
+@media(max-width:860px){.ctrl-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.ctrl-grid{grid-template-columns:1fr}}
+.controls label{display:block;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#476063;margin-bottom:4px}
+.controls input,.controls select{width:100%;padding:9px 11px;border:1px solid #9eb3ad;border-radius:4px;font:inherit;background:#fcfbf7;color:#152f36}
+.controls input:focus,.controls select:focus{outline:2px solid #bb742b;border-color:#bb742b;background:#fff}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px;align-items:center}
+.pills span{font-size:.8rem;color:#4c6365;font-weight:600;margin-right:4px}
+.pill{background:#f0ede2;border:1px solid #c7c1ad;color:#192e33;padding:4px 9px;border-radius:99px;font-size:.81rem;cursor:pointer}
+.pill:hover,.pill.active{background:#152f36;color:#fff;border-color:#152f36}
+.workspace{display:grid;grid-template-columns:360px 1fr;gap:18px;align-items:start}
+@media(max-width:960px){.workspace{grid-template-columns:1fr}}
+.roster{background:#fff;border:1px solid #c8d6d1;border-radius:6px;overflow:hidden}
+.roster-hdr{background:#e3ece7;padding:9px 12px;font-size:.84rem;font-weight:700;color:#1d393e;display:flex;justify-content:space-between}
+.roster-list{max-height:74vh;overflow-y:auto;divide-y:1px solid #e6eee9}
+.p-item{padding:10px 12px;border-bottom:1px solid #e7efeb;cursor:pointer;transition:background .1s}
+.p-item:hover{background:#f4f8f5}
+.p-item.selected{background:#152f36;color:#fff}
+.p-item.selected .p-meta{color:#c9deda}
+.p-item.selected .badge{background:#224852;border-color:#42727d;color:#eaf6f4}
+.p-item.selected .badge-warn{background:#bb742b;color:#fff;border-color:#bb742b}
+.p-item.selected .badge-clean{background:#285059;color:#cde3df}
+.p-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.p-name{font-weight:700;font-size:.95rem}
+.p-meta{font-size:.8rem;color:#4e6567;margin-top:2px}
+.badges{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.badge{font-size:.73rem;padding:1px 6px;border-radius:3px;background:#eef3f0;color:#21444a;border:1px solid #c9dad4;font-variant-numeric:tabular-nums}
+.badge-warn{background:#fff3e3;color:#8a4d0e;border-color:#e6be8a;font-weight:600}
+.badge-clean{background:#f3f5f4;color:#5a6e6f;border-color:#d5dfdc}
+.detail{background:#fff;border:1px solid #c8d6d1;border-radius:6px;padding:18px 20px}
+.det-hdr{border-bottom:2px solid #e2eae5;padding-bottom:12px;margin-bottom:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:flex-start}
+.det-title{margin:0;font-size:1.65rem}
+.det-sub{font-size:.9rem;color:#455d60;margin-top:4px}
+.det-kpis{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 16px}
+.kpi{background:#f7f5ed;border:1px solid #d9d3c1;border-radius:4px;padding:8px 12px;min-width:145px}
+.kpi b{display:block;font-size:1.15rem;font-variant-numeric:tabular-nums;color:#152f36}
+.kpi small{font-size:.76rem;color:#53686a}
+.circuit-box{border:1px solid #cad8d3;border-radius:6px;margin-bottom:14px;overflow:hidden;background:#fcfcfa}
+.c-head{background:#e9f0ec;padding:9px 13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;border-bottom:1px solid #d1dfd9}
+.c-type{font-weight:700;font-size:.86rem;color:#152f36;letter-spacing:.02em}
+.c-hop{background:#152f36;color:#fff;font-size:.74rem;padding:2px 7px;border-radius:99px}
+.c-hop.h2{background:#135c60}
+.c-hop.h3{background:#7a4b19}
+.c-body{padding:12px 14px}
+.flow-chain{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:6px 0 11px}
+.f-node{flex:1 1 180px;background:#fff;border:1px solid #bfd0ca;border-top:3px solid #135c60;border-radius:4px;padding:8px 10px;font-size:.84rem}
+.f-node.contract{border-top-color:#bb742b}
+.f-node.pac{border-top-color:#2b5d7c}
+.f-node.pol{border-top-color:#152f36}
+.f-node small{display:block;font-size:.71rem;text-transform:uppercase;letter-spacing:.04em;color:#556c6e;font-weight:700;margin-bottom:2px}
+.f-arrow{display:flex;align-items:center;font-weight:700;color:#bb742b;font-size:1.1rem;padding:0 2px}
+.alert-box{background:#fff6e9;border:1px solid #e7c18c;border-left:4px solid #bb742b;padding:8px 11px;margin:8px 0;border-radius:4px;font-size:.84rem;color:#4e2e07}
+.tx-table{width:100%;border-collapse:collapse;font-size:.83rem;margin-top:8px;background:#fff}
+.tx-table th,.tx-table td{padding:6px 8px;border-bottom:1px solid #e1eae6;text-align:left;vertical-align:top}
+.tx-table th{background:#f0f5f2;color:#28454a;font-weight:700}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.clean-box{background:#f2f7f4;border:1px solid #bfd5ca;border-left:4px solid #2b6e53;padding:16px;border-radius:5px;color:#1b3e30}
+.cli-box{margin-top:18px;background:#152f36;color:#e6f2f0;padding:12px 14px;border-radius:5px;font-family:Consolas,ui-monospace,monospace;font-size:.83rem;overflow-x:auto}
+footer{border-top:1px solid #b8c7c2;margin-top:34px;padding-top:14px;font-size:.86rem;color:#4c6162}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <b><a href="../../index.html">PRISONRECORDS</a></b>
+    <a href="../Site/START-HERE.html">Parishes</a>
+    <a href="../map.html">Map</a>
+    <a href="index.html" style="color:#ffd49e;font-weight:700">Circuit Finder</a>
+    <a href="../records/mechanisms/index.html">Mechanisms</a>
+    <a href="../../Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/index.html">ICE &amp; Emergency Cases</a>
+    <a href="../../Trilium/index.html">Notebook</a>
+    <button type="button" class="lang-btn" id="langToggle">Español</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <h1 id="uiTitle">Politician Money-Circuit Finder</h1>
+  <p class="sub" id="uiSub">Point at any U.S. Senator, U.S. Representative, Presidential candidate, or Louisiana official to test whether a documented financial circuit links federal or state detention, transport, telecom, medical, or surveillance contractors to their campaign committees, Joint Fundraising Committees, Leadership PACs, or aligned Super PACs / IRS 527 funds.</p>
+
+  <div class="stats-bar" id="statsBar"></div>
+
+  <div class="notice" id="uiNotice">
+    <b>Evidentiary &amp; Legal Standard (52 U.S.C. &sect; 30119):</b> Every circuit below is generated directly from primary Federal Election Commission (<code>FEC.gov</code>) Schedule A/B/E filings, IRS Form 8872 disclosures, OGE Form 278e / state ethics disclosures, <code>USAspending.gov</code> contract obligation records, and Louisiana Checkbook / LLA public records (<a href="Verified-Politician-Contractor-Circuits-20261207.csv">download full CSV register</a>). Federal law bars direct federal contractors from making campaign contributions; employee-funded corporate PACs and separately incorporated non-contracting subsidiaries operate under distinct FEC rules. Documented financial paths and <code>&Delta;</code>-day contract-to-donation proximity establish verifiable structural circuits—not proof of an unlawful quid pro quo agreement. When zero circuits exist in the reviewed filings, this tool reports <b>0 circuits found</b>.
+  </div>
+
+  <section class="controls" aria-label="Search and filter politicians">
+    <div class="ctrl-grid">
+      <div>
+        <label for="qInput" id="lblSearch">Search Politician, State, Office, or FEC ID</label>
+        <input id="qInput" type="search" placeholder="e.g. Mike Johnson, Julia Letlow, Clay Higgins, Andrew Garbarino, Donald Trump, Rashida Tlaib..." autocomplete="off">
+      </div>
+      <div>
+        <label for="stateSel" id="lblState">State / Jurisdiction</label>
+        <select id="stateSel"><option value="">All States &amp; Federal</option></select>
+      </div>
+      <div>
+        <label for="famSel" id="lblFam">Contractor Family</label>
+        <select id="famSel"><option value="">All 15 Contractor Families</option></select>
+      </div>
+      <div>
+        <label for="modeSel" id="lblMode">Circuit Filter</label>
+        <select id="modeSel">
+          <option value="all">All Indexed Politicians (incl. 0-Circuit Controls)</option>
+          <option value="has_circuits">Has Documented Circuit(s)</option>
+          <option value="has_alerts">Has &le;14-Day Contract-to-Donation Proximity Alert</option>
+          <option value="lasalle_geo_cc">Private Prison Core (GEO / CoreCivic / LaSalle / MTC)</option>
+          <option value="zero">0 Circuits Found (Verified Clean in Reviewed Filings)</option>
+        </select>
+      </div>
+    </div>
+    <div class="pills" id="quickPills">
+      <span id="lblQuick">Featured lookups:</span>
+    </div>
+  </section>
+
+  <div class="workspace">
+    <aside class="roster">
+      <div class="roster-hdr">
+        <span id="rosterTitle">Indexed Politicians</span>
+        <span id="rosterCount">0</span>
+      </div>
+      <div class="roster-list" id="rosterList" role="listbox" aria-label="Politician list"></div>
+    </aside>
+
+    <section class="detail" id="detailPane" aria-live="polite">
+      <p>Loading circuit database&hellip;</p>
+    </section>
+  </div>
+
+  <footer>
+    <p>Primary sources: <code>FEC.gov</code> 2024 &amp; 2026 bulk Schedule A/B/E &amp; linkage tables (39.45M Schedule A rows streamed Dec. 7, 2026), <code>IRS Form 8872</code>, <code>OGE Form 278e</code>, <code>USAspending.gov</code> DHS/ICE/DOJ obligations, and <a href="../map.html">PrisonRecords</a> state/parish registers. <a href="Verified-Politician-Contractor-Circuits-20261207.csv">Download Verified Circuits CSV</a> · <a href="https://github.com/PrisonRecords/prisonrecords.github.io/releases/latest">Offline Release ZIPs</a>.</p>
+  </footer>
+</main>
+
+<script src="circuits-data.js"></script>
+<script>
+(function(){
+  const DATA = window.PRISONRECORDS_CIRCUITS || {summary:{}, contractor_families:[], politicians:[]};
+  let lang = "en";
+  let selectedId = "";
+
+  const I18N = {
+    en: {
+      btn: "Español",
+      title: "Politician Money-Circuit Finder",
+      sub: "Point at any U.S. Senator, U.S. Representative, Presidential candidate, or Louisiana official to test whether a documented financial circuit links federal or state detention, transport, telecom, medical, or surveillance contractors to their campaign committees, Joint Fundraising Committees, Leadership PACs, or aligned Super PACs / IRS 527 funds.",
+      lblSearch: "Search Politician, State, Office, or FEC ID",
+      lblState: "State / Jurisdiction",
+      lblFam: "Contractor Family",
+      lblMode: "Circuit Filter",
+      lblQuick: "Featured lookups:",
+      rosterTitle: "Indexed Politicians",
+      zeroTitle: "0 Documented Detention-Contractor Circuits Found",
+      zeroBody: "Across the reviewed 2024–2026 FEC Schedule A/B/E filings (39.45M streamed rows), Corporate PAC disbursements, IRS Form 8872 disclosures, and PrisonRecords state/parish ledgers, zero financial circuits were found linking the 15 tracked detention/ICE/surveillance contractor families to this official."
+    },
+    es: {
+      btn: "English",
+      title: "Buscador de Circuitos de Dinero Político",
+      sub: "Seleccione cualquier senador federal, representante, candidato presidencial o funcionario de Luisiana para verificar si existe un circuito financiero documentado entre contratistas de detención, transporte, telecomunicaciones, salud o vigilancia (USAspending / Checkbook) y sus comités de campaña, JFC, Super PAC o fondos IRS 527.",
+      lblSearch: "Buscar político, estado, cargo o ID de la FEC",
+      lblState: "Estado / Jurisdicción",
+      lblFam: "Familia de contratistas",
+      lblMode: "Filtro de circuitos",
+      lblQuick: "Consultas destacadas:",
+      rosterTitle: "Políticos indexados",
+      zeroTitle: "0 circuitos documentados con contratistas de detención",
+      zeroBody: "En los registros revisados de la FEC 2024–2026 (39.45 millones de filas Schedule A/B/E), PAC corporativos, formularios IRS 8872 y registros estatales/parroquiales de PrisonRecords, no se encontró ningún circuito financiero entre las 15 familias de contratistas de detención/ICE y este funcionario."
+    }
+  };
+
+  const fmtUSD = n => "$" + Number(n || 0).toLocaleString("en-US", {minimumFractionDigits: (n % 1 ? 2 : 0), maximumFractionDigits: 2});
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  const TYPE_LABELS = {
+    "DIRECT_EXEC_OR_JFC_TO_POLITICIAN_COMMITTEE": "1-Hop Direct Executive / Partnership / JFC Contribution",
+    "CORPORATE_PAC_TO_POLITICIAN": "1-Hop Connected Corporate PAC Contribution",
+    "PERSONAL_FINANCIAL_DISCLOSURE_CONTRACTOR_HOLDING": "1-Hop Personal Financial Disclosure (Stock / Asset Holding)",
+    "SUBSIDIARY_OR_EXEC_TO_ALIGNED_SUPERPAC": "2-Hop Non-Contracting Subsidiary / Executive → Flagship Super PAC / 527",
+    "SUBSIDIARY_OR_EXEC_TO_SUPERPAC_RACE_SPEND": "2-Hop Contractor / Executive → Super PAC → Independent Expenditure in Race",
+    "THREE_HOP_CONTRACTOR_SUPERPAC_CONDUIT_RACE_SPEND": "3-Hop Contractor → Upstream Super PAC → Conduit PAC Transfer → Race Spend",
+    "STATE_AND_PARISH_PRISONRECORDS_GRAPH_CIRCUIT": "State & Parish Public-Records / Ethics / Contract Graph Circuit"
+  };
+
+  function initStats(){
+    const s = DATA.summary || {};
+    document.getElementById("statsBar").innerHTML = [
+      [Number(s.indexed_politicians || 0).toLocaleString(), "Indexed Federal & LA Officials"],
+      [Number(s.politicians_with_circuits || 0).toLocaleString(), "Officials With Verified Circuits"],
+      [Number(s.politicians_zero_circuits || 0).toLocaleString(), "Verified 0-Circuit Officials"],
+      ["$19.63B", "Sampled DHS/ICE/DOJ Contractor Awards"],
+      ["39.45M", "Streamed FEC Schedule A Rows Checked"]
+    ].map(([v, l]) => `<div class="stat-card"><strong>${esc(v)}</strong><span>${esc(l)}</span></div>`).join("");
+
+    const states = Array.from(new Set(DATA.politicians.map(p => p.state).filter(Boolean))).sort();
+    const stSel = document.getElementById("stateSel");
+    states.forEach(st => {
+      const o = document.createElement("option");
+      o.value = st; o.textContent = st;
+      stSel.appendChild(o);
+    });
+
+    const famSel = document.getElementById("famSel");
+    (DATA.contractor_families || []).forEach(f => {
+      const o = document.createElement("option");
+      o.value = f.id; o.textContent = `${f.id} — ${f.name.split("/")[0].trim()}`;
+      famSel.appendChild(o);
+    });
+
+    const featured = [
+      ["Donald Trump", "P80001571"],
+      ["Mike Johnson (LA)", "H6LA04138"],
+      ["Julia Letlow (LA)", "H2LA05126"],
+      ["Clay Higgins (LA)", "H6LA03148"],
+      ["Andrew Garbarino (Homeland Chair)", "H0NY02234"],
+      ["Ashley Moody (FL)", "S6FL00611"],
+      ["John Cornyn (TX)", "S2TX00106"],
+      ["John Kennedy (LA)", "S4LA00065"],
+      ["Jeff Landry (LA Gov)", "Jeff Landry"],
+      ["Jon Ossoff (GA)", "S8GA00180"],
+      ["Rashida Tlaib (0-Circuit Control)", "H8MI13250"]
+    ];
+    const qp = document.getElementById("quickPills");
+    featured.forEach(([label, target]) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "pill";
+      b.textContent = label;
+      b.onclick = () => {
+        document.getElementById("qInput").value = "";
+        document.getElementById("stateSel").value = "";
+        document.getElementById("famSel").value = "";
+        document.getElementById("modeSel").value = "all";
+        const hit = DATA.politicians.find(p => p.id === target || (p.fec_ids && p.fec_ids.includes(target)) || p.name.toUpperCase().includes(target.toUpperCase().split(" ")[0]));
+        if (hit) { selectedId = hit.id; renderRoster(); renderDetail(hit); }
+      };
+      qp.appendChild(b);
+    });
+  }
+
+  const NICK = {MIKE:"MICHAEL",BILL:"WILLIAM",BOB:"ROBERT",TED:"RAFAEL",TOM:"THOMAS",JIM:"JAMES",JOE:"JOSEPH",CHUCK:"CHARLES",BERNIE:"BERNARD",MITCH:"ADDISON",PETE:"PETER",JACK:"JOHN",RICK:"RICHARD",GREG:"GREGORY",MATT:"MATTHEW",ANDY:"ANDREW",DAN:"DANIEL",CHRIS:"CHRISTOPHER",TIM:"TIMOTHY",BEN:"BENJAMIN",LIZ:"ELIZABETH",BETH:"ELIZABETH",DAVE:"DAVID",TONY:"ANTHONY"};
+
+  function filteredList(){
+    const q = document.getElementById("qInput").value.trim().toUpperCase();
+    const st = document.getElementById("stateSel").value;
+    const fam = document.getElementById("famSel").value;
+    const mode = document.getElementById("modeSel").value;
+    const coreSet = new Set(["GEO_GROUP", "CORECIVIC", "LASALLE", "MTC"]);
+
+    return DATA.politicians.filter(p => {
+      if (st && p.state !== st) return false;
+      if (fam && !(p.families || []).includes(fam)) return false;
+      if (mode === "has_circuits" && p.circuit_count === 0) return false;
+      if (mode === "has_alerts" && !(p.prox_alerts > 0)) return false;
+      if (mode === "lasalle_geo_cc" && !(p.families || []).some(f => coreSet.has(f))) return false;
+      if (mode === "zero" && p.circuit_count !== 0) return false;
+      if (q) {
+        const hay = `${p.name} ${p.state} ${p.party} ${p.office} ${(p.fec_ids || []).join(" ")} ${(p.families || []).join(" ")}`.toUpperCase();
+        const toks = q.replace(/[^A-Z0-9 ]+/g, " ").split(/\s+/).filter(Boolean);
+        if (!toks.every(t => hay.includes(t) || (NICK[t] && hay.includes(NICK[t])))) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderRoster(){
+    const list = filteredList();
+    document.getElementById("rosterCount").textContent = `${list.length.toLocaleString()} shown`;
+    const box = document.getElementById("rosterList");
+    if (!list.length) {
+      box.innerHTML = `<div style="padding:16px;color:#526768">No indexed politician matched the current filter. Try clearing State/Family filters or run <code>Find-PoliticianCircuit.cmd "Name" --live-usaspending</code> locally for any minor/local candidate.</div>`;
+      return;
+    }
+    if (!selectedId || !list.some(p => p.id === selectedId)) {
+      selectedId = list[0].id;
+      renderDetail(list[0]);
+    }
+    box.innerHTML = list.slice(0, 350).map(p => {
+      const isSel = p.id === selectedId ? " selected" : "";
+      const offStr = p.district && p.district !== "00" ? `${p.state}-${p.office}-${p.district}` : `${p.state}-${p.office}`;
+      let bHtml = "";
+      if (p.circuit_count === 0) {
+        bHtml = `<span class="badge badge-clean">0 circuits</span>`;
+      } else {
+        bHtml += `<span class="badge">${p.circuit_count} circuit${p.circuit_count === 1 ? "" : "s"}</span>`;
+        if (p.direct_pac_usd > 0) bHtml += `<span class="badge">Direct/PAC ${fmtUSD(p.direct_pac_usd)}</span>`;
+        if (p.superpac_inflow_usd > 0) bHtml += `<span class="badge">SuperPAC ${fmtUSD(p.superpac_inflow_usd)}</span>`;
+        if (p.prox_alerts > 0) bHtml += `<span class="badge badge-warn">&Delta;&le;14d (${p.prox_alerts})</span>`;
+      }
+      return `<div class="p-item${isSel}" role="option" data-id="${esc(p.id)}">
+        <div class="p-top"><span class="p-name">${esc(p.name)}</span><span class="p-meta">${esc(p.party)} &middot; ${esc(offStr)}</span></div>
+        <div class="badges">${bHtml}</div>
+      </div>`;
+    }).join("");
+
+    box.querySelectorAll(".p-item").forEach(el => {
+      el.onclick = () => {
+        selectedId = el.getAttribute("data-id");
+        const hit = DATA.politicians.find(x => x.id === selectedId);
+        renderRoster();
+        if (hit) {
+          history.replaceState(null, "", "#id=" + encodeURIComponent(hit.id));
+          renderDetail(hit);
+        }
+      };
+    });
+  }
+
+  function renderCircuitCard(c, pol){
+    const hopCls = c.hops === 3 ? "h3" : (c.hops === 2 ? "h2" : "");
+    const title = TYPE_LABELS[c.type] || c.type;
+
+    if (c.type === "STATE_AND_PARISH_PRISONRECORDS_GRAPH_CIRCUIT") {
+      const rows = (c.rels || []).map(r => `<tr>
+        <td><b>${esc(r.rel)}</b></td>
+        <td>${esc(r.from)} &rarr; <b>${esc(r.to)}</b><br><small style="color:#4b6264">${esc(r.lbl)}${r.n ? " — " + esc(r.n) : ""}</small></td>
+        <td>${r.u ? `<a href="${esc(r.u)}" target="_blank" rel="noopener">Primary record</a>` : "Graph edge"}</td>
+      </tr>`).join("");
+      return `<article class="circuit-box">
+        <div class="c-head"><span class="c-type">${esc(title)}</span><span class="c-hop">${c.edge_count} verified graph edges</span></div>
+        <div class="c-body">
+          <table class="tx-table"><thead><tr><th>Relation</th><th>Documented Path</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table>
+        </div>
+      </article>`;
+    }
+
+    if (c.type === "PERSONAL_FINANCIAL_DISCLOSURE_CONTRACTOR_HOLDING") {
+      const d = c.disclosure || {};
+      return `<article class="circuit-box">
+        <div class="c-head"><span class="c-type">${esc(title)}</span><span class="c-hop">Disclosure</span></div>
+        <div class="c-body">
+          <div class="flow-chain">
+            <div class="f-node contract"><small>Federal Contractor</small><b>${esc(c.contractor)}</b><br>Sampled DHS/DOJ Awards: <b>${fmtUSD(c.awards_sum)}</b></div>
+            <div class="f-arrow">&rarr;</div>
+            <div class="f-node pol"><small>${esc(d.disclosure_type)}</small><b>${esc(d.asset)}</b> (${esc(d.amount_range)}) on <b>${esc(d.date)}</b><br><span style="font-size:.8rem;color:#4a6062">${esc(d.note)}</span></div>
+          </div>
+          ${d.source_url ? `<p style="margin:4px 0 0;font-size:.85rem"><a href="${esc(d.source_url)}" target="_blank" rel="noopener">Open Official Financial Disclosure PDF &rarr;</a></p>` : ""}
+        </div>
+      </article>`;
+    }
+
+    let chainHtml = "";
+    const awText = c.awards_sum > 500 ? `Sampled Federal Awards: <b>${fmtUSD(c.awards_sum)}</b>` : `State/IGSA &amp; Federal Detention Network (Camp 57 $50.3M CEA / $15.43M Checkbook; England Airpark $42.9M Act 461; IDV 70CDCR25D00000040)`;
+
+    if (c.type === "THREE_HOP_CONTRACTOR_SUPERPAC_CONDUIT_RACE_SPEND") {
+      chainHtml = `<div class="flow-chain">
+        <div class="f-node contract"><small>1. Public Contracts</small><b>${esc(c.contractor)}</b><br>${awText}</div>
+        <div class="f-arrow">&rarr;</div>
+        <div class="f-node pac"><small>2. Upstream Super PAC</small><b>${esc(c.upstream)}</b><br>Contractor Inflow: <b>${fmtUSD(c.amount)}</b></div>
+        <div class="f-arrow">&rarr;</div>
+        <div class="f-node pac"><small>3. Conduit PAC Transfer</small><b>${esc(c.downstream)}</b><br>PAC Transfer: <b>${fmtUSD(c.xfer_amt)}</b></div>
+        <div class="f-arrow">&rarr;</div>
+        <div class="f-node pol"><small>4. Race Independent Spend</small><b>${esc(pol.name)}</b><br>Support 24E: <b>${fmtUSD(c.support_24E)}</b> &middot; Attack Opp 24A: <b>${fmtUSD(c.attack_opp_24A)}</b>${c.oppose_self_24A > 0 ? ` &middot; <span style="color:#8c2d19">Oppose 24A: ${fmtUSD(c.oppose_self_24A)}</span>` : ""}</div>
+      </div>`;
+    } else if (c.type === "SUBSIDIARY_OR_EXEC_TO_SUPERPAC_RACE_SPEND") {
+      const oppTxt = (c.opponents && c.opponents.length) ? ` (vs. ${esc(c.opponents.join(", "))})` : "";
+      chainHtml = `<div class="flow-chain">
+        <div class="f-node contract"><small>1. Public Contracts</small><b>${esc(c.contractor)}</b><br>${awText}</div>
+        <div class="f-arrow">&rarr;</div>
+        <div class="f-node pac"><small>2. Super PAC / IE Arm</small><b>${esc(c.committee)}</b><br>Contractor Family Inflow: <b>${fmtUSD(c.amount)}</b></div>
+        <div class="f-arrow">&rarr;</div>
+        <div class="f-node pol"><small>3. Independent Spend in Race</small><b>${esc(pol.name)}</b> (${esc(c.stance === "OPPOSES_QUERIED_POLITICIAN" ? "Opposes Candidate" : "Supports / Attacks Opponent")})<br>Support 24E: <b>${fmtUSD(c.support_24E)}</b> &middot; Attack Opponent 24A: <b>${fmtUSD(c.attack_opp_24A)}</b>${oppTxt}${c.oppose_self_24A > 0 ? `<br><span style="color:#8c2d19">24A Against ${esc(pol.name)}: <b>${fmtUSD(c.oppose_self_24A)}</b></span>` : ""}</div>
+      </div>`;
+    } else {
+      chainHtml = `<div class="flow-chain">
+        <div class="f-node contract"><small>1. Public Contracts</small><b>${esc(c.contractor)}</b><br>${awText}</div>
+        <div class="f-arrow">&rarr;</div>
+        <div class="f-node pac"><small>2. Political Committee (${esc(c.role || "FEC Committee")})</small><b>${esc(c.committee)}</b><br>Documented Leg Total: <b>${fmtUSD(c.amount)}</b> (${c.tx_count} filing${c.tx_count === 1 ? "" : "s"})</div>
+        <div class="f-arrow">&rarr;</div>
+        <div class="f-node pol"><small>3. Beneficiary Official</small><b>${esc(pol.name)}</b> (${esc(pol.party)}-${esc(pol.state)})</div>
+      </div>`;
+    }
+
+    const alertsHtml = (c.alerts || []).map(a => `<div class="alert-box">
+      <b>&Delta; = ${a.days_before_contribution} day${a.days_before_contribution === 1 ? "" : "s"} proximity:</b> On <b>${esc(a.action_date)}</b>, public contract action <code>${esc(a.award_id)}${a.mod_num && a.mod_num !== "0" ? " Mod " + esc(a.mod_num) : ""}</code> committed <b>${fmtUSD(a.amount)}</b> to <b>${esc(a.recipient_name)}</b> (${esc(a.sub_agency || "")}); <b>${a.days_before_contribution === 0 ? "that same day" : a.days_before_contribution + " day(s) later"}</b> on <b>${esc(a.contribution_date)}</b>, <b>${esc(a.contributor)}</b> contributed <b>${fmtUSD(a.contribution_amount)}</b>.
+    </div>`).join("");
+
+    const txRows = (c.txs || []).map(t => `<tr>
+      <td class="num">${esc(t.d)}</td>
+      <td class="num"><b>${fmtUSD(t.a)}</b></td>
+      <td>${esc(t.who)}${t.emp ? ` <small style="color:#4e6567">[${esc(t.emp)}${t.occ ? " / " + esc(t.occ) : ""}]</small>` : ""}${t.memo ? `<br><small style="color:#5c4b23">${esc(t.memo)}</small>` : ""}</td>
+      <td>${t.u ? `<a href="${esc(t.u)}" target="_blank" rel="noopener">FEC Filing Image</a>` : "IRS Form 8872 / Primary PDF"}</td>
+    </tr>`).join("");
+
+    return `<article class="circuit-box">
+      <div class="c-head"><span class="c-type">${esc(title)} &middot; <code>${esc(c.family)}</code></span><span class="c-hop ${hopCls}">${c.hops}-Hop</span></div>
+      <div class="c-body">
+        ${chainHtml}
+        ${alertsHtml}
+        ${txRows ? `<table class="tx-table"><thead><tr><th>Date</th><th>Amount</th><th>Contributor / PAC</th><th>Primary Filing</th></tr></thead><tbody>${txRows}</tbody></table>` : ""}
+      </div>
+    </article>`;
+  }
+
+  function renderDetail(p){
+    const pane = document.getElementById("detailPane");
+    const t = I18N[lang];
+    const fecLinks = (p.fec_ids || []).map(id => `<a href="https://www.fec.gov/data/candidate/${encodeURIComponent(id)}/" target="_blank" rel="noopener">${esc(id)}</a>`).join(", ");
+    const mapLink = p.graph_id ? `<a href="../map.html#q=${encodeURIComponent(p.name)}">Open on PrisonRecords Map &rarr;</a>` : "";
+
+    let bodyHtml = "";
+    if (!p.circuits || p.circuits.length === 0) {
+      bodyHtml = `<div class="clean-box">
+        <h3 style="margin-top:0">${esc(t.zeroTitle)}</h3>
+        <p style="margin-bottom:0">${esc(t.zeroBody)}</p>
+      </div>`;
+    } else {
+      bodyHtml = p.circuits.map(c => renderCircuitCard(c, p)).join("");
+    }
+
+    const cleanCliName = p.name.includes(",") ? (p.name.split(",")[1].trim().split(" ")[0] + " " + p.name.split(",")[0].trim()) : p.name;
+
+    pane.innerHTML = `<div class="det-hdr">
+        <div>
+          <h2 class="det-title">${esc(p.name)}</h2>
+          <div class="det-sub">Party: <b>${esc(p.party)}</b> &middot; Jurisdiction: <b>${esc(p.state)}${p.district && p.district !== "00" ? "-" + esc(p.district) : ""}</b> &middot; Office: <b>${esc(p.office)}</b>${fecLinks ? ` &middot; FEC: ${fecLinks}` : ""}${mapLink ? ` &middot; ${mapLink}` : ""}</div>
+        </div>
+      </div>
+      <div class="det-kpis">
+        <div class="kpi"><b>${p.circuit_count}</b><small>Verified Circuits</small></div>
+        <div class="kpi"><b>${(p.families || []).length}</b><small>Contractor Families</small></div>
+        <div class="kpi"><b>${fmtUSD(p.direct_pac_usd)}</b><small>Direct / JFC / Corp PAC</small></div>
+        <div class="kpi"><b>${fmtUSD(p.superpac_inflow_usd)}</b><small>Aligned Super PAC / 527 Inflow</small></div>
+        <div class="kpi"><b>${p.prox_alerts || 0}</b><small>&Delta; &le; 14-Day Proximity Alerts</small></div>
+      </div>
+      ${bodyHtml}
+      <div class="cli-box">
+        <div style="color:#9ec5be;font-size:.76rem;margin-bottom:4px">LOCAL CLI / LIVE USASPENDING DEEP-SCAN COMMAND (ALL 14,067 FEC CANDIDATES + UNCATALOGED DONORS):</div>
+        <code>Find-PoliticianCircuit.cmd "${esc(cleanCliName)}" --live-usaspending</code>
+      </div>`;
+  }
+
+  function applyLang(){
+    const t = I18N[lang];
+    document.getElementById("langToggle").textContent = t.btn;
+    document.getElementById("uiTitle").textContent = t.title;
+    document.getElementById("uiSub").textContent = t.sub;
+    document.getElementById("lblSearch").textContent = t.lblSearch;
+    document.getElementById("lblState").textContent = t.lblState;
+    document.getElementById("lblFam").textContent = t.lblFam;
+    document.getElementById("lblMode").textContent = t.lblMode;
+    document.getElementById("lblQuick").textContent = t.lblQuick;
+    document.getElementById("rosterTitle").textContent = t.rosterTitle;
+    const cur = DATA.politicians.find(x => x.id === selectedId);
+    if (cur) renderDetail(cur);
+  }
+
+  document.getElementById("langToggle").onclick = () => { lang = (lang === "en" ? "es" : "en"); applyLang(); };
+  ["qInput", "stateSel", "famSel", "modeSel"].forEach(id => {
+    document.getElementById(id).addEventListener("input", renderRoster);
+    document.getElementById(id).addEventListener("change", renderRoster);
+  });
+
+  initStats();
+  const hash = new URLSearchParams(location.hash.replace(/^#/, ""));
+  if (hash.get("q")) document.getElementById("qInput").value = hash.get("q");
+  if (hash.get("id")) {
+    const hPol = DATA.politicians.find(p => p.id === hash.get("id") || (p.fec_ids && p.fec_ids.includes(hash.get("id"))));
+    if (hPol) selectedId = hPol.id;
+  }
+  renderRoster();
+  const cur0 = DATA.politicians.find(p => p.id === selectedId);
+  if (cur0) renderDetail(cur0);
+})();
+</script>
+</body>
+</html>

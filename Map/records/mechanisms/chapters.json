@@ -1,11 +1,11 @@
 {
   "version": "2026-12-07",
   "graph": {
-    "cards": 6383,
-    "edges": 8915,
-    "views": 534,
+    "cards": 6387,
+    "edges": 8927,
+    "views": 535,
     "ledger": 4887,
-    "routes": 534
+    "routes": 535
   },
   "chapters": [
     {
@@ -1401,7 +1401,8 @@
           "LAW-AWARDS",
           "LAW-OVERSIGHT",
           "RICHWOOD-CAPACITY",
-          "CAMP57-INVOICES"
+          "CAMP57-INVOICES",
+          "POLITICIAN-CIRCUITS-2026"
         ]
       },
       {
@@ -1436,6 +1437,14 @@
           "gov26-camp-fy26",
           "gov26-camp-fy27",
           "gov26-camp-gap",
+          "circuit-geo-reentry-superpacs",
+          "circuit-lasalle-accountability-c00940957",
+          "circuit-speaker-johnson-jfc-clf",
+          "circuit-garbarino-homeland-4way",
+          "gov26-person-johnson",
+          "US-LA-H-05",
+          "US-LA-H-03",
+          "US-NY-H-02",
           "la-pattern-node-8cda901e5c5067",
           "la-pattern-node-210e9dc7988ce4",
           "ENG26-IGSA",
@@ -1736,6 +1745,18 @@
           "mechanism-corecivic-use-asr",
           "mechanism-corecivic-dhs-debt",
           "mechanism-corecivic-dhs-asr",
+          "circ26-e-geo-sub-superpacs",
+          "circ26-e-lasalle-circuits",
+          "circ26-e-winn-circuits",
+          "circ26-e-lasalle-letlow",
+          "circ26-e-lasalle-higgins",
+          "circ26-e-lasalle-johnson",
+          "circ26-e-geo-johnson",
+          "circ26-e-johnson-node",
+          "circ26-e-geo-garbarino",
+          "circ26-e-corecivic-garbarino",
+          "circ26-e-lasalle-garbarino",
+          "circ26-e-garbarino-node",
           "la-pattern-england-cea",
           "ENG26-E-IGSA",
           "camp57-prr-e-ice-to0248",
@@ -2072,7 +2093,8 @@
           "pargap-20261207-rapigsa",
           "pargap-20261207-raprent",
           "CAMP57-INVOICES",
-          "BASTILLE-990PF-FLOWS"
+          "BASTILLE-990PF-FLOWS",
+          "POLITICIAN-CIRCUITS-2026"
         ]
       }
     ]
