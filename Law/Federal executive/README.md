@@ -25,3 +25,5 @@ Date-specific official records; do not infer political intent from policy outcom
 
 - [Business disclosure review](Business%20disclosure%20review/index.html)
 - [Officials and oversight](Officials%20and%20oversight/index.html)
+
+- [Administration ethics coverage and full source-page resignation register](https://prisonrecords.github.io/Law/Federal%20executive/Business%20disclosure%20review/Administration%20ethics%20crosswalk/index.html)

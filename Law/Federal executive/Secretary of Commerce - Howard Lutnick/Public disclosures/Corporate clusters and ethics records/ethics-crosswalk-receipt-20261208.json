@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-08",
+  "baseline": "3d651800166f8dd963868393d5f38659b60036c7",
+  "ethics_pdf_sha256": "65edc70eb465492817b510ba0b4d00a327feebb374d35a381ae916cd7ea571ae",
+  "original_register_sha256": "51729c00d227b6b2d284c9a124765fa43607b1d0743441c27c60d0e3d87cda2c",
+  "appendix_groups": {
+    "A / Cantor Fitzgerald": 578,
+    "A / BGC Group": 106,
+    "A / Newmark Group": 15,
+    "B / Other positions": 6,
+    "C / Other holding entities": 5,
+    "D / Previously resigned": 35
+  },
+  "required_resignation_list_rows": 710,
+  "previously_resigned_rows": 35,
+  "llc_suffix_rows_all": 565,
+  "llc_suffix_rows_A_B_C": 537,
+  "official_cabinet_snapshot_sha256": "a939edac7a1caa09320dceb99e607c4efc911853a3a32740251d2836ab9ad35c",
+  "cabinet_members": 21,
+  "president_vice_president": 2,
+  "award_api": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+  "award_search_period": [
+    "2025-02-18",
+    "2026-12-08"
+  ],
+  "award_query_terms": [
+    "Cantor Fitzgerald",
+    "Newmark",
+    "BGC Group",
+    "BGC Partners",
+    "GFI Group",
+    "Berkeley Point Capital",
+    "CF Group Management"
+  ],
+  "unique_candidate_award_rows": 8,
+  "raw_response_sha256": "4bdded758e3aa10fe412512f82176a9d063297625c74d282821298d239b5dd9b",
+  "scope": "Selected keyword queries across federal contract award types A/B/C/D, not a 745-name UEI/subaward/grant/loan/lease census. Award start dates and summary amounts, not settlement or proof of involvement. Earlier-start awards retained. Newmark Systems excluded; valuation affiliate identity pending."
+}
