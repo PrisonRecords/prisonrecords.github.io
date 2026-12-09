@@ -122,7 +122,7 @@ The executed CEA, pp. 6–7, requires monthly revenue accounting and state audit
 
 ## Who was paid while Camp J was renovated — Louisiana Checkbook, December 8, 2026
 
-**What this is:** payments by DPS&C's Corrections-Administration office ("CA") and Louisiana State Penitentiary ("LSP") since the July 25, 2025 renovation agreement. The register shows who was paid, when and how much. It does **not** show which project a payment was for. Tying any of these payments to Camp J or Camp 57 needs DPS&C's renovation ledger, which was requested on December 8, 2026.
+**What this is:** payments by DPS&C's Corrections-Administration office ("CA") and Louisiana State Penitentiary ("LSP") since the July 25, 2025 renovation agreement. The register shows who was paid, when and how much. It does **not** show which project a payment was for. Tying any of these payments to Camp J or Camp 57 needs DPS&C's renovation ledger, which was requested on December 8, 2026. The purchase records behind the payments named below (purchase orders, quotes, invoices, scope and funding source) were requested from DPS&C and the Division of Administration later the same day.
 
 **What the renovation covered, per the State Fire Marshal's file (SFM# 26-837):** cell-door replacement and 7 ADA cells in Buildings 1 and 3 (1,234 sq ft; review released March 24, 2026), plus an entry/admin addition and the Camp J fire alarm. The review states the buildings are not indicated to be protected by sprinklers. The architect, Stout Architecture, has received $403,810.56 in state payments in all.
 
