@@ -314,3 +314,9 @@ In Richwood, the town’s accounts show its share of detention revenue. In Jacks
 ## Emergency authority statistics
 
 [Aggregate data, comparison and graphic](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html)
+
+## Presidential policy and financial interests (1981–2026)
+
+Source-linked comparison of eight administrations, financial disclosures, corrections policy and selected contracting cases. The evidence does not establish a causal relationship between personal interests and official decisions.
+
+[Read the comparison, chapters and data](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)

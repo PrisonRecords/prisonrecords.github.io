@@ -28,3 +28,20 @@ Track Waguespack's public historical institutional and professional roles in Law
 SEC sales, federal operating awards and reported financial interests. / Ventas declaradas a la SEC, contratos operativos e intereses financieros declarados.
 
 [Louisiana](../Law/Louisiana/Laws%20and%20executive%20actions/README.md) · [Montana](../Law/Louisiana/Disclosed%20interests/Montana%20financing/README.md) · [GAO](../Law/Federal%20oversight/Government%20Accountability%20Office/README.md) · [CoreCivic](Corporate%20entities/CoreCivic/README.md) · [GEO](Corporate%20entities/GEO%20Group/README.md) · [Financial disclosures / Declaraciones](../Map/government-data/business-interests/README.md)
+
+## Presidential policy and financial interests (1981–2026)
+
+Source-linked comparison of eight administrations, financial disclosures, corrections policy and selected contracting cases. The evidence does not establish a causal relationship between personal interests and official decisions.
+
+[Read the comparison, chapters and data](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+- [Ronald Reagan](https://prisonrecords.github.io/Players/Ronald%20Reagan/index.html)
+- [Florida and correctional property finance](https://prisonrecords.github.io/Players/Ronald%20Reagan/Florida%20and%20correctional%20property%20finance/index.html)
+- [George H. W. Bush](https://prisonrecords.github.io/Players/George%20H.%20W.%20Bush/index.html)
+- [Bill Clinton](https://prisonrecords.github.io/Players/Bill%20Clinton/index.html)
+- [Hillary Clinton](https://prisonrecords.github.io/Players/Hillary%20Clinton/index.html)
+- [George W. Bush](https://prisonrecords.github.io/Players/George%20W.%20Bush/index.html)
+- [Dick Cheney and Halliburton](https://prisonrecords.github.io/Players/George%20W.%20Bush/Dick%20Cheney%20and%20Halliburton/index.html)
+- [Barack Obama](https://prisonrecords.github.io/Players/Barack%20Obama/index.html)
+- [Donald Trump](https://prisonrecords.github.io/Players/Donald%20Trump/index.html)
+- [Joe Biden](https://prisonrecords.github.io/Players/Joe%20Biden/index.html)

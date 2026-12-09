@@ -282,3 +282,9 @@ En Richwood se puede medir cuánto recibió el municipio. En Jackson se puede le
 | The Governor | [Watch](https://prisonrecords.github.io/Videos/en/03/index.html) | [Ver](https://prisonrecords.github.io/Videos/es/03/index.html) |
 
 [Transcripts, captions and TikTok / Transcripciones, subtítulos y TikTok](../../Videos/README.md) · [Previous editions](../../Videos/Archive%20references.md)
+
+## Política presidencial e intereses financieros (1981–2026)
+
+Comparación histórica documentada: ocho administraciones, declaraciones financieras, política penitenciaria y casos de contratación. No establece una relación causal entre intereses personales y decisiones oficiales.
+
+[Consultar capítulos y datos](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
