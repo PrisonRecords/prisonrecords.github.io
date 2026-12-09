@@ -120,6 +120,125 @@ The executed CEA, pp. 6–7, requires monthly revenue accounting and state audit
 
 **Español:** Los diez registros estatales suman $15,428,097.47. El acuerdo exige contabilidad mensual, una cuenta administrada por el estado, facturas detalladas y justificantes. Todavía faltan los ingresos federales efectivos, las facturas y la conciliación bancaria. Las partidas desconocidas permanecen en blanco.
 
+## Who was paid while Camp J was renovated — Louisiana Checkbook, December 8, 2026
+
+**What this is:** payments by DPS&C's Corrections-Administration office ("CA") and Louisiana State Penitentiary ("LSP") since the July 25, 2025 renovation agreement. The register shows who was paid, when and how much. It does **not** show which project a payment was for. Tying any of these payments to Camp J or Camp 57 needs DPS&C's renovation ledger, which was requested on December 8, 2026.
+
+**What the renovation covered, per the State Fire Marshal's file (SFM# 26-837):** cell-door replacement and 7 ADA cells in Buildings 1 and 3 (1,234 sq ft; review released March 24, 2026), plus an entry/admin addition and the Camp J fire alarm. The review states the buildings are not indicated to be protected by sprinklers. The architect, Stout Architecture, has received $403,810.56 in state payments in all.
+
+| Payee | What the register shows |
+|---|---|
+| **Cornerstone Detention Products** (Montgomery, AL; detention doors and locks) | CA paid **$11,233,610.24** in 14 payments from Dec. 2, 2025 to Dec. 4, 2026, out of the same budget category CA uses to pay ICE 47. The first, $885,000, came three days before ICE 47's first payment. LSP paid it another $241,719 (Sept. 2025–Jan. 2026). The total is more than the $10 million renovation cap, and Cornerstone also works at other prisons, so not all of it need be Camp J. |
+| **Specialty Industrial LLC** (Port Allen) | One payment of **$702,415** on Sept. 5, 2025 (document 2001893831), a week after the Camp 57 agreement. The register shows no other state payment to this company, ever. |
+| **SHI International** (statewide technology reseller) | A CA line of **$2,999,999.97** on Dec. 3, 2025 (document 2001957067), two days before ICE 47's first payment. It is about 11 times CA's largest earlier SHI line ($261,337.56). |
+| Security and repair buying after the Aug. 29, 2025 agreement | Snyper Electric $134,790 (Sept. 5); LINEV Systems scanners $287,945 (Sept. 5) and $124,114 (Sept. 19); Cypress Roofing $178,998 (Sept. 16); Western Detention Products $121,163 and Sentry Security Fasteners $42,489 (Oct. 10); Future Fibre perimeter detection $181,363 (Oct. 14); Stephens Pipe & Steel $154,545 (Oct. 24) |
+| **Triad Electric & Controls** (LSP) | About $1.36 million, including $305,553 on Nov. 6, 2025, a week before the Camp J fire-alarm review was released (Nov. 12), and $215,562 on Jan. 9, 2026 |
+| **M A Wilson Construction** (CA) | $29,700 on Dec. 2, 2025 and $49,500 on Dec. 4, 2025 |
+
+**Political money from these vendors:** none of them appear as contributors to Landry in the [Ethics search](https://www.ethics.la.gov/CampaignFinanceSearch/SearchEfilingContributors.aspx). MMR Constructors, a CA contractor, gave $52,462 since 2023, including to Sheriffs Gautreaux and Ard. Cornerstone has no Louisiana filings.
+
+**The $10 million itself:** GOHSEP's transfers to other state agencies appear in the register only as "intra-governmental charges," so the money's move from GOHSEP to DPS&C cannot be seen there.
+
+Rows: [records/renovation-period-vendor-payments-CA-LSP.csv](records/renovation-period-vendor-payments-CA-LSP.csv) (145 payment lines, with document numbers). Source: [Louisiana Checkbook](https://checkbook.la.gov/vendorSearch.cfm), read December 8, 2026.
+
+## Just under the limit? A test of 6,369 payments
+
+**The rules.** Landry's order [JML 25-104](https://gov.louisiana.gov/assets/ExecutiveOrders/2025/JML-Exective-Order-25-104.pdf) (signed Sept. 16, 2025; [copy](records/JML-Executive-Order-25-104-small-purchases.pdf)) lets state agencies buy supplies and services:
+
+- up to **$30,000** per purchase with no competition;
+- from $30,000 to **$60,000** with three quotes;
+- above that through bidding, unless the item is on a state contract (§3) or another exemption applies.
+
+Section 6 says no purchase "shall be artificially divided" to avoid the competitive process. The order replaced JML 24-114 (July 29, 2024), whose small-purchase ceiling was reported as $25,000. That order's text could not be retrieved, so its lower tiers are unconfirmed.
+
+**The test.** Every CA and LSP payment line from July 1, 2024 to Dec. 8, 2026 for vendors paid at least $25,000 in that time: 6,369 lines from 333 vendors. Five routine high-volume vendors (Entergy, Sharp, Mansfield Oil, Morris & Dickson, Cellco) would not load and are not included. Count the payments just below a limit against those just above it:
+
+| Period | Amount | Just below | Exactly | Just above |
+|---|---|---:|---:|---:|
+| Before Sept. 16, 2025 | $10,000 (±2%) | 16 | 6 | 2 |
+| Before Sept. 16, 2025 | $25,000 (±2%) | 9 | 1 | 6 |
+| After Sept. 16, 2025 | $30,000 (±5%) | 36 | 3 | 12 |
+| After Sept. 16, 2025 | $60,000 (±5%) | 14 | 1 | 11 |
+| *Control, not a limit:* after | $20,000 (±5%) | 26 | 3 | 10 |
+| *Control, not a limit:* before | $5,000 (±2%) | 34 | 17 | 8 |
+
+**What it shows.** Payments crowd just under round numbers whether or not the number is a limit. The $20,000 and $5,000 controls show the same lean as $30,000, which fits ordinary pricing ($29,985 rather than $30,000). By itself, this crowding is not proof of limit-dodging. The pile-up just under $10,000 before September 2025 is stronger than the controls. Whether $10,000 was a step in the old order cannot be confirmed without its text.
+
+**Single cases worth the records:**
+
+- **SHI, $2,999,999.97.** Of all these lines, it is the only payment within $100 under any round number tested from $50,000 to $5 million. We have found no rule that applies at exactly $3 million, and purchases on a state contract are outside the small-purchase rules. The purchase order would show the order's value and approvals.
+- **M A Wilson Construction, $29,700 then $49,500, two days apart** (Dec. 2 and 4, 2025). The first is just under the $30,000 no-competition line. Together they are $79,200, above the $60,000 bid line. Whether these were one job or two is the question.
+- **Bubba Dunn Farm & Rodeo (LSP).** The rodeo stock contractor is paid once per October rodeo show:
+  - $18,225 a show in 2019 and $18,925 in 2022–2024;
+  - **$28,925** from October 2025, an increase of exactly $10,000 per show, starting the month after the no-competition ceiling rose to $30,000;
+  - each October payment has stayed under the ceiling in force at the time;
+  - each April payment equals two shows' fees ($37,850; $57,850 in 2026);
+  - FY2026 total: $173,550.
+
+  Weekly shows are an obvious reason for weekly bills. Whether the rodeo work was quoted or bid as one contract is the open question.
+- **Possible splits.** Same vendor, a few days apart, adding up past a limit: dozens of such sets turned up after September 2025 (overlapping windows counted). Nearly all are food, supply and pharmacy vendors that bill weekly, often on state contracts. On their own they show nothing.
+
+**What this cannot show:** limits apply to the value of a purchase, not to a payment. One payment can cover several purchases, and one purchase can be paid in parts. Proving that a purchase was split, or why, takes the purchase orders, quotes and requisitions. Test counts and method: [records/threshold-tests-CA-LSP-20261208.csv](records/threshold-tests-CA-LSP-20261208.csv).
+
+## LaSalle-linked company money across Louisiana
+
+From the [Ethics e-filed contributions search](https://www.ethics.la.gov/CampaignFinanceSearch/SearchEfilingContributors.aspx), all filers statewide, read December 8, 2026. Amended reports that repeat a gift were counted once. Paper reports from before e-filing are not covered.
+
+- **Total:** companies tied to LaSalle gave **$512,850 in 277 gifts** from 2001 to 2026. These are companies at 192 or 182 Bastille Lane in Ruston, LaSalle Management at its old Rayville post office box, the "Correct" companies in Ruston, and Correctional Food Services.
+  - **By company:** Correct Solutions about $166,950; LaSalle Management about $108,250; Correct Commissary about $71,000; Correctional Food Services $62,600; Richwood Correctional Center about $48,300.
+- **To sheriffs:** **$247,100 in 171 gifts to 70 sheriffs or sheriff candidates** (2011–2026).
+  - The largest totals: Henry Whitehorn (Caddo) $20,000; Mark Wood (Rapides) $13,500; Jason Ard (Livingston) $8,850; Jeff Bergeron (West Baton Rouge) and Daniel Seuzeneau (St. Tammany) $8,000 each.
+  - Sheriffs in parishes with LaSalle-run jails also appear: LaSalle, Catahoula, Richland, Winn, Concordia, Jackson, Madison, Union and Ouachita.
+- **To Landry:** $44,500 in 9 company gifts (2021–2025): the $39,500 above plus $5,000 from Correct Solutions. On **May 24, 2023**, five companies gave **$5,000 each, $25,000 in all**, on the same report, [LA-122217](https://www.ethics.la.gov/CampaignFinanceSearch/ShowEForm.aspx?ReportID=122217): LaSalle Correctional Center, Richwood, Winn, Jackson Parish Correctional Center and Correct Solutions.
+- **The law to weigh.** These are questions, not findings:
+  - **Who counts as a "person":** Louisiana defines "person" to include companies "including their subsidiaries" (R.S. 18:1483(22)), and contribution limits apply per person (R.S. 18:1505.2(H)).
+  - **Gifts through others:** no one may give "through or in the name of another" (R.S. 18:1505.2(A)(1)).
+  - **Owned companies:** Ethics Board opinions treat wholly owned LLCs as one contributor with their owner (2006-476, cited in 2014-097).
+  - **One enterprise:** in *Moore* (W.D. La.), a federal jury found Richwood Correctional Center and LaSalle Management to be a single integrated enterprise (Oct. 20, 2025; upheld May 7, 2026; on appeal). That is an employment-law ruling.
+  - **Common control:** a 2026 LaSalle retirement-plan audit lists 19 companies under common ownership and common control.
+  - **Still unknown:** who owns each jail company, and whose bank account paid each check.
+- **Around the Camp 57 dates:** five LaSalle-linked gifts ($9,250) fell within 30 days either side of the agreement. That matches LaSalle's 2025 pace (27 gifts, $53,050), so there is no spike.
+
+Rows: [records/lasalle-linked-company-contributions-statewide.csv](records/lasalle-linked-company-contributions-statewide.csv). Gifts from individuals are not listed.
+
+## Political money paid to the governor's own company
+
+From the [Ethics e-filed expenditures search](https://www.ethics.la.gov/CampaignFinanceSearch/SearchEfilingExpenditures.aspx):
+
+- **The total:** campaigns and political committees paid **UST Staffing / UST Environmental Services** (Broussard) **$1,222,312.49 in 264 payments** from 2011 to 2026, for staffing, salaries, payroll and labor.
+- **Who owns UST:** Landry discloses owning 100% of UST, and the Secretary of State lists him as its only member.
+- **Who paid:** mostly Landry's own campaign. Also Cajun PAC II, Make Louisiana Great Again, Louisiana Citizens for Job Creators, Protect Louisiana's Children PAC, and the Republican Party of Louisiana ($31,932.92 on Oct. 9, 2024 and $10,665.19 on Nov. 20, 2025).
+- **The biggest 2025 payment:** $66,714.11 "Salaries Expense" from Landry's campaign on Oct. 8, 2025, 40 days after the Camp 57 agreement. It is on report LA-132570, the same report that records LaSalle Management's $12,000.
+
+| Year | Paid to UST by political committees |
+|---|---:|
+| 2019 | $78,421 |
+| 2020 | $60,167 |
+| 2021 | $44,160 |
+| 2022 | $103,194 |
+| 2023 | $560,847 |
+| 2024 | $167,320 |
+| 2025 | $197,586 |
+| 2026 | $6,000 |
+
+**What Landry reports getting from UST:** more than $200,000 in 2020, 2021, 2023 and 2024, and $25,000–$49,999 in 2022. UST is not listed for 2025. Disclosures PFD21004604, PFD22005114, PFD23010290A1, PFD24004358, PFD25005721 and PFD26005174 are at the Louisiana Board of Ethics. No federal contracts or state payments to Landry's companies were found.
+
+**What this does not show:** paying staff through a staffing company can be lawful if the work is real and fairly priced. UST's markup and its other clients are not public. No LaSalle-linked gifts were found to the PACs that paid UST, and party money cannot be traced dollar by dollar. Rows: [records/political-payments-to-landry-companies.csv](records/political-payments-to-landry-companies.csv).
+
+## State money to companies at Suite 200 since Landry took office
+
+| Payee | Link to 192 Bastille Lane, Suite 200 | State payments |
+|---|---|---:|
+| ICE 47 Processing Center LLC | Registered address | $15,428,097.47 (Dec. 2025–Oct. 2026) |
+| Talitrix LLC (Alpharetta, GA) | Louisiana registered office | **$659,255** (Feb. 2025–Nov. 2026), from the Office of Juvenile Justice and Probation & Parole. This includes **$100,000 on Aug. 26, 2025**, the day after order JML 25-094 and three days before the Camp 57 agreement. |
+| Winn Correctional Center LLC | LaSalle company | about $0.2 million |
+
+The documented company and personal gifts to Landry ($45,800) are about 0.3% of the roughly $16.1 million paid to ICE 47 and Talitrix. A shared address is not proof of common ownership, and no record ties any gift to any award. Rows: [records/talitrix-state-payments.csv](records/talitrix-state-payments.csv).
+
+## The Catahoula "$13 million" was not Angola money
+
+The Catahoula sheriff's prison-reimbursement line rose from $3,476,246 (FY2019) to $16,110,213 (FY2020), then fell by $13,147,564 in FY2021. The FY2020 audit (finding 2020-3) ties it to ICE payments after the June 2019 ICE agreement, six years before Camp 57. The sheriff has no e-filed campaign receipts after Oct. 4, 2023, and state payments to ICE 47 began Dec. 5, 2025. The timing does not support the idea that Camp 57 money reached him.
+
 ## First unresolved links and decisive records
 
 1. GOHSEP/ICE: exact funded task order 70CDCR25FIGR00248, award date, modifications, unredacted rates, accepted invoices and federal outlays. Explain why the renovation IAA has a July effective date and cites an August base agreement and a funded order whose actual award date remains unknown.
@@ -141,3 +260,9 @@ The existing records requests and December 7 follow-up activity are tracked by t
 - **Pagos:** diez documentos de pago estatales, del 5 de diciembre de 2025 al 28 de octubre de 2026, suman 15.428.097,47 dólares a ICE 47 (30,7 % del máximo).
 - **Dinero de vuelta:** el registro estatal ubica a ICE 47 en 192 Bastille Lane, Suite 200, Ruston. Empresas de LaSalle con esa misma oficina hicieron 8 contribuciones a la campaña de Landry entre 2021 y 2025, por 39.500 dólares. Las dos últimas, 12.000 dólares, llegaron el 3 de noviembre de 2025, 66 días después del acuerdo.
 - **Límites:** la oficina compartida no prueba que LaSalle sea dueña de ICE 47, y ningún documento vincula las contribuciones con el contrato. Faltan el expediente de selección y los datos de propiedad de ICE 47.
+
+- **Pagos de la renovación (registro estatal):** Cornerstone Detention Products (puertas y cerraduras de detención) recibió 11.233.610,24 dólares de la oficina administrativa de DPS&C desde el 2 de diciembre de 2025. Specialty Industrial recibió un pago único de 702.415 dólares el 5 de septiembre de 2025. Una línea de SHI fue de 2.999.999,97 dólares el 3 de diciembre de 2025. El registro no indica el proyecto.
+- **¿Justo por debajo del límite?** En 6.369 pagos, los montos se agrupan justo por debajo de cifras redondas, sean o no límites legales; eso solo no prueba fraccionamiento. Casos para pedir documentos: SHI; M A Wilson (29.700 y 49.500 dólares con dos días de diferencia); el contratista del rodeo, cuya tarifa por función subió exactamente 10.000 dólares tras subir el tope sin cotizaciones a 30.000 dólares.
+- **Dinero de LaSalle en todo el estado:** 512.850 dólares en 277 aportes (2001–2026); 247.100 dólares a 70 sheriffs o candidatos; cinco empresas dieron 5.000 dólares cada una a Landry el mismo día (24 de mayo de 2023).
+- **La empresa del gobernador:** comités políticos pagaron 1.222.312,49 dólares a UST, empresa 100 % de Landry (2011–2026).
+- **Los "13 millones" de Catahoula** fueron pagos de ICE de 2019–2020, no dinero de Angola.
