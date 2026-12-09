@@ -25,3 +25,7 @@ GAO's July 31, 1991 Gulf War financing testimony reported about $54 billion pled
 Retained NEA register: five originated entries, zero active on Dec. 3, 2026. Inherited renewals are not included. No personal prison-contractor ownership or personal receipt from a wartime award established by the selected records. Complete term financial disclosures, contract selection evidence and relevant dates remain open.
 
 [Presidential comparison](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+## Financial history and accountability: 2001–2008
+
+- [Carlyle ownership and government revenue](https://prisonrecords.github.io/Players/George%20H.%20W.%20Bush/Carlyle%20ownership%20and%20government%20revenue/index.html)

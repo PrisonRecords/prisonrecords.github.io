@@ -1,0 +1,23 @@
+# Donald Rumsfeld: financial interests and policy chronology
+
+Research checkpoint: 2026-12-09. Official agreement, disclosed corporate roles, institutional revenues, independent oversight, and unresolved individual receipts.
+
+Rumsfeld previously served as secretary of defense under Ford, as Reagan's special envoy in the Middle East, and held private-sector positions including G.D. Searle, General Instrument, Gilead and Nvidia advisory work. His signed January 18, 2001 ethics agreement contains 45 outside-position resignation entries across its first two pages (some civic and other noncommercial entities). Page 6 lists stock-option interests including Amylin, Gilead, OverX, Tribune, Metricom, Nvidia, Transaction Information Systems and USTADI.com. The agreement includes 31 investment-limited-partnership entries on page 14, including investment trusts and Washington Capital Partners LLC. These are entries, not a verified unique-company count or a government-award match. The proposed blind trust and signature appear on agreement pages 15–16. [Original DoD release, PDF page 669 onward](https://www.esd.whs.mil/Portals/54/Documents/FOID/Special_Collection/Donald_Rumsfeld_Snowflakes_Litigation_Release/11-L-0559_Seventh_Release_Bates_15378-20517.pdf#page=669). Text extraction was available but screenshot verification failed; original table reconciliation remains necessary. The CY2002 disclosure signed May 15, 2003 records Nvidia sales, with amount-column reconciliation incomplete. Do not assume continued Nvidia ownership throughout the term or a relationship to 2026 transactions.
+
+Gilead licensed influenza-treatment technology to Roche in 1996, before Rumsfeld became chairman in 1997. He resigned in January 2001. The March 8, 2004 DoD General Counsel memorandum confirms retained Gilead financial interests, applicable recusal duties, and that the Senate agreement did not require divestiture because Gilead was not itself a defense contractor. The memorandum records that the December 2003 inquiry did not identify a bar to the reported purchase. [Original DoD legal memorandum, PDF page 408](https://www.esd.whs.mil/Portals/54/Documents/FOID/Special_Collection/Donald_Rumsfeld_Snowflakes_Litigation_Release/11-L-0559_Seventh_Release_Bates_22523-23522.pdf#page=408).
+
+| Year | Worldwide product royalty revenue (USD millions) |
+|---|---:|
+| 2002 | 3.4 |
+| 2003 | 12 |
+| 2004 | 44.6 |
+| 2005 | 161.6 |
+| 2006 | 364.6 |
+
+Sources: [Gilead 2004 10-K](https://www.sec.gov/Archives/edgar/data/882095/000110465905010858/a05-1830_110k.htm), [2005 10-K](https://www.sec.gov/Archives/edgar/data/882095/000119312506045128/d10k.htm), [2006 10-K](https://www.sec.gov/Archives/edgar/data/882095/000119312507041203/d10k.htm). The 2005 total includes $80.7 million contractual adjustments; not additive. 2006 royalty arrangements also changed. These are worldwide royalties, not US public payments or Rumsfeld receipts. Contemporary reporting in 2005 placed his Gilead holdings at $5–25 million; original corresponding annual disclosure and actual sale proceeds need verification. Federal FY2006 pandemic appropriations were $5.683 billion, including $1.1 billion allocated to antiviral procurement, not all paid to Gilead. [GAO preparedness report](https://www.gao.gov/assets/a270660.html).
+
+Cross-administration connection: George Shultz, former Bechtel president and Reagan secretary of state, was a Gilead director from 1996 and Bechtel director, as recorded in Gilead's 2001 proxy. [SEC proxy](https://www.sec.gov/Archives/edgar/data/882095/000091205701508145/a2042936zdef14a.txt). Bechtel received a USAID Iraq reconstruction award in April 2003 with an initial $680 million ceiling, later raised; ceilings are not actual receipts. No evidence here establishes Rumsfeld or Shultz personally selected the award. GAO later documented federal research contributions to a separate Gilead product during 2013–2020 of approximately $162 million, with no federal patent rights arising from the identified efforts. [GAO-21-272](https://www.gao.gov/products/gao-21-272). This establishes company recurrence, not a continuing Rumsfeld interest or proof of manufactured crises.
+
+Outstanding: reconcile every resignation and investment entry with unique entities and dated federal awards; obtain original divestiture certificates and subsequent disclosures, written recusals, and evidence of participation or abstention. Do not equate retained asset value, company royalties, or government appropriations with personal receipts.
+
+[Parent chapter](https://prisonrecords.github.io/Players/George%20W.%20Bush/index.html)

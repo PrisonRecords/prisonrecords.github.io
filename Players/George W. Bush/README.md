@@ -32,3 +32,10 @@ No finding that the president's personal holdings benefited from a specific awar
 - [Dick Cheney and Halliburton](https://prisonrecords.github.io/Players/George%20W.%20Bush/Dick%20Cheney%20and%20Halliburton/index.html)
 
 [Presidential comparison](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+## Financial history and accountability: 2001–2008
+
+- [Pre-office financial history](https://prisonrecords.github.io/Players/George%20W.%20Bush/Pre-office%20financial%20history/index.html)
+- [Donald Rumsfeld financial interests](https://prisonrecords.github.io/Players/George%20W.%20Bush/Donald%20Rumsfeld%20financial%20interests/index.html)
+- [Wartime spending and corporate accountability](https://prisonrecords.github.io/Players/George%20W.%20Bush/Wartime%20spending%20and%20corporate%20accountability/index.html)
+- [Paulson and the 2008 rescue](https://prisonrecords.github.io/Players/George%20W.%20Bush/Paulson%20and%20the%202008%20rescue/index.html)

@@ -65,3 +65,11 @@ This baseline uses official archives, SEC filings, BJS, GAO, OGE and congression
 ## Institutional accumulation and public opinion
 
 Federal incarceration expanded after public concern about drug abuse declined. [Historical comparison and sources](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/Institutional%20accumulation%20and%20public%20opinion/index.html).
+
+## Financial history and accountability: 2001–2008
+
+- [Pre-office financial history](https://prisonrecords.github.io/Players/George%20W.%20Bush/Pre-office%20financial%20history/index.html)
+- [Donald Rumsfeld financial interests](https://prisonrecords.github.io/Players/George%20W.%20Bush/Donald%20Rumsfeld%20financial%20interests/index.html)
+- [Carlyle ownership and government revenue](https://prisonrecords.github.io/Players/George%20H.%20W.%20Bush/Carlyle%20ownership%20and%20government%20revenue/index.html)
+- [Wartime spending and corporate accountability](https://prisonrecords.github.io/Players/George%20W.%20Bush/Wartime%20spending%20and%20corporate%20accountability/index.html)
+- [Paulson and the 2008 rescue](https://prisonrecords.github.io/Players/George%20W.%20Bush/Paulson%20and%20the%202008%20rescue/index.html)
