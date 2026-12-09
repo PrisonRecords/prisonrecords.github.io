@@ -58,3 +58,9 @@ Tax-return extraction identifies a $302,531 FY2024 Gianforte Family Charitable T
 Citizens Alliance Bank is listed in Montana's separate SSBCI program. No record establishes use of that program by the Slate borrower. Montana CERS supports scoped contribution searches, not a single statewide export. No lender-to-politician campaign payment was independently verified in this review. Signed loan documents, project-cost certification, actual repayment and modifications remain open. [State program](https://commerce.mt.gov/Business/Business-Assistance/Montana-State-Small-Business-Credit-Initiative) · [Campaign records](https://cers-ext.mt.gov/CampaignTracker/public/search).
 
 **Español:** Tres de cuatro registros de financiamiento SBA 504 para almacenamiento en Montana desde el año fiscal 2022 corresponden a proyectos asociados con Slate; suman $7,281,000 de $7,791,000 en aprobaciones. Son una muestra reducida. No demuestran condonación, impago ni intervención política en los préstamos.
+
+## All eleven identified PPP loans received forgiveness
+
+All eleven identified PPP loans received forgiveness and are listed as Paid in Full: $1,474,101.98 in recorded forgiveness. Two records show partial forgiveness. Community First Bank is listed on all eleven. The section also documents the 2,207,426-row SBA screen and Angola vendor payments.
+
+[Open the loan and payment evidence section](https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/Loan%20and%20payment%20reconciliation/index.html)

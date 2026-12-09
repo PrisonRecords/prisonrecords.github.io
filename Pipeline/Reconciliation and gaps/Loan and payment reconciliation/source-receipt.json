@@ -1,0 +1,270 @@
+{
+  "as_of": "2026-12-08",
+  "historical_sba": {
+    "files": [
+      {
+        "file": "FOIA_504_FY1991_FY2009_asof_260930.csv",
+        "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_504_FY1991_FY2009_asof_260930.csv",
+        "sha256": "8a1665d2282bc691c3eeb442f89c9ca7657e1fa8622a3efeaf49535dc3a72a08",
+        "bytes": 53682025,
+        "rows_scanned": 111066
+      },
+      {
+        "file": "FOIA_504_FY2010_Present_asof_260930.csv",
+        "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_504_FY2010_Present_asof_260930.csv",
+        "sha256": "1cceda0eae5398576ccd45773d0f8f77d8ea528e69db0783fcee2e7697ca548e",
+        "bytes": 60306987,
+        "rows_scanned": 119599
+      },
+      {
+        "file": "FOIA_7a_FY1991_FY1999_asof_260930.csv",
+        "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY1991_FY1999_asof_260930.csv",
+        "sha256": "d28df8e5d78a7aedcfb03693c5d42f0f0a38557470b5c8201cafce326e5c567d",
+        "bytes": 146535485,
+        "rows_scanned": 337033
+      },
+      {
+        "file": "FOIA_7a_FY2000_FY2009_asof_260930.csv",
+        "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2000_FY2009_asof_260930.csv",
+        "sha256": "e0122bce7e468fc1c4bb6f0a24100bfa0ead8c6065332a2b28cb01671ba5273e",
+        "bytes": 318696252,
+        "rows_scanned": 690333
+      },
+      {
+        "file": "FOIA_7a_FY2010_FY2019_asof_260930.csv",
+        "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2010_FY2019_asof_260930.csv",
+        "sha256": "39aa32b71fb5dbb4bfb178c9b3d597c92bb6903622027c2f8360d13e57d0abb2",
+        "bytes": 255300948,
+        "rows_scanned": 545751
+      },
+      {
+        "file": "FOIA_7a_FY2020_Present_asof_260930.csv",
+        "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2020_Present_asof_260930.csv",
+        "sha256": "b56194df6da2c22c318fcfc9f8f087152bc54e2be391c4cc70316514c37ef8e6",
+        "bytes": 188484797,
+        "rows_scanned": 403644
+      }
+    ],
+    "terms": [
+      "JM Landry & Associates",
+      "J M Landry and Associates",
+      "Evergreen Contractors LLC",
+      "JD Productions LLC",
+      "Prime Strategic Service LLC",
+      "Prime Strategic Services LLC",
+      "UST Environmental Services LLC",
+      "UST Staffing LLC",
+      "WJ & Associates LLC",
+      "W J and Associates LLC",
+      "Backwater Advisory LLC",
+      "Bucks & Ducks LLC",
+      "BJL Family Investments LLC",
+      "Prime Environmental Resources Inc",
+      "Prime Staffing LLC",
+      "Prime Resources Management Group LLC",
+      "Prime Energy Resources LLC",
+      "Environmental Reinforcement Services LLC",
+      "C Jaimeson Properties LLC",
+      "Slate Storage",
+      "Slate Storage Bozeman",
+      "Slate Storage Billings West",
+      "Rocky Mountain Holdings LLC"
+    ],
+    "rows_scanned": 2207426,
+    "matched_rows": 3,
+    "scope": "normalized exact names, national 7a and 504; not every alias or lending program"
+  },
+  "ppp": {
+    "records": 11,
+    "total_principal": "1545773.59",
+    "total_forgiveness": "1474101.98",
+    "direct_disclosed_entities_2020": {
+      "records": 5,
+      "principal": "556110.47",
+      "forgiveness": "552210.93"
+    },
+    "lenders": [
+      [
+        "Community First Bank",
+        "Community First Bank"
+      ]
+    ],
+    "scope": "11 previously known PPP loan IDs; not exhaustive borrower-name census; no conclusion about legality, personal benefit or eligibility; 2020 disclosed entity ownership not necessarily identical for later dates",
+    "csv_sha256": "1119dbde67a26ee9fd294599dee902bb2278783217ef57aa8a2de59b09a70393"
+  },
+  "small_loan_source_receipt": {
+    "receipts": [
+      {
+        "file": "public_up_to_150k_6_240930.csv",
+        "sha256": "d76a00e21b0565c9b6455eac9d709eca2bd1881b6020d872b90376c68c6d7f45",
+        "bytes": 411120417,
+        "physical_data_lines": 900000,
+        "matches": [
+          {
+            "LoanNumber": "3040138308",
+            "BorrowerName": "PRIME STAFFING LLC",
+            "BorrowerState": "LA",
+            "DateApproved": "01/21/2021",
+            "CurrentApprovalAmount": "132837.37",
+            "LoanStatus": "Paid in Full",
+            "LoanStatusDate": "09/15/2021",
+            "ForgivenessAmount": "133619.63",
+            "ForgivenessDate": "08/27/2021",
+            "ServicingLenderName": "Community First Bank",
+            "OriginatingLender": "Community First Bank",
+            "JobsReported": "7",
+            "file": "public_up_to_150k_6_240930.csv",
+            "physical_line": 89994
+          },
+          {
+            "LoanNumber": "5367927107",
+            "BorrowerName": "EVERGREEN CONTRACTORS LLC",
+            "BorrowerState": "LA",
+            "DateApproved": "04/13/2020",
+            "CurrentApprovalAmount": "65624.36",
+            "LoanStatus": "Paid in Full",
+            "LoanStatusDate": "12/16/2020",
+            "ForgivenessAmount": "65983.47",
+            "ForgivenessDate": "11/05/2020",
+            "ServicingLenderName": "Community First Bank",
+            "OriginatingLender": "Community First Bank",
+            "JobsReported": "6",
+            "file": "public_up_to_150k_6_240930.csv",
+            "physical_line": 103497
+          },
+          {
+            "LoanNumber": "5023087100",
+            "BorrowerName": "PRIME STRATEGIC SERVICES LLC",
+            "BorrowerState": "LA",
+            "DateApproved": "04/13/2020",
+            "CurrentApprovalAmount": "33766.9",
+            "LoanStatus": "Paid in Full",
+            "LoanStatusDate": "04/16/2021",
+            "ForgivenessAmount": "26506.72",
+            "ForgivenessDate": "02/10/2021",
+            "ServicingLenderName": "Community First Bank",
+            "OriginatingLender": "Community First Bank",
+            "JobsReported": "2",
+            "file": "public_up_to_150k_6_240930.csv",
+            "physical_line": 120392
+          },
+          {
+            "LoanNumber": "4150838301",
+            "BorrowerName": "ENVIRONMENTAL REINFORCEMENT SERVICES LLC",
+            "BorrowerState": "LA",
+            "DateApproved": "01/23/2021",
+            "CurrentApprovalAmount": "17804.27",
+            "LoanStatus": "Paid in Full",
+            "LoanStatusDate": "09/15/2021",
+            "ForgivenessAmount": "17910.6",
+            "ForgivenessDate": "08/27/2021",
+            "ServicingLenderName": "Community First Bank",
+            "OriginatingLender": "Community First Bank",
+            "JobsReported": "1",
+            "file": "public_up_to_150k_6_240930.csv",
+            "physical_line": 196888
+          },
+          {
+            "LoanNumber": "6982568305",
+            "BorrowerName": "PRIME STRATEGIC SERVICES LLC",
+            "BorrowerState": "LA",
+            "DateApproved": "01/27/2021",
+            "CurrentApprovalAmount": "13164.06",
+            "LoanStatus": "Paid in Full",
+            "LoanStatusDate": "09/15/2021",
+            "ForgivenessAmount": "13238.29",
+            "ForgivenessDate": "08/27/2021",
+            "ServicingLenderName": "Community First Bank",
+            "OriginatingLender": "Community First Bank",
+            "JobsReported": "2",
+            "file": "public_up_to_150k_6_240930.csv",
+            "physical_line": 218752
+          }
+        ],
+        "scope": "exact known loan numbers only; not a complete PPP borrower-name census"
+      },
+      {
+        "file": "public_up_to_150k_7_240930.csv",
+        "sha256": "e3f34244bb87ff06b761122bcfb6a670743024a720020018e0ed9e076dd15256",
+        "bytes": 405119643,
+        "physical_data_lines": 900000,
+        "matches": [],
+        "scope": "exact known loan numbers only; not a complete PPP borrower-name census"
+      }
+    ],
+    "expected_ids": [
+      "3040138308",
+      "4150838301",
+      "5023087100",
+      "5367927107",
+      "6982568305"
+    ],
+    "found_ids": [
+      "3040138308",
+      "4150838301",
+      "5023087100",
+      "5367927107",
+      "6982568305"
+    ],
+    "not_found": []
+  },
+  "angola": {
+    "vendor_scope": "2025-07-01 through 2026-12-08, each agency allocation counted once; short-name aliases not confirmed as same legal payee",
+    "vendors": [
+      {
+        "payee": "ERNEST P BREAUX ELECTRICAL LLC",
+        "docs_in_window": 29,
+        "total_in_window": "4029059.54",
+        "agency_totals_in_window": {
+          "FACILITY PLANNING AND CONTROL": "1610603.09",
+          "DEPT TRANSPTN AND DEVELOP-ADMN": "2418456.45"
+        }
+      },
+      {
+        "payee": "RELIANT INDUSTRIAL SOLUTIONS LLC",
+        "docs_in_window": 29,
+        "total_in_window": "6510887.17",
+        "agency_totals_in_window": {
+          "DEPT TRANSPTN AND DEVELOP-ADMN": "4644296.17",
+          "FACILITY PLANNING AND CONTROL": "1866591.00"
+        }
+      },
+      {
+        "payee": "RYCARS CONSTRUCTION LLC",
+        "docs_in_window": 4,
+        "total_in_window": "1204196.25",
+        "agency_totals_in_window": {
+          "FACILITY PLANNING AND CONTROL": "1204196.25"
+        }
+      },
+      {
+        "payee": "COLEMAN ROOFING & CONSTRUCTION",
+        "docs_in_window": 21,
+        "total_in_window": "2933406.75",
+        "agency_totals_in_window": {
+          "FACILITY PLANNING AND CONTROL": "2877206.75",
+          "LA STATE PENITENTIARY": "6200.00",
+          "COMMISSIONER OF INSURANCE": "50000.00"
+        }
+      },
+      {
+        "payee": "DIDIER ARCHITECTURE",
+        "docs_in_window": 45,
+        "total_in_window": "362506.55",
+        "agency_totals_in_window": {
+          "FACILITY PLANNING AND CONTROL": "362506.55"
+        }
+      }
+    ],
+    "allocation_rows": 130,
+    "unique_vendor_payment_docs": 128,
+    "allocation_csv_sha256": "5a48fda12bb2016c9dd3818e64f75438d9fea65befaab5918888ac84a45aa470",
+    "reliant_match": "agency total equals listed contract value; invoice join missing"
+  },
+  "limitations": [
+    "Known PPP IDs only; not full PPP census.",
+    "Defined national 7(a)/504 name screen, not all borrowing.",
+    "EIDL filter failed validation.",
+    "Vendor-wide allocations do not establish Camp 57 expenses."
+  ]
+}

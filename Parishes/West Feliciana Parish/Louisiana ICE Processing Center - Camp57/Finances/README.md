@@ -60,3 +60,9 @@ On December 7, 2026, DPS&C produced a 24-file contract and attachment archive (`
 **Español (Resumen del retorno oficial del 7 de diciembre de 2026):** La entrega parcial de `24` archivos de DPS&C revela la orden federal financiada **`Task Order 70CDCR25FIGR00248`** (`0` registros públicos en USAspending.gov), el convenio interinstitucional de renovaciones del **25 de julio de 2025 por `$10,000,000`** bajo `JML 25-084`, el formulario **`BR-19B` firmado para FY2027 por `$46,277,564`** (junto con la cifra primaria exacta de **`$32,595,137`** del `12/09/2025`), y el contrato CEA firmado por **William K. McConnell** (`La. R.S. 39:366.1`, `$949,000/mes` fijos, `$4.25` por bolsa de comida bajo `CLIN 0004` / `§6.4(c)` frente a la obligación de adjuntar facturas reales de proveedores bajo `§6.7`). DPS&C entregó una plantilla Excel en blanco (`$0`) y omitió la totalidad de las facturas y comprobantes de los **`$15,428,097.47`** ya pagados sin invocar excepción legal bajo `R.S. 44:32(D)`.
 
 <!-- /camp57-dpsc-prr-20261207 -->
+
+## All eleven identified PPP loans received forgiveness
+
+All eleven identified PPP loans received forgiveness and are listed as Paid in Full: $1,474,101.98 in recorded forgiveness. Two records show partial forgiveness. Community First Bank is listed on all eleven. The section also documents the 2,207,426-row SBA screen and Angola vendor payments.
+
+[Open the loan and payment evidence section](https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/Loan%20and%20payment%20reconciliation/index.html)

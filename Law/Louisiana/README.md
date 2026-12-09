@@ -30,3 +30,9 @@ Start with [Law: oversight independence, authority and enforcement](https://gith
 ## Financial filings / Declaraciones financieras
 
 See the dated [seat-by-seat changes](../../Map/government-data/business-interests/coverage-changes-20261207.csv) and [original-filing register](../../Map/government-data/business-interests/state-original-register.csv). Cada fila conserva la fuente y el alcance de la revisión.
+
+## All eleven identified PPP loans received forgiveness
+
+All eleven identified PPP loans received forgiveness and are listed as Paid in Full: $1,474,101.98 in recorded forgiveness. Two records show partial forgiveness. Community First Bank is listed on all eleven. The section also documents the 2,207,426-row SBA screen and Angola vendor payments.
+
+[Open the loan and payment evidence section](https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/Loan%20and%20payment%20reconciliation/index.html)

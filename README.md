@@ -8,6 +8,12 @@
 
 **Public records investigation · Updated December 8, 2026**
 
+## All eleven identified PPP loans received forgiveness
+
+All eleven identified PPP loans received forgiveness and are listed as Paid in Full: $1,474,101.98 in recorded forgiveness. Two records show partial forgiveness. Community First Bank is listed on all eleven. The section also documents the 2,207,426-row SBA screen and Angola vendor payments.
+
+[Open the loan and payment evidence section](https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/Loan%20and%20payment%20reconciliation/index.html)
+
 ## What the evidence shows
 
 After Trump declared a border emergency, public money went out to private detention companies, some of it under no-bid contracts. Both companies had given $500,000 each to Trump's inauguration. GEO companies later gave millions to two MAGA political groups. In Louisiana, companies that share the Camp 57 operator's office suite gave to the campaign of the governor whose emergency order suspended bidding. Each step below is a dated public record, linked to its source.

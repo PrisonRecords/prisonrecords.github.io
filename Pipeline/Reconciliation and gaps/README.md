@@ -34,3 +34,9 @@ En 70 entradas de 20 parroquias, los contratos y las cuentas identifican quién 
 [Parish payment reconciliation](<Parish%20payment%20reconciliation/README.md>) · [Section evidence review](<Section%20evidence%20review.csv>) · [Facility source search register](<Facility%20public%20source%20checks.csv>)
 
 <!-- /parish-payments-20261207 -->
+
+## All eleven identified PPP loans received forgiveness
+
+All eleven identified PPP loans received forgiveness and are listed as Paid in Full: $1,474,101.98 in recorded forgiveness. Two records show partial forgiveness. Community First Bank is listed on all eleven. The section also documents the 2,207,426-row SBA screen and Angola vendor payments.
+
+[Open the loan and payment evidence section](https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/Loan%20and%20payment%20reconciliation/index.html)
