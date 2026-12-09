@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-12-08",
+  "source_rows": {
+    "annual_2025": 21285,
+    "periodic_2026": 9642
+  },
+  "scope": "Defined issuer name match in retained transcriptions, January 20 2025 through September 24 2026. Not all original trade pages independently verified; not current ownership or exact prices.",
+  "matched_rows": 30,
+  "sale_rows": 11,
+  "sale_band_sum_low": 88011,
+  "sale_band_sum_high": 320000,
+  "sources": {
+    "annual_sha256": "18aadd6de378548889251ea08d779582299c2fda99243f11d7ac9d9ac9a71dad",
+    "periodic_sha256": "fb676dc2715462aa5cc47a74c7fac101dfe17f6ea6337bafdd8d223fcaa0973d"
+  },
+  "trade_register_sha256": "1e282170f42a9c09928ad37c82bcdd363ba67be9b3b263436bc8def98f6953de",
+  "holding_register_sha256": "5e6017b827339df2e41616b314c8bdd0ecabb2f843e2f7016e78b91d8422da4c"
+}

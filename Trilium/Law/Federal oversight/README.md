@@ -26,3 +26,9 @@ Audit, ethics, procurement and legislative oversight institutions are organized 
 - [House ethics oversight](House%20ethics%20oversight/README.md)
 - [Office of Government Ethics](Office%20of%20Government%20Ethics/README.md)
 - [Senate ethics oversight](Senate%20ethics%20oversight/README.md)
+
+## Enforcement capacity: Antitrust staffing and budget
+
+DOJ budget records show 910 authorized positions in FY2024 and 776 in FY2026, including 444 and 434 attorney positions respectively. December 7 reporting identifies the Antitrust reassignment. Actual staffing, allocation of funds and effects on specific investigations remain unverified.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/Law/Federal%20oversight/Antitrust%20enforcement%20capacity/index.html).

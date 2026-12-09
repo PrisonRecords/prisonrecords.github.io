@@ -32,3 +32,16 @@ Identify actual license decisions and reported sales/financial effects. Distingu
 - [Energy emergency continuation](https://www.govinfo.gov/content/pkg/DCPD-202600017/html/DCPD-202600017.htm)
 
 [Parent case and full screening registers](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/index.html)
+
+## Nvidia: $25 million in ballroom pledges
+
+Two original pledge forms released December 7 record $5 million and $20 million commitments with anonymous public recognition requested. The displayed acknowledgments do not independently establish receipt. The separate antitrust, export-policy and SEC matters are not evidence that a particular investigation was diverted.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/02%20-%20Nvidia%20and%20AMD/Ballroom%20pledges%20and%20oversight%20records/index.html).
+
+
+## Enforcement capacity: Antitrust staffing and budget
+
+DOJ budget records show 910 authorized positions in FY2024 and 776 in FY2026, including 444 and 434 attorney positions respectively. December 7 reporting identifies the Antitrust reassignment. Actual staffing, allocation of funds and effects on specific investigations remain unverified.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/Law/Federal%20oversight/Antitrust%20enforcement%20capacity/index.html).

@@ -34,3 +34,9 @@ Compare actual disbursements and conditions under the amended agreement, escrow 
 - [Energy emergency continuation](https://www.govinfo.gov/content/pkg/DCPD-202600017/html/DCPD-202600017.htm)
 
 [Parent case and full screening registers](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/index.html)
+
+## Intel: original disclosure and presidential participation
+
+The original annual disclosure records an August 18, 2025 Intel purchase in the $250,001–$500,000 range. Presidential remarks establish participation in the government agreement; Intel filings document amended conditions and accelerated funding. Prior public reporting and broader same-day portfolio trades are material counterevidence to a targeted-trading inference.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/01%20-%20Intel/Presidential%20participation%20and%20funding%20conditions/index.html).

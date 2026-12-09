@@ -72,3 +72,37 @@ Four NASA award histories reconcile to $1,188,129,397.95 in reported gross outla
 MP Materials reports $110.9 million collected under its price-protection agreement through September 2026, reconciled to $110.869 million using receivables. Its equity and government loan are separate financial measures. Trilogy and South32 report a $35.6 million combined September 2026 equity closing; a separate $700 million conditional loan announcement is not proof of cash drawdown. Actual use of a particular emergency waiver and personal financial-interest links remain unresolved.
 
 [Open the financial reconciliation](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/06%20-%20Emergency%20authorities%20and%20wider%20screening/Mineral%20financing%20closures%20and%20cash%20receipts/index.html).
+
+## Stocks and LLCs: what public disclosures do not show
+
+An LLC registration or government payment identifies a legal entity, but may not identify internal distributions or ultimate economic recipients. A disclosed stock transaction identifies the issuer, date, type and value range without necessarily establishing actual execution price, quantity, counterparty or realized gain. The detention-stock screen identifies 30 trade rows, including 11 sales with combined reported value bands of $88,011–$320,000. Corporate asset-sale-funded repurchases are documented separately; the individual shareholder benefit and exact holdings remain unresolved.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/index.html).
+
+
+## Enforcement capacity: Antitrust staffing and budget
+
+DOJ budget records show 910 authorized positions in FY2024 and 776 in FY2026, including 444 and 434 attorney positions respectively. December 7 reporting identifies the Antitrust reassignment. Actual staffing, allocation of funds and effects on specific investigations remain unverified.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/Law/Federal%20oversight/Antitrust%20enforcement%20capacity/index.html).
+
+
+## Nvidia: $25 million in ballroom pledges
+
+Two original pledge forms released December 7 record $5 million and $20 million commitments with anonymous public recognition requested. The displayed acknowledgments do not independently establish receipt. The separate antitrust, export-policy and SEC matters are not evidence that a particular investigation was diverted.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/02%20-%20Nvidia%20and%20AMD/Ballroom%20pledges%20and%20oversight%20records/index.html).
+
+
+## Intel: original disclosure and presidential participation
+
+The original annual disclosure records an August 18, 2025 Intel purchase in the $250,001–$500,000 range. Presidential remarks establish participation in the government agreement; Intel filings document amended conditions and accelerated funding. Prior public reporting and broader same-day portfolio trades are material counterevidence to a targeted-trading inference.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/01%20-%20Intel/Presidential%20participation%20and%20funding%20conditions/index.html).
+
+
+## Detention property sales and shareholder capital returns
+
+CoreCivic reports $2.2058 billion in gross federal property sales and a $500 million repurchase payment using part of asset-sale proceeds. GEO reports $1.403 billion in gross sales and a separate $500 million repurchase agreement. The Appleton price comparison and GAO cost-effectiveness findings are linked; these are corporate amounts, not proof of personal receipts.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/Property%20sales%20and%20shareholder%20returns/index.html).

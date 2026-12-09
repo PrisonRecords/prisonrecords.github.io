@@ -44,3 +44,16 @@ GAO-27-108665 Table 3 estimates $5,020,527 per month for unused fixed beds at Ca
 4. Financial disclosures and lawful public securities records: exact dates, holdings at awards, sales and repurchase, authority over trades, and any conflicts review. No assumption that the 30 combined trades represent holdings, profit or a payment from a contract.
 
 **Finding:** A documented chain links emergency procurement to selected CoreCivic outlays, purchases of the same properties, and corporate deployment of asset-sale proceeds. The chronology supports examination of conflicts of interest and procurement compliance. It does not establish coordinated criminal intent or an illicit distribution to a public official.
+
+## Detention property sales and shareholder capital returns
+
+CoreCivic reports $2.2058 billion in gross federal property sales and a $500 million repurchase payment using part of asset-sale proceeds. GEO reports $1.403 billion in gross sales and a separate $500 million repurchase agreement. The Appleton price comparison and GAO cost-effectiveness findings are linked; these are corporate amounts, not proof of personal receipts.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/Property%20sales%20and%20shareholder%20returns/index.html).
+
+
+## Stocks and LLCs: what public disclosures do not show
+
+An LLC registration or government payment identifies a legal entity, but may not identify internal distributions or ultimate economic recipients. A disclosed stock transaction identifies the issuer, date, type and value range without necessarily establishing actual execution price, quantity, counterparty or realized gain. The detention-stock screen identifies 30 trade rows, including 11 sales with combined reported value bands of $88,011–$320,000. Corporate asset-sale-funded repurchases are documented separately; the individual shareholder benefit and exact holdings remain unresolved.
+
+[Open the source-linked evidence](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/index.html).
