@@ -38,3 +38,9 @@ A March 29, 2026 congressional inquiry to Newmark raised reported warehouse brok
 - [Lutnick - GFI 1](https://prisonrecords.github.io/Map/map.html#view=Corporate+clusters+%7C+Lutnick+-+GFI+1)
 - [Lutnick - Named intermediary entities 1](https://prisonrecords.github.io/Map/map.html#view=Corporate+clusters+%7C+Lutnick+-+Named+intermediary+entities+1)
 - [Lutnick - Newmark 1](https://prisonrecords.github.io/Map/map.html#view=Corporate+clusters+%7C+Lutnick+-+Newmark+1)
+
+## December 9: verified federal award histories and SEC follow-up
+
+[Read the roster, award actions and financing timeline](https://prisonrecords.github.io/Law/Federal%20executive/Secretary%20of%20Commerce%20-%20Howard%20Lutnick/Public%20disclosures/Corporate%20clusters%20and%20ethics%20records/Resignation%20and%20federal%20award%20crosswalk%20-%2020261209/index.html).
+
+![Lutnick ethics and awards](https://prisonrecords.github.io/Map/Site/assets/home/lutnick-ethics-awards-20261209.svg)

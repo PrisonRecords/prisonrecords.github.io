@@ -1,5 +1,16 @@
 # PrisonRecords — Detention money, followed both ways
 
+## Latest evidence and graphics · December 9, 2026
+
+The graphics distinguish disclosures, obligations, conditional financing and verified payments.
+
+[![Lutnick: ethics and awards](https://prisonrecords.github.io/Map/Site/assets/home/lutnick-ethics-awards-20261209.svg)](https://prisonrecords.github.io/Law/Federal%20executive/Secretary%20of%20Commerce%20-%20Howard%20Lutnick/Public%20disclosures/Corporate%20clusters%20and%20ethics%20records/Resignation%20and%20federal%20award%20crosswalk%20-%2020261209/index.html)
+
+[![Disclosed company and stock interests](https://prisonrecords.github.io/Map/Site/assets/home/company-stock-disclosures-20261209.svg)](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/index.html)
+
+[![Emergency frequency and procurement](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/emergency-comparison.svg)](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html)
+
+
 ## Economic benefit, disclosure and actual enforcement
 
 A disclosed investment or company interest is not an independently verified account of all economic relationships. The new evidence distinguishes reporting requirements, actual receipts, independent oversight and executed consequences. The nine-issuer screen, four dividend-classification discrepancies, Nvidia decision chronology and Louisiana three-strikes record are separately sourced; they do not establish undisclosed personal payments.

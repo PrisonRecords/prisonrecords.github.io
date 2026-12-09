@@ -71,3 +71,9 @@ Seven USAspending keyword queries across contract award types A/B/C/D, February 
 [Selected award CSV](selected-post-appointment-awards-20261208.csv) · [Newmark operating-entity SEC filing](https://www.sec.gov/Archives/edgar/data/1690680/000121390026086412/ea0300986-8k_newmark.htm) · [Separate congressional warehouse brokerage inquiry](https://www.warren.senate.gov/newsroom/press-releases/warren-raskin-lead-45-lawmakers-in-investigating-contractors-real-estate-firms-involved-in-trumps-expansion-of-inhumane-warehouse-detention-centers/). The latter remains an inquiry, not a verified commission.
 
 **Español:** El acuerdo de ética enumera 745 entidades o cargos; 710 se incluyen en las obligaciones de renuncia y 35 se describen como renuncias previas. Las transacciones comerciales y los contratos federales no prueban por sí mismos participación personal ni infracción de las reglas de ética.
+
+## December 9: verified federal award histories and SEC follow-up
+
+[Read the roster, award actions and financing timeline](https://prisonrecords.github.io/Law/Federal%20executive/Secretary%20of%20Commerce%20-%20Howard%20Lutnick/Public%20disclosures/Corporate%20clusters%20and%20ethics%20records/Resignation%20and%20federal%20award%20crosswalk%20-%2020261209/index.html).
+
+![Lutnick ethics and awards](https://prisonrecords.github.io/Map/Site/assets/home/lutnick-ethics-awards-20261209.svg)

@@ -1,5 +1,16 @@
 # PrisonRecords — El dinero de la detención, de ida y vuelta
 
+## Nuevas pruebas y gráficos · 9 dic. 2026
+
+Los gráficos separan las declaraciones, las obligaciones, la financiación condicionada y los pagos comprobados.
+
+[![Lutnick: cargos y contratos](https://prisonrecords.github.io/Map/Site/assets/home/lutnick-ethics-awards-20261209-es.svg)](https://prisonrecords.github.io/Law/Federal%20executive/Secretary%20of%20Commerce%20-%20Howard%20Lutnick/Public%20disclosures/Corporate%20clusters%20and%20ethics%20records/Resignation%20and%20federal%20award%20crosswalk%20-%2020261209/index.html)
+
+[![Sociedades y acciones declaradas](https://prisonrecords.github.io/Map/Site/assets/home/company-stock-disclosures-20261209-es.svg)](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/index.html)
+
+[![Emergencias y contratación](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/emergency-comparison.svg)](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html)
+
+
 ## Beneficio económico, declaraciones y supervisión
 
 Un registro bursátil o societario no demuestra por sí solo todas las relaciones económicas. Se distinguen los pagos, las obligaciones de declaración, la verificación independiente y las sanciones ejecutadas. Los casos de Nvidia y Luisiana requieren evidencia de las transacciones y sus resultados; no se ha demostrado un pago personal oculto.
