@@ -1,0 +1,7 @@
+award_start_category,transaction_period,actions,distinct_awards,net_obligations_usd
+Award start before inauguration,2025-01-20 to 2025-05-30,94,34,391839415.90
+Award start before inauguration,2025-05-31 to 2026-12-08,197,42,2311057665.83
+Award start before inauguration,all,291,50,2702897081.73
+Award start on or after inauguration,2025-01-20 to 2025-05-30,21,16,251441434.17
+Award start on or after inauguration,2025-05-31 to 2026-12-08,215,77,4394141828.00
+Award start on or after inauguration,all,236,83,4645583262.17

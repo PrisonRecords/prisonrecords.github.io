@@ -61,3 +61,9 @@ Pricing agreements involve obligations and concessions; promotional and foreign-
 - [SpaceX agency obligation comparison](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/spacex-obligation-comparison.csv)
 - [Tesla subsidiary register](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/tesla-subsidiary-register.csv)
 - [Method and source receipt](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/source-receipt.json)
+
+## SpaceX funding: award dates, obligations and oversight
+
+The updated register joins all 527 reported SpaceX prime-contract actions to 133 distinct awards: $7,348,480,343.90 net obligations, including $2,702,897,081.73 on earlier-start awards and $4,645,583,262.17 on awards starting on or after January 20, 2025. Contract obligations are not outlays or personal income. The 49-entry government-investment tracker has no direct Musk-company name match in the defined screen; it is a separate financial universe.
+
+[Read the award-date reconciliation and source registers](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/05%20-%20SpaceX%20and%20Musk/Federal%20funding%20and%20award%20dates/index.html).

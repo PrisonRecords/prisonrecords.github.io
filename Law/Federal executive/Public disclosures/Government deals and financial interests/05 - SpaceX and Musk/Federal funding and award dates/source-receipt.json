@@ -1,0 +1,80 @@
+{
+  "as_of": "2026-12-08",
+  "source_url": "https://www.usaspending.gov/search",
+  "source_transaction_file_sha256": "a3500443da97380c21314a9ce8debcea4f76208c0125ee1a45848f408eca4331",
+  "award_join": {
+    "scope": "Prior 527 exact-name prime contract action rows joined to award-level Start Date. Start date is not proof of original solicitation date, new procurement, competition, emergency authority or presidential direction. New calls under old parent contracts may have new start dates. Financial obligations, not outlays. No classified or subcontract census.",
+    "matched_award_ids": 133,
+    "expected_award_ids": 133,
+    "missing_award_ids": 0,
+    "pages": [
+      {
+        "file": "spacex-award-date-page-1.json",
+        "sha256": "2c1b02e6d769eec1b2dc8c32959e0ab48fee4e0064a6d5d01208215dc62416dc",
+        "rows": 100
+      },
+      {
+        "file": "spacex-award-date-page-2.json",
+        "sha256": "4a081765003f6a3f925093760bdf66053841cd883b4c324875bb65d3057dd3a4",
+        "rows": 33
+      }
+    ],
+    "totals": [
+      {
+        "award_start_category": "Award start before inauguration",
+        "transaction_period": "2025-01-20 to 2025-05-30",
+        "actions": 94,
+        "distinct_awards": 34,
+        "net_obligations_usd": "391839415.90"
+      },
+      {
+        "award_start_category": "Award start before inauguration",
+        "transaction_period": "2025-05-31 to 2026-12-08",
+        "actions": 197,
+        "distinct_awards": 42,
+        "net_obligations_usd": "2311057665.83"
+      },
+      {
+        "award_start_category": "Award start before inauguration",
+        "transaction_period": "all",
+        "actions": 291,
+        "distinct_awards": 50,
+        "net_obligations_usd": "2702897081.73"
+      },
+      {
+        "award_start_category": "Award start on or after inauguration",
+        "transaction_period": "2025-01-20 to 2025-05-30",
+        "actions": 21,
+        "distinct_awards": 16,
+        "net_obligations_usd": "251441434.17"
+      },
+      {
+        "award_start_category": "Award start on or after inauguration",
+        "transaction_period": "2025-05-31 to 2026-12-08",
+        "actions": 215,
+        "distinct_awards": 77,
+        "net_obligations_usd": "4394141828.00"
+      },
+      {
+        "award_start_category": "Award start on or after inauguration",
+        "transaction_period": "all",
+        "actions": 236,
+        "distinct_awards": 83,
+        "net_obligations_usd": "4645583262.17"
+      }
+    ]
+  },
+  "equity_name_screen": {
+    "rows": 49,
+    "direct_named_recipient_matches": [],
+    "amount_sum_reported_numeric_rows": "30737100000",
+    "scope": "Exact normalized names in CFR tracker as compared to Tesla FY2025 subsidiary exhibit and selected publicly identified Musk-related parent and subsidiary names. Not a complete indirect ownership, investor, supply chain or beneficiary census; no amount attributable from this screen."
+  },
+  "scope": "Financial aggregate register only. Source-page hashes retained for reproducibility; no raw operational contract data published.",
+  "public_files": {
+    "award-start-and-period.csv": "7549a80c22937b88e6d79e85b9e9cbe22ca20d8b3969cf1ea9450672c7cf6142",
+    "equity-deal-name-screen.json": "358f08ad594784b607e4f8b8f5ae53dd3695ead7ea5b103865fec08913b47895",
+    "index.html": "3925d36d821e9188cab005a404e58baaac2897ffea09254ccc95041141dcf3f4",
+    "README.md": "29f56b6055b36d53a94aaa3adf60d2a579dc9a6fde141bec0a8dddf887e21831"
+  }
+}
