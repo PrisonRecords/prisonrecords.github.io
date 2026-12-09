@@ -1,0 +1,1623 @@
+state_or_territory,fiscal_year,declaration_type,incident_type,count
+AK,2006,DR,Flood,1
+AK,2006,DR,Severe Storm,1
+AK,2006,FM,Fire,1
+AK,2007,DR,Fire,1
+AK,2007,DR,Severe Storm,2
+AK,2007,FM,Fire,1
+AK,2008,DR,Severe Storm,1
+AK,2009,DR,Flood,1
+AK,2009,FM,Fire,1
+AK,2010,DR,Severe Storm,1
+AK,2011,DR,Flood,1
+AK,2011,FM,Fire,1
+AK,2012,DR,Severe Storm,2
+AK,2013,DR,Flood,1
+AK,2013,DR,Severe Storm,1
+AK,2014,DR,Flood,1
+AK,2014,DR,Severe Storm,1
+AK,2015,FM,Fire,2
+AK,2016,DR,Coastal Storm,1
+AK,2016,DR,Severe Storm,1
+AK,2018,DR,Coastal Storm,1
+AK,2018,DR,Flood,1
+AK,2018,DR,Severe Storm,1
+AK,2019,DR,Earthquake,1
+AK,2019,EM,Earthquake,1
+AK,2019,FM,Fire,3
+AK,2020,DR,Biological,1
+AK,2020,EM,Biological,1
+AK,2021,DR,Mud/Landslide,1
+AK,2022,DR,Flood,1
+AK,2022,DR,Mud/Landslide,1
+AK,2022,DR,Severe Storm,4
+AK,2022,FM,Fire,1
+AK,2023,DR,Flood,1
+AK,2023,FM,Fire,1
+AK,2024,DR,Mud/Landslide,2
+AK,2025,DR,Flood,1
+AK,2025,DR,Mud/Landslide,1
+AK,2025,DR,Severe Storm,3
+AK,2025,FM,Fire,3
+AK,2026,DR,Flood,2
+AK,2026,DR,Winter Storm,1
+AK,2026,FM,Fire,1
+AL,2007,DR,Severe Storm,1
+AL,2008,DR,Hurricane,1
+AL,2008,DR,Severe Storm,1
+AL,2008,EM,Hurricane,1
+AL,2009,DR,Severe Storm,3
+AL,2010,DR,Hurricane,1
+AL,2010,DR,Severe Storm,2
+AL,2011,DR,Severe Storm,1
+AL,2011,EM,Severe Storm,1
+AL,2012,DR,Hurricane,1
+AL,2012,DR,Severe Storm,1
+AL,2014,DR,Severe Storm,1
+AL,2016,DR,Severe Storm,1
+AL,2017,EM,Hurricane,1
+AL,2018,DR,Hurricane,1
+AL,2018,DR,Severe Storm,1
+AL,2018,EM,Hurricane,1
+AL,2019,DR,Hurricane,1
+AL,2019,DR,Severe Storm,1
+AL,2019,DR,Tornado,1
+AL,2019,EM,Hurricane,1
+AL,2020,DR,Biological,1
+AL,2020,DR,Hurricane,1
+AL,2020,DR,Severe Storm,3
+AL,2020,EM,Biological,2
+AL,2020,EM,Hurricane,1
+AL,2021,DR,Biological,1
+AL,2021,DR,Hurricane,1
+AL,2021,DR,Severe Storm,1
+AL,2022,DR,Severe Storm,1
+AL,2023,DR,Severe Storm,2
+AL,2024,EM,Hurricane,1
+AL,2027,DR,Hurricane,1
+AL,2027,EM,Hurricane,1
+AR,2006,DR,Severe Storm,1
+AR,2008,DR,Hurricane,1
+AR,2008,DR,Severe Storm,3
+AR,2009,DR,Severe Storm,3
+AR,2009,DR,Tornado,1
+AR,2009,EM,Severe Ice Storm,1
+AR,2010,DR,Severe Storm,2
+AR,2011,DR,Severe Storm,2
+AR,2013,DR,Severe Ice Storm,1
+AR,2013,DR,Severe Storm,2
+AR,2014,DR,Severe Ice Storm,1
+AR,2014,DR,Severe Storm,1
+AR,2015,DR,Severe Storm,1
+AR,2016,DR,Severe Storm,2
+AR,2017,DR,Severe Storm,1
+AR,2019,DR,Flood,2
+AR,2019,EM,Flood,1
+AR,2020,DR,Biological,1
+AR,2020,DR,Tornado,2
+AR,2020,EM,Biological,1
+AR,2020,EM,Hurricane,1
+AR,2022,DR,Tornado,1
+AR,2023,DR,Severe Storm,1
+AR,2023,DR,Winter Storm,1
+AR,2024,DR,Severe Storm,2
+AR,2025,DR,Flood,1
+AR,2025,DR,Severe Storm,1
+AR,2025,EM,Severe Storm,1
+AR,2026,EM,Winter Storm,1
+AR,2026,FM,Fire,2
+AS,2009,DR,Earthquake,1
+AS,2014,DR,Severe Storm,1
+AS,2018,DR,Hurricane,1
+AS,2018,EM,Hurricane,1
+AS,2020,DR,Biological,1
+AS,2020,EM,Biological,1
+AS,2022,DR,Severe Storm,1
+AZ,2006,DR,Severe Storm,1
+AZ,2006,FM,Fire,4
+AZ,2008,FM,Fire,1
+AZ,2009,FM,Fire,2
+AZ,2010,DR,Severe Storm,1
+AZ,2010,EM,Severe Storm,1
+AZ,2010,FM,Fire,3
+AZ,2011,DR,Severe Storm,2
+AZ,2011,FM,Fire,3
+AZ,2013,DR,Freezing,1
+AZ,2013,FM,Fire,3
+AZ,2015,DR,Flood,1
+AZ,2015,FM,Fire,3
+AZ,2016,FM,Fire,1
+AZ,2017,FM,Fire,3
+AZ,2018,DR,Flood,1
+AZ,2018,FM,Fire,2
+AZ,2019,DR,Severe Storm,2
+AZ,2019,FM,Fire,1
+AZ,2020,DR,Biological,1
+AZ,2020,EM,Biological,1
+AZ,2020,FM,Fire,7
+AZ,2021,DR,Biological,1
+AZ,2021,DR,Flood,1
+AZ,2021,FM,Fire,3
+AZ,2022,DR,Severe Storm,1
+AZ,2022,FM,Fire,3
+AZ,2023,DR,Flood,1
+AZ,2023,DR,Severe Storm,1
+AZ,2023,FM,Fire,1
+AZ,2024,FM,Fire,5
+AZ,2025,DR,Fire,1
+AZ,2025,DR,Flood,1
+AZ,2025,FM,Fire,2
+AZ,2026,DR,Severe Storm,1
+CA,2006,DR,Severe Storm,2
+CA,2006,FM,Fire,9
+CA,2007,DR,Freezing,1
+CA,2007,FM,Fire,11
+CA,2008,DR,Fire,1
+CA,2008,EM,Fire,2
+CA,2008,FM,Fire,19
+CA,2009,DR,Fire,1
+CA,2009,FM,Fire,14
+CA,2010,DR,Earthquake,1
+CA,2010,DR,Severe Storm,1
+CA,2010,FM,Fire,7
+CA,2011,DR,Flood,1
+CA,2011,DR,Tsunami,1
+CA,2011,FM,Fire,4
+CA,2012,FM,Fire,3
+CA,2013,DR,Fire,1
+CA,2013,FM,Fire,7
+CA,2014,DR,Earthquake,1
+CA,2014,DR,Fire,1
+CA,2014,FM,Fire,15
+CA,2015,DR,Fire,1
+CA,2015,DR,Flood,1
+CA,2015,FM,Fire,6
+CA,2016,FM,Fire,13
+CA,2017,DR,Flood,2
+CA,2017,DR,Severe Storm,3
+CA,2017,EM,Dam/Levee Break,1
+CA,2017,FM,Fire,8
+CA,2018,DR,Fire,3
+CA,2018,EM,Fire,2
+CA,2018,FM,Fire,24
+CA,2019,DR,Fire,1
+CA,2019,DR,Severe Storm,5
+CA,2019,EM,Earthquake,1
+CA,2019,EM,Fire,1
+CA,2019,FM,Fire,3
+CA,2020,DR,Biological,1
+CA,2020,DR,Fire,1
+CA,2020,EM,Biological,1
+CA,2020,FM,Fire,26
+CA,2021,DR,Fire,3
+CA,2021,EM,Fire,1
+CA,2021,FM,Fire,10
+CA,2022,FM,Fire,6
+CA,2023,DR,Earthquake,1
+CA,2023,DR,Flood,1
+CA,2023,DR,Hurricane,1
+CA,2023,DR,Severe Storm,3
+CA,2023,DR,Winter Storm,1
+CA,2023,EM,Flood,2
+CA,2024,DR,Flood,1
+CA,2024,DR,Hurricane,1
+CA,2024,DR,Severe Storm,3
+CA,2024,DR,Tropical Storm,1
+CA,2024,FM,Fire,9
+CA,2025,DR,Fire,1
+CA,2025,FM,Fire,7
+CA,2026,EM,Chemical,1
+CA,2026,FM,Fire,4
+CA,2027,FM,Fire,1
+CO,2006,FM,Fire,3
+CO,2007,EM,Snowstorm,2
+CO,2007,FM,Fire,1
+CO,2008,DR,Severe Storm,1
+CO,2008,FM,Fire,2
+CO,2009,FM,Fire,1
+CO,2010,FM,Fire,2
+CO,2011,FM,Fire,3
+CO,2012,DR,Fire,1
+CO,2012,FM,Fire,4
+CO,2013,DR,Fire,2
+CO,2013,DR,Flood,1
+CO,2013,EM,Flood,1
+CO,2013,FM,Fire,5
+CO,2015,DR,Flood,1
+CO,2016,FM,Fire,1
+CO,2017,FM,Fire,2
+CO,2018,FM,Fire,3
+CO,2020,DR,Biological,1
+CO,2020,EM,Biological,1
+CO,2020,FM,Fire,3
+CO,2021,DR,Fire,1
+CO,2021,FM,Fire,2
+CO,2022,DR,Fire,1
+CO,2022,FM,Fire,1
+CO,2023,DR,Flood,1
+CO,2024,FM,Fire,3
+CO,2025,FM,Fire,3
+CO,2026,DR,Fire,1
+CO,2026,FM,Fire,3
+CO,2027,DR,Flood,1
+CT,2006,DR,Severe Storm,1
+CT,2006,EM,Snowstorm,1
+CT,2007,DR,Severe Storm,1
+CT,2010,DR,Severe Storm,1
+CT,2011,DR,Hurricane,1
+CT,2011,DR,Snowstorm,1
+CT,2011,EM,Hurricane,1
+CT,2012,DR,Severe Storm,1
+CT,2012,EM,Severe Storm,1
+CT,2013,DR,Hurricane,1
+CT,2013,DR,Severe Storm,1
+CT,2013,EM,Hurricane,1
+CT,2013,EM,Severe Storm,1
+CT,2015,DR,Severe Storm,1
+CT,2018,DR,Tornado,1
+CT,2019,DR,Severe Storm,1
+CT,2020,DR,Biological,1
+CT,2020,EM,Biological,1
+CT,2020,EM,Hurricane,1
+CT,2021,DR,Hurricane,1
+CT,2021,EM,Hurricane,1
+CT,2022,DR,Hurricane,1
+CT,2024,DR,Severe Storm,1
+CT,2024,EM,Severe Storm,2
+CT,2025,FM,Fire,1
+DC,2009,EM,Other,1
+DC,2010,DR,Severe Storm,1
+DC,2010,DR,Snowstorm,1
+DC,2011,DR,Hurricane,1
+DC,2011,EM,Hurricane,1
+DC,2012,DR,Earthquake,1
+DC,2012,DR,Severe Storm,1
+DC,2013,DR,Hurricane,1
+DC,2013,EM,Hurricane,1
+DC,2016,DR,Snowstorm,1
+DC,2020,DR,Biological,1
+DC,2020,EM,Biological,1
+DC,2021,EM,Other,1
+DC,2026,EM,Other,1
+DE,2006,DR,Severe Storm,1
+DE,2010,DR,Snowstorm,1
+DE,2011,DR,Hurricane,1
+DE,2011,EM,Hurricane,1
+DE,2013,DR,Hurricane,1
+DE,2013,EM,Hurricane,1
+DE,2016,DR,Snowstorm,1
+DE,2020,DR,Biological,1
+DE,2020,EM,Biological,1
+DE,2021,DR,Hurricane,1
+DE,2022,DR,Hurricane,1
+DE,2026,DR,Winter Storm,1
+FL,2006,DR,Hurricane,1
+FL,2006,FM,Fire,1
+FL,2007,DR,Severe Storm,2
+FL,2007,FM,Fire,6
+FL,2008,DR,Severe Storm,1
+FL,2008,EM,Hurricane,1
+FL,2008,EM,Severe Storm,1
+FL,2008,FM,Fire,1
+FL,2009,DR,Hurricane,1
+FL,2009,DR,Severe Storm,2
+FL,2009,FM,Fire,1
+FL,2011,FM,Fire,1
+FL,2012,DR,Severe Storm,1
+FL,2013,DR,Hurricane,1
+FL,2013,DR,Severe Storm,1
+FL,2014,DR,Severe Storm,1
+FL,2016,DR,Hurricane,1
+FL,2017,DR,Hurricane,3
+FL,2017,EM,Hurricane,3
+FL,2017,FM,Fire,3
+FL,2018,EM,Hurricane,1
+FL,2019,DR,Hurricane,1
+FL,2019,EM,Hurricane,3
+FL,2020,DR,Biological,2
+FL,2020,DR,Hurricane,2
+FL,2020,EM,Biological,2
+FL,2020,EM,Hurricane,2
+FL,2020,FM,Fire,3
+FL,2021,EM,Hurricane,2
+FL,2021,EM,Other,1
+FL,2021,EM,Severe Storm,1
+FL,2022,DR,Hurricane,2
+FL,2022,EM,Hurricane,1
+FL,2022,FM,Fire,2
+FL,2023,DR,Flood,1
+FL,2023,DR,Hurricane,2
+FL,2023,EM,Tropical Storm,3
+FL,2024,DR,Hurricane,1
+FL,2024,DR,Severe Storm,1
+FL,2024,DR,Tropical Storm,1
+FL,2024,EM,Tropical Storm,2
+FL,2025,DR,Hurricane,2
+FL,2025,EM,Hurricane,2
+FL,2026,FM,Fire,2
+FL,2027,DR,Flood,2
+FL,2027,DR,Hurricane,1
+FL,2027,EM,Tropical Storm,1
+FM,2007,EM,Drought,1
+GA,2007,DR,Severe Storm,1
+GA,2007,FM,Fire,5
+GA,2008,DR,Severe Storm,2
+GA,2009,DR,Severe Storm,2
+GA,2011,DR,Severe Storm,1
+GA,2011,FM,Fire,4
+GA,2014,DR,Severe Ice Storm,1
+GA,2014,EM,Severe Ice Storm,1
+GA,2015,DR,Severe Ice Storm,1
+GA,2016,DR,Severe Storm,1
+GA,2017,DR,Hurricane,2
+GA,2017,DR,Severe Storm,1
+GA,2017,DR,Tornado,1
+GA,2017,EM,Hurricane,2
+GA,2017,FM,Fire,2
+GA,2019,DR,Hurricane,1
+GA,2019,EM,Hurricane,2
+GA,2020,DR,Biological,1
+GA,2020,EM,Biological,1
+GA,2021,DR,Hurricane,1
+GA,2021,DR,Severe Storm,1
+GA,2023,DR,Hurricane,1
+GA,2023,DR,Severe Storm,1
+GA,2024,DR,Hurricane,1
+GA,2024,DR,Tropical Storm,1
+GA,2024,EM,Tropical Storm,2
+GA,2026,EM,Winter Storm,1
+GA,2026,FM,Fire,2
+GA,2027,EM,Tropical Storm,1
+GU,2014,DR,Severe Storm,1
+GU,2015,DR,Typhoon,1
+GU,2019,DR,Typhoon,2
+GU,2020,DR,Biological,1
+GU,2020,EM,Biological,1
+GU,2023,DR,Hurricane,1
+GU,2023,EM,Tropical Storm,1
+GU,2024,EM,Tropical Storm,1
+GU,2026,DR,Typhoon,1
+GU,2026,EM,Tropical Storm,1
+GU,2026,EM,Typhoon,1
+GU,2027,DR,Typhoon,1
+GU,2027,EM,Other,1
+HI,2006,DR,Severe Storm,1
+HI,2006,FM,Fire,1
+HI,2007,DR,Earthquake,1
+HI,2007,FM,Fire,3
+HI,2008,DR,Severe Storm,1
+HI,2008,FM,Fire,1
+HI,2009,DR,Flood,1
+HI,2009,FM,Fire,1
+HI,2010,FM,Fire,1
+HI,2011,DR,Tsunami,1
+HI,2012,DR,Severe Storm,1
+HI,2014,DR,Severe Storm,1
+HI,2015,DR,Volcanic Eruption,1
+HI,2017,DR,Mud/Landslide,1
+HI,2018,DR,Flood,1
+HI,2018,DR,Hurricane,1
+HI,2018,DR,Volcanic Eruption,1
+HI,2018,EM,Hurricane,2
+HI,2020,DR,Biological,1
+HI,2020,DR,Severe Storm,1
+HI,2020,EM,Biological,1
+HI,2020,EM,Hurricane,1
+HI,2020,FM,Fire,1
+HI,2021,DR,Flood,1
+HI,2021,FM,Fire,1
+HI,2022,DR,Severe Storm,1
+HI,2023,DR,Fire,1
+HI,2023,FM,Fire,5
+HI,2024,DR,Flood,1
+HI,2025,FM,Fire,2
+HI,2026,DR,Earthquake,1
+HI,2026,DR,Flood,1
+HI,2026,EM,Tropical Storm,2
+HI,2026,FM,Fire,1
+HI,2027,DR,Hurricane,2
+IA,2007,DR,Severe Storm,3
+IA,2007,EM,Snowstorm,1
+IA,2008,DR,Severe Ice Storm,1
+IA,2008,DR,Severe Storm,1
+IA,2009,DR,Severe Storm,1
+IA,2010,DR,Severe Storm,4
+IA,2011,DR,Flood,1
+IA,2011,DR,Severe Storm,3
+IA,2013,DR,Flood,1
+IA,2013,DR,Severe Storm,3
+IA,2014,DR,Flood,1
+IA,2014,DR,Severe Storm,2
+IA,2015,DR,Severe Storm,1
+IA,2016,DR,Flood,1
+IA,2017,DR,Flood,1
+IA,2017,DR,Severe Storm,1
+IA,2018,DR,Severe Storm,2
+IA,2019,DR,Flood,2
+IA,2020,DR,Biological,1
+IA,2020,DR,Severe Storm,2
+IA,2020,EM,Biological,2
+IA,2022,DR,Severe Storm,1
+IA,2023,DR,Flood,1
+IA,2024,DR,Severe Storm,2
+IA,2024,DR,Tornado,1
+IA,2025,DR,Winter Storm,1
+IA,2026,DR,Severe Storm,1
+IA,2027,EM,Explosion,1
+ID,2006,DR,Severe Storm,1
+ID,2007,FM,Fire,3
+ID,2008,DR,Flood,1
+ID,2010,DR,Severe Storm,1
+ID,2010,FM,Fire,1
+ID,2011,DR,Flood,1
+ID,2012,FM,Fire,2
+ID,2013,FM,Fire,2
+ID,2015,FM,Fire,4
+ID,2016,DR,Severe Storm,2
+ID,2016,FM,Fire,1
+ID,2017,DR,Flood,3
+ID,2018,DR,Flood,1
+ID,2018,FM,Fire,1
+ID,2019,DR,Flood,1
+ID,2020,DR,Biological,1
+ID,2020,EM,Biological,1
+ID,2021,DR,Severe Storm,1
+ID,2021,FM,Fire,1
+ID,2022,FM,Fire,2
+ID,2024,DR,Flood,1
+ID,2024,FM,Fire,2
+ID,2025,FM,Fire,1
+ID,2026,DR,Severe Storm,1
+ID,2026,DR,Straight-Line Winds,1
+ID,2026,FM,Fire,1
+IL,2006,DR,Severe Storm,1
+IL,2007,DR,Severe Ice Storm,1
+IL,2007,DR,Severe Storm,2
+IL,2007,EM,Snowstorm,1
+IL,2008,DR,Severe Storm,2
+IL,2008,EM,Snowstorm,1
+IL,2009,DR,Severe Storm,3
+IL,2010,DR,Severe Storm,1
+IL,2011,DR,Severe Storm,1
+IL,2011,DR,Snowstorm,1
+IL,2013,DR,Flood,1
+IL,2014,DR,Tornado,1
+IL,2019,DR,Flood,1
+IL,2020,DR,Biological,1
+IL,2020,EM,Biological,1
+IL,2022,EM,Tornado,1
+IL,2023,DR,Flood,1
+IL,2023,DR,Severe Storm,1
+IL,2024,DR,Flood,2
+IN,2006,DR,Tornado,1
+IN,2007,DR,Severe Storm,1
+IN,2007,EM,Snowstorm,1
+IN,2008,DR,Severe Storm,4
+IN,2009,DR,Severe Storm,2
+IN,2011,DR,Severe Storm,1
+IN,2012,DR,Severe Storm,1
+IN,2014,DR,Severe Storm,1
+IN,2018,DR,Flood,1
+IN,2020,DR,Biological,1
+IN,2020,EM,Biological,1
+IN,2023,DR,Severe Storm,1
+IN,2025,DR,Flood,1
+IN,2026,DR,Flood,1
+IN,2026,EM,Flood,1
+IN,2026,EM,Winter Storm,1
+KS,2006,DR,Severe Storm,3
+KS,2006,FM,Fire,1
+KS,2007,DR,Severe Storm,3
+KS,2008,DR,Severe Storm,2
+KS,2008,EM,Severe Storm,1
+KS,2009,DR,Severe Storm,4
+KS,2010,DR,Severe Storm,3
+KS,2011,DR,Flood,1
+KS,2011,DR,Severe Storm,1
+KS,2011,EM,Flood,1
+KS,2011,FM,Fire,1
+KS,2012,DR,Severe Storm,1
+KS,2013,DR,Snowstorm,1
+KS,2014,DR,Severe Storm,1
+KS,2015,DR,Severe Storm,1
+KS,2016,FM,Fire,2
+KS,2017,DR,Severe Ice Storm,1
+KS,2017,DR,Severe Storm,1
+KS,2017,DR,Snowstorm,1
+KS,2017,FM,Fire,7
+KS,2018,DR,Severe Storm,1
+KS,2019,DR,Severe Storm,3
+KS,2019,EM,Severe Storm,1
+KS,2020,DR,Biological,1
+KS,2020,EM,Biological,4
+KS,2022,DR,Severe Storm,1
+KS,2022,DR,Snowstorm,1
+KS,2022,FM,Fire,1
+KS,2023,FM,Fire,1
+KS,2024,DR,Severe Storm,4
+KS,2024,DR,Winter Storm,1
+KS,2025,DR,Severe Storm,3
+KS,2025,FM,Fire,1
+KS,2026,DR,Severe Storm,4
+KS,2027,DR,Severe Storm,2
+KY,2006,DR,Severe Storm,1
+KY,2007,DR,Severe Storm,1
+KY,2008,DR,Severe Storm,2
+KY,2009,DR,Severe Ice Storm,1
+KY,2009,DR,Severe Storm,3
+KY,2009,EM,Severe Ice Storm,1
+KY,2010,DR,Severe Storm,2
+KY,2011,DR,Severe Storm,2
+KY,2012,DR,Severe Storm,1
+KY,2014,DR,Severe Storm,1
+KY,2015,DR,Flood,2
+KY,2015,DR,Severe Storm,1
+KY,2015,DR,Snowstorm,1
+KY,2016,DR,Severe Storm,1
+KY,2017,FM,Fire,2
+KY,2018,DR,Flood,2
+KY,2019,DR,Severe Storm,1
+KY,2020,DR,Biological,1
+KY,2020,DR,Severe Storm,1
+KY,2020,EM,Biological,1
+KY,2021,DR,Flood,1
+KY,2021,DR,Severe Ice Storm,1
+KY,2022,DR,Flood,1
+KY,2022,DR,Severe Storm,1
+KY,2022,DR,Tornado,1
+KY,2022,EM,Tornado,1
+KY,2023,DR,Flood,1
+KY,2023,DR,Severe Storm,1
+KY,2024,DR,Severe Storm,2
+KY,2025,DR,Severe Storm,3
+KY,2025,DR,Tropical Storm,1
+KY,2025,EM,Severe Storm,2
+KY,2026,DR,Severe Storm,1
+KY,2026,DR,Winter Storm,1
+KY,2026,EM,Winter Storm,1
+LA,2007,DR,Severe Storm,2
+LA,2008,DR,Hurricane,2
+LA,2008,EM,Hurricane,2
+LA,2010,DR,Severe Storm,1
+LA,2011,DR,Flood,1
+LA,2011,EM,Flood,1
+LA,2012,DR,Coastal Storm,1
+LA,2012,DR,Hurricane,1
+LA,2012,EM,Hurricane,1
+LA,2013,DR,Severe Storm,1
+LA,2015,DR,Flood,1
+LA,2016,DR,Flood,2
+LA,2016,EM,Flood,1
+LA,2017,DR,Tornado,1
+LA,2017,EM,Hurricane,1
+LA,2018,DR,Hurricane,1
+LA,2018,EM,Hurricane,1
+LA,2019,DR,Flood,1
+LA,2019,DR,Hurricane,1
+LA,2019,DR,Severe Storm,1
+LA,2019,EM,Coastal Storm,1
+LA,2019,EM,Flood,1
+LA,2020,DR,Biological,1
+LA,2020,DR,Hurricane,1
+LA,2020,EM,Biological,2
+LA,2020,EM,Coastal Storm,1
+LA,2020,EM,Hurricane,2
+LA,2021,DR,Flood,1
+LA,2021,DR,Hurricane,3
+LA,2021,DR,Severe Ice Storm,1
+LA,2021,EM,Coastal Storm,1
+LA,2021,EM,Hurricane,3
+LA,2021,EM,Severe Ice Storm,1
+LA,2023,EM,Other,1
+LA,2023,FM,Fire,4
+LA,2024,DR,Hurricane,1
+LA,2024,EM,Hurricane,1
+LA,2026,DR,Tropical Storm,1
+LA,2026,DR,Winter Storm,1
+LA,2026,EM,Winter Storm,1
+MA,2006,DR,Severe Storm,2
+MA,2006,EM,Severe Storm,1
+MA,2007,DR,Severe Storm,1
+MA,2009,DR,Severe Ice Storm,1
+MA,2009,EM,Severe Storm,1
+MA,2010,DR,Severe Storm,1
+MA,2010,EM,Hurricane,1
+MA,2010,EM,Other,1
+MA,2011,DR,Hurricane,1
+MA,2011,DR,Snowstorm,1
+MA,2011,DR,Tornado,1
+MA,2011,EM,Hurricane,1
+MA,2012,DR,Severe Storm,1
+MA,2012,EM,Severe Storm,1
+MA,2013,DR,Hurricane,1
+MA,2013,DR,Severe Storm,1
+MA,2013,EM,Hurricane,1
+MA,2013,EM,Terrorist,1
+MA,2015,DR,Severe Storm,1
+MA,2018,DR,Severe Storm,1
+MA,2018,DR,Snowstorm,1
+MA,2020,DR,Biological,1
+MA,2020,EM,Biological,3
+MA,2021,EM,Hurricane,1
+MA,2022,DR,Snowstorm,1
+MA,2023,EM,Hurricane,1
+MA,2024,DR,Flood,1
+MA,2026,DR,Winter Storm,1
+MD,2006,DR,Severe Storm,1
+MD,2010,DR,Snowstorm,2
+MD,2011,DR,Hurricane,1
+MD,2011,EM,Hurricane,1
+MD,2012,DR,Flood,1
+MD,2012,DR,Severe Storm,1
+MD,2013,DR,Hurricane,1
+MD,2013,EM,Hurricane,1
+MD,2014,DR,Severe Storm,1
+MD,2016,DR,Flood,1
+MD,2016,DR,Snowstorm,1
+MD,2018,DR,Flood,1
+MD,2018,DR,Severe Storm,1
+MD,2020,DR,Biological,1
+MD,2020,EM,Biological,1
+MD,2021,DR,Hurricane,1
+MD,2026,EM,Winter Storm,1
+ME,2006,DR,Severe Storm,1
+ME,2006,EM,Snowstorm,1
+ME,2007,DR,Flood,1
+ME,2007,DR,Severe Storm,2
+ME,2008,DR,Flood,1
+ME,2008,DR,Severe Storm,1
+ME,2009,DR,Severe Storm,2
+ME,2009,EM,Severe Storm,1
+ME,2010,DR,Severe Storm,2
+ME,2011,DR,Hurricane,1
+ME,2011,DR,Severe Storm,1
+ME,2013,DR,Severe Storm,1
+ME,2015,DR,Snowstorm,1
+ME,2018,DR,Coastal Storm,1
+ME,2018,DR,Severe Storm,1
+ME,2020,DR,Biological,1
+ME,2020,EM,Biological,2
+ME,2022,DR,Coastal Storm,1
+ME,2023,DR,Flood,3
+ME,2023,DR,Severe Storm,1
+ME,2023,EM,Hurricane,1
+ME,2024,DR,Severe Storm,2
+ME,2024,DR,Winter Storm,1
+MI,2008,DR,Severe Storm,1
+MI,2013,DR,Flood,1
+MI,2014,DR,Flood,1
+MI,2016,EM,Toxic Substances,1
+MI,2017,DR,Severe Storm,1
+MI,2018,DR,Flood,1
+MI,2020,DR,Biological,1
+MI,2020,DR,Dam/Levee Break,1
+MI,2020,EM,Biological,1
+MI,2020,EM,Dam/Levee Break,1
+MI,2021,DR,Severe Storm,1
+MI,2024,DR,Flood,1
+MI,2025,DR,Severe Ice Storm,1
+MI,2026,DR,Flood,1
+MN,2006,DR,Flood,1
+MN,2006,DR,Severe Storm,1
+MN,2007,DR,Severe Storm,1
+MN,2007,EM,Other,1
+MN,2008,DR,Severe Storm,1
+MN,2009,DR,Severe Storm,1
+MN,2009,EM,Severe Storm,1
+MN,2010,DR,Flood,1
+MN,2010,DR,Tornado,1
+MN,2010,EM,Flood,1
+MN,2011,DR,Flood,1
+MN,2011,DR,Severe Storm,3
+MN,2012,DR,Severe Storm,1
+MN,2013,DR,Severe Storm,2
+MN,2014,DR,Flood,1
+MN,2017,DR,Flood,1
+MN,2018,DR,Flood,1
+MN,2019,DR,Flood,2
+MN,2020,DR,Biological,1
+MN,2020,EM,Biological,3
+MN,2022,DR,Flood,1
+MN,2022,DR,Severe Storm,2
+MN,2023,DR,Flood,1
+MN,2024,DR,Flood,1
+MN,2025,FM,Fire,1
+MN,2026,DR,Straight-Line Winds,1
+MO,2006,DR,Severe Storm,2
+MO,2006,EM,Severe Storm,1
+MO,2007,DR,Severe Ice Storm,1
+MO,2007,DR,Severe Storm,4
+MO,2008,DR,Severe Ice Storm,2
+MO,2008,DR,Severe Storm,4
+MO,2008,EM,Severe Ice Storm,1
+MO,2009,DR,Severe Storm,3
+MO,2009,EM,Severe Ice Storm,1
+MO,2010,DR,Severe Storm,1
+MO,2011,DR,Flood,1
+MO,2011,DR,Severe Storm,2
+MO,2011,EM,Flood,1
+MO,2011,EM,Severe Storm,1
+MO,2013,DR,Severe Storm,2
+MO,2015,DR,Severe Storm,2
+MO,2016,DR,Flood,1
+MO,2016,EM,Flood,1
+MO,2017,DR,Flood,1
+MO,2019,DR,Flood,1
+MO,2019,DR,Severe Storm,1
+MO,2020,DR,Biological,1
+MO,2020,DR,Severe Storm,1
+MO,2020,EM,Biological,1
+MO,2021,DR,Severe Storm,1
+MO,2022,DR,Flood,1
+MO,2022,DR,Severe Storm,1
+MO,2023,DR,Severe Storm,1
+MO,2024,DR,Severe Storm,1
+MO,2025,DR,Severe Storm,6
+MO,2026,DR,Severe Storm,3
+MP,2006,DR,Typhoon,1
+MP,2015,DR,Typhoon,1
+MP,2018,DR,Typhoon,1
+MP,2018,EM,Typhoon,1
+MP,2019,DR,Typhoon,1
+MP,2019,EM,Typhoon,1
+MP,2020,DR,Biological,1
+MP,2020,EM,Biological,1
+MP,2020,EM,Typhoon,2
+MP,2023,DR,Tropical Storm,1
+MP,2023,EM,Tropical Storm,1
+MP,2024,EM,Tropical Storm,1
+MP,2026,DR,Hurricane,1
+MP,2026,DR,Typhoon,1
+MP,2026,EM,Tropical Storm,2
+MP,2027,EM,Tropical Storm,1
+MS,2008,DR,Hurricane,1
+MS,2008,DR,Severe Storm,2
+MS,2008,EM,Hurricane,1
+MS,2009,DR,Severe Storm,1
+MS,2010,DR,Severe Storm,2
+MS,2011,DR,Flood,1
+MS,2011,DR,Severe Storm,1
+MS,2011,EM,Flood,1
+MS,2012,DR,Hurricane,1
+MS,2012,EM,Hurricane,1
+MS,2013,DR,Severe Storm,1
+MS,2014,DR,Severe Storm,1
+MS,2015,DR,Tornado,1
+MS,2016,DR,Flood,1
+MS,2016,DR,Severe Storm,1
+MS,2017,DR,Severe Storm,1
+MS,2017,DR,Tornado,1
+MS,2018,DR,Hurricane,1
+MS,2018,EM,Hurricane,1
+MS,2019,DR,Severe Storm,3
+MS,2020,DR,Biological,1
+MS,2020,DR,Severe Storm,5
+MS,2020,EM,Biological,1
+MS,2020,EM,Hurricane,2
+MS,2021,DR,Hurricane,1
+MS,2021,DR,Severe Ice Storm,1
+MS,2021,EM,Hurricane,3
+MS,2022,DR,Hurricane,1
+MS,2022,EM,Other,1
+MS,2023,DR,Severe Storm,2
+MS,2024,DR,Severe Storm,1
+MS,2025,DR,Severe Storm,1
+MS,2026,DR,Severe Storm,1
+MS,2026,DR,Tropical Storm,1
+MS,2026,DR,Winter Storm,1
+MS,2026,EM,Winter Storm,1
+MT,2006,FM,Fire,3
+MT,2007,FM,Fire,4
+MT,2008,DR,Severe Storm,1
+MT,2009,FM,Fire,1
+MT,2010,DR,Severe Storm,1
+MT,2011,DR,Severe Storm,1
+MT,2011,FM,Fire,1
+MT,2012,DR,Fire,1
+MT,2012,FM,Fire,5
+MT,2013,DR,Flood,1
+MT,2013,FM,Fire,2
+MT,2014,DR,Flood,1
+MT,2015,DR,Severe Storm,1
+MT,2016,DR,Severe Storm,1
+MT,2016,DR,Tornado,1
+MT,2016,FM,Fire,1
+MT,2017,FM,Fire,8
+MT,2018,DR,Flood,1
+MT,2019,DR,Flood,2
+MT,2019,FM,Fire,1
+MT,2020,DR,Biological,1
+MT,2020,EM,Biological,2
+MT,2020,FM,Fire,5
+MT,2021,DR,Fire,1
+MT,2021,DR,Other,1
+MT,2021,FM,Fire,4
+MT,2022,DR,Flood,1
+MT,2023,DR,Flood,1
+MT,2023,FM,Fire,1
+MT,2024,DR,Flood,1
+MT,2024,DR,Severe Storm,1
+MT,2024,DR,Straight-Line Winds,1
+MT,2024,FM,Fire,1
+MT,2025,DR,Flood,1
+MT,2025,DR,Severe Storm,1
+MT,2025,FM,Fire,1
+MT,2026,DR,Flood,1
+MT,2026,DR,Straight-Line Winds,2
+MT,2026,DR,Winter Storm,1
+MT,2026,EM,Flood,1
+MT,2026,FM,Fire,1
+NC,2006,DR,Hurricane,1
+NC,2008,FM,Fire,1
+NC,2009,DR,Severe Storm,1
+NC,2010,DR,Severe Storm,1
+NC,2010,EM,Hurricane,1
+NC,2011,DR,Hurricane,1
+NC,2011,DR,Severe Storm,2
+NC,2011,EM,Hurricane,1
+NC,2011,FM,Fire,1
+NC,2013,DR,Flood,1
+NC,2013,DR,Mud/Landslide,1
+NC,2014,DR,Flood,1
+NC,2014,DR,Severe Ice Storm,1
+NC,2017,DR,Hurricane,1
+NC,2017,EM,Hurricane,1
+NC,2017,FM,Fire,2
+NC,2018,DR,Hurricane,1
+NC,2018,DR,Severe Storm,1
+NC,2018,EM,Hurricane,1
+NC,2019,DR,Hurricane,1
+NC,2019,EM,Hurricane,1
+NC,2020,DR,Biological,1
+NC,2020,DR,Hurricane,1
+NC,2020,DR,Severe Storm,1
+NC,2020,EM,Biological,1
+NC,2020,EM,Hurricane,1
+NC,2021,DR,Hurricane,2
+NC,2021,DR,Severe Storm,1
+NC,2023,EM,Hurricane,1
+NC,2024,DR,Tropical Storm,1
+NC,2024,EM,Tropical Storm,2
+NC,2025,DR,Tropical Depression,1
+NC,2025,DR,Tropical Storm,1
+NC,2025,FM,Fire,5
+NC,2026,EM,Winter Storm,1
+ND,2006,DR,Severe Storm,2
+ND,2006,DR,Snowstorm,1
+ND,2007,DR,Severe Storm,3
+ND,2009,DR,Severe Storm,1
+ND,2010,DR,Flood,1
+ND,2010,DR,Severe Storm,2
+ND,2010,EM,Flood,1
+ND,2011,DR,Flood,1
+ND,2011,DR,Severe Storm,1
+ND,2011,EM,Flood,1
+ND,2013,DR,Flood,2
+ND,2013,DR,Severe Storm,1
+ND,2013,EM,Flood,1
+ND,2014,DR,Flood,1
+ND,2014,DR,Severe Storm,1
+ND,2017,DR,Flood,1
+ND,2019,DR,Flood,1
+ND,2020,DR,Biological,1
+ND,2020,DR,Flood,2
+ND,2020,EM,Biological,2
+ND,2021,DR,Severe Storm,2
+ND,2022,DR,Severe Storm,1
+ND,2023,DR,Flood,1
+ND,2023,DR,Snowstorm,1
+ND,2024,DR,Winter Storm,1
+ND,2025,DR,Fire,1
+ND,2025,DR,Severe Storm,1
+ND,2025,FM,Fire,2
+ND,2026,DR,Severe Storm,2
+NE,2006,DR,Severe Storm,1
+NE,2006,FM,Fire,3
+NE,2007,DR,Severe Storm,4
+NE,2008,DR,Severe Ice Storm,1
+NE,2008,DR,Severe Storm,3
+NE,2009,DR,Severe Storm,1
+NE,2010,DR,Flood,1
+NE,2010,DR,Severe Storm,3
+NE,2011,DR,Flood,1
+NE,2011,DR,Severe Storm,2
+NE,2011,EM,Flood,1
+NE,2011,FM,Fire,1
+NE,2012,FM,Fire,1
+NE,2014,DR,Severe Storm,3
+NE,2014,DR,Tornado,1
+NE,2015,DR,Severe Storm,1
+NE,2017,DR,Severe Storm,2
+NE,2018,DR,Severe Storm,1
+NE,2018,DR,Snowstorm,1
+NE,2019,DR,Flood,2
+NE,2020,DR,Biological,1
+NE,2020,EM,Biological,5
+NE,2021,DR,Severe Storm,1
+NE,2022,DR,Severe Storm,2
+NE,2022,FM,Fire,1
+NE,2023,FM,Fire,1
+NE,2024,DR,Severe Storm,3
+NE,2024,DR,Tornado,1
+NE,2025,DR,Severe Storm,1
+NE,2025,DR,Winter Storm,1
+NE,2026,DR,Fire,1
+NE,2026,DR,Severe Storm,2
+NE,2026,FM,Fire,2
+NH,2006,DR,Severe Storm,2
+NH,2007,DR,Severe Storm,1
+NH,2008,DR,Severe Storm,2
+NH,2009,DR,Severe Ice Storm,1
+NH,2009,DR,Severe Storm,1
+NH,2009,EM,Severe Storm,1
+NH,2010,DR,Severe Storm,2
+NH,2011,DR,Flood,1
+NH,2011,DR,Hurricane,1
+NH,2011,EM,Hurricane,1
+NH,2012,DR,Severe Storm,2
+NH,2012,EM,Severe Storm,1
+NH,2013,DR,Hurricane,1
+NH,2013,DR,Severe Storm,2
+NH,2013,EM,Hurricane,1
+NH,2015,DR,Severe Storm,1
+NH,2016,FM,Fire,1
+NH,2017,DR,Severe Storm,2
+NH,2018,DR,Coastal Storm,1
+NH,2018,DR,Severe Storm,1
+NH,2018,DR,Snowstorm,1
+NH,2019,DR,Severe Storm,1
+NH,2020,DR,Biological,1
+NH,2020,EM,Biological,1
+NH,2021,DR,Severe Storm,1
+NH,2022,DR,Flood,1
+NH,2023,DR,Flood,1
+NH,2023,DR,Severe Storm,1
+NH,2024,DR,Severe Storm,3
+NH,2024,DR,Winter Storm,1
+NH,2027,DR,Severe Storm,1
+NJ,2006,DR,Severe Storm,1
+NJ,2007,DR,Severe Storm,1
+NJ,2007,FM,Fire,1
+NJ,2010,DR,Severe Storm,2
+NJ,2010,DR,Snowstorm,2
+NJ,2011,DR,Hurricane,1
+NJ,2011,DR,Severe Storm,1
+NJ,2011,DR,Snowstorm,1
+NJ,2011,EM,Hurricane,1
+NJ,2012,DR,Severe Storm,3
+NJ,2013,DR,Hurricane,1
+NJ,2013,EM,Hurricane,1
+NJ,2015,DR,Severe Storm,1
+NJ,2016,DR,Severe Storm,1
+NJ,2018,DR,Severe Storm,1
+NJ,2020,DR,Biological,1
+NJ,2020,EM,Biological,1
+NJ,2021,DR,Hurricane,2
+NJ,2021,DR,Snowstorm,1
+NJ,2021,EM,Hurricane,1
+NJ,2023,DR,Severe Storm,1
+NJ,2025,FM,Fire,1
+NJ,2027,DR,Coastal Storm,1
+NM,2006,DR,Severe Storm,1
+NM,2006,FM,Fire,5
+NM,2007,DR,Severe Storm,1
+NM,2007,FM,Fire,1
+NM,2008,DR,Severe Storm,1
+NM,2008,FM,Fire,3
+NM,2009,FM,Fire,1
+NM,2010,DR,Flood,1
+NM,2010,FM,Fire,2
+NM,2011,DR,Severe Storm,1
+NM,2011,FM,Fire,8
+NM,2012,DR,Flood,2
+NM,2012,FM,Fire,4
+NM,2013,DR,Severe Storm,2
+NM,2013,FM,Fire,1
+NM,2014,DR,Flood,1
+NM,2014,DR,Severe Storm,1
+NM,2015,DR,Severe Storm,2
+NM,2016,FM,Fire,2
+NM,2017,FM,Fire,1
+NM,2018,DR,Flood,1
+NM,2018,FM,Fire,2
+NM,2019,FM,Fire,1
+NM,2020,DR,Biological,1
+NM,2020,EM,Biological,12
+NM,2021,FM,Fire,1
+NM,2022,DR,Fire,1
+NM,2022,FM,Fire,6
+NM,2023,FM,Fire,2
+NM,2024,DR,Fire,1
+NM,2024,DR,Flood,1
+NM,2024,FM,Fire,3
+NM,2025,DR,Flood,2
+NM,2025,EM,Flood,1
+NM,2025,FM,Fire,4
+NM,2026,DR,Severe Storm,1
+NM,2027,DR,Flood,2
+NM,2027,EM,Flood,1
+NV,2006,DR,Severe Storm,1
+NV,2006,FM,Fire,5
+NV,2007,FM,Fire,6
+NV,2008,DR,Severe Storm,1
+NV,2009,FM,Fire,1
+NV,2010,FM,Fire,1
+NV,2011,FM,Fire,1
+NV,2012,FM,Fire,4
+NV,2013,FM,Fire,1
+NV,2015,DR,Flood,1
+NV,2016,FM,Fire,2
+NV,2017,DR,Severe Storm,2
+NV,2017,FM,Fire,5
+NV,2018,FM,Fire,1
+NV,2019,FM,Fire,3
+NV,2020,DR,Biological,1
+NV,2020,EM,Biological,1
+NV,2020,FM,Fire,5
+NV,2021,FM,Fire,3
+NV,2022,FM,Fire,1
+NV,2023,DR,Flood,1
+NV,2024,FM,Fire,5
+NV,2025,FM,Fire,4
+NV,2026,EM,Fire,1
+NV,2026,FM,Fire,4
+NV,2027,FM,Fire,1
+NY,2006,DR,Severe Storm,1
+NY,2007,DR,Severe Storm,5
+NY,2007,EM,Snowstorm,2
+NY,2009,DR,Severe Storm,2
+NY,2009,EM,Severe Storm,1
+NY,2010,DR,Severe Storm,2
+NY,2011,DR,Flood,1
+NY,2011,DR,Hurricane,1
+NY,2011,DR,Severe Storm,2
+NY,2011,DR,Tornado,1
+NY,2011,EM,Hurricane,1
+NY,2011,EM,Severe Storm,1
+NY,2013,DR,Flood,1
+NY,2013,DR,Hurricane,1
+NY,2013,DR,Severe Storm,1
+NY,2013,EM,Hurricane,1
+NY,2014,DR,Severe Storm,1
+NY,2015,DR,Snowstorm,1
+NY,2017,DR,Snowstorm,1
+NY,2018,DR,Flood,1
+NY,2019,DR,Flood,1
+NY,2020,DR,Biological,1
+NY,2020,DR,Severe Storm,1
+NY,2020,EM,Biological,3
+NY,2021,DR,Hurricane,2
+NY,2021,EM,Hurricane,2
+NY,2022,DR,Hurricane,1
+NY,2023,DR,Severe Storm,1
+NY,2023,DR,Snowstorm,1
+NY,2023,EM,Winter Storm,2
+NY,2024,DR,Flood,2
+NY,2024,DR,Tropical Storm,2
+NY,2024,EM,Severe Storm,1
+NY,2025,DR,Severe Storm,1
+NY,2025,FM,Fire,1
+OH,2006,DR,Severe Storm,2
+OH,2007,DR,Severe Storm,1
+OH,2008,EM,Snowstorm,1
+OH,2009,DR,Severe Storm,1
+OH,2011,DR,Severe Storm,1
+OH,2012,DR,Severe Storm,1
+OH,2012,EM,Severe Storm,1
+OH,2013,DR,Hurricane,1
+OH,2018,DR,Flood,1
+OH,2019,DR,Flood,1
+OH,2019,DR,Tornado,1
+OH,2020,DR,Biological,1
+OH,2020,EM,Biological,1
+OH,2024,DR,Tornado,1
+OH,2027,DR,Flood,1
+OK,2006,DR,Fire,1
+OK,2006,DR,Severe Storm,1
+OK,2006,FM,Fire,29
+OK,2007,DR,Severe Storm,6
+OK,2007,EM,Severe Ice Storm,1
+OK,2008,DR,Flood,1
+OK,2008,DR,Severe Ice Storm,1
+OK,2008,DR,Severe Storm,3
+OK,2008,EM,Severe Ice Storm,1
+OK,2008,FM,Fire,3
+OK,2009,DR,Fire,1
+OK,2009,DR,Severe Storm,3
+OK,2009,EM,Snowstorm,1
+OK,2009,FM,Fire,6
+OK,2010,DR,Severe Ice Storm,1
+OK,2010,DR,Severe Storm,3
+OK,2010,EM,Severe Storm,1
+OK,2011,DR,Severe Storm,4
+OK,2011,EM,Severe Storm,1
+OK,2011,FM,Fire,25
+OK,2012,DR,Fire,1
+OK,2012,DR,Severe Storm,1
+OK,2012,FM,Fire,7
+OK,2013,DR,Severe Storm,1
+OK,2013,DR,Tornado,1
+OK,2014,DR,Severe Storm,1
+OK,2014,FM,Fire,1
+OK,2015,DR,Severe Storm,1
+OK,2016,DR,Flood,1
+OK,2016,DR,Severe Ice Storm,1
+OK,2016,DR,Severe Storm,1
+OK,2016,FM,Fire,4
+OK,2017,DR,Severe Storm,2
+OK,2017,DR,Tornado,1
+OK,2017,FM,Fire,3
+OK,2018,DR,Fire,1
+OK,2018,FM,Fire,3
+OK,2019,DR,Severe Storm,3
+OK,2019,EM,Flood,1
+OK,2020,DR,Biological,1
+OK,2020,EM,Biological,16
+OK,2020,FM,Fire,3
+OK,2021,DR,Severe Ice Storm,2
+OK,2021,EM,Severe Ice Storm,1
+OK,2022,DR,Severe Storm,2
+OK,2022,FM,Fire,1
+OK,2023,DR,Severe Storm,2
+OK,2023,DR,Tornado,1
+OK,2023,FM,Fire,3
+OK,2024,DR,Severe Storm,2
+OK,2024,DR,Tornado,1
+OK,2024,FM,Fire,2
+OK,2025,DR,Fire,1
+OK,2025,DR,Severe Storm,1
+OK,2025,FM,Fire,16
+OK,2026,FM,Fire,11
+OK,2027,DR,Severe Storm,1
+OR,2006,DR,Severe Storm,1
+OR,2006,FM,Fire,2
+OR,2007,DR,Severe Storm,2
+OR,2007,FM,Fire,2
+OR,2008,DR,Severe Storm,1
+OR,2008,FM,Fire,1
+OR,2009,DR,Severe Storm,1
+OR,2009,FM,Fire,2
+OR,2011,DR,Severe Storm,1
+OR,2011,DR,Tsunami,1
+OR,2012,DR,Flood,1
+OR,2013,FM,Fire,4
+OR,2014,DR,Severe Storm,1
+OR,2014,FM,Fire,5
+OR,2015,FM,Fire,6
+OR,2016,DR,Severe Storm,1
+OR,2016,FM,Fire,2
+OR,2017,DR,Severe Storm,2
+OR,2017,FM,Fire,4
+OR,2018,FM,Fire,6
+OR,2019,DR,Flood,1
+OR,2019,DR,Severe Storm,1
+OR,2019,FM,Fire,1
+OR,2020,DR,Biological,1
+OR,2020,DR,Fire,1
+OR,2020,DR,Flood,1
+OR,2020,EM,Biological,1
+OR,2020,EM,Fire,1
+OR,2020,FM,Fire,16
+OR,2021,DR,Severe Storm,1
+OR,2021,FM,Fire,3
+OR,2022,FM,Fire,2
+OR,2023,DR,Mud/Landslide,1
+OR,2023,FM,Fire,3
+OR,2024,DR,Severe Storm,1
+OR,2024,FM,Fire,12
+OR,2025,DR,Fire,1
+OR,2025,DR,Severe Storm,1
+OR,2025,FM,Fire,5
+OR,2026,DR,Severe Storm,1
+OR,2026,FM,Fire,8
+PA,2006,DR,Severe Storm,1
+PA,2007,DR,Severe Storm,1
+PA,2010,DR,Snowstorm,1
+PA,2011,DR,Flood,1
+PA,2011,DR,Hurricane,1
+PA,2011,DR,Severe Storm,1
+PA,2011,EM,Flood,1
+PA,2011,EM,Hurricane,1
+PA,2013,DR,Hurricane,1
+PA,2013,EM,Hurricane,1
+PA,2014,DR,Severe Storm,1
+PA,2014,EM,Severe Ice Storm,1
+PA,2016,DR,Snowstorm,1
+PA,2017,DR,Flood,1
+PA,2019,DR,Severe Storm,1
+PA,2020,DR,Biological,1
+PA,2020,EM,Biological,1
+PA,2021,DR,Hurricane,1
+PA,2024,DR,Tropical Storm,1
+PR,2006,DR,Severe Storm,1
+PR,2009,DR,Severe Storm,1
+PR,2010,DR,Severe Storm,1
+PR,2010,EM,Fire,1
+PR,2011,DR,Hurricane,1
+PR,2011,DR,Severe Storm,2
+PR,2011,EM,Hurricane,1
+PR,2012,DR,Hurricane,1
+PR,2017,DR,Hurricane,2
+PR,2017,EM,Hurricane,2
+PR,2019,EM,Severe Storm,1
+PR,2020,DR,Biological,1
+PR,2020,DR,Earthquake,1
+PR,2020,DR,Hurricane,1
+PR,2020,EM,Biological,1
+PR,2020,EM,Earthquake,1
+PR,2020,EM,Hurricane,2
+PR,2021,DR,Flood,1
+PR,2022,DR,Flood,1
+PR,2022,DR,Hurricane,1
+PR,2022,EM,Hurricane,1
+PR,2024,DR,Flood,1
+PR,2024,EM,Severe Storm,1
+PR,2025,DR,Tropical Storm,1
+RI,2007,DR,Severe Storm,1
+RI,2010,DR,Severe Storm,1
+RI,2010,EM,Severe Storm,1
+RI,2011,DR,Hurricane,1
+RI,2011,EM,Hurricane,1
+RI,2013,DR,Hurricane,1
+RI,2013,DR,Severe Storm,1
+RI,2013,EM,Hurricane,1
+RI,2015,DR,Severe Storm,1
+RI,2020,DR,Biological,1
+RI,2020,EM,Biological,2
+RI,2021,EM,Hurricane,1
+RI,2022,DR,Snowstorm,1
+RI,2023,FM,Fire,1
+RI,2024,DR,Severe Storm,3
+SC,2006,DR,Severe Ice Storm,1
+SC,2009,FM,Fire,1
+SC,2014,DR,Severe Ice Storm,1
+SC,2014,EM,Severe Ice Storm,1
+SC,2016,DR,Flood,1
+SC,2016,EM,Severe Storm,1
+SC,2017,DR,Hurricane,1
+SC,2017,EM,Hurricane,2
+SC,2017,FM,Fire,1
+SC,2018,DR,Hurricane,2
+SC,2018,EM,Hurricane,1
+SC,2019,DR,Hurricane,1
+SC,2019,EM,Hurricane,1
+SC,2020,DR,Biological,1
+SC,2020,DR,Severe Storm,2
+SC,2020,EM,Biological,1
+SC,2022,EM,Hurricane,1
+SC,2023,DR,Hurricane,1
+SC,2023,EM,Hurricane,1
+SC,2024,DR,Hurricane,1
+SC,2024,DR,Tropical Storm,1
+SC,2024,EM,Tropical Storm,2
+SC,2025,DR,Flood,1
+SC,2025,FM,Fire,3
+SC,2026,DR,Winter Storm,1
+SC,2026,EM,Winter Storm,1
+SD,2006,DR,Severe Storm,2
+SD,2006,FM,Fire,1
+SD,2007,DR,Severe Storm,1
+SD,2007,FM,Fire,2
+SD,2008,DR,Severe Storm,1
+SD,2008,DR,Snowstorm,1
+SD,2009,DR,Severe Storm,1
+SD,2009,DR,Snowstorm,1
+SD,2010,DR,Flood,1
+SD,2010,DR,Severe Storm,5
+SD,2011,DR,Flood,1
+SD,2011,DR,Severe Storm,1
+SD,2012,FM,Fire,2
+SD,2013,DR,Severe Storm,3
+SD,2014,DR,Flood,1
+SD,2014,DR,Severe Storm,1
+SD,2015,DR,Severe Storm,2
+SD,2017,DR,Severe Storm,1
+SD,2018,FM,Fire,2
+SD,2019,DR,Flood,2
+SD,2019,DR,Severe Storm,1
+SD,2020,DR,Biological,1
+SD,2020,DR,Severe Storm,2
+SD,2020,EM,Biological,4
+SD,2021,FM,Fire,1
+SD,2022,DR,Severe Storm,2
+SD,2022,FM,Fire,1
+SD,2023,DR,Flood,1
+SD,2023,DR,Winter Storm,3
+SD,2024,DR,Flood,1
+SD,2025,DR,Flood,1
+SD,2025,DR,Severe Storm,1
+SD,2026,DR,Severe Storm,2
+SD,2026,DR,Straight-Line Winds,1
+SD,2026,FM,Fire,1
+SD,2027,DR,Severe Storm,1
+TN,2006,DR,Severe Storm,1
+TN,2008,DR,Severe Storm,1
+TN,2009,DR,Severe Ice Storm,1
+TN,2009,DR,Severe Storm,3
+TN,2010,DR,Severe Storm,2
+TN,2011,DR,Severe Storm,5
+TN,2011,EM,Flood,1
+TN,2012,DR,Severe Storm,1
+TN,2014,DR,Severe Ice Storm,1
+TN,2014,DR,Severe Storm,1
+TN,2015,DR,Severe Ice Storm,1
+TN,2017,DR,Fire,1
+TN,2017,DR,Severe Storm,1
+TN,2017,FM,Fire,4
+TN,2019,DR,Flood,1
+TN,2020,DR,Biological,1
+TN,2020,DR,Severe Storm,3
+TN,2020,DR,Tornado,1
+TN,2020,EM,Biological,1
+TN,2021,DR,Flood,1
+TN,2021,DR,Severe Ice Storm,1
+TN,2021,DR,Tornado,1
+TN,2021,EM,Other,1
+TN,2022,DR,Severe Storm,1
+TN,2022,DR,Tornado,1
+TN,2022,EM,Tornado,1
+TN,2023,DR,Severe Storm,5
+TN,2023,DR,Winter Storm,1
+TN,2024,DR,Severe Storm,2
+TN,2024,EM,Tropical Storm,1
+TN,2025,DR,Severe Storm,1
+TN,2025,DR,Tropical Storm,1
+TN,2025,EM,Severe Storm,1
+TN,2026,DR,Winter Storm,1
+TN,2026,EM,Winter Storm,1
+TX,2006,DR,Fire,1
+TX,2006,DR,Severe Storm,1
+TX,2006,FM,Fire,20
+TX,2007,DR,Severe Storm,2
+TX,2007,EM,Hurricane,1
+TX,2007,FM,Fire,1
+TX,2008,DR,Hurricane,2
+TX,2008,DR,Severe Storm,1
+TX,2008,EM,Fire,1
+TX,2008,EM,Hurricane,2
+TX,2008,FM,Fire,22
+TX,2009,FM,Fire,16
+TX,2010,DR,Hurricane,1
+TX,2010,EM,Hurricane,1
+TX,2011,DR,Fire,2
+TX,2011,FM,Fire,55
+TX,2012,FM,Fire,1
+TX,2013,DR,Other,1
+TX,2013,EM,Other,1
+TX,2014,DR,Severe Storm,1
+TX,2014,FM,Fire,1
+TX,2015,DR,Severe Storm,1
+TX,2016,DR,Flood,3
+TX,2016,DR,Severe Storm,2
+TX,2016,FM,Fire,1
+TX,2017,DR,Hurricane,1
+TX,2018,DR,Flood,1
+TX,2018,FM,Fire,6
+TX,2019,DR,Flood,2
+TX,2019,FM,Fire,1
+TX,2020,DR,Biological,1
+TX,2020,DR,Flood,1
+TX,2020,EM,Biological,2
+TX,2020,EM,Hurricane,2
+TX,2021,DR,Hurricane,1
+TX,2021,DR,Severe Ice Storm,1
+TX,2021,EM,Severe Ice Storm,1
+TX,2022,FM,Fire,8
+TX,2023,DR,Winter Storm,1
+TX,2024,DR,Flood,1
+TX,2024,DR,Hurricane,1
+TX,2024,FM,Fire,2
+TX,2025,DR,Flood,2
+TX,2025,FM,Fire,6
+TX,2026,DR,Flood,1
+TX,2026,EM,Flood,1
+TX,2026,FM,Fire,6
+UT,2007,FM,Fire,3
+UT,2009,FM,Fire,1
+UT,2010,FM,Fire,1
+UT,2011,DR,Flood,2
+UT,2012,DR,Severe Storm,1
+UT,2012,FM,Fire,5
+UT,2013,DR,Flood,1
+UT,2013,FM,Fire,1
+UT,2014,FM,Fire,1
+UT,2016,FM,Fire,1
+UT,2017,DR,Flood,1
+UT,2017,FM,Fire,2
+UT,2018,FM,Fire,3
+UT,2019,FM,Fire,1
+UT,2020,DR,Biological,1
+UT,2020,DR,Earthquake,1
+UT,2020,EM,Biological,1
+UT,2020,FM,Fire,4
+UT,2021,DR,Severe Storm,1
+UT,2021,FM,Fire,3
+UT,2024,DR,Flood,1
+UT,2024,FM,Fire,1
+UT,2025,FM,Fire,3
+UT,2026,FM,Fire,5
+UT,2027,DR,Flood,1
+VA,2006,DR,Severe Storm,2
+VA,2006,FM,Fire,1
+VA,2010,DR,Severe Storm,1
+VA,2010,DR,Snowstorm,2
+VA,2011,DR,Hurricane,1
+VA,2011,EM,Hurricane,1
+VA,2011,FM,Fire,2
+VA,2012,DR,Earthquake,1
+VA,2012,DR,Severe Storm,2
+VA,2013,DR,Hurricane,1
+VA,2013,EM,Hurricane,1
+VA,2016,DR,Snowstorm,1
+VA,2017,DR,Hurricane,1
+VA,2018,EM,Hurricane,1
+VA,2019,DR,Hurricane,2
+VA,2020,DR,Biological,1
+VA,2020,EM,Biological,1
+VA,2021,DR,Severe Ice Storm,1
+VA,2022,DR,Flood,1
+VA,2022,DR,Severe Storm,2
+VA,2024,EM,Tropical Storm,1
+VA,2025,DR,Severe Storm,1
+VA,2025,DR,Tropical Storm,1
+VA,2026,EM,Winter Storm,1
+VI,2009,DR,Hurricane,1
+VI,2010,DR,Hurricane,1
+VI,2011,DR,Severe Storm,2
+VI,2017,DR,Hurricane,2
+VI,2017,EM,Hurricane,2
+VI,2019,EM,Hurricane,1
+VI,2020,DR,Biological,1
+VI,2020,EM,Biological,1
+VI,2020,EM,Hurricane,1
+VI,2022,EM,Other,1
+VI,2024,EM,Other,1
+VI,2024,EM,Tropical Storm,1
+VI,2025,DR,Tropical Storm,1
+VT,2007,DR,Severe Storm,2
+VT,2008,DR,Severe Storm,3
+VT,2009,DR,Severe Ice Storm,1
+VT,2011,DR,Hurricane,1
+VT,2011,DR,Severe Storm,3
+VT,2011,EM,Hurricane,1
+VT,2012,DR,Severe Storm,2
+VT,2013,DR,Flood,2
+VT,2014,DR,Flood,1
+VT,2014,DR,Severe Ice Storm,1
+VT,2015,DR,Severe Storm,2
+VT,2017,DR,Severe Storm,1
+VT,2018,DR,Severe Storm,2
+VT,2019,DR,Flood,1
+VT,2020,DR,Biological,1
+VT,2020,DR,Severe Storm,1
+VT,2020,EM,Biological,1
+VT,2021,DR,Flood,1
+VT,2021,EM,Hurricane,1
+VT,2023,DR,Flood,1
+VT,2023,DR,Severe Storm,1
+VT,2023,EM,Flood,1
+VT,2024,DR,Flood,3
+VT,2024,DR,Severe Storm,3
+VT,2024,EM,Tropical Storm,1
+WA,2006,DR,Severe Storm,1
+WA,2006,FM,Fire,3
+WA,2007,DR,Severe Storm,2
+WA,2007,FM,Fire,3
+WA,2008,DR,Severe Storm,1
+WA,2008,FM,Fire,2
+WA,2009,DR,Flood,1
+WA,2009,DR,Severe Storm,1
+WA,2009,FM,Fire,3
+WA,2010,FM,Fire,2
+WA,2011,DR,Severe Storm,1
+WA,2011,FM,Fire,1
+WA,2012,DR,Severe Storm,2
+WA,2012,FM,Fire,8
+WA,2013,FM,Fire,3
+WA,2014,DR,Fire,1
+WA,2014,DR,Mud/Landslide,1
+WA,2014,EM,Fire,1
+WA,2014,EM,Mud/Landslide,1
+WA,2014,FM,Fire,8
+WA,2015,EM,Fire,1
+WA,2015,FM,Fire,12
+WA,2016,DR,Fire,1
+WA,2016,DR,Flood,1
+WA,2016,DR,Severe Storm,2
+WA,2016,FM,Fire,4
+WA,2017,DR,Flood,1
+WA,2017,FM,Fire,3
+WA,2018,DR,Flood,1
+WA,2018,FM,Fire,9
+WA,2019,DR,Severe Storm,1
+WA,2020,DR,Biological,1
+WA,2020,DR,Flood,1
+WA,2020,EM,Biological,2
+WA,2020,FM,Fire,10
+WA,2021,DR,Fire,1
+WA,2021,DR,Severe Storm,1
+WA,2021,FM,Fire,8
+WA,2022,DR,Fire,1
+WA,2022,DR,Flood,2
+WA,2022,FM,Fire,2
+WA,2023,DR,Severe Storm,1
+WA,2023,FM,Fire,8
+WA,2024,DR,Fire,2
+WA,2024,DR,Severe Storm,1
+WA,2024,FM,Fire,4
+WA,2025,DR,Fire,1
+WA,2025,FM,Fire,2
+WA,2026,DR,Flood,1
+WA,2026,EM,Fire,1
+WA,2026,EM,Flood,1
+WA,2026,FM,Fire,9
+WA,2027,DR,Fire,3
+WI,2007,DR,Severe Storm,1
+WI,2008,DR,Severe Storm,1
+WI,2008,EM,Snowstorm,1
+WI,2010,DR,Severe Storm,1
+WI,2011,DR,Severe Storm,1
+WI,2011,DR,Snowstorm,1
+WI,2012,DR,Severe Storm,1
+WI,2013,DR,Severe Storm,1
+WI,2016,DR,Severe Storm,1
+WI,2017,DR,Flood,1
+WI,2018,DR,Flood,1
+WI,2018,DR,Severe Storm,1
+WI,2019,DR,Flood,2
+WI,2020,DR,Biological,1
+WI,2020,DR,Flood,1
+WI,2020,EM,Biological,1
+WI,2025,DR,Flood,1
+WI,2026,DR,Flood,1
+WI,2027,DR,Tornado,1
+WV,2007,DR,Severe Storm,1
+WV,2008,DR,Severe Storm,1
+WV,2009,DR,Severe Storm,1
+WV,2010,DR,Flood,1
+WV,2010,DR,Severe Storm,1
+WV,2010,DR,Snowstorm,2
+WV,2012,DR,Severe Storm,3
+WV,2012,EM,Severe Storm,1
+WV,2013,DR,Flood,1
+WV,2013,DR,Hurricane,1
+WV,2013,EM,Hurricane,1
+WV,2014,EM,Chemical,1
+WV,2015,DR,Flood,2
+WV,2015,DR,Severe Storm,3
+WV,2016,DR,Flood,1
+WV,2017,DR,Severe Storm,1
+WV,2018,DR,Mud/Landslide,1
+WV,2018,DR,Severe Storm,1
+WV,2019,DR,Flood,1
+WV,2020,DR,Biological,1
+WV,2020,EM,Biological,1
+WV,2021,DR,Flood,1
+WV,2021,DR,Severe Ice Storm,1
+WV,2023,DR,Flood,1
+WV,2023,DR,Severe Storm,1
+WV,2024,DR,Flood,2
+WV,2024,DR,Severe Storm,1
+WV,2025,DR,Flood,1
+WV,2025,DR,Severe Storm,1
+WV,2025,DR,Tropical Storm,1
+WV,2026,DR,Flood,1
+WV,2026,EM,Winter Storm,1
+WV,2027,DR,Severe Storm,1
+WY,2006,FM,Fire,2
+WY,2007,FM,Fire,1
+WY,2010,DR,Flood,1
+WY,2011,DR,Severe Storm,1
+WY,2012,FM,Fire,4
+WY,2015,DR,Flood,1
+WY,2016,FM,Fire,3
+WY,2017,DR,Flood,1
+WY,2017,DR,Severe Storm,1
+WY,2018,FM,Fire,2
+WY,2020,DR,Biological,1
+WY,2020,EM,Biological,1
+WY,2020,FM,Fire,2
+WY,2023,DR,Flood,1
+WY,2024,FM,Fire,4
+WY,2025,DR,Fire,1
+WY,2025,FM,Fire,1

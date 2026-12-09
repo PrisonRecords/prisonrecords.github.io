@@ -86,3 +86,9 @@ On December 7, 2026, DPS&C produced a 24-file contract and attachment archive (`
 **Español (Resumen del retorno oficial del 7 de diciembre de 2026):** La entrega parcial de `24` archivos de DPS&C revela la orden federal financiada **`Task Order 70CDCR25FIGR00248`** (`0` registros públicos en USAspending.gov), el convenio interinstitucional de renovaciones del **25 de julio de 2025 por `$10,000,000`** bajo `JML 25-084`, el formulario **`BR-19B` firmado para FY2027 por `$46,277,564`** (junto con la cifra primaria exacta de **`$32,595,137`** del `12/09/2025`), y el contrato CEA firmado por **William K. McConnell** (`La. R.S. 39:366.1`, `$949,000/mes` fijos, `$4.25` por bolsa de comida bajo `CLIN 0004` / `§6.4(c)` frente a la obligación de adjuntar facturas reales de proveedores bajo `§6.7`). DPS&C entregó una plantilla Excel en blanco (`$0`) y omitió la totalidad de las facturas y comprobantes de los **`$15,428,097.47`** ya pagados sin invocar excepción legal bajo `R.S. 44:32(D)`.
 
 <!-- /camp57-dpsc-prr-20261207 -->
+
+## State of perpetual emergency
+
+92 historical national emergency entries; 51 active on Dec. 3, 2026. Compare administrations, twenty-year trends and the separate governor and disaster-assistance counts.
+
+[![State of perpetual emergency](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/state-of-perpetual-emergency-20261209.svg)](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/Emergency%20frequency%20and%20procurement%20comparison%20-%2020261209/Historical%20declaration%20survey%20-%2020261209/index.html)

@@ -1,5 +1,12 @@
 # PrisonRecords — El dinero de la detención, de ida y vuelta
 
+## Estado de emergencia perpetua
+
+92 entradas federales históricas; 51 activas al 3 dic. 2026. Comparación por presidencia y por década, con fuentes y límites.
+
+[![Estado de emergencia perpetua](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/estado-de-emergencia-perpetua-20261209-es.svg)](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/Emergency%20frequency%20and%20procurement%20comparison%20-%2020261209/Historical%20declaration%20survey%20-%2020261209/index.html)
+
+
 ## Nuevas pruebas y gráficos · 9 dic. 2026
 
 Los gráficos separan las declaraciones, las obligaciones, la financiación condicionada y los pagos comprobados.

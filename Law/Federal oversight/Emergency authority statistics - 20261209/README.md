@@ -57,3 +57,9 @@ Government-wide urgency share does not show the same increase. Budget, acquisiti
 - [procurement-strict-urgency-summary-20261209.csv](data/procurement-strict-urgency-summary-20261209.csv)
 
 ![Emergency authority comparison](emergency-comparison.svg)
+
+## State of perpetual emergency
+
+92 historical national emergency entries; 51 active on Dec. 3, 2026. Compare administrations, twenty-year trends and the separate governor and disaster-assistance counts.
+
+[![State of perpetual emergency](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/state-of-perpetual-emergency-20261209.svg)](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/Emergency%20frequency%20and%20procurement%20comparison%20-%2020261209/Historical%20declaration%20survey%20-%2020261209/index.html)
