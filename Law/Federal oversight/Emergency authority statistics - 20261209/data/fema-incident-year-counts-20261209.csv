@@ -1,0 +1,74 @@
+fiscal_year,declaration_type,incident_type,count
+2023,DR,Earthquake,1
+2023,DR,Fire,1
+2023,DR,Flood,20
+2023,DR,Hurricane,6
+2023,DR,Mud/Landslide,1
+2023,DR,Severe Storm,28
+2023,DR,Snowstorm,2
+2023,DR,Tornado,1
+2023,DR,Tropical Storm,1
+2023,DR,Winter Storm,7
+2023,EM,Flood,3
+2023,EM,Hurricane,4
+2023,EM,Other,1
+2023,EM,Tropical Storm,5
+2023,EM,Winter Storm,2
+2023,FM,Fire,31
+2024,DR,Fire,3
+2024,DR,Flood,21
+2024,DR,Hurricane,6
+2024,DR,Mud/Landslide,2
+2024,DR,Severe Storm,39
+2024,DR,Straight-Line Winds,1
+2024,DR,Tornado,4
+2024,DR,Tropical Storm,8
+2024,DR,Winter Storm,4
+2024,EM,Hurricane,2
+2024,EM,Other,1
+2024,EM,Severe Storm,4
+2024,EM,Tropical Storm,14
+2024,FM,Fire,53
+2025,DR,Fire,7
+2025,DR,Flood,13
+2025,DR,Hurricane,2
+2025,DR,Mud/Landslide,1
+2025,DR,Severe Ice Storm,1
+2025,DR,Severe Storm,27
+2025,DR,Tropical Depression,1
+2025,DR,Tropical Storm,7
+2025,DR,Winter Storm,2
+2025,EM,Flood,1
+2025,EM,Hurricane,2
+2025,EM,Severe Storm,4
+2025,FM,Fire,75
+2026,DR,Earthquake,1
+2026,DR,Fire,2
+2026,DR,Flood,10
+2026,DR,Hurricane,1
+2026,DR,Severe Storm,20
+2026,DR,Straight-Line Winds,5
+2026,DR,Tropical Storm,2
+2026,DR,Typhoon,2
+2026,DR,Winter Storm,9
+2026,EM,Chemical,1
+2026,EM,Fire,2
+2026,EM,Flood,4
+2026,EM,Other,1
+2026,EM,Tropical Storm,5
+2026,EM,Typhoon,1
+2026,EM,Winter Storm,12
+2026,FM,Fire,63
+2027,DR,Coastal Storm,1
+2027,DR,Fire,3
+2027,DR,Flood,7
+2027,DR,Hurricane,4
+2027,DR,Severe Storm,6
+2027,DR,Tornado,1
+2027,DR,Typhoon,1
+2027,EM,Explosion,1
+2027,EM,Flood,1
+2027,EM,Hurricane,1
+2027,EM,Other,1
+2027,EM,Tropical Storm,3
+2027,FM,Fire,2

@@ -292,3 +292,7 @@ In Richwood, the town’s accounts show its share of detention revenue. In Jacks
 | The Governor | [Watch](https://prisonrecords.github.io/Videos/en/03/index.html) | [Ver](https://prisonrecords.github.io/Videos/es/03/index.html) |
 
 [Transcripts, captions and TikTok / Transcripciones, subtítulos y TikTok](Videos/README.md) · [Previous editions](Videos/Archive%20references.md)
+
+## Emergency authority statistics
+
+[Aggregate data, comparison and graphic](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html)
