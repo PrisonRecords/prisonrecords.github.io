@@ -1,5 +1,11 @@
 # PrisonRecords — Detention money, followed both ways
 
+## Economic benefit, disclosure and actual enforcement
+
+A disclosed investment or company interest is not an independently verified account of all economic relationships. The new evidence distinguishes reporting requirements, actual receipts, independent oversight and executed consequences. The nine-issuer screen, four dividend-classification discrepancies, Nvidia decision chronology and Louisiana three-strikes record are separately sourced; they do not establish undisclosed personal payments.
+
+[Reporting boundaries and rule changes](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/Reporting%20boundaries%20and%20rule%20changes%20-%2020261209/index.html) · [Economic-benefit verification gap](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/Reporting%20boundaries%20and%20rule%20changes%20-%2020261209/Economic-benefit%20verification%20gap/index.html) · [Dividend classification reconciliation](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/Reporting%20boundaries%20and%20rule%20changes%20-%2020261209/Dividend%20classification%20reconciliation%20-%2020261209/index.html) · [Nvidia: economic interests and oversight](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/02%20-%20Nvidia%20and%20AMD/Economic-benefit%20and%20oversight%20case/index.html) · [Correction versus accountability](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Audit%20findings%20versus%20actual%20enforcement/Correction%20versus%20accountability%20-%2020261209/index.html)
+
 ## Stocks and LLCs: the limits of public financial disclosure
 
 Government spending can be documented without proving who ultimately receives its economic benefit. Private-company filings and public securities disclosures reveal different parts of the same accountability question. The issue is not that the transaction is necessarily secret or unlawful, but that the publicly available records may not establish its full economic terms.

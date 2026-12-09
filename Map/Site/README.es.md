@@ -1,5 +1,11 @@
 # PrisonRecords — El dinero de la detención, de ida y vuelta
 
+## Beneficio económico, declaraciones y supervisión
+
+Un registro bursátil o societario no demuestra por sí solo todas las relaciones económicas. Se distinguen los pagos, las obligaciones de declaración, la verificación independiente y las sanciones ejecutadas. Los casos de Nvidia y Luisiana requieren evidencia de las transacciones y sus resultados; no se ha demostrado un pago personal oculto.
+
+[Reglas y declaraciones](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/Reporting%20boundaries%20and%20rule%20changes%20-%2020261209/index.html) · [Verificación independiente](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/Reporting%20boundaries%20and%20rule%20changes%20-%2020261209/Economic-benefit%20verification%20gap/index.html) · [Clasificación de dividendos](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/Reporting%20boundaries%20and%20rule%20changes%20-%2020261209/Dividend%20classification%20reconciliation%20-%2020261209/index.html) · [Nvidia](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/02%20-%20Nvidia%20and%20AMD/Economic-benefit%20and%20oversight%20case/index.html) · [Corrección y sanciones](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Audit%20findings%20versus%20actual%20enforcement/Correction%20versus%20accountability%20-%2020261209/index.html)
+
 ## Acciones bursátiles y LLC: los límites de la información pública
 
 Un registro puede identificar una sociedad o una operación bursátil sin demostrar todos sus términos económicos. El registro de acciones incluye 30 operaciones transcritas y 11 ventas con rangos de valor agregados de $88,011 a $320,000; no son ganancias ni precios exactos. La comparación distingue los pagos públicos, las recompras corporativas y el beneficio personal no verificado.

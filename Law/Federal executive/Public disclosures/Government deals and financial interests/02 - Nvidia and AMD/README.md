@@ -45,3 +45,9 @@ Two original pledge forms released December 7 record $5 million and $20 million 
 DOJ budget records show 910 authorized positions in FY2024 and 776 in FY2026, including 444 and 434 attorney positions respectively. December 7 reporting identifies the Antitrust reassignment. Actual staffing, allocation of funds and effects on specific investigations remain unverified.
 
 [Open the source-linked evidence](https://prisonrecords.github.io/Law/Federal%20oversight/Antitrust%20enforcement%20capacity/index.html).
+
+## Economic benefit, disclosure and actual enforcement
+
+A disclosed investment or company interest is not an independently verified account of all economic relationships. The new evidence distinguishes reporting requirements, actual receipts, independent oversight and executed consequences. The nine-issuer screen, four dividend-classification discrepancies, Nvidia decision chronology and Louisiana three-strikes record are separately sourced; they do not establish undisclosed personal payments.
+
+[Nvidia: economic interests and oversight](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/02%20-%20Nvidia%20and%20AMD/Economic-benefit%20and%20oversight%20case/index.html) · [Economic-benefit verification gap](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/Reporting%20boundaries%20and%20rule%20changes%20-%2020261209/Economic-benefit%20verification%20gap/index.html)
