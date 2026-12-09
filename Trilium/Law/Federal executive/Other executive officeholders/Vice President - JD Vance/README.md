@@ -19,3 +19,9 @@ The CY2025 annual Form 278e (17 pages), signed June 25, 2026 and certified June 
 The earlier certified 2025 filing reported the note at $1,000,001–$5,000,000 and interest in the same broad band. [Earlier disclosure, p. 9](https://www.whitehouse.gov/wp-content/uploads/2025/06/Vice-President-JD-Vance.pdf#page=9). The change is a change in reported value range, not a measured principal repayment or proof of an improper loan. Vance is the disclosed creditor rather than borrower. No link to the Montana storage loans or detention funding is established. Exact terms and servicing records are not publicly verified here.
 
 **Español:** El informe certificado en junio de 2026 declara un pagaré de Narya Capital Management LLC con valor de $500,001 a $1,000,000 e ingresos por intereses de $100,001 a $1,000,000. Son rangos declarados, no pagos exactos. No se ha demostrado un vínculo con los préstamos de Slate.
+
+## Historical SBA screen and disclosed note receivable
+
+The defined ten-name SBA 7(a)/504 screen examined all 2,207,426 logical rows of six files and returned zero normalized exact-name matches. This does not cover personal/private borrowing, PPP, EIDL or all aliases. The Narya promissory note is disclosed as owed to Vance, not as a loan he took out.
+
+[Open the source-linked loan history](https://prisonrecords.github.io/Law/Federal%20executive/Other%20executive%20officeholders/Vice%20President%20-%20JD%20Vance/Loan%20history%20and%20note%20receivable/index.html).

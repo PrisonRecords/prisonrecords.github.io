@@ -1,0 +1,125 @@
+{
+  "as_of": "2026-12-08",
+  "screen": {
+    "annual_2025": 21285,
+    "periodic_2026": 9642,
+    "in_term_valid_date_rows": 30844,
+    "excluded_date_rows": 83
+  },
+  "category_counts": {
+    "equity_followup": {
+      "events": 1,
+      "any_trade_match": 1,
+      "pre30_events": 1,
+      "pre7_events": 1,
+      "pre30_stocklike": 1,
+      "pre30_unique_companies": 1,
+      "within_span_30d": 1,
+      "partial_or_undated": 0
+    },
+    "equity_tracker": {
+      "events": 49,
+      "any_trade_match": 8,
+      "pre30_events": 2,
+      "pre7_events": 2,
+      "pre30_stocklike": 2,
+      "pre30_unique_companies": 2,
+      "within_span_30d": 38,
+      "partial_or_undated": 11
+    },
+    "export_policy": {
+      "events": 2,
+      "any_trade_match": 2,
+      "pre30_events": 2,
+      "pre7_events": 2,
+      "pre30_stocklike": 2,
+      "pre30_unique_companies": 2,
+      "within_span_30d": 2,
+      "partial_or_undated": 0
+    },
+    "foreign_commercial": {
+      "events": 1,
+      "any_trade_match": 1,
+      "pre30_events": 1,
+      "pre7_events": 0,
+      "pre30_stocklike": 1,
+      "pre30_unique_companies": 1,
+      "within_span_30d": 1,
+      "partial_or_undated": 0
+    },
+    "pricing_agreement": {
+      "events": 24,
+      "any_trade_match": 8,
+      "pre30_events": 7,
+      "pre7_events": 5,
+      "pre30_stocklike": 7,
+      "pre30_unique_companies": 7,
+      "within_span_30d": 24,
+      "partial_or_undated": 0
+    },
+    "procurement": {
+      "events": 3,
+      "any_trade_match": 3,
+      "pre30_events": 3,
+      "pre7_events": 1,
+      "pre30_stocklike": 3,
+      "pre30_unique_companies": 2,
+      "within_span_30d": 2,
+      "partial_or_undated": 1
+    },
+    "public_promotion": {
+      "events": 2,
+      "any_trade_match": 2,
+      "pre30_events": 2,
+      "pre7_events": 1,
+      "pre30_stocklike": 2,
+      "pre30_unique_companies": 2,
+      "within_span_30d": 2,
+      "partial_or_undated": 0
+    }
+  },
+  "narrow_company_action_pairs": 8,
+  "narrow_distinct_dated_decisions": 7,
+  "narrow_underlying_project_or_policy_episodes": 6,
+  "input_hashes": {
+    "tremor-annual.json": "18aadd6de378548889251ea08d779582299c2fda99243f11d7ac9d9ac9a71dad",
+    "tremor-trades.json": "fb676dc2715462aa5cc47a74c7fac101dfe17f6ea6337bafdd8d223fcaa0973d",
+    "cfr-equity-tracker-20261113.xlsx": "d2b0fa36721e4fb69e5c769b7860fe4ec39df902a7d2ce46af359edc4ca47e4a"
+  },
+  "method": "1–30 days strictly before dated announcement; distinct company/action pairs, including shared policy and project milestones. Secondary disclosure transcriptions; no holdings inference. Authority and primary action records independently reviewed for 8 featured pairs. All other events provisional. Source-register dates through September 24 2026 for purchases. No comprehensive federal award or emergency-authority census.",
+  "emergency_window_sources": [
+    "https://www.govinfo.gov/content/pkg/DCPD-202600016/html/DCPD-202600016.htm",
+    "https://www.govinfo.gov/content/pkg/DCPD-202600017/html/DCPD-202600017.htm",
+    "https://www.whitehouse.gov/presidential-actions/2025/03/immediate-measures-to-increase-american-mineral-production/"
+  ],
+  "source_data": {
+    "annual_transcription": "https://tremor.tigzig.com/data/trump_annual_2025.json",
+    "periodic_transcription": "https://tremor.tigzig.com/data/trump_trades.json",
+    "equity_tracker": "https://www.cfr.org/articles/washingtons-growing-portfolio-tracking-u-s-government-investments",
+    "federal_awards": "https://www.usaspending.gov/search"
+  },
+  "files": {
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/equity-deal-authority-screen.csv": "312f30037879e765efe8f011ea0dbb0f0c533ce82de203d417d687190e198432",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/event-screen.csv": "f054981adf7c6683ad4fb3dca7f67ff029f34ed64b34626a145d94221b3e0951",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/index.html": "0e3a1e5c3943807bb90dcbea39132613e387a74ee1ced729a5531b05a65a0805",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/matched-purchase-screen.csv": "806b3a81e58fbb499ec976d5562ca365764fb13d3ced025545d3c4105043883f",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/README.md": "80a192fe74154c1a3e6bc009bf4be2a02546a2815a762f29022a48b0ae38a59e",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/spacex-obligation-comparison.csv": "fb0a2c48d53f18e47813533c91bb5aefff6e74eeb0a50a4067f11bf3e3956410",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/tesla-subsidiary-register.csv": "d1d350067b6387ab7438e51e09bdf94070359d2e0fa1e862649b252bc783b322",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/vance-sba-screen.json": "3cab4e999abb81dda9270663421b20c147c8a5a024714b4c059a3657e3e2c09b",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/01 - Intel/index.html": "1367861d4c89357251c3f3fd93eac9ef29558430b0a0b433ccd520c22a6e515a",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/01 - Intel/README.md": "0875cde710a8c66431738cb1a8247ef6cf56a47556dd012ee030e721d220379d",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/02 - Nvidia and AMD/index.html": "b32a9aea8459d41dafe9d85473201076768cf6e0257e36f1bd8230a37aa37ef0",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/02 - Nvidia and AMD/README.md": "2b110d118a2bb577a50606bdf63e29babf918ee900997a79e17c61dc3e75e293",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/03 - IBM and Anderon/index.html": "8519b12ba97ce4afd04c389d6ba4ea07eb03c4bac2a5492c0daa6cbef80f34e2",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/03 - IBM and Anderon/README.md": "60bc3f7a43bf2e643b9934298d6a1ce0da125bb13bbef1880488c49d0f9552e2",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/04 - Palantir/index.html": "c9af9bec45bf284fc43c3053269435a5606d58c0847e91fa07046a786f62373d",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/04 - Palantir/README.md": "351961b7a8dc348b7852ef5a9d84496ff04c0c6a98973610d0b2e2bc02764365",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/05 - SpaceX and Musk/index.html": "f9000dfb8406cb332ee1f4d6a791019f50e894ee6da690a631fba3425d179258",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/05 - SpaceX and Musk/README.md": "55cd987157533eb0469a826de48faf6f791e03c6701a2fae79f22021288d29e2",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/06 - Emergency authorities and wider screening/index.html": "93f02b276c039a1ddacd2a7760ecf35a5db18c75dfd3800473baa9fd1290dce7",
+    "Law/Federal executive/Public disclosures/Government deals and financial interests/06 - Emergency authorities and wider screening/README.md": "9b8d62bf002ea69ec06e6cacd999ce7c75ea5922c6928685c9d20d25b0180043",
+    "Law/Federal executive/Other executive officeholders/Vice President - JD Vance/Loan history and note receivable/index.html": "dbb386a5cf413d4bfe76f1d1cd4b5bdd55d7cd82fa7aba76e3059c54f35dd0ba",
+    "Law/Federal executive/Other executive officeholders/Vice President - JD Vance/Loan history and note receivable/README.md": "954e0f02994b85036df4ef79a30ab6404a34ff549caaf132d7b92ce8074715be"
+  }
+}

@@ -14,6 +14,12 @@ All eleven identified PPP loans received forgiveness and are listed as Paid in F
 
 [Open the loan and payment evidence section](https://prisonrecords.github.io/Pipeline/Reconciliation%20and%20gaps/Loan%20and%20payment%20reconciliation/index.html)
 
+## Government deals and disclosed financial interests beyond detention
+
+A source-linked screen compares 30,927 transcribed disclosure rows with 82 selected company/action pairs. Eight financing, procurement or export-policy pairs cover seven dated decisions and six underlying project/policy episodes. All occurred in the continued border and energy emergency calendar period; their instruments do not establish that the border emergency authorized them. The separate 49-entry federal equity-deal register distinguishes announced amounts from signed agreements and identifies reported program authorities.
+
+[Open the new federal case files, emergency-authority audit and evidence registers](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/index.html).
+
 ## What the evidence shows
 
 After Trump declared a border emergency, public money went out to private detention companies, some of it under no-bid contracts. Both companies had given $500,000 each to Trump's inauguration. GEO companies later gave millions to two MAGA political groups. In Louisiana, companies that share the Camp 57 operator's office suite gave to the campaign of the governor whose emergency order suspended bidding. Each step below is a dated public record, linked to its source.
