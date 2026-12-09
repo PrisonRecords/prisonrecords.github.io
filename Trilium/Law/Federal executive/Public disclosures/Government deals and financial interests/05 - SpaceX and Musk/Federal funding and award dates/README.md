@@ -71,3 +71,9 @@ The next evidentiary steps are aggregate actual outlays and verified recipient i
 - [March 20 mineral-production order](https://www.whitehouse.gov/presidential-actions/2025/03/immediate-measures-to-increase-american-mineral-production/)
 
 **Español:** El registro identifica $7,348,480,343.90 en obligaciones contractuales netas de SpaceX, no pagos personales. Las fechas de inicio de los contratos y las fechas de las transacciones no demuestran por sí solas el uso de poderes de emergencia ni una decisión personal del presidente.
+
+## SpaceX: reported civilian outlays
+
+Four NASA award histories reconcile to $1,188,129,397.95 in reported gross outlay change from February 1, 2025 through September 30, 2026. The fifth sampled history is excluded. The calculation uses fiscal-year cumulative reporting, not a sum of monthly snapshots. This is a subset, not the full company total.
+
+[Open the financial reconciliation](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/05%20-%20SpaceX%20and%20Musk/Federal%20funding%20and%20award%20dates/Reported%20civilian%20outlays/index.html).

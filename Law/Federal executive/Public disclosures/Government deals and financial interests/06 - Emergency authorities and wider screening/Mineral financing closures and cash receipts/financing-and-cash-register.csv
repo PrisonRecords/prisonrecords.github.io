@@ -1,0 +1,9 @@
+recipient,event_date,mechanism,amount_usd,accounting_measure,source_url
+MP Materials,2025-07-09,Federal equity investment,400000000,Cash consideration for preferred equity; issuer reports issued in July 2025,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
+MP Materials,2025-08,Government loan,150000000,"Issued promissory note; debt, not grant or forgiveness",https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
+MP Materials,2025-12-31,Price-protection agreement,51016000,Income recognized and accrued receivable; not additional cash,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm
+MP Materials,2026-09-30,Price-protection agreement,67962000,Additional nine-month recognized income,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
+MP Materials,2026-09-30,Price-protection agreement,8109000,Ending income receivable; not paid at cutoff,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
+MP Materials,2026-09-30,Price-protection agreement,110869000,Derived collections: opening receivable + income - ending receivable; filing reports $110.9M cash,https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm
+Trilogy Metals and South32,2026-09-11,Combined federal equity transactions,35600000,"Completed transaction, rounded company-reported total across two recipients",https://www.sec.gov/Archives/edgar/data/1543418/000110465926107442/tm2624736d1_ex99-1.htm
+Vulcan Elements and ReElement Technologies,2025-11-21,Joint government conditional loan commitments,700000000,Conditional commitments; actual disbursement not verified,https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4339788/office-of-strategic-capital-agrees-to-joint-700m-conditional-loan-commitment-wi/index.html

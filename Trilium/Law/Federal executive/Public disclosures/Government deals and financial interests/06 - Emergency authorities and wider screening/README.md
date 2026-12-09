@@ -61,3 +61,9 @@ Pricing agreements involve obligations and concessions; promotional and foreign-
 - [SpaceX agency obligation comparison](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/spacex-obligation-comparison.csv)
 - [Tesla subsidiary register](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/tesla-subsidiary-register.csv)
 - [Method and source receipt](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/source-receipt.json)
+
+## Mineral financing: cash and closing records
+
+MP Materials reports $110.9 million collected under its price-protection agreement through September 2026, reconciled to $110.869 million using receivables. Its equity and government loan are separate financial measures. Trilogy and South32 report a $35.6 million combined September 2026 equity closing; a separate $700 million conditional loan announcement is not proof of cash drawdown. Actual use of a particular emergency waiver and personal financial-interest links remain unresolved.
+
+[Open the financial reconciliation](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/06%20-%20Emergency%20authorities%20and%20wider%20screening/Mineral%20financing%20closures%20and%20cash%20receipts/index.html).

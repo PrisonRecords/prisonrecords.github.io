@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-08",
+  "source": "https://api.usaspending.gov/docs/endpoints",
+  "methodology": "Use cumulative fiscal-year outlays. FY2025 closing less January 2025 YTD plus FY2026 closing. Require latest observed fiscal-year totals to reproduce award-level lifetime total and all three boundary snapshots. Selected five highest reported lifetime-outlay civilian awards in retained 133-award cohort. No extrapolation.",
+  "sample_awards": 5,
+  "reconciled": 4,
+  "excluded": 1,
+  "period": "2025-02-01 through 2026-09-30",
+  "reported_change_usd": "1188129397.95",
+  "lifetime_award_scope": {
+    "awards": 133,
+    "null_outlay_fields": 65,
+    "numeric_outlay_fields": 68,
+    "numeric_lifetime_outlays_sum_usd": "5980234025.16"
+  },
+  "grant_screen": {
+    "normalized_name_terms": 424,
+    "batches": 22,
+    "completed": 1,
+    "http_503_incomplete": 21,
+    "conclusion": "Incomplete; no negative finding and no additional grant total established."
+  },
+  "retained_inputs_sha256": {
+    "civil-outlay-period-receipt.json": "e69ab300919cbe61620239b403573835d8b9d336520295e93100219fec1e209d",
+    "civil-outlay-validation-sample.json": "e854467e379549be0604e5f17c1c9efbbebb3cb21ddb10b345e3c5fb1adbaec4",
+    "spacex-award-vintage-receipt.json": "8c4c221fd94e2a082731ee7b1587b907d21ea255d865d372ec997031e87090d9",
+    "subsidiary-assistance-screen-20261208/grants-summary.json": "6f4db3c552c842e328c85b6ca2532d4d3d45b77b932f941f63c32c13273d6dc0"
+  }
+}

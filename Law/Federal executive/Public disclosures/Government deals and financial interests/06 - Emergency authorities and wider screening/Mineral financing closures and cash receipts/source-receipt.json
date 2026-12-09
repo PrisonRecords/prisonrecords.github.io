@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-08",
+  "source_links": [
+    {
+      "title": "MP Materials original July 9 agreement",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801368/000119312525157310/d43796dex101.htm"
+    },
+    {
+      "title": "MP Materials annual 2025, Note 3 and statements of operations",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm"
+    },
+    {
+      "title": "MP Materials September 2026, Notes 3, 8, 12–13 and cash-flow discussion",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
+    },
+    {
+      "title": "Trilogy September 11 closing release filed with SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543418/000110465926107442/tm2624736d1_ex99-1.htm"
+    },
+    {
+      "title": "Trilogy latest quarterly financial statements",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543418/000110465926113028/tmq-20260831x10q.htm"
+    },
+    {
+      "title": "Agency conditional-loan announcement",
+      "url": "https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4339788/office-of-strategic-capital-agrees-to-joint-700m-conditional-loan-commitment-wi/index.html"
+    },
+    {
+      "title": "Federal Register EO 14241, section 6",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-03-25/html/2025-05212.htm"
+    }
+  ],
+  "price_protection_rollforward_usd": {
+    "opening_receivable": "51016000",
+    "recognized_income": "67962000",
+    "ending_receivable": "8109000",
+    "derived_collections": "110869000",
+    "issuer_reported_cash_rounded": "110900000"
+  },
+  "scope": "Public issuer financial disclosures and agency announcements. No operational data. No inference of personal benefit or use of specific emergency waiver.",
+  "register_sha256": "1c288d87a53f52d0cdc5a4aed9f3285c104ede9565c7e7d16e9d40749fc0a1bc"
+}

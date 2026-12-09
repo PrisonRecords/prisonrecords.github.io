@@ -59,3 +59,16 @@ Original signed instruments and primary agency announcements were cross-checked 
 The updated register joins all 527 reported SpaceX prime-contract actions to 133 distinct awards: $7,348,480,343.90 net obligations, including $2,702,897,081.73 on earlier-start awards and $4,645,583,262.17 on awards starting on or after January 20, 2025. Contract obligations are not outlays or personal income. The 49-entry government-investment tracker has no direct Musk-company name match in the defined screen; it is a separate financial universe.
 
 [Read the award-date reconciliation and source registers](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/05%20-%20SpaceX%20and%20Musk/Federal%20funding%20and%20award%20dates/index.html).
+
+## SpaceX: reported civilian outlays
+
+Four NASA award histories reconcile to $1,188,129,397.95 in reported gross outlay change from February 1, 2025 through September 30, 2026. The fifth sampled history is excluded. The calculation uses fiscal-year cumulative reporting, not a sum of monthly snapshots. This is a subset, not the full company total.
+
+[Open the financial reconciliation](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/05%20-%20SpaceX%20and%20Musk/Federal%20funding%20and%20award%20dates/Reported%20civilian%20outlays/index.html).
+
+
+## Mineral financing: cash and closing records
+
+MP Materials reports $110.9 million collected under its price-protection agreement through September 2026, reconciled to $110.869 million using receivables. Its equity and government loan are separate financial measures. Trilogy and South32 report a $35.6 million combined September 2026 equity closing; a separate $700 million conditional loan announcement is not proof of cash drawdown. Actual use of a particular emergency waiver and personal financial-interest links remain unresolved.
+
+[Open the financial reconciliation](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/06%20-%20Emergency%20authorities%20and%20wider%20screening/Mineral%20financing%20closures%20and%20cash%20receipts/index.html).
