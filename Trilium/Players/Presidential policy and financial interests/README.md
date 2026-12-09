@@ -61,3 +61,7 @@ This baseline uses official archives, SEC filings, BJS, GAO, OGE and congression
 - [Joe Biden](https://prisonrecords.github.io/Players/Joe%20Biden/index.html)
 
 [Download the administration comparison table (CSV)](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/data/administration-comparison.csv)
+
+## Institutional accumulation and public opinion
+
+Federal incarceration expanded after public concern about drug abuse declined. [Historical comparison and sources](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/Institutional%20accumulation%20and%20public%20opinion/index.html).
