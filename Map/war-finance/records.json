@@ -112,6 +112,62 @@
     "november": [
       "Pentagon · November 27 planning notes",
       "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB326/doc08.pdf"
+    ],
+    "ledger": [
+      "Custody report · figures 23 and 25 (archived text)",
+      "https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/"
+    ],
+    "crs": [
+      "Congressional Research Service · R49186",
+      "https://www.everycrsreport.com/files/2026-11-30_R49186_6937116e5081a865a11059189b61f3034b401ae5.html"
+    ],
+    "inq": [
+      "Iraq Inquiry · DFI audit",
+      "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=438"
+    ],
+    "wire": [
+      "Iraq inquiry into Oil-for-Food · pp. 167–171",
+      "https://ethz.ch/content/dam/ethz/special-interest/gess/cis/center-for-securities-studies/resources/docs/un_iic_final_report_27Oct2005.pdf#page=170"
+    ],
+    "libpay": [
+      "Parliament · financing agent, §4",
+      "https://committees.parliament.uk/writtenevidence/59272/html"
+    ],
+    "libpol": [
+      "Guardian · UK minister and Vitol",
+      "https://www.theguardian.com/world/2011/sep/01/libya-alan-duncan-links-oil-cell"
+    ],
+    "ftn": [
+      "Fortune · repayment",
+      "https://fortune.com/2013/02/28/the-unseen-hand-that-moves-the-worlds-oil/"
+    ],
+    "pre": [
+      "Reuters · Iran financing",
+      "https://www.arabnews.com/business/vitol-clinches-1-billion-pre-finance-deal-with-iran-1034121"
+    ],
+    "pres": [
+      "President’s remarks · April 6",
+      "https://www.govinfo.gov/content/pkg/DCPD-202600231/html/DCPD-202600231.htm"
+    ],
+    "traders": [
+      "Reuters · selection and margin estimates",
+      "https://ca.investing.com/news/commodities-news/exclusivehow-a-vitol-traders-ties-to-jd-vance-helped-land-a-prized-venezuela-oil-contract-4949529"
+    ],
+    "vitbr": [
+      "DOJ · Vitol admissions",
+      "https://www.justice.gov/archives/opa/pr/vitol-inc-agrees-pay-over-135-million-resolve-foreign-bribery-case"
+    ],
+    "trabr": [
+      "DOJ · Trafigura plea",
+      "https://www.justice.gov/archives/opa/pr/swiss-commodities-trading-company-pleads-guilty-foreign-bribery-scheme"
+    ],
+    "nwu": [
+      "National Writers Union · archived brochure, p. 77",
+      "https://archive.computerhistory.org/resources/access/text/2024/05/102734481-05-0011-acc.pdf#page=77"
+    ],
+    "kbr": [
+      "GAO · 07-839",
+      "https://www.gao.gov/assets/gao-07-839.pdf"
     ]
   },
   "records": [
@@ -277,6 +333,95 @@
       "sources": [
         "grenada",
         "afghan"
+      ]
+    },
+    {
+      "date": "2026-01 / 09",
+      "title": "Venezuela • What the account held",
+      "text": "The account moved from Qatar National Bank to Citibank. Deposits of $12,263,715,308.36 plus $12,515,365.44 interest less $12,107,622,199.55 released leave $168,608,474.25. Subtract the $50,000 left in Qatar and the active balance is $168,558,474.25. The account covers multiple resources. A transfer to a central bank can precede final payment.",
+      "titulo": "Venezuela • El saldo de la cuenta",
+      "es": "La cuenta pasó de Qatar National Bank a Citibank. Depósitos de US$12.263.715.308,36 más US$12.515.365,44 de intereses menos US$12.107.622.199,55 desembolsados dejan US$168.608.474,25. Al descontar los US$50.000 en Catar quedan US$168.558.474,25 en la cuenta activa. Incluye varios recursos. Las transferencias al banco central pueden preceder al pago final.",
+      "sources": [
+        "ledger",
+        "crs"
+      ]
+    },
+    {
+      "date": "2026-03 / 09",
+      "title": "Three returned payments still count in the total",
+      "text": "The 38 vendor debits sum to $133,114,048.23. The report flags $2,695,587.89 returned by Veridos, SWIFT and Argus Media. Excluding those entries leaves $130,418,460.34. September replacements for Veridos and Argus remain in that sum. Figure 23 describes $60,741.94 pending in one account funded March 20. Two returns relate to March 6 instructions. The bank credits would establish which balances belong together.",
+      "titulo": "Tres devoluciones siguen en el total",
+      "es": "Los 38 débitos suman US$133.114.048,23. Tres pagos devueltos de Veridos, SWIFT y Argus Media suman US$2.695.587,89. Al excluirlos quedan US$130.418.460,34, incluidos los nuevos pagos de septiembre. La figura 23 indica US$60.741,94 pendientes en una cuenta financiada el 20 de marzo. Dos órdenes son del 6 de marzo. Faltan los abonos bancarios para conciliar las cuentas.",
+      "sources": [
+        "ledger"
+      ]
+    },
+    {
+      "date": "2004 / 2026",
+      "title": "Who checked the $18,175,707 payment to KPMG?",
+      "text": "KPMG audited Iraq’s oil export sales and development fund. In Venezuela, another engagement paid KPMG LLP $18,175,707 on April 10 for oversight and support. KPMG describes this work as advisory and excludes audit and attestation. Citibank screened payments before the April handover. The report does not identify the independent reviewer for this invoice.",
+      "titulo": "¿Quién revisó el pago de US$18.175.707 a KPMG?",
+      "es": "KPMG auditó las ventas petroleras y el fondo de desarrollo iraquí. En Venezuela, otro encargo generó un pago a KPMG LLP de US$18.175.707 el 10 de abril. La firma describe una asesoría que excluye la auditoría. Citibank revisaba los pagos antes del cambio de abril. El informe no identifica al revisor independiente de esta factura.",
+      "sources": [
+        "inq",
+        "ledger",
+        "crs"
+      ]
+    },
+    {
+      "date": "2002 / 2011",
+      "title": "Ian Taylor and two oil deals",
+      "text": "The Iraq inquiry places Vitol president Ian Taylor in a 2001 meeting over a commission dispute. Separately, it reproduces a $312,786.30 wire from Vitol Bahrain to Iraq’s state marketer through Jordan National Bank. In 2011 Qatar approached Taylor to supply Libya’s opposition. A financing agent told Parliament it paid $40 million for a Vitol tanker. Fortune reported full repayment in oil and released funds.",
+      "titulo": "Ian Taylor y dos operaciones petroleras",
+      "es": "La investigación sobre Irak sitúa al presidente de Vitol, Ian Taylor, en una reunión de 2001 sobre comisiones. Por separado, reproduce una transferencia de US$312.786,30 de Vitol Bahrain a la comercializadora estatal iraquí vía Jordan National Bank. En 2011 Catar pidió a Taylor abastecer a la oposición libia. El agente financiero informó al Parlamento de un pago de US$40 millones por un cargamento de Vitol. Fortune informó del pago íntegro con petróleo y fondos liberados.",
+      "sources": [
+        "wire",
+        "libpay",
+        "libpol",
+        "ftn"
+      ]
+    },
+    {
+      "date": "2017 / 2026",
+      "title": "Iran • Advance financing against future exports",
+      "text": "Reuters reported a deal for Vitol to lend Iran’s state oil company the euro equivalent of $1 billion backed by future refined products. Both declined comment. The drawdown and repayment records remain open. In April 2026 Trump described earning money from Iranian oil and cited Venezuela. No 2026 Vitol award follows from either record.",
+      "titulo": "Irán • Financiación con exportaciones futuras",
+      "es": "Reuters informó de un acuerdo para que Vitol prestara a la petrolera estatal iraní el equivalente en euros a US$1.000 millones con garantía de futuras exportaciones de refinados. Ambas declinaron comentar. Faltan los desembolsos y reembolsos. En abril de 2026 Trump habló de ganar dinero con el petróleo iraní y citó Venezuela. Los documentos no acreditan una adjudicación a Vitol en 2026.",
+      "sources": [
+        "pre",
+        "pres"
+      ]
+    },
+    {
+      "date": "2020 / 2024 / 2026",
+      "title": "Venezuela’s two early traders both have Petrobras cases",
+      "text": "Vitol Inc. admitted paying for confidential pricing and staging negotiations. Trafigura Beheer B.V. pleaded guilty in a separate case involving bribes of up to 20 cents per barrel. Both groups secured early Venezuelan licenses. To test that selection, compare the candidates, bids, pricing formulas and messages before the awards.",
+      "titulo": "Las dos comercializadoras tienen antecedentes en Petrobras",
+      "es": "Vitol Inc. admitió pagos por precios confidenciales y negociaciones simuladas. Trafigura Beheer B.V. se declaró culpable en otro caso con sobornos de hasta 20 centavos por barril. Ambos grupos obtuvieron licencias venezolanas tempranas. Para evaluar la selección hay que comparar candidatos, ofertas, fórmulas de precios y comunicaciones previas.",
+      "sources": [
+        "vitbr",
+        "trabr",
+        "traders"
+      ]
+    },
+    {
+      "date": "2003–04",
+      "title": "Iraq • The award fees actually paid",
+      "text": "GAO found the Army Corps paid KBR about $57 million in performance awards across the oil contract. Auditors questioned $221 million in costs and attributed $26 million in reductions to their audits. The first formal evaluation came after nearly all work was complete. These contract-wide figures cannot be assigned entirely to Iraq’s development fund.",
+      "titulo": "Irak • Incentivos pagados",
+      "es": "Según la GAO, el Cuerpo de Ingenieros pagó a KBR unos US$57 millones en incentivos. Los auditores cuestionaron US$221 millones y atribuyeron a sus revisiones reducciones de US$26 millones. La primera evaluación formal llegó con el trabajo casi terminado. Las cifras abarcan todo el contrato y no se pueden atribuir íntegramente al fondo iraquí.",
+      "sources": [
+        "kbr"
+      ]
+    },
+    {
+      "date": "1984 onward",
+      "title": "The Rebel • The writers recovered money",
+      "text": "The National Writers Union reported recovering nearly $40,000 from The Rebel for unpaid commissions after publication ceased. Its brochure does not name the recipients. The individual disposition of Philip Agee’s claim remains unresolved.",
+      "titulo": "The Rebel • Los escritores recuperaron dinero",
+      "es": "El National Writers Union informó que recuperó casi US$40.000 por encargos impagados tras el cierre de The Rebel. El folleto no identifica a los beneficiarios. Sigue pendiente el resultado individual de la reclamación de Philip Agee.",
+      "sources": [
+        "nwu"
       ]
     }
   ],

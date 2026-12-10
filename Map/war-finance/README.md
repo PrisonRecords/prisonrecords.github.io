@@ -1,6 +1,6 @@
 # Iraq and Iran. Who controlled the oil money?
 
-[English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)
+[38 vendor payments](vendor-payments.json) · [English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)
 
 ## 9/11 and Iraq
 
@@ -101,3 +101,53 @@ Biographer Jonathan Stevenson reports that senior editor Marc Cooper offered for
 Flynt challenged press restrictions during the Grenada invasion. After 9/11 he sued Defense Secretary Donald Rumsfeld over access to the Afghanistan campaign for Hustler correspondents. The lawsuits connect the publisher to disputes over war coverage. The records reviewed identify no oil payment to The Rebel or government order closing it.
 
 [Grenada · 588 F. Supp. 57](https://law.justia.com/cases/federal/district-courts/FSupp/588/57/1680683/) · [Afghanistan · 355 F.3d 697](https://law.justia.com/cases/federal/appellate-courts/F3/355/697/500478/)
+
+## New findings and vendor reconciliation
+
+### 2026-01 / 09 · Venezuela • What the account held
+
+The account moved from Qatar National Bank to Citibank. Deposits of $12,263,715,308.36 plus $12,515,365.44 interest less $12,107,622,199.55 released leave $168,608,474.25. Subtract the $50,000 left in Qatar and the active balance is $168,558,474.25. The account covers multiple resources. A transfer to a central bank can precede final payment.
+
+[Custody report · figures 23 and 25 (archived text)](https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/) · [Congressional Research Service · R49186](https://www.everycrsreport.com/files/2026-11-30_R49186_6937116e5081a865a11059189b61f3034b401ae5.html)
+
+### 2026-03 / 09 · Three returned payments still count in the total
+
+The 38 vendor debits sum to $133,114,048.23. The report flags $2,695,587.89 returned by Veridos, SWIFT and Argus Media. Excluding those entries leaves $130,418,460.34. September replacements for Veridos and Argus remain in that sum. Figure 23 describes $60,741.94 pending in one account funded March 20. Two returns relate to March 6 instructions. The bank credits would establish which balances belong together.
+
+[Custody report · figures 23 and 25 (archived text)](https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/)
+
+### 2004 / 2026 · Who checked the $18,175,707 payment to KPMG?
+
+KPMG audited Iraq’s oil export sales and development fund. In Venezuela, another engagement paid KPMG LLP $18,175,707 on April 10 for oversight and support. KPMG describes this work as advisory and excludes audit and attestation. Citibank screened payments before the April handover. The report does not identify the independent reviewer for this invoice.
+
+[Iraq Inquiry · DFI audit](https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=438) · [Custody report · figures 23 and 25 (archived text)](https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/) · [Congressional Research Service · R49186](https://www.everycrsreport.com/files/2026-11-30_R49186_6937116e5081a865a11059189b61f3034b401ae5.html)
+
+### 2002 / 2011 · Ian Taylor and two oil deals
+
+The Iraq inquiry places Vitol president Ian Taylor in a 2001 meeting over a commission dispute. Separately, it reproduces a $312,786.30 wire from Vitol Bahrain to Iraq’s state marketer through Jordan National Bank. In 2011 Qatar approached Taylor to supply Libya’s opposition. A financing agent told Parliament it paid $40 million for a Vitol tanker. Fortune reported full repayment in oil and released funds.
+
+[Iraq inquiry into Oil-for-Food · pp. 167–171](https://ethz.ch/content/dam/ethz/special-interest/gess/cis/center-for-securities-studies/resources/docs/un_iic_final_report_27Oct2005.pdf#page=170) · [Parliament · financing agent, §4](https://committees.parliament.uk/writtenevidence/59272/html) · [Guardian · UK minister and Vitol](https://www.theguardian.com/world/2011/sep/01/libya-alan-duncan-links-oil-cell) · [Fortune · repayment](https://fortune.com/2013/02/28/the-unseen-hand-that-moves-the-worlds-oil/)
+
+### 2017 / 2026 · Iran • Advance financing against future exports
+
+Reuters reported a deal for Vitol to lend Iran’s state oil company the euro equivalent of $1 billion backed by future refined products. Both declined comment. The drawdown and repayment records remain open. In April 2026 Trump described earning money from Iranian oil and cited Venezuela. No 2026 Vitol award follows from either record.
+
+[Reuters · Iran financing](https://www.arabnews.com/business/vitol-clinches-1-billion-pre-finance-deal-with-iran-1034121) · [President’s remarks · April 6](https://www.govinfo.gov/content/pkg/DCPD-202600231/html/DCPD-202600231.htm)
+
+### 2020 / 2024 / 2026 · Venezuela’s two early traders both have Petrobras cases
+
+Vitol Inc. admitted paying for confidential pricing and staging negotiations. Trafigura Beheer B.V. pleaded guilty in a separate case involving bribes of up to 20 cents per barrel. Both groups secured early Venezuelan licenses. To test that selection, compare the candidates, bids, pricing formulas and messages before the awards.
+
+[DOJ · Vitol admissions](https://www.justice.gov/archives/opa/pr/vitol-inc-agrees-pay-over-135-million-resolve-foreign-bribery-case) · [DOJ · Trafigura plea](https://www.justice.gov/archives/opa/pr/swiss-commodities-trading-company-pleads-guilty-foreign-bribery-scheme) · [Reuters · selection and margin estimates](https://ca.investing.com/news/commodities-news/exclusivehow-a-vitol-traders-ties-to-jd-vance-helped-land-a-prized-venezuela-oil-contract-4949529)
+
+### 2003–04 · Iraq • The award fees actually paid
+
+GAO found the Army Corps paid KBR about $57 million in performance awards across the oil contract. Auditors questioned $221 million in costs and attributed $26 million in reductions to their audits. The first formal evaluation came after nearly all work was complete. These contract-wide figures cannot be assigned entirely to Iraq’s development fund.
+
+[GAO · 07-839](https://www.gao.gov/assets/gao-07-839.pdf)
+
+### 1984 onward · The Rebel • The writers recovered money
+
+The National Writers Union reported recovering nearly $40,000 from The Rebel for unpaid commissions after publication ceased. Its brochure does not name the recipients. The individual disposition of Philip Agee’s claim remains unresolved.
+
+[National Writers Union · archived brochure, p. 77](https://archive.computerhistory.org/resources/access/text/2024/05/102734481-05-0011-acc.pdf#page=77)

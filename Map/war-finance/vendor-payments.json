@@ -1,0 +1,275 @@
+{
+  "source": "https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/",
+  "original": "https://www.state.gov/wp-content/uploads/2026/11/Report-on-Venezuela-Custody-Account-Operations-January-September-2026.pdf",
+  "scope": "Figure 25, pages 45–47. Integer US cents. Returned flags follow the footnote. An unflagged debit is not independent confirmation of receipt. Dates are disbursement dates.",
+  "gross_cents": 13311404823,
+  "returned_cents": 269558789,
+  "rows": [
+    {
+      "page": 45,
+      "date": "2026-03-06",
+      "payee": "Banco Central de la Republica Argentina",
+      "usd_cents": 3171887,
+      "returned": false
+    },
+    {
+      "page": 45,
+      "date": "2026-03-06",
+      "payee": "Banco Central de Reserva del Peru",
+      "usd_cents": 6973827,
+      "returned": false
+    },
+    {
+      "page": 45,
+      "date": "2026-03-06",
+      "payee": "Central Bank of Trinidad and Tobago",
+      "usd_cents": 22500000,
+      "returned": false
+    },
+    {
+      "page": 45,
+      "date": "2026-03-06",
+      "payee": "Centro de Estudios Monetarios",
+      "usd_cents": 42158700,
+      "returned": false
+    },
+    {
+      "page": 45,
+      "date": "2026-03-06",
+      "payee": "SWIFT",
+      "usd_cents": 169205,
+      "returned": true
+    },
+    {
+      "page": 45,
+      "date": "2026-03-06",
+      "payee": "Veridos",
+      "usd_cents": 263299584,
+      "returned": true
+    },
+    {
+      "page": 45,
+      "date": "2026-03-23",
+      "payee": "Argus Media",
+      "usd_cents": 6090000,
+      "returned": true
+    },
+    {
+      "page": 46,
+      "date": "2026-03-23",
+      "payee": "Landsteiner Scientific",
+      "usd_cents": 2614093190,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-03-23",
+      "payee": "Landsteiner Scientific",
+      "usd_cents": 17600000,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-03-23",
+      "payee": "Northpoint Drilling Systems",
+      "usd_cents": 158634000,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-03-23",
+      "payee": "Servicios Petroleros Del Sur",
+      "usd_cents": 840852500,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-04-07",
+      "payee": "Seijiro Yazawa Iwai Ind.",
+      "usd_cents": 1218759435,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-04-10",
+      "payee": "KPMG LLP",
+      "usd_cents": 1817570700,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-05-21",
+      "payee": "Singularity Tech Pharma, Corp. (SINTEC)",
+      "usd_cents": 1084029942,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-06-01",
+      "payee": "Energy Solutions CA",
+      "usd_cents": 496841272,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-06-12",
+      "payee": "Pan American Health Organization (PAHO)",
+      "usd_cents": 872260552,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-07-01",
+      "payee": "Moneycorp",
+      "usd_cents": 120000000,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-07-08",
+      "payee": "Numisma",
+      "usd_cents": 94850000,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-07-09",
+      "payee": "One Street Commercial Properties",
+      "usd_cents": 120000000,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-07-20",
+      "payee": "BCG Finance Systems",
+      "usd_cents": 20150000,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-07-24",
+      "payee": "Numisma",
+      "usd_cents": 98841600,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-07-31",
+      "payee": "Greenberg Traurig LLP",
+      "usd_cents": 200000000,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-08-07",
+      "payee": "Glencore",
+      "usd_cents": 96000000,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-08-18",
+      "payee": "Energy Solutions CA",
+      "usd_cents": 331227515,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-08-20",
+      "payee": "Moneycorp",
+      "usd_cents": 120000000,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-08-25",
+      "payee": "BDO",
+      "usd_cents": 15500000,
+      "returned": false
+    },
+    {
+      "page": 46,
+      "date": "2026-09-02",
+      "payee": "Circle",
+      "usd_cents": 10000,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-03",
+      "payee": "Greenberg Traurig LLP",
+      "usd_cents": 300000000,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-03",
+      "payee": "Misión Permanente de Venezuela en la ONU",
+      "usd_cents": 16643520,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-04",
+      "payee": "Argus Media",
+      "usd_cents": 129647184,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-09",
+      "payee": "Center for Latin American Monetary Studies (CEMLA)",
+      "usd_cents": 84317400,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-09",
+      "payee": "Veridos",
+      "usd_cents": 258641888,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-14",
+      "payee": "Grupo de Acción Financiera del Caribe (GAFIC) / Caribbean Financial Action Task Force (CFATF)",
+      "usd_cents": 10500000,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-16",
+      "payee": "Numisma",
+      "usd_cents": 83000000,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-17",
+      "payee": "XO Aviation",
+      "usd_cents": 12331995,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-18",
+      "payee": "Topsoe, Inc.",
+      "usd_cents": 517186430,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-21",
+      "payee": "Allbe Enterprises",
+      "usd_cents": 1155441489,
+      "returned": false
+    },
+    {
+      "page": 47,
+      "date": "2026-09-25",
+      "payee": "INEO Energy & Systems",
+      "usd_cents": 62111008,
+      "returned": false
+    }
+  ]
+}
