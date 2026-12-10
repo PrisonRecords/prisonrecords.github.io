@@ -5,7 +5,7 @@
     "research_rule": "Primary legal and occupancy sources; expressly attributed credible press for unavailable internal staffing memoranda",
     "question": "Test new succession mechanism, intentional vacancy, Antitrust rank, and claim that December7 reassignment created the only vacancy",
     "source_capture": "Hashes identify locally retained public source files. Blank hashes denote review without an archived copy.",
-    "update": "December 10, 2026 · DOJ-C035–055. December 9 roster retained as dated. Source rows distinguish online review and retained originals."
+    "update": "December 10, 2026 · DOJ-C035–059. Delaware supplement C056–059 updates C039. December 9 roster preserved."
   },
   "claims": [
     {
@@ -1689,6 +1689,126 @@
       "capture_sha256": "",
       "document_date": "FY2027",
       "source_class": "primary_government"
+    },
+    {
+      "id": "DOJ-C056",
+      "subject": "The shareholders offer a specific $3 billion explanation",
+      "claim": "In Delaware, two former Groq shareholders alleged that NVIDIA allocated $17 billion to the license and another $3 billion in restricted stock units for employees who moved. That would reconcile the reported $20 billion headline with the license consideration in NVIDIA’s filing.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "October 2, 2026",
+      "measure": "",
+      "status": "pleading",
+      "source_ids": [
+        "DOJ-S106",
+        "DOJ-S068",
+        "DOJ-S063"
+      ],
+      "source_urls": [
+        "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+        "https://news.bloomberglaw.com/antitrust/doj-probes-nvidias-license-deal-with-groq-on-antitrust-concerns"
+      ],
+      "locator": "Delaware Chancery 2026-1291-LWW · public complaint ¶10 and PDF p.39 · NVIDIA Note 2",
+      "limits": "This qualifies the earlier comparison at DOJ-C039. The $3 billion is a plaintiff allegation about employment awards. It is neither verified cash paid to Groq nor an established payout to investors. Award schedules and vesting terms would test it.",
+      "category": "Where the Groq money went",
+      "source_id": "DOJ-S106",
+      "source_url": "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0",
+      "source_title": "Serebrin v. Ross · public redacted complaint",
+      "capture_sha256": "7764d4e86759f542c369a7f6d15ce1962b9c5173e67dc1483f67fa1b67ffc097",
+      "document_date": "2026-10-02",
+      "source_class": "court_pleading"
+    },
+    {
+      "id": "DOJ-C057",
+      "subject": "Follow four distributions, not one",
+      "claim": "The plaintiffs describe three pro rata redemptions and a final conversion payment. They date approval of the second and third distributions to March 2 and May 15. They say the share count fell roughly 96% before conversion. Dominari’s April 6 receipt falls between those approval dates.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "February – June 2026",
+      "measure": "",
+      "status": "pleading compared with filings",
+      "source_ids": [
+        "DOJ-S106",
+        "DOJ-S065",
+        "DOJ-S070"
+      ],
+      "source_urls": [
+        "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0",
+        "https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm",
+        "https://www.sec.gov/Archives/edgar/data/2052053/000121390026066274/ea0293124-01_ncsrs.htm"
+      ],
+      "locator": "Complaint ¶¶146–150, 190–192 · Dominari Note 5 · Powerlaw shareholder report",
+      "limits": "The public version redacts amounts. An approval date does not identify the distribution received by a specific intermediary. Reconcile each record date, original shares, units redeemed, fees, withholding and final payment. Do not multiply the initial per-share figure by later share counts.",
+      "category": "Where the Groq money went",
+      "source_id": "DOJ-S106",
+      "source_url": "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0",
+      "source_title": "Serebrin v. Ross · public redacted complaint",
+      "capture_sha256": "7764d4e86759f542c369a7f6d15ce1962b9c5173e67dc1483f67fa1b67ffc097",
+      "document_date": "2026-10-02",
+      "source_class": "court_pleading"
+    },
+    {
+      "id": "DOJ-C058",
+      "subject": "The LLC and a $22,155,177 difference",
+      "claim": "Plaintiffs date the conversion to June 22. Groq LLC’s Form D, naming Groq, Inc. as its previous name under CIK 0001686725, lists a first sale June 29. It reports $672,155,177 sold to 144 investors. The company later described $650 million raised in June. Subtraction gives $22,155,177.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "June 22–29, 2026",
+      "measure": "",
+      "status": "filing comparison",
+      "source_ids": [
+        "DOJ-S108",
+        "DOJ-S107",
+        "DOJ-S106"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1686725/000168672526000003/xslFormDX01/primary_doc.xml",
+        "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud",
+        "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0"
+      ],
+      "locator": "SEC accession 0001686725-26-000003, items 1, 7, 13–14 · August announcement · complaint ¶192",
+      "limits": "The offering and the June headline may use different cutoffs, amounts tendered or noncash consideration. The closing schedule and subscriptions must match before the difference can be characterized as a cash variance.",
+      "category": "Where the Groq money went",
+      "source_id": "DOJ-S108",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1686725/000168672526000003/xslFormDX01/primary_doc.xml",
+      "source_title": "Groq LLC · Form D",
+      "capture_sha256": "",
+      "document_date": "2026-07-24",
+      "source_class": "issuer_filing"
+    },
+    {
+      "id": "DOJ-C059",
+      "subject": "Groq announced NVIDIA as a prospective investor",
+      "claim": "Groq announced a further $350 million Series A led by Disruptive at a $3.5 billion valuation. Its announcement identifies Alex Davis as both executive chairman of Groq and CEO of Disruptive. Groq described NVIDIA’s participation as planned and the round as conditional. The plaintiffs later described the round as closed with NVIDIA participating.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "August 17, 2026",
+      "measure": "",
+      "status": "company statement and pleading",
+      "source_ids": [
+        "DOJ-S107",
+        "DOJ-S106",
+        "DOJ-S069"
+      ],
+      "source_urls": [
+        "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud",
+        "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0",
+        "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale"
+      ],
+      "locator": "Groq August 17 release, opening and closing paragraphs · complaint ¶¶219–221",
+      "limits": "The announcement confirms the roles and plan. The final capitalization table and subscription payments would establish actual participation. Neither source identifies a Trump family payment.",
+      "category": "Where the Groq money went",
+      "source_id": "DOJ-S107",
+      "source_url": "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud",
+      "source_title": "Groq LLC · financing announcement",
+      "capture_sha256": "2e3d2492f3583bc7456bdab43dde69c6a4a896905fc7dea6e51f6d8835e57f61",
+      "document_date": "2026-08-17",
+      "source_class": "corporate"
     }
   ],
   "sources": [
@@ -3858,6 +3978,69 @@
       "capture_kind": "web review",
       "capture_id": "DOJ-S105-20261210",
       "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S106",
+      "source_id": "DOJ-S106",
+      "title": "Serebrin v. Ross · public redacted complaint",
+      "url": "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0",
+      "final_url": "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0",
+      "date": "2026-10-02",
+      "document_date": "2026-10-02",
+      "source_type": "court_pleading",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "downloaded",
+      "access_status": "captured",
+      "sha256": "7764d4e86759f542c369a7f6d15ce1962b9c5173e67dc1483f67fa1b67ffc097",
+      "bytes": 372152,
+      "http_status": 200,
+      "mime_type": "application/pdf",
+      "capture_kind": "original",
+      "capture_id": "DOJ-S106-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S107",
+      "source_id": "DOJ-S107",
+      "title": "Groq LLC · financing announcement",
+      "url": "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud",
+      "final_url": "https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud",
+      "date": "2026-08-17",
+      "document_date": "2026-08-17",
+      "source_type": "corporate",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "downloaded",
+      "access_status": "captured",
+      "sha256": "2e3d2492f3583bc7456bdab43dde69c6a4a896905fc7dea6e51f6d8835e57f61",
+      "bytes": 79969,
+      "http_status": 200,
+      "mime_type": "text/html",
+      "capture_kind": "original",
+      "capture_id": "DOJ-S107-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S108",
+      "source_id": "DOJ-S108",
+      "title": "Groq LLC · Form D",
+      "url": "https://www.sec.gov/Archives/edgar/data/1686725/000168672526000003/xslFormDX01/primary_doc.xml",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1686725/000168672526000003/xslFormDX01/primary_doc.xml",
+      "date": "2026-07-24",
+      "document_date": "2026-07-24",
+      "source_type": "issuer_filing",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": null,
+      "mime_type": "text/html",
+      "capture_kind": "web review",
+      "capture_id": "DOJ-S108-20261210",
+      "privacy_note": "Public source"
     }
   ],
   "relationships": [
@@ -4222,6 +4405,46 @@
         "DOJ-C055"
       ],
       "limits": "Compare reassignment dates, hours and receipt-to-searchable intervals against earlier weeks and unaffected matters. A backlog existed before the directive. Historical system descriptions do not establish public access to current case entries."
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Transferring Groq employees",
+      "type": "alleged_equity_awards",
+      "period": "October 2, 2026",
+      "claim_ids": [
+        "DOJ-C056"
+      ],
+      "limits": "This qualifies the earlier comparison at DOJ-C039. The $3 billion is a plaintiff allegation about employment awards. It is neither verified cash paid to Groq nor an established payout to investors. Award schedules and vesting terms would test it."
+    },
+    {
+      "from": "Groq",
+      "to": "Former shareholders",
+      "type": "alleged_four_distributions",
+      "period": "February – June 2026",
+      "claim_ids": [
+        "DOJ-C057"
+      ],
+      "limits": "The public version redacts amounts. An approval date does not identify the distribution received by a specific intermediary. Reconcile each record date, original shares, units redeemed, fees, withholding and final payment. Do not multiply the initial per-share figure by later share counts."
+    },
+    {
+      "from": "Groq Inc.",
+      "to": "Groq LLC",
+      "type": "issuer_continuity",
+      "period": "June 22–29, 2026",
+      "claim_ids": [
+        "DOJ-C058"
+      ],
+      "limits": "The offering and the June headline may use different cutoffs, amounts tendered or noncash consideration. The closing schedule and subscriptions must match before the difference can be characterized as a cash variance."
+    },
+    {
+      "from": "Disruptive",
+      "to": "Groq LLC",
+      "type": "announced_lead_investor",
+      "period": "August 17, 2026",
+      "claim_ids": [
+        "DOJ-C059"
+      ],
+      "limits": "The announcement confirms the roles and plan. The final capitalization table and subscription payments would establish actual participation. Neither source identifies a Trump family payment."
     }
   ],
   "occupancy_roster": [
@@ -4545,6 +4768,7 @@
     "Obtain dated NSD appointment instruments and compare White House assurances with DOJ and Commerce advice, referral dates and closure records.",
     "Compare the original Teter email chain and the referral date with separate administrative and criminal activity. Check Senate responses and preservation notices.",
     "Series XII final administrator statement, custodian disbursements, member allocations and closing ADV schedules. Confirm any individual dividend against the May record-date register and warrant deferrals.",
-    "Match Groq staffing and production priority changes to comparable investigations. Separate receipt, processing, and attorney review dates."
+    "Match Groq staffing and production priority changes to comparable investigations. Separate receipt, processing, and attorney review dates.",
+    "Groq original basis redemption and cancellation schedule, June closing reconciliation, final Series A cap table, and separate employment equity award terms."
   ]
 }

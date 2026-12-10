@@ -48,11 +48,54 @@ Order §§1–2 · DOJ December 8 announcement and NSD leadership page
 
 ## Where the Groq money went
 
+
+### Groq shareholders challenge the terms
+
+### DOJ-C056 · The shareholders offer a specific $3 billion explanation
+
+October 2, 2026 · pleading
+
+In Delaware, two former Groq shareholders alleged that NVIDIA allocated $17 billion to the license and another $3 billion in restricted stock units for employees who moved. That would reconcile the reported $20 billion headline with the license consideration in NVIDIA’s filing. This qualifies the earlier comparison at DOJ-C039. The $3 billion is a plaintiff allegation about employment awards. It is neither verified cash paid to Groq nor an established payout to investors. Award schedules and vesting terms would test it.
+
+Delaware Chancery 2026-1291-LWW · public complaint ¶10 and PDF p.39 · NVIDIA Note 2
+
+[Serebrin v. Ross · public redacted complaint](https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0) · [NVIDIA FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Bloomberg Law · NVIDIA and Groq](https://news.bloomberglaw.com/antitrust/doj-probes-nvidias-license-deal-with-groq-on-antitrust-concerns)
+
+### DOJ-C057 · Follow four distributions, not one
+
+February – June 2026 · pleading compared with filings
+
+The plaintiffs describe three pro rata redemptions and a final conversion payment. They date approval of the second and third distributions to March 2 and May 15. They say the share count fell roughly 96% before conversion. Dominari’s April 6 receipt falls between those approval dates. The public version redacts amounts. An approval date does not identify the distribution received by a specific intermediary. Reconcile each record date, original shares, units redeemed, fees, withholding and final payment. Do not multiply the initial per-share figure by later share counts.
+
+Complaint ¶¶146–150, 190–192 · Dominari Note 5 · Powerlaw shareholder report
+
+[Serebrin v. Ross · public redacted complaint](https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0) · [Dominari Holdings Q3 Form 10-Q · Note 5](https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm) · [Powerlaw shareholder report](https://www.sec.gov/Archives/edgar/data/2052053/000121390026066274/ea0293124-01_ncsrs.htm)
+
+### DOJ-C058 · The LLC and a $22,155,177 difference
+
+June 22–29, 2026 · filing comparison
+
+Plaintiffs date the conversion to June 22. Groq LLC’s Form D, naming Groq, Inc. as its previous name under CIK 0001686725, lists a first sale June 29. It reports $672,155,177 sold to 144 investors. The company later described $650 million raised in June. Subtraction gives $22,155,177. The offering and the June headline may use different cutoffs, amounts tendered or noncash consideration. The closing schedule and subscriptions must match before the difference can be characterized as a cash variance.
+
+SEC accession 0001686725-26-000003, items 1, 7, 13–14 · August announcement · complaint ¶192
+
+[Groq LLC · Form D](https://www.sec.gov/Archives/edgar/data/1686725/000168672526000003/xslFormDX01/primary_doc.xml) · [Groq LLC · financing announcement](https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud) · [Serebrin v. Ross · public redacted complaint](https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0)
+
+### DOJ-C059 · Groq announced NVIDIA as a prospective investor
+
+August 17, 2026 · company statement and pleading
+
+Groq announced a further $350 million Series A led by Disruptive at a $3.5 billion valuation. Its announcement identifies Alex Davis as both executive chairman of Groq and CEO of Disruptive. Groq described NVIDIA’s participation as planned and the round as conditional. The plaintiffs later described the round as closed with NVIDIA participating. The announcement confirms the roles and plan. The final capitalization table and subscription payments would establish actual participation. Neither source identifies a Trump family payment.
+
+Groq August 17 release, opening and closing paragraphs · complaint ¶¶219–221
+
+[Groq LLC · financing announcement](https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud) · [Serebrin v. Ross · public redacted complaint](https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rK_evwD2j0Jw/v0) · [Groq licensing announcement](https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale)
+
 ### DOJ-C039 · The $20 billion headline and the $17 billion filing
 
 December 24, 2025 · documented
 
-Groq announced a nonexclusive license and the move of founder Jonathan Ross, president Sunny Madra and other staff to NVIDIA. NVIDIA reported $13 billion paid at closing plus $4 billion due within one year including imputed interest. It recorded $14.4 billion of goodwill, mainly reflecting people and future development, and $2.5 billion in technology. NVIDIA said it bought no equity, existing products or customer contracts. The reported $20 billion deal value and the $17 billion consideration use different descriptions. No verified allocation explains the $3 billion difference. Goodwill and technology are accounting allocations, not additional checks.
+Groq announced a nonexclusive license and the move of founder Jonathan Ross, president Sunny Madra and other staff to NVIDIA. NVIDIA reported $13 billion paid at closing plus $4 billion due within one year including imputed interest. It recorded $14.4 billion of goodwill, mainly reflecting people and future development, and $2.5 billion in technology. NVIDIA said it bought no equity, existing products or customer contracts. The reported $20 billion deal value and the $17 billion consideration use different descriptions. See the employee equity allegation in DOJ-C056 above. Independent confirmation remains open. Goodwill and technology are accounting allocations, not additional checks.
 
 NVIDIA FY2026 Note 2 · Groq release · March Senate letter pp. 3–6
 
