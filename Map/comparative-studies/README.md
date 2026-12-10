@@ -1,5 +1,7 @@
 # Comparative studies
 
+[How the money moved](https://prisonrecords.github.io/Map/money-trails/index.html) · [Cómo se movió el dinero](https://prisonrecords.github.io/Map/money-trails/es.html) · [48 summaries and original sources](https://prisonrecords.github.io/Map/money-trails/index.html#files)
+
 [All 106 case summaries](https://prisonrecords.github.io/Map/political-events/all-cases/index.html) · [Visual reading guide](https://prisonrecords.github.io/Map/visual-history/index.html)
 
 [Start with the detention investigation](https://prisonrecords.github.io/)

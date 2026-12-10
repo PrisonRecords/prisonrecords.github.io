@@ -1,5 +1,7 @@
 # PrisonRecords
 
+[Cómo se movió el dinero](https://prisonrecords.github.io/Map/money-trails/es.html) · [48 resúmenes financieros](https://prisonrecords.github.io/Map/money-trails/es.html#files)
+
 ## Poderes de emergencia. Contratos de detención. Sigue el dinero.
 
 **¿Quién autorizó el gasto, qué empresas cobraron y qué pasó después del pago?**

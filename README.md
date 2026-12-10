@@ -4,7 +4,7 @@
 
 **How can a prison report a deficit while its owners receive millions?** The answer starts with the contracts and the company accounts. Follow the money from detention to emergency procurement, political contributions, wars and oil. The investigation asks what financial interests explain about government decisions, and tests that question against actual records.
 
-[106 case histories](https://prisonrecords.github.io/Map/political-events/all-cases/index.html) · [War and oil evidence](https://prisonrecords.github.io/Map/war-finance/index.html) · [Evidence map](https://prisonrecords.github.io/Map/map.html) · [Complete notebook](https://prisonrecords.github.io/Trilium/index.html) · [Graphic archive](https://prisonrecords.github.io/Map/visual-history/index.html) · [Español](https://prisonrecords.github.io/Map/Site/es.html)
+[How the money moved](https://prisonrecords.github.io/Map/money-trails/index.html) · [106 case histories](https://prisonrecords.github.io/Map/political-events/all-cases/index.html) · [War and oil evidence](https://prisonrecords.github.io/Map/war-finance/index.html) · [Evidence map](https://prisonrecords.github.io/Map/map.html) · [Complete notebook](https://prisonrecords.github.io/Trilium/index.html) · [Graphic archive](https://prisonrecords.github.io/Map/visual-history/index.html) · [Español](https://prisonrecords.github.io/Map/Site/es.html)
 
 ## 1. Build a market for detention
 
@@ -75,6 +75,8 @@ These classifications come from a processed USAspending archive; declaration cou
 
 ## 6. Who can see the private accounts?
 
+**The supplier belonged to the seller.** Supreme Foodservice used its own intermediary to raise food prices in Afghanistan. When an official asked for the manufacturer’s invoices, prices on some goods fell. Two companies pleaded guilty. In Louisiana, the records needed for the same test are the original repair invoices, the payees and who owned each company. [Compare the $48 million fraud with the open Camp J question](https://prisonrecords.github.io/Map/money-trails/index.html#pair01)
+
 A state payment register names the contractor. It does not necessarily show that contractor's suppliers, related-party fees, loan repayments or distributions. In Camp 57 the agreement requires itemized invoices; they were absent from the returned records behind the ten identified payments.
 
 The same question applies to conflicts and enforcement. Commerce Secretary Lutnick's ethics roster lists 745 entities or positions. The exact-name match identified $883,589.50 in net post-appointment obligations to matched businesses. The disclosed limited waiver and divestiture must be read with those awards. In a different, proven conflict case, Boeing's Druyun and Sears guilty pleas established that employment favors influenced acquisition decisions; Boeing's combined resolution was $615M.
@@ -84,6 +86,10 @@ Louisiana's audit law permits discretionary sanctions. At an August 2018 hearing
 **Records:** [Disclosure boundaries](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/Reporting%20boundaries%20and%20rule%20changes%20-%2020261209/Economic-benefit%20verification%20gap/index.html) · [Lutnick awards and waivers](https://prisonrecords.github.io/Law/Federal%20executive/Secretary%20of%20Commerce%20-%20Howard%20Lutnick/Public%20disclosures/Corporate%20clusters%20and%20ethics%20records/Resignation%20and%20federal%20award%20crosswalk%20-%2020261209/index.html) · [Audit and enforcement outcomes](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Audit%20findings%20versus%20actual%20enforcement/Correction%20versus%20accountability%20-%2020261209/index.html) · [Boeing case](https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT54)
 
 ## 7. War for money? The oil and contractor records
+
+**Two KBR employees. Two wars. Two guilty pleas.** Anthony Martin accepted a $10,000 advance in an Iraq subcontracting scheme. The Justice Department says a second promised kickback was built into the price the military paid. In Afghanistan, Daniel Freeman received about $200,000 from representatives of firms that won subcontracts. [Read both cases and the court ruling that drew a limit](https://prisonrecords.github.io/Map/money-trails/index.html#pair02)
+
+[9/11 financing](https://prisonrecords.github.io/Map/money-trails/index.html#A01) · [Iraq planning](https://prisonrecords.github.io/Map/money-trails/index.html#I01) · [Halliburton earnings](https://prisonrecords.github.io/Map/money-trails/index.html#B17) · [Iran in 1953](https://prisonrecords.github.io/Map/money-trails/index.html#H01) · [Guatemala](https://prisonrecords.github.io/Map/money-trails/index.html#H02) · [Chile](https://prisonrecords.github.io/Map/money-trails/index.html#H03) · [Iran–Contra](https://prisonrecords.github.io/Map/money-trails/index.html#H04) · [KPMG order](https://prisonrecords.github.io/Map/money-trails/index.html#V04)
 
 After 9/11, the main WTC leaseholders' insurance claims brought $4.58B in payments through July 2007; the initial TSA IT contract with Unisys had a $1B ceiling. The insurance proceeds and security contracts were distinct financial channels.
 
@@ -106,6 +112,8 @@ The financial question is not simply who sold services after the wars began. The
 **Records:** [Prewar decisions and new oil evidence](https://prisonrecords.github.io/Map/war-finance/index.html) · [KBR award audit](https://www.gao.gov/assets/gao-07-839.pdf) · [Iraq official interests](https://prisonrecords.github.io/Map/financial-history/topics/war_interests/index.html) · [Iran financial interests](https://prisonrecords.github.io/Map/financial-history/topics/iran_finances/index.html) · [9/11 financial aftermath](https://prisonrecords.github.io/Map/financial-history/topics/wtc_finances/index.html)
 
 ## 8. Regime change: control the oil proceeds, pay the intermediaries
+
+**A receipt is stronger than a seizure announcement.** Four Iranian petroleum cases match $123,471,141.95 deposited into the U.S. Victims of State Sponsored Terrorism Fund. In a separate case, 9/11 judgment creditors claimed an interest in a tanker carrying Venezuelan crude. The December 8 ruling awarded them no proceeds. [Check the four deposits and the separate tanker claim](https://prisonrecords.github.io/Map/money-trails/index.html#pair04)
 
 **Libya, 2011:** Treasury named Qatar Petroleum and Vitol in an April license authorizing qualifying oil trade with the opposition, before Gaddafi fell. In December, access to more than $30B in Libyan assets was released.
 

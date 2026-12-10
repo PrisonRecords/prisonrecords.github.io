@@ -1,15 +1,15 @@
 {
   "schema": "prisonrecords.public-notebook.v1",
-  "notes": 1411,
-  "previous_browser_notes": 1405,
-  "previous_index_notes": 1411,
+  "notes": 1413,
+  "previous_browser_notes": 1411,
+  "previous_index_notes": 1413,
   "added_index_notes": [],
   "existing_paths_preserved": true,
   "all_parents_resolve": true,
   "index_hashes_reconciled": [],
-  "input_index_sha256": "aded8d6bdbe713bb536e3958a208469769acf04e7aa66c7aa5f4246675c21ba9",
-  "index_sha256": "aded8d6bdbe713bb536e3958a208469769acf04e7aa66c7aa5f4246675c21ba9",
-  "html_sha256": "09db1bc2fb8d79662a11b09a358a923f790b8900b9245317e0f05a80041f674b",
+  "input_index_sha256": "ab6cf765cdcc3f8e23b6bd4b9eca7b046314bdd3abb04fb8cca9f3252e3caa3f",
+  "index_sha256": "ab6cf765cdcc3f8e23b6bd4b9eca7b046314bdd3abb04fb8cca9f3252e3caa3f",
+  "html_sha256": "f8efe77f9d104360a572debfdc08034ad77fc5986fc315e7a5b5605f4e6037dd",
   "public_markdown_inputs": [
     {
       "path": "Trilium/LLCs/Contracting and related parties/Ethics obligations survive entity separation/README.md",
@@ -7065,6 +7065,16 @@
       "path": "Trilium/Pipeline/Political events and financial interests/Visual reading guide and complete case index/README.md",
       "sha256": "b366e29455c6fd50accc62e72f16de95f47341e96410708653815af880346316",
       "bytes": 5433
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/How the money moved/README.md",
+      "sha256": "be88386538fe89517b70cd31342e955119901a024e2379efc29ea8eb3dbc9a2b",
+      "bytes": 77208
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/Cómo se movió el dinero/README.md",
+      "sha256": "6acb459b5399b9ec8e0728b8ba21675d23af6d8de977c45fc0e2b8edec14d15c",
+      "bytes": 78353
     }
   ],
   "native_trilium": "Not modified by this public export builder"

@@ -6,6 +6,8 @@
 
 Open the database in a SQLite client. Start with `claims_with_receipts` to read claims beside their documents, `cited_relationships` to follow named connections, or `questions_by_custodian` to find the next record required.
 
+[How the money moved](https://prisonrecords.github.io/Map/money-trails/index.html) adds 48 source-linked summaries. In the claims table filter dataset_id by money_trails. Each summary may include several accounting measures, which are kept in the text.
+
 ## What is inside
 
 | Table or view | Contents |
@@ -39,6 +41,7 @@ Each build checks database integrity, foreign keys, endpoint references, importe
 
 
 
+
 ## This edition
 
 | Included records | Count |
@@ -46,9 +49,9 @@ Each build checks database integrity, foreign keys, endpoint references, importe
 | Map items | 7,764 |
 | Typed relationships | 10,439 |
 | Financial entries | 4,887 |
-| Source-located claims | 1,899 |
+| Source-located claims | 1,988 |
 | Evidence questions | 57 |
-| Citation occurrences | 39,708 |
-| Source-capture records | 628 |
+| Citation occurrences | 39,975 |
+| Source-capture records | 692 |
 
 [Input hashes and build checks](build-manifest.json) · [Example SQL queries](queries.sql)

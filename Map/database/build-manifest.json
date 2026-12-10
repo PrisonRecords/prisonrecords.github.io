@@ -1,28 +1,28 @@
 {
   "schema_version": "1.1",
-  "built_at_utc": "2026-12-10T17:07:23.743510+00:00",
-  "git_commit": "46b025432e8e22d8d2a334e3fffd09a80121225c",
-  "git_tree": "5ba518f53a556e9e3dc6962215cdee8fc719fd8a",
+  "built_at_utc": "2026-12-10T20:19:00.935864+00:00",
+  "git_commit": "152176860fef13ffbd19e37ab8de1bc7728f445d",
+  "git_tree": "968f92526d8c6e300c96c0477b85f85b0fde2b92",
   "git_identity_source": "supplied_snapshot_identity",
   "input_requirement": "all_listed_inputs",
-  "scope": "Current map, ledger, question register and listed election/COVID and supplemental war/WTC/Iran receipt registers",
+  "scope": "Current map, ledger, question register and listed election/COVID and supplemental war/WTC/Iran receipt registers and cross-case money trails",
   "identity_rule": "Original dataset IDs retained; no name-based entity merging",
   "money_rule": "Original ledger basis retained; no combined spending or profit total",
   "database_filename": "prison-records.sqlite",
-  "database_sha256": "657edddbd6edd316fd63bd1f752e400e1f24a8fda6849b7587df8daa0fbf2c11",
-  "database_bytes": 72810496,
+  "database_sha256": "cf2a8d798d9813461dd94087b4c8e04fcfc565647d21d064fc6e5dcdf248b8a6",
+  "database_bytes": 73392128,
   "counts": {
-    "datasets": 20,
-    "raw_rows": 25674,
-    "items": 25674,
+    "datasets": 21,
+    "raw_rows": 25827,
+    "items": 25827,
     "nodes": 7764,
     "relationships": 10439,
-    "documents": 4728,
-    "citations": 39708,
+    "documents": 4894,
+    "citations": 39975,
     "financial_entries": 4887,
-    "claims": 1899,
+    "claims": 1988,
     "evidence_questions": 57,
-    "source_captures": 628,
+    "source_captures": 692,
     "relationship_types": 34,
     "relationships_with_citations": 9859,
     "map_nodes_citations": 17156,
@@ -31,6 +31,31 @@
     "source_index_rows": 37065
   },
   "inputs": [
+    {
+      "id": "money_trails",
+      "path": "Map/money-trails/claims.csv",
+      "title": "Money trails across war, detention and changes of government",
+      "columns": [
+        "id",
+        "subject",
+        "claim",
+        "period",
+        "category",
+        "status",
+        "source_class",
+        "limits",
+        "source_ids",
+        "source_urls",
+        "locator",
+        "title",
+        "source_title",
+        "related"
+      ],
+      "sha256": "b6f6435063697e2b1fa1512e8c1bf4fb0f78a6b02e562cdd0b404189b76ec976",
+      "git_blob_sha1": "c365ab672585b71342a447bae0499c252dc1fe36",
+      "bytes": 73891,
+      "row_count": 48
+    },
     {
       "id": "recurring_finance_claims",
       "path": "Map/political-events/recurring-finance/claims.csv",
@@ -295,10 +320,10 @@
         "locator",
         "limits"
       ],
-      "sha256": "88fb59c91aad729afd30355d0e70a2bc80f7325a2a9b8fb4a09623b3f4d7475d",
-      "git_blob_sha1": "edb0ec6eacecdcccb52ea8bf5781bacfa60240b2",
-      "bytes": 30221,
-      "row_count": 25
+      "sha256": "12bbf983741d04e4970bc9e9719d80873ff139f71d6fcc3ae46624d49f9abeea",
+      "git_blob_sha1": "10504f4e1b9fcac8a034db0f237803578ed51fb6",
+      "bytes": 80505,
+      "row_count": 66
     },
     {
       "id": "doj_captures",
@@ -319,10 +344,10 @@
         "capture_kind",
         "privacy_note"
       ],
-      "sha256": "da78bfedd145576a31f428b7732d9c27f846ce284c98b19c816629584cc0d2ef",
-      "git_blob_sha1": "eb1dfb183e73b83e4cdf090d4434898238b754b4",
-      "bytes": 21747,
-      "row_count": 57
+      "sha256": "c19db89939d312fefcd02106cd5e803ef056e91c6dc71cda40541a0ae7fdf740",
+      "git_blob_sha1": "63287671674de6566dc4e59b398de1679b2dae9a",
+      "bytes": 38480,
+      "row_count": 121
     },
     {
       "id": "map_nodes",

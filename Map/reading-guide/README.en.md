@@ -1,5 +1,7 @@
 # PrisonRecords
 
+[How the money moved](https://prisonrecords.github.io/Map/money-trails/index.html) · [48 financial case summaries](https://prisonrecords.github.io/Map/money-trails/index.html#files)
+
 ## Emergency powers. Detention contracts. Follow the money.
 
 **Who authorized the spending, which companies received it, and what happened after payment?**

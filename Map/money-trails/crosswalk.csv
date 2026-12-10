@@ -1,0 +1,168 @@
+﻿series,key,title,theme,linked,link_scope,url,legacy_sources
+EVT,EVT01,Reagan tax restructuring: 1981 cuts and 1986 base broadening,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT01,EAR-S043;EAR-S044;EAR-S045
+EVT,EVT02,"Defense buildup, SDI and Operation Illwind",INTEGRITY_ENFORCEMENT,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT02,EAR-S003;EAR-S004;EAR-S050;EAR-S051;EAR-S052
+EVT,EVT03,"S&L deregulation, insolvencies and the RTC rescue",PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT03,EAR-S006;EAR-S046;EAR-S047
+EVT,EVT04,1990–1991 Gulf War: allied financing and Kuwait oil restoration,CRISIS_WAR,B17 B18,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT04,EAR-S009;EAR-S011;EAR-S048
+EVT,EVT05,NAFTA and the adjacent 1995 Mexico stabilization decision,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT05,EAR-S012;EAR-S014;EAR-S015;EAR-S016
+EVT,EVT06,China PNTR and WTO accession,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT06,EAR-S017;EAR-S018;EAR-S019;EAR-S020
+EVT,EVT07,Drug mandatory minimums and 1994 crime-law prison grants,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT07,EAR-S021;EAR-S022;EAR-S023;EAR-S024;EAR-S025
+EVT,EVT08,1996 welfare restructuring and service-contract markets,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT08,EAR-S026;EAR-S027;EAR-S028
+EVT,EVT09,"Telecommunications Act 1996, radio consolidation and spectrum receipts",MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT09,EAR-S029;EAR-S030;EAR-S031;EAR-S032
+EVT,EVT10,Financial deregulation 1999–2000 and Rubin’s move to Citigroup,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT10,EAR-S033;EAR-S035;EAR-S036;EAR-S041;EAR-S042
+EVT,EVT11,Balkans interventions and outsourced military logistics,CRISIS_WAR,B01 B09 B11 B16,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT11,EAR-S037;EAR-S038;EAR-S039;EAR-S040;EAR-S053
+EVT,EVT12,"Bush tax cuts: income, dividends and capital gains",MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT12,MID-S001;MID-S002
+EVT,EVT13,Homeland-security buildout: TSA IT and biometric border systems,CRISIS_WAR,A01 A02 A04,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT13,MID-S003;MID-S004
+EVT,EVT14,Medicare Part D: publicly financed private drug plans,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT14,MID-S005;MID-S006;MID-S007
+EVT,EVT15,Katrina emergency housing: no-bid primes and failed payment controls,CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT15,MID-S008;MID-S009
+EVT,EVT16,"Financial crisis rescues: TARP, AIG and the Maiden Lane LLCs",PUBLIC_FINANCE_RISK,A04,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT16,MID-S010;MID-S011;MID-S012;MID-S013
+EVT,EVT17,"Auto rescue: public ownership, bankruptcy and recoveries",PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT17,MID-S014;MID-S015;MID-S016
+EVT,EVT18,Recovery Act and clean-energy finance: Solyndra versus Tesla,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT18,MID-S017;MID-S018;MID-S019;MID-S034;MID-S035
+EVT,EVT19,Affordable Care Act: subsidized premiums and insurer constraints,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT19,MID-S007;MID-S020;MID-S021;MID-S022
+EVT,EVT20,Deepwater Horizon: private extraction and public enforcement recoveries,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT20,MID-S023;MID-S024;MID-S025;MID-S026
+EVT,EVT21,"Dodd-Frank and the 2018 rollback: supervision, risk and incentives",MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT21,MID-S027;MID-S028;MID-S030
+EVT,EVT22,"Libya intervention: military spending, frozen assets and oil exposure",CRISIS_WAR,L02,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT22,MID-S031;MID-S032;MID-S036;MID-S037;MID-S038
+EVT,EVT23,Tax Cuts and Jobs Act of 2017,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT23,REC-S001;REC-S002
+EVT,EVT24,Public Law 119-21: 2025 reconciliation and tax changes,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT24,REC-S003;REC-S004;REC-S005;REC-S006
+EVT,EVT25,2018–2020 trade retaliation and agricultural mitigation,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT25,REC-S007;REC-S008;REC-S009
+EVT,EVT26,"2025–2026 emergency tariffs, judicial invalidation and refunds",CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT26,REC-S010;REC-S011;REC-S012
+EVT,EVT27,"USMCA trade preferences, industrial effects and labor enforcement",MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT27,REC-S013;REC-S014;REC-S015
+EVT,EVT28,Infrastructure Investment and Jobs Act and major construction contracts,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT28,REC-S016;REC-S017;REC-S018
+EVT,EVT29,CHIPS semiconductor awards and the 2025–2026 equity shift,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT29,REC-S019;REC-S020
+EVT,EVT30,"Inflation Reduction Act energy finance, tax credits and Medicare negotiation",MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT30,REC-S021;REC-S022;REC-S023;REC-S024;REC-S025;REC-S041
+EVT,EVT31,"2023 regional-bank failures, asset sales and loss recovery",PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT31,REC-S026;REC-S027;REC-S028;REC-S030;REC-S040
+EVT,EVT32,"Student-loan pause, forgiveness litigation and servicer oversight",PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT32,REC-S031;REC-S032;REC-S033;REC-S034;REC-S035
+EVT,EVT33,Afghanistan withdrawal and the custody of central-bank reserves,CRISIS_WAR,F04 B08 B13 B14,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT33,REC-S036;REC-S037;REC-S038;REC-S039
+EVT,EVT34,"Ukraine aid, replenishment and frozen Russian assets",CRISIS_WAR,U01,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT34,CUR-S001;CUR-S002;CUR-S003;CUR-S004;CUR-S005;CUR-S006
+EVT,EVT35,Israel aid and emergency arms-sale approvals,CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT35,CUR-S007;CUR-S008;CUR-S009
+EVT,EVT36,Venezuela sanctions and control of oil revenue,CRISIS_WAR,F03 V01,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT36,CUR-S010;CUR-S011;CUR-S012
+EVT,EVT37,"DOGE restructuring, savings claims and government suppliers",INTEGRITY_ENFORCEMENT,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT37,CUR-S014;CUR-S015;CUR-S016;CUR-S017
+EVT,EVT38,"Citizens United, SpeechNow and outside political money",INTEGRITY_ENFORCEMENT,H03,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT38,CUR-S018;CUR-S019;CUR-S020;CUR-S021;CUR-S022;CUR-S023
+EVT,EVT39,Post-2020 election fundraising and January 6 money routes,INTEGRITY_ENFORCEMENT,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT39,CUR-S024;CUR-S025
+EVT,EVT40,"Debt-limit confrontations, sequestration and shutdowns",PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT40,CUR-S027;CUR-S028;CUR-S029;CUR-S030
+EVT,EVT41,"Federal Reserve: access, authority and financial interests",PUBLIC_FINANCE_RISK,F04,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT41,
+EVT,EVT42,Jack Abramoff: lobbying fees and public corruption,INTEGRITY_ENFORCEMENT,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT42,ENF-S42-01;ENF-S42-02;ENF-S42-03
+EVT,EVT43,Enron and the Western electricity crisis,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT43,ENF-S43-01;ENF-S43-02;ENF-S43-03;ENF-S43-04
+EVT,EVT44,PPP and EIDL: emergency lending and fraud controls,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT44,ENF-S44-01;ENF-S44-02;ENF-S44-03
+EVT,EVT45,"Opioid industry: Purdue, consulting and enforcement",INTEGRITY_ENFORCEMENT,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT45,ENF-S45-01;ENF-S45-02;ENF-S45-03
+EVT,EVT46,LIBOR and foreign-exchange benchmark manipulation,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT46,ENF-S46-01;ENF-S46-02
+EVT,EVT47,Goldman Sachs and 1MDB sovereign funds,INTEGRITY_ENFORCEMENT,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT47,ENF-S47-01;ENF-S47-02
+EVT,EVT48,Duke Cunningham: defense-contract bribery,INTEGRITY_ENFORCEMENT,B05 B06,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT48,ENF-S48-01;ENF-S48-02;ENF-S48-03;ENF-S48-04
+EVT,EVT49,Mortgage-backed securities misconduct and settlements,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT49,ENF-S49-01;ENF-S49-02;ENF-S49-03
+EVT,EVT50,Medicare Advantage: public payments and private plans,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT50,ENF-S50-01;ENF-S50-02;ENF-S50-03;ENF-S50-04
+EVT,EVT51,"Federal property, leasing and construction contracts",RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT51,ENF-S51-01;ENF-S51-02;ENF-S51-03;ENF-S51-04
+EVT,EVT52,Congressional securities trading and disclosure,INTEGRITY_ENFORCEMENT,A03 B17,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT52,ENF-S52-01;ENF-S52-02;ENF-S52-03;ENF-S52-04;ENF-S52-05
+EVT,EVT53,Offshore ownership: Panama Papers enforcement,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT53,ENF-S53-01;ENF-S53-02
+EVT,EVT54,The revolving door: Boeing and defense acquisition,INTEGRITY_ENFORCEMENT,B17,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT54,ENF-S54-01;ENF-S54-02
+EVT,EVT55,Federal crop insurance: public risk and insurer earnings,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT55,ENF-S55-01;ENF-S55-02;ENF-S55-03
+EVT,EVT56,Intelligence contractors and public financial visibility,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT56,ENF-S56-01;ENF-S56-02;ENF-S56-03;ENF-S56-04
+EVT,EVT57,Telecommunications surveillance and public reimbursement,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT57,ENF-S57-01;ENF-S57-02;ENF-S57-03
+EVT,EVT58,Defense financial audits: accountability and remediation,INTEGRITY_ENFORCEMENT,B02 B03,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT58,ENF-S58-01;ENF-S58-02;ENF-S58-03
+EVT,EVT59,Foreign assistance: Pakistan reimbursements and Haiti reconstruction,CRISIS_WAR,B13 B14 H02,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT59,ENF-S59-01;ENF-S59-02;ENF-S59-03;ENF-S59-04
+EVT,EVT60,Multinational tax disputes and government revenue,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT60,ENF-S60-01;ENF-S60-02;ENF-S60-03
+EVT,EVT61,"Bird flu: Rumsfeld, Gilead and Roche",CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT61,HE-S61-01;HE-S61-02;HE-S61-03;HE-S61-04
+EVT,EVT62,H1N1: emergency purchasing and pharmaceutical revenue,CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT62,HE-S62-01;HE-S62-02;HE-S62-03;HE-S62-04;HE-S62-05;HE-S62-06;HE-S62-07
+EVT,EVT63,"HIV/AIDS: PEPFAR, procurement and contractor oversight",RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT63,HE-S63-01;HE-S63-02;HE-S63-03;HE-S63-04;HE-S63-05;HE-S63-06;HE-S63-07;HE-S63-08
+EVT,EVT64,"Ebola: public research, licensing and improper reimbursements",CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT64,HE-S64-01;HE-S64-02;HE-S64-03
+EVT,EVT65,Zika: emergency funding and Moderna before COVID,CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT65,HE-S65-01;HE-S65-02;HE-S65-03;HE-S65-04;HE-S65-05;HE-S65-06;HE-S65-07
+EVT,EVT66,Mpox: Bavarian Nordic and recurring preparedness revenue,CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT66,HE-S66-01;HE-S66-02;HE-S66-03
+EVT,EVT67,SARS and MERS: research funding before COVID,CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT67,HE-S67-01;HE-S67-02;HE-S67-03
+EVT,EVT68,Permanent preparedness: contracts between outbreaks,CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT68,HE-S68-01;HE-S68-02;HE-S68-03
+EVT,EVT69,Climate financing: Greenhouse Gas Reduction Fund,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT69,PF-S69-01;PF-S69-02;PF-S69-03;PF-S69-04;PF-S69-05;PF-S69-06
+EVT,EVT70,Carbon capture: cost overruns and tax-credit oversight,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT70,PF-S70-01;PF-S70-02
+EVT,EVT71,Planned Parenthood: healthcare funding and campaign finance,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT71,PF-S71-01;PF-S71-02;PF-S71-03
+EVT,EVT72,Anti-abortion programs: public service funding and PACs,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT72,PF-S72-01;PF-S72-02;PF-S72-03
+EVT,EVT73,Abortion-related foreign aid eligibility,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT73,PF-S73-01
+EVT,EVT74,Energy subsidies across technologies and administrations,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT74,PF-S74-01
+EVT,EVT75,Affordable housing: tax-credit oversight and Florida fraud,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT75,PF-S75-01;PF-S75-02;PF-S75-03
+EVT,EVT76,Education choice: charter school finance and enforcement,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT76,PF-S76-01;PF-S76-02
+EVT,EVT77,Carbon credits: CQC Impact Investors LLC,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT77,PF-S77-01;PF-S77-02
+EVT,EVT78,Faith-based social services and grant accountability,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT78,PF-S78-01;PF-S78-02;PF-S78-03
+EVT,EVT79,Broadband subsidies and overlapping funding programs,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT79,PF-S79-01;PF-S79-02;PF-S79-03
+EVT,EVT80,FirstEnergy: political nonprofits and the Ohio nuclear bailout,INTEGRITY_ENFORCEMENT,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT80,PF-S80-01;PF-S80-02;PF-S80-03;PF-S80-04
+EVT,EVT81,Renewable fuel subsidies: the Washakie fraud,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT81,PF-S81-01
+EVT,EVT82,Homelessness spending: measurement gaps and named fraud,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT82,PF-S82-01;PF-S82-02
+EVT,EVT83,Child nutrition: Feeding Our Future,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT83,PF-S83-01;PF-S83-02;PF-S83-03
+EVT,EVT84,Border construction: emergency authority and contract competition,CRISIS_WAR,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT84,PF-S84-01;PF-S84-02;PF-S84-03
+EVT,EVT85,Asset forfeiture: institutional financial incentives,MARKET_RULES,F01 F02 F03,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT85,PF-S85-01;PF-S85-02;PF-S85-03;PF-S85-04
+EVT,EVT86,Clean-energy grant cancellations: oversight of reversals,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT86,PF-S86-01
+EVT,EVT87,Public pension funds: political influence and investment fees,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT87,RF-S87-01
+EVT,EVT88,Municipal bond investments: Wall Street bid-rigging,PUBLIC_FINANCE_RISK,A06,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT88,RF-S88-01;RF-S88-02
+EVT,EVT89,Opportunity Zones: private investment and tax incentives,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT89,RF-S89-01
+EVT,EVT90,Professional sports stadiums: private businesses and public subsidies,PUBLIC_FINANCE_RISK,A06,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT90,RF-S90-01
+EVT,EVT91,Tobacco settlements: public health and bond financing,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT91,RF-S91-01
+EVT,EVT92,Pharmacy benefit managers: prescription pricing and intermediary revenue,RECURRING_SERVICES,B12,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT92,RF-S92-01
+EVT,EVT93,The 340B drug discount program: healthcare margins and oversight,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT93,RF-S93-01;RF-S93-02
+EVT,EVT94,Nonprofit hospitals: tax exemptions and community benefits,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT94,RF-S94-01
+EVT,EVT95,Medicaid: provider taxes and state-directed payments,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT95,RF-S95-01
+EVT,EVT96,Nursing homes: layered ownership and public reimbursement,RECURRING_SERVICES,B12,comparison or extension,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT96,RF-S96-01;RF-S96-02
+EVT,EVT97,For-profit colleges: federal student loans and private revenue,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT97,RF-S97-01;RF-S97-02;RF-S97-03
+EVT,EVT98,Private-school vouchers: public funding and accountability,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT98,RF-S98-01
+EVT,EVT99,Tax preparation: private revenue from compulsory public obligations,RECURRING_SERVICES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT99,RF-S99-01;RF-S99-02
+EVT,EVT100,The sugar industry: government protection and consumer costs,MARKET_RULES,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT100,RF-S100-01
+EVT,EVT101,National Flood Insurance Program: public risk and private compensation,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT101,RF-S101-01;RF-S101-02
+EVT,EVT102,Export-Import Bank: public credit supporting private exporters,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT102,RF-S102-01;RF-S102-02;RF-S102-03
+EVT,EVT103,Fannie Mae and Freddie Mac: government support and shareholder interests,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT103,RF-S103-01;RF-S103-02
+EVT,EVT104,Credit-rating agencies: financial conflicts before the 2008 crisis,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT104,RF-S104-01
+EVT,EVT105,EB-5 investor immigration: private financing and public oversight,PUBLIC_FINANCE_RISK,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT105,RF-S105-01;RF-S105-02
+EVT,EVT106,Commonwealth Edison: utility profits and legislative corruption,INTEGRITY_ENFORCEMENT,,index only,https://prisonrecords.github.io/Map/political-events/all-cases/index.html#EVT106,RF-S106-01;RF-S106-02;RF-S106-03;RF-S106-04
+W,W01,Iraq was discussed on the day of the attacks,War companion,A01 I01,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-1,commission notes planning
+W,W02,Who would control the oil proceeds after Saddam Hussein?,War companion,I01 I02 I03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-2,november planning
+W,W03,What Congress required Bush to certify,War companion,I02,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-3,law bush
+W,W04,Iraq • Who could spend the proceeds,War companion,I04 B03 B04,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-4,un account
+W,W05,The contractor connection • $1.4 billion allocated,War companion,I04 I05 B01 B04 B11 V06,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-5,gao sigir
+W,W06,Iran • The oil target preceded the war,War companion,H01 L04,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-6,nspm iranwar
+W,W07,Permission to sell changed in sixteen days,War companion,L04,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-7,gl title
+W,W08,"Trump on Iraq, Iran and Venezuela",War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-8,cia ft
+W,W09,Iraq • Guilty plea,War companion,L01,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-9,iraq
+W,W10,Libya • Trading permission before Gaddafi fell,War companion,L02,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-10,libya libyarule
+W,W11,Iran • One historic cargo,War companion,L04,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-11,iran
+W,W12,Venezuela • Who selected the trader,War companion,L03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-12,ven hassan
+W,W13,What the publisher alleged,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-13,flynt tape
+W,W14,Two commissioned articles with a payment dispute,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-14,agee papers
+W,W15,The link after 9/11 was the publisher,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-15,grenada afghan
+W,W16,Venezuela • What the account held,War companion,V01,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-16,ledger crs
+W,W17,Three returned payments still count in the total,War companion,V03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-17,ledger
+W,W18,"Who checked the $18,175,707 payment to KPMG?",War companion,V04,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-18,inq ledger crs
+W,W19,Ian Taylor and two oil deals,War companion,L01 L02,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-19,wire libpay libpol ftn
+W,W20,Iran • Advance financing against future exports,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-20,pre pres
+W,W21,Venezuela’s two early traders both have Petrobras cases,War companion,L03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-21,vitbr trabr traders
+W,W22,Iraq • The award fees actually paid,War companion,I05 B01 B02,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-22,kbr
+W,W23,The Rebel • The writers recovered money,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-23,nwu
+W,W24,Who chose KPMG and who paid?,War companion,V04,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-24,ref_sam ref_pdf ref_led
+W,W25,Two traders account for most deposits,War companion,L03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-25,ref_nyt ref_led ref_gold
+W,W26,Two buyers and a measurable spread,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-26,ref_cargo
+W,W27,From Vitol to the Energy Secretary’s advisory board,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-27,ref_r ref_doe ref_sen
+W,W28,The same traders received 49.675 million barrels in US exchange awards,War companion,L03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-28,ref_spr ref_end sheets
+W,W29,War in Iran changed the market for Iraqi oil,War companion,L04,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-29,ref_iraq ref_baker
+W,W30,Iran • Four suppliers identified in an SEC filing,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-30,ref_sec ref_pre
+W,W31,The cash records continue beyond the public table,War companion,V02,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-31,ref_led cashdata
+W,W32,Numisma Bank supplies dollars in Libya and Venezuela,War companion,V02,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-32,ref_lib ref_bank ref_led
+W,W33,The lawyers negotiating oil contracts,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-33,ref_green ref_led
+W,W34,Medical suppliers • A shipment four days before payment,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-34,ref_led mexrep ref_pan ref_im
+W,W35,Iraqi oil • Access was on the agenda before the invasion,War companion,I03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-35,ref_bush ref_uk ref_bp
+W,W36,The next government and the oil agreements,War companion,V05,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-36,ref_ru
+W,W37,The magazine investigated a murder tied to its publisher’s security staff,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-37,run verdict pressjury
+W,W38,A second death and a disputed account,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-38,run pw
+W,W39,Who gave the shutdown order?,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-39,run ray court84 family
+W,W40,The death certificate and the autopsy were separate records,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-40,run fbi84 vice21
+W,W41,The disputed million-dollar check,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-41,isaac ga pw
+W,W42,One security chief appears in three disputes,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-42,run flynt civil award89 verdict pw
+W,W43,What the Radin jury heard and what the court restricted,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-43,trial28 correct pw
+W,W44,Cover dates cannot date the shutdown order,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-44,run court84 ohair family appoint ray
+W,W45,The video aired 22 days before the reported check date,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-45,video23 smith83 audio28 isaac
+W,W46,What the source wanted from the FBI,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-46,fbimarch fbi84
+W,W47,Stopping payment and presenting the check were different events,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-47,stop83 isaac checkga entity obit83
+W,W48,Rider appears twice in the story behind one issue,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-48,meet83 run civil verdict
+W,W49,Seven appearances of an expiring promotion,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-49,run houseads
+W,W50,The title survived the last archived issue,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-50,mark84 marklist appeal6 family
+W,W51,Who was supposed to receive the message?,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-51,call28 obit83 mark84
+W,W52,What Novel reportedly offered,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-52,novelissue run call28
+W,W53,Two judges and two reasons for contempt,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-53,audio28 run court84 ray
+W,W54,The anonymous appeal had a real donation address,War companion,,index only,https://prisonrecords.github.io/Map/war-finance/index.html#record-54,admemo adbrief adcomplaint advote run
+W,W55,The Iran war drew on existing accounts,War companion,L04,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-55,ig26
+W,W56,Trafigura booked an obligation to return the oil,War companion,L03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-56,sheets ref_spr reserve26 fy26
+W,W57,Declared dividends and cash paid differ by $4.8901 billion,War companion,L03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-57,cash26 reserve26 fy26
+W,W58,Who controls the parent and who receives the cash?,War companion,L03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-58,parent26 cash26
+W,W59,One unnamed payer and 43 alleged transfers,War companion,L04,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-59,wire26 seize26
+W,W60,Treasury connects Iran and Venezuela through a named operator,War companion,F01 F03,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-60,link26
+W,W61,Two billion barrels and $35 billion measure different things,War companion,L04,comparison or extension,https://prisonrecords.github.io/Map/war-finance/index.html#record-61,gulf26 zero26 dec1026

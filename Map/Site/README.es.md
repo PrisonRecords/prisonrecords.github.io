@@ -4,7 +4,7 @@
 
 **¿Cómo puede una prisión declarar un déficit mientras sus dueños reciben millones?** La respuesta empieza con los contratos y las cuentas empresariales. Sigue el dinero desde la detención hasta las contrataciones de emergencia, aportaciones políticas, guerras y petróleo. La investigación examina qué explican los intereses económicos sobre las decisiones públicas y contrasta esa pregunta con documentos reales.
 
-[106 casos](https://prisonrecords.github.io/Map/political-events/all-cases/index.html) · [Guerra y petróleo](https://prisonrecords.github.io/Map/war-finance/es.html) · [Mapa](https://prisonrecords.github.io/Map/map.html) · [Cuaderno](https://prisonrecords.github.io/Trilium/index.html) · [Archivo de gráficos](https://prisonrecords.github.io/Map/visual-history/es.html) · [English](https://prisonrecords.github.io/)
+[Cómo se movió el dinero](https://prisonrecords.github.io/Map/money-trails/es.html) · [106 casos](https://prisonrecords.github.io/Map/political-events/all-cases/index.html) · [Guerra y petróleo](https://prisonrecords.github.io/Map/war-finance/es.html) · [Mapa](https://prisonrecords.github.io/Map/map.html) · [Cuaderno](https://prisonrecords.github.io/Trilium/index.html) · [Archivo de gráficos](https://prisonrecords.github.io/Map/visual-history/es.html) · [English](https://prisonrecords.github.io/)
 
 ## 1. Crece el mercado de detención
 
@@ -75,6 +75,8 @@ Las clasificaciones proceden de un archivo procesado de USAspending; declaracion
 
 ## 6. ¿Quién puede ver las cuentas privadas?
 
+**El proveedor pertenecía al vendedor.** Supreme Foodservice usó una intermediaria propia para inflar precios en Afganistán. Al pedir las facturas originales, bajaron algunos precios. Dos empresas se declararon culpables. Para hacer la misma verificación en Luisiana se necesitan las facturas de las obras, los destinatarios y los dueños de cada empresa. [Compara el fraude de $48 millones con la pregunta abierta en Camp J](https://prisonrecords.github.io/Map/money-trails/es.html#pair01)
+
 Un registro estatal identifica al contratista. No necesariamente muestra proveedores, cargos entre empresas, devolución de préstamos o distribuciones a dueños. En Camp 57 el acuerdo exige facturas detalladas; faltaban en los documentos entregados para los diez pagos identificados.
 
 La misma pregunta se aplica a conflictos y sanciones. El registro ético del secretario de Comercio Lutnick enumera 745 entidades o puestos. El cruce por nombre exacto identificó $883,589.50 en obligaciones netas posteriores al nombramiento a empresas coincidentes. Deben leerse la exención limitada y desinversión declaradas junto con esas adjudicaciones. En otro caso acreditado, las declaraciones de culpabilidad de Druyun y Sears demostraron influencia de favores laborales en decisiones de compra; el acuerdo combinado de Boeing fue de $615M.
@@ -84,6 +86,10 @@ La ley de auditoría de Luisiana permite sanciones discrecionales. En una audien
 **Registros:** [Límites de divulgación](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/Reporting%20boundaries%20and%20rule%20changes%20-%2020261209/Economic-benefit%20verification%20gap/index.html) · [Adjudicaciones y exenciones Lutnick](https://prisonrecords.github.io/Law/Federal%20executive/Secretary%20of%20Commerce%20-%20Howard%20Lutnick/Public%20disclosures/Corporate%20clusters%20and%20ethics%20records/Resignation%20and%20federal%20award%20crosswalk%20-%2020261209/index.html) · [Resultados de auditoría y sanciones](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Audit%20findings%20versus%20actual%20enforcement/Correction%20versus%20accountability%20-%2020261209/index.html) · [Caso Boeing](https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT54)
 
 ## 7. ¿Guerra por dinero? Registros petroleros y de contratistas
+
+**Dos empleados de KBR. Dos guerras. Dos declaraciones de culpabilidad.** Anthony Martin aceptó un anticipo de $10,000 en una trama de subcontratos para Irak. Según Justicia, otra comisión ilegal prometida quedó incluida en el precio pagado por el ejército. En Afganistán, Daniel Freeman recibió unos $200,000 de representantes de empresas que ganaron subcontratos. [Consulta los dos casos y el fallo que marcó un límite](https://prisonrecords.github.io/Map/money-trails/es.html#pair02)
+
+[Financiación del 11-S](https://prisonrecords.github.io/Map/money-trails/es.html#A01) · [Planes sobre Irak](https://prisonrecords.github.io/Map/money-trails/es.html#I01) · [Ganancias de Halliburton](https://prisonrecords.github.io/Map/money-trails/es.html#B17) · [Irán en 1953](https://prisonrecords.github.io/Map/money-trails/es.html#H01) · [Guatemala](https://prisonrecords.github.io/Map/money-trails/es.html#H02) · [Chile](https://prisonrecords.github.io/Map/money-trails/es.html#H03) · [Irán-Contra](https://prisonrecords.github.io/Map/money-trails/es.html#H04) · [Orden de KPMG](https://prisonrecords.github.io/Map/money-trails/es.html#V04)
 
 Tras el 11-S, los seguros de los arrendatarios del complejo principal WTC sumaron $4.58B en pagos hasta julio de 2007; el contrato informático inicial de TSA con Unisys tenía un tope de $1B. Seguros y contratos de seguridad eran vías distintas.
 
@@ -106,6 +112,8 @@ La cuestión financiera no es solo quién vendió servicios tras empezar las gue
 **Registros:** [Decisiones previas y nuevos registros petroleros](https://prisonrecords.github.io/Map/war-finance/index.html) · [Auditoría de KBR](https://www.gao.gov/assets/gao-07-839.pdf) · [Intereses oficiales en Irak](https://prisonrecords.github.io/Map/financial-history/topics/war_interests/index.html) · [Intereses financieros Irán](https://prisonrecords.github.io/Map/financial-history/topics/iran_finances/index.html) · [Consecuencias financieras 11-S](https://prisonrecords.github.io/Map/financial-history/topics/wtc_finances/index.html)
 
 ## 8. Cambio de gobierno: control de ingresos petroleros y pagos a intermediarios
+
+**Un depósito permite verificar cuánto llegó.** Cuatro casos de petróleo iraní coinciden con depósitos por $123,471,141.95 en el fondo estadounidense para víctimas del terrorismo de Estado. En otro caso, acreedores del 11-S reclamaron derechos sobre un buque con crudo venezolano. El fallo del 8 de diciembre no les adjudicó fondos. [Ver los cuatro depósitos y el litigio del buque](https://prisonrecords.github.io/Map/money-trails/es.html#pair04)
 
 **Libia, 2011:** En abril, antes de caer Gadafi, el Tesoro nombró a Qatar Petroleum y Vitol en una licencia para comercio petrolero con la oposición. En diciembre se permitió el acceso a más de $30B en activos libios.
 

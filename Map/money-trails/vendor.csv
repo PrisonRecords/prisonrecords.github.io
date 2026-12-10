@@ -1,0 +1,39 @@
+﻿row,page,date,payee,sector,subset,usd_cents,status,origin
+1,45,2026-03-06,Banco Central de la Republica Argentina,Financial Institutions,,3171887,no return flag,ref_led Fig 25
+2,45,2026-03-06,Banco Central de Reserva del Peru,Financial Institutions,,6973827,no return flag,ref_led Fig 25
+3,45,2026-03-06,Central Bank of Trinidad and Tobago,Financial Institutions,,22500000,no return flag,ref_led Fig 25
+4,45,2026-03-06,Centro de Estudios Monetarios,Financial Institutions,,42158700,no return flag,ref_led Fig 25
+5,45,2026-03-06,SWIFT,Technology & Professional Services,,169205,returned,ref_led Fig 25
+6,45,2026-03-06,Veridos,Technology & Professional Services,,263299584,returned,ref_led Fig 25
+7,45,2026-03-23,Argus Media,Business & Administrative Services,,6090000,returned,ref_led Fig 25
+8,46,2026-03-23,Landsteiner Scientific,Healthcare & Pharmaceutical,,2614093190,no return flag,ref_led Fig 25
+9,46,2026-03-23,Landsteiner Scientific,Healthcare & Pharmaceutical,,17600000,no return flag,ref_led Fig 25
+10,46,2026-03-23,Northpoint Drilling Systems,"Energy, Mining & Utilities",,158634000,no return flag,ref_led Fig 25
+11,46,2026-03-23,Servicios Petroleros Del Sur,"Energy, Mining & Utilities",,840852500,no return flag,ref_led Fig 25
+12,46,2026-04-07,Seijiro Yazawa Iwai Ind.,"Energy, Mining & Utilities",,1218759435,no return flag,ref_led Fig 25
+13,46,2026-04-10,KPMG LLP,Business & Administrative Services,Advisory and limited assurance,1817570700,no return flag,ref_led Fig 25
+14,46,2026-05-21,"Singularity Tech Pharma, Corp. (SINTEC)",Healthcare & Pharmaceutical,,1084029942,no return flag,ref_led Fig 25
+15,46,2026-06-01,Energy Solutions CA,"Energy, Mining & Utilities",,496841272,no return flag,ref_led Fig 25
+16,46,2026-06-12,Pan American Health Organization (PAHO),Healthcare & Pharmaceutical,,872260552,no return flag,ref_led Fig 25
+17,46,2026-07-01,Moneycorp,Business & Administrative Services,Cash distribution,120000000,no return flag,ref_led Fig 25
+18,46,2026-07-08,Numisma,Business & Administrative Services,Cash distribution,94850000,no return flag,ref_led Fig 25
+19,46,2026-07-09,One Street Commercial Properties,Construction & Real Estate,,120000000,no return flag,ref_led Fig 25
+20,46,2026-07-20,BCG Finance Systems,Technology & Professional Services,,20150000,no return flag,ref_led Fig 25
+21,46,2026-07-24,Numisma,Business & Administrative Services,Cash distribution,98841600,no return flag,ref_led Fig 25
+22,46,2026-07-31,Greenberg Traurig LLP,Business & Administrative Services,Legal services,200000000,no return flag,ref_led Fig 25
+23,46,2026-08-07,Glencore,Industrial / Manufacturing,,96000000,no return flag,ref_led Fig 25
+24,46,2026-08-18,Energy Solutions CA,"Energy, Mining & Utilities",,331227515,no return flag,ref_led Fig 25
+25,46,2026-08-20,Moneycorp,Business & Administrative Services,Cash distribution,120000000,no return flag,ref_led Fig 25
+26,46,2026-08-25,BDO,Business & Administrative Services,Advisory and limited assurance,15500000,no return flag,ref_led Fig 25
+27,46,2026-09-02,Circle,Business & Administrative Services,,10000,no return flag,ref_led Fig 25
+28,47,2026-09-03,Greenberg Traurig LLP,Business & Administrative Services,Legal services,300000000,no return flag,ref_led Fig 25
+29,47,2026-09-03,Misión Permanente de Venezuela en la ONU,Construction & Real Estate,,16643520,no return flag,ref_led Fig 25
+30,47,2026-09-04,Argus Media,Business & Administrative Services,,129647184,no return flag,ref_led Fig 25
+31,47,2026-09-09,Center for Latin American Monetary Studies (CEMLA),Financial Institutions,,84317400,no return flag,ref_led Fig 25
+32,47,2026-09-09,Veridos,Technology & Professional Services,,258641888,no return flag,ref_led Fig 25
+33,47,2026-09-14,Grupo de Acción Financiera del Caribe (GAFIC) / Caribbean Financial Action Task Force (CFATF),Financial Institutions,,10500000,no return flag,ref_led Fig 25
+34,47,2026-09-16,Numisma,Business & Administrative Services,Cash distribution,83000000,no return flag,ref_led Fig 25
+35,47,2026-09-17,XO Aviation,Transportation & Logistics,Cash distribution,12331995,no return flag,ref_led Fig 25
+36,47,2026-09-18,"Topsoe, Inc.","Energy, Mining & Utilities",,517186430,no return flag,ref_led Fig 25
+37,47,2026-09-21,Allbe Enterprises,Healthcare & Pharmaceutical,,1155441489,no return flag,ref_led Fig 25
+38,47,2026-09-25,INEO Energy & Systems,"Energy, Mining & Utilities",,62111008,no return flag,ref_led Fig 25

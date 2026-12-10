@@ -1,5 +1,7 @@
 # Iraq and Iran. Who controlled the oil money?
 
+[How the money moved](https://prisonrecords.github.io/Map/money-trails/index.html) · [Cómo se movió el dinero](https://prisonrecords.github.io/Map/money-trails/es.html) · [48 summaries and original sources](https://prisonrecords.github.io/Map/money-trails/index.html#files)
+
 [Latest evidence](#iran-war-costs-and-the-oil-accounts) · [Seven US reserve awards](reserve-awards.json)
 
 [38 vendor payments](vendor-payments.json) · [English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)

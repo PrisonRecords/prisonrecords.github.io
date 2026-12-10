@@ -1,5 +1,7 @@
 # Map
 
+[How the money moved](https://prisonrecords.github.io/Map/money-trails/index.html) · [Cómo se movió el dinero](https://prisonrecords.github.io/Map/money-trails/es.html) · [48 summaries and original sources](https://prisonrecords.github.io/Map/money-trails/index.html#files)
+
 [Start with the two detention cases](https://prisonrecords.github.io/) or [browse the comparative studies](comparative-studies/index.html).
 
 Start with one parish or one named relationship. Open its citation, check the date and page, then record your decision in a copy of the review sheet.
