@@ -4,6 +4,64 @@
 
 The new order concerns **who can perform the Attorney General’s duties**. Section 2(a) places a qualified principal deputy into a vacant listed official’s place **in that AG succession list**. It does not itself appoint that person as the permanent head of Antitrust or transfer Antitrust’s cases. The separate staffing directive is where the immediate enforcement-capacity concern lies. [DOJ-C001–003, C016–025; [December 9 order](https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/), §§1–3.]
 
+## NVIDIA, the White House and the Antitrust workload
+
+December 10, 2026 · A company payment connects the Groq deal to a firm in which two Trump family members disclosed stakes. A separate board disclosure documents White House involvement in Jensen Huang’s return. The staffing question turns on who worked on Groq and what happened to their cases after December 7.
+
+### 2026-04-06 · Groq to Dominari Holdings
+
+Dominari reports a $58,000 distribution from the NVIDIA licensing deal on a $25,000 investment agreed in July 2024 through Dominari Master SPV LLC Series XII. Its Groq shares were sold in the transaction. One receipt described twice. The filing identifies a corporate recipient. It gives no personal distribution to a Trump family member.
+
+[Dominari Holdings Q3 Form 10-Q · Note 5](https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm)
+
+### 2026-09-10 · DOJ scrutiny of the Groq deal
+
+Bloomberg reported that DOJ was examining whether NVIDIA structured a $20 billion Groq license to avoid antitrust review. Groq executives joined NVIDIA while Groq remained independent. No public assignment sheet, disposition or December staffing change for this inquiry was located.
+
+[Bloomberg Law · NVIDIA and Groq](https://news.bloomberglaw.com/antitrust/doj-probes-nvidias-license-deal-with-groq-on-antitrust-concerns)
+
+### 2026-09-14 · Donald J. Trump Jr.
+
+Donald J. Trump Jr. disclosed 1,398,414 Dominari shares (5.77%) after exercising 216,138 warrants on August 18. September holdings cannot be applied to the April distribution. Item 4(b) uses an inconsistent August date. The cover note and item 4(a) specify September 14.
+
+[Donald J. Trump Jr. · Schedule 13G](https://www.sec.gov/Archives/edgar/data/12239/000121390026100325/xslSCHEDULE_13G_X02/primary_doc.xml)
+
+### 2026-09-14 · Eric Trump
+
+Eric Trump disclosed 1,398,414 Dominari shares (5.77%) after exercising 216,138 warrants on August 18. September holdings cannot be applied to the April distribution.
+
+[Eric Trump · Schedule 13G](https://www.sec.gov/Archives/edgar/data/12239/000121390026100326/xslSCHEDULE_13G_X02/primary_doc.xml)
+
+### 2026-11-12 · Congressional preservation request
+
+Ron Wyden and Richard Neal asked Commerce to preserve records on chip sales and administration decisions. They cited reporting that Commerce suspended a Megaspeed inquiry following NVIDIA outreach. DOJ and Commerce described a handoff to criminal investigators. Neither account supplies the internal decision log showing which administrative work stopped or continued.
+
+[Wyden and Neal to Lutnick · preservation request](https://www.finance.senate.gov/wp-content/uploads/2026/11/11122026wydenneallettertolutnickonnvidia.pdf) · [DOJ and Commerce · Megaspeed investigation](https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation)
+
+### 2026-11-22 · White House contact with the board
+
+NVIDIA says its board accepted Jensen Huang’s resignation on November 11 and reinstated him on November 22. Senior White House staff conveyed assurances through outside counsel about legal evidence and national security. AP separately reported Trump pressed for his return. The filing names no staff member and identifies no instruction to prosecutors. The board cited its own assessment of Huang too.
+
+[NVIDIA Form 10-Q · Legal proceedings and risk factors](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) · [Associated Press · board pressure and congressional inquiry](https://apnews.com/article/80e060ae08258803638e588ab1c1a921)
+
+### 2026-12-07 · Antitrust lawyers assigned immigration cases
+
+CBS reports that Stanley Woodward directed civil Antitrust attorneys to take up to five active detention challenges each on a rolling basis. Antitrust went first in a broader plan. The leadership vacancy began February 13. The directive does not identify the Groq team or hours taken from its work.
+
+[CBS News — DOJ’s No. 3 orders antitrust lawyers to assist with immigration detention lawsuits](https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/) · [Bloomberg Law — DOJ Starts Habeas Surge by Assigning Cases to Antitrust Unit (2)](https://news.bloomberglaw.com/us-law-week/doj-starts-habeas-surge-by-redirecting-cases-to-antitrust-unit) · [GAO Federal Vacancies — Antitrust AAG vacancy 24819](https://www.gao.gov/fedvacancy/24819)
+
+### 2026-12-08 · Who prosecuted the chip diversion case
+
+DOJ named Southern District of New York prosecutors Juliana Murray, David Robles and Kevin Sullivan and National Security Division attorney Brett Ruff. The superseding indictment charges three individuals over alleged export violations. These are allegations. The named prosecution team is distinct from the reported Groq antitrust inquiry.
+
+[DOJ · superseding indictment and prosecution team](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) · [DOJ and Commerce · Megaspeed investigation](https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation)
+
+### 2026-12-09 · A consequential difference in DOJ titles
+
+The order lists National Security sixth, Antitrust tenth and the Southern District of New York fifteenth for acting Attorney General. Section 2 distinguishes duly appointed principal deputies from acting principal deputies. DOJ’s December 8 release calls M. Scott Proctor acting principal deputy. Its division page omits acting. An appointment instrument would resolve the title conflict. Neither title alone proves eligibility. No succession event or change of case control shown.
+
+[Providing an Order of Succession Within the Department of Justice — December 9, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/) · [DOJ · superseding indictment and prosecution team](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) · [DOJ National Security Division — current leadership](https://www.justice.gov/nsd)
+
 ## What happened, and when
 
 | Date | Evidence | What it establishes |

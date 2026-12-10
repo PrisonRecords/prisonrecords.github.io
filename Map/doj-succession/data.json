@@ -4,7 +4,8 @@
     "as_of": "2026-12-09 America/Denver",
     "research_rule": "Primary legal and occupancy sources; expressly attributed credible press for unavailable internal staffing memoranda",
     "question": "Test new succession mechanism, intentional vacancy, Antitrust rank, and claim that December7 reassignment created the only vacancy",
-    "source_capture": "Government originals preserved with SHA256. Copyright news kept as metadata and short attributed paraphrases only."
+    "source_capture": "Government originals preserved with SHA256. Copyright news kept as metadata and short attributed paraphrases only.",
+    "update": "2026-12-10 NVIDIA supplement. December 9 occupancy roster preserved as dated."
   },
   "claims": [
     {
@@ -788,6 +789,254 @@
       "locator": "read together: order §§1–3; FVRA §§3345–3346; OLC2018 p185n1; GAO24819; dated staffing report and biographies",
       "limits": "Do not turn absence of proven illicit motive into a claim that staffing changes are harmless. No causal link to a financial beneficiary has been established by this record.",
       "category": "legal_or_institutional_fact",
+      "source_id": "DOJ-S001",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
+      "source_title": "Providing an Order of Succession Within the Department of Justice — December 9, 2026",
+      "capture_sha256": "1920644553bed5d0804b73bb2b905efd0ee4971bb7b41504688b355948c629ab",
+      "document_date": "2026-12-09",
+      "source_class": "primary_government"
+    },
+    {
+      "id": "DOJ-C026",
+      "subject": "Groq to Dominari Holdings",
+      "claim": "Dominari reports a $58,000 distribution from the NVIDIA licensing deal on a $25,000 investment agreed in July 2024 through Dominari Master SPV LLC Series XII. Its Groq shares were sold in the transaction.",
+      "amount": 58000,
+      "currency": "USD",
+      "unit": "USD",
+      "period": "2026-04-06",
+      "measure": "distribution",
+      "status": "documented statement",
+      "source_ids": [
+        "DOJ-S065"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm"
+      ],
+      "locator": "Note 5, Series XII (Groq)",
+      "limits": "One receipt described twice. The filing identifies a corporate recipient. It gives no personal distribution to a Trump family member.",
+      "category": "NVIDIA and enforcement",
+      "source_id": "DOJ-S065",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm",
+      "source_title": "Dominari Holdings Q3 Form 10-Q · Note 5",
+      "capture_sha256": "",
+      "document_date": "2026-11",
+      "source_class": "issuer_filing"
+    },
+    {
+      "id": "DOJ-C027",
+      "subject": "DOJ scrutiny of the Groq deal",
+      "claim": "Bloomberg reported that DOJ was examining whether NVIDIA structured a $20 billion Groq license to avoid antitrust review. Groq executives joined NVIDIA while Groq remained independent.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "2026-09-10",
+      "measure": "",
+      "status": "reported",
+      "source_ids": [
+        "DOJ-S063"
+      ],
+      "source_urls": [
+        "https://news.bloomberglaw.com/antitrust/doj-probes-nvidias-license-deal-with-groq-on-antitrust-concerns"
+      ],
+      "locator": "Opening three paragraphs",
+      "limits": "No public assignment sheet, disposition or December staffing change for this inquiry was located.",
+      "category": "NVIDIA and enforcement",
+      "source_id": "DOJ-S063",
+      "source_url": "https://news.bloomberglaw.com/antitrust/doj-probes-nvidias-license-deal-with-groq-on-antitrust-concerns",
+      "source_title": "Bloomberg Law · NVIDIA and Groq",
+      "capture_sha256": "75801778fd3cf2592c5aca7885b8480540ff193b55928bd2c5f9ada7ddf98976",
+      "document_date": "2026-09-10",
+      "source_class": "reported"
+    },
+    {
+      "id": "DOJ-C028",
+      "subject": "Donald J. Trump Jr.",
+      "claim": "Donald J. Trump Jr. disclosed 1,398,414 Dominari shares (5.77%) after exercising 216,138 warrants on August 18.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "2026-09-14",
+      "measure": "",
+      "status": "documented statement",
+      "source_ids": [
+        "DOJ-S066"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/12239/000121390026100325/xslSCHEDULE_13G_X02/primary_doc.xml"
+      ],
+      "locator": "Cover note 1 and item 4(a), signed September 16",
+      "limits": "September holdings cannot be applied to the April distribution. Item 4(b) uses an inconsistent August date. The cover note and item 4(a) specify September 14.",
+      "category": "NVIDIA and enforcement",
+      "source_id": "DOJ-S066",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026100325/xslSCHEDULE_13G_X02/primary_doc.xml",
+      "source_title": "Donald J. Trump Jr. · Schedule 13G",
+      "capture_sha256": "",
+      "document_date": "2026-09-16",
+      "source_class": "ownership_filing"
+    },
+    {
+      "id": "DOJ-C029",
+      "subject": "Eric Trump",
+      "claim": "Eric Trump disclosed 1,398,414 Dominari shares (5.77%) after exercising 216,138 warrants on August 18.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "2026-09-14",
+      "measure": "",
+      "status": "documented statement",
+      "source_ids": [
+        "DOJ-S067"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/12239/000121390026100326/xslSCHEDULE_13G_X02/primary_doc.xml"
+      ],
+      "locator": "Cover note 1 and item 4(a), signed September 16",
+      "limits": "September holdings cannot be applied to the April distribution.",
+      "category": "NVIDIA and enforcement",
+      "source_id": "DOJ-S067",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026100326/xslSCHEDULE_13G_X02/primary_doc.xml",
+      "source_title": "Eric Trump · Schedule 13G",
+      "capture_sha256": "",
+      "document_date": "2026-09-16",
+      "source_class": "ownership_filing"
+    },
+    {
+      "id": "DOJ-C030",
+      "subject": "Congressional preservation request",
+      "claim": "Ron Wyden and Richard Neal asked Commerce to preserve records on chip sales and administration decisions. They cited reporting that Commerce suspended a Megaspeed inquiry following NVIDIA outreach.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "2026-11-12",
+      "measure": "",
+      "status": "documented statement",
+      "source_ids": [
+        "DOJ-S060",
+        "DOJ-S061"
+      ],
+      "source_urls": [
+        "https://www.finance.senate.gov/wp-content/uploads/2026/11/11122026wydenneallettertolutnickonnvidia.pdf",
+        "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+      ],
+      "locator": "Letter pp. 1–3 and joint statement opening paragraphs",
+      "limits": "DOJ and Commerce described a handoff to criminal investigators. Neither account supplies the internal decision log showing which administrative work stopped or continued.",
+      "category": "NVIDIA and enforcement",
+      "source_id": "DOJ-S060",
+      "source_url": "https://www.finance.senate.gov/wp-content/uploads/2026/11/11122026wydenneallettertolutnickonnvidia.pdf",
+      "source_title": "Wyden and Neal to Lutnick · preservation request",
+      "capture_sha256": "",
+      "document_date": "2026-11-12",
+      "source_class": "primary_government"
+    },
+    {
+      "id": "DOJ-C031",
+      "subject": "White House contact with the board",
+      "claim": "NVIDIA says its board accepted Jensen Huang’s resignation on November 11 and reinstated him on November 22. Senior White House staff conveyed assurances through outside counsel about legal evidence and national security. AP separately reported Trump pressed for his return.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "2026-11-22",
+      "measure": "",
+      "status": "documented statement",
+      "source_ids": [
+        "DOJ-S059",
+        "DOJ-S064"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "https://apnews.com/article/80e060ae08258803638e588ab1c1a921"
+      ],
+      "locator": "Risk factors, November 11 and 22 decisions. AP, December 10",
+      "limits": "The filing names no staff member and identifies no instruction to prosecutors. The board cited its own assessment of Huang too.",
+      "category": "NVIDIA and enforcement",
+      "source_id": "DOJ-S059",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source_title": "NVIDIA Form 10-Q · Legal proceedings and risk factors",
+      "capture_sha256": "",
+      "document_date": "2026-12-09",
+      "source_class": "issuer_filing"
+    },
+    {
+      "id": "DOJ-C032",
+      "subject": "Antitrust lawyers assigned immigration cases",
+      "claim": "CBS reports that Stanley Woodward directed civil Antitrust attorneys to take up to five active detention challenges each on a rolling basis. Antitrust went first in a broader plan.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "2026-12-07",
+      "measure": "",
+      "status": "documented statement",
+      "source_ids": [
+        "DOJ-S043",
+        "DOJ-S042",
+        "DOJ-S025"
+      ],
+      "source_urls": [
+        "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/",
+        "https://news.bloomberglaw.com/us-law-week/doj-starts-habeas-surge-by-redirecting-cases-to-antitrust-unit",
+        "https://www.gao.gov/fedvacancy/24819"
+      ],
+      "locator": "December 7 directive as reported, GAO 24819",
+      "limits": "The leadership vacancy began February 13. The directive does not identify the Groq team or hours taken from its work.",
+      "category": "NVIDIA and enforcement",
+      "source_id": "DOJ-S043",
+      "source_url": "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/",
+      "source_title": "CBS News — DOJ’s No. 3 orders antitrust lawyers to assist with immigration detention lawsuits",
+      "capture_sha256": null,
+      "document_date": "2026-12-07",
+      "source_class": "attributed_press_report_of_internal_memo"
+    },
+    {
+      "id": "DOJ-C033",
+      "subject": "Who prosecuted the chip diversion case",
+      "claim": "DOJ named Southern District of New York prosecutors Juliana Murray, David Robles and Kevin Sullivan and National Security Division attorney Brett Ruff. The superseding indictment charges three individuals over alleged export violations.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "2026-12-08",
+      "measure": "",
+      "status": "documented statement",
+      "source_ids": [
+        "DOJ-S062",
+        "DOJ-S061"
+      ],
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+        "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation"
+      ],
+      "locator": "Closing prosecution credits and charging paragraphs",
+      "limits": "These are allegations. The named prosecution team is distinct from the reported Groq antitrust inquiry.",
+      "category": "NVIDIA and enforcement",
+      "source_id": "DOJ-S062",
+      "source_url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "source_title": "DOJ · superseding indictment and prosecution team",
+      "capture_sha256": "3533f45b80fc48cc2eec299298cead273d2971877ff02ef6a6ed9d3a60a81caf",
+      "document_date": "2026-12-08",
+      "source_class": "primary_government"
+    },
+    {
+      "id": "DOJ-C034",
+      "subject": "A consequential difference in DOJ titles",
+      "claim": "The order lists National Security sixth, Antitrust tenth and the Southern District of New York fifteenth for acting Attorney General. Section 2 distinguishes duly appointed principal deputies from acting principal deputies. DOJ’s December 8 release calls M. Scott Proctor acting principal deputy. Its division page omits acting.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "2026-12-09",
+      "measure": "",
+      "status": "documented statement",
+      "source_ids": [
+        "DOJ-S001",
+        "DOJ-S062",
+        "DOJ-S032"
+      ],
+      "source_urls": [
+        "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
+        "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+        "https://www.justice.gov/nsd"
+      ],
+      "locator": "Sections 1(f), (j), (o) and 2. Proctor quotation and NSD leadership",
+      "limits": "An appointment instrument would resolve the title conflict. Neither title alone proves eligibility. No succession event or change of case control shown.",
+      "category": "NVIDIA and enforcement",
       "source_id": "DOJ-S001",
       "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
       "source_title": "Providing an Order of Succession Within the Department of Justice — December 9, 2026",
@@ -1997,6 +2246,195 @@
       "capture_id": "DOJ-S058",
       "source_id": "DOJ-S058",
       "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "DOJ-S059",
+      "source_id": "DOJ-S059",
+      "title": "NVIDIA Form 10-Q · Legal proceedings and risk factors",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "date": "2026-12-09",
+      "document_date": "2026-12-09",
+      "source_type": "issuer_filing",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": 403,
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "mime_type": "",
+      "capture_kind": "web excerpt",
+      "capture_id": "DOJ-S059-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S060",
+      "source_id": "DOJ-S060",
+      "title": "Wyden and Neal to Lutnick · preservation request",
+      "url": "https://www.finance.senate.gov/wp-content/uploads/2026/11/11122026wydenneallettertolutnickonnvidia.pdf",
+      "date": "2026-11-12",
+      "document_date": "2026-11-12",
+      "source_type": "primary_government",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": 403,
+      "final_url": "https://www.finance.senate.gov/wp-content/uploads/2026/11/11122026wydenneallettertolutnickonnvidia.pdf",
+      "mime_type": "",
+      "capture_kind": "web excerpt",
+      "capture_id": "DOJ-S060-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S061",
+      "source_id": "DOJ-S061",
+      "title": "DOJ and Commerce · Megaspeed investigation",
+      "url": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+      "date": "2026-11-17",
+      "document_date": "2026-11-17",
+      "source_type": "primary_government",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "downloaded",
+      "access_status": "captured",
+      "sha256": "817c974ecf834a7b71314b0b4df59526f07e47505226c2e94cef82a9af5b2634",
+      "bytes": 92045,
+      "http_status": 200,
+      "final_url": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+      "mime_type": "text/html; charset=UTF-8",
+      "capture_kind": "original",
+      "capture_id": "DOJ-S061-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S062",
+      "source_id": "DOJ-S062",
+      "title": "DOJ · superseding indictment and prosecution team",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "date": "2026-12-08",
+      "document_date": "2026-12-08",
+      "source_type": "primary_government",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "downloaded",
+      "access_status": "captured",
+      "sha256": "3533f45b80fc48cc2eec299298cead273d2971877ff02ef6a6ed9d3a60a81caf",
+      "bytes": 104847,
+      "http_status": 200,
+      "final_url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "mime_type": "text/html; charset=UTF-8",
+      "capture_kind": "original",
+      "capture_id": "DOJ-S062-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S063",
+      "source_id": "DOJ-S063",
+      "title": "Bloomberg Law · NVIDIA and Groq",
+      "url": "https://news.bloomberglaw.com/antitrust/doj-probes-nvidias-license-deal-with-groq-on-antitrust-concerns",
+      "date": "2026-09-10",
+      "document_date": "2026-09-10",
+      "source_type": "reported",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "downloaded",
+      "access_status": "captured",
+      "sha256": "75801778fd3cf2592c5aca7885b8480540ff193b55928bd2c5f9ada7ddf98976",
+      "bytes": 126396,
+      "http_status": 200,
+      "final_url": "https://news.bloomberglaw.com/antitrust/doj-probes-nvidias-license-deal-with-groq-on-antitrust-concerns",
+      "mime_type": "text/html",
+      "capture_kind": "original",
+      "capture_id": "DOJ-S063-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S064",
+      "source_id": "DOJ-S064",
+      "title": "Associated Press · board pressure and congressional inquiry",
+      "url": "https://apnews.com/article/80e060ae08258803638e588ab1c1a921",
+      "date": "2026-12-10",
+      "document_date": "2026-12-10",
+      "source_type": "reported",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": 403,
+      "final_url": "https://apnews.com/article/80e060ae08258803638e588ab1c1a921",
+      "mime_type": "",
+      "capture_kind": "web excerpt",
+      "capture_id": "DOJ-S064-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S065",
+      "source_id": "DOJ-S065",
+      "capture_id": "DOJ-S065-20261210",
+      "url": "https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm",
+      "title": "Dominari Holdings Q3 Form 10-Q · Note 5",
+      "date": "2026-11",
+      "document_date": "2026-11",
+      "source_type": "issuer_filing",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "capture_kind": "web review",
+      "privacy_note": "Public filing",
+      "sha256": "",
+      "mime_type": "text/html",
+      "bytes": null,
+      "http_status": null
+    },
+    {
+      "id": "DOJ-S066",
+      "source_id": "DOJ-S066",
+      "capture_id": "DOJ-S066-20261210",
+      "url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026100325/xslSCHEDULE_13G_X02/primary_doc.xml",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026100325/xslSCHEDULE_13G_X02/primary_doc.xml",
+      "title": "Donald J. Trump Jr. · Schedule 13G",
+      "date": "2026-09-16",
+      "document_date": "2026-09-16",
+      "source_type": "ownership_filing",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "capture_kind": "web review",
+      "privacy_note": "Public filing",
+      "sha256": "",
+      "mime_type": "text/html",
+      "bytes": null,
+      "http_status": null
+    },
+    {
+      "id": "DOJ-S067",
+      "source_id": "DOJ-S067",
+      "capture_id": "DOJ-S067-20261210",
+      "url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026100326/xslSCHEDULE_13G_X02/primary_doc.xml",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026100326/xslSCHEDULE_13G_X02/primary_doc.xml",
+      "title": "Eric Trump · Schedule 13G",
+      "date": "2026-09-16",
+      "document_date": "2026-09-16",
+      "source_type": "ownership_filing",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "capture_kind": "web review",
+      "privacy_note": "Public filing",
+      "sha256": "",
+      "mime_type": "text/html",
+      "bytes": null,
+      "http_status": null
     }
   ],
   "relationships": [
@@ -2061,6 +2499,96 @@
         "DOJ-C022"
       ],
       "limits": "Separate concurrent HUD PAS office"
+    },
+    {
+      "from": "Groq",
+      "to": "Dominari Holdings",
+      "type": "licensing_distribution",
+      "period": "2026-04-06",
+      "claim_ids": [
+        "DOJ-C026"
+      ],
+      "limits": "One receipt described twice. The filing identifies a corporate recipient. It gives no personal distribution to a Trump family member."
+    },
+    {
+      "from": "DOJ",
+      "to": "NVIDIA–Groq transaction",
+      "type": "reported_antitrust_inquiry",
+      "period": "2026-09-10",
+      "claim_ids": [
+        "DOJ-C027"
+      ],
+      "limits": "No public assignment sheet, disposition or December staffing change for this inquiry was located."
+    },
+    {
+      "from": "Donald J. Trump Jr.",
+      "to": "Dominari Holdings",
+      "type": "reported_beneficial_ownership",
+      "period": "2026-09-14",
+      "claim_ids": [
+        "DOJ-C028"
+      ],
+      "limits": "September holdings cannot be applied to the April distribution. Item 4(b) uses an inconsistent August date. The cover note and item 4(a) specify September 14."
+    },
+    {
+      "from": "Eric Trump",
+      "to": "Dominari Holdings",
+      "type": "reported_beneficial_ownership",
+      "period": "2026-09-14",
+      "claim_ids": [
+        "DOJ-C029"
+      ],
+      "limits": "September holdings cannot be applied to the April distribution."
+    },
+    {
+      "from": "Wyden and Neal",
+      "to": "Commerce Department",
+      "type": "preservation_request",
+      "period": "2026-11-12",
+      "claim_ids": [
+        "DOJ-C030"
+      ],
+      "limits": "DOJ and Commerce described a handoff to criminal investigators. Neither account supplies the internal decision log showing which administrative work stopped or continued."
+    },
+    {
+      "from": "Senior White House staff",
+      "to": "NVIDIA board via outside counsel",
+      "type": "assurances",
+      "period": "2026-11-22",
+      "claim_ids": [
+        "DOJ-C031"
+      ],
+      "limits": "The filing names no staff member and identifies no instruction to prosecutors. The board cited its own assessment of Huang too."
+    },
+    {
+      "from": "Stanley Woodward",
+      "to": "Civil Antitrust attorneys",
+      "type": "additional_habeas_work",
+      "period": "2026-12-07",
+      "claim_ids": [
+        "DOJ-C032"
+      ],
+      "limits": "The leadership vacancy began February 13. The directive does not identify the Groq team or hours taken from its work."
+    },
+    {
+      "from": "SDNY and National Security Division",
+      "to": "United States v. Liaw et al.",
+      "type": "export_prosecution",
+      "period": "2026-12-08",
+      "claim_ids": [
+        "DOJ-C033"
+      ],
+      "limits": "These are allegations. The named prosecution team is distinct from the reported Groq antitrust inquiry."
+    },
+    {
+      "from": "December 9 order",
+      "to": "Acting Attorney General",
+      "type": "conditional_succession",
+      "period": "2026-12-09",
+      "claim_ids": [
+        "DOJ-C034"
+      ],
+      "limits": "An appointment instrument would resolve the title conflict. Neither title alone proves eligibility. No succession event or change of case control shown."
     }
   ],
   "occupancy_roster": [
@@ -2379,6 +2907,8 @@
     "No adjudication specifically upholding or invalidating the December9,2026 order was located in this same-day review; OLC interpretations are identified as executive-branch positions.",
     "GAO and public leadership pages can lag personnel changes; current snapshot is evidence of displayed status, not complete personnel certification.",
     "The new order’s omission of the old acting-U.S.-Attorney exclusion is a textual change, but it does not automatically establish that every acting U.S. Attorney is an eligible designated successor.",
-    "Applicable Antitrust funding restrictions, staff-hour allocation, reprogramming notices, budget execution and actual case effects remain necessary to test unlawful diversion, distinct from succession validity."
+    "Applicable Antitrust funding restrictions, staff-hour allocation, reprogramming notices, budget execution and actual case effects remain necessary to test unlawful diversion, distinct from succession validity.",
+    "Compare Groq staffing, hours, recusals, milestones and extensions before and after December 7 with similar investigations.",
+    "Obtain dated NSD appointment instruments and compare White House assurances with DOJ and Commerce advice, referral dates and closure records."
   ]
 }
