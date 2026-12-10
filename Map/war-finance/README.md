@@ -1,6 +1,6 @@
 # Iraq and Iran. Who controlled the oil money?
 
-[Latest evidence](#who-received-the-money) · [Seven US reserve awards](reserve-awards.json)
+[Latest evidence](#the-rebel-and-the-radin-case) · [Seven US reserve awards](reserve-awards.json)
 
 [38 vendor payments](vendor-payments.json) · [English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)
 
@@ -235,3 +235,23 @@ The November 2001 Pentagon notes proposed a recipient for future oil revenues. O
 Secretary of State Marco Rubio warned a future Venezuelan government against undoing US-negotiated oil deals. His remarks followed reports that an opposition adviser had raised possible renegotiation. The agreements’ duration, termination provisions and compensation terms determine how much latitude a successor government has.
 
 [axios.com](https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections)
+
+## The Rebel and the Radin case
+
+### The magazine investigated a murder tied to its publisher’s security staff
+
+Producer Roy Radin disappeared in May 1983, before publication began. The January 30, 1984 issue, page 55, carried The Roy Radin Mystery by Chris Martin and Don Ray. It published Michael Pascal’s response. A jury later convicted three former Flynt guards. William Mentzer and Alex Marti were convicted of first-degree murder for financial gain. Robert Lowe and Karen Greenberger were convicted of second-degree murder. Prosecutors cited a film deal and a dispute over stolen cash and drugs.
+
+[Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [People v. Greenberger · facts and testimony](https://caselaw.findlaw.com/court/ca-court-of-appeal/1122061.html) · [Los Angeles Times · July 23, 1991](https://www.latimes.com/archives/la-xpm-1991-07-23-mn-296-story.html)
+
+### A second death and a disputed account
+
+Security consultant Mitchell WerBell III died during the magazine’s run. Warren Hinckle profiled him in volume 2, issue 2, page 78. The Los Angeles Times reported a heart attack. In 1989 Michael Pascal testified that former security chief William Rider had described a killing to take control of WerBell’s business. The prosecutor discounted that account. The testimony does not establish homicide or a link to the shutdown.
+
+[Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [Los Angeles Times · June 30, 1989](https://www.latimes.com/archives/la-xpm-1989-06-30-me-2932-story.html)
+
+### Who gave the shutdown order?
+
+Contributing editor Don Ray recalled Jimmy Flynt seeking spending cuts, Larry resisting and Jimmy ordering closure once Larry lost telephone access in federal custody. Court records confirm Larry was held at Springfield until January 27. The last archived issue bears a February 27 date. Jimmy’s formal conservatorship followed in March. The phone incident and office order rest on Ray’s recollection. No cited record ties the order to the Radin story.
+
+[Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [Don Ray · 1997 recollection](https://donraystories.wordpress.com/2012/02/11/flynt-in-flashback-sf-bay-guardian-jan-15-1997/) · [Ninth Circuit · United States v. Flynt](https://law.justia.com/cases/federal/appellate-courts/F2/756/1352/162027/) · [Federal findings · ¶¶19–22](https://cases.justia.com/federal/district-courts/ohio/ohsdce/1%3A2009cv00913/135158/165/0.pdf#page=9)

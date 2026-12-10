@@ -178,7 +178,7 @@
       "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/cbcb8d769f0e4b35874ecc9d2cbbd229/download"
     ],
     "ref_led": [
-      "Custody report · archived text",
+      "thecatchengine.com",
       "https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/"
     ],
     "ref_nyt": [
@@ -242,12 +242,12 @@
       "https://importkey.com/i/allbe-enterprises-c-a"
     ],
     "ref_pan": [
-      "Panamá Emprende · SINTEC",
+      "panamaemprende.gob.pa",
       "https://www.panamaemprende.gob.pa/pdf-certificado/1124221/2"
     ],
     "ref_uk": [
-      "Iraq Inquiry · paras 573–577",
-      "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=464"
+      "assets.publishing.service.gov.uk",
+      "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf"
     ],
     "ref_ru": [
       "axios.com",
@@ -262,7 +262,7 @@
       "https://www.bankingdive.com/news/small-bank-receives-rare-conditional-fed-master-account-numisma/717125/"
     ],
     "ref_bp": [
-      "Rumaila · service contract",
+      "rumaila.iq",
       "https://rumaila.iq/english/about-us/our-partners/"
     ],
     "ref_bush": [
@@ -276,6 +276,34 @@
     "cashdata": [
       "Five banks · monthly data",
       "https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Map/war-finance/banknotes.json"
+    ],
+    "run": [
+      "Eight issues and introduction",
+      "https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23"
+    ],
+    "verdict": [
+      "People v. Greenberger · facts and testimony",
+      "https://caselaw.findlaw.com/court/ca-court-of-appeal/1122061.html"
+    ],
+    "ray": [
+      "Don Ray · 1997 recollection",
+      "https://donraystories.wordpress.com/2012/02/11/flynt-in-flashback-sf-bay-guardian-jan-15-1997/"
+    ],
+    "pressjury": [
+      "Los Angeles Times · July 23, 1991",
+      "https://www.latimes.com/archives/la-xpm-1991-07-23-mn-296-story.html"
+    ],
+    "pw": [
+      "Los Angeles Times · June 30, 1989",
+      "https://www.latimes.com/archives/la-xpm-1989-06-30-me-2932-story.html"
+    ],
+    "court84": [
+      "Ninth Circuit · United States v. Flynt",
+      "https://law.justia.com/cases/federal/appellate-courts/F2/756/1352/162027/"
+    ],
+    "family": [
+      "Federal findings · ¶¶19–22",
+      "https://cases.justia.com/federal/district-courts/ohio/ohsdce/1%3A2009cv00913/135158/165/0.pdf#page=9"
     ]
   },
   "records": [
@@ -679,6 +707,42 @@
       "es": "Marco Rubio advirtió a un futuro gobierno venezolano contra la revocación de acuerdos petroleros negociados por EE. UU. Un asesor opositor había planteado posibles renegociaciones. El plazo, las cláusulas de terminación y las indemnizaciones determinarán el margen de decisión del sucesor.",
       "sources": [
         "ref_ru"
+      ]
+    },
+    {
+      "date": "1983-05 / 1991-07",
+      "title": "The magazine investigated a murder tied to its publisher’s security staff",
+      "text": "Producer Roy Radin disappeared in May 1983, before publication began. The January 30, 1984 issue, page 55, carried The Roy Radin Mystery by Chris Martin and Don Ray. It published Michael Pascal’s response. A jury later convicted three former Flynt guards. William Mentzer and Alex Marti were convicted of first-degree murder for financial gain. Robert Lowe and Karen Greenberger were convicted of second-degree murder. Prosecutors cited a film deal and a dispute over stolen cash and drugs.",
+      "titulo": "La revista investigó un asesinato vinculado a la seguridad de su editor",
+      "es": "Roy Radin desapareció en mayo de 1983, antes del lanzamiento. El 30 de enero de 1984 Chris Martin y Don Ray publicaron la investigación en la página 55, incluida la respuesta de Michael Pascal. Tres antiguos guardaespaldas de Flynt fueron condenados. El jurado declaró a William Mentzer y Alex Marti culpables de asesinato en primer grado por beneficio económico y a Robert Lowe y Karen Greenberger de asesinato en segundo grado. La fiscalía señaló un negocio cinematográfico y un conflicto por dinero y drogas robados.",
+      "sources": [
+        "run",
+        "verdict",
+        "pressjury"
+      ]
+    },
+    {
+      "date": "1983-12 / 1989-06",
+      "title": "A second death and a disputed account",
+      "text": "Security consultant Mitchell WerBell III died during the magazine’s run. Warren Hinckle profiled him in volume 2, issue 2, page 78. The Los Angeles Times reported a heart attack. In 1989 Michael Pascal testified that former security chief William Rider had described a killing to take control of WerBell’s business. The prosecutor discounted that account. The testimony does not establish homicide or a link to the shutdown.",
+      "titulo": "Otra muerte y un testimonio discutido",
+      "es": "El consultor Mitchell WerBell III murió durante la publicación de la revista. Warren Hinckle lo retrató en el volumen 2, número 2, página 78. Los Angeles Times informó de un infarto. En 1989 Michael Pascal declaró que William Rider le había hablado de un asesinato para controlar el negocio de WerBell. El fiscal restó credibilidad al relato. Este testimonio no prueba homicidio ni un vínculo con el cierre.",
+      "sources": [
+        "run",
+        "pw"
+      ]
+    },
+    {
+      "date": "1984-01 / 03",
+      "title": "Who gave the shutdown order?",
+      "text": "Contributing editor Don Ray recalled Jimmy Flynt seeking spending cuts, Larry resisting and Jimmy ordering closure once Larry lost telephone access in federal custody. Court records confirm Larry was held at Springfield until January 27. The last archived issue bears a February 27 date. Jimmy’s formal conservatorship followed in March. The phone incident and office order rest on Ray’s recollection. No cited record ties the order to the Radin story.",
+      "titulo": "¿Quién ordenó el cierre?",
+      "es": "Don Ray recordó que Jimmy Flynt quería reducir gastos y Larry se oponía. Según Ray, Jimmy ordenó el cierre cuando Larry perdió acceso al teléfono bajo custodia federal. La justicia confirma su estancia en Springfield hasta el 27 de enero. La última edición archivada lleva fecha del 27 de febrero. El nombramiento judicial de Jimmy fue en marzo. El incidente telefónico y la orden proceden del testimonio de Ray. Falta un documento que vincule el cierre con el reportaje sobre Radin.",
+      "sources": [
+        "run",
+        "ray",
+        "court84",
+        "family"
       ]
     }
   ],
