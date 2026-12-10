@@ -1,0 +1,33 @@
+case_id,related_case,url,relationship
+EVT61,EVT62,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT62,thematic comparison; no common actor or coordinated conduct inferred
+EVT61,EVT68,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT68,thematic comparison; no common actor or coordinated conduct inferred
+EVT61,COVID financial benefits,https://prisonrecords.github.io/Map/covid-finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT61,War financial interests,https://prisonrecords.github.io/Map/financial-history/topics/war_interests/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT62,EVT61,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT61,thematic comparison; no common actor or coordinated conduct inferred
+EVT62,EVT68,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT68,thematic comparison; no common actor or coordinated conduct inferred
+EVT62,COVID financial benefits,https://prisonrecords.github.io/Map/covid-finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT63,EVT45,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT45,thematic comparison; no common actor or coordinated conduct inferred
+EVT63,EVT54,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT54,thematic comparison; no common actor or coordinated conduct inferred
+EVT63,EVT59,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT59,thematic comparison; no common actor or coordinated conduct inferred
+EVT63,COVID financial benefits,https://prisonrecords.github.io/Map/covid-finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT64,EVT65,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT65,thematic comparison; no common actor or coordinated conduct inferred
+EVT64,EVT67,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT67,thematic comparison; no common actor or coordinated conduct inferred
+EVT64,EVT59,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT59,thematic comparison; no common actor or coordinated conduct inferred
+EVT64,COVID financial benefits,https://prisonrecords.github.io/Map/covid-finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT65,EVT64,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT64,thematic comparison; no common actor or coordinated conduct inferred
+EVT65,EVT68,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT68,thematic comparison; no common actor or coordinated conduct inferred
+EVT65,COVID financial benefits,https://prisonrecords.github.io/Map/covid-finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT66,EVT61,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT61,thematic comparison; no common actor or coordinated conduct inferred
+EVT66,EVT62,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT62,thematic comparison; no common actor or coordinated conduct inferred
+EVT66,EVT68,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT68,thematic comparison; no common actor or coordinated conduct inferred
+EVT66,COVID financial benefits,https://prisonrecords.github.io/Map/covid-finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT67,EVT64,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT64,thematic comparison; no common actor or coordinated conduct inferred
+EVT67,EVT65,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT65,thematic comparison; no common actor or coordinated conduct inferred
+EVT67,EVT68,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT68,thematic comparison; no common actor or coordinated conduct inferred
+EVT67,COVID financial benefits,https://prisonrecords.github.io/Map/covid-finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT68,EVT61,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT61,thematic comparison; no common actor or coordinated conduct inferred
+EVT68,EVT62,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT62,thematic comparison; no common actor or coordinated conduct inferred
+EVT68,EVT65,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT65,thematic comparison; no common actor or coordinated conduct inferred
+EVT68,EVT66,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT66,thematic comparison; no common actor or coordinated conduct inferred
+EVT68,EVT67,https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT67,thematic comparison; no common actor or coordinated conduct inferred
+EVT68,COVID financial benefits,https://prisonrecords.github.io/Map/covid-finances/index.html,thematic comparison; no common actor or coordinated conduct inferred

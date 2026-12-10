@@ -32,3 +32,7 @@ The linked report includes the September 2008 Geithner waiver, the three Maiden 
 ## Enforcement and financial accountability — December 10, 2026
 
 [Cases 42–60: copyable summaries and supporting records](https://prisonrecords.github.io/Map/political-events/enforcement/index.html). 19 additional cases; earlier cases and the Federal Reserve supplement remain available.
+
+## Health emergencies and preparedness — December 10, 2026
+
+[Cases 61–68: copyable summaries and supporting records](https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html). 8 additional cases; earlier cases and the Federal Reserve supplement remain available.

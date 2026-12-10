@@ -14,6 +14,12 @@
 
 [Open the study](https://prisonrecords.github.io/Map/political-events/enforcement/index.html).
 
+## Health emergencies and preparedness
+
+8 additional cases (61–68), with copyable summaries, source receipts, quantified measures and unresolved records.
+
+[Open the study](https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html).
+
 ## Oil control and contractor payments
 
 Iraq oil revenues and Iran payment restrictions, with distinct contractor and personal-benefit measures.

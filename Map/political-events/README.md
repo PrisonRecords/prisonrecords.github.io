@@ -1,5 +1,7 @@
 # Political events and financial interests
 
+[Cases 61–68: health emergencies and preparedness](https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html) — 8 additional copyable summaries and records.
+
 [Cases 42–60: enforcement and financial accountability](https://prisonrecords.github.io/Map/political-events/enforcement/index.html) — 19 additional copyable summaries and records.
 
 Supplement · [The Federal Reserve: who got a seat at the table?](https://prisonrecords.github.io/Map/political-events/federal-reserve/index.html)

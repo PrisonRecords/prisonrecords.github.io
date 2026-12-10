@@ -1,15 +1,15 @@
 {
   "schema": "prisonrecords.public-notebook.v1",
-  "notes": 1397,
-  "previous_browser_notes": 1393,
-  "previous_index_notes": 1397,
+  "notes": 1400,
+  "previous_browser_notes": 1397,
+  "previous_index_notes": 1400,
   "added_index_notes": [],
   "existing_paths_preserved": true,
   "all_parents_resolve": true,
   "index_hashes_reconciled": [],
-  "input_index_sha256": "1b258092ac10c4e5b0f83040e0ec57d5e012562cb3701da389c75384e3fa8b63",
-  "index_sha256": "1b258092ac10c4e5b0f83040e0ec57d5e012562cb3701da389c75384e3fa8b63",
-  "html_sha256": "06fa6107add7e959340f237a9801b4603c4fea5764af944a74585086e412223c",
+  "input_index_sha256": "dc9e71dcae47606a45ca2ebe62071e16ac9664f314a33a6744cf6290b58268d4",
+  "index_sha256": "dc9e71dcae47606a45ca2ebe62071e16ac9664f314a33a6744cf6290b58268d4",
+  "html_sha256": "214835b62339c04d5fc3e01c7e7139b7c53ab42e2946b0888dd75e6479c790d8",
   "public_markdown_inputs": [
     {
       "path": "Trilium/LLCs/Contracting and related parties/Ethics obligations survive entity separation/README.md",
@@ -6953,8 +6953,8 @@
     },
     {
       "path": "Trilium/Pipeline/Political events and financial interests/README.md",
-      "sha256": "f72bf299f81576c360d0a6b3ade32d90b12f31cea4dd514bae43a7b76f33d936",
-      "bytes": 3768
+      "sha256": "3bcbc435cf7b02e4f6d758ad482b29859d79843558c7c4e368e352639dadc806",
+      "bytes": 4062
     },
     {
       "path": "Trilium/Pipeline/Political events and financial interests/Reagan-Clinton/README.md",
@@ -6995,6 +6995,21 @@
       "path": "Trilium/Pipeline/Political events and financial interests/Enforcement and financial accountability/Public programs/README.md",
       "sha256": "292cd9ce1e52bf94a3d918dc01f6f9aea766825d7cba85ef7976bcbff064094f",
       "bytes": 20484
+    },
+    {
+      "path": "Trilium/Pipeline/Political events and financial interests/Health emergencies and preparedness/README.md",
+      "sha256": "7ffc5db629093a3f9195f2f44ad2e7e9391dd0618ea51df136ac6163c34399e7",
+      "bytes": 1482
+    },
+    {
+      "path": "Trilium/Pipeline/Political events and financial interests/Health emergencies and preparedness/Influenza and preparedness/README.md",
+      "sha256": "9221a82df7af1240109079ebd8f234bf24546727c2d374041ca3cf2581fae643",
+      "bytes": 8608
+    },
+    {
+      "path": "Trilium/Pipeline/Political events and financial interests/Health emergencies and preparedness/Global health programs/README.md",
+      "sha256": "55d3efff7dcd39c9bd08ca178a9fb2632e0653b91734fc68118c49239be5ba68",
+      "bytes": 13172
     }
   ],
   "native_trilium": "Not modified by this public export builder"
