@@ -1,0 +1,214 @@
+lane,from,to,type,label,period,claim_ids,limits
+COVID companies and personal interests,National Institute of Allergy and Infectious Diseases (NIAID),University of Colorado Denver,financing,"Research awards: $378,524 and $364,649",FY2021–FY2022,"[""CF-C003"", ""CF-C004""]",
+COVID companies and personal interests,Charles Dinarello,University of Colorado Denver,service,Named principal investigator; institutional grants,FY2021–FY2022,"[""CF-C003"", ""CF-C004""]",
+COVID companies and personal interests,Charles Dinarello,Dan David Prize 2021,service,Named nominator; funded relationship corroborated,2020–2021,"[""CF-C005""]",
+COVID companies and personal interests,American Transparency v. HHS — September 2026 ruling,NIH inventor-payment disclosure,litigation,Individual amounts withheld under commercial confidentiality,2026-09-04,"[""CF-C001"", ""CF-C002""]",
+COVID companies and personal interests,Advanced Decision Vectors LLC,Moncef Slaoui,service,OWS consulting arrangement,2020,"[""CF-C006"", ""CF-C010""]",
+COVID companies and personal interests,Moncef Slaoui,GSK,disclosure,Retained interest subject to donation formula,2020,"[""CF-C007"", ""CF-C008""]",
+COVID companies and personal interests,Moncef Slaoui,"Moderna, Inc.",disclosure,Initial holdings; board resignation and divestiture chronology,2020-05,"[""CF-C007"", ""CF-C009""]",
+COVID companies and personal interests,Operation Warp Speed,GlaxoSmithKline LLC,contract_executed,$342m initial contract,2020-07-30,"[""CF-C011""]",
+COVID companies and personal interests,Operation Warp Speed,Advanced Technology International,contract_executed,Army direction under MCDC OTA,2020-07-30,"[""CF-C012""]",
+COVID companies and personal interests,Advanced Technology International,Sanofi Pasteur Inc.,contract_executed,$1.769bn project effort amount; joint award overlap,2020-07-30,"[""CF-C012"", ""CF-C013""]",
+COVID companies and personal interests,Advanced Decision Vectors LLC,William Erhardt,service,OWS adviser named in committee report,2020,"[""CF-C010"", ""CF-C014""]",
+COVID companies and personal interests,Advanced Decision Vectors LLC,Rachel Harrigan,service,OWS adviser named in committee report,2020,"[""CF-C010"", ""CF-C014""]",
+COVID companies and personal interests,Advanced Decision Vectors LLC,Carlo de Notaristefani,service,OWS adviser named in committee report,2020,"[""CF-C010"", ""CF-C014""]",
+COVID companies and personal interests,William Erhardt,Pfizer Inc.,disclosure,Reported holdings; gains unquantified,2020,"[""CF-C014""]",
+COVID companies and personal interests,Rachel Harrigan,Pfizer Inc.,disclosure,Reported holdings; gains unquantified,2020,"[""CF-C014""]",
+COVID companies and personal interests,Carlo de Notaristefani,Teva Pharmaceuticals,disclosure,Reported interest; gains unquantified,2020,"[""CF-C014""]",
+COVID companies and personal interests,Scott Gottlieb,Pfizer Inc.,service,Board appointment and reported compensation,2019–2025,"[""CF-C015"", ""CF-C016""]",
+COVID companies and personal interests,Operation Warp Speed,Emergent BioSolutions,reported_payment,$330m reported paid; $628m original award,2020–2021,"[""CF-C017"", ""CF-C023""]",
+COVID companies and personal interests,Robert G. Kramer,Emergent BioSolutions,disclosure,Stock exercise and sales; disputed insider-trading claim,2020–2021,"[""CF-C020"", ""CF-C021""]",
+COVID companies and personal interests,Emergent BioSolutions,U.S. Securities and Exchange Commission,litigation,$1.5m settled civil penalty,2025-04-07,"[""CF-C018""]",
+COVID companies and personal interests,Emergent BioSolutions,New York Office of the Attorney General,litigation,"$900,000 company settlement; no admission",2026-01-15,"[""CF-C019""]",
+COVID companies and personal interests,New York Office of the Attorney General,Robert G. Kramer,litigation,Individual lawsuit; no final merits outcome retrieved,2026,"[""CF-C021"", ""CF-C022""]",
+Iraq and Afghanistan contracts,Halliburton Company,KBR Inc.,former_parent_until_separation,,through 2007-04-05,"[""WAR-C011""]",
+Iraq and Afghanistan contracts,U.S. Army,Kellogg Brown & Root,LOGCAP_III_prime_contract,,2001–2011,"[""WAR-C022""]",
+Iraq and Afghanistan contracts,U.S. Army,DynCorp International LLC,LOGCAP_IV_prime_award,,2007–2008 award,"[""WAR-C024"", ""WAR-C026""]",
+Iraq and Afghanistan contracts,U.S. Army,Fluor Intercontinental Inc.,LOGCAP_IV_prime_award,,2007–2008 award,"[""WAR-C024"", ""WAR-C026""]",
+Iraq and Afghanistan contracts,U.S. Army,Kellogg Brown & Root Services Inc.,LOGCAP_IV_prime_award,,2007–2008 award,"[""WAR-C024"", ""WAR-C026""]",
+Iraq and Afghanistan contracts,U.S. Army Corps of Engineers,Brown & Root Services,RIO_prime_recipient,,2003–2004,"[""WAR-C027"", ""WAR-C028"", ""WAR-C029""]",
+Iraq and Afghanistan contracts,USAID / U.S. government,Bechtel National Inc.,named_contract_obligation,,FY2003,"[""WAR-C030""]",
+Iraq and Afghanistan contracts,U.S. / U.S. government,Fluor Intercontinental Inc.,named_contract_obligation,,FY2003,"[""WAR-C031""]",
+Iraq and Afghanistan contracts,U.S. / U.S. government,Washington International Inc.,named_contract_obligation,,FY2003,"[""WAR-C032""]",
+Iraq and Afghanistan contracts,U.S. / U.S. government,Perini Corporation,named_contract_obligation,,FY2003,"[""WAR-C033""]",
+Iraq and Afghanistan contracts,Department / U.S. government,DynCorp International LLC,named_contract_obligation,,FY2003,"[""WAR-C034""]",
+Iraq and Afghanistan contracts,Army / U.S. government,Blackwater Security Consulting LLC,named_contract_obligation,,FY2003,"[""WAR-C035""]",
+Iraq and Afghanistan contracts,Defense / U.S. government,Blackwater Lodge and Training Center Inc.,named_contract_obligation,,FY2003,"[""WAR-C036""]",
+Iraq and Afghanistan contracts,Army / U.S. government,"Brown & Root Services, division of Kellogg Brown & Root Inc.",named_contract_obligation,,FY2003,"[""WAR-C037""]",
+Iraq and Afghanistan contracts,Bechtel,66 direct and 102 identified lower-tier subcontractors,contract_cost_flow,,2003–2006,"[""WAR-C038""]",
+Iraq and Afghanistan contracts,DOD Iraq reconstruction program,Parsons Delaware Inc.,design_build_contract_ceiling,,2004-03-26,"[""WAR-C039""]",
+Iraq and Afghanistan contracts,DOD Iraq reconstruction program,Parsons Delaware Inc.,design_build_contract_ceiling,,2004-03-25,"[""WAR-C040""]",
+Iraq and Afghanistan contracts,DOD Iraq reconstruction program,Fluor/AMEC joint venture,design_build_contract_ceiling,,2004-03-11,"[""WAR-C041""]",
+Iraq and Afghanistan contracts,DOD Iraq reconstruction program,Fluor/AMEC North,design_build_contract_ceiling,,2004-03-23,"[""WAR-C042""]",
+Iraq and Afghanistan contracts,DOD Iraq reconstruction program,Fluor/AMEC South,design_build_contract_ceiling,,2004-03-23,"[""WAR-C043""]",
+Iraq and Afghanistan contracts,DOD Iraq reconstruction program,Parsons Iraq Joint Venture,design_build_contract_ceiling,,2004-01-16,"[""WAR-C044""]",
+Iraq and Afghanistan contracts,DOD Iraq reconstruction program,KBR Inc.,design_build_contract_ceiling,,2004-01-16,"[""WAR-C045""]",
+Iraq and Afghanistan contracts,DOD Iraq reconstruction program,Washington Group International / Black & Veatch,design_build_contract_ceiling,,2004-03-11,"[""WAR-C046""]",
+Iraq and Afghanistan contracts,Department of State,DynCorp International LLC,Afghanistan_reconstruction_contract_obligations,,2002–March 2013,"[""WAR-C047""]",
+Iraq and Afghanistan contracts,Department of State,PAE Government Services Inc.,Afghanistan_reconstruction_contract_obligations,,2002–March 2013,"[""WAR-C048""]",
+Iraq and Afghanistan contracts,Iraqi oil revenues and other Iraqi assets,Development Fund for Iraq,funding_origin,,CPA period,"[""WAR-C086""]",
+Iraq and Afghanistan contracts,CPA / Development Fund for Iraq,Iraqi ministries,disbursements_subject_to_control_audit,,CPA period,"[""WAR-C086""]",
+Iraq and Afghanistan contracts,Philip Bloom,Global Business Group,owned_company_seeking_contracts,,2003–2005,"[""WAR-C087""]",
+Iraq and Afghanistan contracts,Philip Bloom,Robert Stein and co-conspirators,admitted_bribery_for_rigged_contracts,,2003–2005,"[""WAR-C087"", ""WAR-C089""]",
+Iraq and Afghanistan contracts,CPA South Central Region,Global Business Group,rigged_contracts,,2003–2005,"[""WAR-C087""]",
+Iraq and Afghanistan contracts,Supreme food companies,Jamal Ahli Foods Co. LLC,controlled_middleman_used_for_markups,,2005–2009,"[""WAR-C091""]",
+Iraq and Afghanistan contracts,Defense Logistics Agency / predecessor DSCP,Supreme food companies,SPV_prime_contract,,from 2005,"[""WAR-C090""]",
+Iraq and Afghanistan contracts,Agility Public Warehousing Co. KSC,The Sultan Center Food Products Company KSC,food_supplier_named_in_civil_allegations,,2003–2010,"[""WAR-C095""]","Supplier relationship, not an asserted common ownership."
+Iraq and Afghanistan contracts,Amentum,DynCorp International LLC,acquired,,2020-11,"[""WAR-C099""]",
+Iraq and Afghanistan contracts,Unitrans International Inc.,ANHAM FZCO,associated_company_and_logistics_provider,,2011–2013,"[""WAR-C102"", ""WAR-C104""]",
+Iraq and Afghanistan contracts,Abul Huda Farouki,ANHAM FZCO,then_CEO_named_in_indictment,,2018 case relating to earlier conduct,"[""WAR-C105""]",
+Iraq and Afghanistan contracts,Mazen Farouki,Unitrans International Inc.,president_and_founder_named_in_indictment,,2018 case relating to earlier conduct,"[""WAR-C105""]",
+Iraq and Afghanistan contracts,KBR defendants,La Nouvelle Trading & Contracting Co.,subcontractor_in_kickback_and_false_claims_litigation,,November 2002–January 2005 conduct,"[""WAR-C106""]",
+Iraq and Afghanistan contracts,KBR defendants,First Kuwaiti Trading Co.,subcontractor_in_overpayment_litigation,,Iraq theater; judgment final 2021,"[""WAR-C106"", ""WAR-C108""]",
+Iraq and Afghanistan contracts,U.S. Army,AEY Inc.,Afghan_munitions_prime_contract,,2007,"[""WAR-C109""]",
+Iraq and Afghanistan contracts,Ralph Merrill,AEY Inc.,financier_and_profit_sharing_participant,,2006–2007,"[""WAR-C110""]",
+Iraq and Afghanistan contracts,Efraim Diveroli,AEY Inc.,company_principal_and_guilty_plea_defendant,,2007–2011,"[""WAR-C110""]",
+Iraq and Afghanistan contracts,Blackwater Worldwide / Xe Services LLC,Academi LLC,renamed_entity_identified_in_DPA,,by 2012,"[""WAR-C111""]",
+Iraq and Afghanistan contracts,L-3 Services Inc.,Engility Corporation,former_name,,by 2012,"[""WAR-C113""]",
+Iraq and Afghanistan contracts,Kabul Bank depositors,Kabul Bank,private_deposit_funding,,before September 2010,"[""WAR-C117""]",
+Iraq and Afghanistan contracts,Da Afghanistan Bank,Kabul Bank losses,covered_bank_losses,,2010 onward,"[""WAR-C117""]",
+Iraq and Afghanistan contracts,Sherkhan Farnood,Kabul Bank,former_chairman,,before September 2010,"[""WAR-C120""]",
+Iraq and Afghanistan contracts,Khalilullah Ferozi,Kabul Bank,former_CEO,,before September 2010,"[""WAR-C120""]",
+War decisionmakers and personal interests,Richard B. Cheney,Halliburton Company,held_role,,1995-10–2000-08-16,"[""INT-C001""]",
+War decisionmakers and personal interests,Halliburton Company,Richard B. Cheney,paid_prewar_compensation,,2000–2001-01-18,"[""INT-C002"", ""INT-C005"", ""INT-C007"", ""INT-C008""]",Overlapping income measures must not be added.
+War decisionmakers and personal interests,Halliburton Company,Richard B. Cheney,paid_fixed_deferred_compensation,,2002–2005,"[""INT-C010"", ""INT-C011"", ""INT-C012"", ""INT-C013""]",Compensation earned in 1999; not computed from wartime profits.
+War decisionmakers and personal interests,Richard B. and Lynne V. Cheney,Gift Administration Agreement,assigned_option_economic_proceeds,,2001-01-18,"[""INT-C016"", ""INT-C017"", ""INT-C021""]",
+War decisionmakers and personal interests,Gift Administration Agreement,University of Wyoming,designated_charitable_beneficiary,,2001 onward,"[""INT-C018""]",Contractual allocation; not an independently audited cash distribution.
+War decisionmakers and personal interests,Gift Administration Agreement,George Washington University Medical Faculty Associates,designated_charitable_beneficiary,,2001 onward,"[""INT-C019""]",Contractual allocation; not an independently audited cash distribution.
+War decisionmakers and personal interests,Gift Administration Agreement,Capital Partners for Education,designated_charitable_beneficiary,,2001 onward,"[""INT-C020""]",Contractual allocation; not an independently audited cash distribution.
+War decisionmakers and personal interests,American International Specialty Lines Insurance Company,Richard B. Cheney,insured_deferred_income_obligation,,2001-01-20–2005-01-20,"[""INT-C024"", ""INT-C025""]",Coverage conditions and exclusions apply.
+War decisionmakers and personal interests,Lynne V. Cheney,Lockheed Martin Corporation,held_board_role,,1995–2001-01-05,"[""INT-C030""]",
+War decisionmakers and personal interests,Lynne V. Cheney,Gift Administration Agreement,assigned_lockheed_option_proceeds,,2001-01-18,"[""INT-C032""]",
+War decisionmakers and personal interests,David J. Lesar,Halliburton Company,held_role,,from2000-08-16,"[""INT-C001""]",
+War decisionmakers and personal interests,Halliburton Company,David J. Lesar,reported_executive_compensation,,2003–2006,"[""INT-C033"", ""INT-C034"", ""INT-C038"", ""INT-C039"", ""INT-C040"", ""INT-C041""]","Cash, accounting and equity measures overlap; no Iraq-only attribution."
+War decisionmakers and personal interests,Robert R. Harl,"Kellogg Brown & Root, Inc.",held_role,,1998–2003observed,"[""INT-C035""]",
+War decisionmakers and personal interests,Halliburton Company,Robert R. Harl,reported_executive_compensation,,2003,"[""INT-C036""]",
+War decisionmakers and personal interests,Frank C. Carlucci,The Carlyle Group,held_role,,1989 onward,"[""INT-C042""]",
+War decisionmakers and personal interests,James A. Baker III,The Carlyle Group,held_partner_role,,from1993,"[""INT-C043""]",Individual compensation is not disclosed in the reviewed source.
+War decisionmakers and personal interests,Frank C. Carlucci,"United Defense Industries, Inc.",held_disclosed_shares,,2001–2003,"[""INT-C044""]",
+War decisionmakers and personal interests,Frank C. Carlucci,"Carlyle-UDLP Partners, L.P.",held_indirect_investment_interest,,2001–2003,"[""INT-C045""]",
+War decisionmakers and personal interests,"Carlyle-UDLP Partners, L.P.","Iron Horse Investors, L.L.C.",investment_membership_chain,,2001,"[""INT-C045"", ""INT-C046""]",
+War decisionmakers and personal interests,"TCG Holdings, L.L.C.","TC Group, L.L.C.",controlled_manager,,2001,"[""INT-C046""]",
+War decisionmakers and personal interests,"Iron Horse Investors, L.L.C.","United Defense Industries, Inc.",held_controlling_investment,,2001,"[""INT-C046""]",
+War decisionmakers and personal interests,"United Defense Industries, Inc.",shareholders of record,paid_recapitalization_dividends,,2001,"[""INT-C047"", ""INT-C048""]",No individual allocation is established in this receipt set.
+War decisionmakers and personal interests,"United Defense Industries, Inc.",The Carlyle Group,paid_management_fee,,2004-03,"[""INT-C051""]",
+War decisionmakers and personal interests,The Carlyle Group,"United Defense Industries, Inc.",completed_fund_equity_exit,,2004-04-30,"[""INT-C050""]",The fund exit did not necessarily extinguish directors’ individual shareholdings.
+War decisionmakers and personal interests,Dov S. Zakheim,U.S. Department of Defense,held_comptroller_role,,2001-05–2004-04,"[""INT-C053""]",
+War decisionmakers and personal interests,Dov S. Zakheim,Booz Allen Hamilton,subsequent_employment,,2004-05–2010-07,"[""INT-C053""]",Compensation and contract intervention are not established.
+War decisionmakers and personal interests,Army Field Support Command,Kellogg Brown & Root,issued_out_of_scope_planning_task,,2002,"[""INT-C055""]",
+War decisionmakers and personal interests,KBR planning assignment,KBR RIO sole-source award,created_incumbent_advantage,,2002–2003,"[""INT-C056""]",Documented procurement causation; not proof that war was initiated for a private payoff.
+War decisionmakers and personal interests,Army Corps of Engineers,Kellogg Brown & Root,awarded_sole_source_RIO,,2003,"[""INT-C057"", ""INT-C058""]",
+War decisionmakers and personal interests,Bunnatine H. Greenhouse,RIO procurement,made_contemporaneous_objection,,2003,"[""INT-C057"", ""INT-C059""]",
+War decisionmakers and personal interests,U.S. Army Corps of Engineers,Bunnatine H. Greenhouse,reported_employment_settlement,,2011,"[""INT-C061""]","Counsel’s report, not an original settlement order or contract-fraud verdict."
+War decisionmakers and personal interests,March 5 2003 RIO email,Vice President’s office,reported_coordination,,2003-03-05,"[""INT-C062"", ""INT-C063"", ""INT-C064""]",The meaning and personal Vice Presidential notice are contested; not proof of award direction.
+War decisionmakers and personal interests,Paul Wolfowitz,Iraq military action,advocated_in_post9_11_deliberations,,2001-09,"[""INT-C065""]",
+War decisionmakers and personal interests,Donald Rumsfeld,Iraq military action,raised_in_post9_11_deliberations,,2001-09,"[""INT-C065""]",
+War decisionmakers and personal interests,George W. Bush,Afghanistan military action,selected_immediate_priority,,2001-09,"[""INT-C065""]",
+War decisionmakers and personal interests,Office of the Under Secretary of Defense for Policy,senior decisionmakers,disseminated_inappropriate_alternative_assessments,,2001–2003,"[""INT-C068""]",
+War decisionmakers and personal interests,Senate Intelligence Committee,Bush/Cheney WMD-to-terrorists statements,found_contradicted_by_intelligence,,2008,"[""INT-C070""]",A majority finding with minority views; not a financial-motive finding.
+War decisionmakers and personal interests,Tony Blair,George W. Bush,communicated_prewar_commitment,,2002-07-28,"[""INT-C073""]",
+War decisionmakers and personal interests,Brown & Root,LOGCAP I,held_contract,,1992–1997,"[""INT-C075""]",Historical Army chronology.
+War decisionmakers and personal interests,DynCorp,LOGCAP II,held_contract,,1997–2001,"[""INT-C075""]",Historical Army chronology.
+War decisionmakers and personal interests,Kellogg Brown & Root,LOGCAP III,won_competitive_contract,,2001-12,"[""INT-C075"", ""INT-C054""]","Competitive LOGCAP III award, distinct from the sole-source RIO contract."
+War decisionmakers and personal interests,Donald H. Rumsfeld,"Gilead Sciences, Inc.",served_as_director_and_chair,,1988–January 2001,"[""INT-C076""]",Board departure preceded 9/11.
+War decisionmakers and personal interests,Donald H. Rumsfeld,"Gilead Sciences, Inc.",retained_financial_interest,,2004-03-08,"[""INT-C077""]",Personal share quantity and realized gains not established.
+War decisionmakers and personal interests,DoD General Counsel,Donald H. Rumsfeld,specified_recusal_duties,,2004-03-08,"[""INT-C077"", ""INT-C078""]","Legal advice, not proof of either compliance or violation in every later decision."
+War decisionmakers and personal interests,Roche,"Gilead Sciences, Inc.",paid_royalties_recognized_as_revenue,,2004–2006,"[""INT-C079"", ""INT-C080"", ""INT-C081""]",Corporate revenue; no attribution of those dollar amounts to Rumsfeld.
+War decisionmakers and personal interests,George H. W. Bush,The Carlyle Group,served_as_adviser,,1998–October 2003,"[""INT-C082""]",Company-spokesman account reported by CPI; personal compensation undisclosed.
+World Trade Center finances,Port Authority,WTCP main-site net lessees,ground_and_building_net_lease,,2001,"[""WTC-C001"", ""WTC-C002"", ""WTC-C029""]",
+World Trade Center finances,Larry Silverstein,Silverstein WTC LLC,100_percent_member,,2004 chart,"[""WTC-C005""]",
+World Trade Center finances,Silverstein WTC LLC,Silverstein WTC Properties LLC,33_1_3_percent_managing_member,,2004 chart,"[""WTC-C006""]",
+World Trade Center finances,Silverstein WTC Properties LLC,World Trade Center Properties LLC,33_1_3_percent_managing_member,,2004 chart,"[""WTC-C007""]",
+World Trade Center finances,World Trade Center Properties LLC,1 WTC Holdings LLC,100_percent_member,,2004 chart,"[""WTC-C008""]",
+World Trade Center finances,1 WTC Holdings LLC,1 World Trade Center LLC,100_percent_member,,2004 chart,"[""WTC-C008""]",
+World Trade Center finances,World Trade Center Properties LLC,2 WTC Holdings LLC,100_percent_member,,2004 chart,"[""WTC-C009""]",
+World Trade Center finances,2 WTC Holdings LLC,2 World Trade Center LLC,100_percent_member,,2004 chart,"[""WTC-C009""]",
+World Trade Center finances,World Trade Center Properties LLC,4 WTC Holdings LLC,100_percent_member,,2004 chart,"[""WTC-C010""]",
+World Trade Center finances,4 WTC Holdings LLC,4 World Trade Center LLC,100_percent_member,,2004 chart,"[""WTC-C010""]",
+World Trade Center finances,World Trade Center Properties LLC,5 WTC Holdings LLC,100_percent_member,,2004 chart,"[""WTC-C011""]",
+World Trade Center finances,5 WTC Holdings LLC,5 World Trade Center LLC,100_percent_member,,2004 chart,"[""WTC-C011""]",
+World Trade Center finances,5 World Trade Center LLC,3 World Trade Center LLC,former_name,,By 2017,"[""WTC-C003""]",Not the original 3 WTC hotel.
+World Trade Center finances,Port Authority,1 World Trade Center LLC,acquired,,2006-11-16,"[""WTC-C015""]",
+World Trade Center finances,Larry Silverstein,Silverstein Properties Inc.,100_percent_shareholder,,2004 chart,"[""WTC-C012""]",
+World Trade Center finances,Larry Silverstein,Silverstein WTC Mgmt Co LLC,99_5_percent_member,,2004 chart,"[""WTC-C013""]",
+World Trade Center finances,Silverstein Properties Inc.,Silverstein WTC Mgmt Co LLC,0_5_percent_member,,2004 chart,"[""WTC-C013""]",
+World Trade Center finances,Silverstein WTC Mgmt Co LLC,Silverstein WTC Facility Manager LLC,100_percent_member,,2004 chart,"[""WTC-C014""]",
+World Trade Center finances,Lloyd Goldman,"BLDG Management Co., Inc.",president_principal,,2008 bio,"[""WTC-C018""]",
+World Trade Center finances,Lloyd Goldman,WTC lease investor consortium,co_investor,,2001 transaction described 2008,"[""WTC-C018""]",Exact SPV and distributions not established.
+World Trade Center finances,Joe Cayre,Midtown Equities,founder_chairman,,2000 onward as described 2021,"[""WTC-C019""]",
+World Trade Center finances,Midtown Equities,WTC lease investor consortium,self_described_investment_partner,,2001 transaction,"[""WTC-C019""]",Exact legal investment entity unverified.
+World Trade Center finances,Frank P. Lowy,Westfield America Inc.,chairman,,2001,"[""WTC-C017""]",
+World Trade Center finances,Westfield WTC LLC,WTC Retail LLC,PA_acquisition_and_rename,,2003,"[""WTC-C016"", ""WTC-C060""]",
+World Trade Center finances,"UBS Warburg Real Estate Investments, Inc.",Westfield retail lessee,secured_loan,,2001,"[""WTC-C035""]",
+World Trade Center finances,GMAC financing / certificate holders,WTCP main-site net lessees,mortgage_loan,,2001–2003,"[""WTC-C037"", ""WTC-C038"", ""WTC-C039"", ""WTC-C059""]",
+World Trade Center finances,"Wells Fargo Bank Minnesota, N.A.",Series 2001-WTC certificate holders,trustee,,2001–2006,"[""WTC-C047""]",
+World Trade Center finances,Participating WTC insurers,WTCP and retail insured interests,property_and_BI_insurance_recovery,,2001–2007,"[""WTC-C050"", ""WTC-C051"", ""WTC-C052""]",
+World Trade Center finances,Willis of New York,WTC insurance program,insurance_broker,,2001,"[""WTC-C046""]",
+World Trade Center finances,Host Marriott LP,Original 3 WTC hotel,net_leasehold_interest,,Through 2003,"[""WTC-C020"", ""WTC-C091""]",
+World Trade Center finances,Marriott International,Original 3 WTC hotel,hotel_manager,,2001–2003,"[""WTC-C020""]",
+World Trade Center finances,Host Marriott LP,HMH WTC LLC,listed_subsidiary,,2005,"[""WTC-C021""]",
+World Trade Center finances,Port Authority,GSA / U.S. Customs,6_WTC_lease,,Before 2003 waiver,"[""WTC-C022""]",
+World Trade Center finances,"7 World Trade Company, L.P.","7 World Trade Center, LLC",100_percent_member,,2005–2012,"[""WTC-C024"", ""WTC-C025""]",
+World Trade Center finances,"7 World Trade Center, LLC","7 World Trade Center II, LLC",100_percent_member,,2012,"[""WTC-C025""]",
+World Trade Center finances,Klara Silverstein,"7 World Trade Company, L.P.",50_percent_limited_partner,,2012,"[""WTC-C026"", ""WTC-C085""]",
+World Trade Center finances,Silverstein Development Corporation,"7 World Trade Company, L.P.",49_percent_limited_partner_and_preferred_capital,,2012,"[""WTC-C026"", ""WTC-C074""]",
+World Trade Center finances,"Silverstein–7 World Trade Company, Inc.","7 World Trade Company, L.P.",1_percent_general_partner,,2012,"[""WTC-C026""]",
+World Trade Center finances,Larry Silverstein,Silverstein Development Corporation,100_percent_shareholder,,2012,"[""WTC-C027""]",
+World Trade Center finances,IRI,"7 World Trade Company, L.P.",insurance_and_subrogation_payments,,2005–2011,"[""WTC-C067"", ""WTC-C068"", ""WTC-C069""]",
+World Trade Center finances,"7 World Trade Company, L.P.",Silverstein Properties Inc.,management_and_leasing_fees,,2010–2011,"[""WTC-C079"", ""WTC-C080"", ""WTC-C081"", ""WTC-C082""]",
+World Trade Center finances,"7 World Trade Company, L.P.",Silverstein Development Corporation,development_fee,,2010,"[""WTC-C083""]",
+World Trade Center finances,7 WTC refinancing borrower,Larry Silverstein and affiliates,planned_mezzanine_debt_repayment,,2012,"[""WTC-C078""]","Estimated use, payment not confirmed; no personal-profit allocation."
+World Trade Center finances,NYCIDA / NYLDC bondholders,7 WTC borrower,construction_and_refunding_debt,,2005–2012,"[""WTC-C075"", ""WTC-C076""]",
+World Trade Center finances,"7 WTC CMBS Lender, LLC","7 World Trade Center II, LLC",affiliated_CMBS_loan,,2012,"[""WTC-C077""]",
+World Trade Center finances,Aviation defendants and insurers,Subrogated property insurers,subrogation_settlement,,2010,"[""WTC-C064""]",
+World Trade Center finances,Aviation defendants and insurers,WTCP plaintiff entities,direct_settlement,,2017,"[""WTC-C065""]",
+World Trade Center finances,Port Authority,Tower 3 project,capital_contribution_and_repayable_backstop,,2014 onward,"[""WTC-C096"", ""WTC-C097"", ""WTC-C098"", ""WTC-C099""]",
+World Trade Center finances,New York State / City,Port Authority,support_cost_reimbursement,,2014 onward,"[""WTC-C100"", ""WTC-C101""]",
+World Trade Center finances,Port Authority / NYC rents,Tower 4 bond trustee,public_tenancy_and_debt_support,,2011 onward,"[""WTC-C102"", ""WTC-C103"", ""WTC-C104""]",
+World Trade Center finances,Durst entities,One WTC joint venture,equity_investment,,2011; 15.07% effective 2026,"[""WTC-C106""]",
+World Trade Center finances,Westfield / URW entities,Port Authority,later_retail_interest_purchase,,2012–2025,"[""WTC-C107""]",
+World Trade Center finances,FTA,Port Authority WTC Transportation Hub,federal_project_funding,,Through 2017,"[""WTC-C108""]",
+World Trade Center finances,FEMA,New York City,cleanup_reimbursement_and_liability_protection,,2001–2003,"[""WTC-C110"", ""WTC-C112""]",
+World Trade Center finances,FEMA,U.S. Army Corps of Engineers,debris_sorting_funding,,2001–2003,"[""WTC-C111""]",
+World Trade Center finances,New York City DDC,AMEC,cleanup_construction_management,,2001,"[""WTC-C113"", ""WTC-C114""]",No net contractor profit or misconduct finding established.
+World Trade Center finances,New York City DDC,Bovis Lend Lease LMB,cleanup_construction_management,,2001,"[""WTC-C113"", ""WTC-C114""]",No net contractor profit or misconduct finding established.
+World Trade Center finances,New York City DDC,Tully,cleanup_construction_management,,2001,"[""WTC-C113"", ""WTC-C114""]",No net contractor profit or misconduct finding established.
+World Trade Center finances,New York City DDC,Turner,cleanup_construction_management,,2001,"[""WTC-C113"", ""WTC-C114""]",No net contractor profit or misconduct finding established.
+World Trade Center finances,Ali Abdul Aziz Ali / Ammar al Baluchi,Mohamed Atta and Marwan al-Shehhi,historical_attack_financing_transfer,,2000,"[""WTC-C118""]",Separate attack-financing graph; no link to post-attack property beneficiaries inferred.
+World Trade Center finances,Khalid Sheikh Mohammed,Ali Abdul Aziz Ali / Mustafa al-Hawsawi / Ramzi Binalshibh,historical_plot_funding_and_facilitation,,Pre-September 2001,"[""WTC-C119""]",Commission staff account; distinguish transaction evidence from custodial statements.
+Iran war and current interests,Donald J. Trump,U.S. Central Command,directed_operation,,2026-02-28,"[""IRN-C001""]",
+Iran war and current interests,U.S. Department of Defense,Operation Epic Fury,estimated_government_cost,,through2026-09-30,"[""IRN-C003"", ""IRN-C005""]",No personal ownership of government funds implied.
+Iran war and current interests,Marco Rubio,Regional foreign military sales,emergency_transfer_authority,,2026-05,"[""IRN-C007""]",
+Iran war and current interests,U.S. Department of Defense,Raytheon,undefinitized_munitions_contracts,,2026 Q3–Q4,"[""IRN-C008"", ""IRN-C009"", ""IRN-C010"", ""IRN-C011""]",Potential values; multi-year and not exclusively Iran-earmarked.
+Iran war and current interests,U.S. Air Force,Tandem Defense LLC,issuer_reported_competitive_idiq_award,,2026–mid2028,"[""IRN-C013""]",Ceiling only; task-order payments unresolved.
+Iran war and current interests,Unnamed defense prime contractor,Agile Autonomy LLC,issuer_reported_purchase_order,,reported2026-08-17,"[""IRN-C014""]",Prime not named; no separate cash payment established.
+Iran war and current interests,Aureus Greenway Holdings Inc.,Powerus Corporation,legal_name_change,,2026-10-01,"[""IRN-C015""]",
+Iran war and current interests,Powerus Corporation,Autonomous Power Corporation,wholly_owned_subsidiary,,from2026-10-01,"[""IRN-C015""]",
+Iran war and current interests,Autonomous Power Corporation,Tandem Defense LLC,wholly_owned_subsidiary,,reported2026-03-09,"[""IRN-C016""]",
+Iran war and current interests,Autonomous Power Corporation,Agile Autonomy LLC,wholly_owned_subsidiary,,reported2026-03-09,"[""IRN-C016""]",
+Iran war and current interests,Autonomous Power Corporation,"Kaizen Aerospace, Inc.",wholly_owned_subsidiary,,reported2026-03-09,"[""IRN-C016""]",
+Iran war and current interests,Donald Trump Jr.,Dominari Holdings Inc.,reported_beneficial_common_share_ownership,,proxy2026-10-28,"[""IRN-C018""]","1,398,414shares/5.55%; not a direct Powerus percentage."
+Iran war and current interests,Donald Trump Jr.,Powerus transaction,issuer_announced_investor_connection,,2026-03-09,"[""IRN-C017""]",Economic percentage and investment vehicle allocation unresolved; no edge to President Trump.
+Iran war and current interests,Eric Trump,Dominari Holdings Inc.,reported_beneficial_common_share_ownership,,proxy2026-10-28,"[""IRN-C019""]","1,398,414shares/5.55%; not a direct Powerus percentage."
+Iran war and current interests,Eric Trump,Powerus transaction,issuer_announced_investor_connection,,2026-03-09,"[""IRN-C017""]",Economic percentage and investment vehicle allocation unresolved; no edge to President Trump.
+Iran war and current interests,Dominari Holdings Inc.,American Ventures Management LLC,90_percent_manager_equity,,reported2026-10-28,"[""IRN-C020""]",Manager equity is distinct from fund assets.
+Iran war and current interests,Dominari Holdings Inc.,American Ventures IM LLC,90_percent_manager_equity,,reported2026-10-28,"[""IRN-C020""]",Manager equity is distinct from fund assets.
+Iran war and current interests,American Ventures Management LLC,American Ventures LLC,manager,,from2025-06-17,"[""IRN-C020""]",
+Iran war and current interests,American Ventures IM LLC,American Ventures LLC,investment_manager,,from2025-06-17,"[""IRN-C020""]",
+Iran war and current interests,"American Ventures LLC, Series XVI AGH",Aureus Greenway Holdings Inc.,sold_common_shares,,2026-03-09 to11,"[""IRN-C021""]","Gross vehicle proceeds, no proved personal distribution."
+Iran war and current interests,Stephen A. Feinberg,"Cerberus Capital Management, L.P.",former_owner_divested,,through2025-03-14,"[""IRN-C022""]",
+Iran war and current interests,Stephen A. Feinberg 2025 Equity Trust,"Cerberus Capital Management, L.P.",reported_controlling_interests,,from2025-03-14,"[""IRN-C022""]",Trust beneficial distributions not obtained.
+Iran war and current interests,Stephen A. Feinberg,"Cerberus Capital Management, L.P.",paid_administrative_services_and_health_arrangement,,continued2026,"[""IRN-C023"", ""IRN-C024""]",Fees/value unquantified; recusal obligations retained.
+Iran war and current interests,Howard W. Lutnick,"Cantor Fitzgerald, L.P.",reported_divested_ownership,,completed2025-10-06,"[""IRN-C026""]",
+Iran war and current interests,Brandon Lutnick,Purchaser trusts for CFGM voting shares,control,,from2025-10-06,"[""IRN-C026""]",
+Iran war and current interests,Pete Hegseth,Defense Industrials Active ETF,disputed_uncompleted_purchase_inquiry,,alleged2026-02,"[""IRN-C027"", ""IRN-C028"", ""IRN-C029""]",Not an ownership or cash-gain edge; direct denial retained.
+Iran war and current interests,Donald J. Trump,RTX Corporation,disclosed_unspecified_security_transaction,,September2026,"[""IRN-C030""]","Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Iran war and current interests,Donald J. Trump,General Dynamics Corporation,disclosed_unspecified_security_transaction,,September2026,"[""IRN-C031""]","Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Iran war and current interests,Donald J. Trump,The Boeing Company,disclosed_unspecified_security_transaction,,September2026,"[""IRN-C032""]","Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Iran war and current interests,Donald J. Trump,"Huntington Ingalls Industries, Inc.",disclosed_unspecified_security_transaction,,September2026,"[""IRN-C033""]","Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Iran war and current interests,Donald J. Trump,Northrop Grumman Corporation,disclosed_unspecified_security_transaction,,September2026,"[""IRN-C034""]","Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Iran war and current interests,Donald J. Trump,"L3Harris Technologies, Inc.",disclosed_unspecified_security_transaction,,September2026,"[""IRN-C035""]","Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Iran war and current interests,Donald J. Trump,Chevron Corporation,disclosed_unspecified_security_transaction,,September2026,"[""IRN-C036""]","Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Iran war and current interests,Jared Kushner,Iran diplomatic negotiations,reported_negotiator,,September2026,"[""IRN-C037""]",Not Cabinet membership or an Affinity Partners payment.
+Iran war and current interests,Steve Witkoff,Iran diplomatic negotiations,reported_negotiator,,September2026,"[""IRN-C037""]",
+World Trade Center finances,"7 World Trade Company, L.P.","7 World Trade Center Company, LP",name_match,Historical caption-name comparison; registry identity unresolved,2005–2017 court record,"[""WTC-C067""]",The existing map retains a longer court-caption name. Compare the source opinions and registry records before treating the labels as exact legal aliases. This comparison adds no insurance money or personal-payment inference.

@@ -1,17 +1,15 @@
 {
   "schema": "prisonrecords.public-notebook.v1",
-  "notes": 1374,
+  "notes": 1386,
   "previous_browser_notes": 1374,
-  "previous_index_notes": 1374,
+  "previous_index_notes": 1386,
   "added_index_notes": [],
   "existing_paths_preserved": true,
   "all_parents_resolve": true,
-  "index_hashes_reconciled": [
-    "Trilium/Pipeline/ICE and federal funding/Emergency procurement and detention spending/02 - Louisiana Camp J renovation and ICE47 operations/README.md"
-  ],
-  "input_index_sha256": "631853520441199d2d22d7552d828b81094e4a97b0c7e8a092fa4381789c341f",
-  "index_sha256": "4327840754346addfecc466b8ef028c57a8039965c733fc7d2eb55a0b485cb77",
-  "html_sha256": "d6e71a4fe663ad75e2ff6413348cb7eea1622fc8cda211d8d4ebe3cfa7cc14b2",
+  "index_hashes_reconciled": [],
+  "input_index_sha256": "bc1532a98a49d327d6de8e04fca097ece633f221659a8cbb7b8cc3c5dd034293",
+  "index_sha256": "bc1532a98a49d327d6de8e04fca097ece633f221659a8cbb7b8cc3c5dd034293",
+  "html_sha256": "6a3648f27ca2a79eda6146832f7738d11942d94c540747cde2a419b023c29b38",
   "public_markdown_inputs": [
     {
       "path": "Trilium/LLCs/Contracting and related parties/Ethics obligations survive entity separation/README.md",
@@ -6800,13 +6798,13 @@
     },
     {
       "path": "Trilium/Pipeline/COVID-19 financial benefits/README.md",
-      "sha256": "b1f7acbddaf74ee32888c4875fe26ad39783c964faf0092ed6f82a9be4a5c38b",
-      "bytes": 22094
+      "sha256": "0e715a3b9962f5427830dd14ee790e91e4152ddac4eec961f1c145267048bd44",
+      "bytes": 25029
     },
     {
       "path": "Trilium/Players/Anthony Fauci/README.md",
-      "sha256": "f98541920176dd6305467934c38ebe7ca7115255658bd5a471ed271ac67a9d7c",
-      "bytes": 21082
+      "sha256": "2aea7bc9b750e3a3bee52290b01ce28df27047a06a583f1abfb222ebb9e89c9e",
+      "bytes": 25324
     },
     {
       "path": "Trilium/Pipeline/COVID-19 financial benefits/Pfizer/README.md",
@@ -6865,8 +6863,8 @@
     },
     {
       "path": "Trilium/Pipeline/COVID-19 financial benefits/Receipt register and unresolved records/README.md",
-      "sha256": "49d9f5ae30144afc5bc968cbf9a0693ddb6ec7c67cde26626c002e020c03f68e",
-      "bytes": 204269
+      "sha256": "b8b10a4fde862f5e9aac11ae4020757c63112d5eba8f1e38dcfef8fb432c4422",
+      "bytes": 222311
     },
     {
       "path": "Trilium/Pipeline/ICE and federal funding/Emergency procurement and detention spending/03 - GEO Group ICE funding and political contributions/README.md",
@@ -6882,6 +6880,66 @@
       "path": "Trilium/Pipeline/Reading guide - detention money/README.md",
       "sha256": "c89f6bebc02332ada13016b3ffaa3105b879c9945015bf83773a685bfcf076ef",
       "bytes": 10326
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/README.md",
+      "sha256": "69e4d164e4d40d20cdd438ac9f1b828ae72e1c0b1a9caf4f9b6ca0d3d43adabe",
+      "bytes": 44744
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/Iraq and Afghanistan contracts/README.md",
+      "sha256": "77eae2d09342621a60bbe67d020395f8c0b25fdde117b30ba16e3391d58de371",
+      "bytes": 34644
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/Iraq and Afghanistan contracts/Source receipts/README.md",
+      "sha256": "1beff9c93e73dba51cfcec808f63e3dc193a91f3d98ba09b580b4f604311eeb2",
+      "bytes": 77083
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/Decisionmakers and private interests/README.md",
+      "sha256": "998c4168b67983e376ba3f397c810105b089f585b45a2a20b3ca676a57e9b8ec",
+      "bytes": 27749
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/Decisionmakers and private interests/Source receipts/README.md",
+      "sha256": "3663294c249b7c9cf88f681cc76efbdb52ba9eec8c1c009797fd6191f98355a0",
+      "bytes": 55097
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/World Trade Center finances/README.md",
+      "sha256": "e8b10168f28cb385f42a79670dcbbd28fde85252ffd820a6060c24d5cbf6dc88",
+      "bytes": 27652
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/World Trade Center finances/Source receipts/README.md",
+      "sha256": "20f51e7725ba94fc621556ee0a9c55c5d7271fa9f23fdf69c429e19f5865340c",
+      "bytes": 66391
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/Iran war and current interests/README.md",
+      "sha256": "79787e0cccbb05f420595bf8df6eb2f5fe9ef7acb98b9ce389ecdab705008196",
+      "bytes": 16873
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/Iran war and current interests/Source receipts/README.md",
+      "sha256": "7fc3b10905ef1f3d2868c39c554f13d809b3a1b41a37c264ff1a92916af89deb",
+      "bytes": 32205
+    },
+    {
+      "path": "Trilium/Pipeline/COVID-19 financial benefits/Operation Warp Speed advisers/README.md",
+      "sha256": "265c52b0e00f6b74a21dc0f1836b112c2b671aa8e0ae6a71e77235a4b96a3695",
+      "bytes": 7151
+    },
+    {
+      "path": "Trilium/Pipeline/COVID-19 financial benefits/Emergent BioSolutions/README.md",
+      "sha256": "ab07023b8ac939db8d66cd7f50189467cb993708f9f446a144713291122cd711",
+      "bytes": 5399
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/Accounting and remaining records/README.md",
+      "sha256": "0dc67288336a3bcec02c39ed81f696be613a05d889c8c687b96283689b2d6376",
+      "bytes": 22194
     }
   ],
   "native_trilium": "Not modified by this public export builder"

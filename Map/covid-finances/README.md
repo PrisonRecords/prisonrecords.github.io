@@ -59,7 +59,7 @@ Merck provides a narrower measure: subtracting its disclosed Lagevrio collaborat
 
 The award's official announcement expressly recognizes COVID work. The Dan David Foundation is the sponsor; the transfer record names Tel Aviv University as payer. The transfer copy and Fauci's confirmation corroborate a specific award payment. They are not independently obtained bank records.
 
-The nomination emails name Charles Dinarello and Greg Folkers and document requests for NIH staff assistance. The later HHS opinion says coordination with a funded principal investigator and use of subordinate staff warranted scrutiny; it says the newly known facts would have changed its advice in 2021. The opinion is an agency legal assessment, not a criminal judgment. Its funded PI is unnamed, and the grant-identifier/identity link remains unresolved in this review. HHS also says it cannot rescind the prize or require repayment ex post.
+The nomination emails name Charles Dinarello and Greg Folkers and document requests for NIH staff assistance. The later HHS opinion says coordination with a funded principal investigator and use of subordinate staff warranted scrutiny; it says the newly known facts would have changed its advice in 2021. The opinion is an agency legal assessment, not a criminal judgment. Its funded PI is unnamed. The follow-up now matches the exact $378,524 (FY2021) and $364,649 (FY2022) amounts to NIH ExPORTER awards naming Charles Dinarello as contact PI at the University of Colorado Denver: 2R01AI015614-39A1 and 5R01AI015614-40. The unnamed-PI identification is a stated inference from that match and the nomination emails. The institutional project began in 1986; these records do not establish that the nomination caused the grant awards. [Primary grant receipts](receipts.html#CF-C003). HHS also says it cannot rescind the prize or require repayment ex post.
 
 Primary records: [Senate release of Fauci award correspondence and ethics records](https://www.paul.senate.gov/wp-content/uploads/2026/07/7.24.2026_Fauci-Awards_FINAL_REDACTED.pdf) — PDF p 128, visually inspected; [Senate release of Fauci award correspondence and ethics records](https://www.paul.senate.gov/wp-content/uploads/2026/07/7.24.2026_Fauci-Awards_FINAL_REDACTED.pdf) — PDF p 135; [Senate release of Fauci award correspondence and ethics records](https://www.paul.senate.gov/wp-content/uploads/2026/07/7.24.2026_Fauci-Awards_FINAL_REDACTED.pdf) — PDF p 120 (also p 122); NIH 2854 approval; [HHS OGC Advisory Opinion 26-01](https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/advisory-opinion-26-01.pdf) — PDF pp 1–3; Aug 25 2026, especially p 1 fn 1 and p 3 conclusion
 
@@ -87,6 +87,18 @@ Five 2023 trust deposits total $1.15 million, but the retrieved transactions do 
 ### Personal royalties versus NIH royalties
 
 In June 2024 Fauci testified that he received no COVID royalties and described approximately $120 annually from an older, unrelated diagnostic patent. He is not among the named inventors on the two identified NIH prefusion-spike technology records inspected. Those facts are useful, but they do not replace a complete inventor-payment ledger. No personal COVID-vaccine royalty to him is established by the records in this amendment. [FAUCI-018](https://prisonrecords.github.io/Map/covid-finances/receipts.html#FAUCI-018) [FAUCI-019](https://prisonrecords.github.io/Map/covid-finances/receipts.html#FAUCI-019) [FAUCI-020](https://prisonrecords.github.io/Map/covid-finances/receipts.html#FAUCI-020)
+
+### Later court outcome on inventor-payment amounts
+
+The September 4, 2026 district-court opinion granted HHS summary judgment and upheld withholding of individual inventor-award amounts under FOIA commercial-confidentiality analysis. It supersedes the May plaintiff brief as the latest captured merits outcome. It does not identify Fauci royalties or adjudicate financial misconduct; appellate status remains unverified. [CF-C001](receipts.html#CF-C001) · [CF-C002](receipts.html#CF-C002).
+
+## Added advisers, conflicts and manufacturing enforcement
+
+Operation Warp Speed adviser Moncef Slaoui worked through **Advanced Decision Vectors LLC**. HHS said he lacked award-making authority. His signed agreement disclosed retained GSK securities and specified an index-relative charitable-payment formula that could be satisfied as late as the death of the last surviving spouse. That contractual promise is not a completed donation. The July 2020 GSK and Sanofi arrangements have separate **$342 million** and **$1.769 billion** records; they overlap the rounded joint $2.1 billion announcement. [CF-C006–014](receipts.html#CF-C006).
+
+**Emergent BioSolutions** received approximately **$330 million** in federal payments before termination, according to the House investigation. The company accepted a **$1.5 million SEC penalty** in April 2025 for misleading manufacturing-readiness disclosures, without admitting or denying the findings, and a separate **$900,000 New York settlement obligation** in January 2026. New York separately sued former CEO Robert Kramer over alleged insider trading. Its records show **$10,121,079.50 gross proceeds**, **$2,526,688.94 exercise cost**, and thus a calculated **$7,594,390.56 spread before tax and fees**. The individual allegation remains distinct from the company settlements; the latest merits outcome has not been independently confirmed. [CF-C017–024](receipts.html#CF-C017).
+
+Former FDA commissioner **Scott Gottlieb** joined Pfizer's board in June 2019, after leaving FDA. Pfizer's 2026 proxy reports **$393,500** in 2025 director compensation, including stock grant value and a charitable match. This is a postgovernment corporate benefit, not a payment to him while he authorized COVID vaccines. [CF-C015–016](receipts.html#CF-C015).
 
 ## Executive benefits and ownership entities
 
@@ -122,13 +134,13 @@ The documented mechanisms are advance purchases, research support, licensing rig
 
 They do not establish that every recipient coordinated improper conduct or that company revenue reached Fauci personally. The personal prize has its own transfer and ethics record; the pharma and institutional flows have theirs.
 
-The remaining gaps are concrete: individual inventor-payment amounts; completed settlement payments; net product profit for most companies; missing later product disclosures; exact speaking/book/prize income; and any completed adjudication of the award-nomination concerns. All 31 record needs are retained in [gaps.csv](gaps.csv). No records requests or messages to outside parties were sent.
+The remaining gaps are concrete: individual inventor-payment amounts; completed settlement payments; net product profit for most companies; missing later product disclosures; exact speaking/book/prize income; and any completed adjudication of the award-nomination concerns. All 36 record needs are retained in [gaps.csv](gaps.csv). No records requests or messages to outside parties were sent.
 
 ## Current-period check
 
 Full-year 2026 actuals are not available at the December 9 cutoff. The first-nine-month figures are separate: Pfizer Comirnaty $1.301 billion and Paxlovid $656 million; Moderna COVID vaccines $1.680 billion; BioNTech COVID revenues €673.2 million; Gilead Veklury $253 million; Merck Lagevrio $49 million. None is annualized in the comparison.
 
-The official December 9, 2026 Conrad-release index was checked for new financial receipts. Its description did not identify a new quantified personal receipt; the full same-day deposition/text/email release was not substantively reviewed. This is a specific coverage limit, not a conclusion about its contents.
+December 9, 2026: reviewed the Conrad deposition financial-assertion references; companion text/email releases are not fully assessed. No new quantified personal financial benefit is inferred from Fifth Amendment invocations.
 
 ## Inspect and reuse the receipts
 

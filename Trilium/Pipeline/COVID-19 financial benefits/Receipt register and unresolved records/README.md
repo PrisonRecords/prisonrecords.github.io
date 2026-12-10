@@ -1,6 +1,6 @@
 # Receipt register and unresolved records
 
-[Search all 361 receipts](https://prisonrecords.github.io/Map/covid-finances/receipts.html) · [Source hashes](https://prisonrecords.github.io/Map/covid-finances/source-captures.csv)
+[Search all 386 receipts](https://prisonrecords.github.io/Map/covid-finances/receipts.html)
 
 ## Accounting rules
 
@@ -17,8 +17,8 @@
 
 ## Remaining records
 
-- Fauci personal finances: Complete individual NIH inventor-payment ledger with amounts, payer/license/patent, dates2020–2026; do not infer from institution totals.
-- Fauci personal finances: Grantidentifier and PI identity linking the2026HHSfootnote to the documented nomination chain; determine actual decisionmakers and recusal compliance.
+- Fauci personal finances: Complete individual NIH inventor-payment ledger with amounts, payer/license/patent, dates2020–2026; do not infer from institution totals. September 4, 2026 district-court opinion upheld individual-amount withholding; later appellate status remains unverified.
+- Fauci personal finances: Primary NIH grant identifiers, named PI and exact award amounts are now matched (CF-C003–005). Remaining: grant peer-review/funding decisions, who made them, and recusal compliance; the HHS unnamed-PI identification remains an inference.
 - Fauci personal finances: Any completed investigation/adjudication following HHSAdvisory26-01. Advisory alone is not a finding of criminal wrongdoing.
 - Fauci personal finances: Actual net DanDavid bankreceipt and fee if needed; current$899960evidence is Fauciemail plus$900kSWIFTcopy.
 - Fauci personal finances: Postretirement Lienhard cash receipt: date/amount despite2021denial and2023source listing.
@@ -48,6 +48,11 @@
 - Treatments and other vaccines: Four original URLs returned HTTP 403 to host capture (Regeneron FY2021 release and three AstraZeneca files/pages). Substantive annual claims use captured SEC substitutes where possible; web-only latest AstraZeneca result is explicitly labeled.
 - Federal procurement: Transaction-level actual outlays and invoices joined to each product revenue period; obligations and announced ceilings do not establish cleared receipts.
 - Price changes: Comparable net realized prices, quantities, rebates, distribution costs and product costs to estimate a per-dose profit margin or a like-for-like price-change effect.
+- Slaoui conflict mitigation: Executed closeout calculation, complete disposition records and completed charitable-transfer receipts; underlying adviser recommendations and recorded OWS board decisions for affected firms.
+- Fauci / Dinarello award: Grant peer-review and funding-decision records plus recusal records to test whether nomination affected awards. Primary grant identifiers and amounts are now linked; advisory unnamed-PI identity remains a stated inference.
+- NIH royalties: Complete individual amount/license ledger or a later appellate/release record; district court upheld withholding September 4, 2026.
+- Robert Kramer litigation: Current complete SDNY 1:26-cv-00991/state 450441/2026 docket and any merits disposition; retrieved mirror stops April 24, 2026.
+- Conrad release: Companion December 9 emails/texts have not all been substantively reviewed; no financial receipt is inferred from privilege assertions.
 
 ## Source-located observations
 
@@ -149,7 +154,7 @@ Period: 2020-11. Record status: documented.
 
 Source: [Senate release of Fauci award correspondence and ethics records](https://www.paul.senate.gov/wp-content/uploads/2026/07/7.24.2026_Fauci-Awards_FINAL_REDACTED.pdf). PDF pp 8,10; emailsNov 16 andNov 24 2020.
 
-Limit: Emails document work on nomination. This record alone does not establish grant quid pro quo or identify the unnamed PI in 2026 OGC funding footnote.
+Limit: Emails document work on nomination. This record alone does not establish grant quid pro quo or identify the unnamed PI in 2026 OGC funding footnote. Follow-up CF-C003–005 joins the named nominator to primary NIH grant records; it does not establish a quid pro quo.
 
 ### FAUCI-011 — Anthony S. Fauci
 
@@ -175,11 +180,11 @@ Limit: Agency legal opinion and recommendation, not a court judgment or criminal
 
 HHS advisory states an unnamed nominating PI received $378,524 NIAID funding in the nomination year and $364,649 the following year, over $1 m during Fauci tenure.
 
-Period: nomination_year. Record status: agency_assertion_unreconciled_to_grant_identifier.
+Period: nomination_year. Record status: agency_assertion_with_later_primary_grant_match.
 
 Source: [HHS OGC Advisory Opinion 26-01](https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/advisory-opinion-26-01.pdf). PDF p 1 footnote 1.
 
-Limit: Grant identifier and name are absent in this footnote. Do not automatically label it a payment to Fauci or equate unnamed PI with Dinarello without a bridge.
+Limit: The advisory opinion leaves its PI unnamed. NIH ExPORTER records independently identify Charles Dinarello as contact PI for 2R01AI015614-39A1 (FY2021 $378,524) and 5R01AI015614-40 (FY2022 $364,649), matching the opinion amounts. Identifying the unnamed PI as Dinarello remains an explicit record-join inference. Awards went to University of Colorado Denver, not his personal account. The project began in 1986; nomination did not establish control over grant decisions. See CF-C003–005.
 
 ### FAUCI-014 — Anthony S. Fauci
 
@@ -269,7 +274,7 @@ Period: 2026-05-04. Record status: filed_litigant_argument.
 
 Source: [American Transparency v. HHS, No.1:21-cv-02821-APM, Document 45, Plaintiff supplemental brief](https://www.judicialwatch.org/wp-content/uploads/2026/05/American-Transparency-v-HHS-sup-brief-02821.pdf). PDF p 1, court headerDocument 45; argument pp 1–13.
 
-Limit: Brief is a party position, not a court finding. Current complete individual ledger was not obtained in this review.
+Limit: Brief is a party position, not a court finding. Current complete individual ledger was not obtained in this review. Subsequent outcome: on September 4, 2026 the district court granted HHS summary judgment and upheld amount withholding under Exemption 4; CF-C001–002 preserve the opinion and its limits. The May brief is a litigant argument, not the final disposition.
 
 ### FAUCI-MCGRAW-2019 — Anthony S. Fauci
 
@@ -3660,3 +3665,253 @@ Period: 2025. Record status: reported in source.
 Source: [2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm). Ridgeback collaboration financial table.
 
 Limit: Cost of sales includes Ridgeback share of profits, royalties, amortization and inventory reserves. Derived measure is before tax/unallocated costs and not company-reported net profit.
+
+### CF-C001 — NIH inventor-payment disclosure
+
+The district court granted HHS summary judgment and upheld withholding of individual inventor-award amounts under FOIA commercial-confidentiality analysis.
+
+Period: 2026-09-04. Record status: district_court_final_opinion.
+
+Source: [American Transparency v. HHS, D.D.C. 21-cv-02821, Document 49](https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_21-cv-02821/pdf/USCOURTS-dcd-1_21-cv-02821-1.pdf). pp. 3–10, especially pp. 7–10.
+
+Limit: This resolves the district-court merits issue. Appeal status has not been independently confirmed. It does not identify Fauci payments or adjudicate financial misconduct.
+
+### CF-C002 — NIH inventor-payment disclosure
+
+The court accepted NIH testimony estimating 70,000 redacted lines and 36,000 staff hours to separate awards that could not reveal licensee royalties.
+
+Period: 2026-09-04. Record status: court_accepted_agency_estimate.
+
+Source: [American Transparency v. HHS, D.D.C. 21-cv-02821, Document 49](https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_21-cv-02821/pdf/USCOURTS-dcd-1_21-cv-02821-1.pdf). p. 7.
+
+Limit: These are review-burden estimates, not payment amounts. The court held further segregation unreasonably burdensome.
+
+### CF-C003 — Charles Dinarello / University of Colorado Denver
+
+NIH FY2021 data lists Dinarello as contact PI for 2R01AI015614-39A1; NIAID funded $378,524, comprising $250,046 direct and $128,478 indirect costs.
+
+Period: FY2021. Record status: documented.
+
+Source: [NIH ExPORTER FY2021 project dataset](https://reporter.nih.gov/exporter/projects/download/2021). RePORTER_PRJ_C_FY2021.csv; APPLICATION_ID 10366945; award notice 2021-09-21.
+
+Limit: Institutional research award, not Dinarello personal take-home or a payment to Fauci. Project start 1986-12-01; support year 39.
+
+### CF-C004 — Charles Dinarello / University of Colorado Denver
+
+NIH FY2022 data lists Dinarello as contact PI for 5R01AI015614-40; NIAID funded $364,649, comprising $250,046 direct and $114,603 indirect costs.
+
+Period: FY2022. Record status: documented.
+
+Source: [NIH ExPORTER FY2022 project dataset](https://reporter.nih.gov/exporter/projects/download/2022). RePORTER_PRJ_C_FY2022.csv; APPLICATION_ID 10492671; award notice 2022-08-15.
+
+Limit: Continuation of the same long-running university project; award amount is not personal income or evidence of a grant-for-nomination exchange.
+
+### CF-C005 — Anthony Fauci / Charles Dinarello
+
+The two NIH grant amounts exactly match the unnamed PI amounts in HHS Advisory 26-01. Released November 2020 emails independently name Dinarello as the prize nominator.
+
+Period: 2020–2022; reviewed 2026. Record status: corroborated_record_join_with_inference.
+
+Source: [NIH ExPORTER FY2021 project dataset](https://reporter.nih.gov/exporter/projects/download/2021). NIH application IDs 10366945 and 10492671; HHS p. 1 n.1; award correspondence PDF pp. 8–10.
+
+Limit: The funded-nominator relationship is directly corroborated. Identifying him as the advisory’s unnamed PI remains an inference. November 2020 falls in FY2021; the grant notice itself is dated September 2021. No quid pro quo or Fauci grant decision is shown.
+
+### CF-C006 — Moncef Slaoui / Advanced Decision Vectors LLC
+
+HHS procured Slaoui through a contractor and stated he was not a federal employee, could not award federal contracts or grants, and was governed by contract/FAR ethics terms.
+
+Period: 2020-07-30. Record status: official_agency_explanation.
+
+Source: [HHS July 30, 2020 response to Senator Warren, including OGC explanation](https://www.warren.senate.gov/wp-content/uploads/media/doc/July%2030%20HHS%20Letter%20to%20Sen%20Warren.pdf). pp. 3–4, OGC enclosure.
+
+Limit: The letter uses “Advance Decision Vectors”; congressional records identify Advanced Decision Vectors LLC. Advisory influence can exist without contracting-officer authority.
+
+### CF-C007 — Moncef Slaoui
+
+His signed disclosure lists GSK, Moderna and Lonza in the securities appendix and six board/advisory affiliations in the separate appendix.
+
+Period: 2020-05. Record status: documented.
+
+Source: [Moncef Slaoui financial holdings and nondisclosure statement with contract addendum](https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/HHS%20NDA_FE_Dr.%20Slaoui_05.18.2020.pdf). PDF pp. 4–5, appendices A–B.
+
+Limit: A dated initial disclosure, not proof that each position was retained throughout service; later divestiture/resignation records must also be read.
+
+### CF-C008 — Moncef Slaoui
+
+The addendum calculates an NIH donation using a pharmaceutical-index-relative formula and permits testamentary donation after the last death of the employee and spouse. It excludes vested/unvested options and unvested/restricted securities from that agreement.
+
+Period: 2020-05. Record status: executed_terms.
+
+Source: [Moncef Slaoui financial holdings and nondisclosure statement with contract addendum](https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/HHS%20NDA_FE_Dr.%20Slaoui_05.18.2020.pdf). PDF pp. 2–3, sections 2(b), 2(c), 3 and 4; page 3 visually verified.
+
+Limit: This documents the terms and retained exposure; the actual closeout calculation, donation and personal gains were not obtained.
+
+### CF-C009 — Moncef Slaoui / Moderna
+
+Moderna’s SEC-filed announcement dates Slaoui’s board resignation to May 15, 2020, upon appointment to Operation Warp Speed; he joined the board in 2017.
+
+Period: 2020-05-15. Record status: documented.
+
+Source: [Moderna SEC-filed announcement of Slaoui board resignation](https://www.sec.gov/Archives/edgar/data/1682852/000119312520143814/d924269dex991.htm). Exhibit 99.1, opening paragraphs.
+
+Limit: Resignation announcement does not itself quantify disposal proceeds or a completed charitable gift.
+
+### CF-C010 — Advanced Decision Vectors LLC
+
+The committee report identifies order 75N98020F00001, increased from $100,000 to $611,000, and a related $465,000 order, 75N98020F00002, supporting multiple OWS advisers.
+
+Period: 2020-05–07. Record status: congressional_report_citing_USASpending.
+
+Source: [House Select Subcommittee interim staff report, October 2020](https://www.govinfo.gov/content/pkg/GOVPUB-Y4_OV2-PURL-gpo173755/pdf/GOVPUB-Y4_OV2-PURL-gpo173755.pdf). printed pp. 13–14 and notes 82–84, 87; PDF pp. 15–16, 59.
+
+Limit: Contract amounts cover adviser services collectively; they are not Slaoui’s personal compensation. Do not add the superseded $100,000 to $611,000.
+
+### CF-C011 — GlaxoSmithKline LLC
+
+Army contract W15QKN-20-C-0048 names GlaxoSmithKline LLC and states a $342,000,000 initial award.
+
+Period: 2020-07-30. Record status: documented.
+
+Source: [U.S. Army contract W15QKN-20-C-0048 with GlaxoSmithKline LLC](https://www.hhs.gov/sites/default/files/glaxosmithkline-covid-19-vaccine-contract.pdf). PDF p. 1, boxes 2, 17a and 26; contract number confirmed in continuation sheets.
+
+Limit: Initial award amount; not a cash-payment ledger, profit, or money personally paid to Slaoui.
+
+### CF-C012 — Sanofi Pasteur Inc. / Advanced Technology International
+
+The Army’s technical direction letter directs ATI to issue Sanofi an undefinitized project agreement, with $1,769,013,470 for project efforts under OTA W15QKN-16-9-1002.
+
+Period: 2020-07-30. Record status: documented.
+
+Source: [Army technical direction letter and Sanofi project agreement, MCDC2011-005](https://www.hhs.gov/sites/default/files/sanofi-covid-19-vaccine-contract.pdf). PDF pp. 1–2, technical direction letter; MCDC2011-005.
+
+Limit: Project funding and undefinitized limitations apply; some total/fee details are redacted. This is not a receipt or final company profit.
+
+### CF-C013 — Sanofi / GSK
+
+The companies announced up to $2.1 billion of U.S. funding for the joint vaccine, with most funding going to Sanofi.
+
+Period: 2020-07-31. Record status: documented.
+
+Source: [Sanofi and GSK announce Operation Warp Speed agreement](https://www.gsk.com/en-gb/media/press-releases/sanofi-and-gsk-selected-for-operation-warp-speed-to-supply-united-states-government-with-100-million-doses-of-covid-19-vaccine/). July 31, 2020 release, funding paragraph.
+
+Limit: Rounded joint announcement overlaps the individual agreements. It is not an additional $2.1 billion, nor all GSK money.
+
+### CF-C014 — William Erhardt / Rachel Harrigan / Carlo de Notaristefani
+
+The committee report identifies Pfizer holdings for Erhardt and Harrigan, other Erhardt pharmaceutical interests, and de Notaristefani’s Teva interest while advising OWS.
+
+Period: 2020. Record status: congressional_findings_from_disclosures.
+
+Source: [House Select Subcommittee interim staff report, October 2020](https://www.govinfo.gov/content/pkg/GOVPUB-Y4_OV2-PURL-gpo173755/pdf/GOVPUB-Y4_OV2-PURL-gpo173755.pdf). printed pp. 13–14 and notes 94–99.
+
+Limit: Potential conflicts documented by the committee; individual gains and particular influenced decisions remain unquantified.
+
+### CF-C015 — Scott Gottlieb
+
+Pfizer appointed former FDA commissioner Scott Gottlieb to its board on June 27, 2019, including regulatory/compliance and science/technology committees.
+
+Period: 2019-06-27. Record status: documented.
+
+Source: [Pfizer announces Scott Gottlieb board appointment](https://www.pfizer.com/news/press-release/press-release-detail/scott_gottlieb_elected_to_pfizer_s_board_of_directors). dated announcement, opening two paragraphs.
+
+Limit: He had left FDA before COVID. This is a revolving-door relationship, not evidence that he approved Pfizer’s COVID vaccine as FDA commissioner.
+
+### CF-C016 — Scott Gottlieb / Pfizer
+
+Pfizer reports 2025 director compensation of $393,500: $185,000 fees earned or paid in cash, $205,000 grant-date stock value and $3,500 charitable matching contributions.
+
+Period: 2025. Record status: documented.
+
+Source: [Pfizer 2026 proxy, 2025 director compensation](https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm). printed pp. 33–34, 2025 Director Compensation Table and notes 1–2.
+
+Limit: Mixed compensation measure; $3,500 went to charities, and stock value is not necessarily cash received. Companywide service, not a COVID-only allocation.
+
+### CF-C017 — Emergent BioSolutions
+
+The House report records HHS’s account that Emergent received $330 million before the November 2021 termination, avoiding over $320 million of remaining contract payments.
+
+Period: 2020–2021. Record status: congressional_report_of_HHS_payment_account.
+
+Source: [House committees report: Coronavirus Vaccine Manufacturing Failures of Emergent BioSolutions](https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/Coronavirus%20Vaccine%20Manufacturing%20Failures%20of%20Emergent%20BioSolutions.pdf). printed pp. 16–17 (PDF pp. 18–19), section VII.
+
+Limit: Government payments, not profit. Termination was for convenience by agreement; some vaccine output was released, and HHS did not seek reimbursement of earlier payments.
+
+### CF-C018 — Emergent BioSolutions
+
+The SEC entered a settled order finding materially misleading statements about COVID manufacturing readiness and imposed a $1.5 million civil penalty.
+
+Period: 2025-04-07. Record status: SEC_settled_order_no_admission.
+
+Source: [SEC settled order, In re Emergent BioSolutions, Release 33-11371](https://www.sec.gov/files/litigation/admin/2025/33-11371.pdf). pp. 1–5, sections II–IV, especially paragraphs 1, 17 and IV(B).
+
+Limit: Emergent neither admitted nor denied the findings. The order concerns company securities disclosures; it is not a criminal conviction or a judgment against Kramer.
+
+### CF-C019 — Emergent BioSolutions
+
+New York’s Assurance 26-001 requires a $900,000 payment and changes to executive-trading controls; Emergent neither admits nor denies the OAG findings.
+
+Period: 2026-01-15. Record status: executed_settlement_no_admission.
+
+Source: [New York OAG Assurance 26-001 with Emergent BioSolutions](https://ag.ny.gov/sites/default/files/settlements-agreements/emergent-biosolutions-inc-assurance-of-discontinuance-2026.pdf). pp. 7–8, paragraphs 31 and 34–38.
+
+Limit: This is the company settlement, separate from the individual Kramer lawsuit; completion of the payment was not independently verified.
+
+### CF-C020 — Robert G. Kramer
+
+The OAG settlement records $10,121,079.50 of stock-sale proceeds and $2,526,688.94 of exercise costs. Subtraction gives $7,594,390.56 before taxes and fees.
+
+Period: 2021-01–02. Record status: agency_record_with_derived_arithmetic.
+
+Source: [New York OAG Assurance 26-001 with Emergent BioSolutions](https://ag.ny.gov/sites/default/files/settlements-agreements/emergent-biosolutions-inc-assurance-of-discontinuance-2026.pdf). Assurance p. 6 paragraph 25; complaint p. 4 paragraph 13 and transaction allegations.
+
+Limit: Gross sale proceeds are not net profit. The arithmetic does not decide the disputed legality of Kramer’s trades.
+
+### CF-C021 — Robert G. Kramer
+
+New York alleges Kramer adopted his November 2020 trading plan after learning of unresolved vaccine contamination and before the problems became public.
+
+Period: 2026-01-15 filing; 2020–2021 conduct. Record status: filed_complaint_not_verdict.
+
+Source: [New York OAG complaint against Robert G. Kramer, Index 450441/2026](https://ag.ny.gov/sites/default/files/court-filings/new-york-v-robert-g-kramer-complaint-2026.pdf). complaint paragraphs 1–15, 65–90.
+
+Limit: The complaint is an accusation, not a criminal conviction. Kramer disputes wrongdoing. The retrieved docket does not establish a final merits outcome.
+
+### CF-C022 — Robert G. Kramer litigation
+
+The public docket mirror shows removal to SDNY on February 4, 2026 and remand-motion briefing through April 24, 2026.
+
+Period: 2026-02–04. Record status: dated_docket_mirror.
+
+Source: [SDNY docket mirror, People of New York v. Kramer, 1:26-cv-00991](https://dockets.justia.com/docket/new-york/nysdce/1%3A2026cv00991/657375). 1:26-cv-00991, entries 1, 13–21; docket last retrieved 2026-04-24.
+
+Limit: A December search found no later dispositive ruling, but the dated mirror is not a complete current docket. Do not state that the case was won, lost or paid.
+
+### CF-C023 — Emergent BioSolutions
+
+The SEC order identifies the $628 million OWS task order, repeated readiness warnings and misleading public statements during 2020–2021.
+
+Period: 2020–2021. Record status: SEC_settled_findings_no_admission.
+
+Source: [SEC settled order, In re Emergent BioSolutions, Release 33-11371](https://www.sec.gov/files/litigation/admin/2025/33-11371.pdf). pp. 2–4, paragraphs 5–9.
+
+Limit: Initial task-order value overlaps the $330 million payment account; the figures are not additive.
+
+### CF-C024 — Emergent BioSolutions
+
+The August 2022 committee update adds approximately 135 million unusable vaccine doses to the nearly 400 million described in May, exceeding 525 million in total.
+
+Period: 2022-08. Record status: congressional_investigative_finding.
+
+Source: [House committees update: 135 million additional Emergent doses unusable](https://oversightdemocrats.house.gov/news/press-releases/chairs-clyburn-maloney-reveal-that-quality-failures-by-emergent-biosolutions). August 11, 2022 release opening and findings; May report executive summary.
+
+Limit: Dose counts include rejected/aborted batches and estimates of yield; they are not doses administered or a monetary loss calculation.
+
+### CF-C025 — Patricia Conrad deposition
+
+The September 18 deposition released December 9 records Conrad declining substantive questions on Fifth Amendment advice.
+
+Period: 2026-09-18; released 2026-12-09. Record status: published_testimony.
+
+Source: [Senate release of Patricia Conrad September 18, 2026 deposition](https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Deposition-Transcript.pdf). printed pp. 11–17, questions and privilege assertions.
+
+Limit: A question is not proof of its premise, and invoking privilege is not proof of a payment or offense. No personal-profit inference is drawn from that invocation; companion email releases need separate substantive review.

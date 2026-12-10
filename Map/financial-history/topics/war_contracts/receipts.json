@@ -1,0 +1,3130 @@
+{
+  "scope": {
+    "title": "Iraq/Afghanistan war contracting and accounting receipts",
+    "activity_period": "2001–2021; each figure has its own narrower coverage",
+    "legal_update_cutoff": "2026-12-09",
+    "created_at": "2026-12-10T04:49:10.565278+00:00",
+    "currency_policy": "Nominal U.S. dollars; no inflation adjustment. Money rows use base dollars.",
+    "method": "Primary SEC filings, GAO/SIGAR reports, Army publications, DOJ resolutions and Congressional records; numerical sums only within compatible scopes.",
+    "nonadditivity": "There is no grand total across this ledger. Annuals overlap cumulatives; budgets, obligations, outlays, revenue, profits, losses, recoveries, claims waived and verdicts are different measures.",
+    "completion": "Bounded source-verified research pass, not a complete forensic accounting of all war recipients or personal fortunes.",
+    "originals_captured": 41
+  },
+  "claims": [
+    {
+      "id": "WAR-C001",
+      "subject": "Halliburton Company including KBR",
+      "claim": "Halliburton reported approximately $3.6 billion of Iraq-related consolidated revenue in 2003.",
+      "amount": 3600000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003",
+      "measure": "recognized_revenue",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S002"
+      ],
+      "locator": "MD&A, Summary of Consolidated Results; search \"In 2003, Iraq-related work\"",
+      "limits": "Rounded company disclosure. Iraq-related services can include support outside Iraq. Revenue is not operating income, net income, government cash paid, or an executive distribution."
+    },
+    {
+      "id": "WAR-C002",
+      "subject": "Halliburton Company including KBR",
+      "claim": "Halliburton reported $85 million of Iraq-related consolidated operating income in 2003, before corporate costs and taxes.",
+      "amount": 85000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003",
+      "measure": "operating_income_before_corporate_costs_and_taxes",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S002"
+      ],
+      "locator": "Same explicit Iraq-related-work paragraph",
+      "limits": "Not net income and not personal income. Use these explicit consolidated amounts, not year-over-year changes in the narrower Government and Infrastructure segment, which do not reconcile to the same scope."
+    },
+    {
+      "id": "WAR-C003",
+      "subject": "Halliburton Company including KBR",
+      "claim": "Halliburton reported approximately $7.1 billion of Iraq-related consolidated revenue in 2004.",
+      "amount": 7100000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004",
+      "measure": "recognized_revenue",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S002"
+      ],
+      "locator": "MD&A, Summary of Consolidated Results; search \"In 2004, Iraq-related work\"",
+      "limits": "Rounded company disclosure. Iraq-related services can include support outside Iraq. Revenue is not operating income, net income, government cash paid, or an executive distribution."
+    },
+    {
+      "id": "WAR-C004",
+      "subject": "Halliburton Company including KBR",
+      "claim": "Halliburton reported $78 million of Iraq-related consolidated operating income in 2004, before corporate costs and taxes.",
+      "amount": 78000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004",
+      "measure": "operating_income_before_corporate_costs_and_taxes",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S002"
+      ],
+      "locator": "Same explicit Iraq-related-work paragraph",
+      "limits": "Not net income and not personal income. Use these explicit consolidated amounts, not year-over-year changes in the narrower Government and Infrastructure segment, which do not reconcile to the same scope."
+    },
+    {
+      "id": "WAR-C005",
+      "subject": "Halliburton Company including KBR",
+      "claim": "Halliburton reported approximately $5.4 billion of Iraq-related consolidated revenue in 2005.",
+      "amount": 5400000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005",
+      "measure": "recognized_revenue",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S001"
+      ],
+      "locator": "MD&A, Summary of Consolidated Results; search \"In 2005, Iraq-related work\"",
+      "limits": "Rounded company disclosure. Iraq-related services can include support outside Iraq. Revenue is not operating income, net income, government cash paid, or an executive distribution."
+    },
+    {
+      "id": "WAR-C006",
+      "subject": "Halliburton Company including KBR",
+      "claim": "Halliburton reported $172 million of Iraq-related consolidated operating income in 2005, before corporate costs and taxes.",
+      "amount": 172000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005",
+      "measure": "operating_income_before_corporate_costs_and_taxes",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S001"
+      ],
+      "locator": "Same explicit Iraq-related-work paragraph",
+      "limits": "Not net income and not personal income. Use these explicit consolidated amounts, not year-over-year changes in the narrower Government and Infrastructure segment, which do not reconcile to the same scope."
+    },
+    {
+      "id": "WAR-C007",
+      "subject": "Halliburton Company including KBR",
+      "claim": "Halliburton reported approximately $4.7 billion of Iraq-related consolidated revenue in 2006.",
+      "amount": 4700000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2006",
+      "measure": "recognized_revenue",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S003"
+      ],
+      "locator": "MD&A, Summary of Consolidated Results; search \"In 2006, Iraq-related work\"",
+      "limits": "Rounded company disclosure. Iraq-related services can include support outside Iraq. Revenue is not operating income, net income, government cash paid, or an executive distribution."
+    },
+    {
+      "id": "WAR-C008",
+      "subject": "Halliburton Company including KBR",
+      "claim": "Halliburton reported $166 million of Iraq-related consolidated operating income in 2006, before corporate costs and taxes.",
+      "amount": 166000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2006",
+      "measure": "operating_income_before_corporate_costs_and_taxes",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S003"
+      ],
+      "locator": "Same explicit Iraq-related-work paragraph",
+      "limits": "Not net income and not personal income. Use these explicit consolidated amounts, not year-over-year changes in the narrower Government and Infrastructure segment, which do not reconcile to the same scope."
+    },
+    {
+      "id": "WAR-C009",
+      "subject": "Halliburton Company including KBR",
+      "claim": "Sum of four expressly reported annual Iraq-related revenue amounts: approximately $20.8 billion.",
+      "amount": 20800000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003–2006",
+      "measure": "derived_cumulative_recognized_revenue",
+      "status": "calculated_from_reported_annuals",
+      "source_ids": [
+        "WAR-S001",
+        "WAR-S002",
+        "WAR-S003"
+      ],
+      "locator": "Annual Iraq-related-work paragraphs; 3.6 + 7.1 + 5.4 + 4.7 billion",
+      "limits": "Rounded annual figures. Overlaps KBR geographic Iraq revenue and related contract obligations; do not add them."
+    },
+    {
+      "id": "WAR-C010",
+      "subject": "Halliburton Company including KBR",
+      "claim": "Sum of four expressly reported Iraq-related operating-income amounts: $501 million before corporate costs and taxes; approximately 2.41% of the rounded $20.8 billion revenue.",
+      "amount": 501000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003–2006",
+      "measure": "derived_cumulative_operating_income_before_corporate_costs_and_taxes",
+      "status": "calculated_from_reported_annuals",
+      "source_ids": [
+        "WAR-S001",
+        "WAR-S002",
+        "WAR-S003"
+      ],
+      "locator": "85 + 78 + 172 + 166 million",
+      "limits": "An operating-income subtotal, not net profit, executive wealth, or evidence that any official received these funds."
+    },
+    {
+      "id": "WAR-C011",
+      "subject": "Halliburton Company / KBR Inc.",
+      "claim": "Halliburton completed KBR separation on April 5, 2007 by exchanging its remaining 135,627,000 KBR shares for Halliburton common shares.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2007-04-05",
+      "measure": "corporate_separation",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S020"
+      ],
+      "locator": "Note describing Offering and Exchange Offer",
+      "limits": "Later KBR revenue should not be silently attributed to Halliburton as though it remained the parent."
+    },
+    {
+      "id": "WAR-C012",
+      "subject": "KBR Inc.",
+      "claim": "KBR geographic disclosure assigns $5,116 million revenue to Iraq in 2005.",
+      "amount": 5116000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005",
+      "measure": "recognized_revenue_country_location_Iraq",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S006"
+      ],
+      "locator": "Selected Geographic Information, Revenue, Iraq row",
+      "limits": "Revenue assigned by location of products/services. This differs from Iraq-related work and worldwide LOGCAP. No Iraq-only operating or net income is provided in this table."
+    },
+    {
+      "id": "WAR-C013",
+      "subject": "KBR Inc.",
+      "claim": "KBR geographic disclosure assigns $4,331 million revenue to Iraq in 2006.",
+      "amount": 4331000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2006",
+      "measure": "recognized_revenue_country_location_Iraq",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S006"
+      ],
+      "locator": "Selected Geographic Information, Revenue, Iraq row",
+      "limits": "Revenue assigned by location of products/services. This differs from Iraq-related work and worldwide LOGCAP. No Iraq-only operating or net income is provided in this table."
+    },
+    {
+      "id": "WAR-C014",
+      "subject": "KBR Inc.",
+      "claim": "KBR geographic disclosure assigns $4,329 million revenue to Iraq in 2007.",
+      "amount": 4329000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2007",
+      "measure": "recognized_revenue_country_location_Iraq",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S006"
+      ],
+      "locator": "Selected Geographic Information, Revenue, Iraq row",
+      "limits": "Revenue assigned by location of products/services. This differs from Iraq-related work and worldwide LOGCAP. No Iraq-only operating or net income is provided in this table."
+    },
+    {
+      "id": "WAR-C015",
+      "subject": "KBR Inc.",
+      "claim": "KBR geographic disclosure assigns $5,033 million revenue to Iraq in 2008.",
+      "amount": 5033000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2008",
+      "measure": "recognized_revenue_country_location_Iraq",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S004"
+      ],
+      "locator": "Selected Geographic Information, Revenue, Iraq row",
+      "limits": "Revenue assigned by location of products/services. This differs from Iraq-related work and worldwide LOGCAP. No Iraq-only operating or net income is provided in this table."
+    },
+    {
+      "id": "WAR-C016",
+      "subject": "KBR Inc.",
+      "claim": "KBR geographic disclosure assigns $4,239 million revenue to Iraq in 2009.",
+      "amount": 4239000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2009",
+      "measure": "recognized_revenue_country_location_Iraq",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S004"
+      ],
+      "locator": "Selected Geographic Information, Revenue, Iraq row",
+      "limits": "Revenue assigned by location of products/services. This differs from Iraq-related work and worldwide LOGCAP. No Iraq-only operating or net income is provided in this table."
+    },
+    {
+      "id": "WAR-C017",
+      "subject": "KBR Inc.",
+      "claim": "KBR geographic disclosure assigns $2,891 million revenue to Iraq in 2010.",
+      "amount": 2891000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2010",
+      "measure": "recognized_revenue_country_location_Iraq",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S004"
+      ],
+      "locator": "Selected Geographic Information, Revenue, Iraq row",
+      "limits": "Revenue assigned by location of products/services. This differs from Iraq-related work and worldwide LOGCAP. No Iraq-only operating or net income is provided in this table."
+    },
+    {
+      "id": "WAR-C018",
+      "subject": "KBR Inc.",
+      "claim": "KBR geographic disclosure assigns $1,969 million revenue to Iraq in 2011.",
+      "amount": 1969000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2011",
+      "measure": "recognized_revenue_country_location_Iraq",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S005"
+      ],
+      "locator": "Selected Geographic Information, Revenue, Iraq row",
+      "limits": "Revenue assigned by location of products/services. This differs from Iraq-related work and worldwide LOGCAP. No Iraq-only operating or net income is provided in this table."
+    },
+    {
+      "id": "WAR-C019",
+      "subject": "KBR Inc.",
+      "claim": "KBR geographic disclosure assigns $445 million revenue to Iraq in 2012.",
+      "amount": 445000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2012",
+      "measure": "recognized_revenue_country_location_Iraq",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S005"
+      ],
+      "locator": "Selected Geographic Information, Revenue, Iraq row",
+      "limits": "Revenue assigned by location of products/services. This differs from Iraq-related work and worldwide LOGCAP. No Iraq-only operating or net income is provided in this table."
+    },
+    {
+      "id": "WAR-C020",
+      "subject": "KBR Inc.",
+      "claim": "KBR geographic disclosure assigns $322 million revenue to Iraq in 2013.",
+      "amount": 322000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2013",
+      "measure": "recognized_revenue_country_location_Iraq",
+      "status": "company_SEC_disclosure",
+      "source_ids": [
+        "WAR-S005"
+      ],
+      "locator": "Selected Geographic Information, Revenue, Iraq row",
+      "limits": "Revenue assigned by location of products/services. This differs from Iraq-related work and worldwide LOGCAP. No Iraq-only operating or net income is provided in this table."
+    },
+    {
+      "id": "WAR-C021",
+      "subject": "KBR Inc.",
+      "claim": "The nine comparable KBR geographic Iraq revenue rows total $28.675 billion.",
+      "amount": 28675000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005–2013",
+      "measure": "derived_cumulative_geographic_revenue",
+      "status": "calculated_from_reported_annuals",
+      "source_ids": [
+        "WAR-S006",
+        "WAR-S004",
+        "WAR-S005"
+      ],
+      "locator": "Selected Geographic Information, Iraq rows",
+      "limits": "Overlaps Halliburton 2005–2006 consolidated Iraq-related revenue. Not a 2001–2021 complete war-revenue figure; not a profit figure."
+    },
+    {
+      "id": "WAR-C022",
+      "subject": "U.S. Army / Kellogg Brown & Root",
+      "claim": "Army testimony states LOGCAP III was competitively awarded to KBR in December 2001 from three qualified bidders; individual task orders paid negotiated costs plus 1% base fee and up to 2% award fee.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001 award; 2007 testimony",
+      "measure": "procurement_method_and_fee_formula",
+      "status": "official_testimony",
+      "source_ids": [
+        "WAR-S029"
+      ],
+      "locator": "Hearing testimony; search \"three qualified bidders\"",
+      "limits": "Competitively awarding the umbrella contract does not mean every later task order or subcontract was separately competed, nor does a contractual fee equal corporate net margin."
+    },
+    {
+      "id": "WAR-C023",
+      "subject": "KBR / LOGCAP III",
+      "claim": "Army reported worldwide LOGCAP III total contract value of $35.7 billion as of March 31, 2010.",
+      "amount": 35700000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001–2010-03-31",
+      "measure": "reported_contract_value",
+      "status": "official_Army_report",
+      "source_ids": [
+        "WAR-S039"
+      ],
+      "locator": "LOGCAP HISTORY / TIMELINE, LOGCAP III",
+      "limits": "Army calls this contract value, not cash disbursed or profit. Includes Afghanistan, Iraq, Kuwait and Republic of Georgia; overlaps annual revenues and contract actions."
+    },
+    {
+      "id": "WAR-C024",
+      "subject": "U.S. Army / LOGCAP IV contractors",
+      "claim": "After protests and reevaluation, Army reaffirmed full-and-open LOGCAP IV awards to DynCorp International LLC, Fluor Intercontinental Inc., and Kellogg Brown & Root Services; five offerors competed.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2007 initial awards; 2008-04-17 reaffirmation",
+      "measure": "procurement_method",
+      "status": "official_Army_report",
+      "source_ids": [
+        "WAR-S011"
+      ],
+      "locator": "Full article",
+      "limits": "Parent company brands and legal prime entities must be distinguished. Task orders are separate from the umbrella award."
+    },
+    {
+      "id": "WAR-C025",
+      "subject": "LOGCAP IV three performance contractors",
+      "claim": "LOGCAP IV had an aggregate potential ceiling of $150 billion across its performance contracts.",
+      "amount": 150000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "LOGCAP IV term; reported 2018",
+      "measure": "aggregate_contract_ceiling",
+      "status": "official_Army_report",
+      "source_ids": [
+        "WAR-S042"
+      ],
+      "locator": "Paragraph preceding \"actual amount obligated\"",
+      "limits": "Potential maximum, not money paid. Do not present $150 billion as awarded cash, revenue, profit or loss."
+    },
+    {
+      "id": "WAR-C026",
+      "subject": "LOGCAP IV three performance contractors",
+      "claim": "Army reported actual obligations across all LOGCAP IV task orders of $22 billion as of mid-January 2018.",
+      "amount": 22000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through mid-January 2018",
+      "measure": "cumulative_contract_obligations",
+      "status": "official_Army_report",
+      "source_ids": [
+        "WAR-S042"
+      ],
+      "locator": "Search \"actual amount obligated\"",
+      "limits": "Worldwide multi-contractor total. No recipient split or complete 2021 cutoff in this source. Substantially below the ceiling; not additive to recipients’ revenues."
+    },
+    {
+      "id": "WAR-C027",
+      "subject": "Brown & Root Services, division of Kellogg Brown & Root Inc.",
+      "claim": "GAO records $1,390,095,044 obligated for Restore Iraqi Oil by September 30, 2003.",
+      "amount": 1390095044,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2003-09-30",
+      "measure": "contract_obligations",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S009"
+      ],
+      "locator": "Appendix II, U.S. Army Corps of Engineers / Brown & Root Services, Restore Iraqi oil",
+      "limits": "Not the ceiling and not a payment or profit measure. Later cumulative RIO obligations include this amount."
+    },
+    {
+      "id": "WAR-C028",
+      "subject": "KBR / Restore Iraqi Oil",
+      "claim": "GAO reports more than $2.5 billion obligated under RIO by May 2004.",
+      "amount": 2500000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through May 2004",
+      "measure": "contract_obligations_lower_bound",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S008"
+      ],
+      "locator": "Footnote 7 and discussion of RIO contract",
+      "limits": "Source is greater than $2.5 billion, not exactly $2.5 billion. Cumulative update that overlaps the FY2003 amount."
+    },
+    {
+      "id": "WAR-C029",
+      "subject": "KBR / Restore Iraqi Oil",
+      "claim": "GAO found the March 2003 sole-source RIO award generally complied with legal standards, while the earlier $1.9 million contingency-planning task order was outside LOGCAP scope and should have had a separate written noncompetitive justification.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "November 2002–2003; GAO June 2004 review",
+      "measure": "procurement_compliance",
+      "status": "GAO_finding",
+      "source_ids": [
+        "WAR-S009"
+      ],
+      "locator": "Results in Brief; Table 5; discussion beginning \"Army Field Support Command issued a $1.9 million task order\"",
+      "limits": "This is a mixed finding. It supports scrutiny of the planning task order, but not the statement that every KBR contract was no-bid or that the RIO sole-source award was itself adjudged illegal."
+    },
+    {
+      "id": "WAR-C030",
+      "subject": "Bechtel National Inc.",
+      "claim": "GAO records $1,029,833,259 obligated for USAID capital construction as of September 30, 2003.",
+      "amount": 1029833259,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2003-09-30",
+      "measure": "contract_obligations",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S009"
+      ],
+      "locator": "Appendix II, named contractor row",
+      "limits": "This table covers selected Iraq reconstruction contracts, not all federal work, total corporate revenue, all war spending, or recipient profit. No wrongdoing follows merely from receipt."
+    },
+    {
+      "id": "WAR-C031",
+      "subject": "Fluor Intercontinental Inc.",
+      "claim": "GAO records $102,460,000 obligated for U.S. Army Corps of Engineers restoration of Iraqi electricity as of September 30, 2003.",
+      "amount": 102460000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2003-09-30",
+      "measure": "contract_obligations",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S009"
+      ],
+      "locator": "Appendix II, named contractor row",
+      "limits": "This table covers selected Iraq reconstruction contracts, not all federal work, total corporate revenue, all war spending, or recipient profit. No wrongdoing follows merely from receipt."
+    },
+    {
+      "id": "WAR-C032",
+      "subject": "Washington International Inc.",
+      "claim": "GAO records $110,960,000 obligated for U.S. Army Corps of Engineers restoration of Iraqi electricity as of September 30, 2003.",
+      "amount": 110960000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2003-09-30",
+      "measure": "contract_obligations",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S009"
+      ],
+      "locator": "Appendix II, named contractor row",
+      "limits": "This table covers selected Iraq reconstruction contracts, not all federal work, total corporate revenue, all war spending, or recipient profit. No wrongdoing follows merely from receipt."
+    },
+    {
+      "id": "WAR-C033",
+      "subject": "Perini Corporation",
+      "claim": "GAO records $66,589,900 obligated for U.S. Army Corps of Engineers restoration of Iraqi electricity as of September 30, 2003.",
+      "amount": 66589900,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2003-09-30",
+      "measure": "contract_obligations",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S009"
+      ],
+      "locator": "Appendix II, named contractor row",
+      "limits": "This table covers selected Iraq reconstruction contracts, not all federal work, total corporate revenue, all war spending, or recipient profit. No wrongdoing follows merely from receipt."
+    },
+    {
+      "id": "WAR-C034",
+      "subject": "DynCorp International LLC",
+      "claim": "GAO records $19,640,359 obligated for Department of State law enforcement, judicial and corrections support as of September 30, 2003.",
+      "amount": 19640359,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2003-09-30",
+      "measure": "contract_obligations",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S009"
+      ],
+      "locator": "Appendix II, named contractor row",
+      "limits": "This table covers selected Iraq reconstruction contracts, not all federal work, total corporate revenue, all war spending, or recipient profit. No wrongdoing follows merely from receipt."
+    },
+    {
+      "id": "WAR-C035",
+      "subject": "Blackwater Security Consulting LLC",
+      "claim": "GAO records $10,994,423 obligated for Army Contracting Agency support for protective security detail as of September 30, 2003.",
+      "amount": 10994423,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2003-09-30",
+      "measure": "contract_obligations",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S009"
+      ],
+      "locator": "Appendix II, named contractor row",
+      "limits": "This table covers selected Iraq reconstruction contracts, not all federal work, total corporate revenue, all war spending, or recipient profit. No wrongdoing follows merely from receipt."
+    },
+    {
+      "id": "WAR-C036",
+      "subject": "Blackwater Lodge and Training Center Inc.",
+      "claim": "GAO records $300,000 obligated for Defense Contract Management Agency private security details as of September 30, 2003.",
+      "amount": 300000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2003-09-30",
+      "measure": "contract_obligations",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S009"
+      ],
+      "locator": "Appendix II, named contractor row",
+      "limits": "This table covers selected Iraq reconstruction contracts, not all federal work, total corporate revenue, all war spending, or recipient profit. No wrongdoing follows merely from receipt."
+    },
+    {
+      "id": "WAR-C037",
+      "subject": "Brown & Root Services, division of Kellogg Brown & Root Inc.",
+      "claim": "GAO records $204,130,305 obligated for Army Field Support Command logistics support for CPA as of September 30, 2003.",
+      "amount": 204130305,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2003-09-30",
+      "measure": "contract_obligations",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S009"
+      ],
+      "locator": "Appendix II, named contractor row",
+      "limits": "This table covers selected Iraq reconstruction contracts, not all federal work, total corporate revenue, all war spending, or recipient profit. No wrongdoing follows merely from receipt."
+    },
+    {
+      "id": "WAR-C038",
+      "subject": "Bechtel / reconstruction subcontractors",
+      "claim": "SIGIR testimony describes a Bechtel subcontracting plan covering approximately 90% of direct reconstruction costs; investigators identified 66 direct subcontractors and 102 lower-tier subcontractors, with possible further unlisted firms.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003–2006 contract; June 2010 testimony",
+      "measure": "subcontracting_structure",
+      "status": "official_SIGIR_testimony",
+      "source_ids": [
+        "WAR-S046"
+      ],
+      "locator": "PDF p.4, Bechtel example",
+      "limits": "Pass-through spending on subcontractors is not automatically retained prime-contractor profit or personal kickbacks. Missing lower-tier visibility is an audit limitation, not proof all subcontracts were corrupt."
+    },
+    {
+      "id": "WAR-C039",
+      "subject": "Parsons Delaware Inc.",
+      "claim": "GAO reconstruction chart lists a $900 million ceiling for security and justice.",
+      "amount": 900000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004-03-26",
+      "measure": "contract_ceiling",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S017"
+      ],
+      "locator": "Figure 1, printed p.8 / PDF p.10 (visually inspected)",
+      "limits": "Ceiling rather than obligations, expenditures, revenue or profit. Joint-venture totals must not be credited in full to each partner. Period-correct names from the figure."
+    },
+    {
+      "id": "WAR-C040",
+      "subject": "Parsons Delaware Inc.",
+      "claim": "GAO reconstruction chart lists a $500 million ceiling for buildings, education and health.",
+      "amount": 500000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004-03-25",
+      "measure": "contract_ceiling",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S017"
+      ],
+      "locator": "Figure 1, printed p.8 / PDF p.10 (visually inspected)",
+      "limits": "Ceiling rather than obligations, expenditures, revenue or profit. Joint-venture totals must not be credited in full to each partner. Period-correct names from the figure."
+    },
+    {
+      "id": "WAR-C041",
+      "subject": "Fluor/AMEC joint venture",
+      "claim": "GAO reconstruction chart lists a $500 million ceiling for electricity generation.",
+      "amount": 500000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004-03-11",
+      "measure": "contract_ceiling",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S017"
+      ],
+      "locator": "Figure 1, printed p.8 / PDF p.10 (visually inspected)",
+      "limits": "Ceiling rather than obligations, expenditures, revenue or profit. Joint-venture totals must not be credited in full to each partner. Period-correct names from the figure."
+    },
+    {
+      "id": "WAR-C042",
+      "subject": "Fluor/AMEC North",
+      "claim": "GAO reconstruction chart lists a $600 million ceiling for public works north.",
+      "amount": 600000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004-03-23",
+      "measure": "contract_ceiling",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S017"
+      ],
+      "locator": "Figure 1, printed p.8 / PDF p.10 (visually inspected)",
+      "limits": "Ceiling rather than obligations, expenditures, revenue or profit. Joint-venture totals must not be credited in full to each partner. Period-correct names from the figure."
+    },
+    {
+      "id": "WAR-C043",
+      "subject": "Fluor/AMEC South",
+      "claim": "GAO reconstruction chart lists a $500 million ceiling for public works south.",
+      "amount": 500000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004-03-23",
+      "measure": "contract_ceiling",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S017"
+      ],
+      "locator": "Figure 1, printed p.8 / PDF p.10 (visually inspected)",
+      "limits": "Ceiling rather than obligations, expenditures, revenue or profit. Joint-venture totals must not be credited in full to each partner. Period-correct names from the figure."
+    },
+    {
+      "id": "WAR-C044",
+      "subject": "Parsons Iraq Joint Venture",
+      "claim": "GAO reconstruction chart lists a $800 million ceiling for northern oil infrastructure.",
+      "amount": 800000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004-01-16",
+      "measure": "contract_ceiling",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S017"
+      ],
+      "locator": "Figure 1, printed p.8 / PDF p.10 (visually inspected)",
+      "limits": "Ceiling rather than obligations, expenditures, revenue or profit. Joint-venture totals must not be credited in full to each partner. Period-correct names from the figure."
+    },
+    {
+      "id": "WAR-C045",
+      "subject": "KBR Inc.",
+      "claim": "GAO reconstruction chart lists a $1600 million ceiling for southern oil infrastructure.",
+      "amount": 1600000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004-01-16",
+      "measure": "contract_ceiling",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S017"
+      ],
+      "locator": "Figure 1, printed p.8 / PDF p.10 (visually inspected)",
+      "limits": "Ceiling rather than obligations, expenditures, revenue or profit. Joint-venture totals must not be credited in full to each partner. Period-correct names from the figure."
+    },
+    {
+      "id": "WAR-C046",
+      "subject": "Washington Group International / Black & Veatch",
+      "claim": "GAO reconstruction chart lists a $600 million ceiling for water resources.",
+      "amount": 600000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004-03-11",
+      "measure": "contract_ceiling",
+      "status": "GAO_report",
+      "source_ids": [
+        "WAR-S017"
+      ],
+      "locator": "Figure 1, printed p.8 / PDF p.10 (visually inspected)",
+      "limits": "Ceiling rather than obligations, expenditures, revenue or profit. Joint-venture totals must not be credited in full to each partner. Period-correct names from the figure."
+    },
+    {
+      "id": "WAR-C047",
+      "subject": "DynCorp International LLC",
+      "claim": "SIGAR reported approximately $2.8 billion of State Department Afghanistan reconstruction contract obligations to DynCorp, 69% of the approximately $4.0 billion of State reconstruction awards examined.",
+      "amount": 2800000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2002–March 2013",
+      "measure": "contract_obligations",
+      "status": "SIGAR_primary_document_index_retrieval",
+      "source_ids": [
+        "WAR-S034"
+      ],
+      "locator": "Printed pp.3, 5, 10",
+      "limits": "State Department reconstruction slice only, not total U.S. aid, DOD LOGCAP, cash paid or corporate profit. State warned awards before 2007 might not be fully captured. Direct PDF download unavailable; primary text retrieved via index."
+    },
+    {
+      "id": "WAR-C048",
+      "subject": "PAE Government Services Inc.",
+      "claim": "SIGAR reported $598 million in State Department Afghanistan reconstruction contracts to PAE.",
+      "amount": 598000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2002–March 2013",
+      "measure": "contract_obligations",
+      "status": "SIGAR_primary_document_index_retrieval",
+      "source_ids": [
+        "WAR-S034"
+      ],
+      "locator": "Printed p.3",
+      "limits": "Same incomplete-pre-2007 and State-only scope as DynCorp; not total PAE revenue or an adverse finding."
+    },
+    {
+      "id": "WAR-C049",
+      "subject": "Blackwater group",
+      "claim": "House majority-staff table reports $736,906 in federal contract amounts for fiscal 2001, in a column labeled Amount Paid.",
+      "amount": 736906,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2001",
+      "measure": "committee_reported_federal_contract_amount",
+      "status": "committee_staff_primary_table_index_retrieval",
+      "source_ids": [
+        "WAR-S035",
+        "WAR-S018"
+      ],
+      "locator": "October 1, 2007 memorandum, Table A, p.3; October 2 hearing discussion",
+      "limits": "Not an audited corporate revenue or cash-flow statement. Staff relied on an FPDS-derived contracting database; contract-action totals should not silently be relabeled audited outlays. Includes federal work beyond Iraq. Prince disputed some later-year accuracy at the hearing. Original memorandum download failed; indexed primary table retained."
+    },
+    {
+      "id": "WAR-C050",
+      "subject": "Blackwater group",
+      "claim": "House majority-staff table reports $3,415,884 in federal contract amounts for fiscal 2002, in a column labeled Amount Paid.",
+      "amount": 3415884,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2002",
+      "measure": "committee_reported_federal_contract_amount",
+      "status": "committee_staff_primary_table_index_retrieval",
+      "source_ids": [
+        "WAR-S035",
+        "WAR-S018"
+      ],
+      "locator": "October 1, 2007 memorandum, Table A, p.3; October 2 hearing discussion",
+      "limits": "Not an audited corporate revenue or cash-flow statement. Staff relied on an FPDS-derived contracting database; contract-action totals should not silently be relabeled audited outlays. Includes federal work beyond Iraq. Prince disputed some later-year accuracy at the hearing. Original memorandum download failed; indexed primary table retained."
+    },
+    {
+      "id": "WAR-C051",
+      "subject": "Blackwater group",
+      "claim": "House majority-staff table reports $25,395,556 in federal contract amounts for fiscal 2003, in a column labeled Amount Paid.",
+      "amount": 25395556,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2003",
+      "measure": "committee_reported_federal_contract_amount",
+      "status": "committee_staff_primary_table_index_retrieval",
+      "source_ids": [
+        "WAR-S035",
+        "WAR-S018"
+      ],
+      "locator": "October 1, 2007 memorandum, Table A, p.3; October 2 hearing discussion",
+      "limits": "Not an audited corporate revenue or cash-flow statement. Staff relied on an FPDS-derived contracting database; contract-action totals should not silently be relabeled audited outlays. Includes federal work beyond Iraq. Prince disputed some later-year accuracy at the hearing. Original memorandum download failed; indexed primary table retained."
+    },
+    {
+      "id": "WAR-C052",
+      "subject": "Blackwater group",
+      "claim": "House majority-staff table reports $48,496,903 in federal contract amounts for fiscal 2004, in a column labeled Amount Paid.",
+      "amount": 48496903,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2004",
+      "measure": "committee_reported_federal_contract_amount",
+      "status": "committee_staff_primary_table_index_retrieval",
+      "source_ids": [
+        "WAR-S035",
+        "WAR-S018"
+      ],
+      "locator": "October 1, 2007 memorandum, Table A, p.3; October 2 hearing discussion",
+      "limits": "Not an audited corporate revenue or cash-flow statement. Staff relied on an FPDS-derived contracting database; contract-action totals should not silently be relabeled audited outlays. Includes federal work beyond Iraq. Prince disputed some later-year accuracy at the hearing. Original memorandum download failed; indexed primary table retained."
+    },
+    {
+      "id": "WAR-C053",
+      "subject": "Blackwater group",
+      "claim": "House majority-staff table reports $352,871,817 in federal contract amounts for fiscal 2005, in a column labeled Amount Paid.",
+      "amount": 352871817,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2005",
+      "measure": "committee_reported_federal_contract_amount",
+      "status": "committee_staff_primary_table_index_retrieval",
+      "source_ids": [
+        "WAR-S035",
+        "WAR-S018"
+      ],
+      "locator": "October 1, 2007 memorandum, Table A, p.3; October 2 hearing discussion",
+      "limits": "Not an audited corporate revenue or cash-flow statement. Staff relied on an FPDS-derived contracting database; contract-action totals should not silently be relabeled audited outlays. Includes federal work beyond Iraq. Prince disputed some later-year accuracy at the hearing. Original memorandum download failed; indexed primary table retained."
+    },
+    {
+      "id": "WAR-C054",
+      "subject": "Blackwater group",
+      "claim": "House majority-staff table reports $593,601,952 in federal contract amounts for fiscal 2006, in a column labeled Amount Paid.",
+      "amount": 593601952,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2006",
+      "measure": "committee_reported_federal_contract_amount",
+      "status": "committee_staff_primary_table_index_retrieval",
+      "source_ids": [
+        "WAR-S035",
+        "WAR-S018"
+      ],
+      "locator": "October 1, 2007 memorandum, Table A, p.3; October 2 hearing discussion",
+      "limits": "Not an audited corporate revenue or cash-flow statement. Staff relied on an FPDS-derived contracting database; contract-action totals should not silently be relabeled audited outlays. Includes federal work beyond Iraq. Prince disputed some later-year accuracy at the hearing. Original memorandum download failed; indexed primary table retained."
+    },
+    {
+      "id": "WAR-C055",
+      "subject": "Blackwater group",
+      "claim": "House majority-staff table gives a total of $1,024,519,018 in federal contract amounts for FY2001–FY2006.",
+      "amount": 1024519018,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2001–FY2006",
+      "measure": "committee_reported_cumulative_federal_contract_amount",
+      "status": "committee_staff_primary_table_index_retrieval",
+      "source_ids": [
+        "WAR-S035",
+        "WAR-S018"
+      ],
+      "locator": "Table A p.3; memorandum p.4 and hearing discussion",
+      "limits": "Sum of six table rows, not all privately earned revenue or profit. Same source limitations as annual table; overlaps the 2003 Blackwater recipient obligations above."
+    },
+    {
+      "id": "WAR-C056",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $19.9 billion of DOD Afghanistan cost-of-war obligations in FY2002.",
+      "amount": 19900000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2002",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C057",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $12.3 billion of DOD Afghanistan cost-of-war obligations in FY2003.",
+      "amount": 12300000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2003",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C058",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $10.3 billion of DOD Afghanistan cost-of-war obligations in FY2004.",
+      "amount": 10300000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2004",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C059",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $11.6 billion of DOD Afghanistan cost-of-war obligations in FY2005.",
+      "amount": 11600000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2005",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C060",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $14.2 billion of DOD Afghanistan cost-of-war obligations in FY2006.",
+      "amount": 14200000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2006",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C061",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $20.1 billion of DOD Afghanistan cost-of-war obligations in FY2007.",
+      "amount": 20100000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2007",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C062",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $32.0 billion of DOD Afghanistan cost-of-war obligations in FY2008.",
+      "amount": 32000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2008",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C063",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $47.3 billion of DOD Afghanistan cost-of-war obligations in FY2009.",
+      "amount": 47300000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2009",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C064",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $77.0 billion of DOD Afghanistan cost-of-war obligations in FY2010.",
+      "amount": 77000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2010",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C065",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $96.6 billion of DOD Afghanistan cost-of-war obligations in FY2011.",
+      "amount": 96600000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2011",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C066",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $97.5 billion of DOD Afghanistan cost-of-war obligations in FY2012.",
+      "amount": 97500000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2012",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C067",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $77.7 billion of DOD Afghanistan cost-of-war obligations in FY2013.",
+      "amount": 77700000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2013",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C068",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $59.5 billion of DOD Afghanistan cost-of-war obligations in FY2014.",
+      "amount": 59500000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2014",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C069",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $46.7 billion of DOD Afghanistan cost-of-war obligations in FY2015.",
+      "amount": 46700000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2015",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C070",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $37.8 billion of DOD Afghanistan cost-of-war obligations in FY2016.",
+      "amount": 37800000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2016",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C071",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $40.6 billion of DOD Afghanistan cost-of-war obligations in FY2017.",
+      "amount": 40600000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2017",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C072",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $36.0 billion of DOD Afghanistan cost-of-war obligations in FY2018.",
+      "amount": 36000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2018",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C073",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $38.4 billion of DOD Afghanistan cost-of-war obligations in FY2019.",
+      "amount": 38400000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2019",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C074",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $39.7 billion of DOD Afghanistan cost-of-war obligations in FY2020.",
+      "amount": 39700000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2020",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C075",
+      "subject": "DOD Afghanistan operations",
+      "claim": "SIGAR Figure F.4 plots $34.1 billion of DOD Afghanistan cost-of-war obligations in FY2021.",
+      "amount": 34100000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2021",
+      "measure": "annual_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37 / PDF p.39; visually inspected blue bar",
+      "limits": "Rounded chart value; includes DOD reconstruction. Sum of rounded annual bars ($849.3b) differs from stated cumulative $849.7b. Use the reported cumulative, not a forced reconciliation. These are government obligations across many recipients, including military personnel costs, not contractor revenue."
+    },
+    {
+      "id": "WAR-C076",
+      "subject": "DOD Afghanistan operations",
+      "claim": "DOD cumulative Afghanistan war-related obligations were $849.7 billion through September 30, 2021, including $86.8 billion of DOD reconstruction obligations.",
+      "amount": 849700000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2002–2021-09-30",
+      "measure": "cumulative_war_obligations",
+      "status": "SIGAR_reproduces_DoD_cost_of_war",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Printed pp.36–37 / PDF pp.38–39",
+      "limits": "Not the entire social/economic cost of war or all departments’ funding. Includes the DOD reconstruction subtotal. Do not add the entire $136.9b reconstruction subtotal again."
+    },
+    {
+      "id": "WAR-C077",
+      "subject": "State / USAID / other civilian agencies",
+      "claim": "Civilian agencies reported $50.1 billion in cumulative Afghanistan reconstruction obligations through the same September 2021 cutoff.",
+      "amount": 50100000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2021-09-30",
+      "measure": "cumulative_civilian_reconstruction_obligations",
+      "status": "SIGAR_report",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Printed pp.36–37",
+      "limits": "Civilian subtotal can be added to $849.7b DOD for this reporting frame; not an amount paid to one company."
+    },
+    {
+      "id": "WAR-C078",
+      "subject": "U.S. agencies / Afghanistan",
+      "claim": "SIGAR states total Afghanistan obligations of $899.8 billion: $849.7 billion DOD plus $50.1 billion civilian obligations.",
+      "amount": 899800000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2021-09-30",
+      "measure": "cumulative_all_agency_obligations_in_SIGAR_frame",
+      "status": "SIGAR_report",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Printed p.36",
+      "limits": "Not a full-lifetime cost estimate; not additive to its component agency amounts or company revenues."
+    },
+    {
+      "id": "WAR-C079",
+      "subject": "Afghanistan reconstruction programs",
+      "claim": "The $136.9 billion reconstruction obligation subtotal comprises $86.8 billion DOD plus $50.1 billion civilian agencies.",
+      "amount": 136900000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2021-09-30",
+      "measure": "overlapping_reconstruction_obligations_subtotal",
+      "status": "SIGAR_report",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Figure F.4, printed p.37",
+      "limits": "Included in the $899.8b all-agency frame. Adding to $849.7b would double-count $86.8b."
+    },
+    {
+      "id": "WAR-C080",
+      "subject": "U.S. government to Afghan institutions and trust funds",
+      "claim": "SIGAR reports $17,314.17 million in on-budget assistance disbursed during 2002–August 2021, including direct government transfers and multilateral trust funds.",
+      "amount": 17314170000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2002–August 2021; table updated April 2022",
+      "measure": "cumulative_disbursements_on_budget_aid",
+      "status": "SIGAR_report",
+      "source_ids": [
+        "WAR-S026"
+      ],
+      "locator": "Table F.1, printed p.36",
+      "limits": "A subset of broader assistance, not contractor revenues. LOTFA values reflect a refund received in 2022; do not add to all-agency obligations as fresh spending."
+    },
+    {
+      "id": "WAR-C081",
+      "subject": "Congress / emergency and OCO-GWOT funding",
+      "claim": "CRS reports approximately $2 trillion in discretionary budget authority since 9/11 for emergency/OCO-GWOT responses and related international affairs activities.",
+      "amount": 2000000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "FY2001 through September 2019 report cutoff",
+      "measure": "appropriated_budget_authority",
+      "status": "CRS_report",
+      "source_ids": [
+        "WAR-S040"
+      ],
+      "locator": "Summary, PDF p.2; Table 1 and scope discussion",
+      "limits": "Broader geography and agencies than Iraq/Afghanistan alone; ends before 2021. Appropriations are not obligations, outlays or corporate profits. Not additive to the Afghanistan figures."
+    },
+    {
+      "id": "WAR-C082",
+      "subject": "U.S. Iraq relief and reconstruction programs",
+      "claim": "Congressional hearing materials report approximately $60.6 billion of U.S. support for Iraq relief and reconstruction through FY2012, within a larger $220.2 billion multi-source funding frame.",
+      "amount": 60600000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through FY2012; July 2013 hearing",
+      "measure": "appropriated_reconstruction_funding",
+      "status": "Congress_hearing_record",
+      "source_ids": [
+        "WAR-S043"
+      ],
+      "locator": "Printed p.53 / PDF p.57, Representative Connolly statement; primary text available in index",
+      "limits": "Reconstruction appropriation figure, not all Iraq military expenditure and not a measure of money stolen. Not an estimate of any company’s income."
+    },
+    {
+      "id": "WAR-C083",
+      "subject": "SIGAR Afghanistan oversight portfolio",
+      "claim": "SIGAR identified approximately $19 billion of waste, fraud and abuse within approximately $63 billion reviewed, from a $134 billion reconstruction appropriation universe as of December 2019.",
+      "amount": 19000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "SIGAR work through 2019-12-31; report October 2020",
+      "measure": "audit_identified_waste_fraud_abuse_combined",
+      "status": "SIGAR_professional_judgment_review",
+      "source_ids": [
+        "WAR-S025"
+      ],
+      "locator": "Cover letter PDF p.2; printed pp.1–2",
+      "limits": "30% of the reviewed amount, not a representative estimate for all war spending. Includes unsuccessful stabilization/counternarcotics programs; the whole figure is not criminal fraud. Do not add case settlements or underlying contract amounts to this overlapping total."
+    },
+    {
+      "id": "WAR-C084",
+      "subject": "SIGAR 2018–2019 reviewed work",
+      "claim": "The 2020 update added nearly $3.4 billion: approximately $1.5 billion waste, $300 million fraud, $34 million abuse, plus $1.6 billion in additional counternarcotics spending considered wasted.",
+      "amount": 3400000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2018–2019 work; October 2020 report",
+      "measure": "incremental_audit_waste_fraud_abuse_estimate",
+      "status": "SIGAR_professional_judgment_review",
+      "source_ids": [
+        "WAR-S025"
+      ],
+      "locator": "Cover letter; printed p.2",
+      "limits": "Rounded components; included in $19b cumulative, not additional to it. Most of the amount is waste, and an auditor’s category is distinct from an individual criminal conviction."
+    },
+    {
+      "id": "WAR-C085",
+      "subject": "Iraq reconstruction oversight",
+      "claim": "July 2013 hearing discusses SIGIR estimates of as much as $8 billion wasted in Iraq reconstruction, including $3–5 billion in the Iraq Relief and Reconstruction Fund.",
+      "amount": 8000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Iraq reconstruction through 2013 review",
+      "measure": "estimated_waste_upper_bound",
+      "status": "Congress_hearing_discussion_of_SIGIR",
+      "source_ids": [
+        "WAR-S028"
+      ],
+      "locator": "Opening statement and exchanges on waste",
+      "limits": "An upper estimate of waste, not a judicial finding that $8b was stolen; components overlap. Different universe from SIGAR Afghanistan review."
+    },
+    {
+      "id": "WAR-C086",
+      "subject": "Development Fund for Iraq / CPA",
+      "claim": "SIGIR’s January 2005 audit examined $8.8 billion of CPA disbursements to Iraqi ministries; Bowen testified DFI was Iraqi oil revenue/assets, and the audit did not say the money was lost, stolen, or fraudulently disbursed by U.S. authorities.",
+      "amount": 8800000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "CPA disbursements reviewed January 2005; 2005 testimony",
+      "measure": "disbursements_with_inadequate_controls",
+      "status": "SIGIR_testimony_clarifying_audit",
+      "source_ids": [
+        "WAR-S024"
+      ],
+      "locator": "Bowen testimony; search \"DFI is Iraqi money\" and following two paragraphs",
+      "limits": "A control/accountability failure. It is not a proven $8.8b theft, U.S. appropriation, KBR profit, or traceable amount to a named private beneficiary."
+    },
+    {
+      "id": "WAR-C087",
+      "subject": "Philip Bloom / Global Business Group",
+      "claim": "DOJ reports Bloom received more than $8.6 million in rigged CPA contracts in a bribery and money-laundering scheme involving CPA comptroller Robert Stein and officials.",
+      "amount": 8600000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "scheme December 2003–December 2005",
+      "measure": "rigged_contract_value_lower_bound",
+      "status": "guilty_plea_and_sentence",
+      "source_ids": [
+        "WAR-S023"
+      ],
+      "locator": "DOJ February 16, 2007 release",
+      "limits": "More than $8.6m of rigged contracts, not necessarily identical to net personal gain; restitution, forfeiture and bribes overlap the scheme and must not be added as independent contract losses."
+    },
+    {
+      "id": "WAR-C088",
+      "subject": "Philip Bloom",
+      "claim": "Bloom was sentenced to 46 months and ordered to forfeit $3.6 million after his guilty plea to bribery, money laundering and conspiracy.",
+      "amount": 3600000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2007-02-16",
+      "measure": "forfeiture_order",
+      "status": "criminal_sentence",
+      "source_ids": [
+        "WAR-S023"
+      ],
+      "locator": "Opening paragraphs",
+      "limits": "Order rather than independently verified collected cash. Do not add to contract value as additional fraud loss."
+    },
+    {
+      "id": "WAR-C089",
+      "subject": "Robert Stein",
+      "claim": "DOJ reports CPA comptroller Robert Stein was sentenced to nine years on January 29, 2007 for his role in the same conspiracy, bribery, money laundering and weapons case.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2007-01-29",
+      "measure": "criminal_case_outcome",
+      "status": "sentenced",
+      "source_ids": [
+        "WAR-S023"
+      ],
+      "locator": "Closing paragraphs",
+      "limits": "Named individual criminal outcome; does not impute culpability to every CPA official or contractor."
+    },
+    {
+      "id": "WAR-C090",
+      "subject": "Supreme Foodservice GmbH / Supreme Foodservice FZE",
+      "claim": "DOJ describes the Afghanistan food supply scheme as involving an $8.8 billion SPV contract.",
+      "amount": 8800000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "contract from 2005; scheme 2005–2009",
+      "measure": "reported_contract_value",
+      "status": "DOJ_case_background",
+      "source_ids": [
+        "WAR-S012"
+      ],
+      "locator": "The Criminal Fraud section",
+      "limits": "Overall contract value does not equal fraud amount, profit, or cash retained by owners."
+    },
+    {
+      "id": "WAR-C091",
+      "subject": "Supreme food companies / JAFCO",
+      "claim": "Supreme used controlled UAE middleman Jamal Ahli Foods Co. LLC (JAFCO) to inflate prices; DOJ states the fraud caused $48 million government loss.",
+      "amount": 48000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005–2009",
+      "measure": "government_loss_in_criminal_case",
+      "status": "corporate_guilty_pleas",
+      "source_ids": [
+        "WAR-S012"
+      ],
+      "locator": "The Criminal Fraud section",
+      "limits": "Loss is embedded in the criminal disposition, not an extra amount to add to settlement payments. Owners are anonymized in this source; it does not establish a named owner’s personal conviction."
+    },
+    {
+      "id": "WAR-C092",
+      "subject": "Supreme Foodservice GmbH / Supreme Foodservice FZE",
+      "claim": "The two companies pleaded guilty and paid $288.36 million in the criminal case.",
+      "amount": 288360000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2014-12-08",
+      "measure": "criminal_resolution_payment",
+      "status": "paid_and_corporate_guilty_pleas",
+      "source_ids": [
+        "WAR-S012"
+      ],
+      "locator": "Opening paragraphs",
+      "limits": "Corporate payment; do not treat as revenue or automatically allocate to individual owners."
+    },
+    {
+      "id": "WAR-C093",
+      "subject": "Supreme Group BV and subsidiaries",
+      "claim": "Civil resolutions totaled $146 million: $101 million food/water, $20 million fuel and $25 million cargo transport.",
+      "amount": 146000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2014-12-08",
+      "measure": "civil_settlement_amount",
+      "status": "agreed_civil_settlements",
+      "source_ids": [
+        "WAR-S012"
+      ],
+      "locator": "Civil Settlements section",
+      "limits": "Three distinct civil matters; do not add the itemized components to this subtotal. Civil allegations are distinct from the food companies’ criminal pleas."
+    },
+    {
+      "id": "WAR-C094",
+      "subject": "Supreme companies",
+      "claim": "The combined announced criminal/civil resolution was $434.36 million ($288.36m plus $146m).",
+      "amount": 434360000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2014-12-08",
+      "measure": "derived_combined_resolution",
+      "status": "criminal_paid_plus_civil_agreed",
+      "source_ids": [
+        "WAR-S012"
+      ],
+      "locator": "Opening paragraphs and Civil Settlements section",
+      "limits": "This is a summary of components, not an additional payment. The $48m loss and $8.8b contract value must not be added."
+    },
+    {
+      "id": "WAR-C095",
+      "subject": "Agility Public Warehousing Co. KSC",
+      "claim": "2017 global resolution required a $95 million civil payment and agreement to plead guilty to a misdemeanor theft-of-government-funds offense.",
+      "amount": 95000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2017-05-26",
+      "measure": "civil_settlement_amount",
+      "status": "DOJ_announced_global_resolution",
+      "source_ids": [
+        "WAR-S013"
+      ],
+      "locator": "Opening paragraphs",
+      "limits": "Release announces agreement to plead; do not substitute the original felony indictment for the resolved misdemeanor. Settlement does not prove all company revenue was fraudulent."
+    },
+    {
+      "id": "WAR-C096",
+      "subject": "Agility Public Warehousing Co. KSC",
+      "claim": "Agility agreed to forgo $249 million in administrative claims for additional payments.",
+      "amount": 249000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2017-05-26",
+      "measure": "waived_claims_non_cash",
+      "status": "DOJ_announced_resolution",
+      "source_ids": [
+        "WAR-S013"
+      ],
+      "locator": "Opening paragraphs",
+      "limits": "Claims forgone, not $249m cash paid to government; not additional contractor revenue."
+    },
+    {
+      "id": "WAR-C097",
+      "subject": "DLA / Agility",
+      "claim": "DLA agreed to release a $27.9 million claim against Agility and lift the contracting suspension, with monitoring and compliance requirements.",
+      "amount": 27900000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2017-05-26",
+      "measure": "government_claim_released_non_cash",
+      "status": "DOJ_announced_resolution",
+      "source_ids": [
+        "WAR-S013"
+      ],
+      "locator": "Opening paragraphs",
+      "limits": "A concession to Agility, not a government recovery. Do not add to $95m or $249m as cash recovered."
+    },
+    {
+      "id": "WAR-C098",
+      "subject": "DynCorp International LLC",
+      "claim": "DynCorp agreed to pay $21 million to settle allegations of inflated subcontractor charges under the Iraq CIVPOL police-training contract.",
+      "amount": 21000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2025-04-09; contract awarded April 2004",
+      "measure": "civil_settlement_amount",
+      "status": "settlement_no_determination_of_liability",
+      "source_ids": [
+        "WAR-S014"
+      ],
+      "locator": "Opening paragraphs and closing disclaimer",
+      "limits": "Allegations resolved without a determination of liability. Settlement is not an admission that all police-training funds were misused."
+    },
+    {
+      "id": "WAR-C099",
+      "subject": "Amentum / DynCorp",
+      "claim": "DOJ notes Amentum purchased DynCorp in November 2020.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "November 2020",
+      "measure": "corporate_acquisition",
+      "status": "DOJ_case_background",
+      "source_ids": [
+        "WAR-S014"
+      ],
+      "locator": "Opening paragraph",
+      "limits": "Historical DynCorp award entity should be preserved; parent successor does not change original contract recipient."
+    },
+    {
+      "id": "WAR-C100",
+      "subject": "ANHAM FZCO",
+      "claim": "2018 indictment described ANHAM’s 2012 SPV-A food-supply contract as $8 billion.",
+      "amount": 8000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2012 award; 2018 indictment background",
+      "measure": "reported_contract_value",
+      "status": "case_background_not_conviction",
+      "source_ids": [
+        "WAR-S015"
+      ],
+      "locator": "SPV-A contract description",
+      "limits": "Contract-size figure, not payment, loss, or company profit. Resolution followed in 2019."
+    },
+    {
+      "id": "WAR-C101",
+      "subject": "ANHAM FZCO",
+      "claim": "2018 indictment described ANHAM’s National Afghan Trucking contract as $984 million.",
+      "amount": 984000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2018 indictment background",
+      "measure": "reported_contract_value",
+      "status": "case_background_not_conviction",
+      "source_ids": [
+        "WAR-S015"
+      ],
+      "locator": "National Afghan Trucking paragraph",
+      "limits": "Not necessarily all exercised or paid. No adding to food-contract value to infer personal gain."
+    },
+    {
+      "id": "WAR-C102",
+      "subject": "Unitrans International Inc. / ANHAM-associated conduct",
+      "claim": "Unitrans entered a 2019 non-prosecution agreement, admitted obstruction-related facts, and agreed to $31.5 million combined criminal penalty/victim compensation.",
+      "amount": 31500000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2019 resolution",
+      "measure": "criminal_NPA_penalty_and_victim_compensation",
+      "status": "NPA_with_admitted_facts",
+      "source_ids": [
+        "WAR-S021"
+      ],
+      "locator": "NPA discussion",
+      "limits": "NPA, not corporate criminal conviction. Civil agreement did not admit liability."
+    },
+    {
+      "id": "WAR-C103",
+      "subject": "Unitrans International Inc.",
+      "claim": "Civil agreement was $27 million with $13.5 million credited from the NPA amount, requiring $13.5 million additional payment.",
+      "amount": 27000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2019 resolution",
+      "measure": "civil_settlement_gross_before_credit",
+      "status": "settlement_no_civil_admission",
+      "source_ids": [
+        "WAR-S021"
+      ],
+      "locator": "Civil settlement paragraph",
+      "limits": "The $27m is not additive in full to $31.5m. Credit $13.5m to prevent double count."
+    },
+    {
+      "id": "WAR-C104",
+      "subject": "Unitrans International Inc.",
+      "claim": "Distinct combined required payments totaled $45 million: $31.5 million plus $27 million less $13.5 million credit.",
+      "amount": 45000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2019 resolution",
+      "measure": "combined_resolution_net_of_credit",
+      "status": "NPA_and_civil_settlement",
+      "source_ids": [
+        "WAR-S021"
+      ],
+      "locator": "Headline and civil credit terms",
+      "limits": "Do not report $58.5m; headline combined amount is $45m. Payment obligation versus independent collection proof."
+    },
+    {
+      "id": "WAR-C105",
+      "subject": "Abul Huda Farouki / Mazen Farouki / Salah Maarouf",
+      "claim": "The 2018 indictment named these three individuals; DOJ’s 2019 resolution states it separately entered NPAs with the three previously indicted individuals.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2018 indictment; 2019 NPAs",
+      "measure": "individual_case_resolution",
+      "status": "NPAs_not_convictions",
+      "source_ids": [
+        "WAR-S015",
+        "WAR-S021"
+      ],
+      "locator": "2018 named-defendant paragraphs; 2019 paragraph \"three individuals\"",
+      "limits": "Do not list these as convictions based on the 2018 indictment. The 2019 release does not individually restate each name; linkage is to the three previously indicted defendants."
+    },
+    {
+      "id": "WAR-C106",
+      "subject": "Kellogg Brown & Root Services Inc.; Kellogg Brown & Root Inc.; Kellogg Brown & Root LLC; Overseas Administration Services Ltd.",
+      "claim": "The KBR defendants settled LOGCAP III kickback and false-claims litigation for $13.67 million, comprising $12 million new payment plus $1.67 million previously paid contract restitution.",
+      "amount": 13670000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2022-06-14",
+      "measure": "civil_resolution_including_prior_restitution",
+      "status": "civil_settlement",
+      "source_ids": [
+        "WAR-S030"
+      ],
+      "locator": "Opening paragraphs",
+      "limits": "Not all new cash. DOJ describes a 2021 partial summary judgment on several claims but says remaining settled claims are allegations without a determination of liability. Preserve this procedural distinction. Kellogg Brown & Root Inc. is not silently substituted with the differently named public parent KBR Inc."
+    },
+    {
+      "id": "WAR-C107",
+      "subject": "KBR defendants",
+      "claim": "New payment component of the June 2022 resolution was $12 million.",
+      "amount": 12000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2022-06-14",
+      "measure": "new_settlement_payment_obligation",
+      "status": "civil_settlement",
+      "source_ids": [
+        "WAR-S030"
+      ],
+      "locator": "Opening paragraph",
+      "limits": "Included in $13.67m total, not additional to it."
+    },
+    {
+      "id": "WAR-C108",
+      "subject": "KBR / First Kuwaiti separate subcontract dispute",
+      "claim": "DOJ reports a separate $51 million judgment for the United States relating to a larger KBR overpayment to First Kuwaiti, final after trial and Federal Circuit appeal in 2021.",
+      "amount": 51000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "final in 2021; reported June 2022",
+      "measure": "contract_overpayment_judgment",
+      "status": "final_judgment_as_reported_by_DOJ",
+      "source_ids": [
+        "WAR-S030"
+      ],
+      "locator": "Penultimate substantive paragraph",
+      "limits": "Separate litigated subcontract matter; judgment is not proof of personal executive kickbacks or a cash collection total."
+    },
+    {
+      "id": "WAR-C109",
+      "subject": "AEY Inc.",
+      "claim": "Army awarded AEY the $298 million Afghan ammunition contract in January 2007; criminal case concerned disguising prohibited Chinese-origin ammunition as Albanian.",
+      "amount": 298000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "January 2007 award; 2008–2011 case",
+      "measure": "reported_contract_value",
+      "status": "criminal_case_background",
+      "source_ids": [
+        "WAR-S022"
+      ],
+      "locator": "DOJ March 23, 2011 sentencing release",
+      "limits": "$298m was the contract amount, not profit, fraudulent loss, or independently verified total payments."
+    },
+    {
+      "id": "WAR-C110",
+      "subject": "Ralph Merrill / AEY",
+      "claim": "Ralph Merrill was sentenced to 48 months after trial convictions; DOJ says Efraim Diveroli, David Packouz, Alexander Podrizki and AEY had pleaded guilty and been sentenced. Merrill and Diveroli intended to split contract profits 50/50.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2011-03-22 sentencing; DOJ 2011-03-23 release",
+      "measure": "criminal_case_outcomes_and_profit_sharing_plan",
+      "status": "conviction_sentences_and_pleas",
+      "source_ids": [
+        "WAR-S022"
+      ],
+      "locator": "Opening and trial-evidence paragraphs",
+      "limits": "A prospective profit split is not the amount actually earned. This source does not specify each co-defendant’s sentence; do not borrow film depictions or unsourced sentence lengths."
+    },
+    {
+      "id": "WAR-C111",
+      "subject": "Academi LLC formerly Blackwater Worldwide and Xe Services LLC",
+      "claim": "Academi/Blackwater entered an August 2012 DPA admitting violations and requiring a $7.5 million fine.",
+      "amount": 7500000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2012-08-07",
+      "measure": "DPA_fine",
+      "status": "deferred_prosecution_with_admissions",
+      "source_ids": [
+        "WAR-S036"
+      ],
+      "locator": "Opening and DPA terms paragraphs",
+      "limits": "Not a conviction and not specifically an Iraq procurement fraud recovery. Company DPA differs from individual Nisur Square prosecutions."
+    },
+    {
+      "id": "WAR-C112",
+      "subject": "Academi / Blackwater",
+      "claim": "DOJ’s DPA release separately references an earlier $42 million State Department administrative export-control settlement.",
+      "amount": 42000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "earlier settlement referenced 2012-08-07",
+      "measure": "administrative_settlement",
+      "status": "separate_prior_resolution",
+      "source_ids": [
+        "WAR-S036"
+      ],
+      "locator": "Opening paragraphs",
+      "limits": "Separate export-control matter; not all new 2012 money and not a measure of fraudulent Iraq revenue."
+    },
+    {
+      "id": "WAR-C113",
+      "subject": "Engility Holdings / Engility Corporation formerly L-3 Services Inc.",
+      "claim": "Engility disclosed an October 5, 2012 agreement to resolve the Al-Quraishi detainee litigation for $5.28 million, paid in October 2012; dismissal with prejudice followed.",
+      "amount": 5280000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "October 2012",
+      "measure": "civil_settlement_paid",
+      "status": "SEC_reported_payment_and_dismissal",
+      "source_ids": [
+        "WAR-S033"
+      ],
+      "locator": "Commitments and Contingencies, Al-Quraishi paragraph",
+      "limits": "Civil settlement, not criminal conviction; private claimant payment rather than government procurement recovery."
+    },
+    {
+      "id": "WAR-C114",
+      "subject": "CACI / Al Shimari litigation",
+      "claim": "A jury returned $42 million in November 2024, later affirmed in March 2026; the figure was subsequently vacated and must not be booked as an extant paid recovery.",
+      "amount": 42000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "November 2024 verdict; superseded October 2026",
+      "measure": "historical_vacated_civil_verdict",
+      "status": "vacated_not_payable_current_judgment",
+      "source_ids": [
+        "WAR-S031"
+      ],
+      "locator": "Note 13; Part II Item 1, Al Shimari",
+      "limits": "The amount is retained to preserve chronology, explicitly excluded from totals of current judgments, payments, or proven recoveries."
+    },
+    {
+      "id": "WAR-C115",
+      "subject": "CACI / Al Shimari litigation",
+      "claim": "CACI’s September 2026 10-Q says the Fourth Circuit directed dismissal August 28 after Cisco; district court vacated the judgment, entered judgment for CACI and dismissed on October 21, 2026. Plaintiffs indicated possible Supreme Court review.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "latest captured filing November 2026; events through 2026-10-21",
+      "measure": "current_civil_case_status",
+      "status": "judgment_vacated_case_dismissed_possible_further_review",
+      "source_ids": [
+        "WAR-S031"
+      ],
+      "locator": "Note 13 and Part II Item 1",
+      "limits": "Company SEC disclosure of court events; underlying orders/certiorari docket not separately captured. No claim that a jurisdictional/legal disposition resolves every factual dispute about abuse."
+    },
+    {
+      "id": "WAR-C116",
+      "subject": "Fluor Corporation / Afghanistan FCA litigation",
+      "claim": "November 2026 10-Q reports March 2026 jury verdict of $15 million on materials management; jury found for Fluor on three other claims, and post-trial motions remained pending.",
+      "amount": 15000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "March 2026 verdict; status in 2026-11-05 filing",
+      "measure": "jury_damages_award_not_final",
+      "status": "post_trial_motions_pending",
+      "source_ids": [
+        "WAR-S045"
+      ],
+      "locator": "Commitments and Contingencies, paragraph beginning \"In March 2026\"",
+      "limits": "No final judgment at the filing; possible trebling, penalties and fees are not booked here as a $45m paid recovery. Subsequent court docket through December 9 still requires verification."
+    },
+    {
+      "id": "WAR-C117",
+      "subject": "Kabul Bank",
+      "claim": "SIGAR reported approximately $935 million in loans/advances involved in the 2010 collapse; deposits were the sole financing source, and Afghanistan’s central bank covered losses. SIGAR found no evidence of U.S. foreign assistance directly lost in the crisis.",
+      "amount": 935000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2010 collapse; SIGAR July 2013 review",
+      "measure": "private_bank_fraud_exposure_not_US_contract_spending",
+      "status": "SIGAR_report",
+      "source_ids": [
+        "WAR-S041"
+      ],
+      "locator": "Printed p.57 / PDF p.67; pp.152–153",
+      "limits": "Do not add $935m to U.S. contractor fraud or appropriation losses. Later estimates/recoveries changed; this is explicitly the 2013 reviewed snapshot."
+    },
+    {
+      "id": "WAR-C118",
+      "subject": "Kabul Bank Receivership",
+      "claim": "SIGAR reported $173.2 million in cash recovered as of July 3, 2013.",
+      "amount": 173200000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2013-07-03",
+      "measure": "historical_cash_recoveries",
+      "status": "SIGAR_report",
+      "source_ids": [
+        "WAR-S041"
+      ],
+      "locator": "Printed pp.57, 153",
+      "limits": "Historical snapshot, not current recovery total. Recoveries reduce exposure rather than adding to losses."
+    },
+    {
+      "id": "WAR-C119",
+      "subject": "Kabul Bank associated individuals and companies",
+      "claim": "Sopko’s prepared March 2014 remarks say approximately 92% of the $935 million went to 19 individuals and companies associated with Kabul Bank.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2010 collapse; March 2014 speech",
+      "measure": "beneficiary_concentration",
+      "status": "SIGAR_official_prepared_remarks",
+      "source_ids": [
+        "WAR-S038"
+      ],
+      "locator": "Paragraph beginning \"The Kabul Bank saga\"",
+      "limits": "Primary official speech hosted by event organizer. Does not name and adjudicate every beneficiary; receipt/loan/shareholding is not automatically a criminal conviction."
+    },
+    {
+      "id": "WAR-C120",
+      "subject": "Sherkhan Farnood / Khalilullah Ferozi",
+      "claim": "SIGAR July 2013 report identifies ex-chairman Farnood and ex-CEO Ferozi as leaders of the fraud and describes then-five-year sentences while prosecutors sought additional convictions and longer terms.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "status July 2013",
+      "measure": "historical_individual_case_status",
+      "status": "SIGAR_report",
+      "source_ids": [
+        "WAR-S041"
+      ],
+      "locator": "Printed pp.152–153",
+      "limits": "Historical status, not a claim these remained the final sentences. Later 2014 appeals and current recovery balances require their own primary records."
+    },
+    {
+      "id": "WAR-C121",
+      "subject": "Parsons Iraq health-care reconstruction program",
+      "claim": "Congressional hearing materials reproduce the finding that $186 million had been spent on hospitals/clinics while Parsons was scheduled to complete only 20 of 142 clinics, citing SIGIR Audit 06-011 and poor contractor performance and Army Corps oversight.",
+      "amount": 186000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004 contract; April 2006 audit discussed in hearing",
+      "measure": "project_spending_with_poor_performance",
+      "status": "Congressional_record_citing_SIGIR_audit",
+      "source_ids": [
+        "WAR-S047"
+      ],
+      "locator": "Printed p.76 / PDF p.86; embedded Dollars, Not Sense report p.56, section 4; visually inspected",
+      "limits": "A performance/oversight finding, not a $186m criminal loss or retained company profit. Planned versus completed facilities and later remedial contracts must be traced separately. Exact legal operating subsidiary and final completion costs require the underlying SIGIR audit."
+    }
+  ],
+  "sources": [
+    {
+      "id": "WAR-S001",
+      "title": "Halliburton 2005 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501206000124/ed10k2005_final.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S001.html",
+      "sha256": "5e69191d36aa32b9158a63de901d5bdfe41b693f0616388500933b5f309254bb",
+      "bytes": 4145011,
+      "retrieved_at": "2026-12-10T04:29:30.165292+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501206000124/ed10k2005_final.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S002",
+      "title": "Halliburton 2004 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501205000055/ed10k2004_final.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S002.html",
+      "sha256": "d978f45cc7063966abc72e2e78408a6dc3f3df06f40459287d94551f1efb4a46",
+      "bytes": 4028015,
+      "retrieved_at": "2026-12-10T04:29:30.252957+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501205000055/ed10k2004_final.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S003",
+      "title": "Halliburton 2006 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501207000072/ed10k2006_final.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S003.html",
+      "sha256": "3442b048f289e1c8586f4cc5b0a85f21e6fad8b14e9cb3fa66c220ff6c8b16ec",
+      "bytes": 4364038,
+      "retrieved_at": "2026-12-10T04:29:30.113105+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501207000072/ed10k2006_final.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S004",
+      "title": "KBR 2010 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357615/000119312511043559/d10k.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S004.html",
+      "sha256": "753d1f3b847839fc39129e03d15355681d95c81eebf800a14b509c344f8883bb",
+      "bytes": 2071342,
+      "retrieved_at": "2026-12-10T04:29:30.110598+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1357615/000119312511043559/d10k.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S005",
+      "title": "KBR 2013 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357615/000135761514000005/kbr1231201310k.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S005.html",
+      "sha256": "c24284964901117622ddaffe6aec9ec6988ed140b0b5caf889372f45c6f4e358",
+      "bytes": 3441865,
+      "retrieved_at": "2026-12-10T04:29:30.171818+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1357615/000135761514000005/kbr1231201310k.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S006",
+      "title": "KBR 2007 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357615/000095013408003362/h54246e10vk.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S006.html",
+      "sha256": "2f312538b1e68ef38092a1487bcfeed29d3373995ebdedd4a2280d4859e046d8",
+      "bytes": 1750690,
+      "retrieved_at": "2026-12-10T04:29:30.021474+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1357615/000095013408003362/h54246e10vk.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S007",
+      "title": "KBR 2016 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357615/000135761517000035/kbr1231201610-k.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S007.html",
+      "sha256": "5ce08ad2f82e95f925b2e359358bc934bc35758f89ae02f9c9f70370271585af",
+      "bytes": 3927559,
+      "retrieved_at": "2026-12-10T04:29:35.770579+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1357615/000135761517000035/kbr1231201610-k.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S008",
+      "title": "GAO-04-869T: Contracting for Iraq reconstruction and global logistics",
+      "url": "https://www.gao.gov/assets/gao-04-869t.pdf",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S008.pdf",
+      "sha256": "db8df02a51ca171eb49a7f685c80154f0a894d261d723743793ea76fc548c969",
+      "bytes": 107985,
+      "retrieved_at": "2026-12-10T04:29:36.146462+00:00",
+      "final_url": "https://www.gao.gov/assets/gao-04-869t.pdf",
+      "mime_type": "application/pdf",
+      "pages": 15,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S009",
+      "title": "GAO-04-605: Fiscal Year 2003 Iraq contract award procedures",
+      "url": "https://www.gao.gov/assets/a242676.html",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S009.html",
+      "sha256": "ab44ce5b2bca3a5a72185fe940c9e3c96264bcbfd5c46e9b3f0500e2c63e7e0f",
+      "bytes": 154076,
+      "retrieved_at": "2026-12-10T04:29:36.075168+00:00",
+      "final_url": "https://www.gao.gov/assets/a242676.html",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S010",
+      "title": "SIGAR 21-46-LL: Lessons from twenty years of Afghanistan reconstruction",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-gpo159506/pdf/GOVPUB-S-PURL-gpo159506.pdf",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S010.pdf",
+      "sha256": "f00983dae2687209a2a43b7e10a1b97a518b16d83ced715e8e7e68b2bbca71d9",
+      "bytes": 7324924,
+      "retrieved_at": "2026-12-10T04:29:37.933714+00:00",
+      "final_url": "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-gpo159506/pdf/GOVPUB-S-PURL-gpo159506.pdf",
+      "mime_type": "application/pdf",
+      "pages": 140,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S011",
+      "title": "US Army: competitive LOGCAP IV awards, April 17 2008",
+      "url": "https://www.army.mil/article/8567/logcap_iv_logistics_contract_awarded_through_full_and_open_competition",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S011.html",
+      "sha256": "15ccb3351db8cda812ba7a4b38a49986aac2798d5adf1121de03e106f42357f3",
+      "bytes": 20233,
+      "retrieved_at": "2026-12-10T04:29:37.363565+00:00",
+      "final_url": "https://www.army.mil/article/8567/logcap_iv_logistics_contract_awarded_through_full_and_open_competition",
+      "mime_type": "text/html; charset=utf-8",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S012",
+      "title": "DOJ: Supreme foodservice criminal pleas and civil settlements, Dec 8 2014",
+      "url": "https://www.justice.gov/archives/opa/pr/defense-contractor-pleads-guilty-major-fraud-provision-supplies-us-troops-afghanistan",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S012.html",
+      "sha256": "17432e18d77278a8c30aa0d9f384760c076a66ccbfd660ef2703b2337c4a6f6d",
+      "bytes": 93368,
+      "retrieved_at": "2026-12-10T04:29:35.515637+00:00",
+      "final_url": "https://www.justice.gov/archives/opa/pr/defense-contractor-pleads-guilty-major-fraud-provision-supplies-us-troops-afghanistan",
+      "mime_type": "text/html; charset=UTF-8",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S013",
+      "title": "DOJ: Agility criminal/civil/administrative resolution, May 26 2017",
+      "url": "https://www.justice.gov/usao-ndga/pr/defense-contractor-agility-resolves-criminal-civil-and-administrative-cases-totaling",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S013.html",
+      "sha256": "70b1537eb0eaf31d7ab3e54df2eabd050129a88658d04a19c5add1793d8b94b5",
+      "bytes": 107704,
+      "retrieved_at": "2026-12-10T04:29:39.935805+00:00",
+      "final_url": "https://www.justice.gov/usao-ndga/pr/defense-contractor-agility-resolves-criminal-civil-and-administrative-cases-totaling",
+      "mime_type": "text/html; charset=UTF-8",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S014",
+      "title": "DOJ: DynCorp Iraq police-training settlement, April 9 2025",
+      "url": "https://www.justice.gov/opa/pr/dyncorp-agrees-pay-21-million-resolve-false-claims-act-lawsuit-alleging-inflated-costs-state",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S014.html",
+      "sha256": "b066e17de52fe536d27660812c101df89369aa88fed498d288e02b5cfe00b9ad",
+      "bytes": 93928,
+      "retrieved_at": "2026-12-10T04:29:39.692012+00:00",
+      "final_url": "https://www.justice.gov/opa/pr/dyncorp-agrees-pay-21-million-resolve-false-claims-act-lawsuit-alleging-inflated-costs-state",
+      "mime_type": "text/html; charset=UTF-8",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S015",
+      "title": "DOJ: ANHAM-related executive indictment, November 2018",
+      "url": "https://www.justice.gov/archives/opa/pr/three-senior-executives-defense-contracting-firms-charged-scheme-defraud-us-military",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S015.html",
+      "sha256": "705fc16253d2127347018a454446e2e1954df14caedba1d61d27ce736b6fec44",
+      "bytes": 85694,
+      "retrieved_at": "2026-12-10T04:29:39.760645+00:00",
+      "final_url": "https://www.justice.gov/archives/opa/pr/three-senior-executives-defense-contracting-firms-charged-scheme-defraud-us-military",
+      "mime_type": "text/html; charset=UTF-8",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S016",
+      "title": "GAO-05-872: Iraq water and sanitation recipients and program performance",
+      "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-872/html/GAOREPORTS-GAO-05-872.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S016.html",
+      "sha256": "313b12dfb41e0f9a408d679ae4c4c010747ffd6ba62f02213084f9af407506c8",
+      "bytes": 94064,
+      "retrieved_at": "2026-12-10T04:29:41.057594+00:00",
+      "final_url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-05-872/html/GAOREPORTS-GAO-05-872.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S017",
+      "title": "GAO-07-426T: Iraq reconstruction contract map",
+      "url": "https://www.gao.gov/assets/gao-07-426t.pdf",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S017.pdf",
+      "sha256": "9b40adc63cdf4ae6e0d291c8c96175d0f83004db52b6fedb97bed8b2de9a4626",
+      "bytes": 572716,
+      "retrieved_at": "2026-12-10T04:29:41.002387+00:00",
+      "final_url": "https://www.gao.gov/assets/gao-07-426t.pdf",
+      "mime_type": "application/pdf",
+      "pages": 32,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S018",
+      "title": "Congress: Blackwater USA hearing, October 2 2007",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-110hhrg45219/pdf/CHRG-110hhrg45219.pdf",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S018.pdf",
+      "sha256": "af02a6d97d420753d7e9a6e64ce39e34194bcb316ec542f8d271d95c7ceb5243",
+      "bytes": 5383411,
+      "retrieved_at": "2026-12-10T04:29:42.727515+00:00",
+      "final_url": "https://www.govinfo.gov/content/pkg/CHRG-110hhrg45219/pdf/CHRG-110hhrg45219.pdf",
+      "mime_type": "application/pdf",
+      "pages": 194,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S019",
+      "title": "Halliburton July 25, 2000 release: Lesar to succeed Cheney",
+      "url": "https://ir.halliburton.com/static-files/e19509c8-e604-4241-9419-da443218b3c0",
+      "status": "not_captured",
+      "error": "[{\"url\": \"https://ir.halliburton.com/static-files/e19509c8-e604-4241-9419-da443218b3c0\", \"error\": \"HTTP Error 403: Forbidden\"}]",
+      "retrieved_at": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S020",
+      "title": "KBR amended 2007 10-Q: Halliburton separation",
+      "url": "https://www.sec.gov/Archives/edgar/data/1357615/000114036107020687/form10qa.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S020.html",
+      "sha256": "18359c3740b36fa1bd71e2e08bd2fbe849fe04fcf6eea9b4cf89914ed7d33bba",
+      "bytes": 1349733,
+      "retrieved_at": "2026-12-10T04:29:42.199907+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1357615/000114036107020687/form10qa.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S021",
+      "title": "DOJ 2019 Unitrans and ANHAM resolution",
+      "url": "https://www.justice.gov/archives/opa/pr/defense-contractor-agrees-pay-45-million-resolve-criminal-obstruction-charges-and-civil-false",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S021.html",
+      "sha256": "44ae84fc60decc6b5a62024317b7a15f62a325fb7b94020aec715c60785da2f5",
+      "bytes": 85212,
+      "retrieved_at": "2026-12-10T04:34:21.991814+00:00",
+      "final_url": "https://www.justice.gov/archives/opa/pr/defense-contractor-agrees-pay-45-million-resolve-criminal-obstruction-charges-and-civil-false",
+      "mime_type": "text/html; charset=UTF-8",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S022",
+      "title": "DOJ March 23, 2011 Ralph Merrill AEY sentencing",
+      "url": "https://www.justice.gov/archive/usao/fls/PressReleases/2011/110323-01.html",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S022.html",
+      "sha256": "302b5d1046406ec772a8966c5259bb18ca9da3af1fd347d254cce05a34227b56",
+      "bytes": 13536,
+      "retrieved_at": "2026-12-10T04:34:22.307692+00:00",
+      "final_url": "https://www.justice.gov/archive/usao/fls/PressReleases/2011/110323-01.html",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S023",
+      "title": "DOJ February 16, 2007 Philip Bloom CPA bribery sentencing",
+      "url": "https://www.justice.gov/archive/opa/pr/2007/February/07_crm_089.html",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S023.html",
+      "sha256": "dd08d13c31e165bef1a7df6c313551d1b2848efaa04b5a128f22c18fcc8d6c7e",
+      "bytes": 7734,
+      "retrieved_at": "2026-12-10T04:34:22.351575+00:00",
+      "final_url": "https://www.justice.gov/archive/opa/pr/2007/February/07_crm_089.html",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S024",
+      "title": "House 2005 Iraq reconstruction hearing; Bowen testimony on DFI $8.8 billion audit",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-109hhrg23689/html/CHRG-109hhrg23689.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S024.html",
+      "sha256": "8d1e27961a33a1456b2a246910324f229184dd3804045342f1f54a59b319f500",
+      "bytes": 240435,
+      "retrieved_at": "2026-12-10T04:34:21.932627+00:00",
+      "final_url": "https://www.govinfo.gov/content/pkg/CHRG-109hhrg23689/html/CHRG-109hhrg23689.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S025",
+      "title": "SIGAR 21-05-SP October 15, 2020 waste fraud abuse review",
+      "url": "https://www.sigar.mil/pdf/special%20projects/SIGAR-21-05-SP.pdf",
+      "fallback_urls": [
+        "https://www.ecoi.net/en/file/local/2040663/SIGAR-21-05-SP.pdf"
+      ],
+      "download_url": "https://www.ecoi.net/en/file/local/2040663/SIGAR-21-05-SP.pdf",
+      "prior_download_errors": [
+        {
+          "url": "https://www.sigar.mil/pdf/special%20projects/SIGAR-21-05-SP.pdf",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S025.pdf",
+      "sha256": "ebba54df6d555e2f90eb9b6793440086c8c5320f303f14a9b29408004019c25d",
+      "bytes": 483130,
+      "retrieved_at": "2026-12-10T04:36:45.691404+00:00",
+      "final_url": "https://www.ecoi.net/en/file/local/2040663/SIGAR-21-05-SP.pdf",
+      "mime_type": "application/pdf",
+      "pages": 19,
+      "primary_document": true,
+      "hosting_note": "Primary authored document or prepared official testimony, hosted/rehosted outside the originating agency; see download_url."
+    },
+    {
+      "id": "WAR-S026",
+      "title": "SIGAR April 30, 2022 quarterly report; obligations through September 2021",
+      "url": "https://www.sigar.mil/pdf/quarterlyreports/2022-04-30qr.pdf",
+      "fallback_urls": [
+        "https://www.ecoi.net/en/file/local/2073343/2022-04-30qr.pdf",
+        "https://www.nsfacoe.org/wp-content/uploads/2022/05/SIGAR-aPRIL-1.pdf"
+      ],
+      "download_url": "https://www.ecoi.net/en/file/local/2073343/2022-04-30qr.pdf",
+      "prior_download_errors": [
+        {
+          "url": "https://www.sigar.mil/pdf/quarterlyreports/2022-04-30qr.pdf",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S026.pdf",
+      "sha256": "ea640de3b462e6bccd1b1c1a72ef162a5c4723dbe0c38d426c11431723f0aa79",
+      "bytes": 11060082,
+      "retrieved_at": "2026-12-10T04:36:46.320091+00:00",
+      "final_url": "https://www.ecoi.net/en/file/local/2073343/2022-04-30qr.pdf",
+      "mime_type": "application/pdf",
+      "pages": 175,
+      "primary_document": true,
+      "hosting_note": "Primary authored document or prepared official testimony, hosted/rehosted outside the originating agency; see download_url."
+    },
+    {
+      "id": "WAR-S027",
+      "title": "SIGAR April 30, 2016 quarterly report; Kabul Bank",
+      "url": "https://www.sigar.mil/Portals/147/Files/Reports/Quarterly-Reports/2016-04-30qr.pdf",
+      "status": "not_captured",
+      "error": "[{\"url\": \"https://www.sigar.mil/Portals/147/Files/Reports/Quarterly-Reports/2016-04-30qr.pdf\", \"error\": \"HTTP Error 503: Service Unavailable\"}]",
+      "retrieved_at": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S028",
+      "title": "House July 9, 2013 Iraq reconstruction lessons; SIGIR testimony",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-113hhrg81868/html/CHRG-113hhrg81868.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S028.html",
+      "sha256": "8f2ff881048ddf2f7b75b0b5695dd9180da05b3a6ba837cf0087103699f3bb6c",
+      "bytes": 106251,
+      "retrieved_at": "2026-12-10T04:34:25.951874+00:00",
+      "final_url": "https://www.govinfo.gov/content/pkg/CHRG-113hhrg81868/html/CHRG-113hhrg81868.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S029",
+      "title": "Senate March 20, 2007 Army contracting testimony; LOGCAP competition and fees",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-110shrg39495/html/CHRG-110shrg39495.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S029.html",
+      "sha256": "94acaa37c04a3e0d5a71c8c0868cc897b25905ea90204f6afd9a4c92a7eb38df",
+      "bytes": 360764,
+      "retrieved_at": "2026-12-10T04:34:25.977555+00:00",
+      "final_url": "https://www.govinfo.gov/content/pkg/CHRG-110shrg39495/html/CHRG-110shrg39495.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S030",
+      "title": "DOJ June 14, 2022 KBR kickback and false claims resolution",
+      "url": "https://www.justice.gov/archives/opa/pr/kbr-defendants-agree-settle-kickback-and-false-claims-allegations",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S030.html",
+      "sha256": "6c5c8bc1ff9a802b370af5d6286fa85931f836dc47a9636d6f647e6cff3b25fe",
+      "bytes": 87291,
+      "retrieved_at": "2026-12-10T04:34:25.635719+00:00",
+      "final_url": "https://www.justice.gov/archives/opa/pr/kbr-defendants-agree-settle-kickback-and-false-claims-allegations",
+      "mime_type": "text/html; charset=UTF-8",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S031",
+      "title": "CACI September 30, 2026 Form 10-Q; latest litigation status",
+      "url": "https://www.sec.gov/Archives/edgar/data/16058/000162828026066827/caci-20260930.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S031.html",
+      "sha256": "37dbc86d5f6999a4ed71854a71b61c81638bca6c924b90c4618104c9bab124e9",
+      "bytes": 884210,
+      "retrieved_at": "2026-12-10T04:34:28.097185+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/16058/000162828026066827/caci-20260930.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S032",
+      "title": "GAO-07-30R Iraq reconstruction contracts September 2006",
+      "url": "https://www.gao.gov/assets/gao-07-30r.pdf",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S032.pdf",
+      "sha256": "7b2fad0ac48b847d80bd9d2dfe79469e316a8c121fab796dae84de8945a9aeaa",
+      "bytes": 485950,
+      "retrieved_at": "2026-12-10T04:34:28.200799+00:00",
+      "final_url": "https://www.gao.gov/assets/gao-07-30r.pdf",
+      "mime_type": "application/pdf",
+      "pages": 14,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S033",
+      "title": "Engility Holdings Sept 28, 2012 Form 10-Q; Al-Quraishi settlement paid",
+      "url": "https://www.sec.gov/Archives/edgar/data/1544229/000119312512467606/d406499d10q.htm",
+      "download_url": "https://www.sec.gov/Archives/edgar/data/1544229/000119312512467606/d406499d10q.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S033.html",
+      "sha256": "9b6888899f176a495f947b15def5a355603635608ca885e5c81a0fa42cb58bd0",
+      "bytes": 535629,
+      "retrieved_at": "2026-12-10T04:36:40.610664+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1544229/000119312512467606/d406499d10q.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S034",
+      "title": "SIGAR 14-49-SP State Afghanistan obligations 2002-March 2013",
+      "url": "https://www.sigar.mil/Portals/147/Files/Reports/Special-Projects/Special-Projects-Inquiry-Letter/SIGAR-14-49-SP.pdf",
+      "status": "not_captured",
+      "error": "[{\"url\": \"https://www.sigar.mil/Portals/147/Files/Reports/Special-Projects/Special-Projects-Inquiry-Letter/SIGAR-14-49-SP.pdf\", \"error\": \"HTTP Error 503: Service Unavailable\"}]",
+      "retrieved_at": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "primary_document": true,
+      "access_note": "Primary document text/table was available in search-index retrieval; direct original-file download failed. No original-file hash is asserted."
+    },
+    {
+      "id": "WAR-S035",
+      "title": "House Oversight majority staff memorandum Oct 1, 2007 Blackwater federal contract amounts; original committee PDF rehosted by CNN",
+      "url": "https://i.a.cnn.net/cnn/2007/images/10/01/blackwater.memo.pdf",
+      "status": "not_captured",
+      "error": "[{\"url\": \"https://i.a.cnn.net/cnn/2007/images/10/01/blackwater.memo.pdf\", \"error\": \"HTTP Error 503: Service Unavailable\"}]",
+      "retrieved_at": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "primary_document": true,
+      "hosting_note": "Primary authored document or prepared official testimony, hosted/rehosted outside the originating agency; see download_url.",
+      "access_note": "Primary document text/table was available in search-index retrieval; direct original-file download failed. No original-file hash is asserted."
+    },
+    {
+      "id": "WAR-S036",
+      "title": "DOJ August 7, 2012 Academi/Blackwater DPA",
+      "url": "https://www.justice.gov/archive/usao/nce/press/2012/2012-aug-07_04.html",
+      "download_url": "https://www.justice.gov/archive/usao/nce/press/2012/2012-aug-07_04.html",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S036.html",
+      "sha256": "fe618a7c4cc81bf9b0c318a5a971a23bcd944df5c7e43b3d3b4576a06c98c5fd",
+      "bytes": 16824,
+      "retrieved_at": "2026-12-10T04:36:44.795578+00:00",
+      "final_url": "https://www.justice.gov/archive/usao/nce/press/2012/2012-aug-07_04.html",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S037",
+      "title": "DoD June 2024 estimated cost to taxpayers of Afghanistan Iraq Syria and Ukraine wars",
+      "url": "https://comptroller.defense.gov/Portals/45/documents/Section1090Reports/Estimated_Cost_to_Each_US_Taxpayer_of_Each_Wars_in_Afghanistan_Iraq_and_Syria_and_Ukraine_dated_June_2024.pdf",
+      "status": "not_captured",
+      "error": "[{\"url\": \"https://comptroller.defense.gov/Portals/45/documents/Section1090Reports/Estimated_Cost_to_Each_US_Taxpayer_of_Each_Wars_in_Afghanistan_Iraq_and_Syria_and_Ukraine_dated_June_2024.pdf\", \"error\": \"HTTP Error 403: Forbidden\"}]",
+      "retrieved_at": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S038",
+      "title": "SIGAR John Sopko prepared remarks March 2014; Kabul Bank at Atlantic Council",
+      "url": "https://www.atlanticcouncil.org/commentary/transcript/prepared-remarks-john-f-sopko-special-inspector-general-for-afghanistan-reconstruction/",
+      "download_url": "https://www.atlanticcouncil.org/commentary/transcript/prepared-remarks-john-f-sopko-special-inspector-general-for-afghanistan-reconstruction/",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S038.html",
+      "sha256": "58cb169602dfb2220d8765706f9abfa1ff9e6517ce2e00627defd801236c6183",
+      "bytes": 343157,
+      "retrieved_at": "2026-12-10T04:36:45.164646+00:00",
+      "final_url": "https://www.atlanticcouncil.org/commentary/transcript/prepared-remarks-john-f-sopko-special-inspector-general-for-afghanistan-reconstruction/",
+      "mime_type": "text/html; charset=UTF-8",
+      "primary_document": true,
+      "hosting_note": "Primary authored document or prepared official testimony, hosted/rehosted outside the originating agency; see download_url."
+    },
+    {
+      "id": "WAR-S039",
+      "title": "U.S. Army May 2010 LOGCAP III contract value and timeline",
+      "url": "https://www.army.mil/article-amp/38607/logcap_iii_task_order_continues_support_in_iraq",
+      "download_url": "https://www.army.mil/article-amp/38607/logcap_iii_task_order_continues_support_in_iraq",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S039.html",
+      "sha256": "7edae975730e3ce57dc258b1ac13f1c5bf613f25220a968ac6546bc7720536fb",
+      "bytes": 57374,
+      "retrieved_at": "2026-12-10T04:36:47.893788+00:00",
+      "final_url": "https://www.army.mil/article-amp/38607/logcap_iii_task_order_continues_support_in_iraq",
+      "mime_type": "text/html; charset=utf-8",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S040",
+      "title": "CRS R44519 September 6, 2019 Overseas Contingency Operations funding",
+      "url": "https://www.everycrsreport.com/files/20190906_R44519_1762b6e8b197440264981a44ab806537f7c6e803.pdf",
+      "download_url": "https://www.everycrsreport.com/files/20190906_R44519_1762b6e8b197440264981a44ab806537f7c6e803.pdf",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S040.pdf",
+      "sha256": "c8f1fd88e5f6893a0722f88a34650522956f9c34c06c5c1294586ae9dc093e1f",
+      "bytes": 2151710,
+      "retrieved_at": "2026-12-10T04:38:49.013918+00:00",
+      "final_url": "https://www.everycrsreport.com/files/20190906_R44519_1762b6e8b197440264981a44ab806537f7c6e803.pdf",
+      "mime_type": "application/pdf",
+      "pages": 52,
+      "primary_document": true,
+      "hosting_note": "Primary authored document or prepared official testimony, hosted/rehosted outside the originating agency; see download_url."
+    },
+    {
+      "id": "WAR-S041",
+      "title": "SIGAR July 30, 2013 quarterly report; Kabul Bank funding and recoveries",
+      "url": "https://www.oversight.gov/sites/default/files/documents/reports/2020-05/2013-07-30qr.pdf",
+      "download_url": "https://www.oversight.gov/sites/default/files/documents/reports/2020-05/2013-07-30qr.pdf",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S041.pdf",
+      "sha256": "17e186b888edb01f669220f0262e131fe96eb080d3dc34a0c099fbcd9e89c024",
+      "bytes": 7332832,
+      "retrieved_at": "2026-12-10T04:38:51.350381+00:00",
+      "final_url": "https://www.oversight.gov/sites/default/files/documents/reports/2020-05/2013-07-30qr.pdf",
+      "mime_type": "application/pdf",
+      "pages": 236,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S042",
+      "title": "U.S. Army June 22, 2018 LOGCAP V and LOGCAP IV cumulative obligations",
+      "url": "https://www.army.mil/article/207562/logcap_v_addresses_future_needs_with_more_participation_from_contractors",
+      "download_url": "https://www.army.mil/article/207562/logcap_v_addresses_future_needs_with_more_participation_from_contractors",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S042.html",
+      "sha256": "7ee4b921af2aec91bf182c594cc41ae8e97876f6d40ea341a22571a186baf951",
+      "bytes": 40131,
+      "retrieved_at": "2026-12-10T04:38:52.098574+00:00",
+      "final_url": "https://www.army.mil/article/207562/logcap_v_addresses_future_needs_with_more_participation_from_contractors",
+      "mime_type": "text/html; charset=utf-8",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S043",
+      "title": "House July 9, 2013 Iraq reconstruction hearing complete PDF with written testimony",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-113hhrg81868/pdf/CHRG-113hhrg81868.pdf",
+      "download_url": "https://www.govinfo.gov/content/pkg/CHRG-113hhrg81868/pdf/CHRG-113hhrg81868.pdf",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S043.pdf",
+      "sha256": "4a8a9da8080c046812d0592c3594cb5c8452a1cc7ec1d2b6e0c43a577087c508",
+      "bytes": 1029619,
+      "retrieved_at": "2026-12-10T04:38:52.599120+00:00",
+      "final_url": "https://www.govinfo.gov/content/pkg/CHRG-113hhrg81868/pdf/CHRG-113hhrg81868.pdf",
+      "mime_type": "application/pdf",
+      "pages": 58,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S044",
+      "title": "SIGIR quarterly report Table 2-17 top contractors; original report rehosted by CiteSeerX",
+      "url": "https://citeseerx.ist.psu.edu/document?doi=ce1f69254461d543a7ba2f24eb2fc7ea490d50a2&repid=rep1&type=pdf",
+      "status": "not_captured",
+      "error": "[{\"url\": \"https://citeseerx.ist.psu.edu/document?doi=ce1f69254461d543a7ba2f24eb2fc7ea490d50a2&repid=rep1&type=pdf\", \"error\": \"HTTP Error 404: Not Found\"}]",
+      "retrieved_at": null,
+      "local_path": null,
+      "sha256": null,
+      "bytes": null,
+      "primary_document": true,
+      "hosting_note": "Primary authored document or prepared official testimony, hosted/rehosted outside the originating agency; see download_url."
+    },
+    {
+      "id": "WAR-S045",
+      "title": "Fluor Sept 30, 2026 Form 10-Q; Afghanistan False Claims Act verdict and pending motions",
+      "url": "https://www.sec.gov/Archives/edgar/data/1124198/000112419826000078/flr-20260930.htm",
+      "download_url": "https://www.sec.gov/Archives/edgar/data/1124198/000112419826000078/flr-20260930.htm",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S045.html",
+      "sha256": "e611e5ff576083b36a100910ca34899c12a589caf4fe530ebd53ff31435bef19",
+      "bytes": 1193283,
+      "retrieved_at": "2026-12-10T04:40:06.360033+00:00",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1124198/000112419826000078/flr-20260930.htm",
+      "mime_type": "text/html",
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S046",
+      "title": "SIGIR Bowen June 29, 2010 written testimony; Bechtel subcontracting",
+      "url": "https://oversight.house.gov/wp-content/uploads/2012/01/20100629Bowen.pdf",
+      "download_url": "https://oversight.house.gov/wp-content/uploads/2012/01/20100629Bowen.pdf",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S046.pdf",
+      "sha256": "e9b69b3e936dc3acc62aaf43b1854cd54ed15eadbda117ecdf2443cd1e5c0e14",
+      "bytes": 88233,
+      "retrieved_at": "2026-12-10T04:40:07.283953+00:00",
+      "final_url": "https://oversight.house.gov/wp-content/uploads/2012/01/20100629Bowen.pdf",
+      "mime_type": "application/pdf",
+      "pages": 7,
+      "primary_document": true
+    },
+    {
+      "id": "WAR-S047",
+      "title": "House June 2006 reconstruction contracting hearing; Parsons health clinic spending",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-109hhrg30341/pdf/CHRG-109hhrg30341.pdf",
+      "download_url": "https://www.govinfo.gov/content/pkg/CHRG-109hhrg30341/pdf/CHRG-109hhrg30341.pdf",
+      "status": "captured",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_contracts/originals/WAR-S047.pdf",
+      "sha256": "9f57dcf9d9ac7cbf62927d65e89f23ac4c1d8829eb5781fb23c91b6375a91eb4",
+      "bytes": 26690833,
+      "retrieved_at": "2026-12-10T04:40:15.615204+00:00",
+      "final_url": "https://www.govinfo.gov/content/pkg/CHRG-109hhrg30341/pdf/CHRG-109hhrg30341.pdf",
+      "mime_type": "application/pdf",
+      "pages": 376,
+      "primary_document": true
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Halliburton Company",
+      "to": "KBR Inc.",
+      "type": "former_parent_until_separation",
+      "period": "through 2007-04-05",
+      "claim_ids": [
+        "WAR-C011"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. Army",
+      "to": "Kellogg Brown & Root",
+      "type": "LOGCAP_III_prime_contract",
+      "period": "2001–2011",
+      "claim_ids": [
+        "WAR-C022"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. Army",
+      "to": "DynCorp International LLC",
+      "type": "LOGCAP_IV_prime_award",
+      "period": "2007–2008 award",
+      "claim_ids": [
+        "WAR-C024",
+        "WAR-C026"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. Army",
+      "to": "Fluor Intercontinental Inc.",
+      "type": "LOGCAP_IV_prime_award",
+      "period": "2007–2008 award",
+      "claim_ids": [
+        "WAR-C024",
+        "WAR-C026"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. Army",
+      "to": "Kellogg Brown & Root Services Inc.",
+      "type": "LOGCAP_IV_prime_award",
+      "period": "2007–2008 award",
+      "claim_ids": [
+        "WAR-C024",
+        "WAR-C026"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. Army Corps of Engineers",
+      "to": "Brown & Root Services",
+      "type": "RIO_prime_recipient",
+      "period": "2003–2004",
+      "claim_ids": [
+        "WAR-C027",
+        "WAR-C028",
+        "WAR-C029"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "USAID / U.S. government",
+      "to": "Bechtel National Inc.",
+      "type": "named_contract_obligation",
+      "period": "FY2003",
+      "claim_ids": [
+        "WAR-C030"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. / U.S. government",
+      "to": "Fluor Intercontinental Inc.",
+      "type": "named_contract_obligation",
+      "period": "FY2003",
+      "claim_ids": [
+        "WAR-C031"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. / U.S. government",
+      "to": "Washington International Inc.",
+      "type": "named_contract_obligation",
+      "period": "FY2003",
+      "claim_ids": [
+        "WAR-C032"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. / U.S. government",
+      "to": "Perini Corporation",
+      "type": "named_contract_obligation",
+      "period": "FY2003",
+      "claim_ids": [
+        "WAR-C033"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Department / U.S. government",
+      "to": "DynCorp International LLC",
+      "type": "named_contract_obligation",
+      "period": "FY2003",
+      "claim_ids": [
+        "WAR-C034"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Army / U.S. government",
+      "to": "Blackwater Security Consulting LLC",
+      "type": "named_contract_obligation",
+      "period": "FY2003",
+      "claim_ids": [
+        "WAR-C035"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Defense / U.S. government",
+      "to": "Blackwater Lodge and Training Center Inc.",
+      "type": "named_contract_obligation",
+      "period": "FY2003",
+      "claim_ids": [
+        "WAR-C036"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Army / U.S. government",
+      "to": "Brown & Root Services, division of Kellogg Brown & Root Inc.",
+      "type": "named_contract_obligation",
+      "period": "FY2003",
+      "claim_ids": [
+        "WAR-C037"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Bechtel",
+      "to": "66 direct and 102 identified lower-tier subcontractors",
+      "type": "contract_cost_flow",
+      "period": "2003–2006",
+      "claim_ids": [
+        "WAR-C038"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "DOD Iraq reconstruction program",
+      "to": "Parsons Delaware Inc.",
+      "type": "design_build_contract_ceiling",
+      "period": "2004-03-26",
+      "claim_ids": [
+        "WAR-C039"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "DOD Iraq reconstruction program",
+      "to": "Parsons Delaware Inc.",
+      "type": "design_build_contract_ceiling",
+      "period": "2004-03-25",
+      "claim_ids": [
+        "WAR-C040"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "DOD Iraq reconstruction program",
+      "to": "Fluor/AMEC joint venture",
+      "type": "design_build_contract_ceiling",
+      "period": "2004-03-11",
+      "claim_ids": [
+        "WAR-C041"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "DOD Iraq reconstruction program",
+      "to": "Fluor/AMEC North",
+      "type": "design_build_contract_ceiling",
+      "period": "2004-03-23",
+      "claim_ids": [
+        "WAR-C042"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "DOD Iraq reconstruction program",
+      "to": "Fluor/AMEC South",
+      "type": "design_build_contract_ceiling",
+      "period": "2004-03-23",
+      "claim_ids": [
+        "WAR-C043"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "DOD Iraq reconstruction program",
+      "to": "Parsons Iraq Joint Venture",
+      "type": "design_build_contract_ceiling",
+      "period": "2004-01-16",
+      "claim_ids": [
+        "WAR-C044"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "DOD Iraq reconstruction program",
+      "to": "KBR Inc.",
+      "type": "design_build_contract_ceiling",
+      "period": "2004-01-16",
+      "claim_ids": [
+        "WAR-C045"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "DOD Iraq reconstruction program",
+      "to": "Washington Group International / Black & Veatch",
+      "type": "design_build_contract_ceiling",
+      "period": "2004-03-11",
+      "claim_ids": [
+        "WAR-C046"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Department of State",
+      "to": "DynCorp International LLC",
+      "type": "Afghanistan_reconstruction_contract_obligations",
+      "period": "2002–March 2013",
+      "claim_ids": [
+        "WAR-C047"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Department of State",
+      "to": "PAE Government Services Inc.",
+      "type": "Afghanistan_reconstruction_contract_obligations",
+      "period": "2002–March 2013",
+      "claim_ids": [
+        "WAR-C048"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Iraqi oil revenues and other Iraqi assets",
+      "to": "Development Fund for Iraq",
+      "type": "funding_origin",
+      "period": "CPA period",
+      "claim_ids": [
+        "WAR-C086"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "CPA / Development Fund for Iraq",
+      "to": "Iraqi ministries",
+      "type": "disbursements_subject_to_control_audit",
+      "period": "CPA period",
+      "claim_ids": [
+        "WAR-C086"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Philip Bloom",
+      "to": "Global Business Group",
+      "type": "owned_company_seeking_contracts",
+      "period": "2003–2005",
+      "claim_ids": [
+        "WAR-C087"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Philip Bloom",
+      "to": "Robert Stein and co-conspirators",
+      "type": "admitted_bribery_for_rigged_contracts",
+      "period": "2003–2005",
+      "claim_ids": [
+        "WAR-C087",
+        "WAR-C089"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "CPA South Central Region",
+      "to": "Global Business Group",
+      "type": "rigged_contracts",
+      "period": "2003–2005",
+      "claim_ids": [
+        "WAR-C087"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Supreme food companies",
+      "to": "Jamal Ahli Foods Co. LLC",
+      "type": "controlled_middleman_used_for_markups",
+      "period": "2005–2009",
+      "claim_ids": [
+        "WAR-C091"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Defense Logistics Agency / predecessor DSCP",
+      "to": "Supreme food companies",
+      "type": "SPV_prime_contract",
+      "period": "from 2005",
+      "claim_ids": [
+        "WAR-C090"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Agility Public Warehousing Co. KSC",
+      "to": "The Sultan Center Food Products Company KSC",
+      "type": "food_supplier_named_in_civil_allegations",
+      "period": "2003–2010",
+      "claim_ids": [
+        "WAR-C095"
+      ],
+      "limits": "Supplier relationship, not an asserted common ownership."
+    },
+    {
+      "from": "Amentum",
+      "to": "DynCorp International LLC",
+      "type": "acquired",
+      "period": "2020-11",
+      "claim_ids": [
+        "WAR-C099"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Unitrans International Inc.",
+      "to": "ANHAM FZCO",
+      "type": "associated_company_and_logistics_provider",
+      "period": "2011–2013",
+      "claim_ids": [
+        "WAR-C102",
+        "WAR-C104"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Abul Huda Farouki",
+      "to": "ANHAM FZCO",
+      "type": "then_CEO_named_in_indictment",
+      "period": "2018 case relating to earlier conduct",
+      "claim_ids": [
+        "WAR-C105"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Mazen Farouki",
+      "to": "Unitrans International Inc.",
+      "type": "president_and_founder_named_in_indictment",
+      "period": "2018 case relating to earlier conduct",
+      "claim_ids": [
+        "WAR-C105"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "KBR defendants",
+      "to": "La Nouvelle Trading & Contracting Co.",
+      "type": "subcontractor_in_kickback_and_false_claims_litigation",
+      "period": "November 2002–January 2005 conduct",
+      "claim_ids": [
+        "WAR-C106"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "KBR defendants",
+      "to": "First Kuwaiti Trading Co.",
+      "type": "subcontractor_in_overpayment_litigation",
+      "period": "Iraq theater; judgment final 2021",
+      "claim_ids": [
+        "WAR-C106",
+        "WAR-C108"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. Army",
+      "to": "AEY Inc.",
+      "type": "Afghan_munitions_prime_contract",
+      "period": "2007",
+      "claim_ids": [
+        "WAR-C109"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Ralph Merrill",
+      "to": "AEY Inc.",
+      "type": "financier_and_profit_sharing_participant",
+      "period": "2006–2007",
+      "claim_ids": [
+        "WAR-C110"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Efraim Diveroli",
+      "to": "AEY Inc.",
+      "type": "company_principal_and_guilty_plea_defendant",
+      "period": "2007–2011",
+      "claim_ids": [
+        "WAR-C110"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Blackwater Worldwide / Xe Services LLC",
+      "to": "Academi LLC",
+      "type": "renamed_entity_identified_in_DPA",
+      "period": "by 2012",
+      "claim_ids": [
+        "WAR-C111"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "L-3 Services Inc.",
+      "to": "Engility Corporation",
+      "type": "former_name",
+      "period": "by 2012",
+      "claim_ids": [
+        "WAR-C113"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Kabul Bank depositors",
+      "to": "Kabul Bank",
+      "type": "private_deposit_funding",
+      "period": "before September 2010",
+      "claim_ids": [
+        "WAR-C117"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Da Afghanistan Bank",
+      "to": "Kabul Bank losses",
+      "type": "covered_bank_losses",
+      "period": "2010 onward",
+      "claim_ids": [
+        "WAR-C117"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Sherkhan Farnood",
+      "to": "Kabul Bank",
+      "type": "former_chairman",
+      "period": "before September 2010",
+      "claim_ids": [
+        "WAR-C120"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Khalilullah Ferozi",
+      "to": "Kabul Bank",
+      "type": "former_CEO",
+      "period": "before September 2010",
+      "claim_ids": [
+        "WAR-C120"
+      ],
+      "limits": ""
+    }
+  ],
+  "gaps": [
+    "A transaction-level 2001–2021 prime-award extract and payment ledger is still needed for each legacy entity/DUNS/UEI, with award IDs and task-order parent IDs. Contract obligations must be reconciled to actual disbursements rather than treated as interchangeable.",
+    "First company-finance gap: KBR 2014–2021 Iraq/Afghanistan-specific recognized revenue and operating income. Later government-services/Middle East segments include other countries and activities; country amounts below disclosure thresholds cannot be reverse-engineered as zero.",
+    "Halliburton 2001–2002 country-specific war revenue/profit is not separately established here; 2003–2006 is the explicit Iraq-related series. Geography, contract and consolidated profit scopes differ.",
+    "Full LOGCAP III/IV cash payments by recipient, fiscal year and theater are not present in the captured Army summaries. Worldwide $35.7b contract value and $22b IV obligations are overlapping snapshots, not a complete combined paid total.",
+    "Exact later-year DynCorp, Fluor, Bechtel and Parsons retained profits from the wars remain unverified. Program ceilings and government segment earnings are not a substitute.",
+    "SIGAR 14-49-SP direct file is inaccessible at capture time; primary indexed text provides the DynCorp/PAE figures and pre-2007 caveat. Obtain its original PDF before using these as the highest-confidence archival receipts.",
+    "Blackwater FY2001–2006 table is staff-reported and retrieved from the indexed primary memorandum; original PDF download failed. Reconcile legal entities and the FPDS-derived amounts against contract actions and audited cash disbursements before calling them verified payments.",
+    "CACI: latest captured SEC filing reports October 2026 dismissal; obtain the Fourth Circuit August order, district October 21 order, and any subsequent Supreme Court petition. Fluor: obtain the post-November-5 court docket/final judgment before updating the $15m nonfinal verdict.",
+    "Agility release describes an agreement to plead to a misdemeanor. Obtain entered plea/judgment and collection records to distinguish announced terms from finalized court/payment records.",
+    "Kabul Bank: obtain original Afghan appeal/Supreme Court judgments, MEC beneficiary schedules, receiver cash-recovery ledger and overseas enforcement records. Do not equate indirect donor exposure with direct U.S. assistance loss; the 2013 SIGAR statement expressly does not do so.",
+    "No complete final recipient-level DFI ledger was recovered. The $8.8b control-audit universe does not identify $8.8b stolen, and proven Bloom/Stein scheme amounts cannot be extrapolated to the entire fund.",
+    "Executive personal enrichment requires compensation, equity/option exercises, dividends, disclosures, trusts and beneficial-ownership records; contract revenue alone supplies none of those personal amounts. Cheney political/conflict analysis belongs in a separately evidenced lane.",
+    "Source WAR-S044 (SIGIR top-contractor expenditure table rehost) was not downloadable and its reporting date was not established, so its enticing exact expenditure figures are deliberately not promoted into claims.",
+    "Source WAR-S037 DoD taxpayer-cost report was not downloadable; no broad 2021 Iraq all-agency war-cost amount is fabricated. The CRS $2t benchmark explicitly stops in 2019 and covers a broader OCO/emergency universe."
+  ]
+}

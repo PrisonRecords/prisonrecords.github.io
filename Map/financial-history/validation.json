@@ -1,0 +1,9 @@
+{
+  "claims": 753,
+  "unique_claim_ids": 753,
+  "source_ids": 250,
+  "source_references_valid": true,
+  "relationship_claim_references_valid": true,
+  "local_original_hashes_verified": 157,
+  "no_cross_category_total": true
+}

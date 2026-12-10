@@ -60,7 +60,7 @@ At Louisiana's August 30, 2018 three-strikes hearing, the auditor recommended **
 
 ## Comparative studies
 
-Each study has its own records and financial chronology: [presidents and election candidates](https://prisonrecords.github.io/Map/presidential-elections/index.html), [COVID companies, executives and Fauci](https://prisonrecords.github.io/Map/covid-finances/index.html), [federal business deals](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/index.html), and [emergency-authority history](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html).
+Each study has its own records and financial chronology: [war, WTC, COVID and Iran finances](https://prisonrecords.github.io/Map/financial-history/index.html), [presidents and election candidates](https://prisonrecords.github.io/Map/presidential-elections/index.html), [COVID companies, executives and Fauci](https://prisonrecords.github.io/Map/covid-finances/index.html), [federal business deals](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/index.html), and [emergency-authority history](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html).
 
 ## Check and use the records
 

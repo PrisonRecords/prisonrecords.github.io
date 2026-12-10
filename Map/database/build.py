@@ -27,16 +27,18 @@ import tempfile
 from urllib.parse import urldefrag
 
 
-SCHEMA_VERSION = "1.0"
+SCHEMA_VERSION = "1.1"
 INPUTS = (
-    ("map_nodes", "Map/cards.csv", "Current map cards", "nodes", True),
-    ("map_relationships", "Map/edges.csv", "Current map relationships", "relationships", True),
-    ("financial_ledger", "Map/ledger.csv", "Financial ledger", "financial", True),
-    ("evidence_questions", "Map/records/mechanisms/register.csv", "Evidence questions", "questions", True),
-    ("election_claims", "Map/presidential-elections/claims.csv", "Presidential election receipts", "claims", False),
-    ("covid_claims", "Map/covid-finances/claims.csv", "COVID financial receipts", "claims", False),
-    ("election_captures", "Map/presidential-elections/source-captures.csv", "Presidential election source captures", "captures", False),
-    ("covid_captures", "Map/covid-finances/source-captures.csv", "COVID source captures", "captures", False),
+    ('map_nodes', 'Map/cards.csv', 'Current map cards', 'nodes', True),
+    ('map_relationships', 'Map/edges.csv', 'Current map relationships', 'relationships', True),
+    ('financial_ledger', 'Map/ledger.csv', 'Financial ledger', 'financial', True),
+    ('evidence_questions', 'Map/records/mechanisms/register.csv', 'Evidence questions', 'questions', True),
+    ('election_claims', 'Map/presidential-elections/claims.csv', 'Presidential election receipts', 'claims', False),
+    ('covid_claims', 'Map/covid-finances/claims.csv', 'COVID financial receipts', 'claims', False),
+    ('election_captures', 'Map/presidential-elections/source-captures.csv', 'Presidential election source captures', 'captures', False),
+    ('covid_captures', 'Map/covid-finances/source-captures.csv', 'COVID source captures', 'captures', False),
+    ('history_claims', 'Map/financial-history/database-claims.csv', 'War, WTC and Iran financial receipts', 'claims', False),
+    ('history_captures', 'Map/financial-history/database-source-captures.csv', 'War, WTC and Iran source captures', 'captures', False),
 )
 SOURCE_INDEX_FIELDS = ("table", "id", "source_no", "title", "url", "locator", "local")
 
@@ -94,7 +96,7 @@ CREATE TABLE claims (
  subject TEXT NOT NULL, claim_text TEXT NOT NULL, period TEXT NOT NULL,
  category TEXT NOT NULL, status TEXT NOT NULL, source_class TEXT NOT NULL,
  amount_text TEXT NOT NULL, amount_field TEXT NOT NULL, currency TEXT NOT NULL,
- document_date TEXT NOT NULL, qualification TEXT NOT NULL,
+ unit TEXT NOT NULL, document_date TEXT NOT NULL, qualification TEXT NOT NULL,
  UNIQUE(dataset_id,original_id)
 );
 CREATE TABLE evidence_questions (
@@ -133,7 +135,7 @@ CREATE VIEW cited_relationships AS
  JOIN nodes n2 ON n2.node_id=r.to_id LEFT JOIN citations c ON c.item_id=r.item_id;
 CREATE VIEW claims_with_receipts AS
  SELECT q.dataset_id,q.original_id,q.person,q.entity,q.subject,q.claim_text,
- q.period,q.category,q.status,q.amount_text,q.amount_field,q.currency,
+ q.period,q.category,q.status,q.amount_text,q.amount_field,q.currency,q.unit,
  q.qualification,c.ordinal,c.title AS source_title,c.exact_url,c.locator,
  c.source_alias,c.capture_sha256,c.source_role
  FROM claims q LEFT JOIN citations c ON c.item_id=q.item_id;
@@ -264,6 +266,18 @@ def cents(text, context):
     return result
 
 
+def claim_unit(row, amount_field):
+    """Preserve a supplied unit; infer currency only from an explicit source field."""
+    explicit = first(row, "unit", "amount_unit")
+    if explicit:
+        return explicit
+    if not amount_field or row.get(amount_field, "") == "":
+        return ""
+    if amount_field == "financial_amount_usd":
+        return "USD"
+    return row.get("currency", "") or ""
+
+
 def add_claim_citations(db, item_id, row):
     urls = string_list(row.get("source_urls", ""), item_id + " source_urls")
     aliases = string_list(row.get("source_ids", ""), item_id + " source_ids")
@@ -333,12 +347,12 @@ def import_data(db, loaded):
                 source_index.append({"table": "ledger", "id": original_id, "source_no": 1, **source})
             elif kind == "claims":
                 amount_field = next((k for k in ("financial_amount_usd", "amount") if row.get(k)), "")
-                db.execute("INSERT INTO claims VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                db.execute("INSERT INTO claims VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                            (item_id, dataset_id, original_id, row.get("person", ""), row.get("entity", ""),
                             row.get("subject", ""), row["claim"], row.get("period", ""),
                             first(row, "financial_category", "category"), row.get("status", ""),
                             row.get("source_class", ""), row.get(amount_field, ""), amount_field,
-                            row.get("currency", ""), row.get("document_date", ""),
+                            row.get("currency", ""), claim_unit(row, amount_field), row.get("document_date", ""),
                             first(row, "limits", "qualification")))
                 add_claim_citations(db, item_id, row)
             elif kind == "questions":
@@ -432,7 +446,7 @@ def build(repo, output, manifest_path, source_index_path=None, *, source_commit=
                     "git_tree": source_tree if source_tree is not None else git_value(repo, "rev-parse", "HEAD^{tree}"),
                     "git_identity_source": "supplied_snapshot_identity" if source_commit is not None or source_tree is not None else "checkout_detection",
                     "input_requirement": "all_listed_inputs" if require_all else "required_inputs_only",
-                    "scope": "Current map, ledger, question register and listed election/COVID receipt registers",
+                    "scope": "Current map, ledger, question register and listed election/COVID and supplemental war/WTC/Iran receipt registers",
                     "identity_rule": "Original dataset IDs retained; no name-based entity merging",
                     "money_rule": "Original ledger basis retained; no combined spending or profit total"}
         for key, value in metadata.items():

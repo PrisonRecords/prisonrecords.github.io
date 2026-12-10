@@ -1,10 +1,8 @@
 # Anthony Fauci
 
-## COVID financial receipt review
+## Personal financial receipts and updated grant/disclosure review
 
-[Read the comparative financial report](https://prisonrecords.github.io/Map/covid-finances/index.html) · [Open prize and ethics map](https://prisonrecords.github.io/Map/map.html#view=COVID+financial+benefits+%7C+Fauci+prize+and+ethics)
-
-The Dan David award has a documented transfer and a recipient-reported net deposit. NIH institutional royalties, company revenue and household account balances are different measures. Original approval and later agency criticism are retained.
+[Read the COVID financial report](https://prisonrecords.github.io/Map/covid-finances/index.html)
 
 ### FAUCI-001 — Anthony S. Fauci
 
@@ -104,7 +102,7 @@ Period: 2020-11. Record status: documented.
 
 Source: [Senate release of Fauci award correspondence and ethics records](https://www.paul.senate.gov/wp-content/uploads/2026/07/7.24.2026_Fauci-Awards_FINAL_REDACTED.pdf). PDF pp 8,10; emailsNov 16 andNov 24 2020.
 
-Limit: Emails document work on nomination. This record alone does not establish grant quid pro quo or identify the unnamed PI in 2026 OGC funding footnote.
+Limit: Emails document work on nomination. This record alone does not establish grant quid pro quo or identify the unnamed PI in 2026 OGC funding footnote. Follow-up CF-C003–005 joins the named nominator to primary NIH grant records; it does not establish a quid pro quo.
 
 ### FAUCI-011 — Anthony S. Fauci
 
@@ -130,11 +128,11 @@ Limit: Agency legal opinion and recommendation, not a court judgment or criminal
 
 HHS advisory states an unnamed nominating PI received $378,524 NIAID funding in the nomination year and $364,649 the following year, over $1 m during Fauci tenure.
 
-Period: nomination_year. Record status: agency_assertion_unreconciled_to_grant_identifier.
+Period: nomination_year. Record status: agency_assertion_with_later_primary_grant_match.
 
 Source: [HHS OGC Advisory Opinion 26-01](https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/advisory-opinion-26-01.pdf). PDF p 1 footnote 1.
 
-Limit: Grant identifier and name are absent in this footnote. Do not automatically label it a payment to Fauci or equate unnamed PI with Dinarello without a bridge.
+Limit: The advisory opinion leaves its PI unnamed. NIH ExPORTER records independently identify Charles Dinarello as contact PI for 2R01AI015614-39A1 (FY2021 $378,524) and 5R01AI015614-40 (FY2022 $364,649), matching the opinion amounts. Identifying the unnamed PI as Dinarello remains an explicit record-join inference. Awards went to University of Colorado Denver, not his personal account. The project began in 1986; nomination did not establish control over grant decisions. See CF-C003–005.
 
 ### FAUCI-014 — Anthony S. Fauci
 
@@ -224,7 +222,7 @@ Period: 2026-05-04. Record status: filed_litigant_argument.
 
 Source: [American Transparency v. HHS, No.1:21-cv-02821-APM, Document 45, Plaintiff supplemental brief](https://www.judicialwatch.org/wp-content/uploads/2026/05/American-Transparency-v-HHS-sup-brief-02821.pdf). PDF p 1, court headerDocument 45; argument pp 1–13.
 
-Limit: Brief is a party position, not a court finding. Current complete individual ledger was not obtained in this review.
+Limit: Brief is a party position, not a court finding. Current complete individual ledger was not obtained in this review. Subsequent outcome: on September 4, 2026 the district court granted HHS summary judgment and upheld amount withholding under Exemption 4; CF-C001–002 preserve the opinion and its limits. The May brief is a litigant argument, not the final disposition.
 
 ### FAUCI-MCGRAW-2019 — Anthony S. Fauci
 
@@ -355,3 +353,63 @@ Period: 2023. Record status: documented_deposits_unattributed.
 Source: [Christine Grady OGE 278 e annual report for calendar year 2023, including spouse assets and income](https://www.openthebooks.com/assets/1/6/2.18_Fauci_and_Grady_Financial_Documents_2023.pdf). Trust transactions attachment; datesApr 13,May 1,Jun 15,Sep 29,Nov 30; exact candidate page index in deposit_receipt_locators.
 
 Limit: Do not classify as book advance, speaking fees, pharma compensation or new wealth without source-of-funds reconciliation. Same transactions repeat in attachments; counted once.
+
+### CF-C001 — NIH inventor-payment disclosure
+
+The district court granted HHS summary judgment and upheld withholding of individual inventor-award amounts under FOIA commercial-confidentiality analysis.
+
+Period: 2026-09-04. Record status: district_court_final_opinion.
+
+Source: [American Transparency v. HHS, D.D.C. 21-cv-02821, Document 49](https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_21-cv-02821/pdf/USCOURTS-dcd-1_21-cv-02821-1.pdf). pp. 3–10, especially pp. 7–10.
+
+Limit: This resolves the district-court merits issue. Appeal status has not been independently confirmed. It does not identify Fauci payments or adjudicate financial misconduct.
+
+### CF-C002 — NIH inventor-payment disclosure
+
+The court accepted NIH testimony estimating 70,000 redacted lines and 36,000 staff hours to separate awards that could not reveal licensee royalties.
+
+Period: 2026-09-04. Record status: court_accepted_agency_estimate.
+
+Source: [American Transparency v. HHS, D.D.C. 21-cv-02821, Document 49](https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_21-cv-02821/pdf/USCOURTS-dcd-1_21-cv-02821-1.pdf). p. 7.
+
+Limit: These are review-burden estimates, not payment amounts. The court held further segregation unreasonably burdensome.
+
+### CF-C003 — Charles Dinarello / University of Colorado Denver
+
+NIH FY2021 data lists Dinarello as contact PI for 2R01AI015614-39A1; NIAID funded $378,524, comprising $250,046 direct and $128,478 indirect costs.
+
+Period: FY2021. Record status: documented.
+
+Source: [NIH ExPORTER FY2021 project dataset](https://reporter.nih.gov/exporter/projects/download/2021). RePORTER_PRJ_C_FY2021.csv; APPLICATION_ID 10366945; award notice 2021-09-21.
+
+Limit: Institutional research award, not Dinarello personal take-home or a payment to Fauci. Project start 1986-12-01; support year 39.
+
+### CF-C004 — Charles Dinarello / University of Colorado Denver
+
+NIH FY2022 data lists Dinarello as contact PI for 5R01AI015614-40; NIAID funded $364,649, comprising $250,046 direct and $114,603 indirect costs.
+
+Period: FY2022. Record status: documented.
+
+Source: [NIH ExPORTER FY2022 project dataset](https://reporter.nih.gov/exporter/projects/download/2022). RePORTER_PRJ_C_FY2022.csv; APPLICATION_ID 10492671; award notice 2022-08-15.
+
+Limit: Continuation of the same long-running university project; award amount is not personal income or evidence of a grant-for-nomination exchange.
+
+### CF-C005 — Anthony Fauci / Charles Dinarello
+
+The two NIH grant amounts exactly match the unnamed PI amounts in HHS Advisory 26-01. Released November 2020 emails independently name Dinarello as the prize nominator.
+
+Period: 2020–2022; reviewed 2026. Record status: corroborated_record_join_with_inference.
+
+Source: [NIH ExPORTER FY2021 project dataset](https://reporter.nih.gov/exporter/projects/download/2021). NIH application IDs 10366945 and 10492671; HHS p. 1 n.1; award correspondence PDF pp. 8–10.
+
+Limit: The funded-nominator relationship is directly corroborated. Identifying him as the advisory’s unnamed PI remains an inference. November 2020 falls in FY2021; the grant notice itself is dated September 2021. No quid pro quo or Fauci grant decision is shown.
+
+### CF-C025 — Patricia Conrad deposition
+
+The September 18 deposition released December 9 records Conrad declining substantive questions on Fifth Amendment advice.
+
+Period: 2026-09-18; released 2026-12-09. Record status: published_testimony.
+
+Source: [Senate release of Patricia Conrad September 18, 2026 deposition](https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Deposition-Transcript.pdf). printed pp. 11–17, questions and privilege assertions.
+
+Limit: A question is not proof of its premise, and invoking privilege is not proof of a payment or offense. No personal-profit inference is drawn from that invocation; companion email releases need separate substantive review.

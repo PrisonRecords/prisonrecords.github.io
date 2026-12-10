@@ -8,11 +8,11 @@ Dated company roles, financial disclosures, public decisions and claim-by-claim 
 
 [Open the study](https://prisonrecords.github.io/Map/presidential-elections/index.html).
 
-## War spending and the Bush-era record
+## War, WTC, COVID and Iran finances
 
-Cheney and Halliburton, Rumsfeld, Carlyle, wartime awards and oversight records.
+Dated contracts, insurance, corporate revenue and personal interests, with source receipts and accounting limits.
 
-[Open the study](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html).
+[Open the study](https://prisonrecords.github.io/Map/financial-history/index.html).
 
 ## COVID financial benefits
 

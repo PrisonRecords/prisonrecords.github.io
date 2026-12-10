@@ -10,12 +10,14 @@ Open the database in a SQLite client. Start with `claims_with_receipts` to read 
 |---|---|
 | `nodes`, `relationships` | The current map, original IDs and relationship types |
 | `financial_entries` | The ledger's dated entries, account names and original accounting bases |
-| `claims_with_receipts` | The presidential-election and COVID financial claims with source links and locators |
+| `claims_with_receipts` | The presidential-election, COVID and supplemental war/WTC/Iran financial claims with source links and locators |
 | `evidence_questions` | Observed evidence, requested records, custodians and reopening routes |
 | `documents`, `citations`, `source_captures` | Document identities, claim-specific page references and available capture hashes |
 | `dataset_counts`, `raw_rows` | Input filenames, current counts and every original imported CSV row |
 
 The build manifest names every included table and records its file hash. Original PDFs remain linked from their citations. The preserved December 3 evidence-library edition is outside this current index.
+
+Claim amounts retain an explicit `unit` in both `claims` and `claims_with_receipts`. Supplied shares and percentages remain shares and percentages. For older rows without a unit, `financial_amount_usd` identifies USD; otherwise an explicit currency supplies the unit. Unknown units stay blank. Original imported rows remain available in `raw_rows`.
 
 ## Rebuild
 
@@ -32,16 +34,17 @@ Publication builds use `--require-all` so an omitted research register stops the
 Each build checks database integrity, foreign keys, endpoint references, imported counts, exact row roundtrips and an independent reopen. It also checks that the inputs did not change during the build.
 
 
+
 ## This edition
 
 | Included records | Count |
 |---|---:|
-| Map items | 7,292 |
-| Typed relationships | 10,095 |
+| Map items | 7,516 |
+| Typed relationships | 10,308 |
 | Financial entries | 4,887 |
-| Source-located claims | 636 |
+| Source-located claims | 1,028 |
 | Evidence questions | 57 |
-| Citation occurrences | 36,230 |
-| Source-capture records | 235 |
+| Citation occurrences | 37,632 |
+| Source-capture records | 392 |
 
 [Input hashes and build checks](build-manifest.json) · [Example SQL queries](queries.sql)

@@ -1,0 +1,486 @@
+[
+  {
+    "from": "Richard B. Cheney",
+    "to": "Halliburton Company",
+    "type": "held_role",
+    "period": "1995-10–2000-08-16",
+    "claim_ids": [
+      "INT-C001"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Halliburton Company",
+    "to": "Richard B. Cheney",
+    "type": "paid_prewar_compensation",
+    "period": "2000–2001-01-18",
+    "claim_ids": [
+      "INT-C002",
+      "INT-C005",
+      "INT-C007",
+      "INT-C008"
+    ],
+    "limits": "Overlapping income measures must not be added."
+  },
+  {
+    "from": "Halliburton Company",
+    "to": "Richard B. Cheney",
+    "type": "paid_fixed_deferred_compensation",
+    "period": "2002–2005",
+    "claim_ids": [
+      "INT-C010",
+      "INT-C011",
+      "INT-C012",
+      "INT-C013"
+    ],
+    "limits": "Compensation earned in 1999; not computed from wartime profits."
+  },
+  {
+    "from": "Richard B. and Lynne V. Cheney",
+    "to": "Gift Administration Agreement",
+    "type": "assigned_option_economic_proceeds",
+    "period": "2001-01-18",
+    "claim_ids": [
+      "INT-C016",
+      "INT-C017",
+      "INT-C021"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Gift Administration Agreement",
+    "to": "University of Wyoming",
+    "type": "designated_charitable_beneficiary",
+    "period": "2001 onward",
+    "claim_ids": [
+      "INT-C018"
+    ],
+    "limits": "Contractual allocation; not an independently audited cash distribution."
+  },
+  {
+    "from": "Gift Administration Agreement",
+    "to": "George Washington University Medical Faculty Associates",
+    "type": "designated_charitable_beneficiary",
+    "period": "2001 onward",
+    "claim_ids": [
+      "INT-C019"
+    ],
+    "limits": "Contractual allocation; not an independently audited cash distribution."
+  },
+  {
+    "from": "Gift Administration Agreement",
+    "to": "Capital Partners for Education",
+    "type": "designated_charitable_beneficiary",
+    "period": "2001 onward",
+    "claim_ids": [
+      "INT-C020"
+    ],
+    "limits": "Contractual allocation; not an independently audited cash distribution."
+  },
+  {
+    "from": "American International Specialty Lines Insurance Company",
+    "to": "Richard B. Cheney",
+    "type": "insured_deferred_income_obligation",
+    "period": "2001-01-20–2005-01-20",
+    "claim_ids": [
+      "INT-C024",
+      "INT-C025"
+    ],
+    "limits": "Coverage conditions and exclusions apply."
+  },
+  {
+    "from": "Lynne V. Cheney",
+    "to": "Lockheed Martin Corporation",
+    "type": "held_board_role",
+    "period": "1995–2001-01-05",
+    "claim_ids": [
+      "INT-C030"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Lynne V. Cheney",
+    "to": "Gift Administration Agreement",
+    "type": "assigned_lockheed_option_proceeds",
+    "period": "2001-01-18",
+    "claim_ids": [
+      "INT-C032"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "David J. Lesar",
+    "to": "Halliburton Company",
+    "type": "held_role",
+    "period": "from2000-08-16",
+    "claim_ids": [
+      "INT-C001"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Halliburton Company",
+    "to": "David J. Lesar",
+    "type": "reported_executive_compensation",
+    "period": "2003–2006",
+    "claim_ids": [
+      "INT-C033",
+      "INT-C034",
+      "INT-C038",
+      "INT-C039",
+      "INT-C040",
+      "INT-C041"
+    ],
+    "limits": "Cash, accounting and equity measures overlap; no Iraq-only attribution."
+  },
+  {
+    "from": "Robert R. Harl",
+    "to": "Kellogg Brown & Root, Inc.",
+    "type": "held_role",
+    "period": "1998–2003observed",
+    "claim_ids": [
+      "INT-C035"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Halliburton Company",
+    "to": "Robert R. Harl",
+    "type": "reported_executive_compensation",
+    "period": "2003",
+    "claim_ids": [
+      "INT-C036"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Frank C. Carlucci",
+    "to": "The Carlyle Group",
+    "type": "held_role",
+    "period": "1989 onward",
+    "claim_ids": [
+      "INT-C042"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "James A. Baker III",
+    "to": "The Carlyle Group",
+    "type": "held_partner_role",
+    "period": "from1993",
+    "claim_ids": [
+      "INT-C043"
+    ],
+    "limits": "Individual compensation is not disclosed in the reviewed source."
+  },
+  {
+    "from": "Frank C. Carlucci",
+    "to": "United Defense Industries, Inc.",
+    "type": "held_disclosed_shares",
+    "period": "2001–2003",
+    "claim_ids": [
+      "INT-C044"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Frank C. Carlucci",
+    "to": "Carlyle-UDLP Partners, L.P.",
+    "type": "held_indirect_investment_interest",
+    "period": "2001–2003",
+    "claim_ids": [
+      "INT-C045"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Carlyle-UDLP Partners, L.P.",
+    "to": "Iron Horse Investors, L.L.C.",
+    "type": "investment_membership_chain",
+    "period": "2001",
+    "claim_ids": [
+      "INT-C045",
+      "INT-C046"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "TCG Holdings, L.L.C.",
+    "to": "TC Group, L.L.C.",
+    "type": "controlled_manager",
+    "period": "2001",
+    "claim_ids": [
+      "INT-C046"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Iron Horse Investors, L.L.C.",
+    "to": "United Defense Industries, Inc.",
+    "type": "held_controlling_investment",
+    "period": "2001",
+    "claim_ids": [
+      "INT-C046"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "United Defense Industries, Inc.",
+    "to": "shareholders of record",
+    "type": "paid_recapitalization_dividends",
+    "period": "2001",
+    "claim_ids": [
+      "INT-C047",
+      "INT-C048"
+    ],
+    "limits": "No individual allocation is established in this receipt set."
+  },
+  {
+    "from": "United Defense Industries, Inc.",
+    "to": "The Carlyle Group",
+    "type": "paid_management_fee",
+    "period": "2004-03",
+    "claim_ids": [
+      "INT-C051"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "The Carlyle Group",
+    "to": "United Defense Industries, Inc.",
+    "type": "completed_fund_equity_exit",
+    "period": "2004-04-30",
+    "claim_ids": [
+      "INT-C050"
+    ],
+    "limits": "The fund exit did not necessarily extinguish directors’ individual shareholdings."
+  },
+  {
+    "from": "Dov S. Zakheim",
+    "to": "U.S. Department of Defense",
+    "type": "held_comptroller_role",
+    "period": "2001-05–2004-04",
+    "claim_ids": [
+      "INT-C053"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Dov S. Zakheim",
+    "to": "Booz Allen Hamilton",
+    "type": "subsequent_employment",
+    "period": "2004-05–2010-07",
+    "claim_ids": [
+      "INT-C053"
+    ],
+    "limits": "Compensation and contract intervention are not established."
+  },
+  {
+    "from": "Army Field Support Command",
+    "to": "Kellogg Brown & Root",
+    "type": "issued_out_of_scope_planning_task",
+    "period": "2002",
+    "claim_ids": [
+      "INT-C055"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "KBR planning assignment",
+    "to": "KBR RIO sole-source award",
+    "type": "created_incumbent_advantage",
+    "period": "2002–2003",
+    "claim_ids": [
+      "INT-C056"
+    ],
+    "limits": "Documented procurement causation; not proof that war was initiated for a private payoff."
+  },
+  {
+    "from": "Army Corps of Engineers",
+    "to": "Kellogg Brown & Root",
+    "type": "awarded_sole_source_RIO",
+    "period": "2003",
+    "claim_ids": [
+      "INT-C057",
+      "INT-C058"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Bunnatine H. Greenhouse",
+    "to": "RIO procurement",
+    "type": "made_contemporaneous_objection",
+    "period": "2003",
+    "claim_ids": [
+      "INT-C057",
+      "INT-C059"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "U.S. Army Corps of Engineers",
+    "to": "Bunnatine H. Greenhouse",
+    "type": "reported_employment_settlement",
+    "period": "2011",
+    "claim_ids": [
+      "INT-C061"
+    ],
+    "limits": "Counsel’s report, not an original settlement order or contract-fraud verdict."
+  },
+  {
+    "from": "March 5 2003 RIO email",
+    "to": "Vice President’s office",
+    "type": "reported_coordination",
+    "period": "2003-03-05",
+    "claim_ids": [
+      "INT-C062",
+      "INT-C063",
+      "INT-C064"
+    ],
+    "limits": "The meaning and personal Vice Presidential notice are contested; not proof of award direction."
+  },
+  {
+    "from": "Paul Wolfowitz",
+    "to": "Iraq military action",
+    "type": "advocated_in_post9_11_deliberations",
+    "period": "2001-09",
+    "claim_ids": [
+      "INT-C065"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Donald Rumsfeld",
+    "to": "Iraq military action",
+    "type": "raised_in_post9_11_deliberations",
+    "period": "2001-09",
+    "claim_ids": [
+      "INT-C065"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "George W. Bush",
+    "to": "Afghanistan military action",
+    "type": "selected_immediate_priority",
+    "period": "2001-09",
+    "claim_ids": [
+      "INT-C065"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Office of the Under Secretary of Defense for Policy",
+    "to": "senior decisionmakers",
+    "type": "disseminated_inappropriate_alternative_assessments",
+    "period": "2001–2003",
+    "claim_ids": [
+      "INT-C068"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Senate Intelligence Committee",
+    "to": "Bush/Cheney WMD-to-terrorists statements",
+    "type": "found_contradicted_by_intelligence",
+    "period": "2008",
+    "claim_ids": [
+      "INT-C070"
+    ],
+    "limits": "A majority finding with minority views; not a financial-motive finding."
+  },
+  {
+    "from": "Tony Blair",
+    "to": "George W. Bush",
+    "type": "communicated_prewar_commitment",
+    "period": "2002-07-28",
+    "claim_ids": [
+      "INT-C073"
+    ],
+    "limits": ""
+  },
+  {
+    "from": "Brown & Root",
+    "to": "LOGCAP I",
+    "type": "held_contract",
+    "period": "1992–1997",
+    "claim_ids": [
+      "INT-C075"
+    ],
+    "limits": "Historical Army chronology."
+  },
+  {
+    "from": "DynCorp",
+    "to": "LOGCAP II",
+    "type": "held_contract",
+    "period": "1997–2001",
+    "claim_ids": [
+      "INT-C075"
+    ],
+    "limits": "Historical Army chronology."
+  },
+  {
+    "from": "Kellogg Brown & Root",
+    "to": "LOGCAP III",
+    "type": "won_competitive_contract",
+    "period": "2001-12",
+    "claim_ids": [
+      "INT-C075",
+      "INT-C054"
+    ],
+    "limits": "Competitive LOGCAP III award, distinct from the sole-source RIO contract."
+  },
+  {
+    "to": "Gilead Sciences, Inc.",
+    "type": "served_as_director_and_chair",
+    "period": "1988–January 2001",
+    "claim_ids": [
+      "INT-C076"
+    ],
+    "limits": "Board departure preceded 9/11.",
+    "from": "Donald H. Rumsfeld"
+  },
+  {
+    "to": "Gilead Sciences, Inc.",
+    "type": "retained_financial_interest",
+    "period": "2004-03-08",
+    "claim_ids": [
+      "INT-C077"
+    ],
+    "limits": "Personal share quantity and realized gains not established.",
+    "from": "Donald H. Rumsfeld"
+  },
+  {
+    "to": "Donald H. Rumsfeld",
+    "type": "specified_recusal_duties",
+    "period": "2004-03-08",
+    "claim_ids": [
+      "INT-C077",
+      "INT-C078"
+    ],
+    "limits": "Legal advice, not proof of either compliance or violation in every later decision.",
+    "from": "DoD General Counsel"
+  },
+  {
+    "to": "Gilead Sciences, Inc.",
+    "type": "paid_royalties_recognized_as_revenue",
+    "period": "2004–2006",
+    "claim_ids": [
+      "INT-C079",
+      "INT-C080",
+      "INT-C081"
+    ],
+    "limits": "Corporate revenue; no attribution of those dollar amounts to Rumsfeld.",
+    "from": "Roche"
+  },
+  {
+    "to": "The Carlyle Group",
+    "type": "served_as_adviser",
+    "period": "1998–October 2003",
+    "claim_ids": [
+      "INT-C082"
+    ],
+    "limits": "Company-spokesman account reported by CPI; personal compensation undisclosed.",
+    "from": "George H. W. Bush"
+  }
+]

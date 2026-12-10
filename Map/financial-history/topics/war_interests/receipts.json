@@ -1,0 +1,2557 @@
+{
+  "scope": {
+    "title": "Cheney, war-related private interests, procurement and decision/motive evidence",
+    "cutoff_date": "2026-12-09",
+    "covered_period": "Principally 1995–2011; later primary retrospectives are identified by date.",
+    "method": "Primary financial and decision records first. No inference from association to personal receipt, motive, or 9/11 complicity. Financial amounts are nominal USD and are not mutually additive. Source claims and party responses are distinguished.",
+    "publication": "Root is the sole GitHub/Trilium writer. Original personal financial scans are private working receipts. Publish relevant amounts, clauses and source links rather than whole financial scans.",
+    "limitations": "Bounded research, not a complete subpoena record or a judicial finding."
+  },
+  "claims": [
+    {
+      "id": "INT-C001",
+      "subject": "Richard B. Cheney / Halliburton Company",
+      "claim": "Cheney served as Halliburton CEO from October 1995 until resignation and retirement on August 16, 2000; David J. Lesar succeeded him that date.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "1995-10 through 2000-08-16",
+      "measure": null,
+      "status": "documented_record",
+      "source_ids": [
+        "INT-S001"
+      ],
+      "locator": "2001 proxy: Compensation Committee Report p11; Summary Compensation Table footnote6 p17; retirement arrangements pp22-23",
+      "limits": "",
+      "evidence_lane": "role"
+    },
+    {
+      "id": "INT-C002",
+      "subject": "Richard B. Cheney",
+      "claim": "Halliburton reports gross value realized on exercise of 826,667 options in fiscal 2000 of $21,964,254.",
+      "amount": 21964254,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2000",
+      "measure": "gross option exercise gain",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S001"
+      ],
+      "locator": "Aggregated Option/SAR Exercises in Fiscal2000, p18, Cheney row",
+      "limits": "Before inauguration, 9/11 and the Afghanistan/Iraq wars. Not total stock-sale proceeds or a separate addition to household AGI; do not add to overlapping tax/disclosure totals.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C003",
+      "subject": "Richard B. Cheney",
+      "claim": "Restrictions on 140,000 previously granted shares lapsed at retirement; their fair market value on August 16 2000 was $7,560,000.",
+      "amount": 7560000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2000-08-16",
+      "measure": "restricted-stock value at vesting",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S001"
+      ],
+      "locator": "Arrangements Relating to Executive Officer Retirement, pp22-23",
+      "limits": "Pre-war compensation; not independently established sale cash. This overlaps income accounting in other records.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C004",
+      "subject": "Richard B. and Lynne V. Cheney household",
+      "claim": "The released CY2000 tax summary reports household adjusted gross income of $36,086,635; it identifies most remaining wage income as Halliburton option/restricted-stock realizations.",
+      "amount": 36086635,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2000",
+      "measure": "household adjusted gross income",
+      "status": "office_reported",
+      "source_ids": [
+        "INT-S003"
+      ],
+      "locator": "paragraphs beginning The income tax return shows and Included in the wage and salary income",
+      "limits": "Household tax measure, not Cheney-only Halliburton cash or war profit. Original tax return not independently reconciled here.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C005",
+      "subject": "Richard B. Cheney",
+      "claim": "The CY2000 tax release identifies Halliburton salary of $806,332.",
+      "amount": 806332,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2000",
+      "measure": "gross salary",
+      "status": "issuer_and_office_reported",
+      "source_ids": [
+        "INT-S003",
+        "INT-S001"
+      ],
+      "locator": "Tax release wage-and-salary paragraph; SEC Summary Compensation Table p16",
+      "limits": "Part of overlapping income totals; not additional to AGI.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C006",
+      "subject": "Richard B. Cheney",
+      "claim": "The CY2000 tax release identifies $4,333,500 of Halliburton deferred compensation and bonuses.",
+      "amount": 4333500,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2000",
+      "measure": "combined deferred compensation and bonuses",
+      "status": "office_reported",
+      "source_ids": [
+        "INT-S003"
+      ],
+      "locator": "wage-and-salary paragraph",
+      "limits": "Do not add to AGI or assume all was a newly negotiated severance payment. SEC says no severance under employment agreement, while describing accelerated retirement benefits.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C007",
+      "subject": "Richard B. Cheney",
+      "claim": "An original Halliburton pay statement dated January 18 2001 shows Incentive Plan C earnings of $1,451,398.28; the company and tax release identify it as the prorated FY2000 bonus.",
+      "amount": 1451398.28,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001-01-18",
+      "measure": "gross bonus paid for FY2000",
+      "status": "original_payroll_record",
+      "source_ids": [
+        "INT-S034",
+        "INT-S004",
+        "INT-S001"
+      ],
+      "locator": "Jan18 pay statement CURRENT PERIOD AMOUNTS; 2001 tax release bonus paragraph; SEC Summary Compensation Table p16 and fn1",
+      "limits": "Paid before Jan20 inauguration and before 9/11. Distinct from elective deferred payment; both included in the payroll YTD total.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C008",
+      "subject": "Richard B. Cheney",
+      "claim": "The original January 2 2001 pay statement shows elective deferred earnings of $147,578.73.",
+      "amount": 147578.73,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001-01-02",
+      "measure": "gross elective deferred compensation",
+      "status": "original_payroll_record",
+      "source_ids": [
+        "INT-S033",
+        "INT-S004"
+      ],
+      "locator": "Jan2 pay statement Total Gross and Elect Dfrl Payou lines",
+      "limits": "Paid before inauguration. The $147,579 rounded number is not a complete audit of every 2001 Halliburton benefit; a separately reported $57,719 senior-executive payout remains an original-disclosure gap.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C009",
+      "subject": "Richard B. Cheney / Halliburton Elective Deferral Plan",
+      "claim": "The signed December 1998 election selected deferral of 50% of 1999 base salary and 90% of the relevant bonus payments, with retirement installment elections.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "elected 1998-12; earnings1999",
+      "measure": "contractual deferral election",
+      "status": "original_agreement",
+      "source_ids": [
+        "INT-S032",
+        "INT-S005"
+      ],
+      "locator": "one-page Participation and Deferral Election Form, SectionsI-II; 2002 tax release explains five-year fixed installments",
+      "limits": "Handwriting and checkboxes inspected through original scan/OCR; official annual releases independently explain the five-year schedule. This is a pre-government compensation arrangement.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C010",
+      "subject": "Richard B. Cheney",
+      "claim": "The CY2002 tax-release summary reports $162,392 of fixed Halliburton deferred compensation for 1999 CEO services.",
+      "amount": 162392,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2002",
+      "measure": "gross elective deferred compensation",
+      "status": "office_reported",
+      "source_ids": [
+        "INT-S005"
+      ],
+      "locator": "paragraph identifying Halliburton deferred compensation and December 1998 election",
+      "limits": "Payment during vice presidency is documented; the reported amount followed the fixed pre-existing schedule with interest, not Halliburton current profits or number of war contracts. Not an independent bank reconciliation.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C011",
+      "subject": "Richard B. Cheney",
+      "claim": "The CY2003 tax-release summary reports $178,437 of fixed Halliburton deferred compensation for 1999 CEO services.",
+      "amount": 178437,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003",
+      "measure": "gross elective deferred compensation",
+      "status": "office_reported",
+      "source_ids": [
+        "INT-S006"
+      ],
+      "locator": "paragraph identifying Halliburton deferred compensation and December 1998 election",
+      "limits": "Payment during vice presidency is documented; the reported amount followed the fixed pre-existing schedule with interest, not Halliburton current profits or number of war contracts. Not an independent bank reconciliation.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C012",
+      "subject": "Richard B. Cheney",
+      "claim": "The CY2004 tax-release summary reports $194,852 of fixed Halliburton deferred compensation for 1999 CEO services.",
+      "amount": 194852,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2004",
+      "measure": "gross elective deferred compensation",
+      "status": "office_reported",
+      "source_ids": [
+        "INT-S007"
+      ],
+      "locator": "paragraph identifying Halliburton deferred compensation and December 1998 election",
+      "limits": "Payment during vice presidency is documented; the reported amount followed the fixed pre-existing schedule with interest, not Halliburton current profits or number of war contracts. Not an independent bank reconciliation.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C013",
+      "subject": "Richard B. Cheney",
+      "claim": "The CY2005 tax-release summary reports $211,465 of fixed Halliburton deferred compensation for 1999 CEO services.",
+      "amount": 211465,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005",
+      "measure": "gross elective deferred compensation",
+      "status": "office_reported",
+      "source_ids": [
+        "INT-S008"
+      ],
+      "locator": "paragraph identifying Halliburton deferred compensation and December 1998 election",
+      "limits": "Payment during vice presidency is documented; the reported amount followed the fixed pre-existing schedule with interest, not Halliburton current profits or number of war contracts. Not an independent bank reconciliation.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C014",
+      "subject": "Richard B. Cheney",
+      "claim": "The four CY2002–2005 elective deferred-compensation figures total $747,146.",
+      "amount": 747146,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2002–2005",
+      "measure": "derived subtotal of four reported installments",
+      "status": "calculated_from_primary_records",
+      "source_ids": [
+        "INT-S005",
+        "INT-S006",
+        "INT-S007",
+        "INT-S008"
+      ],
+      "locator": "sum162392+178437+194852+211465",
+      "limits": "Excludes Jan2 2001 payment and any separately reported senior-executive payout. Not a total of all personal income, and not a measure of war-caused gain.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C015",
+      "subject": "Richard B. Cheney",
+      "claim": "The 2005 release states that its payment closes out the elective deferred compensation plan.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2005",
+      "measure": null,
+      "status": "office_reported",
+      "source_ids": [
+        "INT-S008"
+      ],
+      "locator": "final Halliburton-compensation paragraph",
+      "limits": "Does not establish that every other past-employer retirement arrangement ended.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C016",
+      "subject": "Richard B. and Lynne V. Cheney / Gift Administration Agreement",
+      "claim": "The January 18 2001 agreement assigns exercise/sale decisions to an administrative agent without donor consultation and directs net proceeds, after exercise costs, taxes and transaction expenses, to specified charities.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001-01-18 onward",
+      "measure": null,
+      "status": "original_agreement_corrob_by_issuer",
+      "source_ids": [
+        "INT-S030",
+        "INT-S001"
+      ],
+      "locator": "Gift Agreement pp1–4, RecitalsB-D, §§1(b),2(a-b),3; SEC2001proxy p23",
+      "limits": "Title to nontransferable options remained with donors; assignment concerns economic proceeds. Executed agreement supports insulation but is not an audit of subsequent compliance or every bank transfer.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C017",
+      "subject": "Richard B. and Lynne V. Cheney",
+      "claim": "Gift Agreement §8(e) is irrevocable; only unanimous technical or clarifying amendments to carry out its purpose are permitted. §7 permits agent replacement under specified conditions.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001-01-18",
+      "measure": null,
+      "status": "original_agreement",
+      "source_ids": [
+        "INT-S030"
+      ],
+      "locator": "Gift Agreement pp5–6 §§7 and8(e)",
+      "limits": "Do not describe this as sale of the options or as an unrestricted blind trust. Section 8(c) also says the agreement does not confer third-party legal rights on charities.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C018",
+      "subject": "University of Wyoming",
+      "claim": "The gift agreement allocates 40% of net proceeds to this charity.",
+      "amount": 40,
+      "currency": null,
+      "unit": "percent",
+      "period": "2001-01-18 onward",
+      "measure": "contractual allocation",
+      "status": "original_agreement",
+      "source_ids": [
+        "INT-S030"
+      ],
+      "locator": "ScheduleB, PDFp9",
+      "limits": "Charitable beneficiary designation, not proof of personal cash to Cheney or exact dollars ultimately received.",
+      "evidence_lane": "charitable_benefit"
+    },
+    {
+      "id": "INT-C019",
+      "subject": "Medical Faculty Associates, Inc. (George Washington University Medical Faculty Associates; Richard B. Cheney Cardiac Institute)",
+      "claim": "The gift agreement allocates 40% of net proceeds to this charity.",
+      "amount": 40,
+      "currency": null,
+      "unit": "percent",
+      "period": "2001-01-18 onward",
+      "measure": "contractual allocation",
+      "status": "original_agreement",
+      "source_ids": [
+        "INT-S030"
+      ],
+      "locator": "ScheduleB, PDFp9",
+      "limits": "Charitable beneficiary designation, not proof of personal cash to Cheney or exact dollars ultimately received.",
+      "evidence_lane": "charitable_benefit"
+    },
+    {
+      "id": "INT-C020",
+      "subject": "Capital Partners for Education",
+      "claim": "The gift agreement allocates 20% of net proceeds to this charity.",
+      "amount": 20,
+      "currency": null,
+      "unit": "percent",
+      "period": "2001-01-18 onward",
+      "measure": "contractual allocation",
+      "status": "original_agreement",
+      "source_ids": [
+        "INT-S030"
+      ],
+      "locator": "ScheduleB, PDFp9",
+      "limits": "Charitable beneficiary designation, not proof of personal cash to Cheney or exact dollars ultimately received.",
+      "evidence_lane": "charitable_benefit"
+    },
+    {
+      "id": "INT-C021",
+      "subject": "Richard B. and Lynne V. Cheney",
+      "claim": "Published Schedule A identifies Richard Cheney options in Halliburton, EDS, AT&T, AT&T Wireless, Comcast, Procter & Gamble, and Lynne Cheney options in Lockheed Martin.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001",
+      "measure": null,
+      "status": "original_published_attachment",
+      "source_ids": [
+        "INT-S030"
+      ],
+      "locator": "PDFp8 published Schedule A company list",
+      "limits": "This published attachment lists companies rather than the detailed strike-price/vesting schedule; do not assume all 2005 option income came from Halliburton.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C022",
+      "subject": "Richard B. Cheney",
+      "claim": "The 2001 proxy reports 433,333 Halliburton options remaining, 233,333 unvested, with all net after-tax proceeds subject to the irrevocable charitable arrangement.",
+      "amount": 433333,
+      "currency": null,
+      "unit": "shares",
+      "period": "2001 proxy date",
+      "measure": "outstanding option count",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S001"
+      ],
+      "locator": "pp22–23 Arrangements Relating to Executive Officer Retirement",
+      "limits": "Options are rights to acquire shares; not cash already paid or all shares personally owned.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C023",
+      "subject": "Richard B. Cheney",
+      "claim": "The March 2001 ownership footnote says Cheney did not own any Halliburton common shares; reportable holdings in the table were options.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001-03 proxy",
+      "measure": null,
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S001"
+      ],
+      "locator": "Stock Ownership pp5–6, fn3",
+      "limits": "A point-in-time common-stock statement, not absence of all financial ties.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C024",
+      "subject": "Richard B. Cheney / American International Specialty Lines Insurance Company",
+      "claim": "The original executive deferred-income policy covers a specified Halliburton obligation, with inception January 20 2001, expiration January 20 2005, and $14,903 premium.",
+      "amount": 14903,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001-01-20 to 2005-01-20",
+      "measure": "insurance premium contract price",
+      "status": "original_policy",
+      "source_ids": [
+        "INT-S031"
+      ],
+      "locator": "Declarations PDFp1; policy identification p2",
+      "limits": "Policy pricing is not a verified bank receipt; the insurer is separate from Halliburton. Do not publish policy number or unnecessary personal fields.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C025",
+      "subject": "Cheney deferred-income policy",
+      "claim": "The policy excludes losses resulting from specified changes in law/regulation and prepackaged bankruptcy; coverage is not an unconditional guarantee in every circumstance.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001–2005",
+      "measure": null,
+      "status": "original_policy",
+      "source_ids": [
+        "INT-S031"
+      ],
+      "locator": "PDFp6 ArticleIII(c-d); Schedule A PDFp16 limits650000/536000/393000/216500 by policy year",
+      "limits": "No evidence of a claim or denial was located. Exclusions are a limitation on the insulation argument, not proof of an actual Halliburton-driven loss or gain.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C026",
+      "subject": "Congressional Research Service",
+      "claim": "The September 22 2003 memo says outstanding options and deferred salary remain reportable ties/financial interests despite charitable assignment and insurance.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-09-22",
+      "measure": null,
+      "status": "primary_legal_analysis",
+      "source_ids": [
+        "INT-S035"
+      ],
+      "locator": "CRSpp2–3; discussion of disclosure requirements",
+      "limits": "General memo requested by Sen. Lautenberg; not a court ruling or a finding that Cheney committed a crime.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C027",
+      "subject": "Congressional Research Service",
+      "claim": "The memo distinguishes disclosure from disqualification: the president and vice president are excluded from the specific criminal §208 and regulatory recusal provisions discussed; insurance might remove a disqualifying financial interest for a covered official, while charitable-assignment implications were not settled by published rulings.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-09-22",
+      "measure": null,
+      "status": "primary_legal_analysis",
+      "source_ids": [
+        "INT-S035"
+      ],
+      "locator": "CRSpp4–7, statutory/regulatory scope and discussion of insurance/assignment",
+      "limits": "This is not exemption from every ethics law or proof of appropriate procurement. Historical legal analysis, not personalized legal advice.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C028",
+      "subject": "Richard B. and Lynne V. Cheney household",
+      "claim": "CY2005 release reports household AGI $8,819,006, substantially driven by option exercises performed by the gift administrator.",
+      "amount": 8819006,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005",
+      "measure": "household adjusted gross income",
+      "status": "office_reported",
+      "source_ids": [
+        "INT-S008"
+      ],
+      "locator": "opening tax-return paragraphs",
+      "limits": "Tax recognition does not equal retained economic proceeds; multi-company options, other income and overlapping charity reporting.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C029",
+      "subject": "Richard B. and Lynne V. Cheney household",
+      "claim": "CY2005 release reports $6,869,655 charitable contributions, including option-arrangement proceeds and Lynne Cheney book royalties, and explains tax true-ups intended to make the arrangement tax neutral.",
+      "amount": 6869655,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005",
+      "measure": "reported household charitable contributions",
+      "status": "office_reported",
+      "source_ids": [
+        "INT-S008"
+      ],
+      "locator": "charitable contributions and Gift Administration Agreement paragraphs",
+      "limits": "Not all Halliburton proceeds. Actual recipient bank statements/tax neutral calculation not independently reconciled. Do not subtract mechanically from AGI and label the balance option profit.",
+      "evidence_lane": "charitable_benefit"
+    },
+    {
+      "id": "INT-C030",
+      "subject": "Lynne V. Cheney / Lockheed Martin Corporation",
+      "claim": "Lockheed Martin announced Lynne Cheney’s board resignation January 5 2001; it identifies service at Lockheed Corporation in 1994–1995 and Lockheed Martin since the 1995 merger.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "1994–2001-01-05",
+      "measure": null,
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S009"
+      ],
+      "locator": "company announcement datedJan5 2001, opening paragraph",
+      "limits": "She was no longer a director when 9/11 and the 2003Iraq invasion occurred. Deferred/equity interests require separate examination.",
+      "evidence_lane": "role"
+    },
+    {
+      "id": "INT-C031",
+      "subject": "Lockheed Martin nonemployee directors",
+      "claim": "The 2001 proxy states that 2000 nonemployee-director compensation comprised a $60,000 cash retainer and a $60,000 equity retainer, plus other listed benefits.",
+      "amount": 120000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2000",
+      "measure": "general annual cash-and-equity retainer policy",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S026"
+      ],
+      "locator": "Directors Compensation pp12–13",
+      "limits": "This is the policy for directors, not a personalized cash receipt or $120000 of all-cash income to Lynne Cheney. The company-specific actual retirement/disposition ledger remains incomplete.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C032",
+      "subject": "Lynne V. Cheney",
+      "claim": "Her Lockheed Martin options are specifically included in the published gift agreement company schedule.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001-01-18 onward",
+      "measure": null,
+      "status": "original_published_attachment",
+      "source_ids": [
+        "INT-S030"
+      ],
+      "locator": "PDFp8 Schedule A; pp1–6 operative agreement",
+      "limits": "Detailed number, exercise date and exact Lockheed-derived charitable receipts not shown in published Schedule A.",
+      "evidence_lane": "conflict_structure"
+    },
+    {
+      "id": "INT-C033",
+      "subject": "David J. Lesar",
+      "claim": "Halliburton’s 2004 proxy reports FY2003 salary $1,200,000.",
+      "amount": 1200000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003",
+      "measure": "gross salary",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S010"
+      ],
+      "locator": "Summary Compensation Table p18 Lesar2003row",
+      "limits": "Corporate compensation; no disclosed allocation to Iraq alone.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C034",
+      "subject": "David J. Lesar",
+      "claim": "FY2003 compensation table reports bonus $1,008,333, including the cash retention award, and LTIP payout $1,956,563 for the 2001–2003 cycle.",
+      "amount": 1008333,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003",
+      "measure": "reported bonus including retention",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S010"
+      ],
+      "locator": "Summary Compensation Table p18; footnotes1,4",
+      "limits": "LTIP separately stated in claim text and not added to this amount. Consolidated2003 annual-incentive threshold was not met; retention and multiyear awards are different measures.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C035",
+      "subject": "Robert R. Harl / Kellogg Brown & Root, Inc.",
+      "claim": "Halliburton’s 2004 proxy identifies Harl as KBR president/CEO and states his1998 employment agreement was with Brown & Root Services Corporation, later merged into Kellogg Brown & Root, Inc.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "1998 agreement; role in2003",
+      "measure": null,
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S010"
+      ],
+      "locator": "Summary Compensation Table p18; Employment Contracts Harl paragraph",
+      "limits": "Entity forms and roles are historical; later KBR, Inc. standalone public parent is not interchangeable with every earlier subsidiary.",
+      "evidence_lane": "role"
+    },
+    {
+      "id": "INT-C036",
+      "subject": "Robert R. Harl",
+      "claim": "FY2003 salary was $425,000; reported bonus $212,500 was a retention payment from the 2002 program; LTIP payout was $303,801 for the 2001–2003 cycle.",
+      "amount": 425000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003",
+      "measure": "gross salary with other components separately identified",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S010"
+      ],
+      "locator": "Summary Compensation Table p18 and footnotes1,4",
+      "limits": "Bonus and LTIP are not included in the numeric salary field. No annual performance bonus was earned for 2003; no isolation of incremental Iraq-generated compensation.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C037",
+      "subject": "David J. Lesar and Robert R. Harl",
+      "claim": "Both executives reported zero value realized from option exercises in fiscal 2003.",
+      "amount": 0,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003",
+      "measure": "option exercise gain",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S010"
+      ],
+      "locator": "Aggregated Option Exercises in Fiscal2003, p19",
+      "limits": "They held restricted shares and options; zero exercise gain is not zero compensation or zero unrealized wealth.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C038",
+      "subject": "David J. Lesar",
+      "claim": "FY2005 proxy compensation lists salary $1,260,000, bonus $2,772,000 and LTIP payout $2,700,000; restricted-stock award value was $5,182,400 and is a different measure.",
+      "amount": 2772000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005",
+      "measure": "annual incentive award",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S011"
+      ],
+      "locator": "Summary Compensation Table; CEO compensation discussion",
+      "limits": "Numeric amount is bonus only. Do not aggregate cash, grant values and option realizations as though independent realized receipts; no Iraq-only attribution.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C039",
+      "subject": "David J. Lesar",
+      "claim": "FY2006 summary compensation totaled $15,295,787, including salary $1.3m, stock/option accounting awards and non-equity incentive compensation.",
+      "amount": 15295787,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2006",
+      "measure": "SEC summary compensation total",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S012"
+      ],
+      "locator": "Summary Compensation Table, Lesar row",
+      "limits": "Includes noncash accounting measures; not identical to cash received and overlaps economically with equity-realization tables.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C040",
+      "subject": "David J. Lesar",
+      "claim": "FY2006 option-exercise table reports $13,613,728 realized on 923,682 option shares.",
+      "amount": 13613728,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2006",
+      "measure": "gross option exercise gain",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S012"
+      ],
+      "locator": "Option Exercises and Stock Vested table, Lesar row, footnote1",
+      "limits": "Halliburton-wide share appreciation; does not isolate Iraq/Afghanistan and is not additive to every compensation accounting total.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C041",
+      "subject": "David J. Lesar",
+      "claim": "FY2006 table reports $7,776,763 of value on vesting 238,844 shares.",
+      "amount": 7776763,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2006",
+      "measure": "stock value at vesting",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S012"
+      ],
+      "locator": "Option Exercises and Stock Vested table, Lesar row, footnote2",
+      "limits": "Vesting is not proof of share sale or net after-tax cash. Avoid double counting compensation/accounting totals.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C042",
+      "subject": "Frank C. Carlucci / The Carlyle Group",
+      "claim": "Carlyle’s 2002 succession announcement says Carlucci joined as vice chairman in 1989, became chairman in 1993, and would become chairman emeritus when Louis Gerstner took over in January 2003.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "1989–2003; emeritus after",
+      "measure": null,
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S021"
+      ],
+      "locator": "Company succession announcement, paragraphs on Carlucci.",
+      "limits": "Role evidence; individual fees and distributions are not disclosed.",
+      "evidence_lane": "role"
+    },
+    {
+      "id": "INT-C043",
+      "subject": "James A. Baker III / The Carlyle Group",
+      "claim": "David Rubenstein’s April 25, 2025 company essay says Baker joined in early 1993 and was a Carlyle partner for nearly fifteen years. It describes the commercial value of former officials speaking to prospective investors.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "from1993",
+      "measure": null,
+      "status": "first_person_company_retrospective",
+      "source_ids": [
+        "INT-S022"
+      ],
+      "locator": "PDF pages 1–2, paragraphs on the decision to recruit former officials and Baker joining Carlyle.",
+      "limits": "The source does not disclose Baker’s advisory fees, carried interest or war-specific distributions. A partner term is not necessarily the same as a senior-counselor title term.",
+      "evidence_lane": "role"
+    },
+    {
+      "id": "INT-C044",
+      "subject": "Frank C. Carlucci / United Defense Industries, Inc.",
+      "claim": "United Defense’s 2001 IPO filing and 2003 proxy list Carlucci with 45,000 directly disclosed shares, less than 1%.",
+      "amount": 45000,
+      "currency": null,
+      "unit": "shares",
+      "period": "2001-11-16;2003proxy",
+      "measure": "disclosed direct shareholding",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S027",
+        "INT-S043"
+      ],
+      "locator": "2001 S-1/A, Principal and Selling Stockholders, page 57; 2003 proxy, Ownership, page 14.",
+      "limits": "This establishes an individual economic interest, not an exact profit amount or all his indirect interests.",
+      "evidence_lane": "ownership"
+    },
+    {
+      "id": "INT-C045",
+      "subject": "Frank C. Carlucci / Carlyle-UDLP Partners, L.P. / TCG Holdings, L.L.C.",
+      "claim": "The ownership footnote explicitly discloses Carlucci’s additional indirect interest in Iron Horse Investors, L.L.C. through Carlyle-UDLP Partners, L.P. and membership in TCG Holdings, L.L.C.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001–2003",
+      "measure": null,
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S027",
+        "INT-S043"
+      ],
+      "locator": "2001 S-1/A, page 57, footnote 3; 2003 proxy, ownership footnote 4.",
+      "limits": "The percentage, purchase basis, carried interest and actual distributions to Carlucci are not given. Attribution of voting control does not mean personal ownership of all fund assets.",
+      "evidence_lane": "ownership"
+    },
+    {
+      "id": "INT-C046",
+      "subject": "Iron Horse Investors, L.L.C. / Carlyle entities",
+      "claim": "The IPO filing lists Carlyle Partners II, L.P.; Carlyle Partners III, L.P.; Carlyle International Partners II, L.P.; Carlyle International Partners III, L.P. and other investors as members of Iron Horse. It identifies TC Group, L.L.C. and TC Group II, L.L.C. as managers, and TCG Holdings, L.L.C. as controlling TC Group.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001",
+      "measure": null,
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S027"
+      ],
+      "locator": "Principal and Selling Stockholders, page 57, footnote 1.",
+      "limits": "This identifies the entity-control chain, not every limited partner or individual cash beneficiary. Neither George H. W. Bush nor James Baker is identified as an individual owner in this table.",
+      "evidence_lane": "ownership"
+    },
+    {
+      "id": "INT-C047",
+      "subject": "United Defense Industries, Inc. / shareholders",
+      "claim": "United Defense reports a $289.7 million dividend paid August 13, 2001 as part of a leveraged recapitalization.",
+      "amount": 289700000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001-08-13",
+      "measure": "corporate dividend to all entitled shareholders",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S044",
+        "INT-S027"
+      ],
+      "locator": "2002 Form 10-K, Item 5, Dividends; 2001 S-1/A, Recapitalization, page 3.",
+      "limits": "Paid before 9/11. This was a debt-financed shareholder distribution, not government contract revenue, company profit or a documented personal receipt by Bush or Carlucci.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C048",
+      "subject": "United Defense Industries, Inc. / shareholders",
+      "claim": "A second $92 million dividend was paid November 26, 2001 from the recapitalization financing.",
+      "amount": 92000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001-11-26",
+      "measure": "corporate dividend to all entitled shareholders",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S044",
+        "INT-S027"
+      ],
+      "locator": "2002 Form 10-K, Item 5, Dividends; 2001 S-1/A, Recapitalization, page 3.",
+      "limits": "After 9/11 and the start of the Afghanistan war, but before the Iraq invasion. Chronology alone does not establish causation. Do not assign the entire shareholder distribution to one adviser.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C049",
+      "subject": "United Defense Industries, Inc.",
+      "claim": "The 2002 Form 10-K states that public trading commenced December 14, 2001. The preliminary IPO filing distinguishes new company shares from shares sold by existing holders.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001-12-14",
+      "measure": null,
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S044",
+        "INT-S027"
+      ],
+      "locator": "Form 10-K, Item 5, Market Information; S-1/A cover and Use of Proceeds.",
+      "limits": "Preliminary price assumptions are not final net IPO proceeds. The final offer price, underwriting costs and seller cash reconciliation remain open; no personal receipt is inferred.",
+      "evidence_lane": "ownership_transaction"
+    },
+    {
+      "id": "INT-C050",
+      "subject": "The Carlyle Group / United Defense Industries, Inc.",
+      "claim": "United Defense reports that Carlyle sold its remaining 4.5 million shares on April 30, 2004. Carlucci, Clare and Conway nevertheless remained directors following their April 2004 reelection.",
+      "amount": 4500000,
+      "currency": null,
+      "unit": "shares",
+      "period": "2004-04-30",
+      "measure": "remainingCarlyleshares sold",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S023"
+      ],
+      "locator": "Related Party Transactions, paragraphs on Carlyle.",
+      "limits": "A fund-level exit is not a measure of Carlucci’s personal profits or a receipt by George H. W. Bush.",
+      "evidence_lane": "ownership_transaction"
+    },
+    {
+      "id": "INT-C051",
+      "subject": "United Defense Industries, Inc. / The Carlyle Group",
+      "claim": "United Defense reports a final $3 million management and consulting payment to Carlyle in March 2004 for services from January 1, 2002 through March 31, 2004 that had not previously been paid.",
+      "amount": 3000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "paid2004-03;services2002-01-01–2004-03-31",
+      "measure": "corporate management/consultingfee",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S023"
+      ],
+      "locator": "Related Party Transactions, management-agreement termination paragraph.",
+      "limits": "A Carlyle receipt is not each adviser’s personal receipt. Earlier annual fee accruals must not be added as extra cash for the same period.",
+      "evidence_lane": "receipt"
+    },
+    {
+      "id": "INT-C052",
+      "subject": "Department of Defense / United Defense Limited Partnership",
+      "claim": "GAO records the Crusader contract termination in 2002, a contract price of $1,873,914,504 and total settlement of $1,662,737,672. GAO describes cancellation following changed military requirements.",
+      "amount": 1662737672,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "terminated2002;GAOreport2008",
+      "measure": "gross total contract settlement",
+      "status": "independent_audit_finding",
+      "source_ids": [
+        "INT-S028"
+      ],
+      "locator": "Crusader case box; Table 1, Contracts Over $100 Million Terminated Since 1995.",
+      "limits": "The settlement includes costs already incurred and allowable profit. It is not all new termination cost or profit. Cancellation is a counterexample to the claim that connections guaranteed every United Defense program continued.",
+      "evidence_lane": "counterevidence"
+    },
+    {
+      "id": "INT-C053",
+      "subject": "Dov S. Zakheim",
+      "claim": "TTM Technologies’ 2017 proxy identifies Zakheim as DoD Comptroller/CFO from May 2001 to April 2004 and Afghanistan civilian-program coordinator from October 2002 to April 2004, followed by Booz Allen Hamilton vice president/senior vice president from May 2004 to July 2010.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001–2010",
+      "measure": null,
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S024"
+      ],
+      "locator": "Director biographies, Dov S. Zakheim paragraph.",
+      "limits": "This establishes revolving-door chronology. It does not establish compensation, advance employment negotiations or intervention in an award. The issuer is TTM Technologies, Inc., not SPX.",
+      "evidence_lane": "role"
+    },
+    {
+      "id": "INT-C054",
+      "subject": "Army / Kellogg Brown & Root",
+      "claim": "June 15, 2004 sworn testimony describes the 2001 LOGCAP award as a competition with three proposals.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001 award;testimony2004-06-15",
+      "measure": null,
+      "status": "sworn_official_testimony",
+      "source_ids": [
+        "INT-S041"
+      ],
+      "locator": "June 15 hearing, Deidre Lee’s response to Chairman Tom Davis on the first LOGCAP contract under discussion.",
+      "limits": "The phrase first LOGCAP contract in the answer refers to the contract under discussion, not the program’s origin. In-scope orders and out-of-scope work have different competition requirements.",
+      "evidence_lane": "procurement"
+    },
+    {
+      "id": "INT-C055",
+      "subject": "Army Field Support Command / Kellogg Brown & Root",
+      "claim": "GAO found the $1.9 million Iraqi oil contingency-planning task outside the scope of the underlying LOGCAP contract. A written justification for noncompetitive procurement should have been prepared.",
+      "amount": 1900000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "planning2002;finding2004",
+      "measure": "planningtaskordervalue",
+      "status": "independent_audit_finding",
+      "source_ids": [
+        "INT-S014",
+        "INT-S013"
+      ],
+      "locator": "GAO-04-869T, printed pages 5–6 (PDF pages 6–7); GAO-04-605, LOGCAP task-order discussion.",
+      "limits": "GAO said urgency might have supported a justification, but it needed to be made and documented. The procedural finding does not establish that Cheney ordered the award.",
+      "evidence_lane": "procurement_defect"
+    },
+    {
+      "id": "INT-C056",
+      "subject": "Kellogg Brown & Root",
+      "claim": "GAO reports that DoD planners expected giving KBR the planning task would leave it uniquely qualified initially to execute the RIO plan.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2002–2003",
+      "measure": null,
+      "status": "independent_audit_finding",
+      "source_ids": [
+        "INT-S014",
+        "INT-S041"
+      ],
+      "locator": "GAO-04-869T, printed page 6 (PDF page 7); June 15 hearing, William Woods’ discussion of the Mobbs memorandum.",
+      "limits": "This is a documented mechanism of incumbent advantage and contract sequencing. It does not identify Cheney’s financial motive or establish that an individual profit caused the war.",
+      "evidence_lane": "causal_contribution_to_award"
+    },
+    {
+      "id": "INT-C057",
+      "subject": "Claude M. Bolton Jr. / Army RIO contract",
+      "claim": "The original February 28, 2003 memorandum approves the justification for noncompetitive Iraqi oil-infrastructure contingency support. Attached reviews include Greenhouse’s signed handwritten qualification dated February 27.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-02-27/28",
+      "measure": null,
+      "status": "original_released_document",
+      "source_ids": [
+        "INT-S040"
+      ],
+      "locator": "PDF page 1, approval memorandum; PDF page 2, signed review and handwritten qualification.",
+      "limits": "The original scan is hosted by FOIA requester Judicial Watch and bears April 22, 2004 declassification markings. Handwriting partly overlaps printed text; her later testimony is clearer than OCR for interpreting the objection.",
+      "evidence_lane": "procurement"
+    },
+    {
+      "id": "INT-C058",
+      "subject": "Army Corps of Engineers / KBR",
+      "claim": "GAO separately found that the March 2003 RIO sole-source award justification generally complied with applicable legal standards, given classified planning, KBR’s planning role and imminent hostilities.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003award;2004review",
+      "measure": null,
+      "status": "independent_audit_finding",
+      "source_ids": [
+        "INT-S014",
+        "INT-S013"
+      ],
+      "locator": "GAO-04-869T, printed page 6 (PDF page 7), including footnote 8; GAO-04-605, award discussion.",
+      "limits": "This finding addresses the award justification, not all billing, performance, conflicts or political motives. It does not negate the earlier out-of-scope planning finding.",
+      "evidence_lane": "counterevidence"
+    },
+    {
+      "id": "INT-C059",
+      "subject": "Bunnatine H. Greenhouse",
+      "claim": "In 2009 sworn testimony, Greenhouse said she objected to KBR’s selection, conflicts of interest and the contract’s unprecedented duration. She said control rested with the Office of the Secretary of Defense and her objections were ignored.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003events;2009testimony",
+      "measure": null,
+      "status": "sworn_first_person_allegation_with_contemporaneous_objection",
+      "source_ids": [
+        "INT-S015",
+        "INT-S040"
+      ],
+      "locator": "May 14, 2009 hearing, Greenhouse oral statement; original RIO justification, PDF page 2.",
+      "limits": "Her contemporaneous objection is corroborated. Her broader allegations of illegality or retaliation are not all adjudicated findings.",
+      "evidence_lane": "procurement_objection"
+    },
+    {
+      "id": "INT-C060",
+      "subject": "Army / Bunnatine H. Greenhouse",
+      "claim": "The Army response printed in the 2006 Congressional Record attributed Greenhouse’s removal from the Senior Executive Service to performance and administrative personnel review.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2005–2006",
+      "measure": null,
+      "status": "official_party_response",
+      "source_ids": [
+        "INT-S017"
+      ],
+      "locator": "June 14, 2006 Senate Record, Army letter concerning Greenhouse, performance review and June 2005 DoD Inspector General contact.",
+      "limits": "This is the Army’s position in a contested employment matter, not an independent court resolution. It describes the DoD Inspector General investigation as continuing, rather than establishing a final contract-fraud clearance.",
+      "evidence_lane": "counterevidence"
+    },
+    {
+      "id": "INT-C061",
+      "subject": "Bunnatine H. Greenhouse / U.S. Army Corps of Engineers",
+      "claim": "Greenhouse’s counsel reported on July 26, 2011 that the government agreed to a $970,000 settlement covering lost wages, compensatory damages and attorney fees.",
+      "amount": 970000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2011",
+      "measure": "combinedemploymentsettlement",
+      "status": "party_reported_settlement",
+      "source_ids": [
+        "INT-S029"
+      ],
+      "locator": "Counsel’s announcement, opening and settlement paragraphs.",
+      "limits": "The executed settlement, court order and allocation were not retrieved. This is not all her personal net cash and is not a trial finding of KBR procurement fraud.",
+      "evidence_lane": "employment_resolution"
+    },
+    {
+      "id": "INT-C062",
+      "subject": "Vice President’s office / RIO",
+      "claim": "DoD’s June 1, 2004 talking points reproduce a March 5, 2003 email saying the RIO action had been coordinated with the Vice President’s office and that Feith’s approval was contingent on informing the White House.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "email2003-03-05;reproduced2004-06-01",
+      "measure": null,
+      "status": "official_reproduction_of_contemporaneous_email",
+      "source_ids": [
+        "INT-S038"
+      ],
+      "locator": "PDF page 38, Bates 11-L-0559/OSD/46903, Background; archived search text lines 917–921.",
+      "limits": "The underlying email download returned 404. This is DoD’s reproduction; the meaning of coordinated remains disputed. It does not demonstrate that Cheney personally selected KBR.",
+      "evidence_lane": "decision_contact"
+    },
+    {
+      "id": "INT-C063",
+      "subject": "Department of Defense",
+      "claim": "The same June 1, 2004 talking points deny Vice Presidential influence over contractor selection and describe advance publicity and declassification notice. They identify the Army acquisition assistant secretary as the contract approval authority.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2004-06-01",
+      "measure": null,
+      "status": "official_party_response_partly_corrob_by_document",
+      "source_ids": [
+        "INT-S038",
+        "INT-S040"
+      ],
+      "locator": "DoD talking points, Facts sections; original RIO approval, PDF page 1.",
+      "limits": "This is an administration rebuttal, not an independent motive finding. Its statement that the Vice President was informed must not be silently harmonized with later denials of personal notice; the precise communications remain an open question.",
+      "evidence_lane": "counterevidence"
+    },
+    {
+      "id": "INT-C064",
+      "subject": "DOD/Army procurement officials / House Government Reform Committee",
+      "claim": "The 2004 hearing record contains sworn officials’ denials of contact with the Vice President or his office about awards, questions about Mobbs and Libby, and GAO’s distinction between informational notice and procurement influence.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2004-03-11/06-15",
+      "measure": null,
+      "status": "mixed_primary_testimony",
+      "source_ids": [
+        "INT-S041"
+      ],
+      "locator": "March 11 questions about contact with the Vice President; June 15 Walker, Woods, Lee and Kern testimony.",
+      "limits": "Individual witnesses’ denials do not establish the absence of all contacts. Questioners’ assertions are not GAO findings. GAO said it did not have reason to believe the contracting examined was done for political reasons.",
+      "evidence_lane": "decision_contact"
+    },
+    {
+      "id": "INT-C065",
+      "subject": "George W. Bush / Donald Rumsfeld / Paul Wolfowitz",
+      "claim": "The 9/11 Commission describes Rumsfeld considering Saddam Hussein on September 11, Wolfowitz advocating an attack on Iraq at Camp David, and Bush selecting Afghanistan as the immediate priority.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001-09-11 through2001-09-20",
+      "measure": null,
+      "status": "commission_reconstruction",
+      "source_ids": [
+        "INT-S019"
+      ],
+      "locator": "Chapter 10, section 10.2, Iraq subsection, notes 58–79.",
+      "limits": "This is evidence of policy advocacy, not a financial payoff agreement. The Commission distinguishes contemporaneous documents and competing later recollections.",
+      "evidence_lane": "war_decision"
+    },
+    {
+      "id": "INT-C066",
+      "subject": "Richard Clarke office / Condoleezza Rice",
+      "claim": "The Commission describes a September 18, 2001 memorandum answering presidential tasking that found no compelling case that Iraq planned or perpetrated 9/11.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001-09-18",
+      "measure": null,
+      "status": "commission_reconstruction_of_contemporaneous_memo",
+      "source_ids": [
+        "INT-S019"
+      ],
+      "locator": "Chapter 10, section 10.2, discussion of Survey of Intelligence Information on Any Iraq Involvement in the September 11 Attacks.",
+      "limits": "This is not a finding about all Iraqi terrorism or proof that no official ever believed an Iraq link.",
+      "evidence_lane": "war_rationale"
+    },
+    {
+      "id": "INT-C067",
+      "subject": "Iraq / al Qaeda",
+      "claim": "The 9/11 Commission found no evidence that Iraq–al-Qaeda contacts developed into a collaborative operational relationship or that Iraq cooperated in attacks against the United States.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "pre9/11conduct;report2004",
+      "measure": null,
+      "status": "commission_finding",
+      "source_ids": [
+        "INT-S018"
+      ],
+      "locator": "Chapter 2, section 2.5, printed page 66.",
+      "limits": "The specific finding does not address every Iraqi terrorism contact or establish any unrelated individual’s participation in 9/11.",
+      "evidence_lane": "attack_responsibility_boundary"
+    },
+    {
+      "id": "INT-C068",
+      "subject": "Office of the Under Secretary of Defense for Policy",
+      "claim": "The DoD Inspector General found that the Office of the Under Secretary of Defense for Policy produced and disseminated alternative Iraq–al-Qaeda intelligence assessments, some inconsistent with the intelligence community consensus, without clearly conveying that variance. It called the actions inappropriate, but not illegal or unauthorized.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001–2003review;report2007-02-09",
+      "measure": null,
+      "status": "inspector_general_finding",
+      "source_ids": [
+        "INT-S037"
+      ],
+      "locator": "Report 07-INTEL-04, executive summary, printed pages ii–iii (PDF pages 6–7).",
+      "limits": "The report says the actual Office of Special Plans did not perform the activities reviewed; the policy counterterrorism evaluation and support offices must not be conflated. Policy management disagreed. The report makes no personal-payment finding.",
+      "evidence_lane": "war_rationale"
+    },
+    {
+      "id": "INT-C069",
+      "subject": "George W. Bush / Colin Powell public statements",
+      "claim": "Senate Intelligence Committee Conclusion 12 found that statements portraying an Iraq–al-Qaeda partnership or Iraqi weapons training for al-Qaeda were not substantiated by intelligence.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "speeches2002–2003;report2008-06-05",
+      "measure": null,
+      "status": "committee_majority_finding",
+      "source_ids": [
+        "INT-S020"
+      ],
+      "locator": "Printed page 71 (PDF page 75), Conclusion 12.",
+      "limits": "A committee-majority finding with minority views. Conclusions 10 and 11 found certain other terrorism and safe-haven statements supported; Conclusion 13 found contacts supported but misleadingly portrayed as cooperation.",
+      "evidence_lane": "war_rationale"
+    },
+    {
+      "id": "INT-C070",
+      "subject": "George W. Bush / Richard B. Cheney public statements",
+      "claim": "Committee Conclusion 15 found claims that Saddam was prepared to give weapons of mass destruction to terrorists for attacks on the United States contradicted by available intelligence.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2002–2003statements;report2008",
+      "measure": null,
+      "status": "committee_majority_finding",
+      "source_ids": [
+        "INT-S020"
+      ],
+      "locator": "Printed page 82 (PDF page 86), Conclusion 15 and surrounding discussion.",
+      "limits": "The assessment distinguished normal circumstances from increased risk when Saddam faced imminent invasion. It does not establish that every prewar WMD statement was known false or that a commercial motive was proved.",
+      "evidence_lane": "war_rationale"
+    },
+    {
+      "id": "INT-C071",
+      "subject": "Senate Intelligence Committee",
+      "claim": "The 2008 report compares five key speeches and other leaders’ statements with finished intelligence. It contains minority objections and does not audit personal financial motives.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "report2008",
+      "measure": null,
+      "status": "scope_and_limit_of_primary_report",
+      "source_ids": [
+        "INT-S020"
+      ],
+      "locator": "Printed pages 1–3 (PDF pages 5–7); minority views, printed pages 100–101 (PDF pages 104–105).",
+      "limits": "A committee report is not a court conviction or a unanimous judgment that every WMD claim was fabricated.",
+      "evidence_lane": "research_limit"
+    },
+    {
+      "id": "INT-C072",
+      "subject": "UK Government / Iraq invasion",
+      "claim": "The Iraq Inquiry concluded that diplomatic options were not exhausted in March 2003 and military action was not a last resort.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003decision;inquiry2016",
+      "measure": null,
+      "status": "inquiry_finding",
+      "source_ids": [
+        "INT-S036"
+      ],
+      "locator": "Executive Summary, paragraph 20, printed page 6 (PDF page 10); paragraphs 338–339, printed page 47 (PDF page 51).",
+      "limits": "A UK-focused official inquiry, not a judicial determination of war legality or a finding of commercial motive.",
+      "evidence_lane": "war_decision"
+    },
+    {
+      "id": "INT-C073",
+      "subject": "Tony Blair / George W. Bush",
+      "claim": "The Inquiry quotes Blair’s July 28, 2002 note offering commitment to Bush while warning of severe difficulties and setting out conditions and strategy.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2002-07-28",
+      "measure": null,
+      "status": "inquiry_reproduction_of_contemporaneous_note",
+      "source_ids": [
+        "INT-S036"
+      ],
+      "locator": "Executive Summary, paragraphs 93–95, printed pages 15–16 (PDF pages 19–20).",
+      "limits": "Strong evidence about prewar commitment, but no private-payment exchange. The opening commitment must be read with the qualifications and planning warnings.",
+      "evidence_lane": "war_decision"
+    },
+    {
+      "id": "INT-C074",
+      "subject": "Financial-motive hypothesis",
+      "claim": "The reviewed records establish personal compensation, ownership, revolving-door relationships, defective contract sequencing and problematic public rationales. They do not complete a documented chain from a decision maker’s expected private payoff to the decision to start the war.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "researchcutoff2026-12-09",
+      "measure": null,
+      "status": "bounded_documentary_inference",
+      "source_ids": [
+        "INT-S001",
+        "INT-S030",
+        "INT-S035",
+        "INT-S014",
+        "INT-S040",
+        "INT-S041",
+        "INT-S020",
+        "INT-S037",
+        "INT-S036",
+        "INT-S027",
+        "INT-S012"
+      ],
+      "locator": "Cross-record assessment; see evidence_strength_matrix.md.",
+      "limits": "This does not prove commercial motives were absent. Intent may be supported by direct or cumulative circumstantial evidence; the specific missing links and contrary financial timing are identified.",
+      "evidence_lane": "motive_assessment"
+    },
+    {
+      "id": "INT-C075",
+      "subject": "U.S. Army / Brown & Root / DynCorp / Kellogg Brown & Root",
+      "claim": "Army history places LOGCAP I with Brown & Root in 1992–1997 and LOGCAP II with DynCorp in 1997–2001, followed by a competitively awarded LOGCAP III contract to KBR in December 2001.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "1992–2001",
+      "measure": "award chronology",
+      "status": "official_army_history",
+      "source_ids": [
+        "INT-S045"
+      ],
+      "locator": "LOGCAP history/timeline section; LOGCAP III December 2001 award paragraph",
+      "limits": "Distinct from the earlier outsourcing feasibility study and from the March 2003 RIO sole-source oil-restoration contract. The Army timeline is historical summary, not the original solicitation and award record.",
+      "evidence_lane": "procurement"
+    },
+    {
+      "id": "INT-C076",
+      "subject": "Donald H. Rumsfeld",
+      "claim": "Gilead identifies Rumsfeld as a director since 1988 and chairman since 1997, resigning in January 2001 to become Secretary of Defense.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "1988–January 2001",
+      "measure": null,
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S046",
+        "INT-S050"
+      ],
+      "locator": "January 22, 2001 company announcement, first paragraph; 2001 proxy, Election of Directors.",
+      "limits": "His board service ended before 9/11. Retained equity interests during government service require separate examination.",
+      "evidence_lane": "financial_interest"
+    },
+    {
+      "id": "INT-C077",
+      "subject": "Donald H. Rumsfeld",
+      "claim": "The March 8, 2004 DoD General Counsel memorandum confirms Rumsfeld retained a financial interest in Gilead and could not knowingly take official actions directly and predictably affecting it. It explains that Gilead was not itself a defense contractor, so the Senate agreement had not required divestiture.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2004-03-08",
+      "measure": null,
+      "status": "official_legal_advice",
+      "source_ids": [
+        "INT-S049"
+      ],
+      "locator": "PDF page 408; March 8, 2004 memorandum, Request for Information Concerning Tamiflu.",
+      "limits": "Retained economic interest and recusal duties are documented. The memorandum does not quantify his shares, realized gains or compliance with every later decision. Its 17% royalty description is a dated institutional summary, not a personal royalty to Rumsfeld.",
+      "evidence_lane": "financial_interest"
+    },
+    {
+      "id": "INT-C078",
+      "subject": "Donald H. Rumsfeld",
+      "claim": "Counsel records that Rumsfeld asked a Pentagon physician in December 2003 about Tamiflu and DoD use, and concluded the information request itself did not trigger the prohibition. Future actions affecting Gilead could be assigned to another official, or taken after divestiture.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "December 2003–March 2004",
+      "measure": null,
+      "status": "official_legal_advice",
+      "source_ids": [
+        "INT-S049"
+      ],
+      "locator": "March 8, 2004 memorandum, first, third and fourth bullets.",
+      "limits": "An information request is not proof of procurement direction. This is counsel’s advice, not an independent investigation of subsequent conduct.",
+      "evidence_lane": "financial_interest"
+    },
+    {
+      "id": "INT-C079",
+      "subject": "Gilead Sciences, Inc.",
+      "claim": "Gilead reports $44.6 million in Tamiflu royalty revenue from Roche for 2004.",
+      "amount": 44600000,
+      "currency": "USD",
+      "unit": "USD",
+      "period": "2004",
+      "measure": "recognized corporate royalty revenue",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S047"
+      ],
+      "locator": "Form 10-K, Item 7, Royalty Revenue; 2006 executive summary; Note 8 collaboration arrangements.",
+      "limits": "Worldwide corporate royalties, not Rumsfeld’s income or a U.S. government-only payment. The 2005 figure includes $80.7 million related to dispute resolution and royalty adjustments; do not add it again. The 2006 increase reflects pandemic planning and changed contractual adjustments.",
+      "evidence_lane": "financial_interest"
+    },
+    {
+      "id": "INT-C080",
+      "subject": "Gilead Sciences, Inc.",
+      "claim": "Gilead reports $161.6 million in Tamiflu royalty revenue from Roche for 2005.",
+      "amount": 161600000,
+      "currency": "USD",
+      "unit": "USD",
+      "period": "2005",
+      "measure": "recognized corporate royalty revenue",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S047"
+      ],
+      "locator": "Form 10-K, Item 7, Royalty Revenue; 2006 executive summary; Note 8 collaboration arrangements.",
+      "limits": "Worldwide corporate royalties, not Rumsfeld’s income or a U.S. government-only payment. The 2005 figure includes $80.7 million related to dispute resolution and royalty adjustments; do not add it again. The 2006 increase reflects pandemic planning and changed contractual adjustments.",
+      "evidence_lane": "financial_interest"
+    },
+    {
+      "id": "INT-C081",
+      "subject": "Gilead Sciences, Inc.",
+      "claim": "Gilead reports $364.6 million in Tamiflu royalty revenue from Roche for 2006.",
+      "amount": 364600000,
+      "currency": "USD",
+      "unit": "USD",
+      "period": "2006",
+      "measure": "recognized corporate royalty revenue",
+      "status": "issuer_reported",
+      "source_ids": [
+        "INT-S047"
+      ],
+      "locator": "Form 10-K, Item 7, Royalty Revenue; 2006 executive summary; Note 8 collaboration arrangements.",
+      "limits": "Worldwide corporate royalties, not Rumsfeld’s income or a U.S. government-only payment. The 2005 figure includes $80.7 million related to dispute resolution and royalty adjustments; do not add it again. The 2006 increase reflects pandemic planning and changed contractual adjustments.",
+      "evidence_lane": "financial_interest"
+    },
+    {
+      "id": "INT-C082",
+      "subject": "George H. W. Bush",
+      "claim": "Contemporary reporting identifies Bush as senior adviser to Carlyle’s Asia advisory board, beginning in 1998 and ending in October 2003, attributing the termination date to company spokesman Chris Ullman. The spokesman declined to disclose remuneration.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "1998–October 2003",
+      "measure": null,
+      "status": "secondary_report_with_issuer_attribution",
+      "source_ids": [
+        "INT-S048"
+      ],
+      "locator": "Paragraphs beginning One of Carlyle’s most controversial hirings, Bush—who joined Carlyle in 1998, and Ullman refused to disclose.",
+      "limits": "Company-spokesman attribution through journalism, not an original advisory contract or individual payment record. An advisory role does not establish ownership of United Defense or a distribution to Bush.",
+      "evidence_lane": "financial_interest"
+    }
+  ],
+  "sources": [
+    {
+      "id": "INT-S001",
+      "title": "Halliburton 2001 proxy, complete SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000093066101000887/0000930661-01-000887.txt",
+      "document_date": "2001-04-02",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/halliburton2001proxy.txt",
+      "http_status": 200,
+      "content_type": "text/plain",
+      "bytes": 146891,
+      "sha256": "89c6524da8ef96610897c5c3fb54ca5d96a4a38296a953012df6fa04807ef228",
+      "captured_utc": "2026-12-10T04:39:41.231015+00:00"
+    },
+    {
+      "id": "INT-S003",
+      "title": "Cheney CY2000 tax-return release",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/04/20010413-5.html",
+      "document_date": "2001-04-13",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_tax2000.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "d7df7d6903aeb90f6632168935a54af3e429911fdbe02d048e355fe349668888",
+      "bytes": 20431,
+      "captured_utc": "2026-12-10T04:31:10.716099+00:00"
+    },
+    {
+      "id": "INT-S004",
+      "title": "Cheney CY2001 tax-return release",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/04/20020415-7.html",
+      "document_date": "2002-04-15",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_tax2001.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "0b3627f4b3999ceff310140578ba0952c3100e298fe0af4ae40f9df7c218c712",
+      "bytes": 19782,
+      "captured_utc": "2026-12-10T04:31:10.731587+00:00"
+    },
+    {
+      "id": "INT-S005",
+      "title": "Cheney CY2002 tax-return release",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/04/20030411-8.html",
+      "document_date": "2003-04-11",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_tax2002.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "178beb592a9cbbedf9c974a996bf60f1b4f65e8f6346677f1da2c1bdaf862000",
+      "bytes": 19782,
+      "captured_utc": "2026-12-10T04:31:10.716893+00:00"
+    },
+    {
+      "id": "INT-S006",
+      "title": "Cheney CY2003 tax-return release",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/04/20040413-5.html",
+      "document_date": "2004-04-13",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_tax2003.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "76a24970cbeb71044248d5bbd446b9c68aa255d045132a60d873c2b002d8f798",
+      "bytes": 19162,
+      "captured_utc": "2026-12-10T04:31:14.208438+00:00"
+    },
+    {
+      "id": "INT-S007",
+      "title": "Cheney CY2004 tax-return release",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2005/04/20050415-3.html",
+      "document_date": "2005-04-15",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_tax2004.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "f5200ebe756bf30c7b9292cb6e8d9745b91ea5293eda175bd7476774bf49ae69",
+      "bytes": 19196,
+      "captured_utc": "2026-12-10T04:31:14.207889+00:00"
+    },
+    {
+      "id": "INT-S008",
+      "title": "Cheney CY2005 tax-return release",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2006/04/20060414-2.html",
+      "document_date": "2006-04-14",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_tax2005.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "1cff1897aa9e5310eeb1179941dcafcd2331ed797188408dd86cfef054b1191f",
+      "bytes": 22311,
+      "captured_utc": "2026-12-10T04:31:14.211199+00:00"
+    },
+    {
+      "id": "INT-S009",
+      "title": "Lynne V. Cheney resigns from Lockheed Martin board",
+      "url": "https://news.lockheedmartin.com/2001-01-05-Lynne-V-Cheney-Resigns-From-Lockheed-Martin-Board",
+      "document_date": "2001-01-05",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/lynne_lockheed_resign.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "1efd19acbc9b81d0fca7908b610ecdf2888190022ede1936715a525383a2ed02",
+      "bytes": 113559,
+      "captured_utc": "2026-12-10T04:31:17.824079+00:00"
+    },
+    {
+      "id": "INT-S010",
+      "title": "Halliburton 2004 proxy: FY2003 Lesar and Harl compensation",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000095012904001822/h12681ddef14a.txt",
+      "document_date": "2004",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/halliburton2004proxy.txt",
+      "http_status": 200,
+      "content_type": "text/plain",
+      "sha256": "d2ac92bc3befe41021e76d45d95e9ca18a7822eba3c8ddb342c94df8f64c1329",
+      "bytes": 227887,
+      "captured_utc": "2026-12-10T04:31:17.400136+00:00"
+    },
+    {
+      "id": "INT-S011",
+      "title": "Halliburton 2006 proxy: FY2005 compensation",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000095012906004061/h33850def14a.htm",
+      "document_date": "2006",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/halliburton2006proxy.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "sha256": "9743c57afc330f3bb1565c65df8cb79de463b242ba002a7601650e0108ac9649",
+      "bytes": 506487,
+      "captured_utc": "2026-12-10T04:31:17.463362+00:00"
+    },
+    {
+      "id": "INT-S012",
+      "title": "Halliburton 2007 proxy: FY2006 compensation",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000095012907001807/h44591ddef14a.htm",
+      "document_date": "2007",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/halliburton2007proxy.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "sha256": "220e09ef60966bbcf5257a1954b536252d9d395c876e344b5ec4da250894af99",
+      "bytes": 915891,
+      "captured_utc": "2026-12-10T04:31:21.250470+00:00"
+    },
+    {
+      "id": "INT-S013",
+      "title": "GAO-04-605 Iraq contract award procedures",
+      "url": "https://www.gao.gov/assets/a242676.html",
+      "document_date": "2004-06-01",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/gao04605.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "sha256": "ab44ce5b2bca3a5a72185fe940c9e3c96264bcbfd5c46e9b3f0500e2c63e7e0f",
+      "bytes": 154076,
+      "captured_utc": "2026-12-10T04:31:20.819816+00:00"
+    },
+    {
+      "id": "INT-S014",
+      "title": "GAO-04-869T Iraq reconstruction and global logistics contracting",
+      "url": "https://www.gao.gov/assets/gao-04-869t.pdf",
+      "document_date": "2004-06-15",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/gao04869t.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "db8df02a51ca171eb49a7f685c80154f0a894d261d723743793ea76fc548c969",
+      "bytes": 107985,
+      "captured_utc": "2026-12-10T04:31:20.895866+00:00",
+      "pages": 15
+    },
+    {
+      "id": "INT-S015",
+      "title": "Greenhouse testimony, House whistleblower hearing",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg51323/html/CHRG-111hhrg51323.htm",
+      "document_date": "2009-05-14",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/greenhouse2009hearing.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "sha256": "aab12af5f1b64a9e6e73d0b6f4913212241af0bb3068073ca81819abb578b36a",
+      "bytes": 121332,
+      "captured_utc": "2026-12-10T04:31:25.107971+00:00"
+    },
+    {
+      "id": "INT-S017",
+      "title": "Senate Record: Army response concerning Greenhouse removal and investigation",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2006-06-14/html/CREC-2006-06-14-pt1-PgS5837.htm",
+      "document_date": "2006-06-14",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/greenhouse_armyresponse2006.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "sha256": "1bad2dbd007cc7cdc1e0c9c3915e989952101eb97180512b65c60ce7578fadf1",
+      "bytes": 258565,
+      "captured_utc": "2026-12-10T04:31:25.088691+00:00"
+    },
+    {
+      "id": "INT-S018",
+      "title": "9/11 Commission Report Chapter2",
+      "url": "https://9-11commission.gov/report/911Report_Ch2.htm",
+      "document_date": "2004-07-22",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/911commission_ch2.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "203889e99e824b6496733b41d1cc77e2bc44ab158bea973c49a843077a8fb66e",
+      "bytes": 73587,
+      "captured_utc": "2026-12-10T04:31:25.640135+00:00"
+    },
+    {
+      "id": "INT-S019",
+      "title": "9/11 Commission Report Chapter10",
+      "url": "https://www.9-11commission.gov/report/911Report_Ch10.htm",
+      "document_date": "2004-07-22",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/911commission_ch10.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "9cd31dd1baacf2d719b466be7ef5e3acb8eef1067245eadaefea957ba8c4802d",
+      "bytes": 45586,
+      "captured_utc": "2026-12-10T04:31:29.060018+00:00"
+    },
+    {
+      "id": "INT-S020",
+      "title": "Senate Intelligence report on public statements concerning Iraq, S.Rept110-345",
+      "url": "https://www.intelligence.senate.gov/sites/default/files/publications/110345.pdf",
+      "document_date": "2008-06-05",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/senate_intelligence2008.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "sha256": "9ca230c7147eab483e5095e050605e035de0050f57dc504f6b0fb6897b1976b8",
+      "bytes": 11054176,
+      "captured_utc": "2026-12-10T04:31:43.345102+00:00",
+      "pages": 175
+    },
+    {
+      "id": "INT-S021",
+      "title": "Carlyle Carlucci-to-Gerstner succession announcement",
+      "url": "https://www.carlyle.com/zh-hans/node/19301",
+      "document_date": "2002-11-20",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/extracted/carlyle_carlucci2002.web.txt",
+      "original_capture_error": "HTTP Error 403: Forbidden",
+      "sha256": "72905bc59b04d35e7f488ac72feb56359701c7ee618ab4c553e997a18edd9b73",
+      "bytes": 6043,
+      "capture_kind": "retrieved_text_excerpt_via_web_tool_not_original_binary",
+      "captured_utc": "2026-12-10T04:42:27.095240+00:00"
+    },
+    {
+      "id": "INT-S022",
+      "title": "Carlyle David Rubenstein retrospective on James Baker partnership",
+      "url": "https://www.carlyle.com/sites/default/files/2025-04/From%20David%27s%20Desk%20-%20Happy%20Birthday%2C%20Secretary%20Baker.pdf",
+      "document_date": "2025-04-25",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/extracted/carlyle_baker2025.web.txt",
+      "original_capture_error": "HTTP Error 403: Forbidden",
+      "sha256": "8b1459a37fde8c91af415276e64b392c87f9db023e8735861fc9a4398e09c13e",
+      "bytes": 7645,
+      "capture_kind": "retrieved_text_excerpt_via_web_tool_not_original_binary",
+      "captured_utc": "2026-12-10T04:42:27.095334+00:00"
+    },
+    {
+      "id": "INT-S023",
+      "title": "United Defense 2004 10-Q: Carlyle fees and final exit",
+      "url": "https://www.sec.gov/Archives/edgar/data/1051719/000095013304002948/w99595e10vq.htm",
+      "document_date": "2004",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/united_defense2004q2.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "sha256": "b59720b6957368d7f17880e772294f66a114fd124110613a1752b1ad1cceb2cf",
+      "bytes": 346285,
+      "captured_utc": "2026-12-10T04:31:32.176577+00:00"
+    },
+    {
+      "id": "INT-S024",
+      "title": "TTM Technologies, Inc. 2017 proxy: Dov Zakheim employment chronology",
+      "url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312517105214/d326204ddef14a.htm",
+      "document_date": "2017",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/zakheim_ttm2017proxy.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "sha256": "2b27fb772cb84cabbbdb879be0bc11aefd47576360ab274ab85e7f9a679f3e95",
+      "bytes": 967601,
+      "captured_utc": "2026-12-10T04:31:31.959152+00:00"
+    },
+    {
+      "id": "INT-S026",
+      "title": "Lockheed Martin 2001 proxy",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000095013301000958/w46145def14a.txt",
+      "document_date": "2001-03-20",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/lockheed2001proxy.txt",
+      "http_status": 200,
+      "content_type": "text/plain",
+      "bytes": 282701,
+      "sha256": "60d576fd131faffa7ce1bc09d03252dca3bbbaef6195572adb9e8eb7623bb021",
+      "captured_utc": "2026-12-10T04:36:59.360621+00:00"
+    },
+    {
+      "id": "INT-S027",
+      "title": "United Defense 2001 IPO amended registration",
+      "url": "https://www.sec.gov/Archives/edgar/data/1051719/000095010901505339/ds1a.txt",
+      "document_date": "2001-12",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/united_defense2001ipo.txt",
+      "http_status": 200,
+      "content_type": "text/plain",
+      "bytes": 400941,
+      "sha256": "933eab34d121d5c7e7890f13059332647bbf59698a0e58fcb695c4625214ed96",
+      "captured_utc": "2026-12-10T04:37:00.850466+00:00"
+    },
+    {
+      "id": "INT-S028",
+      "title": "GAO-08-379 contract terminations including Crusader",
+      "url": "https://www.gao.gov/assets/a273855.html",
+      "document_date": "2008-03-14",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/gao08379.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 82358,
+      "sha256": "95993fd4136f8b03d1a9bd601af40098f7effdf7eb44c4d917acc8a644315472",
+      "captured_utc": "2026-12-10T04:36:59.771621+00:00"
+    },
+    {
+      "id": "INT-S029",
+      "title": "Greenhouse counsel reports settlement",
+      "url": "https://kkc.com/whistleblower-protection/government-settles-halliburton-whistleblower-case/",
+      "document_date": "2011-07-26",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/greenhouse2011counsel.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 583685,
+      "sha256": "7ea18be783d90f4dbc44a6854633a4be2e3ceee209c286c5ce42b199e30674f0",
+      "captured_utc": "2026-12-10T04:37:04.433230+00:00"
+    },
+    {
+      "id": "INT-S030",
+      "title": "Cheney signed Gift Trust Agreement (original scan hosted by FactCheck)",
+      "url": "https://cdn.factcheck.org/UploadedFiles/Cheney_Gift_Trust_Agreement.pdf",
+      "document_date": "2001-01-18",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_gift_agreement.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 424071,
+      "sha256": "a9dd42d99f2ca3529c178f1f660ff1f8682f94d2b277f14b1f060a99440f9575",
+      "captured_utc": "2026-12-10T04:37:03.808683+00:00",
+      "pages": 9,
+      "publication_limit": "Keep original private to research workspace. Do not publish complete financial scans. Existing redactions do not remove every unnecessary identifier: insurance pages include policy number; pay/deferral forms contain bank, payroll and personal-field labels. Public claims use only dates, relevant amounts and operative clauses."
+    },
+    {
+      "id": "INT-S031",
+      "title": "Cheney insurance agreement (original scan hosted by FactCheck)",
+      "url": "https://cdn.factcheck.org/UploadedFiles/Cheney_Insurance_Agreement.pdf",
+      "document_date": "2001",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_insurance.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1232888,
+      "sha256": "5c34ecd8a05ed841c28c2d15c474647716f6807b98962da8d05933f0eabf909e",
+      "captured_utc": "2026-12-10T04:37:03.939441+00:00",
+      "pages": 19,
+      "publication_limit": "Keep original private to research workspace. Do not publish complete financial scans. Existing redactions do not remove every unnecessary identifier: insurance pages include policy number; pay/deferral forms contain bank, payroll and personal-field labels. Public claims use only dates, relevant amounts and operative clauses."
+    },
+    {
+      "id": "INT-S032",
+      "title": "Cheney Halliburton deferral election (original scan hosted by FactCheck)",
+      "url": "https://cdn.factcheck.org/UploadedFiles/Election_Form.pdf",
+      "document_date": "1998-12",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_deferral_election.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 56215,
+      "sha256": "0a959274e9a2b761b157e1594f252334a68b647ec7ae9b51fd1fcf45caa5f2f6",
+      "captured_utc": "2026-12-10T04:37:03.763655+00:00",
+      "pages": 1,
+      "publication_limit": "Keep original private to research workspace. Do not publish complete financial scans. Existing redactions do not remove every unnecessary identifier: insurance pages include policy number; pay/deferral forms contain bank, payroll and personal-field labels. Public claims use only dates, relevant amounts and operative clauses."
+    },
+    {
+      "id": "INT-S033",
+      "title": "Cheney January 2 2001 Halliburton pay statement (original scan hosted by FactCheck)",
+      "url": "https://cdn.factcheck.org/UploadedFiles/Cheney_Jan_2_Pay_Statement.pdf",
+      "document_date": "2001-01-02",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_pay_jan2.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 23613,
+      "sha256": "f59e4f0919947e7bdf03bc214eccf133474b4840023ca30c890a12d6b8c03da3",
+      "captured_utc": "2026-12-10T04:37:06.771786+00:00",
+      "pages": 1,
+      "publication_limit": "Keep original private to research workspace. Do not publish complete financial scans. Existing redactions do not remove every unnecessary identifier: insurance pages include policy number; pay/deferral forms contain bank, payroll and personal-field labels. Public claims use only dates, relevant amounts and operative clauses."
+    },
+    {
+      "id": "INT-S034",
+      "title": "Cheney January 18 2001 Halliburton pay statement (original scan hosted by FactCheck)",
+      "url": "https://cdn.factcheck.org/UploadedFiles/Cheney_Jan_18_Pay_Statement.pdf",
+      "document_date": "2001-01-18",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cheney_pay_jan18.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 25275,
+      "sha256": "53972b2d522222403ea60169fc31f2ddfc12c3eeb3806d0fb109cd4621217a63",
+      "captured_utc": "2026-12-10T04:37:06.775543+00:00",
+      "pages": 1,
+      "publication_limit": "Keep original private to research workspace. Do not publish complete financial scans. Existing redactions do not remove every unnecessary identifier: insurance pages include policy number; pay/deferral forms contain bank, payroll and personal-field labels. Public claims use only dates, relevant amounts and operative clauses."
+    },
+    {
+      "id": "INT-S035",
+      "title": "CRS Jack Maskell memorandum on official stock options and deferred compensation",
+      "url": "https://cdn.factcheck.org/UploadedFiles/CRS_on_Financial_Ties.pdf",
+      "document_date": "2003-09-22",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/crs_financial_ties.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1156551,
+      "sha256": "e8b80520a549757cc4fae91661f4bc4d815c1a07e722185fe11e14b912174fbc",
+      "captured_utc": "2026-12-10T04:37:06.987163+00:00",
+      "pages": 7
+    },
+    {
+      "id": "INT-S036",
+      "title": "Iraq Inquiry Executive Summary",
+      "url": "https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf",
+      "document_date": "2016-07-06",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/iraq_inquiry_summary.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 5167203,
+      "sha256": "3788bff8f9a591fcb640975d1e1d19e56ba4b43deebe7ac46eb7c6358c180109",
+      "captured_utc": "2026-12-10T04:37:09.605795+00:00",
+      "pages": 150
+    },
+    {
+      "id": "INT-S037",
+      "title": "DoD Inspector General 07-INTEL-04 declassified report, original via National Security Archive",
+      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB456/docs/specialPlans_47.pdf",
+      "document_date": "2007-02-09",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/dodig_feith2007.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 5107407,
+      "sha256": "ff048f3dd6d1fbc21d3ae03af6731401c9b58346f675e6af4f69819c1e5d620e",
+      "captured_utc": "2026-12-10T04:39:41.026040+00:00",
+      "pages": 121
+    },
+    {
+      "id": "INT-S038",
+      "title": "DoD Rumsfeld release containing Halliburton talking points June 1 2004",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Special_Collection/Donald_Rumsfeld_Snowflakes_Litigation_Release/11-L-0559_Thirteenth_Release_Bates_46866-47365.pdf",
+      "document_date": "2004-06-01",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/extracted/dod_halliburton_talkingpoints.web.txt",
+      "original_capture_error": "HTTP Error 403: Forbidden",
+      "sha256": "a9d8ed7f48b8bd4bb534b27a77f7ca1b77487f20ce703c6c5e09fa05eecaf16f",
+      "bytes": 4394,
+      "capture_kind": "retrieved_text_excerpt_via_web_tool_not_original_binary",
+      "captured_utc": "2026-12-10T04:42:27.095398+00:00",
+      "locator": "PDF p38, Bates11-L-0559/OSD/46903; relevant web lines910-945"
+    },
+    {
+      "id": "INT-S040",
+      "title": "Army RIO award and justification records released via Judicial Watch",
+      "url": "https://www.judicialwatch.org/archive/2004/kbr.pdf",
+      "document_date": "2003-02-28",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/rio_award2003.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "bytes": 5362361,
+      "sha256": "84dab09dd01e207ff666ccf8e7326991d674a18df587c14c252c2cd02e993f56",
+      "captured_utc": "2026-12-10T04:37:10.651375+00:00",
+      "pages": 117
+    },
+    {
+      "id": "INT-S041",
+      "title": "House Government Reform hearings March11 June15 July22 2004, serial108-213",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-108hhrg96407/html/CHRG-108hhrg96407.htm",
+      "document_date": "2004",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/house_contract_hearings2004.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 749705,
+      "sha256": "f19b1471b7129d5c7b9e543ac8cdd7e9d18bfeb5e743599053a0731614bcd208",
+      "captured_utc": "2026-12-10T04:39:41.507105+00:00"
+    },
+    {
+      "id": "INT-S043",
+      "title": "United Defense 2003 proxy",
+      "url": "https://www.sec.gov/Archives/edgar/data/1051719/000095013303001494/w85406def14a.htm",
+      "document_date": "2003-04-24",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/united_defense2003proxy.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 163641,
+      "sha256": "19f56648b7aed311544d1e06c6b62a52e059e75521bfbb06009e4935abd4be51",
+      "captured_utc": "2026-12-10T04:39:47.104060+00:00"
+    },
+    {
+      "id": "INT-S044",
+      "title": "United Defense 2002 Form10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1051719/000095013303000789/w84472e10vk.htm",
+      "document_date": "2003",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/united_defense2002_10k.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 907361,
+      "sha256": "d0f9b2525be53fd3315b91004864d2579e49fa55073e4dfc86c8ac8796af58b7",
+      "captured_utc": "2026-12-10T04:39:46.078260+00:00"
+    },
+    {
+      "id": "INT-S045",
+      "title": "U.S. Army: LOGCAP III task order continues support in Iraq",
+      "url": "https://www.army.mil/article-amp/38607/logcap_iii_task_order_continues_support_in_iraq",
+      "document_date": "2010-05-04",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/army_logcap_history2010.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 57374,
+      "sha256": "7edae975730e3ce57dc258b1ac13f1c5bf613f25220a968ac6546bc7720536fb",
+      "captured_utc": "2026-12-10T04:50:03.523756+00:00"
+    },
+    {
+      "id": "INT-S046",
+      "title": "Gilead announces Rumsfeld departure and Denny chair appointment",
+      "url": "https://www.gilead.com/news/news-details/2001/gilead-board-of-directors-appoints-james-m-denny-as-chairman",
+      "document_date": "2001-01-22",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/gilead_rumsfeld_departure2001.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 94606,
+      "sha256": "e193d11dec818ed3e4b25e72aff38658e37316d38713b50e3d2cb51d12a3f316",
+      "captured_utc": "2026-12-10T04:58:21.151734+00:00"
+    },
+    {
+      "id": "INT-S047",
+      "title": "Gilead FY2006 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000119312507041203/d10k.htm",
+      "document_date": "2007-02-28",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/gilead2006_10k.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 1478864,
+      "sha256": "a2ac1e0bfa0c734571b9aad96170beec2b469fafe589b23a86a67b33bdcbc912",
+      "captured_utc": "2026-12-10T04:58:22.545062+00:00"
+    },
+    {
+      "id": "INT-S048",
+      "title": "Center for Public Integrity: Investing in war, including Carlyle spokesman account of Bush role",
+      "url": "https://publicintegrity.org/national-security/investing-in-war/",
+      "document_date": "2004-11-18",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/cpi_carlyle_bush2004.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 211159,
+      "sha256": "1ca9af4ca382b0c454de5c1dba7f10ec16e11196a3b055a78e8f5c9c133a3447",
+      "captured_utc": "2026-12-10T04:58:21.056433+00:00",
+      "source_type": "Secondary reporting with company-spokesman attribution; no original advisory contract."
+    },
+    {
+      "id": "INT-S049",
+      "title": "DoD General Counsel March 8 2004 Tamiflu memorandum, release bundle",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Special_Collection/Donald_Rumsfeld_Snowflakes_Litigation_Release/11-L-0559_Seventh_Release_Bates_22523-23522.pdf",
+      "document_date": "2004-03-08",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/rumsfeld_tamiflu2004_web_excerpt.txt",
+      "bytes": 1547,
+      "sha256": "f510d25d6203c1d30543ada88792aca34297a8bec66ccff055c0513c06359ef3",
+      "capture_type": "web_search_text_excerpt",
+      "capture_limit": "PDF download blocked by HTTP 403. Search text of the official memorandum is captured, not the full PDF.",
+      "locator": "PDF page 408, memorandum dated March 8, 2004",
+      "captured_utc": "2026-12-10T05:00:07.393871+00:00"
+    },
+    {
+      "id": "INT-S050",
+      "title": "Gilead 2001 proxy",
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000091205701508145/a2042936zdef14a.txt",
+      "document_date": "2001-04-11",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/war_interests/originals/gilead2001proxy.txt",
+      "http_status": 200,
+      "content_type": "text/plain",
+      "bytes": 144760,
+      "sha256": "b9309cc451a892b4cb205b3cc3c1cc2e2343bc6eccbc2b1aabc5eac2e87c3bf4",
+      "captured_utc": "2026-12-10T04:58:22.472238+00:00"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Richard B. Cheney",
+      "to": "Halliburton Company",
+      "type": "held_role",
+      "period": "1995-10–2000-08-16",
+      "claim_ids": [
+        "INT-C001"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Halliburton Company",
+      "to": "Richard B. Cheney",
+      "type": "paid_prewar_compensation",
+      "period": "2000–2001-01-18",
+      "claim_ids": [
+        "INT-C002",
+        "INT-C005",
+        "INT-C007",
+        "INT-C008"
+      ],
+      "limits": "Overlapping income measures must not be added."
+    },
+    {
+      "from": "Halliburton Company",
+      "to": "Richard B. Cheney",
+      "type": "paid_fixed_deferred_compensation",
+      "period": "2002–2005",
+      "claim_ids": [
+        "INT-C010",
+        "INT-C011",
+        "INT-C012",
+        "INT-C013"
+      ],
+      "limits": "Compensation earned in 1999; not computed from wartime profits."
+    },
+    {
+      "from": "Richard B. and Lynne V. Cheney",
+      "to": "Gift Administration Agreement",
+      "type": "assigned_option_economic_proceeds",
+      "period": "2001-01-18",
+      "claim_ids": [
+        "INT-C016",
+        "INT-C017",
+        "INT-C021"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Gift Administration Agreement",
+      "to": "University of Wyoming",
+      "type": "designated_charitable_beneficiary",
+      "period": "2001 onward",
+      "claim_ids": [
+        "INT-C018"
+      ],
+      "limits": "Contractual allocation; not an independently audited cash distribution."
+    },
+    {
+      "from": "Gift Administration Agreement",
+      "to": "George Washington University Medical Faculty Associates",
+      "type": "designated_charitable_beneficiary",
+      "period": "2001 onward",
+      "claim_ids": [
+        "INT-C019"
+      ],
+      "limits": "Contractual allocation; not an independently audited cash distribution."
+    },
+    {
+      "from": "Gift Administration Agreement",
+      "to": "Capital Partners for Education",
+      "type": "designated_charitable_beneficiary",
+      "period": "2001 onward",
+      "claim_ids": [
+        "INT-C020"
+      ],
+      "limits": "Contractual allocation; not an independently audited cash distribution."
+    },
+    {
+      "from": "American International Specialty Lines Insurance Company",
+      "to": "Richard B. Cheney",
+      "type": "insured_deferred_income_obligation",
+      "period": "2001-01-20–2005-01-20",
+      "claim_ids": [
+        "INT-C024",
+        "INT-C025"
+      ],
+      "limits": "Coverage conditions and exclusions apply."
+    },
+    {
+      "from": "Lynne V. Cheney",
+      "to": "Lockheed Martin Corporation",
+      "type": "held_board_role",
+      "period": "1995–2001-01-05",
+      "claim_ids": [
+        "INT-C030"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Lynne V. Cheney",
+      "to": "Gift Administration Agreement",
+      "type": "assigned_lockheed_option_proceeds",
+      "period": "2001-01-18",
+      "claim_ids": [
+        "INT-C032"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "David J. Lesar",
+      "to": "Halliburton Company",
+      "type": "held_role",
+      "period": "from2000-08-16",
+      "claim_ids": [
+        "INT-C001"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Halliburton Company",
+      "to": "David J. Lesar",
+      "type": "reported_executive_compensation",
+      "period": "2003–2006",
+      "claim_ids": [
+        "INT-C033",
+        "INT-C034",
+        "INT-C038",
+        "INT-C039",
+        "INT-C040",
+        "INT-C041"
+      ],
+      "limits": "Cash, accounting and equity measures overlap; no Iraq-only attribution."
+    },
+    {
+      "from": "Robert R. Harl",
+      "to": "Kellogg Brown & Root, Inc.",
+      "type": "held_role",
+      "period": "1998–2003observed",
+      "claim_ids": [
+        "INT-C035"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Halliburton Company",
+      "to": "Robert R. Harl",
+      "type": "reported_executive_compensation",
+      "period": "2003",
+      "claim_ids": [
+        "INT-C036"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Frank C. Carlucci",
+      "to": "The Carlyle Group",
+      "type": "held_role",
+      "period": "1989 onward",
+      "claim_ids": [
+        "INT-C042"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "James A. Baker III",
+      "to": "The Carlyle Group",
+      "type": "held_partner_role",
+      "period": "from1993",
+      "claim_ids": [
+        "INT-C043"
+      ],
+      "limits": "Individual compensation is not disclosed in the reviewed source."
+    },
+    {
+      "from": "Frank C. Carlucci",
+      "to": "United Defense Industries, Inc.",
+      "type": "held_disclosed_shares",
+      "period": "2001–2003",
+      "claim_ids": [
+        "INT-C044"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Frank C. Carlucci",
+      "to": "Carlyle-UDLP Partners, L.P.",
+      "type": "held_indirect_investment_interest",
+      "period": "2001–2003",
+      "claim_ids": [
+        "INT-C045"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Carlyle-UDLP Partners, L.P.",
+      "to": "Iron Horse Investors, L.L.C.",
+      "type": "investment_membership_chain",
+      "period": "2001",
+      "claim_ids": [
+        "INT-C045",
+        "INT-C046"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "TCG Holdings, L.L.C.",
+      "to": "TC Group, L.L.C.",
+      "type": "controlled_manager",
+      "period": "2001",
+      "claim_ids": [
+        "INT-C046"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Iron Horse Investors, L.L.C.",
+      "to": "United Defense Industries, Inc.",
+      "type": "held_controlling_investment",
+      "period": "2001",
+      "claim_ids": [
+        "INT-C046"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "United Defense Industries, Inc.",
+      "to": "shareholders of record",
+      "type": "paid_recapitalization_dividends",
+      "period": "2001",
+      "claim_ids": [
+        "INT-C047",
+        "INT-C048"
+      ],
+      "limits": "No individual allocation is established in this receipt set."
+    },
+    {
+      "from": "United Defense Industries, Inc.",
+      "to": "The Carlyle Group",
+      "type": "paid_management_fee",
+      "period": "2004-03",
+      "claim_ids": [
+        "INT-C051"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "The Carlyle Group",
+      "to": "United Defense Industries, Inc.",
+      "type": "completed_fund_equity_exit",
+      "period": "2004-04-30",
+      "claim_ids": [
+        "INT-C050"
+      ],
+      "limits": "The fund exit did not necessarily extinguish directors’ individual shareholdings."
+    },
+    {
+      "from": "Dov S. Zakheim",
+      "to": "U.S. Department of Defense",
+      "type": "held_comptroller_role",
+      "period": "2001-05–2004-04",
+      "claim_ids": [
+        "INT-C053"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Dov S. Zakheim",
+      "to": "Booz Allen Hamilton",
+      "type": "subsequent_employment",
+      "period": "2004-05–2010-07",
+      "claim_ids": [
+        "INT-C053"
+      ],
+      "limits": "Compensation and contract intervention are not established."
+    },
+    {
+      "from": "Army Field Support Command",
+      "to": "Kellogg Brown & Root",
+      "type": "issued_out_of_scope_planning_task",
+      "period": "2002",
+      "claim_ids": [
+        "INT-C055"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "KBR planning assignment",
+      "to": "KBR RIO sole-source award",
+      "type": "created_incumbent_advantage",
+      "period": "2002–2003",
+      "claim_ids": [
+        "INT-C056"
+      ],
+      "limits": "Documented procurement causation; not proof that war was initiated for a private payoff."
+    },
+    {
+      "from": "Army Corps of Engineers",
+      "to": "Kellogg Brown & Root",
+      "type": "awarded_sole_source_RIO",
+      "period": "2003",
+      "claim_ids": [
+        "INT-C057",
+        "INT-C058"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Bunnatine H. Greenhouse",
+      "to": "RIO procurement",
+      "type": "made_contemporaneous_objection",
+      "period": "2003",
+      "claim_ids": [
+        "INT-C057",
+        "INT-C059"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. Army Corps of Engineers",
+      "to": "Bunnatine H. Greenhouse",
+      "type": "reported_employment_settlement",
+      "period": "2011",
+      "claim_ids": [
+        "INT-C061"
+      ],
+      "limits": "Counsel’s report, not an original settlement order or contract-fraud verdict."
+    },
+    {
+      "from": "March 5 2003 RIO email",
+      "to": "Vice President’s office",
+      "type": "reported_coordination",
+      "period": "2003-03-05",
+      "claim_ids": [
+        "INT-C062",
+        "INT-C063",
+        "INT-C064"
+      ],
+      "limits": "The meaning and personal Vice Presidential notice are contested; not proof of award direction."
+    },
+    {
+      "from": "Paul Wolfowitz",
+      "to": "Iraq military action",
+      "type": "advocated_in_post9_11_deliberations",
+      "period": "2001-09",
+      "claim_ids": [
+        "INT-C065"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Donald Rumsfeld",
+      "to": "Iraq military action",
+      "type": "raised_in_post9_11_deliberations",
+      "period": "2001-09",
+      "claim_ids": [
+        "INT-C065"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "George W. Bush",
+      "to": "Afghanistan military action",
+      "type": "selected_immediate_priority",
+      "period": "2001-09",
+      "claim_ids": [
+        "INT-C065"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Office of the Under Secretary of Defense for Policy",
+      "to": "senior decisionmakers",
+      "type": "disseminated_inappropriate_alternative_assessments",
+      "period": "2001–2003",
+      "claim_ids": [
+        "INT-C068"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Senate Intelligence Committee",
+      "to": "Bush/Cheney WMD-to-terrorists statements",
+      "type": "found_contradicted_by_intelligence",
+      "period": "2008",
+      "claim_ids": [
+        "INT-C070"
+      ],
+      "limits": "A majority finding with minority views; not a financial-motive finding."
+    },
+    {
+      "from": "Tony Blair",
+      "to": "George W. Bush",
+      "type": "communicated_prewar_commitment",
+      "period": "2002-07-28",
+      "claim_ids": [
+        "INT-C073"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Brown & Root",
+      "to": "LOGCAP I",
+      "type": "held_contract",
+      "period": "1992–1997",
+      "claim_ids": [
+        "INT-C075"
+      ],
+      "limits": "Historical Army chronology."
+    },
+    {
+      "from": "DynCorp",
+      "to": "LOGCAP II",
+      "type": "held_contract",
+      "period": "1997–2001",
+      "claim_ids": [
+        "INT-C075"
+      ],
+      "limits": "Historical Army chronology."
+    },
+    {
+      "from": "Kellogg Brown & Root",
+      "to": "LOGCAP III",
+      "type": "won_competitive_contract",
+      "period": "2001-12",
+      "claim_ids": [
+        "INT-C075",
+        "INT-C054"
+      ],
+      "limits": "Competitive LOGCAP III award, distinct from the sole-source RIO contract."
+    },
+    {
+      "to": "Gilead Sciences, Inc.",
+      "type": "served_as_director_and_chair",
+      "period": "1988–January 2001",
+      "claim_ids": [
+        "INT-C076"
+      ],
+      "limits": "Board departure preceded 9/11.",
+      "from": "Donald H. Rumsfeld"
+    },
+    {
+      "to": "Gilead Sciences, Inc.",
+      "type": "retained_financial_interest",
+      "period": "2004-03-08",
+      "claim_ids": [
+        "INT-C077"
+      ],
+      "limits": "Personal share quantity and realized gains not established.",
+      "from": "Donald H. Rumsfeld"
+    },
+    {
+      "to": "Donald H. Rumsfeld",
+      "type": "specified_recusal_duties",
+      "period": "2004-03-08",
+      "claim_ids": [
+        "INT-C077",
+        "INT-C078"
+      ],
+      "limits": "Legal advice, not proof of either compliance or violation in every later decision.",
+      "from": "DoD General Counsel"
+    },
+    {
+      "to": "Gilead Sciences, Inc.",
+      "type": "paid_royalties_recognized_as_revenue",
+      "period": "2004–2006",
+      "claim_ids": [
+        "INT-C079",
+        "INT-C080",
+        "INT-C081"
+      ],
+      "limits": "Corporate revenue; no attribution of those dollar amounts to Rumsfeld.",
+      "from": "Roche"
+    },
+    {
+      "to": "The Carlyle Group",
+      "type": "served_as_adviser",
+      "period": "1998–October 2003",
+      "claim_ids": [
+        "INT-C082"
+      ],
+      "limits": "Company-spokesman account reported by CPI; personal compensation undisclosed.",
+      "from": "George H. W. Bush"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "INT-G001",
+      "issue": "Complete Cheney 2001 compensation",
+      "needed": "Original May 15, 2002 SF-278 and payment records for the separately reported $57,719 senior-executive deferred payout, including the payment date.",
+      "reason": "The original January 2 and January 18 payroll statements verify the elective installment and bonus only. Contemporary reporting cites $205,298 total deferred pay ($147,579 plus $57,719); a complete in-office total requires reconciliation."
+    },
+    {
+      "id": "INT-G002",
+      "issue": "Gift implementation and tax neutrality",
+      "needed": "Administrator exercise and sale ledgers, detailed original Schedule A, charity receipts and the calculations implementing the 2005 tax true-ups.",
+      "reason": "The signed agreement and issuer filing corroborate the assignment. Subsequent cash transfers and tax neutrality have not been independently audited."
+    },
+    {
+      "id": "INT-G003",
+      "issue": "Lynne Cheney’s Lockheed benefits",
+      "needed": "Personal retirement and distribution records, and 2000–2001 disclosures showing the number, strike prices and disposition of Lockheed options.",
+      "reason": "Board resignation and the gift-company listing are verified; a general director retainer policy is not an individual pay statement."
+    },
+    {
+      "id": "INT-G004",
+      "issue": "Individual Carlyle benefits",
+      "needed": "George H. W. Bush’s advisory contract and fees, James Baker’s partnership interest and distributions, and Frank Carlucci’s Carlyle-UDLP/TCG Holdings percentages and distribution ledgers.",
+      "reason": "An advisory role is not ownership, and a fund-level gain is not cash received by every public figure. The Bush role is attributed to Carlyle’s spokesman through contemporary reporting; no original contract was retrieved."
+    },
+    {
+      "id": "INT-G005",
+      "issue": "United Defense final IPO cash",
+      "needed": "Final priced December 2001 prospectus, underwriter closing statement and fund distribution ledger.",
+      "reason": "Preliminary S-1/A assumptions remain preliminary. The 2002 Form 10-K confirms trading and dividends but not every individual’s IPO proceeds."
+    },
+    {
+      "id": "INT-G006",
+      "issue": "Rumsfeld’s personal Gilead and defense-related realizations",
+      "needed": "Original corresponding annual financial disclosures, share quantities, actual sale proceeds, divestiture certificates and dated recusals or participation records.",
+      "reason": "The company confirms his prior chair role, and DoD counsel confirms retained Gilead interests and recusal duties in March 2004. Gilead’s corporate Tamiflu royalties are not Rumsfeld’s personal receipts or Iraq-war payments."
+    },
+    {
+      "id": "INT-G007",
+      "issue": "Zakheim employment benefit bridge",
+      "needed": "Booz Allen employment agreement, compensation, negotiation dates, recusal and postemployment reviews, and any specific award involvement.",
+      "reason": "The next-month revolving-door chronology is supported. An illegal quid pro quo is not established."
+    },
+    {
+      "id": "INT-G008",
+      "issue": "Vice Presidential and Mobbs communications",
+      "needed": "Original March 5, 2003 email with headers and attachments, October 2002 Mobbs memorandum, deputies-meeting records, Libby communications and final independent investigative disposition.",
+      "reason": "The Judicial Watch email URL returned 404. DoD’s reproduction and the hearing record are captured. The June 1 language about personal notice and later denials need reconciliation."
+    },
+    {
+      "id": "INT-G009",
+      "issue": "Greenhouse final case records",
+      "needed": "Executed 2011 settlement, court disposition and final DoD Inspector General procurement investigation report.",
+      "reason": "The original signed objection is verified and counsel reports the settlement. The executed settlement and a final procurement-fraud judgment were not retrieved."
+    },
+    {
+      "id": "INT-G010",
+      "issue": "Intent to initiate war for private profit",
+      "needed": "Contemporaneous communications or a cumulative evidentiary chain linking an identified expected private payoff, the decision maker’s knowledge, intervention and beneficiary, tested against alternative explanations.",
+      "reason": "War advocacy, defective procurement and overstated intelligence are documented. The financial-motive bridge remains incomplete. These contract records do not support an edge alleging that the roster figures financed or planned 9/11."
+    },
+    {
+      "id": "INT-G011",
+      "issue": "Earlier LOGCAP contracting files",
+      "needed": "Original 1992 outsourcing-study solicitation and award, and original LOGCAP I and II award files if deeper attribution is pursued.",
+      "reason": "Army history verifies Brown & Root in 1992, DynCorp in 1997 and the competitive KBR award in 2001. The earlier study must not be mislabeled as the 2003 RIO award."
+    },
+    {
+      "id": "INT-G012",
+      "issue": "Carlyle and Kuwait debt proposal",
+      "needed": "Original 2004 consortium proposal, authorizations, recusal letters and executed contracts or payment evidence before promoting a Baker conflict or receipt claim.",
+      "reason": "Contemporary reporting describes a proposal and disputed Carlyle authorization or withdrawal; executed personal profit was not verified."
+    }
+  ]
+}

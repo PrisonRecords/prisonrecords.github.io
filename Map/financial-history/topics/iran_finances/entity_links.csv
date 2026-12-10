@@ -1,0 +1,36 @@
+from,to,type,period,claim_ids,limits
+Donald J. Trump,U.S. Central Command,directed_operation,2026-02-28,IRN-C001,
+U.S. Department of Defense,Operation Epic Fury,estimated_government_cost,through2026-09-30,IRN-C003;IRN-C005,No personal ownership of government funds implied.
+Marco Rubio,Regional foreign military sales,emergency_transfer_authority,2026-05,IRN-C007,
+U.S. Department of Defense,Raytheon,undefinitized_munitions_contracts,2026 Q3–Q4,IRN-C008;IRN-C009;IRN-C010;IRN-C011,Potential values; multi-year and not exclusively Iran-earmarked.
+U.S. Air Force,Tandem Defense LLC,issuer_reported_competitive_idiq_award,2026–mid2028,IRN-C013,Ceiling only; task-order payments unresolved.
+Unnamed defense prime contractor,Agile Autonomy LLC,issuer_reported_purchase_order,reported2026-08-17,IRN-C014,Prime not named; no separate cash payment established.
+Aureus Greenway Holdings Inc.,Powerus Corporation,legal_name_change,2026-10-01,IRN-C015,
+Powerus Corporation,Autonomous Power Corporation,wholly_owned_subsidiary,from2026-10-01,IRN-C015,
+Autonomous Power Corporation,Tandem Defense LLC,wholly_owned_subsidiary,reported2026-03-09,IRN-C016,
+Autonomous Power Corporation,Agile Autonomy LLC,wholly_owned_subsidiary,reported2026-03-09,IRN-C016,
+Autonomous Power Corporation,"Kaizen Aerospace, Inc.",wholly_owned_subsidiary,reported2026-03-09,IRN-C016,
+Donald Trump Jr.,Dominari Holdings Inc.,reported_beneficial_common_share_ownership,proxy2026-10-28,IRN-C018,"1,398,414shares/5.55%; not a direct Powerus percentage."
+Donald Trump Jr.,Powerus transaction,issuer_announced_investor_connection,2026-03-09,IRN-C017,Economic percentage and investment vehicle allocation unresolved; no edge to President Trump.
+Eric Trump,Dominari Holdings Inc.,reported_beneficial_common_share_ownership,proxy2026-10-28,IRN-C019,"1,398,414shares/5.55%; not a direct Powerus percentage."
+Eric Trump,Powerus transaction,issuer_announced_investor_connection,2026-03-09,IRN-C017,Economic percentage and investment vehicle allocation unresolved; no edge to President Trump.
+Dominari Holdings Inc.,American Ventures Management LLC,90_percent_manager_equity,reported2026-10-28,IRN-C020,Manager equity is distinct from fund assets.
+Dominari Holdings Inc.,American Ventures IM LLC,90_percent_manager_equity,reported2026-10-28,IRN-C020,Manager equity is distinct from fund assets.
+American Ventures Management LLC,American Ventures LLC,manager,from2025-06-17,IRN-C020,
+American Ventures IM LLC,American Ventures LLC,investment_manager,from2025-06-17,IRN-C020,
+"American Ventures LLC, Series XVI AGH",Aureus Greenway Holdings Inc.,sold_common_shares,2026-03-09 to11,IRN-C021,"Gross vehicle proceeds, no proved personal distribution."
+Stephen A. Feinberg,"Cerberus Capital Management, L.P.",former_owner_divested,through2025-03-14,IRN-C022,
+Stephen A. Feinberg 2025 Equity Trust,"Cerberus Capital Management, L.P.",reported_controlling_interests,from2025-03-14,IRN-C022,Trust beneficial distributions not obtained.
+Stephen A. Feinberg,"Cerberus Capital Management, L.P.",paid_administrative_services_and_health_arrangement,continued2026,IRN-C023;IRN-C024,Fees/value unquantified; recusal obligations retained.
+Howard W. Lutnick,"Cantor Fitzgerald, L.P.",reported_divested_ownership,completed2025-10-06,IRN-C026,
+Brandon Lutnick,Purchaser trusts for CFGM voting shares,control,from2025-10-06,IRN-C026,
+Pete Hegseth,Defense Industrials Active ETF,disputed_uncompleted_purchase_inquiry,alleged2026-02,IRN-C027;IRN-C028;IRN-C029,Not an ownership or cash-gain edge; direct denial retained.
+Donald J. Trump,RTX Corporation,disclosed_unspecified_security_transaction,September2026,IRN-C030,"Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Donald J. Trump,General Dynamics Corporation,disclosed_unspecified_security_transaction,September2026,IRN-C031,"Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Donald J. Trump,The Boeing Company,disclosed_unspecified_security_transaction,September2026,IRN-C032,"Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Donald J. Trump,"Huntington Ingalls Industries, Inc.",disclosed_unspecified_security_transaction,September2026,IRN-C033,"Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Donald J. Trump,Northrop Grumman Corporation,disclosed_unspecified_security_transaction,September2026,IRN-C034,"Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Donald J. Trump,"L3Harris Technologies, Inc.",disclosed_unspecified_security_transaction,September2026,IRN-C035,"Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Donald J. Trump,Chevron Corporation,disclosed_unspecified_security_transaction,September2026,IRN-C036,"Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+Jared Kushner,Iran diplomatic negotiations,reported_negotiator,September2026,IRN-C037,Not Cabinet membership or an Affinity Partners payment.
+Steve Witkoff,Iran diplomatic negotiations,reported_negotiator,September2026,IRN-C037,

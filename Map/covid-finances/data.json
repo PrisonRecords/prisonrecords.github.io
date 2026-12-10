@@ -1,7 +1,7 @@
 {
   "title": "COVID-19 financial benefits and source receipts",
   "as_of": "2026-12-09",
-  "baseline_commit": "066e56ca21784f46735162008cda1912010f6717",
+  "baseline_commit": "e91cfe0061305a86ab51985ffaf8d4af700d8835",
   "scope": "Fauci personal finances and nine focal vaccine/treatment companies, with identified licensing and ownership partners",
   "claims": [
     {
@@ -265,7 +265,7 @@
       "document_date": "2026-07-24",
       "locator": "PDF pp 8,10; emailsNov 16 andNov 24 2020",
       "capture_sha256": "eddf51f11901124f041236b9c1afc623a2d3fabbfb0296143cf8e6cf547333e0",
-      "limits": "Emails document work on nomination. This record alone does not establish grant quid pro quo or identify the unnamed PI in 2026 OGC funding footnote.",
+      "limits": "Emails document work on nomination. This record alone does not establish grant quid pro quo or identify the unnamed PI in 2026 OGC funding footnote. Follow-up CF-C003–005 joins the named nominator to primary NIH grant records; it does not establish a quid pro quo.",
       "source_ids": [
         "FAUCI_SRC_Fauci_awards_release_2026_pdf"
       ],
@@ -339,14 +339,14 @@
       "currency": "USD",
       "period": "nomination_year",
       "financial_category": "agency_referenced_grant",
-      "status": "agency_assertion_unreconciled_to_grant_identifier",
+      "status": "agency_assertion_with_later_primary_grant_match",
       "source_id": "FAUCI_SRC_HHS_advisory_26_01_pdf",
       "source_url": "https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/advisory-opinion-26-01.pdf",
       "source_title": "HHS OGC Advisory Opinion 26-01",
       "document_date": "2026-08-25",
       "locator": "PDF p 1 footnote 1",
       "capture_sha256": "818de5b40c47b85a1d60b3ad56d6266d7f342ebffacfa0edaf3b1fd31c5be3c5",
-      "limits": "Grant identifier and name are absent in this footnote. Do not automatically label it a payment to Fauci or equate unnamed PI with Dinarello without a bridge.",
+      "limits": "The advisory opinion leaves its PI unnamed. NIH ExPORTER records independently identify Charles Dinarello as contact PI for 2R01AI015614-39A1 (FY2021 $378,524) and 5R01AI015614-40 (FY2022 $364,649), matching the opinion amounts. Identifying the unnamed PI as Dinarello remains an explicit record-join inference. Awards went to University of Colorado Denver, not his personal account. The project began in 1986; nomination did not establish control over grant decisions. See CF-C003–005.",
       "following_year_usd": 364649,
       "source_ids": [
         "FAUCI_SRC_HHS_advisory_26_01_pdf"
@@ -592,7 +592,7 @@
       "document_date": "2026-05-04",
       "locator": "PDF p 1, court headerDocument 45; argument pp 1–13",
       "capture_sha256": "9a5068777f550ae7e688fbd35059a2919e86577f63ab537ebfa15442fc30db5a",
-      "limits": "Brief is a party position, not a court finding. Current complete individual ledger was not obtained in this review.",
+      "limits": "Brief is a party position, not a court finding. Current complete individual ledger was not obtained in this review. Subsequent outcome: on September 4, 2026 the district court granted HHS summary judgment and upheld amount withholding under Exemption 4; CF-C001–002 preserve the opinion and its limits. The May brief is a litigant argument, not the final disposition.",
       "source_ids": [
         "FAUCI_SRC_NIH_royalty_FOIA_plaintiff_brief_2026_pdf"
       ],
@@ -8657,6 +8657,643 @@
       "document_date": "2026-02-24",
       "status": "reported in source",
       "source_class": "primary_government_record"
+    },
+    {
+      "id": "CF-C001",
+      "subject": "NIH inventor-payment disclosure",
+      "entity": "NIH inventor-payment disclosure",
+      "claim": "The district court granted HHS summary judgment and upheld withholding of individual inventor-award amounts under FOIA commercial-confidentiality analysis.",
+      "source_ids": [
+        "CF-S001"
+      ],
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_21-cv-02821/pdf/USCOURTS-dcd-1_21-cv-02821-1.pdf"
+      ],
+      "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_21-cv-02821/pdf/USCOURTS-dcd-1_21-cv-02821-1.pdf",
+      "source_title": "American Transparency v. HHS, D.D.C. 21-cv-02821, Document 49",
+      "document_date": "2026-09-04",
+      "locator": "pp. 3–10, especially pp. 7–10",
+      "period": "2026-09-04",
+      "category": "court_ruling",
+      "measure": "court_ruling",
+      "status": "district_court_final_opinion",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "This resolves the district-court merits issue. Appeal status has not been independently confirmed. It does not identify Fauci payments or adjudicate financial misconduct."
+    },
+    {
+      "id": "CF-C002",
+      "subject": "NIH inventor-payment disclosure",
+      "entity": "NIH inventor-payment disclosure",
+      "claim": "The court accepted NIH testimony estimating 70,000 redacted lines and 36,000 staff hours to separate awards that could not reveal licensee royalties.",
+      "source_ids": [
+        "CF-S001"
+      ],
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_21-cv-02821/pdf/USCOURTS-dcd-1_21-cv-02821-1.pdf"
+      ],
+      "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_21-cv-02821/pdf/USCOURTS-dcd-1_21-cv-02821-1.pdf",
+      "source_title": "American Transparency v. HHS, D.D.C. 21-cv-02821, Document 49",
+      "document_date": "2026-09-04",
+      "locator": "p. 7",
+      "period": "2026-09-04",
+      "category": "disclosure_barrier",
+      "measure": "disclosure_barrier",
+      "status": "court_accepted_agency_estimate",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "These are review-burden estimates, not payment amounts. The court held further segregation unreasonably burdensome."
+    },
+    {
+      "id": "CF-C003",
+      "subject": "Charles Dinarello / University of Colorado Denver",
+      "entity": "Charles Dinarello / University of Colorado Denver",
+      "claim": "NIH FY2021 data lists Dinarello as contact PI for 2R01AI015614-39A1; NIAID funded $378,524, comprising $250,046 direct and $128,478 indirect costs.",
+      "source_ids": [
+        "CF-SNIH2021"
+      ],
+      "source_urls": [
+        "https://reporter.nih.gov/exporter/projects/download/2021"
+      ],
+      "source_url": "https://reporter.nih.gov/exporter/projects/download/2021",
+      "source_title": "NIH ExPORTER FY2021 project dataset",
+      "document_date": "FY2021 annual dataset",
+      "locator": "RePORTER_PRJ_C_FY2021.csv; APPLICATION_ID 10366945; award notice 2021-09-21",
+      "period": "FY2021",
+      "category": "research_grant",
+      "measure": "research_grant",
+      "status": "documented",
+      "amount": 378524,
+      "financial_amount_usd": 378524,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "Institutional research award, not Dinarello personal take-home or a payment to Fauci. Project start 1986-12-01; support year 39."
+    },
+    {
+      "id": "CF-C004",
+      "subject": "Charles Dinarello / University of Colorado Denver",
+      "entity": "Charles Dinarello / University of Colorado Denver",
+      "claim": "NIH FY2022 data lists Dinarello as contact PI for 5R01AI015614-40; NIAID funded $364,649, comprising $250,046 direct and $114,603 indirect costs.",
+      "source_ids": [
+        "CF-SNIH2022"
+      ],
+      "source_urls": [
+        "https://reporter.nih.gov/exporter/projects/download/2022"
+      ],
+      "source_url": "https://reporter.nih.gov/exporter/projects/download/2022",
+      "source_title": "NIH ExPORTER FY2022 project dataset",
+      "document_date": "FY2022 annual dataset",
+      "locator": "RePORTER_PRJ_C_FY2022.csv; APPLICATION_ID 10492671; award notice 2022-08-15",
+      "period": "FY2022",
+      "category": "research_grant",
+      "measure": "research_grant",
+      "status": "documented",
+      "amount": 364649,
+      "financial_amount_usd": 364649,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "Continuation of the same long-running university project; award amount is not personal income or evidence of a grant-for-nomination exchange."
+    },
+    {
+      "id": "CF-C005",
+      "subject": "Anthony Fauci / Charles Dinarello",
+      "entity": "Anthony Fauci / Charles Dinarello",
+      "claim": "The two NIH grant amounts exactly match the unnamed PI amounts in HHS Advisory 26-01. Released November 2020 emails independently name Dinarello as the prize nominator.",
+      "source_ids": [
+        "CF-SNIH2021",
+        "CF-SNIH2022",
+        "FAUCI_SRC_HHS_advisory_26_01_pdf",
+        "FAUCI_SRC_Fauci_awards_release_2026_pdf"
+      ],
+      "source_urls": [
+        "https://reporter.nih.gov/exporter/projects/download/2021",
+        "https://reporter.nih.gov/exporter/projects/download/2022",
+        "https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/advisory-opinion-26-01.pdf",
+        "https://www.paul.senate.gov/wp-content/uploads/2026/07/7.24.2026_Fauci-Awards_FINAL_REDACTED.pdf"
+      ],
+      "source_url": "https://reporter.nih.gov/exporter/projects/download/2021",
+      "source_title": "NIH ExPORTER FY2021 project dataset",
+      "document_date": "FY2021 annual dataset",
+      "locator": "NIH application IDs 10366945 and 10492671; HHS p. 1 n.1; award correspondence PDF pp. 8–10",
+      "period": "2020–2022; reviewed 2026",
+      "category": "cross_record_identity_and_funding",
+      "measure": "cross_record_identity_and_funding",
+      "status": "corroborated_record_join_with_inference",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "The funded-nominator relationship is directly corroborated. Identifying him as the advisory’s unnamed PI remains an inference. November 2020 falls in FY2021; the grant notice itself is dated September 2021. No quid pro quo or Fauci grant decision is shown."
+    },
+    {
+      "id": "CF-C006",
+      "subject": "Moncef Slaoui / Advanced Decision Vectors LLC",
+      "entity": "Moncef Slaoui / Advanced Decision Vectors LLC",
+      "claim": "HHS procured Slaoui through a contractor and stated he was not a federal employee, could not award federal contracts or grants, and was governed by contract/FAR ethics terms.",
+      "source_ids": [
+        "CF-S002"
+      ],
+      "source_urls": [
+        "https://www.warren.senate.gov/wp-content/uploads/media/doc/July%2030%20HHS%20Letter%20to%20Sen%20Warren.pdf"
+      ],
+      "source_url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/July%2030%20HHS%20Letter%20to%20Sen%20Warren.pdf",
+      "source_title": "HHS July 30, 2020 response to Senator Warren, including OGC explanation",
+      "document_date": "2020-07-30",
+      "locator": "pp. 3–4, OGC enclosure",
+      "period": "2020-07-30",
+      "category": "consulting_and_decision_authority",
+      "measure": "consulting_and_decision_authority",
+      "status": "official_agency_explanation",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "The letter uses “Advance Decision Vectors”; congressional records identify Advanced Decision Vectors LLC. Advisory influence can exist without contracting-officer authority."
+    },
+    {
+      "id": "CF-C007",
+      "subject": "Moncef Slaoui",
+      "entity": "Moncef Slaoui",
+      "claim": "His signed disclosure lists GSK, Moderna and Lonza in the securities appendix and six board/advisory affiliations in the separate appendix.",
+      "source_ids": [
+        "CF-S003"
+      ],
+      "source_urls": [
+        "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/HHS%20NDA_FE_Dr.%20Slaoui_05.18.2020.pdf"
+      ],
+      "source_url": "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/HHS%20NDA_FE_Dr.%20Slaoui_05.18.2020.pdf",
+      "source_title": "Moncef Slaoui financial holdings and nondisclosure statement with contract addendum",
+      "document_date": "2020-05-16",
+      "locator": "PDF pp. 4–5, appendices A–B",
+      "period": "2020-05",
+      "category": "disclosed_interests",
+      "measure": "disclosed_interests",
+      "status": "documented",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "A dated initial disclosure, not proof that each position was retained throughout service; later divestiture/resignation records must also be read."
+    },
+    {
+      "id": "CF-C008",
+      "subject": "Moncef Slaoui",
+      "entity": "Moncef Slaoui",
+      "claim": "The addendum calculates an NIH donation using a pharmaceutical-index-relative formula and permits testamentary donation after the last death of the employee and spouse. It excludes vested/unvested options and unvested/restricted securities from that agreement.",
+      "source_ids": [
+        "CF-S003"
+      ],
+      "source_urls": [
+        "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/HHS%20NDA_FE_Dr.%20Slaoui_05.18.2020.pdf"
+      ],
+      "source_url": "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/HHS%20NDA_FE_Dr.%20Slaoui_05.18.2020.pdf",
+      "source_title": "Moncef Slaoui financial holdings and nondisclosure statement with contract addendum",
+      "document_date": "2020-05-16",
+      "locator": "PDF pp. 2–3, sections 2(b), 2(c), 3 and 4; page 3 visually verified",
+      "period": "2020-05",
+      "category": "conflict_mitigation_terms",
+      "measure": "conflict_mitigation_terms",
+      "status": "executed_terms",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "This documents the terms and retained exposure; the actual closeout calculation, donation and personal gains were not obtained."
+    },
+    {
+      "id": "CF-C009",
+      "subject": "Moncef Slaoui / Moderna",
+      "entity": "Moncef Slaoui / Moderna",
+      "claim": "Moderna’s SEC-filed announcement dates Slaoui’s board resignation to May 15, 2020, upon appointment to Operation Warp Speed; he joined the board in 2017.",
+      "source_ids": [
+        "CF-S004"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1682852/000119312520143814/d924269dex991.htm"
+      ],
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312520143814/d924269dex991.htm",
+      "source_title": "Moderna SEC-filed announcement of Slaoui board resignation",
+      "document_date": "2020-05-15",
+      "locator": "Exhibit 99.1, opening paragraphs",
+      "period": "2020-05-15",
+      "category": "board_resignation",
+      "measure": "board_resignation",
+      "status": "documented",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "Resignation announcement does not itself quantify disposal proceeds or a completed charitable gift."
+    },
+    {
+      "id": "CF-C010",
+      "subject": "Advanced Decision Vectors LLC",
+      "entity": "Advanced Decision Vectors LLC",
+      "claim": "The committee report identifies order 75N98020F00001, increased from $100,000 to $611,000, and a related $465,000 order, 75N98020F00002, supporting multiple OWS advisers.",
+      "source_ids": [
+        "CF-S005"
+      ],
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/GOVPUB-Y4_OV2-PURL-gpo173755/pdf/GOVPUB-Y4_OV2-PURL-gpo173755.pdf"
+      ],
+      "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-Y4_OV2-PURL-gpo173755/pdf/GOVPUB-Y4_OV2-PURL-gpo173755.pdf",
+      "source_title": "House Select Subcommittee interim staff report, October 2020",
+      "document_date": "2020-10-30",
+      "locator": "printed pp. 13–14 and notes 82–84, 87; PDF pp. 15–16, 59",
+      "period": "2020-05–07",
+      "category": "contract_awards",
+      "measure": "contract_awards",
+      "status": "congressional_report_citing_USASpending",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "Contract amounts cover adviser services collectively; they are not Slaoui’s personal compensation. Do not add the superseded $100,000 to $611,000."
+    },
+    {
+      "id": "CF-C011",
+      "subject": "GlaxoSmithKline LLC",
+      "entity": "GlaxoSmithKline LLC",
+      "claim": "Army contract W15QKN-20-C-0048 names GlaxoSmithKline LLC and states a $342,000,000 initial award.",
+      "source_ids": [
+        "CF-S006"
+      ],
+      "source_urls": [
+        "https://www.hhs.gov/sites/default/files/glaxosmithkline-covid-19-vaccine-contract.pdf"
+      ],
+      "source_url": "https://www.hhs.gov/sites/default/files/glaxosmithkline-covid-19-vaccine-contract.pdf",
+      "source_title": "U.S. Army contract W15QKN-20-C-0048 with GlaxoSmithKline LLC",
+      "document_date": "2020-07-30",
+      "locator": "PDF p. 1, boxes 2, 17a and 26; contract number confirmed in continuation sheets",
+      "period": "2020-07-30",
+      "category": "executed_contract_award",
+      "measure": "executed_contract_award",
+      "status": "documented",
+      "amount": 342000000,
+      "financial_amount_usd": 342000000,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "Initial award amount; not a cash-payment ledger, profit, or money personally paid to Slaoui."
+    },
+    {
+      "id": "CF-C012",
+      "subject": "Sanofi Pasteur Inc. / Advanced Technology International",
+      "entity": "Sanofi Pasteur Inc. / Advanced Technology International",
+      "claim": "The Army’s technical direction letter directs ATI to issue Sanofi an undefinitized project agreement, with $1,769,013,470 for project efforts under OTA W15QKN-16-9-1002.",
+      "source_ids": [
+        "CF-S007"
+      ],
+      "source_urls": [
+        "https://www.hhs.gov/sites/default/files/sanofi-covid-19-vaccine-contract.pdf"
+      ],
+      "source_url": "https://www.hhs.gov/sites/default/files/sanofi-covid-19-vaccine-contract.pdf",
+      "source_title": "Army technical direction letter and Sanofi project agreement, MCDC2011-005",
+      "document_date": "2020-07-30",
+      "locator": "PDF pp. 1–2, technical direction letter; MCDC2011-005",
+      "period": "2020-07-30",
+      "category": "other_transaction_project_award",
+      "measure": "other_transaction_project_award",
+      "status": "documented",
+      "amount": 1769013470,
+      "financial_amount_usd": 1769013470,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "Project funding and undefinitized limitations apply; some total/fee details are redacted. This is not a receipt or final company profit."
+    },
+    {
+      "id": "CF-C013",
+      "subject": "Sanofi / GSK",
+      "entity": "Sanofi / GSK",
+      "claim": "The companies announced up to $2.1 billion of U.S. funding for the joint vaccine, with most funding going to Sanofi.",
+      "source_ids": [
+        "CF-S008"
+      ],
+      "source_urls": [
+        "https://www.gsk.com/en-gb/media/press-releases/sanofi-and-gsk-selected-for-operation-warp-speed-to-supply-united-states-government-with-100-million-doses-of-covid-19-vaccine/"
+      ],
+      "source_url": "https://www.gsk.com/en-gb/media/press-releases/sanofi-and-gsk-selected-for-operation-warp-speed-to-supply-united-states-government-with-100-million-doses-of-covid-19-vaccine/",
+      "source_title": "Sanofi and GSK announce Operation Warp Speed agreement",
+      "document_date": "2020-07-31",
+      "locator": "July 31, 2020 release, funding paragraph",
+      "period": "2020-07-31",
+      "category": "rounded_joint_award_ceiling",
+      "measure": "rounded_joint_award_ceiling",
+      "status": "documented",
+      "amount": 2100000000,
+      "financial_amount_usd": 2100000000,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "Rounded joint announcement overlaps the individual agreements. It is not an additional $2.1 billion, nor all GSK money."
+    },
+    {
+      "id": "CF-C014",
+      "subject": "William Erhardt / Rachel Harrigan / Carlo de Notaristefani",
+      "entity": "William Erhardt / Rachel Harrigan / Carlo de Notaristefani",
+      "claim": "The committee report identifies Pfizer holdings for Erhardt and Harrigan, other Erhardt pharmaceutical interests, and de Notaristefani’s Teva interest while advising OWS.",
+      "source_ids": [
+        "CF-S005"
+      ],
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/GOVPUB-Y4_OV2-PURL-gpo173755/pdf/GOVPUB-Y4_OV2-PURL-gpo173755.pdf"
+      ],
+      "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-Y4_OV2-PURL-gpo173755/pdf/GOVPUB-Y4_OV2-PURL-gpo173755.pdf",
+      "source_title": "House Select Subcommittee interim staff report, October 2020",
+      "document_date": "2020-10-30",
+      "locator": "printed pp. 13–14 and notes 94–99",
+      "period": "2020",
+      "category": "adviser_interests",
+      "measure": "adviser_interests",
+      "status": "congressional_findings_from_disclosures",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "Potential conflicts documented by the committee; individual gains and particular influenced decisions remain unquantified."
+    },
+    {
+      "id": "CF-C015",
+      "subject": "Scott Gottlieb",
+      "entity": "Scott Gottlieb",
+      "claim": "Pfizer appointed former FDA commissioner Scott Gottlieb to its board on June 27, 2019, including regulatory/compliance and science/technology committees.",
+      "source_ids": [
+        "CF-S009"
+      ],
+      "source_urls": [
+        "https://www.pfizer.com/news/press-release/press-release-detail/scott_gottlieb_elected_to_pfizer_s_board_of_directors"
+      ],
+      "source_url": "https://www.pfizer.com/news/press-release/press-release-detail/scott_gottlieb_elected_to_pfizer_s_board_of_directors",
+      "source_title": "Pfizer announces Scott Gottlieb board appointment",
+      "document_date": "2019-06-27",
+      "locator": "dated announcement, opening two paragraphs",
+      "period": "2019-06-27",
+      "category": "postgovernment_appointment",
+      "measure": "postgovernment_appointment",
+      "status": "documented",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "He had left FDA before COVID. This is a revolving-door relationship, not evidence that he approved Pfizer’s COVID vaccine as FDA commissioner."
+    },
+    {
+      "id": "CF-C016",
+      "subject": "Scott Gottlieb / Pfizer",
+      "entity": "Scott Gottlieb / Pfizer",
+      "claim": "Pfizer reports 2025 director compensation of $393,500: $185,000 fees earned or paid in cash, $205,000 grant-date stock value and $3,500 charitable matching contributions.",
+      "source_ids": [
+        "CF-S010"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm"
+      ],
+      "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm",
+      "source_title": "Pfizer 2026 proxy, 2025 director compensation",
+      "document_date": "2026-03-12",
+      "locator": "printed pp. 33–34, 2025 Director Compensation Table and notes 1–2",
+      "period": "2025",
+      "category": "director_compensation",
+      "measure": "director_compensation",
+      "status": "documented",
+      "amount": 393500,
+      "financial_amount_usd": 393500,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "Mixed compensation measure; $3,500 went to charities, and stock value is not necessarily cash received. Companywide service, not a COVID-only allocation."
+    },
+    {
+      "id": "CF-C017",
+      "subject": "Emergent BioSolutions",
+      "entity": "Emergent BioSolutions",
+      "claim": "The House report records HHS’s account that Emergent received $330 million before the November 2021 termination, avoiding over $320 million of remaining contract payments.",
+      "source_ids": [
+        "CF-S011"
+      ],
+      "source_urls": [
+        "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/Coronavirus%20Vaccine%20Manufacturing%20Failures%20of%20Emergent%20BioSolutions.pdf"
+      ],
+      "source_url": "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/Coronavirus%20Vaccine%20Manufacturing%20Failures%20of%20Emergent%20BioSolutions.pdf",
+      "source_title": "House committees report: Coronavirus Vaccine Manufacturing Failures of Emergent BioSolutions",
+      "document_date": "2022-05-10",
+      "locator": "printed pp. 16–17 (PDF pp. 18–19), section VII",
+      "period": "2020–2021",
+      "category": "government_payments_reported",
+      "measure": "government_payments_reported",
+      "status": "congressional_report_of_HHS_payment_account",
+      "amount": 330000000,
+      "financial_amount_usd": 330000000,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "Government payments, not profit. Termination was for convenience by agreement; some vaccine output was released, and HHS did not seek reimbursement of earlier payments."
+    },
+    {
+      "id": "CF-C018",
+      "subject": "Emergent BioSolutions",
+      "entity": "Emergent BioSolutions",
+      "claim": "The SEC entered a settled order finding materially misleading statements about COVID manufacturing readiness and imposed a $1.5 million civil penalty.",
+      "source_ids": [
+        "CF-S013"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/files/litigation/admin/2025/33-11371.pdf"
+      ],
+      "source_url": "https://www.sec.gov/files/litigation/admin/2025/33-11371.pdf",
+      "source_title": "SEC settled order, In re Emergent BioSolutions, Release 33-11371",
+      "document_date": "2025-04-07",
+      "locator": "pp. 1–5, sections II–IV, especially paragraphs 1, 17 and IV(B)",
+      "period": "2025-04-07",
+      "category": "settled_regulatory_violation",
+      "measure": "settled_regulatory_violation",
+      "status": "SEC_settled_order_no_admission",
+      "amount": 1500000,
+      "financial_amount_usd": 1500000,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "Emergent neither admitted nor denied the findings. The order concerns company securities disclosures; it is not a criminal conviction or a judgment against Kramer."
+    },
+    {
+      "id": "CF-C019",
+      "subject": "Emergent BioSolutions",
+      "entity": "Emergent BioSolutions",
+      "claim": "New York’s Assurance 26-001 requires a $900,000 payment and changes to executive-trading controls; Emergent neither admits nor denies the OAG findings.",
+      "source_ids": [
+        "CF-S014"
+      ],
+      "source_urls": [
+        "https://ag.ny.gov/sites/default/files/settlements-agreements/emergent-biosolutions-inc-assurance-of-discontinuance-2026.pdf"
+      ],
+      "source_url": "https://ag.ny.gov/sites/default/files/settlements-agreements/emergent-biosolutions-inc-assurance-of-discontinuance-2026.pdf",
+      "source_title": "New York OAG Assurance 26-001 with Emergent BioSolutions",
+      "document_date": "2026-01-15",
+      "locator": "pp. 7–8, paragraphs 31 and 34–38",
+      "period": "2026-01-15",
+      "category": "civil_settlement_obligation",
+      "measure": "civil_settlement_obligation",
+      "status": "executed_settlement_no_admission",
+      "amount": 900000,
+      "financial_amount_usd": 900000,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "This is the company settlement, separate from the individual Kramer lawsuit; completion of the payment was not independently verified."
+    },
+    {
+      "id": "CF-C020",
+      "subject": "Robert G. Kramer",
+      "entity": "Robert G. Kramer",
+      "claim": "The OAG settlement records $10,121,079.50 of stock-sale proceeds and $2,526,688.94 of exercise costs. Subtraction gives $7,594,390.56 before taxes and fees.",
+      "source_ids": [
+        "CF-S014",
+        "CF-S015"
+      ],
+      "source_urls": [
+        "https://ag.ny.gov/sites/default/files/settlements-agreements/emergent-biosolutions-inc-assurance-of-discontinuance-2026.pdf",
+        "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-robert-g-kramer-complaint-2026.pdf"
+      ],
+      "source_url": "https://ag.ny.gov/sites/default/files/settlements-agreements/emergent-biosolutions-inc-assurance-of-discontinuance-2026.pdf",
+      "source_title": "New York OAG Assurance 26-001 with Emergent BioSolutions",
+      "document_date": "2026-01-15",
+      "locator": "Assurance p. 6 paragraph 25; complaint p. 4 paragraph 13 and transaction allegations",
+      "period": "2021-01–02",
+      "category": "stock_sale_and_exercise_spread",
+      "measure": "stock_sale_and_exercise_spread",
+      "status": "agency_record_with_derived_arithmetic",
+      "amount": 7594390.56,
+      "financial_amount_usd": 7594390.56,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "Gross sale proceeds are not net profit. The arithmetic does not decide the disputed legality of Kramer’s trades.",
+      "gross_proceeds_usd": 10121079.5,
+      "exercise_cost_usd": 2526688.94
+    },
+    {
+      "id": "CF-C021",
+      "subject": "Robert G. Kramer",
+      "entity": "Robert G. Kramer",
+      "claim": "New York alleges Kramer adopted his November 2020 trading plan after learning of unresolved vaccine contamination and before the problems became public.",
+      "source_ids": [
+        "CF-S015"
+      ],
+      "source_urls": [
+        "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-robert-g-kramer-complaint-2026.pdf"
+      ],
+      "source_url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-robert-g-kramer-complaint-2026.pdf",
+      "source_title": "New York OAG complaint against Robert G. Kramer, Index 450441/2026",
+      "document_date": "2026-01-15",
+      "locator": "complaint paragraphs 1–15, 65–90",
+      "period": "2026-01-15 filing; 2020–2021 conduct",
+      "category": "individual_civil_allegation",
+      "measure": "individual_civil_allegation",
+      "status": "filed_complaint_not_verdict",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "The complaint is an accusation, not a criminal conviction. Kramer disputes wrongdoing. The retrieved docket does not establish a final merits outcome."
+    },
+    {
+      "id": "CF-C022",
+      "subject": "Robert G. Kramer litigation",
+      "entity": "Robert G. Kramer litigation",
+      "claim": "The public docket mirror shows removal to SDNY on February 4, 2026 and remand-motion briefing through April 24, 2026.",
+      "source_ids": [
+        "CF-S016"
+      ],
+      "source_urls": [
+        "https://dockets.justia.com/docket/new-york/nysdce/1%3A2026cv00991/657375"
+      ],
+      "source_url": "https://dockets.justia.com/docket/new-york/nysdce/1%3A2026cv00991/657375",
+      "source_title": "SDNY docket mirror, People of New York v. Kramer, 1:26-cv-00991",
+      "document_date": "2026-04-24",
+      "locator": "1:26-cv-00991, entries 1, 13–21; docket last retrieved 2026-04-24",
+      "period": "2026-02–04",
+      "category": "procedural_status",
+      "measure": "procedural_status",
+      "status": "dated_docket_mirror",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "A December search found no later dispositive ruling, but the dated mirror is not a complete current docket. Do not state that the case was won, lost or paid."
+    },
+    {
+      "id": "CF-C023",
+      "subject": "Emergent BioSolutions",
+      "entity": "Emergent BioSolutions",
+      "claim": "The SEC order identifies the $628 million OWS task order, repeated readiness warnings and misleading public statements during 2020–2021.",
+      "source_ids": [
+        "CF-S013"
+      ],
+      "source_urls": [
+        "https://www.sec.gov/files/litigation/admin/2025/33-11371.pdf"
+      ],
+      "source_url": "https://www.sec.gov/files/litigation/admin/2025/33-11371.pdf",
+      "source_title": "SEC settled order, In re Emergent BioSolutions, Release 33-11371",
+      "document_date": "2025-04-07",
+      "locator": "pp. 2–4, paragraphs 5–9",
+      "period": "2020–2021",
+      "category": "award_and_disclosure_sequence",
+      "measure": "award_and_disclosure_sequence",
+      "status": "SEC_settled_findings_no_admission",
+      "amount": 628000000,
+      "financial_amount_usd": 628000000,
+      "currency": "USD",
+      "unit": "USD",
+      "limits": "Initial task-order value overlaps the $330 million payment account; the figures are not additive."
+    },
+    {
+      "id": "CF-C024",
+      "subject": "Emergent BioSolutions",
+      "entity": "Emergent BioSolutions",
+      "claim": "The August 2022 committee update adds approximately 135 million unusable vaccine doses to the nearly 400 million described in May, exceeding 525 million in total.",
+      "source_ids": [
+        "CF-S012",
+        "CF-S011"
+      ],
+      "source_urls": [
+        "https://oversightdemocrats.house.gov/news/press-releases/chairs-clyburn-maloney-reveal-that-quality-failures-by-emergent-biosolutions",
+        "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/Coronavirus%20Vaccine%20Manufacturing%20Failures%20of%20Emergent%20BioSolutions.pdf"
+      ],
+      "source_url": "https://oversightdemocrats.house.gov/news/press-releases/chairs-clyburn-maloney-reveal-that-quality-failures-by-emergent-biosolutions",
+      "source_title": "House committees update: 135 million additional Emergent doses unusable",
+      "document_date": "2022-08-11",
+      "locator": "August 11, 2022 release opening and findings; May report executive summary",
+      "period": "2022-08",
+      "category": "production_failure",
+      "measure": "production_failure",
+      "status": "congressional_investigative_finding",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "Dose counts include rejected/aborted batches and estimates of yield; they are not doses administered or a monetary loss calculation."
+    },
+    {
+      "id": "CF-C025",
+      "subject": "Patricia Conrad deposition",
+      "entity": "Patricia Conrad deposition",
+      "claim": "The September 18 deposition released December 9 records Conrad declining substantive questions on Fifth Amendment advice.",
+      "source_ids": [
+        "CF-S017"
+      ],
+      "source_urls": [
+        "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Deposition-Transcript.pdf"
+      ],
+      "source_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Deposition-Transcript.pdf",
+      "source_title": "Senate release of Patricia Conrad September 18, 2026 deposition",
+      "document_date": "2026-12-09",
+      "locator": "printed pp. 11–17, questions and privilege assertions",
+      "period": "2026-09-18; released 2026-12-09",
+      "category": "freshness_review",
+      "measure": "freshness_review",
+      "status": "published_testimony",
+      "amount": null,
+      "financial_amount_usd": null,
+      "currency": null,
+      "unit": "",
+      "limits": "A question is not proof of its premise, and invoking privilege is not proof of a payment or offense. No personal-profit inference is drawn from that invocation; companion email releases need separate substantive review."
     }
   ],
   "sources": [
@@ -10282,6 +10919,263 @@
       "sha256": "a3cc6d5f80c63c70c5595f60f544867ab57a244e863570a965e3c25aa9a43504",
       "access_status": "captured",
       "mime_type": "text/html"
+    },
+    {
+      "file": "royalty_court_2026.pdf",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_21-cv-02821/pdf/USCOURTS-dcd-1_21-cv-02821-1.pdf",
+      "final_url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_21-cv-02821/pdf/USCOURTS-dcd-1_21-cv-02821-1.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/royalty_court_2026.pdf",
+      "bytes": 343099,
+      "sha256": "6721714d7c093728fcce16b7cd25c389488ec25c371c8f45f8ac3b1d26d70b21",
+      "status": "existing",
+      "id": "CF-S001",
+      "title": "American Transparency v. HHS, D.D.C. 21-cv-02821, Document 49",
+      "document_date": "2026-09-04",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "slaoui_hhs_letter2020.pdf",
+      "url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/July%2030%20HHS%20Letter%20to%20Sen%20Warren.pdf",
+      "final_url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/July%2030%20HHS%20Letter%20to%20Sen%20Warren.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/slaoui_hhs_letter2020.pdf",
+      "bytes": 1767541,
+      "sha256": "573ab262d8564d912c6e6ae43c3d231d8184577bc410d413677aadfcfc3b6ce7",
+      "status": "existing",
+      "id": "CF-S002",
+      "title": "HHS July 30, 2020 response to Senator Warren, including OGC explanation",
+      "document_date": "2020-07-30",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "slaoui_disclosure2020.pdf",
+      "url": "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/HHS%20NDA_FE_Dr.%20Slaoui_05.18.2020.pdf",
+      "final_url": "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/HHS%20NDA_FE_Dr.%20Slaoui_05.18.2020.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/slaoui_disclosure2020.pdf",
+      "bytes": 1495641,
+      "sha256": "bd0119d427dec2eaae56f6c1e05ed4ff9747cc78b501713ec31150927a278ce1",
+      "status": "existing",
+      "id": "CF-S003",
+      "title": "Moncef Slaoui financial holdings and nondisclosure statement with contract addendum",
+      "document_date": "2020-05-16",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "slaoui_moderna_resignation.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312520143814/d924269dex991.htm",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312520143814/d924269dex991.htm",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/slaoui_moderna_resignation.html",
+      "bytes": 6205,
+      "sha256": "5a59cf5c87a79a29ba04a57b4b689a0c8104ebca306b8566c5cbee97f33c3433",
+      "status": "existing",
+      "id": "CF-S004",
+      "title": "Moderna SEC-filed announcement of Slaoui board resignation",
+      "document_date": "2020-05-15",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "ows_house_report2020.pdf",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-Y4_OV2-PURL-gpo173755/pdf/GOVPUB-Y4_OV2-PURL-gpo173755.pdf",
+      "final_url": "https://www.govinfo.gov/content/pkg/GOVPUB-Y4_OV2-PURL-gpo173755/pdf/GOVPUB-Y4_OV2-PURL-gpo173755.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/ows_house_report2020.pdf",
+      "bytes": 4894909,
+      "sha256": "e93b7e2bf188e750481874b7234b372ccc159edbdac15c5c9eb003c85a47aad8",
+      "status": "existing",
+      "id": "CF-S005",
+      "title": "House Select Subcommittee interim staff report, October 2020",
+      "document_date": "2020-10-30",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "gsk_contract2020.pdf",
+      "url": "https://www.hhs.gov/sites/default/files/glaxosmithkline-covid-19-vaccine-contract.pdf",
+      "final_url": "https://www.hhs.gov/sites/default/files/glaxosmithkline-covid-19-vaccine-contract.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/gsk_contract2020.pdf",
+      "bytes": 6175093,
+      "sha256": "bcada8a15755974e356a65766c41d4bd4b8487f2c95d7397008d991b8b4d8632",
+      "status": "existing",
+      "id": "CF-S006",
+      "title": "U.S. Army contract W15QKN-20-C-0048 with GlaxoSmithKline LLC",
+      "document_date": "2020-07-30",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "sanofi_contract2020.pdf",
+      "url": "https://www.hhs.gov/sites/default/files/sanofi-covid-19-vaccine-contract.pdf",
+      "final_url": "https://www.hhs.gov/sites/default/files/sanofi-covid-19-vaccine-contract.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/sanofi_contract2020.pdf",
+      "bytes": 10540393,
+      "sha256": "7acd7ce7f029183c7b13e65e1b14d730e4b6a1c6655f6640361f1a99e7c78101",
+      "status": "existing",
+      "id": "CF-S007",
+      "title": "Army technical direction letter and Sanofi project agreement, MCDC2011-005",
+      "document_date": "2020-07-30",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "gsk_award2020.html",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/sanofi-and-gsk-selected-for-operation-warp-speed-to-supply-united-states-government-with-100-million-doses-of-covid-19-vaccine/",
+      "final_url": "https://www.gsk.com/en-gb/media/press-releases/sanofi-and-gsk-selected-for-operation-warp-speed-to-supply-united-states-government-with-100-million-doses-of-covid-19-vaccine/",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/gsk_award2020.html",
+      "bytes": 441125,
+      "sha256": "d227dc7986a0b2ebb54166eb389e99a4dca508b5f7922b059e4ab48eed913704",
+      "status": "existing",
+      "id": "CF-S008",
+      "title": "Sanofi and GSK announce Operation Warp Speed agreement",
+      "document_date": "2020-07-31",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "gottlieb_pfizer2019.html",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/scott_gottlieb_elected_to_pfizer_s_board_of_directors",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden",
+      "id": "CF-S009",
+      "title": "Pfizer announces Scott Gottlieb board appointment",
+      "document_date": "2019-06-27",
+      "access_status": "web_reviewed_original_download_failed",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "pfizer_proxy2026.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/pfizer_proxy2026.html",
+      "bytes": 2725070,
+      "sha256": "c88796b3e7ed8a307d20eb8f23798ad4f8d7e4f92a97769772b6b453fe180656",
+      "status": "existing",
+      "id": "CF-S010",
+      "title": "Pfizer 2026 proxy, 2025 director compensation",
+      "document_date": "2026-03-12",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "emergent_house_report2022.pdf",
+      "url": "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/Coronavirus%20Vaccine%20Manufacturing%20Failures%20of%20Emergent%20BioSolutions.pdf",
+      "final_url": "https://coronavirus-democrats-oversight.house.gov/sites/evo-subsites/coronavirus-democrats-oversight.house.gov/files/Coronavirus%20Vaccine%20Manufacturing%20Failures%20of%20Emergent%20BioSolutions.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/emergent_house_report2022.pdf",
+      "bytes": 1749256,
+      "sha256": "c3dfc95330753825fb38f835a1abf40949654086ccc91aee4e165995e47916d2",
+      "status": "captured",
+      "id": "CF-S011",
+      "title": "House committees report: Coronavirus Vaccine Manufacturing Failures of Emergent BioSolutions",
+      "document_date": "2022-05-10",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "emergent_house_update2022.html",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/chairs-clyburn-maloney-reveal-that-quality-failures-by-emergent-biosolutions",
+      "final_url": "https://oversightdemocrats.house.gov/news/press-releases/chairs-clyburn-maloney-reveal-that-quality-failures-by-emergent-biosolutions",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/emergent_house_update2022.html",
+      "bytes": 98445,
+      "sha256": "07bd651d04055bfacee1a9dd2c7c01f865c31dc5bbc99c7f36d7bf49458fdc47",
+      "status": "captured",
+      "id": "CF-S012",
+      "title": "House committees update: 135 million additional Emergent doses unusable",
+      "document_date": "2022-08-11",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "emergent_SEC_order2025.pdf",
+      "url": "https://www.sec.gov/files/litigation/admin/2025/33-11371.pdf",
+      "final_url": "https://www.sec.gov/files/litigation/admin/2025/33-11371.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/emergent_SEC_order2025.pdf",
+      "bytes": 163697,
+      "sha256": "2c82e3b88e6a1cffaa6f7ab1a1f74d02df39b5aa916cfd035afc02b841c49435",
+      "status": "captured",
+      "id": "CF-S013",
+      "title": "SEC settled order, In re Emergent BioSolutions, Release 33-11371",
+      "document_date": "2025-04-07",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "emergent_NY_settlement2026.pdf",
+      "url": "https://ag.ny.gov/sites/default/files/settlements-agreements/emergent-biosolutions-inc-assurance-of-discontinuance-2026.pdf",
+      "final_url": "https://ag.ny.gov/sites/default/files/settlements-agreements/emergent-biosolutions-inc-assurance-of-discontinuance-2026.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/emergent_NY_settlement2026.pdf",
+      "bytes": 690966,
+      "sha256": "b613fa512a162e9022893b2afeb58501ed26e725ecb5f1fe52c1fdfc7598623d",
+      "status": "captured",
+      "id": "CF-S014",
+      "title": "New York OAG Assurance 26-001 with Emergent BioSolutions",
+      "document_date": "2026-01-15",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "kramer_NY_complaint2026.pdf",
+      "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-robert-g-kramer-complaint-2026.pdf",
+      "final_url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-robert-g-kramer-complaint-2026.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/kramer_NY_complaint2026.pdf",
+      "bytes": 503818,
+      "sha256": "b5a0344cbb82df561d9d5f16188c3bb3bb21682983d540adbc4fcf8949b7ad67",
+      "status": "captured",
+      "id": "CF-S015",
+      "title": "New York OAG complaint against Robert G. Kramer, Index 450441/2026",
+      "document_date": "2026-01-15",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "file": "kramer_docket2026.html",
+      "url": "https://dockets.justia.com/docket/new-york/nysdce/1%3A2026cv00991/657375",
+      "final_url": "https://dockets.justia.com/docket/new-york/nysdce/1%3A2026cv00991/657375",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/kramer_docket2026.html",
+      "bytes": 162840,
+      "sha256": "3ce707c3e2e00a66f659d317e64d5b172faee99d59934ee85fc01b2def01d5f4",
+      "status": "captured",
+      "id": "CF-S016",
+      "title": "SDNY docket mirror, People of New York v. Kramer, 1:26-cv-00991",
+      "document_date": "2026-04-24",
+      "access_status": "captured",
+      "source_class": "primary_record_mirrored_by_third_party"
+    },
+    {
+      "file": "conrad_deposition2026.pdf",
+      "url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Deposition-Transcript.pdf",
+      "final_url": "https://www.paul.senate.gov/wp-content/uploads/2026/12/2026.12.09_Conrad-Deposition-Transcript.pdf",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/conrad_deposition2026.pdf",
+      "bytes": 6866284,
+      "sha256": "cc19cc01237836af78110ce08335ec169c6610c9ed085c773342960904d5413f",
+      "status": "existing",
+      "id": "CF-S017",
+      "title": "Senate release of Patricia Conrad September 18, 2026 deposition",
+      "document_date": "2026-12-09",
+      "access_status": "captured",
+      "source_class": "primary_government_or_issuer_record"
+    },
+    {
+      "id": "CF-SNIH2021",
+      "title": "NIH ExPORTER FY2021 project dataset",
+      "url": "https://reporter.nih.gov/exporter/projects/download/2021",
+      "sha256": "aa8c596afa6b2c671e270ae700bf32691e7d5094ceb1130d0af1baeccea94457",
+      "bytes": 63338049,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/nih_projects_FY2021.zip",
+      "document_date": "FY2021 annual dataset",
+      "access_status": "captured",
+      "source_class": "primary_government_dataset"
+    },
+    {
+      "id": "CF-SNIH2022",
+      "title": "NIH ExPORTER FY2022 project dataset",
+      "url": "https://reporter.nih.gov/exporter/projects/download/2022",
+      "sha256": "5ae867a9ba8b20c00f67b5d96fc890b29eada6331fd1a2d629b639786d3ae1f9",
+      "bytes": 65876034,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/covid_followup/originals/nih_projects_FY2022.zip",
+      "document_date": "FY2022 annual dataset",
+      "access_status": "captured",
+      "source_class": "primary_government_dataset"
     }
   ],
   "annual_revenue": [
@@ -14460,11 +15354,11 @@
   "gaps": [
     {
       "subject": "Fauci personal finances",
-      "needed": "Complete individual NIH inventor-payment ledger with amounts, payer/license/patent, dates2020–2026; do not infer from institution totals."
+      "needed": "Complete individual NIH inventor-payment ledger with amounts, payer/license/patent, dates2020–2026; do not infer from institution totals. September 4, 2026 district-court opinion upheld individual-amount withholding; later appellate status remains unverified."
     },
     {
       "subject": "Fauci personal finances",
-      "needed": "Grantidentifier and PI identity linking the2026HHSfootnote to the documented nomination chain; determine actual decisionmakers and recusal compliance."
+      "needed": "Primary NIH grant identifiers, named PI and exact award amounts are now matched (CF-C003–005). Remaining: grant peer-review/funding decisions, who made them, and recusal compliance; the HHS unnamed-PI identification remains an inference."
     },
     {
       "subject": "Fauci personal finances",
@@ -14581,6 +15475,26 @@
     {
       "subject": "Price changes",
       "needed": "Comparable net realized prices, quantities, rebates, distribution costs and product costs to estimate a per-dose profit margin or a like-for-like price-change effect."
+    },
+    {
+      "subject": "Slaoui conflict mitigation",
+      "needed": "Executed closeout calculation, complete disposition records and completed charitable-transfer receipts; underlying adviser recommendations and recorded OWS board decisions for affected firms."
+    },
+    {
+      "subject": "Fauci / Dinarello award",
+      "needed": "Grant peer-review and funding-decision records plus recusal records to test whether nomination affected awards. Primary grant identifiers and amounts are now linked; advisory unnamed-PI identity remains a stated inference."
+    },
+    {
+      "subject": "NIH royalties",
+      "needed": "Complete individual amount/license ledger or a later appellate/release record; district court upheld withholding September 4, 2026."
+    },
+    {
+      "subject": "Robert Kramer litigation",
+      "needed": "Current complete SDNY 1:26-cv-00991/state 450441/2026 docket and any merits disposition; retrieved mirror stops April 24, 2026."
+    },
+    {
+      "subject": "Conrad release",
+      "needed": "Companion December 9 emails/texts have not all been substantively reviewed; no financial receipt is inferred from privilege assertions."
     }
   ],
   "accounting_rules": [
@@ -14604,7 +15518,9 @@
     "McGraw-Hill role isAssociateEditor/textbook work, not proof ofcorporateboard membership or pharmaceutical royalties.",
     "JacksonFillmore is reportedLLP, not LLC; listedpayersinclude universities,nonprofits andtradegroups.",
     "NIHinstitutional receipts and collectiveinventor distributions are notFauci personalincome.",
-    "No evidencefound in theseprimaryrecords thatFauci personallyreceived theModerna$400mcatchup royalty."
+    "No evidencefound in theseprimaryrecords thatFauci personallyreceived theModerna$400mcatchup royalty.",
+    "December 9 follow-up: primary NIH grant rows identify Dinarello and exactly match the HHS amounts; the unnamed PI association is an explicitly labeled inference.",
+    "September 4, 2026 district-court royalty-disclosure outcome supersedes a May 2026 party brief as the latest captured merits decision."
   ],
   "freshness": {
     "checked_date": "2026-12-09 America/Denver",
@@ -14623,15 +15539,275 @@
     "grant_bridge_status": "Parent attempted two official NIH RePORTER API criteria POSTs; both returnedHTTP500. PI/grant identity remains unresolved. Secondary funding-year lead was not promoted."
   },
   "summary": {
-    "claims": 361,
-    "sources": 84,
+    "claims": 386,
+    "sources": 103,
     "captured_sources": 80,
     "focal_companies": 9,
     "annual_revenue_rows": 129,
     "corporate_rows": 66,
     "executive_rows": 19,
-    "gaps": 31,
+    "gaps": 36,
     "pfizer_moderna_covid_revenue_usd_millions_2020_2025": 171922,
-    "fauci_dan_david_reported_net_deposit_usd": 899960
-  }
+    "fauci_dan_david_reported_net_deposit_usd": 899960,
+    "followup_claims": 25
+  },
+  "followup_relationships": [
+    {
+      "from": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "to": "University of Colorado Denver",
+      "type": "financing",
+      "claim_ids": [
+        "CF-C003",
+        "CF-C004"
+      ],
+      "period": "FY2021–FY2022",
+      "label": "Research awards: $378,524 and $364,649",
+      "limits": ""
+    },
+    {
+      "from": "Charles Dinarello",
+      "to": "University of Colorado Denver",
+      "type": "service",
+      "claim_ids": [
+        "CF-C003",
+        "CF-C004"
+      ],
+      "period": "FY2021–FY2022",
+      "label": "Named principal investigator; institutional grants",
+      "limits": ""
+    },
+    {
+      "from": "Charles Dinarello",
+      "to": "Dan David Prize 2021",
+      "type": "service",
+      "claim_ids": [
+        "CF-C005"
+      ],
+      "period": "2020–2021",
+      "label": "Named nominator; funded relationship corroborated",
+      "limits": ""
+    },
+    {
+      "from": "American Transparency v. HHS — September 2026 ruling",
+      "to": "NIH inventor-payment disclosure",
+      "type": "litigation",
+      "claim_ids": [
+        "CF-C001",
+        "CF-C002"
+      ],
+      "period": "2026-09-04",
+      "label": "Individual amounts withheld under commercial confidentiality",
+      "limits": ""
+    },
+    {
+      "from": "Advanced Decision Vectors LLC",
+      "to": "Moncef Slaoui",
+      "type": "service",
+      "claim_ids": [
+        "CF-C006",
+        "CF-C010"
+      ],
+      "period": "2020",
+      "label": "OWS consulting arrangement",
+      "limits": ""
+    },
+    {
+      "from": "Moncef Slaoui",
+      "to": "GSK",
+      "type": "disclosure",
+      "claim_ids": [
+        "CF-C007",
+        "CF-C008"
+      ],
+      "period": "2020",
+      "label": "Retained interest subject to donation formula",
+      "limits": ""
+    },
+    {
+      "from": "Moncef Slaoui",
+      "to": "Moderna, Inc.",
+      "type": "disclosure",
+      "claim_ids": [
+        "CF-C007",
+        "CF-C009"
+      ],
+      "period": "2020-05",
+      "label": "Initial holdings; board resignation and divestiture chronology",
+      "limits": ""
+    },
+    {
+      "from": "Operation Warp Speed",
+      "to": "GlaxoSmithKline LLC",
+      "type": "contract_executed",
+      "claim_ids": [
+        "CF-C011"
+      ],
+      "period": "2020-07-30",
+      "label": "$342m initial contract",
+      "limits": ""
+    },
+    {
+      "from": "Operation Warp Speed",
+      "to": "Advanced Technology International",
+      "type": "contract_executed",
+      "claim_ids": [
+        "CF-C012"
+      ],
+      "period": "2020-07-30",
+      "label": "Army direction under MCDC OTA",
+      "limits": ""
+    },
+    {
+      "from": "Advanced Technology International",
+      "to": "Sanofi Pasteur Inc.",
+      "type": "contract_executed",
+      "claim_ids": [
+        "CF-C012",
+        "CF-C013"
+      ],
+      "period": "2020-07-30",
+      "label": "$1.769bn project effort amount; joint award overlap",
+      "limits": ""
+    },
+    {
+      "from": "Advanced Decision Vectors LLC",
+      "to": "William Erhardt",
+      "type": "service",
+      "claim_ids": [
+        "CF-C010",
+        "CF-C014"
+      ],
+      "period": "2020",
+      "label": "OWS adviser named in committee report",
+      "limits": ""
+    },
+    {
+      "from": "Advanced Decision Vectors LLC",
+      "to": "Rachel Harrigan",
+      "type": "service",
+      "claim_ids": [
+        "CF-C010",
+        "CF-C014"
+      ],
+      "period": "2020",
+      "label": "OWS adviser named in committee report",
+      "limits": ""
+    },
+    {
+      "from": "Advanced Decision Vectors LLC",
+      "to": "Carlo de Notaristefani",
+      "type": "service",
+      "claim_ids": [
+        "CF-C010",
+        "CF-C014"
+      ],
+      "period": "2020",
+      "label": "OWS adviser named in committee report",
+      "limits": ""
+    },
+    {
+      "from": "William Erhardt",
+      "to": "Pfizer Inc.",
+      "type": "disclosure",
+      "claim_ids": [
+        "CF-C014"
+      ],
+      "period": "2020",
+      "label": "Reported holdings; gains unquantified",
+      "limits": ""
+    },
+    {
+      "from": "Rachel Harrigan",
+      "to": "Pfizer Inc.",
+      "type": "disclosure",
+      "claim_ids": [
+        "CF-C014"
+      ],
+      "period": "2020",
+      "label": "Reported holdings; gains unquantified",
+      "limits": ""
+    },
+    {
+      "from": "Carlo de Notaristefani",
+      "to": "Teva Pharmaceuticals",
+      "type": "disclosure",
+      "claim_ids": [
+        "CF-C014"
+      ],
+      "period": "2020",
+      "label": "Reported interest; gains unquantified",
+      "limits": ""
+    },
+    {
+      "from": "Scott Gottlieb",
+      "to": "Pfizer Inc.",
+      "type": "service",
+      "claim_ids": [
+        "CF-C015",
+        "CF-C016"
+      ],
+      "period": "2019–2025",
+      "label": "Board appointment and reported compensation",
+      "limits": ""
+    },
+    {
+      "from": "Operation Warp Speed",
+      "to": "Emergent BioSolutions",
+      "type": "reported_payment",
+      "claim_ids": [
+        "CF-C017",
+        "CF-C023"
+      ],
+      "period": "2020–2021",
+      "label": "$330m reported paid; $628m original award",
+      "limits": ""
+    },
+    {
+      "from": "Robert G. Kramer",
+      "to": "Emergent BioSolutions",
+      "type": "disclosure",
+      "claim_ids": [
+        "CF-C020",
+        "CF-C021"
+      ],
+      "period": "2020–2021",
+      "label": "Stock exercise and sales; disputed insider-trading claim",
+      "limits": ""
+    },
+    {
+      "from": "Emergent BioSolutions",
+      "to": "U.S. Securities and Exchange Commission",
+      "type": "litigation",
+      "claim_ids": [
+        "CF-C018"
+      ],
+      "period": "2025-04-07",
+      "label": "$1.5m settled civil penalty",
+      "limits": ""
+    },
+    {
+      "from": "Emergent BioSolutions",
+      "to": "New York Office of the Attorney General",
+      "type": "litigation",
+      "claim_ids": [
+        "CF-C019"
+      ],
+      "period": "2026-01-15",
+      "label": "$900,000 company settlement; no admission",
+      "limits": ""
+    },
+    {
+      "from": "New York Office of the Attorney General",
+      "to": "Robert G. Kramer",
+      "type": "litigation",
+      "claim_ids": [
+        "CF-C021",
+        "CF-C022"
+      ],
+      "period": "2026",
+      "label": "Individual lawsuit; no final merits outcome retrieved",
+      "limits": ""
+    }
+  ],
+  "freshness_followup": "December 9, 2026: reviewed the Conrad deposition financial-assertion references; companion text/email releases are not fully assessed. No new quantified personal financial benefit is inferred from Fifth Amendment invocations."
 }

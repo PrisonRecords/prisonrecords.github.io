@@ -1,34 +1,34 @@
 {
-  "schema_version": "1.0",
-  "built_at_utc": "2026-12-10T04:50:55.840937+00:00",
-  "git_commit": "09c08e1d4c102165867f13c3f2c39fad94c62bab",
-  "git_tree": "ca87ad2c7649a4a97a8026ac6cc94e69f96b6eb4",
+  "schema_version": "1.1",
+  "built_at_utc": "2026-12-10T05:40:42.911867+00:00",
+  "git_commit": "e91cfe0061305a86ab51985ffaf8d4af700d8835",
+  "git_tree": "1eccb60915b8a47c867dfa2c686d2556a3b8376d",
   "git_identity_source": "supplied_snapshot_identity",
   "input_requirement": "all_listed_inputs",
-  "scope": "Current map, ledger, question register and listed election/COVID receipt registers",
+  "scope": "Current map, ledger, question register and listed election/COVID and supplemental war/WTC/Iran receipt registers",
   "identity_rule": "Original dataset IDs retained; no name-based entity merging",
   "money_rule": "Original ledger basis retained; no combined spending or profit total",
   "database_filename": "prison-records.sqlite",
-  "database_sha256": "50c4d2f5d342a4e2cca0b8bcb2b820f01739fa3c67a9b21e93d178808ed698ef",
-  "database_bytes": 63361024,
+  "database_sha256": "04651491d30b4e154c8a8969733f1b21cf76e58398554aa3b2ca6dfc7d71b87e",
+  "database_bytes": 67330048,
   "counts": {
-    "datasets": 8,
-    "raw_rows": 23202,
-    "items": 23202,
-    "nodes": 7292,
-    "relationships": 10095,
-    "documents": 4175,
-    "citations": 36230,
+    "datasets": 10,
+    "raw_rows": 24188,
+    "items": 24188,
+    "nodes": 7516,
+    "relationships": 10308,
+    "documents": 4321,
+    "citations": 37632,
     "financial_entries": 4887,
-    "claims": 636,
+    "claims": 1028,
     "evidence_questions": 57,
-    "source_captures": 235,
+    "source_captures": 392,
     "relationship_types": 34,
-    "relationships_with_citations": 9515,
-    "map_nodes_citations": 15880,
-    "map_relationships_citations": 14499,
+    "relationships_with_citations": 9728,
+    "map_nodes_citations": 16455,
+    "map_relationships_citations": 14824,
     "financial_ledger_citations": 4887,
-    "source_index_rows": 35266
+    "source_index_rows": 36166
   },
   "inputs": [
     {
@@ -45,10 +45,10 @@
         "notes",
         "sources"
       ],
-      "sha256": "c9311cfa15da391d0a3d42ed59cefc04ef9fbd56d09c9e8f5e73631b909559db",
-      "git_blob_sha1": "a3205f6700be3a141ad169627043c981a2532833",
-      "bytes": 6113932,
-      "row_count": 7292
+      "sha256": "4579e83562535980c2737fde25e70ef02ec92494af15dea5ac8858537e31ccdf",
+      "git_blob_sha1": "8c167dd350914e51efe860c97a26589634cee5fb",
+      "bytes": 6541549,
+      "row_count": 7516
     },
     {
       "id": "map_relationships",
@@ -65,10 +65,10 @@
         "sources",
         "relation_type"
       ],
-      "sha256": "9cc40ce422f5199e59a498960c0758cb10fe745d9c9cff58a9628cc8283cb7cc",
-      "git_blob_sha1": "ecfd925c6fb74901d29206743dc78aa62595041d",
-      "bytes": 5532917,
-      "row_count": 10095
+      "sha256": "f42e51e2a148e9b19067b1415ce3f672dafef1a2bccd978f8081bd323103d902",
+      "git_blob_sha1": "b2df83ef89d3ecdf2575297649c8ed86e4bc743b",
+      "bytes": 5786985,
+      "row_count": 10308
     },
     {
       "id": "financial_ledger",
@@ -187,10 +187,10 @@
         "amount_millions",
         "qualification"
       ],
-      "sha256": "ac6625af4152c155837f3465b3584afccc9d81c2be995cd55bda7526b953e6aa",
-      "git_blob_sha1": "19bc18b061dcd8e23c8c26578be0d764af57b090",
-      "bytes": 278459,
-      "row_count": 361
+      "sha256": "a111bcda4d9c1daf6e45a95c934c9b127636203ab7da0b1b56991433a43c335d",
+      "git_blob_sha1": "1c2a8d400ae7a806516ed356a8713b099c69c288",
+      "bytes": 300712,
+      "row_count": 386
     },
     {
       "id": "election_captures",
@@ -223,38 +223,74 @@
       "path": "Map/covid-finances/source-captures.csv",
       "title": "COVID source captures",
       "columns": [
-        "url",
-        "retrieved",
-        "status_code",
-        "bytes",
-        "mime_type",
-        "sha256",
-        "pages",
-        "chars",
-        "source_title",
-        "document_date",
-        "source_id",
-        "privacy_note",
         "id",
         "title",
-        "retrieved_at",
+        "url",
+        "document_date",
         "access_status",
+        "sha256",
+        "bytes",
+        "privacy_note"
+      ],
+      "sha256": "085fe2360efc8241257358fb5dabeec2a1e6b74563a9ea0a870479fc30c1d487",
+      "git_blob_sha1": "5e570babe65e51c6d314fadf571399b85daa8d2f",
+      "bytes": 26958,
+      "row_count": 103
+    },
+    {
+      "id": "history_claims",
+      "path": "Map/financial-history/database-claims.csv",
+      "title": "War, WTC and Iran financial receipts",
+      "columns": [
+        "id",
+        "person",
+        "entity",
+        "subject",
+        "claim",
+        "amount",
+        "currency",
+        "unit",
+        "period",
+        "category",
         "status",
         "source_class",
-        "sha256_rechecked",
-        "company",
-        "date",
-        "http_status",
-        "final_url",
-        "retrieved_at_utc",
-        "filing_metadata",
-        "date_type",
-        "period_of_report"
+        "source_id",
+        "source_ids",
+        "source_url",
+        "source_urls",
+        "source_title",
+        "locator",
+        "document_date",
+        "capture_sha256",
+        "limits"
       ],
-      "sha256": "9da886b6f768d2814755af9d7d81453adfd1698ad35a85a1cc58e363feb92c52",
-      "git_blob_sha1": "0d56189d366afeb5677ead7001fbfd7b88080815",
-      "bytes": 47647,
-      "row_count": 84
+      "sha256": "c49a28741c74ec883a1585cd6a32f44d73e7a53adf37c927f791ae7713915329",
+      "git_blob_sha1": "89b756eb18007318d8cb4273712bb237e8aefdbf",
+      "bytes": 297864,
+      "row_count": 367
+    },
+    {
+      "id": "history_captures",
+      "path": "Map/financial-history/database-source-captures.csv",
+      "title": "War, WTC and Iran source captures",
+      "columns": [
+        "id",
+        "source_id",
+        "title",
+        "url",
+        "document_date",
+        "retrieved_at",
+        "sha256",
+        "bytes",
+        "mime_type",
+        "access_status",
+        "capture_kind",
+        "privacy_note"
+      ],
+      "sha256": "8f5da080b4ddaa7f5d6b76a5d307006eef22a8c7ec7bc145310b7a81cee6d725",
+      "git_blob_sha1": "6cfa78efc2618948fc61096b0a3dcf22e235a2e3",
+      "bytes": 40106,
+      "row_count": 138
     }
   ],
   "optional_inputs_absent": [],
@@ -267,7 +303,7 @@
   },
   "source_index": {
     "filename": "map-source-links.csv",
-    "row_count": 35266,
-    "sha256": "e60bf53f8c9f2cb27e549613bcbe3dc7beb36bc8c1620d4f8e9a8dd68877ebe2"
+    "row_count": 36166,
+    "sha256": "1692f4fa8ea32a2f205436fe5e613a6b3922650dd639eef0b4b046e40a8f245d"
   }
 }

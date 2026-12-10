@@ -1,0 +1,3599 @@
+{
+  "scope": {
+    "title": "WTC financial reconstruction: leaseholds, insurance, debt, rebuilding, public support and documented affiliate benefits",
+    "research_as_of": "2026-12-09 America/Denver",
+    "version": "1.0",
+    "buildings": "Original 1/2/4/5 office and retail; original Marriott 3, Customs 6 and separate 7; selected rebuilt-site finances through 2025 disclosures.",
+    "causality": "Financial transactions do not establish foreknowledge or responsibility for attacks.",
+    "aggregation_rule": "Do not sum nested allocations, gross and net recoveries, refinancings, program ceilings, debt repayments, tax estimates or income allocations. Attack-financing appendix is separate.",
+    "primary_personal_profit_result": "Not established as a complete total for Silverstein, Goldman, Cayre or Lowy. Specific company gain, affiliate fees and planned insider debt repayment are separately documented.",
+    "source_preservation": "Usable source bytes preserved with SHA-256. Failed/challenge downloads retained only in capture_attempts.json, excluded from sources and factual support."
+  },
+  "claims": [
+    {
+      "id": "WTC-C001",
+      "key": "land",
+      "group": "post_attack_finances",
+      "subject": "Port Authority of New York and New Jersey",
+      "claim": "Port Authority owned the WTC land in fee simple; the July 2001 transaction conveyed long-term leaseholds.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S032",
+        "WTC-S025"
+      ],
+      "locator": "2003 opinion background; 2008 opinion Factual Background I",
+      "limits": "Ownership of a leasehold is distinct from fee ownership of the land."
+    },
+    {
+      "id": "WTC-C002",
+      "key": "main_entities",
+      "group": "post_attack_finances",
+      "subject": "WTCP main-site net lessees",
+      "claim": "1 World Trade Center LLC, 2 World Trade Center LLC, 4 World Trade Center LLC and 5 World Trade Center LLC held the original main-site office leases.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.2 n.1",
+      "limits": "Does not include original Marriott 3 WTC, Customs 6 WTC or the separately leased 7 WTC."
+    },
+    {
+      "id": "WTC-C003",
+      "key": "rename",
+      "group": "post_attack_finances",
+      "subject": "3 World Trade Center LLC",
+      "claim": "The court identifies 3 World Trade Center LLC as formerly named 5 World Trade Center LLC.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "Identity stated in 2017",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.2 n.1",
+      "limits": "This rename does not make the company the pre-attack owner of the Marriott hotel numbered 3 WTC."
+    },
+    {
+      "id": "WTC-C004",
+      "key": "wtcp_parent",
+      "group": "post_attack_finances",
+      "subject": "World Trade Center Properties LLC",
+      "claim": "WTCP was the indirect parent of the main-site net lessees through separate holding companies.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "Historical 2004 structure reproduced in 2017",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.2 n.1 and p.31 Appendix A",
+      "limits": "Parent-company status is not a distinct additional insurance receipt."
+    },
+    {
+      "id": "WTC-C005",
+      "key": "larry_swtc",
+      "group": "post_attack_finances",
+      "subject": "Larry A. Silverstein / Silverstein WTC LLC",
+      "claim": "The 2004 chart identifies Larry Silverstein as sole managing member holding 100% of Silverstein WTC LLC.",
+      "amount": 100,
+      "currency": null,
+      "unit": "percent membership",
+      "period": "2004 chart",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.31 Appendix A",
+      "limits": "Historical structure; not a current ownership certification."
+    },
+    {
+      "id": "WTC-C006",
+      "key": "layer1",
+      "group": "post_attack_finances",
+      "subject": "Silverstein WTC LLC / Silverstein WTC Properties LLC",
+      "claim": "Silverstein WTC LLC held a 33⅓% membership interest and was managing member of Silverstein WTC Properties LLC.",
+      "amount": 33.333333333333336,
+      "currency": null,
+      "unit": "percent membership, stated 33⅓%",
+      "period": "2004 chart",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.31 Appendix A, upper 33⅓% link",
+      "limits": "Other members and economic waterfalls are not identified by this chart."
+    },
+    {
+      "id": "WTC-C007",
+      "key": "layer2",
+      "group": "post_attack_finances",
+      "subject": "Silverstein WTC Properties LLC / WTCP",
+      "claim": "Silverstein WTC Properties LLC held a separate 33⅓% membership interest and was managing member of WTCP.",
+      "amount": 33.333333333333336,
+      "currency": null,
+      "unit": "percent membership, stated 33⅓%",
+      "period": "2004 chart",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.31 Appendix A, lower 33⅓% link",
+      "limits": "Do not convert management control or court shorthand into 100% personal economic ownership."
+    },
+    {
+      "id": "WTC-C008",
+      "key": "holding1",
+      "group": "post_attack_finances",
+      "subject": "1 WTC Holdings LLC",
+      "claim": "WTCP owned 100% of 1 WTC Holdings LLC, which owned 100% of 1 World Trade Center LLC.",
+      "amount": 100,
+      "currency": null,
+      "unit": "percent at each corporate link",
+      "period": "2004 chart",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.31 Appendix A",
+      "limits": "1 WTC changed ownership in 2006; 5 World Trade Center LLC was later renamed 3 World Trade Center LLC."
+    },
+    {
+      "id": "WTC-C009",
+      "key": "holding2",
+      "group": "post_attack_finances",
+      "subject": "2 WTC Holdings LLC",
+      "claim": "WTCP owned 100% of 2 WTC Holdings LLC, which owned 100% of 2 World Trade Center LLC.",
+      "amount": 100,
+      "currency": null,
+      "unit": "percent at each corporate link",
+      "period": "2004 chart",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.31 Appendix A",
+      "limits": "1 WTC changed ownership in 2006; 5 World Trade Center LLC was later renamed 3 World Trade Center LLC."
+    },
+    {
+      "id": "WTC-C010",
+      "key": "holding4",
+      "group": "post_attack_finances",
+      "subject": "4 WTC Holdings LLC",
+      "claim": "WTCP owned 100% of 4 WTC Holdings LLC, which owned 100% of 4 World Trade Center LLC.",
+      "amount": 100,
+      "currency": null,
+      "unit": "percent at each corporate link",
+      "period": "2004 chart",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.31 Appendix A",
+      "limits": "1 WTC changed ownership in 2006; 5 World Trade Center LLC was later renamed 3 World Trade Center LLC."
+    },
+    {
+      "id": "WTC-C011",
+      "key": "holding5",
+      "group": "post_attack_finances",
+      "subject": "5 WTC Holdings LLC",
+      "claim": "WTCP owned 100% of 5 WTC Holdings LLC, which owned 100% of 5 World Trade Center LLC.",
+      "amount": 100,
+      "currency": null,
+      "unit": "percent at each corporate link",
+      "period": "2004 chart",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.31 Appendix A",
+      "limits": "1 WTC changed ownership in 2006; 5 World Trade Center LLC was later renamed 3 World Trade Center LLC."
+    },
+    {
+      "id": "WTC-C012",
+      "key": "spi_owner",
+      "group": "post_attack_finances",
+      "subject": "Larry Silverstein / Silverstein Properties Inc.",
+      "claim": "The chart shows Larry Silverstein holding 100% of Silverstein Properties Inc.",
+      "amount": 100,
+      "currency": null,
+      "unit": "percent shareholding",
+      "period": "2004 chart",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.31 Appendix A",
+      "limits": "Dated management-company ownership, separate from leaseholding ownership."
+    },
+    {
+      "id": "WTC-C013",
+      "key": "management",
+      "group": "post_attack_finances",
+      "subject": "Silverstein WTC Mgmt Co LLC",
+      "claim": "The chart gives Larry Silverstein 99.5% and Silverstein Properties Inc. 0.5% of Silverstein WTC Mgmt Co LLC.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2004 chart",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.31 Appendix A",
+      "limits": "Court captions also spell the entity Silverstein WTC Management Co., LLC."
+    },
+    {
+      "id": "WTC-C014",
+      "key": "facility",
+      "group": "post_attack_finances",
+      "subject": "Silverstein WTC Facility Manager LLC",
+      "claim": "Silverstein WTC Mgmt Co LLC held 100% of Silverstein WTC Facility Manager LLC as sole managing member.",
+      "amount": 100,
+      "currency": null,
+      "unit": "percent membership",
+      "period": "2004 chart",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001"
+      ],
+      "locator": "PDF p.31 Appendix A",
+      "limits": "Facility manager is not automatically an insurance payee."
+    },
+    {
+      "id": "WTC-C015",
+      "key": "pa1",
+      "group": "post_attack_finances",
+      "subject": "1 World Trade Center LLC / Port Authority",
+      "claim": "Port Authority acquired 1 World Trade Center LLC effective November 16, 2006 and assumed Freedom Tower/Tower 5 development responsibilities.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2006-11-16",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S003"
+      ],
+      "locator": "PDF p.67, printed p.63, WTC redevelopment",
+      "limits": "Silverstein net lessees retained Towers 2, 3 and 4 responsibilities; distinguish subsequent rebuilt buildings from original numbering."
+    },
+    {
+      "id": "WTC-C016",
+      "key": "retail_spv",
+      "group": "post_attack_finances",
+      "subject": "Westfield WTC LLC / WTC Retail LLC",
+      "claim": "Westfield held the original retail lease; Port Authority bought the retail net lessee in December 2003 and renamed it WTC Retail LLC.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001–2003",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S007",
+        "WTC-S003",
+        "WTC-S014"
+      ],
+      "locator": "2001 10-Q WTC note; 2008 PA report PDF p.66; 2006 court caption",
+      "limits": "The retail interest did not confer ownership of the office towers."
+    },
+    {
+      "id": "WTC-C017",
+      "key": "lowy",
+      "group": "post_attack_finances",
+      "subject": "Frank P. Lowy / Westfield",
+      "claim": "Westfield America’s 2001 proxy identifies Frank P. Lowy as chairman of Westfield America, Westfield America Management and Westfield Holdings.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S008"
+      ],
+      "locator": "Directors / Frank P. Lowy biography",
+      "limits": "Corporate leadership is not evidence of a personal WTC insurance distribution."
+    },
+    {
+      "id": "WTC-C018",
+      "key": "goldman",
+      "group": "post_attack_finances",
+      "subject": "Lloyd Goldman / BLDG Management",
+      "claim": "An affiliated 2008 biography identifies Goldman as BLDG president/principal and a WTC lease investor with Silverstein.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2008 biography describing 2001 investment",
+      "measure": "relationship_or_documentary_fact",
+      "status": "first_party_biographical_claim",
+      "source_ids": [
+        "WTC-S034"
+      ],
+      "locator": "PDF p.3, Goldman biography",
+      "limits": "Its two-thirds wording is not a complete cap table and is not used to assign payout shares; investment vehicles and distributions remain unresolved."
+    },
+    {
+      "id": "WTC-C019",
+      "key": "cayre",
+      "group": "post_attack_finances",
+      "subject": "Joseph (Joe) Cayre / Midtown Equities",
+      "claim": "Cayre’s affiliated biography identifies him as Midtown Equities founder and describes the joint WTC lease acquisition with Silverstein and Goldman families.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001 transaction described in later biographies",
+      "measure": "relationship_or_documentary_fact",
+      "status": "first_party_biographical_claim",
+      "source_ids": [
+        "WTC-S035",
+        "WTC-S037"
+      ],
+      "locator": "Cayre biography; company WTC project description",
+      "limits": "Exact WTC investment SPVs, ownership percentages and personal distributions are not disclosed."
+    },
+    {
+      "id": "WTC-C020",
+      "key": "marriott",
+      "group": "post_attack_finances",
+      "subject": "Original 3 WTC / Host Marriott",
+      "claim": "Host Marriott held the original 3 WTC hotel net lease; Marriott International was the hotel manager, a separate company.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "Before 2003 lease surrender",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S019",
+        "WTC-S033"
+      ],
+      "locator": "2003 10-K September 11 accounting note; PA minutes printed p.510 / PDF p.9",
+      "limits": "Original Marriott hotel is not the rebuilt office tower 3 WTC."
+    },
+    {
+      "id": "WTC-C021",
+      "key": "hmh",
+      "group": "post_attack_finances",
+      "subject": "HMH WTC LLC",
+      "claim": "Host Marriott LP’s 2005 subsidiary exhibit lists HMH WTC LLC, a Delaware entity.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2005",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S036"
+      ],
+      "locator": "Exhibit 21.1, item 243",
+      "limits": "Listing proves subsidiary identity only; the exact hotel settlement payment account and any earlier HMH WTC Inc. conversion were not traced."
+    },
+    {
+      "id": "WTC-C022",
+      "key": "customs",
+      "group": "post_attack_finances",
+      "subject": "Original 6 WTC / General Services Administration",
+      "claim": "GSA leased all of original 6 WTC for U.S. Customs; the 2003 agreement waived rebuilding at that exact location while addressing substitute space rights.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-07-31",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S010"
+      ],
+      "locator": "PDF p.24 / printed p.352",
+      "limits": "No separate private-owner insurance windfall is established by this lease record."
+    },
+    {
+      "id": "WTC-C023",
+      "key": "7original",
+      "group": "post_attack_finances",
+      "subject": "7 World Trade Company, L.P.",
+      "claim": "Original 7 WTC used a separate ground lease, dated December 31, 1980, held by 7 World Trade Company, L.P.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "1980–2005",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S006",
+        "WTC-S012"
+      ],
+      "locator": "2006 Moody’s lease, Article 1 and ground lease references; 2012 OS Appendix audited statements Note 1",
+      "limits": "Court captions sometimes use 7 World Trade Center Company, L.P.; retain legal-document spelling as canonical, aliases separately."
+    },
+    {
+      "id": "WTC-C024",
+      "key": "7assign",
+      "group": "post_attack_finances",
+      "subject": "7 World Trade Center, LLC",
+      "claim": "The 7 WTC ground lease was restated February 6, 2003 and assigned March 21, 2005 to 7 World Trade Center, LLC, owned by the partnership.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003–2005",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S006",
+        "WTC-S012"
+      ],
+      "locator": "Moody’s lease ground lease definition; OS PDF p.474, Note 1",
+      "limits": "Original and rebuilt entities must not be merged into the main-site WTCP insurance program."
+    },
+    {
+      "id": "WTC-C025",
+      "key": "7ii",
+      "group": "post_attack_finances",
+      "subject": "7 World Trade Center II, LLC",
+      "claim": "The 2012 borrower was 7 World Trade Center II, LLC, wholly owned by 7 World Trade Center, LLC, itself wholly owned by 7 World Trade Company, L.P.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2012 refinancing",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF pp.27–28, The Borrower; cover / summary",
+      "limits": "Dated structure, not a current beneficial ownership filing."
+    },
+    {
+      "id": "WTC-C026",
+      "key": "7owners",
+      "group": "post_attack_finances",
+      "subject": "7 World Trade Company, L.P. owners",
+      "claim": "The 2012 disclosure gives Silverstein Development Corporation 49%, Silverstein–7 World Trade Company, Inc. 1%, and Klara Silverstein 50% of the partnership.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2012 official statement",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.27, The Borrower",
+      "limits": "Percentage holdings do not override preferred-return and distribution waterfall terms."
+    },
+    {
+      "id": "WTC-C027",
+      "key": "sdc_owner",
+      "group": "post_attack_finances",
+      "subject": "Larry Silverstein / Silverstein Development Corporation",
+      "claim": "The 2012 disclosure identifies Larry Silverstein as 100% owner of Silverstein Development Corporation.",
+      "amount": 100,
+      "currency": null,
+      "unit": "percent shareholding",
+      "period": "2012",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.27, The Borrower",
+      "limits": "Does not establish amounts personally distributed from the company."
+    },
+    {
+      "id": "WTC-C028",
+      "key": "coned",
+      "group": "post_attack_finances",
+      "subject": "Consolidated Edison / rebuilt 7 WTC",
+      "claim": "Con Edison’s substation and the office tower occupy separate Port Authority ground leases with reciprocal easements.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "Rebuilt 7 WTC",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF pp.26–27; audited statements Note 8, PDF p.480",
+      "limits": "Con Edison is not the office borrower or the recipient of the office property insurance settlement."
+    },
+    {
+      "id": "WTC-C029",
+      "key": "auction",
+      "group": "post_attack_finances",
+      "subject": "2001 WTC lease auction",
+      "claim": "The Port Authority accepted the Silverstein/Westfield second-place bid in April 2001 after Vornado failed to complete negotiations; leases were executed July 16 and the financing/retail closing occurred July 24.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "April–July 2001",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S002",
+        "WTC-S003",
+        "WTC-S007",
+        "WTC-S025",
+        "WTC-S026"
+      ],
+      "locator": "2013 findings ¶4; 2008 Factual Background I; Westfield WTC note; PA 2008 report PDF p.66 dated mortgage; GMAC 2001 mortgage discussion",
+      "limits": "Competitive transaction chronology supplies context; it does not itself prove or disprove every alleged private communication."
+    },
+    {
+      "id": "WTC-C030",
+      "key": "lease_pv",
+      "group": "post_attack_finances",
+      "subject": "WTCP and Westfield",
+      "claim": "The combined lease consideration was valued at $3.211bn, including continuing payments.",
+      "amount": 3211000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001",
+      "measure": "lease_consideration_present_value",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S002",
+        "WTC-S025"
+      ],
+      "locator": "2013 findings ¶4; 2008 Factual Background I",
+      "limits": "Not $3.211bn paid in cash at closing. Some opinions use loose paid wording; their detailed breakdown includes future rents."
+    },
+    {
+      "id": "WTC-C031",
+      "key": "office_pv",
+      "group": "post_attack_finances",
+      "subject": "WTCP office leases",
+      "claim": "The office share of lease consideration was $2.805bn.",
+      "amount": 2805000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001",
+      "measure": "lease_consideration_present_value",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S002",
+        "WTC-S025",
+        "WTC-S001"
+      ],
+      "locator": "2013 findings ¶4; 2017 opinion valuation discussion",
+      "limits": "Not a personal equity contribution, construction cost or final tort valuation; the 2015 appellate court rejected equating it automatically with leasehold market value."
+    },
+    {
+      "id": "WTC-C032",
+      "key": "office_closing",
+      "group": "post_attack_finances",
+      "subject": "WTCP office net lessees",
+      "claim": "WTCP was to pay $491m at closing under the court’s transaction breakdown.",
+      "amount": 491000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001 closing",
+      "measure": "upfront_lease_payment",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S025"
+      ],
+      "locator": "Factual Background I",
+      "limits": "Does not include all fees, financing reserves or investor contributions.",
+      "payer": "WTCP office net lessees",
+      "recipient": "Port Authority"
+    },
+    {
+      "id": "WTC-C033",
+      "key": "retail_closing",
+      "group": "post_attack_finances",
+      "subject": "Westfield retail lessee",
+      "claim": "Westfield was to pay $125m at closing under the court’s transaction breakdown.",
+      "amount": 125000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001 closing",
+      "measure": "upfront_lease_payment",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S025"
+      ],
+      "locator": "Factual Background I",
+      "limits": "Issuer later describes total initial retail investment of $127m; difference should not be silently removed.",
+      "payer": "Westfield retail lessee",
+      "recipient": "Port Authority"
+    },
+    {
+      "id": "WTC-C034",
+      "key": "retail_investment",
+      "group": "post_attack_finances",
+      "subject": "Westfield America Trust",
+      "claim": "Westfield disclosed $127m initial retail investment, including $100m debt.",
+      "amount": 127000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001",
+      "measure": "initial_investment",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S023",
+        "WTC-S020"
+      ],
+      "locator": "ASX 2002-02-22 address, WTC paragraph; 2004 memorandum PDF p.89",
+      "limits": "Company investment, not Frank Lowy’s personal cash. It is not additive to the $125m closing payment."
+    },
+    {
+      "id": "WTC-C035",
+      "key": "retail_debt",
+      "group": "post_attack_finances",
+      "subject": "UBS Warburg Real Estate Investments, Inc.",
+      "claim": "Westfield borrowed $100m from UBS to fund the initial retail lease payment.",
+      "amount": 100000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "July 2001",
+      "measure": "loan_principal_originated",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S007",
+        "WTC-S023"
+      ],
+      "locator": "2001 10-Q WTC acquisition and debt notes; ASX address",
+      "limits": "Debt, not a grant. Three-year term; rate greater of LIBOR +2.65% or 6.60%.",
+      "payer": "UBS Warburg Real Estate Investments, Inc.",
+      "recipient": "Westfield retail lessee"
+    },
+    {
+      "id": "WTC-C036",
+      "key": "retail_equity",
+      "group": "post_attack_finances",
+      "subject": "Westfield retail investment",
+      "claim": "Subtracting disclosed debt from disclosed initial investment implies $27m non-debt funding.",
+      "amount": 27000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001",
+      "measure": "derived_non_debt_funding",
+      "status": "calculated",
+      "source_ids": [
+        "WTC-S023"
+      ],
+      "locator": "127m initial investment minus 100m debt",
+      "limits": "Not a verified personal contribution by Lowy; full transaction closing statement was not obtained."
+    },
+    {
+      "id": "WTC-C037",
+      "key": "gmac_loan",
+      "group": "post_attack_finances",
+      "subject": "GMAC / main-site lease financing",
+      "claim": "GMAC disclosed a $563m first mortgage secured by original WTC 1, 2, 4 and 5 leaseholds.",
+      "amount": 563000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001",
+      "measure": "loan_principal_originated",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S026"
+      ],
+      "locator": "GMAC 2001 10-K mortgage operations discussion",
+      "limits": "Original loan principal; later PA reports approximately $562m prepayment. Do not add origination and repayment as separate benefits.",
+      "payer": "GMAC Commercial Mortgage financing",
+      "recipient": "WTCP main-site net lessees"
+    },
+    {
+      "id": "WTC-C038",
+      "key": "gmac_sold",
+      "group": "post_attack_finances",
+      "subject": "GMAC WTC securitization",
+      "claim": "GMAC sold $483m of the mortgage bonds to investors.",
+      "amount": 483000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001",
+      "measure": "debt_securitization_investor_share",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S026"
+      ],
+      "locator": "WTC mortgage discussion",
+      "limits": "Component of the $563m financing, not an additional loan."
+    },
+    {
+      "id": "WTC-C039",
+      "key": "gmac_retained",
+      "group": "post_attack_finances",
+      "subject": "GMAC WTC securitization",
+      "claim": "GMAC retained $80m of subordinate WTC bonds.",
+      "amount": 80000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001",
+      "measure": "debt_securitization_retained_share",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S026"
+      ],
+      "locator": "WTC mortgage discussion",
+      "limits": "Component of the $563m financing, not a profit amount."
+    },
+    {
+      "id": "WTC-C040",
+      "key": "wellsford",
+      "group": "post_attack_finances",
+      "subject": "Wellsford / Second Holding",
+      "claim": "Second Holding bought $24.825m of Series 2001-WTC mortgage certificates; its issuer reported the entire WTC bond offering repaid in December 2003.",
+      "amount": 24825000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "August 2001–December 2003",
+      "measure": "mortgage_certificate_principal_repaid",
+      "status": "issuer_reported_repayment",
+      "source_ids": [
+        "WTC-S027"
+      ],
+      "locator": "Segment Information: World Trade Center debt investment",
+      "limits": "A subset of the GMAC securitization; principal returned is not profit and not a second insurance recovery.",
+      "payer": "WTCP mortgage borrower",
+      "recipient": "Second Holding / WTC certificate holders"
+    },
+    {
+      "id": "WTC-C041",
+      "key": "insurance_required",
+      "group": "post_attack_finances",
+      "subject": "July 2001 lease and lender requirements",
+      "claim": "The lease required property and business-interruption insurance, with no terrorism exclusion where available at commercially reasonable rates; GMAC separately required coverage without a terrorism exclusion.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "Before September 11, 2001",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001",
+        "WTC-S026"
+      ],
+      "locator": "2017 opinion lease §14.1.1–.2, PDF pp.12–15; GMAC WTC mortgage discussion",
+      "limits": "Documentary counterpoint to claims that terrorism coverage alone proves a special advance warning."
+    },
+    {
+      "id": "WTC-C042",
+      "key": "minimum_limit",
+      "group": "post_attack_finances",
+      "subject": "Main-site lease insurance requirement",
+      "claim": "The lease specified a minimum per-occurrence property limit equal to the lesser of replacement cost or $1.5bn.",
+      "amount": 1500000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "July 2001",
+      "measure": "contractual_minimum_insurance_limit",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S001",
+        "WTC-S021"
+      ],
+      "locator": "Lease §14.1.1 quoted in opinions",
+      "limits": "A minimum lease requirement, not the actual policy limit or payment."
+    },
+    {
+      "id": "WTC-C043",
+      "key": "policy_limit",
+      "group": "post_attack_finances",
+      "subject": "WTC main-site property/BI insurance program",
+      "claim": "The actual combined insurance limit was $3,546,800,000 per occurrence.",
+      "amount": 3546800000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "September 2001",
+      "measure": "insurance_limit_per_occurrence",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S013",
+        "WTC-S021"
+      ],
+      "locator": "2018 opinion PDF p.2; 2012 opinion background",
+      "limits": "Property damage and business interruption shared the limit; multiple policies and payees. Not a payment."
+    },
+    {
+      "id": "WTC-C044",
+      "key": "binders",
+      "group": "post_attack_finances",
+      "subject": "Willis / WTC insurers",
+      "claim": "Coverage was bound before the July 2001 closing; nearly all final policies were still being negotiated on September 11. Binding interim contracts supplied coverage.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "July–September 2001",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S028",
+        "WTC-S014"
+      ],
+      "locator": "Willis 2003 10-K WTC legal discussion; 2006 appellate opinion introduction/background",
+      "limits": "Unfinished final wording does not mean no valid insurance existed."
+    },
+    {
+      "id": "WTC-C045",
+      "key": "wilprop",
+      "group": "post_attack_finances",
+      "subject": "One versus two occurrences",
+      "claim": "The jury found nine of twelve Phase I insurers and twenty Lloyd’s syndicates bound to the one-occurrence WilProp form; nine Phase II insurers owed two-occurrence treatment under other wording. The Second Circuit affirmed.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2004 jury trials; affirmed 2006-10-18",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S014"
+      ],
+      "locator": "Background and opening disposition",
+      "limits": "No across-the-board double payout; the broker’s own WilProp wording restricted recovery for many insurers."
+    },
+    {
+      "id": "WTC-C046",
+      "key": "brokers",
+      "group": "post_attack_finances",
+      "subject": "Willis of New York / Willis Group",
+      "claim": "Willis placed the insurance as broker; it did not underwrite the risk.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S028",
+        "WTC-S032"
+      ],
+      "locator": "Willis 10-K WTC paragraph; 2003 opinion background",
+      "limits": "Broker, insurer, mortgagee, trustee and leaseholder are different roles."
+    },
+    {
+      "id": "WTC-C047",
+      "key": "trustee",
+      "group": "post_attack_finances",
+      "subject": "Wells Fargo Bank Minnesota, N.A.",
+      "claim": "Court captions identify Wells Fargo Bank Minnesota as trustee for holders of GMAC Commercial Mortgage Securities mortgage-backed Series 2001-WTC certificates.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001–2006 litigation",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S014",
+        "WTC-S032"
+      ],
+      "locator": "Full case captions",
+      "limits": "Trustee status is not beneficial ownership of the WTC leasehold."
+    },
+    {
+      "id": "WTC-C048",
+      "key": "insurers",
+      "group": "post_attack_finances",
+      "subject": "WTC insurance counterparties",
+      "claim": "Named insurers include SR International/Swiss Re, Travelers, Allianz, Hartford, St. Paul, Royal Indemnity, QBE, IRI and Lloyd’s syndicates.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001–2006",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S014",
+        "WTC-S032"
+      ],
+      "locator": "Full captions and trial background",
+      "limits": "Parties occupied different policy layers; the roster is not a finding of collusion or misuse."
+    },
+    {
+      "id": "WTC-C049",
+      "key": "available_limits",
+      "group": "post_attack_finances",
+      "subject": "WTC main-site insurance program",
+      "claim": "The post-litigation aggregate available limits were $4,678,906,257.",
+      "amount": 4678906257,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "By July 2007",
+      "measure": "available_insurance_limits_after_occurrence_litigation",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S002"
+      ],
+      "locator": "Findings ¶18",
+      "limits": "Not actual proceeds and not the theoretical $7bn two-occurrence maximum."
+    },
+    {
+      "id": "WTC-C050",
+      "key": "global_recovery",
+      "group": "post_attack_finances",
+      "subject": "WTC main-site insurance program",
+      "claim": "By July 2007 the insurers had paid a total of $4,581,794,675, including interim advances.",
+      "amount": 4581794675,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Through July 2007",
+      "measure": "gross_insurance_recovery",
+      "status": "court_found_paid",
+      "source_ids": [
+        "WTC-S002"
+      ],
+      "locator": "Findings ¶18",
+      "limits": "Program-wide amount includes WTCP and retail allocations. Do not add interim advances or the later $140m retail buyout again.",
+      "payer": "Participating WTC property insurers",
+      "recipient": "WTCP and retail insured interests"
+    },
+    {
+      "id": "WTC-C051",
+      "key": "wtcp_allocation",
+      "group": "post_attack_finances",
+      "subject": "WTCP",
+      "claim": "The court allocated $4,091,364,040 of the global settlement to WTCP.",
+      "amount": 4091364040,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Through July 2007",
+      "measure": "insurance_allocation_within_global_total",
+      "status": "court_found_allocation",
+      "source_ids": [
+        "WTC-S002"
+      ],
+      "locator": "Findings ¶18",
+      "limits": "Subset of $4,581,794,675; not personally paid to Larry Silverstein.",
+      "recipient": "WTCP interests"
+    },
+    {
+      "id": "WTC-C052",
+      "key": "retail_allocation",
+      "group": "post_attack_finances",
+      "subject": "Retail insurance allocation",
+      "claim": "The balance allocated to Westfield/retail equals $490,430,635.",
+      "amount": 490430635,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Through July 2007",
+      "measure": "derived_insurance_allocation_within_global_total",
+      "status": "calculated_from_court_totals",
+      "source_ids": [
+        "WTC-S002"
+      ],
+      "locator": "Calculation: 4,581,794,675 minus 4,091,364,040, Findings ¶18",
+      "limits": "The PA acquired the retail SPV in 2003. This does not establish that this full amount was later cash to Westfield or Lowy."
+    },
+    {
+      "id": "WTC-C053",
+      "key": "wtcp_net",
+      "group": "post_attack_finances",
+      "subject": "WTCP",
+      "claim": "WTCP’s recovery net of the specified claim preparation, appraisal and premium deductions was $4,044,082,315.",
+      "amount": 4044082315,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Through 2013 findings",
+      "measure": "insurance_recovery_net_of_specified_deductions",
+      "status": "court_found_net_amount",
+      "source_ids": [
+        "WTC-S002"
+      ],
+      "locator": "Findings ¶21",
+      "limits": "Not net profit: excludes rebuilding, continuing rent, debt repayment, other operating costs and distributions analysis."
+    },
+    {
+      "id": "WTC-C054",
+      "key": "claimprep",
+      "group": "post_attack_finances",
+      "subject": "WTCP insurance claim expenses",
+      "claim": "Claims preparation fees deducted from WTCP recovery totaled $10,352,540.",
+      "amount": 10352540,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Insurance litigation period",
+      "measure": "expense_component_of_net_reconciliation",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S002"
+      ],
+      "locator": "Findings ¶21",
+      "limits": "Already deducted in the $4,044,082,315 figure; no individual payee breakdown."
+    },
+    {
+      "id": "WTC-C055",
+      "key": "appraisal",
+      "group": "post_attack_finances",
+      "subject": "WTCP insurance appraisal expenses",
+      "claim": "Appraisal fees and costs deducted totaled $31,030,471.",
+      "amount": 31030471,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Insurance litigation period",
+      "measure": "expense_component_of_net_reconciliation",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S002"
+      ],
+      "locator": "Findings ¶21",
+      "limits": "Already deducted from the net recovery; not additional insurance proceeds."
+    },
+    {
+      "id": "WTC-C056",
+      "key": "premiums",
+      "group": "post_attack_finances",
+      "subject": "WTCP insurance premiums",
+      "claim": "Two years of premiums deducted totaled $5,898,714.",
+      "amount": 5898714,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Two years identified by court",
+      "measure": "expense_component_of_net_reconciliation",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S002"
+      ],
+      "locator": "Findings ¶21",
+      "limits": "Not all lifetime premiums or all litigation expenses."
+    },
+    {
+      "id": "WTC-C057",
+      "key": "policy_loss",
+      "group": "post_attack_finances",
+      "subject": "Insurance amount versus insured loss",
+      "claim": "The court described WTCP’s claim as a policy-limits loss: insured losses exceeded recoverable insurance; settlements did not allocate payments between each claimed loss category.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2013 findings",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S002"
+      ],
+      "locator": "Findings ¶19–20",
+      "limits": "Does not independently quantify final private-partner profit or prove every claimed cost."
+    },
+    {
+      "id": "WTC-C058",
+      "key": "uses2008",
+      "group": "post_attack_finances",
+      "subject": "WTCP/retail insurance uses",
+      "claim": "PA reported approximately $2.3bn already used for business interruption, rent, mortgage prepayment, the retail buyout and redevelopment costs.",
+      "amount": 2300000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "As of 2008 annual report",
+      "measure": "reported_uses_of_existing_insurance_proceeds",
+      "status": "reported_amount",
+      "source_ids": [
+        "WTC-S003"
+      ],
+      "locator": "PDF p.66 / printed p.62",
+      "limits": "Mixed uses of money already in the settlement total; not an additional award."
+    },
+    {
+      "id": "WTC-C059",
+      "key": "mortgage_repayment",
+      "group": "post_attack_finances",
+      "subject": "GMAC mortgage payoff",
+      "claim": "PA identifies approximately $562m of insurance-funded mortgage prepayment.",
+      "amount": 562000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "By 2008; certificates report December 2003 repayment",
+      "measure": "loan_principal_repayment",
+      "status": "official_reported_approximate_use",
+      "source_ids": [
+        "WTC-S003"
+      ],
+      "locator": "PDF p.66 / printed p.62",
+      "limits": "Subset of the reported $2.3bn uses and the global insurance recovery; original mortgage face amount was $563m.",
+      "payer": "Main-site insurance funds / borrower",
+      "recipient": "GMAC mortgage certificate financing"
+    },
+    {
+      "id": "WTC-C060",
+      "key": "westfield_exit",
+      "group": "post_attack_finances",
+      "subject": "Westfield retail buyout",
+      "claim": "PA bought the retail net lessee from Westfield for $140m on December 23, 2003.",
+      "amount": 140000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003-12-23",
+      "measure": "sale_consideration_for_retail_interest",
+      "status": "official_and_issuer_reported_completed_transaction",
+      "source_ids": [
+        "WTC-S003",
+        "WTC-S020"
+      ],
+      "locator": "PA PDF p.66; Westfield memorandum PDF p.90",
+      "limits": "Funded within insurance uses. Sale price is not Frank Lowy’s personal profit; original cost, debt and interim insurance overlap require a closing ledger.",
+      "payer": "Port Authority / insurance funds",
+      "recipient": "Westfield retail interest"
+    },
+    {
+      "id": "WTC-C061",
+      "key": "westfield_advance",
+      "group": "post_attack_finances",
+      "subject": "Westfield America Trust",
+      "claim": "Westfield reported its share of $150m interim insurance payments as $17.3m.",
+      "amount": 17300000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "By February 22, 2002",
+      "measure": "interim_insurance_payment",
+      "status": "issuer_reported_paid",
+      "source_ids": [
+        "WTC-S023"
+      ],
+      "locator": "2002-02-22 meeting address, WTC paragraph",
+      "limits": "Included in subsequent global settlement; no double count with the final allocation or exit price without a full closing statement."
+    },
+    {
+      "id": "WTC-C062",
+      "key": "rebuild_rent",
+      "group": "post_attack_finances",
+      "subject": "WTCP contractual obligations",
+      "claim": "The lease required rebuilding at the lessee’s expense even if insurance was insufficient, continued rent after destruction, and restricted use of proceeds through the rebuilding framework.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "July 2001 lease; later amendments separately relevant",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001",
+        "WTC-S021"
+      ],
+      "locator": "2017 opinion lease §§14–16, PDF pp.12–18",
+      "limits": "Original obligations were later restructured. Use the applicable agreement for each later period; do not assume all 2001 terms remained unchanged."
+    },
+    {
+      "id": "WTC-C063",
+      "key": "2015remand",
+      "group": "post_attack_finances",
+      "subject": "WTCP tort litigation procedural history",
+      "claim": "The 2015 appeal vacated/remanded key valuation and collateral-source rulings; the 2017 opinion interpreted lease obligations on remand.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2013–2017",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S001",
+        "WTC-S013"
+      ],
+      "locator": "2017 opinion PDF pp.2–5; 2018 opinion background",
+      "limits": "The 2013 no-additional-tort-recovery conclusion should not be presented as the final disposition; the accounting figures remain separately documented."
+    },
+    {
+      "id": "WTC-C064",
+      "key": "airline_subro",
+      "group": "post_attack_finances",
+      "subject": "Aviation defendants / property insurers",
+      "claim": "The 2010 aviation-property settlement resolved insurers’ aggregate subrogation claims for $1.2bn; approval was affirmed in 2011.",
+      "amount": 1200000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2010–2011",
+      "measure": "insurer_subrogation_settlement",
+      "status": "court_approved_settlement",
+      "source_ids": [
+        "WTC-S013",
+        "WTC-S005"
+      ],
+      "locator": "2018 opinion PDF p.3; 2011 IRI jurisdiction opinion",
+      "limits": "Recovery primarily by insurers that had already compensated insureds, not another $1.2bn to Silverstein. WTC7’s contractual share is separately included below.",
+      "payer": "Aviation defendants / their insurers",
+      "recipient": "Subrogated property insurers"
+    },
+    {
+      "id": "WTC-C065",
+      "key": "airline_direct",
+      "group": "post_attack_finances",
+      "subject": "WTCP plaintiffs / aviation defendants",
+      "claim": "The 2018 court opinion describes aviation defendants paying plaintiffs approximately $95m under the settlement approved December 21, 2017.",
+      "amount": 95000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2017 settlement; described in 2018",
+      "measure": "direct_tort_settlement",
+      "status": "court_described_payment_and_approval",
+      "source_ids": [
+        "WTC-S013",
+        "WTC-S024"
+      ],
+      "locator": "2018 opinion PDF p.5; master docket ECF 1953",
+      "limits": "Approximate primary-source amount; media report $95.1m. Joint resolution covered main-site and WTC7 actions; allocation and personal cash endpoints are not supplied.",
+      "payer": "Aviation defendants / insurers",
+      "recipient": "WTCP plaintiff entities under joint settlement"
+    },
+    {
+      "id": "WTC-C066",
+      "key": "qbe_rejection",
+      "group": "post_attack_finances",
+      "subject": "WTCP claim against QBE subrogation proceeds",
+      "claim": "The court granted QBE summary judgment and dismissed the remaining demand for a share of QBE subrogation proceeds in August 2018.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2018-08-02/03",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S013",
+        "WTC-S024"
+      ],
+      "locator": "2018 opinion disposition; ECF 1958–1959",
+      "limits": "Litigation outcome, not evidence that every insurance or redevelopment transaction was reviewed for fraud."
+    },
+    {
+      "id": "WTC-C067",
+      "key": "7iri",
+      "group": "post_attack_finances",
+      "subject": "7 World Trade Company, L.P.",
+      "claim": "IRI’s 2005 settlement paid $819m to 7WTCo.",
+      "amount": 819000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005",
+      "measure": "gross_insurance_settlement",
+      "status": "court_reported_paid",
+      "source_ids": [
+        "WTC-S004",
+        "WTC-S002"
+      ],
+      "locator": "2012 corrected opinion PDF p.3; 2013 findings ¶23",
+      "limits": "Separate from the main-site $4.5818bn program; encompasses property and business-interruption losses.",
+      "payer": "Industrial Risk Insurers",
+      "recipient": "7 World Trade Company, L.P."
+    },
+    {
+      "id": "WTC-C068",
+      "key": "7subro_share",
+      "group": "post_attack_finances",
+      "subject": "7WTCo share of IRI subrogation",
+      "claim": "IRI later paid $11,936,584.28, representing 7WTCo’s 9.8% contractual share of IRI’s allocated net subrogation recovery.",
+      "amount": 11936584.28,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2011-12-02",
+      "measure": "contractual_share_of_insurer_subrogation",
+      "status": "court_reported_paid",
+      "source_ids": [
+        "WTC-S004",
+        "WTC-S002"
+      ],
+      "locator": "2012 corrected opinion PDF p.3; 2013 findings ¶23",
+      "limits": "Already included in the $830,936,584.28 cumulative WTC7 total and derived from the $1.2bn insurer settlement.",
+      "payer": "IRI",
+      "recipient": "7 World Trade Company, L.P."
+    },
+    {
+      "id": "WTC-C069",
+      "key": "7total",
+      "group": "post_attack_finances",
+      "subject": "7WTCo cumulative recovery",
+      "claim": "Court-recorded cumulative insurance recovery was $830,936,584.28.",
+      "amount": 830936584.28,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005 plus 2011",
+      "measure": "cumulative_insurance_recovery",
+      "status": "court_reported_total",
+      "source_ids": [
+        "WTC-S004",
+        "WTC-S002"
+      ],
+      "locator": "2012 corrected opinion PDF p.3; 2013 findings ¶23",
+      "limits": "Equals $819m plus $11.93658428m. Not personal profit and not additive to those components."
+    },
+    {
+      "id": "WTC-C070",
+      "key": "7property_ins",
+      "group": "post_attack_finances",
+      "subject": "7WTCo property-replacement accounting",
+      "claim": "The 2011 tax-basis financial statements report $641,260,364 of insurance proceeds in the replacement-property schedule.",
+      "amount": 641260364,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "At December 31, 2011",
+      "measure": "insurance_component_in_tax_basis_schedule",
+      "status": "audited_tax_basis_amount",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.477 / audited Note 4, printed p.9",
+      "limits": "A property-replacement accounting subset, not the total $830.9366m insurance recovery."
+    },
+    {
+      "id": "WTC-C071",
+      "key": "7cost",
+      "group": "post_attack_finances",
+      "subject": "7WTCo replacement property",
+      "claim": "The same schedule reports cumulative replacement-property costs of $621,746,644 through 2011.",
+      "amount": 621746644,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Through December 31, 2011",
+      "measure": "cumulative_replacement_property_cost",
+      "status": "audited_tax_basis_amount",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.477 / audited Note 4; visually verified original",
+      "limits": "Not final lifetime rebuilding/tenanting cost. Source text OCR misreads the last digit; original image checked."
+    },
+    {
+      "id": "WTC-C072",
+      "key": "7excess",
+      "group": "post_attack_finances",
+      "subject": "7WTCo tax-basis replacement balance",
+      "claim": "The reported excess of property insurance over replacement cost was $19,513,720.",
+      "amount": 19513720,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "At December 31, 2011",
+      "measure": "tax_basis_replacement_balance",
+      "status": "audited_tax_basis_amount",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.477, Note 4",
+      "limits": "Reported as a liability while replacement continued; not a declared personal distribution or full economic profit."
+    },
+    {
+      "id": "WTC-C073",
+      "key": "7tax",
+      "group": "post_attack_finances",
+      "subject": "7WTCo replacement tax treatment",
+      "claim": "The statements disclose Section 1033 replacement-property treatment and an IRS extension through December 31, 2012 to replace property.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "As reported March 2012",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.477, Note 4",
+      "limits": "A disclosed tax treatment, not a finding of improper tax avoidance; no dollar estimate of permanent tax savings established."
+    },
+    {
+      "id": "WTC-C074",
+      "key": "7preferred",
+      "group": "post_attack_finances",
+      "subject": "Silverstein Development Corporation",
+      "claim": "SDC contributed approximately $51m of preferred capital in the 2005 restructuring, with priority distributions until capital and an 8.5% cumulative preferred return were paid.",
+      "amount": 51000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005 restructuring",
+      "measure": "preferred_equity_contribution",
+      "status": "audited_financial_statement_disclosure",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.474, audited Note 1",
+      "limits": "Entitlement does not prove that every preferred return was paid or quantify Larry Silverstein’s personal receipts.",
+      "payer": "Silverstein Development Corporation",
+      "recipient": "7 World Trade Company, L.P."
+    },
+    {
+      "id": "WTC-C075",
+      "key": "7bonds2005",
+      "group": "post_attack_finances",
+      "subject": "7 WTC borrower / NYCIDA",
+      "claim": "The 2005 Liberty Revenue Bonds totaled $475m ($425m Series A and $50m Series B); $475m remained payable at year-end 2011.",
+      "amount": 475000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2005 issuance; 2011 outstanding",
+      "measure": "loan_principal_tax_exempt_bonds",
+      "status": "audited_debt_outstanding",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF pp.26, 477–478, audited Note 5",
+      "limits": "Repayable financing, not a $475m grant. Funds helped finance/reimburse construction and financing costs."
+    },
+    {
+      "id": "WTC-C076",
+      "key": "7refund2012",
+      "group": "post_attack_finances",
+      "subject": "7 World Trade Center II, LLC",
+      "claim": "The 2012 offering refinanced the 2005 debt with $450.29m of Liberty Revenue Refunding Bonds.",
+      "amount": 450290000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2012 offering",
+      "measure": "refunding_bond_principal",
+      "status": "official_offering_terms",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "Cover; PDF pp.25–29; plan of finance p.61",
+      "limits": "Refinancing, not another $450.29m construction grant. Borrower repayment obligation and specified Silverstein recourse guarantees disclosed."
+    },
+    {
+      "id": "WTC-C077",
+      "key": "7cmbs2012",
+      "group": "post_attack_finances",
+      "subject": "7 World Trade Center II, LLC / 7 WTC CMBS Lender, LLC",
+      "claim": "The concurrent 2012 plan included a $125m CMBS loan through an affiliated lender.",
+      "amount": 125000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2012 offering",
+      "measure": "concurrent_refinancing_loan_principal",
+      "status": "official_offering_terms",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.29, The CMBS Loan",
+      "limits": "Loan principal, not income. Estimated cash proceeds were $124,999,936.36."
+    },
+    {
+      "id": "WTC-C078",
+      "key": "7insider_repay",
+      "group": "post_attack_finances",
+      "subject": "Larry Silverstein guarantor and affiliates",
+      "claim": "The estimated 2012 financing uses allocated $106,343,423.91 to repayment of existing mezzanine indebtedness to the guarantor and his affiliates.",
+      "amount": 106343423.91,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2012 financing plan",
+      "measure": "planned_related_party_debt_repayment",
+      "status": "planned_estimate_not_independently_confirmed_paid",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.61 / printed p.37, Estimated Sources and Uses of Funds",
+      "limits": "Amount could change with closing costs; source does not allocate Larry’s share, principal versus return, or verify disbursement. It is not a proven $106m personal profit.",
+      "payer": "7 WTC refinancing borrower",
+      "recipient": "Larry Silverstein as guarantor and his affiliates"
+    },
+    {
+      "id": "WTC-C079",
+      "key": "7mgmt2010",
+      "group": "post_attack_finances",
+      "subject": "Silverstein Properties Inc.",
+      "claim": "7WTCo disclosed 2010 management fees to SPI of $2,094,837.",
+      "amount": 2094837,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2010",
+      "measure": "related_party_management_fee",
+      "status": "audited_tax_basis_compensation_disclosure",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.478 / audited Note 6",
+      "limits": "Affiliate company fee, not personal profit. Unpaid fees listed separately are excluded from this table.",
+      "payer": "7WTCo",
+      "recipient": "Silverstein Properties Inc."
+    },
+    {
+      "id": "WTC-C080",
+      "key": "7mgmt2011",
+      "group": "post_attack_finances",
+      "subject": "Silverstein Properties Inc.",
+      "claim": "7WTCo disclosed 2011 management fees to SPI of $1,745,982.",
+      "amount": 1745982,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2011",
+      "measure": "related_party_management_fee",
+      "status": "audited_tax_basis_compensation_disclosure",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.478 / audited Note 6",
+      "limits": "Affiliate company compensation; 2.5% gross-rent formula includes BI proceeds. Not an incremental profit calculation.",
+      "payer": "7WTCo",
+      "recipient": "Silverstein Properties Inc."
+    },
+    {
+      "id": "WTC-C081",
+      "key": "7leasefee2010",
+      "group": "post_attack_finances",
+      "subject": "Silverstein Properties Inc.",
+      "claim": "7WTCo disclosed 2010 leasing commissions to SPI of $4,077.",
+      "amount": 4077,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2010",
+      "measure": "related_party_leasing_fee",
+      "status": "audited_tax_basis_compensation_disclosure",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.478 / audited Note 6",
+      "limits": "Affiliate revenue, not personal net income.",
+      "payer": "7WTCo",
+      "recipient": "Silverstein Properties Inc."
+    },
+    {
+      "id": "WTC-C082",
+      "key": "7leasefee2011",
+      "group": "post_attack_finances",
+      "subject": "Silverstein Properties Inc.",
+      "claim": "7WTCo disclosed 2011 leasing commissions to SPI of $2,287,975.",
+      "amount": 2287975,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2011",
+      "measure": "related_party_leasing_fee",
+      "status": "audited_tax_basis_compensation_disclosure",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.478 / audited Note 6",
+      "limits": "Unpaid commissions of $684,111 are separately excluded from the reported table; do not treat all accrued amounts as cash.",
+      "payer": "7WTCo",
+      "recipient": "Silverstein Properties Inc."
+    },
+    {
+      "id": "WTC-C083",
+      "key": "7devfee2010",
+      "group": "post_attack_finances",
+      "subject": "Silverstein Development Corporation",
+      "claim": "7WTCo incurred $232,240 of 2010 development fees to SDC, included in replacement-property cost.",
+      "amount": 232240,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2010",
+      "measure": "related_party_development_fee",
+      "status": "audited_incurred_amount",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.479 / audited Note 6, Development Fees",
+      "limits": "Already part of rebuilding cost, so do not add it again to total costs; not personal profit.",
+      "payer": "7WTCo",
+      "recipient": "Silverstein Development Corporation"
+    },
+    {
+      "id": "WTC-C084",
+      "key": "7income2011",
+      "group": "post_attack_finances",
+      "subject": "7 World Trade Company, L.P.",
+      "claim": "The partnership reported $3,583,672 excess of revenues over expenses on an income-tax basis for 2011.",
+      "amount": 3583672,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2011",
+      "measure": "annual_entity_income_tax_basis",
+      "status": "audited_tax_basis_amount",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.471 / audited statement of revenues and expenses",
+      "limits": "Includes operation of the rebuilt building. It is not cumulative 9/11 profit, GAAP net income, or cash distributed."
+    },
+    {
+      "id": "WTC-C085",
+      "key": "klara_income",
+      "group": "post_attack_finances",
+      "subject": "Klara Silverstein",
+      "claim": "The 2011 capital statement allocates $1,791,837 of income-tax-basis excess revenues over expenses to Klara Silverstein.",
+      "amount": 1791837,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2011",
+      "measure": "partner_allocated_tax_basis_income",
+      "status": "audited_allocation_not_cash_distribution",
+      "source_ids": [
+        "WTC-S012"
+      ],
+      "locator": "PDF p.472 / changes in partners capital",
+      "limits": "No cash distribution line is shown in the 2010–11 capital/cash-flow statements; do not equate income allocation with a payout."
+    },
+    {
+      "id": "WTC-C086",
+      "key": "hotel_recovery",
+      "group": "post_attack_finances",
+      "subject": "Host Marriott LP",
+      "claim": "Final 2003 accounts report approximately $372m net insurance proceeds for the WTC Marriott and damaged Financial Center hotels.",
+      "amount": 372000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003-12-03",
+      "measure": "two_hotel_net_insurance_recovery",
+      "status": "issuer_reported_received",
+      "source_ids": [
+        "WTC-S019"
+      ],
+      "locator": "MD&A and Note: Accounting for the Impact of September 11, printed pp.20 and 69–70",
+      "limits": "Two hotels; not all attributable to destroyed original 3 WTC. Final figure supersedes earlier $370m estimates.",
+      "payer": "Hotel insurer under settlement with manager and PA",
+      "recipient": "Host Marriott LP"
+    },
+    {
+      "id": "WTC-C087",
+      "key": "hotel_debt",
+      "group": "post_attack_finances",
+      "subject": "Host Marriott hotel mortgage",
+      "claim": "Host Marriott used $65m of the settlement to repay the WTC hotel acquisition debt; PA records identify the amount as owed to PA.",
+      "amount": 65000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003",
+      "measure": "acquisition_debt_repayment",
+      "status": "issuer_reported_paid",
+      "source_ids": [
+        "WTC-S019",
+        "WTC-S033"
+      ],
+      "locator": "10-K September 11 note; PA minutes PDF p.9 / printed p.510",
+      "limits": "A use within $372m, not additional proceeds or profit.",
+      "payer": "Host Marriott",
+      "recipient": "Port Authority"
+    },
+    {
+      "id": "WTC-C088",
+      "key": "hotel_gain",
+      "group": "post_attack_finances",
+      "subject": "Host Marriott LP",
+      "claim": "Host Marriott recorded a $212m one-time settlement gain.",
+      "amount": 212000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003",
+      "measure": "reported_accounting_gain",
+      "status": "issuer_recorded_gain",
+      "source_ids": [
+        "WTC-S019"
+      ],
+      "locator": "MD&A September 11 accounting; FFO reconciliation",
+      "limits": "Corporate accounting gain, not Marriott family personal receipts; includes future lost business income. Final figure supersedes preliminary $210m."
+    },
+    {
+      "id": "WTC-C089",
+      "key": "hotel_bi",
+      "group": "post_attack_finances",
+      "subject": "Host Marriott LP",
+      "claim": "The $212m gain included $156m of post-2003 business-interruption proceeds.",
+      "amount": 156000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003 recognition for post-2003 income",
+      "measure": "component_of_accounting_gain",
+      "status": "issuer_recorded_component",
+      "source_ids": [
+        "WTC-S019"
+      ],
+      "locator": "MD&A September 11 accounting",
+      "limits": "Inside the $212m gain, not additive to it or to $372m proceeds."
+    },
+    {
+      "id": "WTC-C090",
+      "key": "hotel_disposition",
+      "group": "post_attack_finances",
+      "subject": "Host Marriott LP",
+      "claim": "The gain also included $56m from disposition of the WTC hotel.",
+      "amount": 56000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003",
+      "measure": "component_of_accounting_gain",
+      "status": "issuer_recorded_component",
+      "source_ids": [
+        "WTC-S019"
+      ],
+      "locator": "MD&A September 11 accounting",
+      "limits": "Inside the $212m gain; not a private individual’s profit."
+    },
+    {
+      "id": "WTC-C091",
+      "key": "hotel_surrender",
+      "group": "post_attack_finances",
+      "subject": "Host Marriott / Port Authority",
+      "claim": "The settlement surrendered the hotel site and ended the rebuilding obligation; Host retained a right of first offer for hotel development through 2023.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003 settlement",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S019",
+        "WTC-S033"
+      ],
+      "locator": "10-K September 11 note; PA board minutes printed p.510",
+      "limits": "Unlike the continuing office lessees, this party secured an exit from its original rebuilding duty."
+    },
+    {
+      "id": "WTC-C092",
+      "key": "liberty_program",
+      "group": "post_attack_finances",
+      "subject": "New York Liberty Bonds program",
+      "claim": "The Liberty Zone program authorized $8bn of tax-exempt private-activity bonds.",
+      "amount": 8000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2002 authorization; GAO 2003 review",
+      "measure": "program_authorized_bond_principal",
+      "status": "statutory_program_authorization",
+      "source_ids": [
+        "WTC-S016"
+      ],
+      "locator": "Chapter 5, Liberty Zone Tax Benefits / Liberty Bonds",
+      "limits": "Program-wide across many projects; not $8bn paid to WTC owners and not a grant."
+    },
+    {
+      "id": "WTC-C093",
+      "key": "liberty_tax_cost",
+      "group": "post_attack_finances",
+      "subject": "Liberty Bonds estimated federal cost",
+      "claim": "GAO reports JCT’s $1.23bn estimate of federal revenue loss from the Liberty Bonds provision.",
+      "amount": 1230000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Contemporaneous 2003 estimate",
+      "measure": "estimated_program_tax_expenditure",
+      "status": "historical_estimate",
+      "source_ids": [
+        "WTC-S016"
+      ],
+      "locator": "Chapter 5, Liberty Bonds; PDF near Table 14",
+      "limits": "Whole program estimate, not a measured WTC-specific benefit or personal tax saving."
+    },
+    {
+      "id": "WTC-C094",
+      "key": "3bonds2014",
+      "group": "post_attack_finances",
+      "subject": "3 World Trade Center project",
+      "claim": "NYLDC reported issuing $1,589,075,000 face amount of Series 2014 bonds to refund prior Tower 3/RZ bonds and finance construction and related costs.",
+      "amount": 1589075000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "November 2014",
+      "measure": "refunding_and_construction_bond_principal",
+      "status": "issuer_reported_issued",
+      "source_ids": [
+        "WTC-S038"
+      ],
+      "locator": "PDF p.21 / printed p.18, Note 3(a); visually checked",
+      "limits": "Debt; do not add refunded predecessor principal again. Original note has an inconsistent Class 1 subtotal, so only aggregate face amount is used."
+    },
+    {
+      "id": "WTC-C095",
+      "key": "3support_total",
+      "group": "post_attack_finances",
+      "subject": "Tower 3 public support agreement",
+      "claim": "The support agreement provided up to $600m: $210m landlord capital improvement and a $390m backstop.",
+      "amount": 600000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2010 agreement amended 2014; reported 2025",
+      "measure": "public_support_ceiling",
+      "status": "contractual_ceiling",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L, printed pp.99–100 / PDF pp.104–105",
+      "limits": "Ceiling, not proof that $600m was disbursed. State/City reimbursement shares are inside this amount."
+    },
+    {
+      "id": "WTC-C096",
+      "key": "3capital_paid",
+      "group": "post_attack_finances",
+      "subject": "Tower 3 landlord capital improvement",
+      "claim": "PA paid the $210m landlord capital improvement in December 2014.",
+      "amount": 210000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "December 2014",
+      "measure": "landlord_capital_contribution",
+      "status": "official_reported_paid",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L Tower 3 support, printed p.100",
+      "limits": "Capital support to the project; not a personal payment to Silverstein.",
+      "payer": "Port Authority",
+      "recipient": "Tower 3 project"
+    },
+    {
+      "id": "WTC-C097",
+      "key": "3backstop",
+      "group": "post_attack_finances",
+      "subject": "Tower 3 support backstop",
+      "claim": "The $390m backstop covered specified overruns, deferred rent and senior debt shortfalls; outstanding balance was repayable from Tower 3 revenues on a subordinated, interest-free basis.",
+      "amount": 390000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2010/2014 agreement; 2025 status",
+      "measure": "repayable_support_ceiling",
+      "status": "contractual_ceiling",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L Tower 3 support, printed pp.99–100",
+      "limits": "Not entirely cash, not a grant of the entire ceiling, and not additive to $600m."
+    },
+    {
+      "id": "WTC-C098",
+      "key": "3deferred2025",
+      "group": "post_attack_finances",
+      "subject": "Tower 3 net lessee",
+      "claim": "Deferred rent owed to PA was approximately $51m at year-end 2025.",
+      "amount": 51000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2025-12-31",
+      "measure": "outstanding_deferred_rent_liability",
+      "status": "official_reported_outstanding",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L Tower 3, printed p.100",
+      "limits": "Liability / financing benefit; not cash profit or a separate $51m subsidy grant."
+    },
+    {
+      "id": "WTC-C099",
+      "key": "3repaid",
+      "group": "post_attack_finances",
+      "subject": "Tower 3 net lessee",
+      "claim": "By year-end 2025, Tower 3 had repaid about $9m of earlier senior debt-service shortfall support.",
+      "amount": 9000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "By 2025-12-31",
+      "measure": "public_support_repayment",
+      "status": "official_reported_repaid",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L Tower 3, printed p.100",
+      "limits": "Do not report the prior support as wholly unrepaid.",
+      "payer": "Tower 3 net lessee",
+      "recipient": "Port Authority support accounts"
+    },
+    {
+      "id": "WTC-C100",
+      "key": "state_reimburse",
+      "group": "post_attack_finances",
+      "subject": "New York State / PA Tower 3 support",
+      "claim": "PA had received $93.4m from New York State and applied $84.5m toward its Tower 3 contribution/backstop.",
+      "amount": 93400000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "As of 2025 report",
+      "measure": "intergovernmental_reimbursement_received",
+      "status": "official_reported_received",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L Tower 3, printed p.100",
+      "limits": "Reimburses PA within the $600m support arrangement; not additional $93.4m to the developer."
+    },
+    {
+      "id": "WTC-C101",
+      "key": "city_pilot",
+      "group": "post_attack_finances",
+      "subject": "New York City / PA Tower 3 support",
+      "claim": "City agreement provided $130m plus accrued interest in WTC PILOT credits reimbursing PA; credits commenced July 2019.",
+      "amount": 130000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Agreement / credits from July 2019",
+      "measure": "intergovernmental_credit_commitment",
+      "status": "contractual_reimbursement_arrangement",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L Tower 3, printed p.100",
+      "limits": "Do not count the $130m again above the $210m landlord contribution or treat all credits as cash paid."
+    },
+    {
+      "id": "WTC-C102",
+      "key": "4bonds",
+      "group": "post_attack_finances",
+      "subject": "Tower 4 Liberty Bonds",
+      "claim": "PA became a co-borrower/obligor on approximately $1.2bn of Tower 4 bonds issued November 15, 2011.",
+      "amount": 1200000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2011 issuance",
+      "measure": "publicly_supported_bond_principal",
+      "status": "official_reported_issued_approximate",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note D, Tower 4 Liberty Bonds; Note L Tower 4",
+      "limits": "Debt-service obligation and construction finance, not an outright grant. Refunded in 2021; do not count both issuances as new aid."
+    },
+    {
+      "id": "WTC-C103",
+      "key": "4rent_backing",
+      "group": "post_attack_finances",
+      "subject": "Tower 4 public tenancy and financing",
+      "claim": "PA leased roughly 600,000 square feet for an initial 30 years; City fixed rent was assigned to the bond trustee, with PA responsible for specified remaining debt service.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2010/2011 agreements; amended 2014 and refinanced 2021",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note G lease-leaseback; Note D Tower 4 Bonds; Note L Tower 4",
+      "limits": "Public tenancy and credit support are economic benefits but their total face commitments are not current personal income."
+    },
+    {
+      "id": "WTC-C104",
+      "key": "4rent_repaid",
+      "group": "post_attack_finances",
+      "subject": "Tower 4 net lessee",
+      "claim": "Ending Tower 4 tenant-support obligations resulted in repayment of $50.7m of deferred rent plus accrued interest to PA.",
+      "amount": 50700000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Termination discussed in 2025 report; related lockbox transfer April 2023",
+      "measure": "deferred_rent_repayment",
+      "status": "official_reported_repaid",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L Tower 4, printed pp.101–102",
+      "limits": "Source phrase does not separately quantify interest. PA bond debt-service obligations remained after support termination.",
+      "payer": "Tower 4 net lessee",
+      "recipient": "Port Authority"
+    },
+    {
+      "id": "WTC-C105",
+      "key": "2unpaid_rent",
+      "group": "post_attack_finances",
+      "subject": "Tower 2 net lessee",
+      "claim": "PA reported approximately $2.5m per month ground rent due since December 2022, which had not been paid.",
+      "amount": 2500000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "December 2022–2025 report",
+      "measure": "monthly_unpaid_ground_rent_rate",
+      "status": "official_reported_unpaid",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L Tower 2, printed p.99",
+      "limits": "Monthly rate, not aggregate arrears; no extrapolation to December 2026 or finding of fraud. Later settlement/status not verified."
+    },
+    {
+      "id": "WTC-C106",
+      "key": "durst_capital",
+      "group": "post_attack_finances",
+      "subject": "Durst / One World Trade Center",
+      "claim": "Durst contributed $100m initially in 2011; the PA report calculates its JV equity interest as 15.07% effective 2026 using contributions and stabilized income.",
+      "amount": 100000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2011 contribution; 2026 equity calculation",
+      "measure": "private_capital_contribution",
+      "status": "official_reported",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L One World Trade Center, printed p.99",
+      "limits": "15.07% is a later JV interest, not the 2001 ownership structure or insurance distribution.",
+      "payer": "Durst entities",
+      "recipient": "One World Trade Center joint venture"
+    },
+    {
+      "id": "WTC-C107",
+      "key": "retail_later_pa",
+      "group": "post_attack_finances",
+      "subject": "Westfield/URW / Port Authority",
+      "claim": "By year-end 2025, PA had received $897m for transfer of its WTC retail JV interests, including Westfield’s $100m 2012 initial capital contribution.",
+      "amount": 897000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2012–2025 cumulative",
+      "measure": "later_retail_transaction_receipts_to_public_landlord",
+      "status": "official_reported_received",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L WTC Retail, printed p.102",
+      "limits": "Payment to PA from later retail investor; not an insurance payment to Lowy. Does not capture every investor construction cost.",
+      "payer": "Westfield / URW entities",
+      "recipient": "Port Authority"
+    },
+    {
+      "id": "WTC-C108",
+      "key": "hub_funding",
+      "group": "post_attack_finances",
+      "subject": "Federal Transit Administration / WTC Transportation Hub",
+      "claim": "PA reached $2.872bn maximum FTA funding for Hub construction in 2017.",
+      "amount": 2872000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Through 2017",
+      "measure": "federal_transit_project_funding",
+      "status": "official_reported_funding_received_limit_reached",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L Transportation Hub, printed p.102",
+      "limits": "Public transportation infrastructure, not private tower-owner profit or an insurance award.",
+      "payer": "Federal Transit Administration",
+      "recipient": "Port Authority Hub project"
+    },
+    {
+      "id": "WTC-C109",
+      "key": "hub_budget",
+      "group": "post_attack_finances",
+      "subject": "WTC Transportation Hub",
+      "claim": "The October 2012 project authorization estimated total Hub cost at $3.74bn–$3.995bn.",
+      "amount": 3740000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "October 2012 authorization",
+      "measure": "historical_project_cost_estimate",
+      "status": "estimated_range",
+      "source_ids": [
+        "WTC-S022"
+      ],
+      "locator": "Note L Transportation Hub, printed p.102",
+      "limits": "Historical authorized estimate, not a final audited construction cost.",
+      "amount_upper": 3995000000
+    },
+    {
+      "id": "WTC-C110",
+      "key": "cleanup_reimburse",
+      "group": "post_attack_finances",
+      "subject": "FEMA / New York City",
+      "claim": "GAO reported $630m to reimburse NYC’s nine-month WTC debris-removal and barging operation.",
+      "amount": 630000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Through 2003 review",
+      "measure": "debris_removal_public_reimbursement",
+      "status": "gao_reported_provided",
+      "source_ids": [
+        "WTC-S016"
+      ],
+      "locator": "Chapter 2, printed pp.25–26",
+      "limits": "Program expenditure; no contractor profit margin established.",
+      "payer": "FEMA",
+      "recipient": "New York City"
+    },
+    {
+      "id": "WTC-C111",
+      "key": "cleanup_corps",
+      "group": "post_attack_finances",
+      "subject": "FEMA / Army Corps of Engineers",
+      "claim": "GAO reported $68m paid for Army Corps landfill sorting and disposal services.",
+      "amount": 68000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "Through 2003 review",
+      "measure": "debris_sorting_public_service_cost",
+      "status": "gao_reported_paid",
+      "source_ids": [
+        "WTC-S016"
+      ],
+      "locator": "Chapter 2, printed p.26",
+      "limits": "Separate program component, not a Halliburton/Cheney receipt.",
+      "payer": "FEMA",
+      "recipient": "U.S. Army Corps of Engineers"
+    },
+    {
+      "id": "WTC-C112",
+      "key": "cleanup_insurance",
+      "group": "post_attack_finances",
+      "subject": "WTC debris-removal liability protection",
+      "claim": "Congress/FEMA committed $1bn to establish liability insurance protection for NYC and cleanup contractors.",
+      "amount": 1000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2003 commitment",
+      "measure": "liability_insurance_capitalization",
+      "status": "committed_program_funding",
+      "source_ids": [
+        "WTC-S016"
+      ],
+      "locator": "Chapter 2, printed pp.26–27",
+      "limits": "Insurance reserve/protection, not $1bn of cleanup contractor fees or net profit."
+    },
+    {
+      "id": "WTC-C113",
+      "key": "cleanup_companies",
+      "group": "post_attack_finances",
+      "subject": "NYC cleanup construction managers",
+      "claim": "Court records identify AMEC, Bovis Lend Lease LMB, Tully and Turner as the four cleanup construction managers; Mazzocchi and Tully Environmental/Evergreen appear in the payment dispute.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001 cleanup; 2008 litigation",
+      "measure": "relationship_or_documentary_fact",
+      "status": "documented",
+      "source_ids": [
+        "WTC-S011"
+      ],
+      "locator": "PDF pp.2–7",
+      "limits": "Being named as contractor or litigant does not establish wrongdoing; the cited decision concerns discovery/procedure."
+    },
+    {
+      "id": "WTC-C114",
+      "key": "cleanup_advance",
+      "group": "post_attack_finances",
+      "subject": "NYC emergency contractor advances",
+      "claim": "An official affidavit described approval of $10m each for four construction managers and Thornton, and September 20 advances to the construction managers.",
+      "amount": 10000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "September 2001 authorization and September 20 CM advances",
+      "measure": "per_recipient_emergency_advance",
+      "status": "court_recitation_of_official_affidavit",
+      "source_ids": [
+        "WTC-S011"
+      ],
+      "locator": "PDF pp.6–7, Burton affidavit description",
+      "limits": "Five authorizations imply a $50m authorized total. The narrative specifically dates CM advances; do not assume a separate bank-confirmed Thornton payment. No final compensation or profit established."
+    },
+    {
+      "id": "WTC-C115",
+      "key": "attackcost",
+      "group": "attack_financing_separate_appendix",
+      "subject": "Al Qaeda September 11 plot",
+      "claim": "Commission staff estimated the plot cost $400,000–$500,000.",
+      "amount": 400000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2001 plot; 2004 staff assessment",
+      "measure": "historical_attack_cost_estimate",
+      "status": "commission_staff_estimate",
+      "source_ids": [
+        "WTC-S015"
+      ],
+      "locator": "Printed p.3; Appendix A pp.131–132",
+      "limits": "Approximate aggregate; not part of reconstruction, insurance or war-contract totals.",
+      "amount_upper": 500000
+    },
+    {
+      "id": "WTC-C116",
+      "key": "attackbanks",
+      "group": "attack_financing_separate_appendix",
+      "subject": "Hijacker U.S. accounts",
+      "claim": "Staff estimated approximately $300,000 passed through hijacker U.S. bank accounts.",
+      "amount": 300000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2000–2001",
+      "measure": "attack_funds_through_us_accounts",
+      "status": "commission_staff_estimate",
+      "source_ids": [
+        "WTC-S015"
+      ],
+      "locator": "Printed p.3; Appendix A pp.131–134",
+      "limits": "Subset of estimated plot cost, not additional funds. Bank processing is not proof of knowing complicity."
+    },
+    {
+      "id": "WTC-C117",
+      "key": "attackreturn",
+      "group": "attack_financing_separate_appendix",
+      "subject": "Hijackers / UAE facilitator",
+      "claim": "Staff identified about $26,000 returned to a UAE facilitator shortly before the attacks.",
+      "amount": 26000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "September 2001",
+      "measure": "attack_funds_returned",
+      "status": "commission_staff_estimate",
+      "source_ids": [
+        "WTC-S015"
+      ],
+      "locator": "Printed p.3; Appendix A",
+      "limits": "Returned funds; do not add as new spending."
+    },
+    {
+      "id": "WTC-C118",
+      "key": "ali_funds",
+      "group": "attack_financing_separate_appendix",
+      "subject": "Ali Abdul Aziz Ali / Atta and al-Shehhi",
+      "claim": "Appendix A traces $114,500 from Ali Abdul Aziz Ali, also called Ammar al Baluchi, to Atta and al-Shehhi.",
+      "amount": 114500,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2000",
+      "measure": "identified_attack_facilitator_transfers",
+      "status": "commission_staff_traced_transfers",
+      "source_ids": [
+        "WTC-S015"
+      ],
+      "locator": "Appendix A, printed p.134",
+      "limits": "Subset of plot funding. This audit does not add later criminal-case findings or independently authenticate every underlying bank record.",
+      "payer": "Ali Abdul Aziz Ali / Ammar al Baluchi",
+      "recipient": "Mohamed Atta and Marwan al-Shehhi"
+    },
+    {
+      "id": "WTC-C119",
+      "key": "attackfacilitators",
+      "group": "attack_financing_separate_appendix",
+      "subject": "Attack-financing network",
+      "claim": "The staff account identifies Khalid Sheikh Mohammed as plot organizer/funding source and Ali Abdul Aziz Ali, Mustafa al-Hawsawi and Ramzi Binalshibh as facilitators.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2004 account of pre-attack flows",
+      "measure": "relationship_or_documentary_fact",
+      "status": "commission_staff_findings",
+      "source_ids": [
+        "WTC-S015"
+      ],
+      "locator": "Executive summary; Appendix A pp.131–144",
+      "limits": "Source distinguishes traced transactions from uncertain ultimate origin; custodial statements require caution and corroboration."
+    },
+    {
+      "id": "WTC-C120",
+      "key": "attacklimits",
+      "group": "attack_financing_separate_appendix",
+      "subject": "Limits of historical financing conclusions",
+      "claim": "Staff reported no substantial domestic financial-support source and no evidence of foreknowledge-based securities profit; ultimate sourcing and some facilitator details remained incomplete.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2004 assessment",
+      "measure": "relationship_or_documentary_fact",
+      "status": "historical_findings_with_limits",
+      "source_ids": [
+        "WTC-S015"
+      ],
+      "locator": "Executive summary pp.3–4; Appendix A and Appendix B",
+      "limits": "Securities inquiry is not an audit of every insurance transaction. Staff monograph was not formally approved by Commissioners; later litigation is outside this appendix."
+    },
+    {
+      "id": "WTC-C121",
+      "key": "causal_conclusion",
+      "group": "post_attack_finances",
+      "subject": "WTC insurance and public reconstruction finance",
+      "claim": "The retrieved records establish large company recoveries, disclosed affiliate fees, financing assistance and repayment obligations; they do not establish that recipients caused or had advance knowledge of the attacks.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "Evidence reviewed through December 2026",
+      "measure": "bounded_evidentiary_conclusion",
+      "status": "research_inference",
+      "source_ids": [
+        "WTC-S001",
+        "WTC-S002",
+        "WTC-S012",
+        "WTC-S014",
+        "WTC-S019",
+        "WTC-S022",
+        "WTC-S026"
+      ],
+      "locator": "Synthesis of identified transaction records and dated obligations",
+      "limits": "Absence of such evidence in this record is not a universal proof that no undisclosed communication exists. Profit or association alone does not prove causation."
+    },
+    {
+      "id": "WTC-C122",
+      "key": "personal_gap",
+      "group": "post_attack_finances",
+      "subject": "Silverstein, Goldman, Cayre and Lowy personal benefit",
+      "claim": "A complete personal-profit number cannot be derived from available gross insurance, company gains, bond proceeds and property ownership percentages.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2001 onward",
+      "measure": "scope_limit",
+      "status": "not_established",
+      "source_ids": [
+        "WTC-S001",
+        "WTC-S002",
+        "WTC-S012",
+        "WTC-S019",
+        "WTC-S022",
+        "WTC-S023",
+        "WTC-S034",
+        "WTC-S037"
+      ],
+      "locator": "Synthesis; private cap tables, closing ledgers and distribution records missing",
+      "limits": "Do not assume no benefit. Documented company fees, a corporate accounting gain and a planned insider debt repayment remain relevant findings."
+    }
+  ],
+  "sources": [
+    {
+      "id": "WTC-S001",
+      "title": "SDNY WTC property litigation opinion and order, 08 Civ. 3719/3722, document 227",
+      "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178",
+      "document_date": "2017-04-06",
+      "source_class": "primary_court_document_mirror",
+      "capture_status": "preserved_prior_capture",
+      "pages": 31,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S001.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S001.txt",
+      "sha256": "bde22b0aa4e1a610990f330f254baecc3aa156b6a81a22afc1f2fdbd659daf6c",
+      "bytes": 430987,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:30:17.367391+00:00",
+      "original_file": "WTC-S001.pdf"
+    },
+    {
+      "id": "WTC-S002",
+      "title": "World Trade Center Properties LLC v. United Airlines, 957 F. Supp. 2d 501",
+      "url": "https://openjurist.org/957/fsupp2d/501/world-trade-center-properties-llc-v-united-airlines-inc-8726734",
+      "document_date": "2013-08-01",
+      "source_class": "primary_court_document_mirror",
+      "capture_status": "preserved_prior_capture",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S002.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S002.txt",
+      "sha256": "9d697b2d9aa1e1a3e55ab52eda8d412de658b964ea33b2886dbfb3ec7b1ca9e3",
+      "bytes": 439957,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T04:30:17.379906+00:00",
+      "original_file": "WTC-S002.html"
+    },
+    {
+      "id": "WTC-S003",
+      "title": "Port Authority of New York and New Jersey 2008 annual report and financial statements",
+      "url": "https://dspace.njstatelib.org/server/api/core/bitstreams/4b1240c0-a2be-4c71-982b-b357763210fd/content",
+      "document_date": "Year ended 2008-12-31",
+      "source_class": "primary_official_or_issuer_record",
+      "capture_status": "preserved_prior_capture",
+      "pages": 86,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S003.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S003.txt",
+      "sha256": "0f8eaa71bfafb4bf6cf474053a98ebda6736879f498cdd3edb37924ce549da37",
+      "bytes": 860210,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:30:17.404341+00:00",
+      "original_file": "WTC-S003.pdf"
+    },
+    {
+      "id": "WTC-S004",
+      "title": "SDNY 7 World Trade Company v. United Airlines, corrected opinion and order, document 233",
+      "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2008cv03722/324304/233/0.pdf?ts=1411560164",
+      "document_date": "2012-12-05",
+      "source_class": "primary_court_document_mirror",
+      "capture_status": "preserved_prior_capture",
+      "pages": 12,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S004.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S004.txt",
+      "sha256": "8b1486d2d1a5b4d3d8d36800b8f50fc88278e79db88acd20d7bbcd675dcd7f07",
+      "bytes": 644679,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:30:17.299518+00:00",
+      "original_file": "WTC-S004.pdf"
+    },
+    {
+      "id": "WTC-S005",
+      "title": "SDNY 7 World Trade Company v. IRI, opinion dismissing for lack of subject-matter jurisdiction, document 33",
+      "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2010cv03036/361256/33/0.pdf",
+      "document_date": "2011-02-22",
+      "source_class": "primary_court_document_mirror",
+      "capture_status": "preserved_prior_capture",
+      "pages": 9,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S005.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S005.txt",
+      "sha256": "c08098a0f93618f385efb6c4fe409c762bbbfbf47108ac34f73785ee465bfa1a",
+      "bytes": 793379,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:30:17.391907+00:00",
+      "original_file": "WTC-S005.pdf"
+    },
+    {
+      "id": "WTC-S006",
+      "title": "Moody’s 2006 lease with 7 World Trade Center LLC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1059556/000119312506222101/dex101.htm",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1059556/000119312506222101/dex101.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S006.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S006.txt",
+      "sha256": "f61d41675f6b4f2cbde25103e712f4843453bf63c553c27c74cd3ad4446cc7c4",
+      "bytes": 1440669,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T04:30:22.186020+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S006.html"
+    },
+    {
+      "id": "WTC-S007",
+      "title": "Westfield America third-quarter 2001 Form 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/913283/000091205701539538/a2062384z10-q.htm",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/913283/000091205701539538/a2062384z10-q.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S007.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S007.txt",
+      "sha256": "4fff39801c55f9ab00e8d5064409ec2dc542f1ce1ec60e45b249de76b747b20e",
+      "bytes": 319107,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T04:30:22.024255+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S007.html"
+    },
+    {
+      "id": "WTC-S008",
+      "title": "Westfield America 2001 merger materials",
+      "url": "https://www.sec.gov/Archives/edgar/data/913283/000091205701534155/a2059909zex-99_c.htm",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/913283/000091205701534155/a2059909zex-99_c.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S008.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S008.txt",
+      "sha256": "7956c5811aafe2fab31375bc9d5c48180e2c84b387195489e51bac4c625eef94",
+      "bytes": 695898,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T04:30:22.649007+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S008.html"
+    },
+    {
+      "id": "WTC-S009",
+      "title": "Host Marriott LP 2001 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1061937/000092838502001203/d10k.txt",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1061937/000092838502001203/d10k.txt",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S009.txt",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S009.txt",
+      "sha256": "d207dba8749e02c5f713b4b4c29fea7070580f644e66339915b4a8b00f837811",
+      "bytes": 571600,
+      "mime_type": "text/plain",
+      "retrieved_at": "2026-12-10T04:30:21.802091+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S009.txt"
+    },
+    {
+      "id": "WTC-S010",
+      "title": "Port Authority board minutes July 31 2003",
+      "url": "https://dspace.njstatelib.org/server/api/core/bitstreams/4dc8da47-c830-4831-9a54-d72a1f3517b0/content",
+      "final_url": "https://dspace.njstatelib.org/server/api/core/bitstreams/4dc8da47-c830-4831-9a54-d72a1f3517b0/content",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 66,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S010.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S010.txt",
+      "sha256": "217086a815261278a8399f0e0f7aa7c1691d804fac672e9c9e93a79689ecc8f9",
+      "bytes": 2640937,
+      "mime_type": "application/pdf;charset=UTF-8",
+      "retrieved_at": "2026-12-10T04:30:26.375000+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S010.pdf"
+    },
+    {
+      "id": "WTC-S011",
+      "title": "AMEC Construction Management v City of New York, 2008 NY Slip Op 32797(U)",
+      "url": "https://www.nycourts.gov/reporter/pdfs/2008/2008_32797.pdf",
+      "final_url": "https://www.nycourts.gov/reporter/pdfs/2008/2008_32797.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 12,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S011.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S011.txt",
+      "sha256": "49320eb41ece4f17d90ba5f9da7d67f5ad274ce6d392c0324d1da2b75ea37521",
+      "bytes": 687237,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:30:26.005770+00:00",
+      "source_class": "primary_court_document_mirror",
+      "original_file": "WTC-S011.pdf"
+    },
+    {
+      "id": "WTC-S012",
+      "title": "New York Liberty Development Corporation 2012 WTC7 official statement",
+      "url": "https://esd.ny.gov/sites/default/files/NYLDC_FY13OfficialStatement.pdf",
+      "final_url": "https://esd.ny.gov/sites/default/files/NYLDC_FY13OfficialStatement.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 496,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S012.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S012.txt",
+      "sha256": "d891f0d2e9fbb4b7134965311f0c6645e54a4966fd9d4ddc3c57fac8cb63aa6b",
+      "bytes": 4757191,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:30:26.334530+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S012.pdf",
+      "extraction_note": "PDF page 477 visually checked: replacement property cost is 621,746,644, not OCR 621,746,641."
+    },
+    {
+      "id": "WTC-S013",
+      "title": "SDNY QBE subrogation summary judgment, August 2, 2018 (Doc. 205)",
+      "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2010cv01642/359208/205/0.pdf",
+      "document_date": "2018-08-02",
+      "final_url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2010cv01642/359208/205/0.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 15,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S013.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S013.txt",
+      "sha256": "de4bd25229f8ad75f463beb6187e580adf34f89414bec4e4afb50e08ed034f78",
+      "bytes": 784627,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:34:44.690440+00:00",
+      "source_class": "primary_court_document_mirror",
+      "original_file": "WTC-S013.pdf"
+    },
+    {
+      "id": "WTC-S014",
+      "title": "Second Circuit: SR International Business Insurance v World Trade Center Properties, 467 F.3d 107 (2006), FindLaw court opinion mirror",
+      "url": "https://caselaw.findlaw.com/court/us-2nd-circuit/1361302.html",
+      "document_date": "2006-10-18",
+      "final_url": "https://caselaw.findlaw.com/court/us-2nd-circuit/1361302.html",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S014.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S014.txt",
+      "sha256": "286451ffb87dbed4956bba5dd41762872267943970b3efc8c2a6bc735a355ad3",
+      "bytes": 240195,
+      "mime_type": "text/html; charset=utf-8",
+      "retrieved_at": "2026-12-10T04:38:34.638901+00:00",
+      "source_class": "primary_court_document_mirror",
+      "original_file": "WTC-S014.html"
+    },
+    {
+      "id": "WTC-S015",
+      "title": "9/11 Commission staff Monograph on Terrorist Financing",
+      "url": "https://www.911commission.gov/staff_statements/911_TerrFin_Monograph.pdf",
+      "document_date": "2004",
+      "final_url": "https://www.911commission.gov/staff_statements/911_TerrFin_Monograph.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 155,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S015.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S015.txt",
+      "sha256": "685aded194a5afaf9f57c04069c8be476a9064fbf31efe2471ff2e7f744da38a",
+      "bytes": 537715,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:34:41.058933+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S015.pdf"
+    },
+    {
+      "id": "WTC-S016",
+      "title": "GAO-04-72 September 11: Overview of Federal Disaster Assistance to the New York City Area",
+      "url": "https://www.gao.gov/assets/gao-04-72.pdf",
+      "document_date": "2003-10-31",
+      "final_url": "https://www.gao.gov/assets/gao-04-72.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 111,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S016.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S016.txt",
+      "sha256": "39390e60c971d0bd9fa0e8b6ee9bab97e4e3d78bac44dc1972e4df57fb6b2c50",
+      "bytes": 8661824,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:34:43.561819+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S016.pdf"
+    },
+    {
+      "id": "WTC-S019",
+      "title": "Host Marriott LP 2003 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1061937/000119312504034638/d10k.htm",
+      "document_date": "2004",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1061937/000119312504034638/d10k.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S019.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S019.txt",
+      "sha256": "9701d06a691b594cf7068bbd77a4cda2f7a9a6ddcc58d0265e339db56321083b",
+      "bytes": 2012360,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T04:34:48.830341+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S019.html"
+    },
+    {
+      "id": "WTC-S020",
+      "title": "Westfield Holdings 2004 merger explanatory memorandum",
+      "url": "https://www.aspecthuntley.com.au/asxdata/20040526/pdf/00437334.pdf",
+      "document_date": "2004-05-26",
+      "final_url": "https://www.aspecthuntley.com.au/asxdata/20040526/pdf/00437334.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 394,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S020.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S020.txt",
+      "sha256": "0e8e8bdfb745dfd03ac903b0b0452e0f15c60c93bd9767e76de6db9420b81f28",
+      "bytes": 8516832,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:34:52.809825+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S020.pdf"
+    },
+    {
+      "id": "WTC-S021",
+      "title": "SDNY insurance and tort collateral-source opinion, December 2012 (Doc. 164)",
+      "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2008cv03719/324321/164/0.pdf",
+      "document_date": "2012-12",
+      "final_url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2008cv03719/324321/164/0.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 8,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S021.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S021.txt",
+      "sha256": "7a78e463f9b45a56b92d4403622c2504920d6da6fe1b6184d31bb1d69d41fd66",
+      "bytes": 457098,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:34:52.417292+00:00",
+      "source_class": "primary_court_document_mirror",
+      "original_file": "WTC-S021.pdf"
+    },
+    {
+      "id": "WTC-S022",
+      "title": "Port Authority 2025 Annual Financial Statements",
+      "url": "https://www.panynj.gov/content/dam/corporate/financial-statements-pdfs/financial-statements-2025.pdf",
+      "document_date": "2026-03",
+      "final_url": "https://www.panynj.gov/content/dam/corporate/financial-statements-pdfs/financial-statements-2025.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 135,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S022.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S022.txt",
+      "sha256": "c2dbaa152ad0482a553de053d5af045474b3b15d80100483cb7e0a8e2be1b683",
+      "bytes": 2971131,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:35:27.350583+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S022.pdf"
+    },
+    {
+      "id": "WTC-S023",
+      "title": "Westfield America Trust general meeting addresses (ASX announcement)",
+      "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?announcementId=463011&display=text&documentDate=2002-02-22&documentNumber=257096&issuerId=3330",
+      "document_date": "2002-02-22",
+      "final_url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?announcementId=463011&display=text&documentDate=2002-02-22&documentNumber=257096&issuerId=3330",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S023.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S023.txt",
+      "sha256": "d5b569467cee25c0e7c0e59e72854e19f39ebaa04bd7e2fb6f9758cfee324f9c",
+      "bytes": 9545,
+      "mime_type": "text/html;charset=utf-8",
+      "retrieved_at": "2026-12-10T04:35:26.688472+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S023.html"
+    },
+    {
+      "id": "WTC-S024",
+      "title": "SDNY September 11 property damage master docket through August 2018",
+      "url": "https://dockets.justia.com/docket/new-york/nysdce/1%3A2021mc00101/264866",
+      "document_date": "2018-08-03",
+      "final_url": "https://dockets.justia.com/docket/new-york/nysdce/1%3A2021mc00101/264866",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S024.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S024.txt",
+      "sha256": "278320c08fac8a7d64fc06f145dcd6af62296b7fe84ea845745712ebe22ccd7b",
+      "bytes": 3694515,
+      "mime_type": "text/html; charset=UTF-8",
+      "retrieved_at": "2026-12-10T04:35:28.773285+00:00",
+      "source_class": "primary_court_document_mirror",
+      "original_file": "WTC-S024.html"
+    },
+    {
+      "id": "WTC-S025",
+      "title": "SDNY In re September 11 Litigation, 590 F.Supp.2d 535 (court opinion mirror)",
+      "url": "https://hallapproved.com/ny/cases/federal/district/2008/2339091/",
+      "document_date": "2008-12-11",
+      "final_url": "https://hallapproved.com/ny/cases/federal/district/2008/2339091/",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S025.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S025.txt",
+      "sha256": "61461b1c9db69c28211321b56abd4ebe4d0cbe6447be9e522aeb7397f45d9637",
+      "bytes": 73773,
+      "mime_type": "text/html;charset=utf-8",
+      "retrieved_at": "2026-12-10T04:35:27.996239+00:00",
+      "source_class": "primary_court_document_mirror",
+      "original_file": "WTC-S025.html"
+    },
+    {
+      "id": "WTC-S026",
+      "title": "General Motors Acceptance Corporation 2001 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/40729/000004072902000015/gmac10k2001.txt",
+      "document_date": "2002",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/40729/000004072902000015/gmac10k2001.txt",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S026.txt",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S026.txt",
+      "sha256": "e88e63887e466a16643486191b5b3a8d6862d7968534318cc309536eb519f118",
+      "bytes": 342533,
+      "mime_type": "text/plain",
+      "retrieved_at": "2026-12-10T04:36:36.006007+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S026.txt"
+    },
+    {
+      "id": "WTC-S027",
+      "title": "Wellsford Real Properties 2003 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1038222/000095013804000236/dec03_10-k.txt",
+      "document_date": "2004",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1038222/000095013804000236/dec03_10-k.txt",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S027.txt",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S027.txt",
+      "sha256": "89206e10b14e53b54762494ff2bb70535f5d660326cee2f4620e3dd65b08df3b",
+      "bytes": 523588,
+      "mime_type": "text/plain",
+      "retrieved_at": "2026-12-10T04:36:36.172102+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S027.txt"
+    },
+    {
+      "id": "WTC-S028",
+      "title": "Willis Group Holdings 2003 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140536/000104746904007909/a2129365z10-k.htm",
+      "document_date": "2004",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1140536/000104746904007909/a2129365z10-k.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S028.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S028.txt",
+      "sha256": "9b3b8bdc17fdf30818e85998b832546930d5bb525e36c8704fb8f85a75d86c6d",
+      "bytes": 1237983,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T04:36:36.470841+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S028.html"
+    },
+    {
+      "id": "WTC-S032",
+      "title": "Second Circuit: World Trade Center Properties v Hartford Fire, 345 F.3d 154 (2003)",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F3/345/154/550575/",
+      "document_date": "2003-09-26",
+      "final_url": "https://law.justia.com/cases/federal/appellate-courts/F3/345/154/550575/",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S032.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S032.txt",
+      "sha256": "287d0c8527c3ef6a621f18bf7fd12e8b86b80509faf255de3359419ac62f23bb",
+      "bytes": 198531,
+      "mime_type": "text/html; charset=utf-8",
+      "retrieved_at": "2026-12-10T04:38:34.883953+00:00",
+      "source_class": "primary_court_document_mirror",
+      "original_file": "WTC-S032.html"
+    },
+    {
+      "id": "WTC-S033",
+      "title": "Port Authority board minutes, October 23, 2003: Host Marriott leasehold surrender",
+      "url": "https://dspace.njstatelib.org/server/api/core/bitstreams/c78e7216-58a8-42af-a745-2de3a03e2b45/content",
+      "document_date": "2003-10-23",
+      "final_url": "https://dspace.njstatelib.org/server/api/core/bitstreams/c78e7216-58a8-42af-a745-2de3a03e2b45/content",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 48,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S033.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S033.txt",
+      "sha256": "292f14e0b3e9df0df2f4be04396c353c97213ac9c7dda3851ceff8833635703d",
+      "bytes": 1542007,
+      "mime_type": "application/pdf;charset=UTF-8",
+      "retrieved_at": "2026-12-10T04:39:09.762498+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S033.pdf"
+    },
+    {
+      "id": "WTC-S034",
+      "title": "Lloyd Goldman biography, Center for Jewish History 2008 event program (affiliated biography)",
+      "url": "https://www.cjh.org/pdfs/041608invite.pdf",
+      "document_date": "2008-04-16",
+      "final_url": "https://www.cjh.org/pdfs/041608invite.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 4,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S034.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S034.txt",
+      "sha256": "d033d7c225624addad9b35525f781836689a9c232d550da6339b2a9660fb8157",
+      "bytes": 205767,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:39:09.601373+00:00",
+      "source_class": "affiliated_first_party_biography_or_project_description",
+      "original_file": "WTC-S034.pdf"
+    },
+    {
+      "id": "WTC-S035",
+      "title": "Cayre Collection: World Trade Center project (company self-description)",
+      "url": "https://cayrecollection.com/products/world-trade-center",
+      "document_date": null,
+      "final_url": "https://cayrecollection.com/products/world-trade-center",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S035.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S035.txt",
+      "sha256": "c1eb9a4ea90e9a89a8baf94212b9175ad87b48685de219b19911af8cbcb03d83",
+      "bytes": 119493,
+      "mime_type": "text/html; charset=utf-8",
+      "retrieved_at": "2026-12-10T04:39:09.439803+00:00",
+      "source_class": "affiliated_first_party_biography_or_project_description",
+      "original_file": "WTC-S035.html"
+    },
+    {
+      "id": "WTC-S036",
+      "title": "Host Marriott LP subsidiary list, Exhibit 21.1 (2005)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1135606/000119312505110869/dex211.htm",
+      "document_date": "2005",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/1135606/000119312505110869/dex211.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S036.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S036.txt",
+      "sha256": "c56d0eb1e659824ec9611fed61cf82d52407290e7ad1206791a4fe662ad2ea7a",
+      "bytes": 156725,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T04:39:09.558255+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S036.html"
+    },
+    {
+      "id": "WTC-S037",
+      "title": "Joe Cayre biography, Sephardic Community Alliance (affiliated biography)",
+      "url": "https://www.thesca.com/leadership/joe-cayre%E2%80%8B/",
+      "document_date": "2021-06-25",
+      "final_url": "https://www.thesca.com/leadership/joe-cayre%E2%80%8B/",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S037.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S037.txt",
+      "sha256": "f648ac74b2b55c3a12290a79da915ea98fd8ab7c32a35f481c0440fa2313de21",
+      "bytes": 56224,
+      "mime_type": "text/html; charset=UTF-8",
+      "retrieved_at": "2026-12-10T04:40:08.244118+00:00",
+      "source_class": "affiliated_first_party_biography_or_project_description",
+      "original_file": "WTC-S037.html"
+    },
+    {
+      "id": "WTC-S038",
+      "title": "New York Job Development Authority 2015–16 audited financial statements, NYLDC conduit bond notes",
+      "url": "https://esd.ny.gov/sites/default/files/2015-16_NYJDAFinancialStatement.pdf",
+      "document_date": "2016",
+      "final_url": "https://esd.ny.gov/sites/default/files/2015-16_NYJDAFinancialStatement.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 36,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/originals/WTC-S038.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/wtc_finances/extracted/WTC-S038.txt",
+      "sha256": "8d843348c0b8e1230423219406a7ec9114ed876cc012eed0329134e1e2f8cc2f",
+      "bytes": 1444394,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T04:40:45.505028+00:00",
+      "source_class": "primary_official_or_issuer_record",
+      "original_file": "WTC-S038.pdf",
+      "extraction_note": "Scanned PDF. Bond total and purpose visually checked on PDF page 21, printed page 18. Class 1 subtotal appears mistyped in the original; only aggregate face amount is used."
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Port Authority",
+      "to": "WTCP main-site net lessees",
+      "type": "ground_and_building_net_lease",
+      "period": "2001",
+      "claim_ids": [
+        "WTC-C001",
+        "WTC-C002",
+        "WTC-C029"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Larry Silverstein",
+      "to": "Silverstein WTC LLC",
+      "type": "100_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C005"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Silverstein WTC LLC",
+      "to": "Silverstein WTC Properties LLC",
+      "type": "33_1_3_percent_managing_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C006"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Silverstein WTC Properties LLC",
+      "to": "World Trade Center Properties LLC",
+      "type": "33_1_3_percent_managing_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C007"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "World Trade Center Properties LLC",
+      "to": "1 WTC Holdings LLC",
+      "type": "100_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C008"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "1 WTC Holdings LLC",
+      "to": "1 World Trade Center LLC",
+      "type": "100_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C008"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "World Trade Center Properties LLC",
+      "to": "2 WTC Holdings LLC",
+      "type": "100_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C009"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "2 WTC Holdings LLC",
+      "to": "2 World Trade Center LLC",
+      "type": "100_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C009"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "World Trade Center Properties LLC",
+      "to": "4 WTC Holdings LLC",
+      "type": "100_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C010"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "4 WTC Holdings LLC",
+      "to": "4 World Trade Center LLC",
+      "type": "100_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C010"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "World Trade Center Properties LLC",
+      "to": "5 WTC Holdings LLC",
+      "type": "100_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C011"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "5 WTC Holdings LLC",
+      "to": "5 World Trade Center LLC",
+      "type": "100_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C011"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "5 World Trade Center LLC",
+      "to": "3 World Trade Center LLC",
+      "type": "former_name",
+      "period": "By 2017",
+      "claim_ids": [
+        "WTC-C003"
+      ],
+      "limits": "Not the original 3 WTC hotel."
+    },
+    {
+      "from": "Port Authority",
+      "to": "1 World Trade Center LLC",
+      "type": "acquired",
+      "period": "2006-11-16",
+      "claim_ids": [
+        "WTC-C015"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Larry Silverstein",
+      "to": "Silverstein Properties Inc.",
+      "type": "100_percent_shareholder",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C012"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Larry Silverstein",
+      "to": "Silverstein WTC Mgmt Co LLC",
+      "type": "99_5_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C013"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Silverstein Properties Inc.",
+      "to": "Silverstein WTC Mgmt Co LLC",
+      "type": "0_5_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C013"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Silverstein WTC Mgmt Co LLC",
+      "to": "Silverstein WTC Facility Manager LLC",
+      "type": "100_percent_member",
+      "period": "2004 chart",
+      "claim_ids": [
+        "WTC-C014"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Lloyd Goldman",
+      "to": "BLDG Management Co., Inc.",
+      "type": "president_principal",
+      "period": "2008 bio",
+      "claim_ids": [
+        "WTC-C018"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Lloyd Goldman",
+      "to": "WTC lease investor consortium",
+      "type": "co_investor",
+      "period": "2001 transaction described 2008",
+      "claim_ids": [
+        "WTC-C018"
+      ],
+      "limits": "Exact SPV and distributions not established."
+    },
+    {
+      "from": "Joe Cayre",
+      "to": "Midtown Equities",
+      "type": "founder_chairman",
+      "period": "2000 onward as described 2021",
+      "claim_ids": [
+        "WTC-C019"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Midtown Equities",
+      "to": "WTC lease investor consortium",
+      "type": "self_described_investment_partner",
+      "period": "2001 transaction",
+      "claim_ids": [
+        "WTC-C019"
+      ],
+      "limits": "Exact legal investment entity unverified."
+    },
+    {
+      "from": "Frank P. Lowy",
+      "to": "Westfield America Inc.",
+      "type": "chairman",
+      "period": "2001",
+      "claim_ids": [
+        "WTC-C017"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Westfield WTC LLC",
+      "to": "WTC Retail LLC",
+      "type": "PA_acquisition_and_rename",
+      "period": "2003",
+      "claim_ids": [
+        "WTC-C016",
+        "WTC-C060"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "UBS Warburg Real Estate Investments, Inc.",
+      "to": "Westfield retail lessee",
+      "type": "secured_loan",
+      "period": "2001",
+      "claim_ids": [
+        "WTC-C035"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "GMAC financing / certificate holders",
+      "to": "WTCP main-site net lessees",
+      "type": "mortgage_loan",
+      "period": "2001–2003",
+      "claim_ids": [
+        "WTC-C037",
+        "WTC-C038",
+        "WTC-C039",
+        "WTC-C059"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Wells Fargo Bank Minnesota, N.A.",
+      "to": "Series 2001-WTC certificate holders",
+      "type": "trustee",
+      "period": "2001–2006",
+      "claim_ids": [
+        "WTC-C047"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Participating WTC insurers",
+      "to": "WTCP and retail insured interests",
+      "type": "property_and_BI_insurance_recovery",
+      "period": "2001–2007",
+      "claim_ids": [
+        "WTC-C050",
+        "WTC-C051",
+        "WTC-C052"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Willis of New York",
+      "to": "WTC insurance program",
+      "type": "insurance_broker",
+      "period": "2001",
+      "claim_ids": [
+        "WTC-C046"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Host Marriott LP",
+      "to": "Original 3 WTC hotel",
+      "type": "net_leasehold_interest",
+      "period": "Through 2003",
+      "claim_ids": [
+        "WTC-C020",
+        "WTC-C091"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Marriott International",
+      "to": "Original 3 WTC hotel",
+      "type": "hotel_manager",
+      "period": "2001–2003",
+      "claim_ids": [
+        "WTC-C020"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Host Marriott LP",
+      "to": "HMH WTC LLC",
+      "type": "listed_subsidiary",
+      "period": "2005",
+      "claim_ids": [
+        "WTC-C021"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Port Authority",
+      "to": "GSA / U.S. Customs",
+      "type": "6_WTC_lease",
+      "period": "Before 2003 waiver",
+      "claim_ids": [
+        "WTC-C022"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "7 World Trade Company, L.P.",
+      "to": "7 World Trade Center, LLC",
+      "type": "100_percent_member",
+      "period": "2005–2012",
+      "claim_ids": [
+        "WTC-C024",
+        "WTC-C025"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "7 World Trade Center, LLC",
+      "to": "7 World Trade Center II, LLC",
+      "type": "100_percent_member",
+      "period": "2012",
+      "claim_ids": [
+        "WTC-C025"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Klara Silverstein",
+      "to": "7 World Trade Company, L.P.",
+      "type": "50_percent_limited_partner",
+      "period": "2012",
+      "claim_ids": [
+        "WTC-C026",
+        "WTC-C085"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Silverstein Development Corporation",
+      "to": "7 World Trade Company, L.P.",
+      "type": "49_percent_limited_partner_and_preferred_capital",
+      "period": "2012",
+      "claim_ids": [
+        "WTC-C026",
+        "WTC-C074"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Silverstein–7 World Trade Company, Inc.",
+      "to": "7 World Trade Company, L.P.",
+      "type": "1_percent_general_partner",
+      "period": "2012",
+      "claim_ids": [
+        "WTC-C026"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Larry Silverstein",
+      "to": "Silverstein Development Corporation",
+      "type": "100_percent_shareholder",
+      "period": "2012",
+      "claim_ids": [
+        "WTC-C027"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "IRI",
+      "to": "7 World Trade Company, L.P.",
+      "type": "insurance_and_subrogation_payments",
+      "period": "2005–2011",
+      "claim_ids": [
+        "WTC-C067",
+        "WTC-C068",
+        "WTC-C069"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "7 World Trade Company, L.P.",
+      "to": "Silverstein Properties Inc.",
+      "type": "management_and_leasing_fees",
+      "period": "2010–2011",
+      "claim_ids": [
+        "WTC-C079",
+        "WTC-C080",
+        "WTC-C081",
+        "WTC-C082"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "7 World Trade Company, L.P.",
+      "to": "Silverstein Development Corporation",
+      "type": "development_fee",
+      "period": "2010",
+      "claim_ids": [
+        "WTC-C083"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "7 WTC refinancing borrower",
+      "to": "Larry Silverstein and affiliates",
+      "type": "planned_mezzanine_debt_repayment",
+      "period": "2012",
+      "claim_ids": [
+        "WTC-C078"
+      ],
+      "limits": "Estimated use, payment not confirmed; no personal-profit allocation."
+    },
+    {
+      "from": "NYCIDA / NYLDC bondholders",
+      "to": "7 WTC borrower",
+      "type": "construction_and_refunding_debt",
+      "period": "2005–2012",
+      "claim_ids": [
+        "WTC-C075",
+        "WTC-C076"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "7 WTC CMBS Lender, LLC",
+      "to": "7 World Trade Center II, LLC",
+      "type": "affiliated_CMBS_loan",
+      "period": "2012",
+      "claim_ids": [
+        "WTC-C077"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Aviation defendants and insurers",
+      "to": "Subrogated property insurers",
+      "type": "subrogation_settlement",
+      "period": "2010",
+      "claim_ids": [
+        "WTC-C064"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Aviation defendants and insurers",
+      "to": "WTCP plaintiff entities",
+      "type": "direct_settlement",
+      "period": "2017",
+      "claim_ids": [
+        "WTC-C065"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Port Authority",
+      "to": "Tower 3 project",
+      "type": "capital_contribution_and_repayable_backstop",
+      "period": "2014 onward",
+      "claim_ids": [
+        "WTC-C096",
+        "WTC-C097",
+        "WTC-C098",
+        "WTC-C099"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "New York State / City",
+      "to": "Port Authority",
+      "type": "support_cost_reimbursement",
+      "period": "2014 onward",
+      "claim_ids": [
+        "WTC-C100",
+        "WTC-C101"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Port Authority / NYC rents",
+      "to": "Tower 4 bond trustee",
+      "type": "public_tenancy_and_debt_support",
+      "period": "2011 onward",
+      "claim_ids": [
+        "WTC-C102",
+        "WTC-C103",
+        "WTC-C104"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Durst entities",
+      "to": "One WTC joint venture",
+      "type": "equity_investment",
+      "period": "2011; 15.07% effective 2026",
+      "claim_ids": [
+        "WTC-C106"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Westfield / URW entities",
+      "to": "Port Authority",
+      "type": "later_retail_interest_purchase",
+      "period": "2012–2025",
+      "claim_ids": [
+        "WTC-C107"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "FTA",
+      "to": "Port Authority WTC Transportation Hub",
+      "type": "federal_project_funding",
+      "period": "Through 2017",
+      "claim_ids": [
+        "WTC-C108"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "FEMA",
+      "to": "New York City",
+      "type": "cleanup_reimbursement_and_liability_protection",
+      "period": "2001–2003",
+      "claim_ids": [
+        "WTC-C110",
+        "WTC-C112"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "FEMA",
+      "to": "U.S. Army Corps of Engineers",
+      "type": "debris_sorting_funding",
+      "period": "2001–2003",
+      "claim_ids": [
+        "WTC-C111"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "New York City DDC",
+      "to": "AMEC",
+      "type": "cleanup_construction_management",
+      "period": "2001",
+      "claim_ids": [
+        "WTC-C113",
+        "WTC-C114"
+      ],
+      "limits": "No net contractor profit or misconduct finding established."
+    },
+    {
+      "from": "New York City DDC",
+      "to": "Bovis Lend Lease LMB",
+      "type": "cleanup_construction_management",
+      "period": "2001",
+      "claim_ids": [
+        "WTC-C113",
+        "WTC-C114"
+      ],
+      "limits": "No net contractor profit or misconduct finding established."
+    },
+    {
+      "from": "New York City DDC",
+      "to": "Tully",
+      "type": "cleanup_construction_management",
+      "period": "2001",
+      "claim_ids": [
+        "WTC-C113",
+        "WTC-C114"
+      ],
+      "limits": "No net contractor profit or misconduct finding established."
+    },
+    {
+      "from": "New York City DDC",
+      "to": "Turner",
+      "type": "cleanup_construction_management",
+      "period": "2001",
+      "claim_ids": [
+        "WTC-C113",
+        "WTC-C114"
+      ],
+      "limits": "No net contractor profit or misconduct finding established."
+    },
+    {
+      "from": "Ali Abdul Aziz Ali / Ammar al Baluchi",
+      "to": "Mohamed Atta and Marwan al-Shehhi",
+      "type": "historical_attack_financing_transfer",
+      "period": "2000",
+      "claim_ids": [
+        "WTC-C118"
+      ],
+      "limits": "Separate attack-financing graph; no link to post-attack property beneficiaries inferred."
+    },
+    {
+      "from": "Khalid Sheikh Mohammed",
+      "to": "Ali Abdul Aziz Ali / Mustafa al-Hawsawi / Ramzi Binalshibh",
+      "type": "historical_plot_funding_and_facilitation",
+      "period": "Pre-September 2001",
+      "claim_ids": [
+        "WTC-C119"
+      ],
+      "limits": "Commission staff account; distinguish transaction evidence from custodial statements."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "WTC-G001",
+      "issue": "Private 2001 investor capital and distribution ledger",
+      "needed": "Executed partnership agreements, equity subscription schedules, closing statement, investor capital accounts and distributions for Silverstein/Goldman/Cayre.",
+      "limit": "The often repeated $14m Silverstein and $110m/$111m partners figures were found in journalism but not verified from primary records in this audit."
+    },
+    {
+      "id": "WTC-G002",
+      "issue": "Ultimate beneficial shares and later changes",
+      "needed": "Complete dated WTCP cap tables and all investment SPVs, including Goldman and Cayre vehicles.",
+      "limit": "Preserve the two 33⅓% links; do not replace them with 100% ownership or divide gross insurance mechanically."
+    },
+    {
+      "id": "WTC-G003",
+      "issue": "Retail final insurance allocation and 2003 exit closing",
+      "needed": "2003 transfer agreement, UBS debt payoff, insurance-rights assignments, interim distributions and final settlement ledger.",
+      "limit": "$490.430635m retail allocation and $140m exit price cannot both be assigned as personal Lowy income."
+    },
+    {
+      "id": "WTC-G004",
+      "issue": "2012 WTC7 insider repayment execution",
+      "needed": "Final closing statement, bank disbursements, principal/interest breakdown and ultimate recipients of planned $106.34342391m.",
+      "limit": "Offering uses are estimates, not bank-confirmed personal cash or net profit."
+    },
+    {
+      "id": "WTC-G005",
+      "issue": "Complete rebuilding costs and lifetime project returns",
+      "needed": "Year-by-year audited project cash flows and capital accounts for all towers, sale/refinancing proceeds, taxes, financing costs, residual liabilities and distributions.",
+      "limit": "Insurance minus one construction-cost estimate cannot establish a complete profit measure."
+    },
+    {
+      "id": "WTC-G006",
+      "issue": "Latest private-tower audited financial statements",
+      "needed": "3 WTC 2025 audited statements https://emma.msrb.org/P22011253.pdf and 4 WTC 2025 audited statements https://emma.msrb.org/P22012925.pdf; 7 WTC 2022 OS https://emma.msrb.org/P21615379.pdf.",
+      "limit": "Public index located the filings; direct retrieval returned HTTP 403. No claims taken from their unread contents."
+    },
+    {
+      "id": "WTC-G007",
+      "issue": "2017 direct tort settlement exact amount and allocation",
+      "needed": "Final settlement/release and disbursement schedule for main-site and WTC7 plaintiffs.",
+      "limit": "Primary opinion gives approximately $95m and court approval; exact $95.1m press figure and personal endpoints not independently verified."
+    },
+    {
+      "id": "WTC-G008",
+      "issue": "Later Tower 2 arrears resolution",
+      "needed": "Later lease amendments, settlement or payment ledger after 2025.",
+      "limit": "Do not extrapolate $2.5m per month to current aggregate unpaid balance."
+    },
+    {
+      "id": "WTC-G009",
+      "issue": "Cleanup contractor margins and disputes",
+      "needed": "Final audited contract payments and resolved overbilling findings for each contractor.",
+      "limit": "Advances, FEMA program totals and allegations in discovery litigation are not contractor profits or proven misconduct."
+    },
+    {
+      "id": "WTC-G010",
+      "issue": "Marriott subsidiary-level payment chain",
+      "needed": "Original hotel lease assignee, HMH entity conversion records and insurer settlement payment allocation between the two hotels.",
+      "limit": "Host LP reporting proves corporate receipt and gain; not a distribution to Marriott family members."
+    },
+    {
+      "id": "WTC-G011",
+      "issue": "Foreknowledge/causation allegation",
+      "needed": "Authenticated contemporaneous communications or adjudicated evidence connecting any alleged actor to advance knowledge or causing attacks.",
+      "limit": "Financial benefit, overlapping professional relationships and policy timing alone do not establish that link."
+    },
+    {
+      "id": "WTC-G012",
+      "issue": "Historical attack financing scope",
+      "needed": "Separate review of post-2004 evidence and later court findings if the attack-financing investigation is expanded.",
+      "limit": "This appendix is a bounded summary of the 2004 staff monograph, not a final review of all later terrorism litigation."
+    }
+  ]
+}

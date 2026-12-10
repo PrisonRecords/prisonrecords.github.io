@@ -156,7 +156,7 @@ def main():
 """)
  studies=[
   ("Presidents and election candidates","Dated company roles, financial disclosures, public decisions and claim-by-claim receipts.","Map/presidential-elections/index.html"),
-  ("War spending and the Bush-era record","Cheney and Halliburton, Rumsfeld, Carlyle, wartime awards and oversight records.","Players/Presidential policy and financial interests/index.html"),
+  ("War, WTC, COVID and Iran finances","Dated contracts, insurance, corporate revenue and personal interests, with source receipts and accounting limits.","Map/financial-history/index.html"),
   ("COVID financial benefits","Company revenue, executive equity, Fauci's disclosed awards and institutional royalties.","Map/covid-finances/index.html"),
   ("Federal business deals","Intel, Nvidia, AMD, financing terms and the officials involved.","Law/Federal executive/Public disclosures/Government deals and financial interests/index.html"),
   ("Emergency-authority history","Declarations by administration, renewal and the powers invoked.","Law/Federal oversight/Emergency authority statistics - 20261209/index.html"),

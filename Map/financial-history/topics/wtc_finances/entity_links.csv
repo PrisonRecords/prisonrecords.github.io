@@ -1,0 +1,62 @@
+from,to,type,period,claim_ids,limits
+Port Authority,WTCP main-site net lessees,ground_and_building_net_lease,2001,WTC-C001;WTC-C002;WTC-C029,
+Larry Silverstein,Silverstein WTC LLC,100_percent_member,2004 chart,WTC-C005,
+Silverstein WTC LLC,Silverstein WTC Properties LLC,33_1_3_percent_managing_member,2004 chart,WTC-C006,
+Silverstein WTC Properties LLC,World Trade Center Properties LLC,33_1_3_percent_managing_member,2004 chart,WTC-C007,
+World Trade Center Properties LLC,1 WTC Holdings LLC,100_percent_member,2004 chart,WTC-C008,
+1 WTC Holdings LLC,1 World Trade Center LLC,100_percent_member,2004 chart,WTC-C008,
+World Trade Center Properties LLC,2 WTC Holdings LLC,100_percent_member,2004 chart,WTC-C009,
+2 WTC Holdings LLC,2 World Trade Center LLC,100_percent_member,2004 chart,WTC-C009,
+World Trade Center Properties LLC,4 WTC Holdings LLC,100_percent_member,2004 chart,WTC-C010,
+4 WTC Holdings LLC,4 World Trade Center LLC,100_percent_member,2004 chart,WTC-C010,
+World Trade Center Properties LLC,5 WTC Holdings LLC,100_percent_member,2004 chart,WTC-C011,
+5 WTC Holdings LLC,5 World Trade Center LLC,100_percent_member,2004 chart,WTC-C011,
+5 World Trade Center LLC,3 World Trade Center LLC,former_name,By 2017,WTC-C003,Not the original 3 WTC hotel.
+Port Authority,1 World Trade Center LLC,acquired,2006-11-16,WTC-C015,
+Larry Silverstein,Silverstein Properties Inc.,100_percent_shareholder,2004 chart,WTC-C012,
+Larry Silverstein,Silverstein WTC Mgmt Co LLC,99_5_percent_member,2004 chart,WTC-C013,
+Silverstein Properties Inc.,Silverstein WTC Mgmt Co LLC,0_5_percent_member,2004 chart,WTC-C013,
+Silverstein WTC Mgmt Co LLC,Silverstein WTC Facility Manager LLC,100_percent_member,2004 chart,WTC-C014,
+Lloyd Goldman,"BLDG Management Co., Inc.",president_principal,2008 bio,WTC-C018,
+Lloyd Goldman,WTC lease investor consortium,co_investor,2001 transaction described 2008,WTC-C018,Exact SPV and distributions not established.
+Joe Cayre,Midtown Equities,founder_chairman,2000 onward as described 2021,WTC-C019,
+Midtown Equities,WTC lease investor consortium,self_described_investment_partner,2001 transaction,WTC-C019,Exact legal investment entity unverified.
+Frank P. Lowy,Westfield America Inc.,chairman,2001,WTC-C017,
+Westfield WTC LLC,WTC Retail LLC,PA_acquisition_and_rename,2003,WTC-C016;WTC-C060,
+"UBS Warburg Real Estate Investments, Inc.",Westfield retail lessee,secured_loan,2001,WTC-C035,
+GMAC financing / certificate holders,WTCP main-site net lessees,mortgage_loan,2001–2003,WTC-C037;WTC-C038;WTC-C039;WTC-C059,
+"Wells Fargo Bank Minnesota, N.A.",Series 2001-WTC certificate holders,trustee,2001–2006,WTC-C047,
+Participating WTC insurers,WTCP and retail insured interests,property_and_BI_insurance_recovery,2001–2007,WTC-C050;WTC-C051;WTC-C052,
+Willis of New York,WTC insurance program,insurance_broker,2001,WTC-C046,
+Host Marriott LP,Original 3 WTC hotel,net_leasehold_interest,Through 2003,WTC-C020;WTC-C091,
+Marriott International,Original 3 WTC hotel,hotel_manager,2001–2003,WTC-C020,
+Host Marriott LP,HMH WTC LLC,listed_subsidiary,2005,WTC-C021,
+Port Authority,GSA / U.S. Customs,6_WTC_lease,Before 2003 waiver,WTC-C022,
+"7 World Trade Company, L.P.","7 World Trade Center, LLC",100_percent_member,2005–2012,WTC-C024;WTC-C025,
+"7 World Trade Center, LLC","7 World Trade Center II, LLC",100_percent_member,2012,WTC-C025,
+Klara Silverstein,"7 World Trade Company, L.P.",50_percent_limited_partner,2012,WTC-C026;WTC-C085,
+Silverstein Development Corporation,"7 World Trade Company, L.P.",49_percent_limited_partner_and_preferred_capital,2012,WTC-C026;WTC-C074,
+"Silverstein–7 World Trade Company, Inc.","7 World Trade Company, L.P.",1_percent_general_partner,2012,WTC-C026,
+Larry Silverstein,Silverstein Development Corporation,100_percent_shareholder,2012,WTC-C027,
+IRI,"7 World Trade Company, L.P.",insurance_and_subrogation_payments,2005–2011,WTC-C067;WTC-C068;WTC-C069,
+"7 World Trade Company, L.P.",Silverstein Properties Inc.,management_and_leasing_fees,2010–2011,WTC-C079;WTC-C080;WTC-C081;WTC-C082,
+"7 World Trade Company, L.P.",Silverstein Development Corporation,development_fee,2010,WTC-C083,
+7 WTC refinancing borrower,Larry Silverstein and affiliates,planned_mezzanine_debt_repayment,2012,WTC-C078,"Estimated use, payment not confirmed; no personal-profit allocation."
+NYCIDA / NYLDC bondholders,7 WTC borrower,construction_and_refunding_debt,2005–2012,WTC-C075;WTC-C076,
+"7 WTC CMBS Lender, LLC","7 World Trade Center II, LLC",affiliated_CMBS_loan,2012,WTC-C077,
+Aviation defendants and insurers,Subrogated property insurers,subrogation_settlement,2010,WTC-C064,
+Aviation defendants and insurers,WTCP plaintiff entities,direct_settlement,2017,WTC-C065,
+Port Authority,Tower 3 project,capital_contribution_and_repayable_backstop,2014 onward,WTC-C096;WTC-C097;WTC-C098;WTC-C099,
+New York State / City,Port Authority,support_cost_reimbursement,2014 onward,WTC-C100;WTC-C101,
+Port Authority / NYC rents,Tower 4 bond trustee,public_tenancy_and_debt_support,2011 onward,WTC-C102;WTC-C103;WTC-C104,
+Durst entities,One WTC joint venture,equity_investment,2011; 15.07% effective 2026,WTC-C106,
+Westfield / URW entities,Port Authority,later_retail_interest_purchase,2012–2025,WTC-C107,
+FTA,Port Authority WTC Transportation Hub,federal_project_funding,Through 2017,WTC-C108,
+FEMA,New York City,cleanup_reimbursement_and_liability_protection,2001–2003,WTC-C110;WTC-C112,
+FEMA,U.S. Army Corps of Engineers,debris_sorting_funding,2001–2003,WTC-C111,
+New York City DDC,AMEC,cleanup_construction_management,2001,WTC-C113;WTC-C114,No net contractor profit or misconduct finding established.
+New York City DDC,Bovis Lend Lease LMB,cleanup_construction_management,2001,WTC-C113;WTC-C114,No net contractor profit or misconduct finding established.
+New York City DDC,Tully,cleanup_construction_management,2001,WTC-C113;WTC-C114,No net contractor profit or misconduct finding established.
+New York City DDC,Turner,cleanup_construction_management,2001,WTC-C113;WTC-C114,No net contractor profit or misconduct finding established.
+Ali Abdul Aziz Ali / Ammar al Baluchi,Mohamed Atta and Marwan al-Shehhi,historical_attack_financing_transfer,2000,WTC-C118,Separate attack-financing graph; no link to post-attack property beneficiaries inferred.
+Khalid Sheikh Mohammed,Ali Abdul Aziz Ali / Mustafa al-Hawsawi / Ramzi Binalshibh,historical_plot_funding_and_facilitation,Pre-September 2001,WTC-C119,Commission staff account; distinguish transaction evidence from custodial statements.

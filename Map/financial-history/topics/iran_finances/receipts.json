@@ -1,0 +1,1494 @@
+{
+  "scope": {
+    "title": "Iran conflict: public finance, procurement and named private interests",
+    "research_cutoff": "2026-12-09",
+    "timezone": "America/Denver",
+    "coverage": "Bounded first pass; operational cost data through September30,2026; issuer and disclosure records through November2026",
+    "method": "Primary government, SEC, issuer and official registry records; issuer announcements and congressional allegations explicitly typed. No total obtained by adding unlike measures.",
+    "publication_note": "Originals may include personal financial-disclosure metadata; publish relevant financial facts, source links and selected necessary excerpts, not unrelated personal addresses."
+  },
+  "claims": [
+    {
+      "id": "IRN-C001",
+      "subject": "Donald J. Trump / U.S. Central Command",
+      "claim": "CENTCOM states that Operation Epic Fury began on February 28, 2026 at the President’s direction, using air, land and sea strikes against Iranian military targets.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-02-28",
+      "measure": "military_operation_chronology",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S002",
+        "IRN-S001"
+      ],
+      "locator": "CENTCOM launch release; OIG printed p4 / PDF p6",
+      "limits": "The retrieved records establish strikes and subsequent blockade, not a U.S. ground invasion or occupation of Iran. Official descriptions of military objectives are attributed to the issuing agencies."
+    },
+    {
+      "id": "IRN-C002",
+      "subject": "Operation Epic Fury",
+      "claim": "The White House announced a ceasefire on April 8. The later OIG report records a naval blockade reimposed July 14 and continuing regional operations through September; the April announcement does not establish that all hostilities permanently ended.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-04-08 to 2026-09-30",
+      "measure": "military_operation_chronology",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S003",
+        "IRN-S001"
+      ],
+      "locator": "White House opening paragraphs; OIG printed pp4–5 / PDF pp6–7",
+      "limits": "Latest consolidated operational report reviewed covers September 30, although released in December. Do not imply a verified event-by-event chronology through December 9."
+    },
+    {
+      "id": "IRN-C003",
+      "subject": "U.S. Department of Defense (secondary title Department of War)",
+      "claim": "The Comptroller estimated military activity associated with OEF cost $46.6 billion through September 30, 2026.",
+      "amount": 46600000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2026-09-30",
+      "measure": "government_estimated_operation_cost",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S001"
+      ],
+      "locator": "Funding, printed p8 / PDF p10",
+      "limits": "Agency estimate reported by Lead IG; not audited individual contract disbursements, contractor revenue, private gain or an appropriation. OIG explains that most collected agency data were not independently audited."
+    },
+    {
+      "id": "IRN-C004",
+      "subject": "U.S. Department of State",
+      "claim": "State reported $124.6 million in Iran-conflict costs through September 30, up $36.6 million since June.",
+      "amount": 124600000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "through 2026-09-30",
+      "measure": "government_reported_incurred_cost",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S001"
+      ],
+      "locator": "Funding, printed p8 / PDF p10",
+      "limits": "Separate agency measure. Do not add evacuation subtotals or the $36.6 million increase again, or convert this into contractor/private income."
+    },
+    {
+      "id": "IRN-C005",
+      "subject": "Congress / Department of Defense",
+      "claim": "OIG reports no OEF-specific appropriation for FY2026: DoD used base-budget accounts, reducing resources for planned training and maintenance. The September 2 continuing resolution maintained FY2026 rates until December 11, 2026 or enactment of an appropriation.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "FY2026 and FY2027 continuing resolution",
+      "measure": "budget_authority_and_reallocation",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S001"
+      ],
+      "locator": "Funding, printed p8 / PDF p10",
+      "limits": "This does not mean the spending had no underlying appropriations or that the President personally owned or received these funds. A budget request or NDAA authorization is not an enacted appropriation."
+    },
+    {
+      "id": "IRN-C006",
+      "subject": "U.S. Department of State / regional arms purchasers",
+      "claim": "OIG describes more than $69 billion in emergency and non-emergency regional arms sales since OEF began, including approximately $38 billion during July–September.",
+      "amount": 69000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026-02-28 to 2026-09-30",
+      "measure": "reported_arms_sales_approval_pipeline_lower_bound",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S001"
+      ],
+      "locator": "Foreign Military Sales, printed p14 / PDF p16; compare summary printed p3",
+      "limits": "Treat as a greater-than approval/intent pipeline. The summary says executed, while the body expressly says intent to sell and approved sales. Not cash collected, delivered weapons or contractor profit; the $38 billion is included, not additional.",
+      "amount_operator": ">"
+    },
+    {
+      "id": "IRN-C007",
+      "subject": "Marco Rubio / U.S. Department of State",
+      "claim": "Rubio’s emergency determination under AECA section36(b)(1) authorized expedited arms transfers to Bahrain, Israel, Kuwait, Qatar and UAE; the supporting justification explicitly invokes the Iran conflict and bypassing the ordinary 30-day notification period.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-05 (published May12)",
+      "measure": "emergency_export_authority",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S022"
+      ],
+      "locator": "Congressional Record May12,2026, printed S2226–S2231, emergency determination and justification",
+      "limits": "Authority to accelerate transfers is a concrete decision-control link. It does not identify personal ownership, a corrupt award or final private revenue."
+    },
+    {
+      "id": "IRN-C008",
+      "subject": "Raytheon / RTX Corporation",
+      "claim": "RTX disclosed a AMRAAM undefinitized contract action with potential value up to $20.7 billion.",
+      "amount": 20700000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026 Q3 and early Q4",
+      "measure": "undefinitized_contract_potential_value",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S026"
+      ],
+      "locator": "MD&A, Business Overview, Critical Munitions Agreements",
+      "limits": "Annual Congressional funding remains required. These are multi-year potential contract values, not cash, current-year revenue or Iran-only spending. AMRAAM/SM-6/SM-3 include two option years. Do not add these ceilings to bookings or OEF costs.",
+      "amount_operator": "up_to"
+    },
+    {
+      "id": "IRN-C009",
+      "subject": "Raytheon / RTX Corporation",
+      "claim": "RTX disclosed a Tomahawk undefinitized contract action with potential value up to $23 billion.",
+      "amount": 23000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026 Q3 and early Q4",
+      "measure": "undefinitized_contract_potential_value",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S026"
+      ],
+      "locator": "MD&A, Business Overview, Critical Munitions Agreements",
+      "limits": "Annual Congressional funding remains required. These are multi-year potential contract values, not cash, current-year revenue or Iran-only spending. AMRAAM/SM-6/SM-3 include two option years. Do not add these ceilings to bookings or OEF costs.",
+      "amount_operator": "up_to"
+    },
+    {
+      "id": "IRN-C010",
+      "subject": "Raytheon / RTX Corporation",
+      "claim": "RTX disclosed a SM-6 undefinitized contract action with potential value up to $24.4 billion.",
+      "amount": 24400000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026 Q3 and early Q4",
+      "measure": "undefinitized_contract_potential_value",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S026"
+      ],
+      "locator": "MD&A, Business Overview, Critical Munitions Agreements",
+      "limits": "Annual Congressional funding remains required. These are multi-year potential contract values, not cash, current-year revenue or Iran-only spending. AMRAAM/SM-6/SM-3 include two option years. Do not add these ceilings to bookings or OEF costs.",
+      "amount_operator": "up_to"
+    },
+    {
+      "id": "IRN-C011",
+      "subject": "Raytheon / RTX Corporation",
+      "claim": "RTX disclosed a SM-3 Block IB undefinitized contract action with potential value up to $6.3 billion.",
+      "amount": 6300000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026 Q3 and early Q4",
+      "measure": "undefinitized_contract_potential_value",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S026"
+      ],
+      "locator": "MD&A, Business Overview, Critical Munitions Agreements",
+      "limits": "Annual Congressional funding remains required. These are multi-year potential contract values, not cash, current-year revenue or Iran-only spending. AMRAAM/SM-6/SM-3 include two option years. Do not add these ceilings to bookings or OEF costs.",
+      "amount_operator": "up_to"
+    },
+    {
+      "id": "IRN-C012",
+      "subject": "Raytheon / RTX Corporation",
+      "claim": "RTX’s February 4, 2026 announcement already set out five frameworks to expand Tomahawk, AMRAAM, SM-3 and SM-6 production, before OEF began on February28.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-02-04",
+      "measure": "pre_conflict_procurement_baseline",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S027",
+        "IRN-S002"
+      ],
+      "locator": "February4 issuer announcement opening paragraphs; CENTCOM February28 release",
+      "limits": "The later contracts may benefit from increased demand, but the chronology prevents attributing the entire expansion exclusively to the ensuing Iran conflict. Frameworks are distinct from funded awards."
+    },
+    {
+      "id": "IRN-C013",
+      "subject": "Tandem Defense LLC",
+      "claim": "Powerus announced a competitively awarded U.S. Air Force IDIQ contract for its wholly owned Tandem Defense LLC, with a ceiling up to $90 million through mid-2028.",
+      "amount": 90000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "announced 2026-08-03; term through mid-2028",
+      "measure": "idiq_ceiling",
+      "status": "issuer_reported_award",
+      "source_ids": [
+        "IRN-S028",
+        "IRN-S007"
+      ],
+      "locator": "August3 announcement opening/contract paragraphs; August17 SEC exhibit Recent Powerus Milestones",
+      "limits": "Not $90 million paid or guaranteed revenue. Initial obligated funding is mentioned but not quantified. No contract identifier, signed award, task-order ledger or Iran-specific earmark obtained. August4 syndication repeats the same award.",
+      "amount_operator": "up_to"
+    },
+    {
+      "id": "IRN-C014",
+      "subject": "Agile Autonomy LLC",
+      "claim": "Powerus reported an approximately $2.5 million purchase order from an unnamed defense prime for the Department of War, for 1,500 FPV aircraft plus kits, placed with Agile Autonomy LLC.",
+      "amount": 2500000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "reported 2026-08-17",
+      "measure": "subcontract_purchase_order_value",
+      "status": "issuer_reported_order",
+      "source_ids": [
+        "IRN-S007"
+      ],
+      "locator": "Recent Powerus Milestones, first bullet",
+      "limits": "A purchase order, not verified cash or profit. Prime and order identifier not disclosed here. No guaranteed follow-on relationship; Iran deployment and overlap with other announcements unresolved.",
+      "amount_operator": "approximately"
+    },
+    {
+      "id": "IRN-C015",
+      "subject": "Powerus Corporation / Autonomous Power Corporation",
+      "claim": "The AGH merger closed October1,2026. Aureus Greenway Holdings Inc. became Powerus Corporation; Autonomous Power Corporation (Legacy Powerus) survived as a wholly owned subsidiary.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-10-01",
+      "measure": "corporate_reorganization",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S005",
+        "IRN-S006"
+      ],
+      "locator": "10-Q Explanatory Note and Note16; closing exhibit99.1",
+      "limits": "The Nevada public parent and Delaware operating subsidiary are different entities. An August announcement describing an unclosed merger is superseded for current status."
+    },
+    {
+      "id": "IRN-C016",
+      "subject": "Autonomous Power Corporation",
+      "claim": "The issuer identifies Tandem Defense LLC, Agile Autonomy LLC and Kaizen Aerospace, Inc. as wholly owned Powerus operating subsidiaries.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-03-09 announcement",
+      "measure": "subsidiary_ownership",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S014"
+      ],
+      "locator": "March9 exhibit99.1, paragraph beginning Powerus is led",
+      "limits": "Do not collapse these three operating entities into the public parent or allocate all group revenue to each subsidiary."
+    },
+    {
+      "id": "IRN-C017",
+      "subject": "Donald Trump Jr. / Eric Trump",
+      "claim": "The March9 merger announcement identifies Eric Trump and Donald Trump Jr. as notable investors associated with American Ventures.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-03-09",
+      "measure": "issuer_announced_investor_connection",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S014"
+      ],
+      "locator": "Headline bullet and investor discussion",
+      "limits": "Does not disclose their direct Powerus share counts, economic percentages or distributions. Neither this announcement nor the retrieved records establishes President Trump’s personal ownership of this investment."
+    },
+    {
+      "id": "IRN-C018",
+      "subject": "Donald Trump Jr.",
+      "claim": "Dominari’s October28 preliminary proxy reports Donald Trump Jr. beneficially owning 1,398,414 common shares, 5.55%, citing a September16 Schedule13G.",
+      "amount": 1398414,
+      "currency": null,
+      "unit": "shares",
+      "period": "proxy record date 2026-10-20; underlying13G September16",
+      "measure": "reported_beneficial_common_share_ownership",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S016"
+      ],
+      "locator": "Security Ownership table printed pp22–23 and footnotes9–10",
+      "limits": "A dated Dominari holding, not a 5.55% direct Powerus stake, government payment or realized gain. Includes SEC beneficial-ownership methodology; do not treat the two brothers as one holder.",
+      "ownership_percent": 5.55
+    },
+    {
+      "id": "IRN-C019",
+      "subject": "Eric Trump",
+      "claim": "Dominari’s October28 preliminary proxy reports Eric Trump beneficially owning 1,398,414 common shares, 5.55%, citing a September16 Schedule13G.",
+      "amount": 1398414,
+      "currency": null,
+      "unit": "shares",
+      "period": "proxy record date 2026-10-20; underlying13G September16",
+      "measure": "reported_beneficial_common_share_ownership",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S016"
+      ],
+      "locator": "Security Ownership table printed pp22–23 and footnotes9–10",
+      "limits": "A dated Dominari holding, not a 5.55% direct Powerus stake, government payment or realized gain. Includes SEC beneficial-ownership methodology; do not treat the two brothers as one holder.",
+      "ownership_percent": 5.55
+    },
+    {
+      "id": "IRN-C020",
+      "subject": "Dominari Holdings Inc. / American Ventures entities",
+      "claim": "Dominari reports 90% ownership of American Ventures Management LLC and American Ventures IM LLC. These entities manage American Ventures LLC’s series funds, whose passive investor interests belong to investors in each series.",
+      "amount": 90,
+      "currency": null,
+      "unit": "percent",
+      "period": "reported 2026-10-28; agreements 2025-06-17",
+      "measure": "manager_ownership_and_fund_structure",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S016"
+      ],
+      "locator": "Certain Relationships and Related Transactions, SPV Investments, printed pp24–25",
+      "limits": "90% of management companies does not mean 90% of every managed portfolio investment. Series membership percentages and carry/distribution terms for the Trump brothers remain unverified."
+    },
+    {
+      "id": "IRN-C021",
+      "subject": "American Ventures LLC, Series XVI AGH",
+      "claim": "The fund disclosed four AGH common-share sales March9–11. Share quantities multiplied by disclosed prices total approximately $7,452,893.69 gross proceeds.",
+      "amount": 7452893.69,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026-03-09 to 2026-03-11",
+      "measure": "derived_gross_security_sale_proceeds",
+      "status": "calculation_from_filed_transactions",
+      "source_ids": [
+        "IRN-S015"
+      ],
+      "locator": "Schedule13D amendment4 Item5(c), four sales; Item5(d) economic beneficiaries",
+      "limits": "Prices are reported with limited precision. Gross vehicle proceeds before purchase/exercise costs, fees and taxes; not profit, government revenue or a verified distribution to either Trump brother. Selling AGH shares around merger news does not establish an Iran motive.",
+      "calculation": "1,031,930×6.0699 + 3,436×5.50 + 202,047×5.3047 + 20,249×4.8637 = 7,452,893.6892, rounded to cents"
+    },
+    {
+      "id": "IRN-C022",
+      "subject": "Stephen A. Feinberg / Cerberus",
+      "claim": "Cerberus European Capital Advisors LLP’s 2025 accounts report that Feinberg divested his entire Cerberus interest on March14,2025, transferring controlling interests to the Stephen A. Feinberg 2025 Equity Trust.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2025-03-14; accounts year2025",
+      "measure": "reported_completed_divestiture",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S010"
+      ],
+      "locator": "Related party/ultimate controlling-party note, PDF p26 / printed p23",
+      "limits": "The filing identifies an irrevocable trust and a management board; it does not provide trust distributions or prove a continuing personal equity interest. The ethics agreement contemplates adult-child/charitable trusts, with neither Feinberg nor spouse as beneficiary or trustee."
+    },
+    {
+      "id": "IRN-C023",
+      "subject": "Stephen A. Feinberg / Cerberus Capital Management, L.P.",
+      "claim": "Feinberg’s January2026 approved ethics amendment extends Cerberus accounting/tax services without the former April15 cutoff. He agrees to pay customary fees and full health-plan cost; former-manager indemnity/insurance continues.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "amendment January6; ethics review January7,2026",
+      "measure": "continuing_service_relationship",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S008"
+      ],
+      "locator": "PDF pp1–3, January amendment; original agreement section2",
+      "limits": "A continuing financial relationship, not evidence of a free benefit or a quantified Iran-war distribution. Ethics official stated continuing compliance; that review is not an investigation of later contract conduct."
+    },
+    {
+      "id": "IRN-C024",
+      "subject": "Stephen A. Feinberg",
+      "claim": "His agreement requires recusal from specific-party Cerberus matters for at least one year or while services continue, whichever is later, absent authorization; it separately addresses two-year former-employer restrictions.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2025 agreement retained with January2026 amendment",
+      "measure": "recusal_commitment",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S008"
+      ],
+      "locator": "PDF p6 section2; section9 Other Commitments",
+      "limits": "Do not depict the service extension as removing recusals. Actual screening records, authorizations and participation in individual awards have not been obtained."
+    },
+    {
+      "id": "IRN-C025",
+      "subject": "Stephen A. Feinberg / divestiture trusts",
+      "claim": "The agreement says the contemplated divestiture trusts will pay income taxes on trust earnings on Feinberg’s behalf and resulting taxes, and requires recusal from matters affecting that ability absent a waiver.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2025 agreement",
+      "measure": "trust_tax_payment_arrangement",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S008"
+      ],
+      "locator": "PDF p5 section2 divestiture paragraph",
+      "limits": "An explicit residual tax arrangement, not a quantified payment, continuing equity entitlement or proof that Iran procurement paid Feinberg personally."
+    },
+    {
+      "id": "IRN-C026",
+      "subject": "Howard W. Lutnick / Cantor / CFGM",
+      "claim": "A filed Schedule13D amendment reports Lutnick’s completed Cantor/CFGM divestiture and October6,2025 closing of CFGM voting-share transfers to trusts controlled by Brandon Lutnick.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2025-10-06",
+      "measure": "reported_completed_divestiture",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S017"
+      ],
+      "locator": "Item4, Completion of Howard W. Lutnick Divestiture; Acquisition of CFGM Voting Shares",
+      "limits": "Family control continues through adult-child trusts, but this is not evidence Howard retains voting power or economic ownership. The $200,000 consideration stated for CFGM voting shares is not a valuation of all Cantor interests. No Iran-specific Cantor award or distribution verified."
+    },
+    {
+      "id": "IRN-C027",
+      "subject": "Pete Hegseth / alleged defense ETF inquiry",
+      "claim": "An April2 Senate letter investigates a reported February broker inquiry about a multimillion-dollar defense ETF purchase. The letter itself says the trade did not proceed and records the Pentagon denial.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "alleged February2026; letter2026-04-02",
+      "measure": "uncompleted_disputed_investment_allegation",
+      "status": "congressional_inquiry_into_disputed_press_report",
+      "source_ids": [
+        "IRN-S004"
+      ],
+      "locator": "Letter PDF p1 opening paragraphs and footnotes1–4",
+      "limits": "Neither an executed trade nor a realized gain. The letter relies on Financial Times reporting, not produced brokerage records. Hegseth’s prior knowledge and instructions are unproven; no final adjudication located in this bounded pass."
+    },
+    {
+      "id": "IRN-C028",
+      "subject": "Pete Hegseth",
+      "claim": "His January10,2025 signed ethics agreement requires a managed-account professional to obtain his case-specific approval for purchases beyond specified cash, diversified-fund and government/municipal debt exceptions.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2025-01-10 agreement",
+      "measure": "investment_supervision_commitment",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S020"
+      ],
+      "locator": "PDF p1, managed-account paragraph",
+      "limits": "The commitment supplies a question to test against actual records; it does not establish that the reported attempted investment happened or was authorized. Do not treat a diversified-fund exception as automatically extending to an industry-sector fund."
+    },
+    {
+      "id": "IRN-C029",
+      "subject": "Pete Hegseth",
+      "claim": "During the April30,2026 Senate Armed Services hearing, Hegseth directly denied the entire broker-defense-fund story and denied seeking stock profit.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-04-30",
+      "measure": "direct_denial_on_public_record",
+      "status": "subject_denial",
+      "source_ids": [
+        "IRN-S012"
+      ],
+      "locator": "Transcript printed/PDF pp100–101",
+      "limits": "Denial preserved alongside allegation; neither source is a final adjudication. No completed purchase or resulting financial gain established."
+    },
+    {
+      "id": "IRN-C030",
+      "subject": "Donald J. Trump",
+      "claim": "Trump’s signed November1 periodic transaction report lists purchase entries for Rtx Corp / RTX CORPORATION on 2026-09-02, each in the $1,001–$15,000 range.",
+      "amount": null,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026-09-02",
+      "measure": "reported_security_transaction_range",
+      "status": "signed_filer_disclosure",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp16 and 20; transaction rows481 and 619",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report. Two RTX rows remain separate; no aggregate presented.",
+      "amount_range": {
+        "minimum": 1001,
+        "maximum": 15000,
+        "per_reported_row": true,
+        "reported_row_count": 2
+      },
+      "transaction_type": "purchase",
+      "instrument": "unspecified_security",
+      "reported_description": "Rtx Corp / RTX CORPORATION",
+      "transaction_rows": "481 and 619",
+      "issuer": "RTX Corporation"
+    },
+    {
+      "id": "IRN-C031",
+      "subject": "Donald J. Trump",
+      "claim": "Trump’s signed November1 periodic transaction report lists purchase entries for General Dynamics Corp on 2026-09-02, each in the $1,001–$15,000 range.",
+      "amount": null,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026-09-02",
+      "measure": "reported_security_transaction_range",
+      "status": "signed_filer_disclosure",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp15; transaction rows459",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report.",
+      "amount_range": {
+        "minimum": 1001,
+        "maximum": 15000,
+        "per_reported_row": true,
+        "reported_row_count": 1
+      },
+      "transaction_type": "purchase",
+      "instrument": "unspecified_security",
+      "reported_description": "General Dynamics Corp",
+      "transaction_rows": "459",
+      "issuer": "General Dynamics Corporation"
+    },
+    {
+      "id": "IRN-C032",
+      "subject": "Donald J. Trump",
+      "claim": "Trump’s signed November1 periodic transaction report lists purchase entries for BOEING CO on 2026-09-02, each in the $1,001–$15,000 range.",
+      "amount": null,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026-09-02",
+      "measure": "reported_security_transaction_range",
+      "status": "signed_filer_disclosure",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp21; transaction rows636",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report.",
+      "amount_range": {
+        "minimum": 1001,
+        "maximum": 15000,
+        "per_reported_row": true,
+        "reported_row_count": 1
+      },
+      "transaction_type": "purchase",
+      "instrument": "unspecified_security",
+      "reported_description": "BOEING CO",
+      "transaction_rows": "636",
+      "issuer": "The Boeing Company"
+    },
+    {
+      "id": "IRN-C033",
+      "subject": "Donald J. Trump",
+      "claim": "Trump’s signed November1 periodic transaction report lists purchase entries for HUNTINGTON INGALLS INDUSTRIES INC on 2026-09-02, each in the $15,001–$50,000 range.",
+      "amount": null,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026-09-02",
+      "measure": "reported_security_transaction_range",
+      "status": "signed_filer_disclosure",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp20; transaction rows603",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report.",
+      "amount_range": {
+        "minimum": 15001,
+        "maximum": 50000,
+        "per_reported_row": true,
+        "reported_row_count": 1
+      },
+      "transaction_type": "purchase",
+      "instrument": "unspecified_security",
+      "reported_description": "HUNTINGTON INGALLS INDUSTRIES INC",
+      "transaction_rows": "603",
+      "issuer": "Huntington Ingalls Industries, Inc."
+    },
+    {
+      "id": "IRN-C034",
+      "subject": "Donald J. Trump",
+      "claim": "Trump’s signed November1 periodic transaction report lists sale entries for NORTHROP GRUMMAN CORP on 2026-09-01, each in the $15,001–$50,000 range.",
+      "amount": null,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026-09-01",
+      "measure": "reported_security_transaction_range",
+      "status": "signed_filer_disclosure",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp23; transaction rows698",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report.",
+      "amount_range": {
+        "minimum": 15001,
+        "maximum": 50000,
+        "per_reported_row": true,
+        "reported_row_count": 1
+      },
+      "transaction_type": "sale",
+      "instrument": "unspecified_security",
+      "reported_description": "NORTHROP GRUMMAN CORP",
+      "transaction_rows": "698",
+      "issuer": "Northrop Grumman Corporation"
+    },
+    {
+      "id": "IRN-C035",
+      "subject": "Donald J. Trump",
+      "claim": "Trump’s signed November1 periodic transaction report lists sale entries for L3HARRIS TECHNOLOGIES INC on 2026-09-01, each in the $50,001–$100,000 range.",
+      "amount": null,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026-09-01",
+      "measure": "reported_security_transaction_range",
+      "status": "signed_filer_disclosure",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp23; transaction rows717",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report.",
+      "amount_range": {
+        "minimum": 50001,
+        "maximum": 100000,
+        "per_reported_row": true,
+        "reported_row_count": 1
+      },
+      "transaction_type": "sale",
+      "instrument": "unspecified_security",
+      "reported_description": "L3HARRIS TECHNOLOGIES INC",
+      "transaction_rows": "717",
+      "issuer": "L3Harris Technologies, Inc."
+    },
+    {
+      "id": "IRN-C036",
+      "subject": "Donald J. Trump",
+      "claim": "Trump’s signed November1 periodic transaction report lists purchase entries for CHEVRON CORPORATION on 2026-09-02, each in the $1,001–$15,000 range.",
+      "amount": null,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026-09-02",
+      "measure": "reported_security_transaction_range",
+      "status": "signed_filer_disclosure",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp20; transaction rows613",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report.",
+      "amount_range": {
+        "minimum": 1001,
+        "maximum": 15000,
+        "per_reported_row": true,
+        "reported_row_count": 1
+      },
+      "transaction_type": "purchase",
+      "instrument": "unspecified_security",
+      "reported_description": "CHEVRON CORPORATION",
+      "transaction_rows": "613",
+      "issuer": "Chevron Corporation"
+    },
+    {
+      "id": "IRN-C037",
+      "subject": "Jared Kushner / Steve Witkoff",
+      "claim": "The OIG chronology identifies Kushner and Witkoff as U.S. negotiators meeting Iranian mediators and Qatari officials during September2026.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-09",
+      "measure": "diplomatic_role",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S001"
+      ],
+      "locator": "Diplomatic timeline, printed p7 / PDF p9",
+      "limits": "This establishes a negotiation role, not Cabinet membership, an appropriation role or an Affinity Partners payment. No Iran-related Affinity fee, distribution or fund-asset change is quantified here."
+    },
+    {
+      "id": "IRN-C038",
+      "subject": "KBR / U.S. Army — Iraq comparison",
+      "claim": "Army testimony states LOGCAP III was competitively awarded in December2001 from three qualified bidders; task orders paid negotiated costs plus a 1% base fee and up to 2% award fee.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "award2001; testimony2007-03-20",
+      "measure": "historical_competition_and_contract_fee",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S025"
+      ],
+      "locator": "Senate hearing, Army testimony: three qualified bidders",
+      "limits": "Comparison only, not an Iran award. LOGCAP umbrella competition is distinct from later task orders; maximum fee is not necessarily fee earned. Same source retained as WAR-S029 in Iraq corpus."
+    },
+    {
+      "id": "IRN-C039",
+      "subject": "KBR / U.S. Army — Iraq comparison",
+      "claim": "GAO found the March2003 RIO sole-source justification generally met legal standards, while the earlier $1.9million contingency-planning task exceeded LOGCAP’s scope and required separate noncompetitive justification.",
+      "amount": 1900000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2002–2003; GAO2004",
+      "measure": "historical_task_order_value_and_procurement_finding",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S024"
+      ],
+      "locator": "GAO-04-605 Results in Brief, oil-infrastructure award discussion and table5",
+      "limits": "The procedural flaw is established; it is not a finding that all Halliburton contracts were illegal or evidence of a later Iran kickback. Amount is historical and must stay outside Iran totals."
+    },
+    {
+      "id": "IRN-C040",
+      "subject": "Iran conflict financial-causality assessment",
+      "claim": "The reviewed records document government costs, procurement opportunities, family investment connections, reported securities transactions and continuing services; they do not establish a quantified Iran-caused personal profit or a profit motive for initiating the conflict for Trump, Hegseth, Feinberg, Lutnick or Kushner.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "bounded research cutoff2026-12-09",
+      "measure": "evidence_boundary",
+      "status": "bounded_analytical_conclusion",
+      "source_ids": [
+        "IRN-S001",
+        "IRN-S004",
+        "IRN-S008",
+        "IRN-S012",
+        "IRN-S014",
+        "IRN-S015",
+        "IRN-S016",
+        "IRN-S017",
+        "IRN-S021",
+        "IRN-S026"
+      ],
+      "locator": "Read together with transaction and relationship limits in IRN-C001–039",
+      "limits": "Absence of a proved endpoint is not proof no benefit occurred. Contract ledgers, account instruments, tax basis and private distributions remain unresolved; company awards are not automatically personal income."
+    },
+    {
+      "id": "IRN-C041",
+      "subject": "Powerus Corporation",
+      "claim": "The November10-Q explicitly states its September30 historical financials cover pre-merger AGH golf operations; they are not a consolidated statement of post-merger Powerus drone-business results.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "quarter ended2026-09-30; merger2026-10-01",
+      "measure": "financial_statement_scope",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S005"
+      ],
+      "locator": "Explanatory Note; Note16; MD&A opening",
+      "limits": "Do not calculate drone-company profit or contract conversion from the golf-company historical quarterly income statement."
+    },
+    {
+      "id": "IRN-C042",
+      "subject": "RTX Corporation",
+      "claim": "RTX reported approximately $96 billion defense bookings for the first nine months of2026 versus $44 billion a year earlier, with Tomahawk and AMRAAM multi-year awards major contributors.",
+      "amount": 96000000000,
+      "currency": "USD",
+      "unit": "dollars",
+      "period": "2026-01-01 to2026-09-30",
+      "measure": "company_defense_bookings",
+      "status": "documented_primary",
+      "source_ids": [
+        "IRN-S026"
+      ],
+      "locator": "MD&A, Results of Operations, defense bookings discussion",
+      "limits": "Bookings are orders, not revenue, cash or net profit. This includes overlapping multi-year awards in IRN-C008–011, broader conflicts and international demand; do not add it to those ceilings or call the full increase Iran-generated.",
+      "comparison_amount": 44000000000,
+      "comparison_period": "nine months ended2025-09-30"
+    }
+  ],
+  "sources": [
+    {
+      "id": "IRN-S001",
+      "title": "Lead IG Operation Epic Fury quarterly report July–September 2026",
+      "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf",
+      "document_date": "2026-12-08",
+      "final_url": "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 30,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S001.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S001.txt",
+      "sha256": "da4f3a97924366c2d9d8361d2cbfc539c06bc65499cc39061a697297a127b068",
+      "bytes": 8097948,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T05:01:01.173210+00:00"
+    },
+    {
+      "id": "IRN-S002",
+      "title": "CENTCOM: U.S. Forces Launch Operation Epic Fury",
+      "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4418396/us-forces-launch-operation-epic-fury/",
+      "document_date": "2026-02-28",
+      "capture_status": "web_verified_original_download_blocked",
+      "error": "HTTP Error 403: Forbidden",
+      "local_path": null,
+      "sha256": null,
+      "bytes": 0,
+      "notes": "Primary page retrieved and read with web research tool; raw HTTP capture was blocked. No local-original hash is claimed."
+    },
+    {
+      "id": "IRN-S003",
+      "title": "White House: ceasefire announcement following Operation Epic Fury",
+      "url": "https://www.whitehouse.gov/releases/2026/04/peace-through-strength-operation-epic-fury-crushes-iranian-threat-as-ceasefire-takes-hold/",
+      "document_date": "2026-04-08",
+      "final_url": "https://www.whitehouse.gov/releases/2026/04/peace-through-strength-operation-epic-fury-crushes-iranian-threat-as-ceasefire-takes-hold/",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S003.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S003.txt",
+      "sha256": "278011a658a47fa33321e9df3e0341aab2502cd142ac061bc6f3205f02c897a7",
+      "bytes": 271284,
+      "mime_type": "text/html; charset=UTF-8",
+      "retrieved_at": "2026-12-10T05:01:02.881187+00:00"
+    },
+    {
+      "id": "IRN-S004",
+      "title": "Senators letter to Hegseth on reported attempted defense ETF investment",
+      "url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/letter_from_senator_warren_dems_to_secretary_hegseth_on_defense_trading_allegations.pdf",
+      "document_date": "2026-04-02",
+      "final_url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/letter_from_senator_warren_dems_to_secretary_hegseth_on_defense_trading_allegations.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 4,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S004.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S004.txt",
+      "sha256": "d4c429a1e4b5bfa7f5021c3a94ec101ed307682edbdf257e1f82cee1442c4004",
+      "bytes": 271942,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T05:01:02.509431+00:00"
+    },
+    {
+      "id": "IRN-S005",
+      "title": "Powerus Corporation Form 10-Q quarter ended September 30, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/2009312/000149315226051914/form10-q.htm",
+      "document_date": "2026-11-13",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/2009312/000149315226051914/form10-q.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S005.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S005.txt",
+      "sha256": "313c3258444ce0a9afdbb3a0399f30d6c6b05988410bb5f2ec87285fb45a20ad",
+      "bytes": 1746255,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T05:01:04.833779+00:00"
+    },
+    {
+      "id": "IRN-S006",
+      "title": "Powerus merger closing announcement SEC exhibit99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/2009312/000149315226045385/ex99-1.htm",
+      "document_date": "2026-10-01",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/2009312/000149315226045385/ex99-1.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S006.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S006.txt",
+      "sha256": "4d1d3e3e50fa638847e0303adf57a60949246fc644fa27cc3087b6d945b67861",
+      "bytes": 21858,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T05:01:04.697189+00:00"
+    },
+    {
+      "id": "IRN-S007",
+      "title": "AGH–Powerus merger and recent milestones SEC exhibit99.1",
+      "url": "https://ir.power.us/sec-filings/all-sec-filings/content/0001493152-26-038731/ex99-1.htm",
+      "document_date": "2026-08-17",
+      "final_url": "https://ir.power.us/sec-filings/all-sec-filings/content/0001493152-26-038731/ex99-1.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S007.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S007.txt",
+      "sha256": "7524a8b376b8eb87af9ca8f4df0f615964c1f4661b42b78f44fa928d63118bee",
+      "bytes": 52632,
+      "mime_type": "text/html; charset=UTF-8",
+      "retrieved_at": "2026-12-10T05:01:07.062412+00:00"
+    },
+    {
+      "id": "IRN-S008",
+      "title": "Stephen A. Feinberg ethics agreement, January 2026 amendment and February 2025 original",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4C184A39BDEDAF3B85258C3700320B7D/%24FILE/Feinberg%2C%20Stephen%20A.%20%20AMENDED%20finalEA.pdf",
+      "document_date": "2026-01-07",
+      "final_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4C184A39BDEDAF3B85258C3700320B7D/%24FILE/Feinberg%2C%20Stephen%20A.%20%20AMENDED%20finalEA.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 27,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S008.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S008.txt",
+      "sha256": "9414f9dd1cd912a4369f0f60ecd8e8bca478333efa6454018d60678ad5b36e8e",
+      "bytes": 6324315,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T05:01:07.256295+00:00"
+    },
+    {
+      "id": "IRN-S010",
+      "title": "Cerberus European Capital Advisors LLP annual accounts controlling-party note",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OC315176/filing-history/MzU0MjU4MzA5NWFkaXF6a2N4/document",
+      "document_date": "2026 (accounts for year ended December 31, 2025; exact filing date not extracted)",
+      "final_url": "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/dj0ZT2biyYXpcwZjAFJKbm5Iqes5OrmEeZCK239b4Jc/application-pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAWRGBDBV3O6XMT6FU%2F20261210%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261210T050108Z&X-Amz-Expires=60&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEDoaCWV1LXdlc3QtMiJHMEUCIQCfD9s16IuYI22WiajkcvdsZYQ%2BDGJZAf9uuT1k6E99MwIgKMm%2F35xKhglEKNpUmb513WfSQgCcGW%2BXgExPnbV6NnIqgQQIAhAFGgw0NDkyMjkwMzI4MjIiDJjNYzVbU2nA3SSBRireA0T2jkxdP3KnbKNZbGJt3QBJrUURQu1l%2FHmJcbr3Sa0USPNbEIQOVm9fPbmNdqh8t78Hf66Eev4HrsYwTw78sk2U%2B7FK605Nmaoz%2Ff5LPljh7oKAhKvqwtUdx50vqywtyLvlGdZ23JFUFnITu4hWAfgvy%2BcaOnt%2FAzhsobH0jFJq%2BiQ%2Bh1ceZI8puKveom1PD1KF1INTeb6CAHOsH4yVNSXEpdwI%2FJAHBU24%2FwJchMqFOcsk5ZGVhABK6j%2FxCzdchqNLILvBJs6DtlJZkgUMfZAU5qvvM2b4Ku5po81f0Yp4p52gUOt9eFFwpT58146fGNw1Al5jOrd6yGc8xP8T6%2B0kcrzs0i0Ac9jrZuUBz6Wxv%2BA1GgDHyJOXvT0kmVXDNYQFJlok8OKCON%2BGMaoRxNkaleyBUpHWCXYoPRdhNjiEKfsY2bI9I5AjBWNYfl8GZGB8laW3hekwfvajzDuKXB2YDwX39sw3GUlO47NvbIm3yLft6Vzn8fmhpWWxGEhpqdk103Y3HJjUzIX4FRyfk5ZLO1tjkqsqHrWkWeN%2FIkwWTf7AQ2O%2BXbu1aW3CPhxIqYiFomwm8Ym1YcNrtz9%2FzaJenm3AbJKYyPM0J67UhWf8mV%2B%2FLZ7y%2BxonXIBVFGIw6ofo2AY6pQFo17vwl75tULst1kT6a%2BSwO5zWYFO%2B51wpqIgUfjfGeyN43pQEM6K9YLC5RTt1G%2FFHiCDkrEWbLGxAxxAkmkaB1KN0SI1g7CE7zP58Fb9hZCmTONO8CXEImqEW6ahzcVS7PJKa5Vh7LYRAKz7P2KsC9VyY19ezQvqSVKGQ2TFtGTH%2F%2BUSuDgrIZx%2FGn12k8KSXK4b2mbT11mBWZKBteKaKSox%2Bvig%3D&X-Amz-SignedHeaders=host&response-content-disposition=inline%3Bfilename%3D%22companies_house_document.pdf%22&X-Amz-Signature=93889ff006dcace9684a650da9713da7b9478afa0b16d619dc227a49074c38e5",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 26,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S010.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S010.txt",
+      "sha256": "4f9169541793f64cf3081e37cd3b094524d06d31f25ac77eb20e1e8401043218",
+      "bytes": 919002,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T05:01:15.486039+00:00"
+    },
+    {
+      "id": "IRN-S012",
+      "title": "SASC transcript Hegseth FY2027 budget hearing, April30,2026",
+      "url": "https://www.armed-services.senate.gov/imo/media/doc/04-30-2026_transcript-full.pdf",
+      "document_date": "2026-04-30",
+      "final_url": "https://www.armed-services.senate.gov/imo/media/doc/04-30-2026_transcript-full.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 145,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S012.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S012.txt",
+      "sha256": "e591a2131d29f4cda0ec1dc40d62118143c364841cedfd5173be232f020172ae",
+      "bytes": 418692,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T05:02:24.900302+00:00"
+    },
+    {
+      "id": "IRN-S014",
+      "title": "AGH–Powerus merger announcement identifying Trump sons as investors SEC exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/2009312/000149315226009672/ex99-1.htm",
+      "document_date": "2026-03-09",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/2009312/000149315226009672/ex99-1.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S014.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S014.txt",
+      "sha256": "b66cb9d67fe91bb3c2d50c2085a9523831b8cc9f8ad58f7f8184ef32137f0fcc",
+      "bytes": 33486,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T05:02:23.812890+00:00"
+    },
+    {
+      "id": "IRN-S015",
+      "title": "American Ventures LLC Series XVI AGH Schedule13D amendment4",
+      "url": "https://www.sec.gov/Archives/edgar/data/2009312/000121390026026514/xslSCHEDULE_13D_X01/primary_doc.xml",
+      "document_date": "2026-03-11",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/2009312/000121390026026514/xslSCHEDULE_13D_X01/primary_doc.xml",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S015.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S015.txt",
+      "sha256": "064e6090c0a807d19c2ae4be7db3e85570f6f20abfaa450da1c4b989fcc33dec",
+      "bytes": 88871,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T05:02:23.825632+00:00"
+    },
+    {
+      "id": "IRN-S016",
+      "title": "Dominari Holdings Inc. PRE 14A filed October 28, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026113317/ea0309773-01.htm",
+      "document_date": "2026-10-28",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026113317/ea0309773-01.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S016.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S016.txt",
+      "sha256": "4f17be0daad409bf2d5623b22a0a03a5209b4a2f71c67b41783269f8153d62bc",
+      "bytes": 1232722,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T05:02:23.791103+00:00"
+    },
+    {
+      "id": "IRN-S017",
+      "title": "CantorEPHoldingsIV Schedule13D amendment: completed HowardLutnick divestiture",
+      "url": "https://www.sec.gov/Archives/edgar/data/2034267/000121390025096600/xslSCHEDULE_13D_X01/primary_doc.xml",
+      "document_date": "2025-10-06",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/2034267/000121390025096600/xslSCHEDULE_13D_X01/primary_doc.xml",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S017.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S017.txt",
+      "sha256": "dd44f1e87d73419166e19dab9178c9ec70140530dce00e98d2b468e3eee556e9",
+      "bytes": 42129,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T05:02:27.001072+00:00"
+    },
+    {
+      "id": "IRN-S020",
+      "title": "Pete Hegseth January10,2025 ethics agreement",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/1CE0D43F64986B4885258C11005A168E/%24FILE/Hegseth%2C%20Pete%20%20finalEA.pdf",
+      "document_date": "2025-01-10",
+      "final_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/1CE0D43F64986B4885258C11005A168E/%24FILE/Hegseth%2C%20Pete%20%20finalEA.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 3,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S020.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S020.txt",
+      "sha256": "7f835bdb339b9a215056f071829426f3057d5f76f05b2c6fc829baa1b68b6415",
+      "bytes": 4107716,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T05:02:46.206820+00:00",
+      "notes": "Original scanned PDF; three-page OCR preserved separately. Page 1 approval clause checked."
+    },
+    {
+      "id": "IRN-S021",
+      "title": "Trump Periodic Transaction Report November1,2026",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/President-Donald-J.-Trump-Periodic-Transaction-Report-11.01.26.pdf",
+      "document_date": "2026-11-01",
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/President-Donald-J.-Trump-Periodic-Transaction-Report-11.01.26.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 25,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S021.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S021.txt",
+      "sha256": "ef1481eafd786f1b4fb4c01bf8ba7989c24d292a2e60260779f3825a5e7a565d",
+      "bytes": 36099206,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T05:02:46.183999+00:00",
+      "notes": "Signed November 1, 2026; agency certified November 5; OGE received November 5. Original scanned PDF; specified pages visually checked. Selected-page OCR is poor and must not override original."
+    },
+    {
+      "id": "IRN-S022",
+      "title": "Congressional Record May12,2026 emergency regional arms sales determinations",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-05-12/pdf/CREC-2026-05-12.pdf",
+      "document_date": "2026-05-12",
+      "final_url": "https://www.govinfo.gov/content/pkg/CREC-2026-05-12/pdf/CREC-2026-05-12.pdf",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "pages": 108,
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S022.pdf",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S022.txt",
+      "sha256": "6e403e439f991612da94e2413962a644770a3f70e37bb0517523c47d07085ed7",
+      "bytes": 1595442,
+      "mime_type": "application/pdf",
+      "retrieved_at": "2026-12-10T05:02:47.033716+00:00"
+    },
+    {
+      "id": "IRN-S024",
+      "title": "GAO-04-605: Fiscal Year 2003 Iraq contract award procedures",
+      "url": "https://www.gao.gov/assets/a242676.html",
+      "document_date": "2004-06-01",
+      "prior_source_id": "WAR-S009",
+      "capture_status": "preserved_prior_capture",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S024.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S024.txt",
+      "sha256": "ab44ce5b2bca3a5a72185fe940c9e3c96264bcbfd5c46e9b3f0500e2c63e7e0f",
+      "bytes": 154076,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T05:02:45.870969+00:00"
+    },
+    {
+      "id": "IRN-S025",
+      "title": "Senate March 20, 2007 Army contracting testimony; LOGCAP competition and fees",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-110shrg39495/html/CHRG-110shrg39495.htm",
+      "document_date": "2007-03-20",
+      "prior_source_id": "WAR-S029",
+      "capture_status": "preserved_prior_capture",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S025.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S025.txt",
+      "sha256": "94acaa37c04a3e0d5a71c8c0868cc897b25905ea90204f6afd9a4c92a7eb38df",
+      "bytes": 360764,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T05:02:45.874257+00:00"
+    },
+    {
+      "id": "IRN-S026",
+      "title": "RTX Form10-Q September30,2026: critical munitions UCAs and defense bookings",
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/rtx-20260930.htm",
+      "document_date": "2026-10-20",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/rtx-20260930.htm",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S026.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S026.txt",
+      "sha256": "bb09a6c106b2e5d4acb251bf67176e3a609c39e553eaf4b86d0f6b56bfe15aed",
+      "bytes": 2416408,
+      "mime_type": "text/html",
+      "retrieved_at": "2026-12-10T05:04:37.164481+00:00"
+    },
+    {
+      "id": "IRN-S027",
+      "title": "RTX February4,2026 production framework agreements",
+      "url": "https://www.rtx.com/news/news-center/2026/02/04/rtxs-raytheon-partners-with-department-of-war-on-five-landmark-agreements-to-exp",
+      "document_date": "2026-02-04",
+      "final_url": "https://www.rtx.com/news/news-center/2026/02/04/rtxs-raytheon-partners-with-department-of-war-on-five-landmark-agreements-to-exp",
+      "http_status": 200,
+      "capture_status": "downloaded",
+      "local_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/originals/IRN-S027.html",
+      "extracted_path": "/workspace/scratch/f8e254d4c3f9/iran_finances/extracted/IRN-S027.txt",
+      "sha256": "9cb7717613fc424399acb5af7ebc756c2bb3d53ad8e39bfe8ced40076d14e75a",
+      "bytes": 67156,
+      "mime_type": "text/html; charset=utf-8",
+      "retrieved_at": "2026-12-10T05:04:40.702251+00:00"
+    },
+    {
+      "id": "IRN-S028",
+      "title": "Powerus issuer announcement of TandemDefense90m ceiling",
+      "url": "https://www.globenewswire.com/news-release/2026/08/03/3337425/0/en/index.html",
+      "document_date": "2026-08-03",
+      "capture_status": "web_verified_original_download_blocked",
+      "error": "HTTP Error 403: Forbidden",
+      "local_path": null,
+      "sha256": null,
+      "bytes": 0,
+      "notes": "Primary page retrieved and read with web research tool; raw HTTP capture was blocked. No local-original hash is claimed."
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Donald J. Trump",
+      "to": "U.S. Central Command",
+      "type": "directed_operation",
+      "period": "2026-02-28",
+      "claim_ids": [
+        "IRN-C001"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. Department of Defense",
+      "to": "Operation Epic Fury",
+      "type": "estimated_government_cost",
+      "period": "through2026-09-30",
+      "claim_ids": [
+        "IRN-C003",
+        "IRN-C005"
+      ],
+      "limits": "No personal ownership of government funds implied."
+    },
+    {
+      "from": "Marco Rubio",
+      "to": "Regional foreign military sales",
+      "type": "emergency_transfer_authority",
+      "period": "2026-05",
+      "claim_ids": [
+        "IRN-C007"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "U.S. Department of Defense",
+      "to": "Raytheon",
+      "type": "undefinitized_munitions_contracts",
+      "period": "2026 Q3–Q4",
+      "claim_ids": [
+        "IRN-C008",
+        "IRN-C009",
+        "IRN-C010",
+        "IRN-C011"
+      ],
+      "limits": "Potential values; multi-year and not exclusively Iran-earmarked."
+    },
+    {
+      "from": "U.S. Air Force",
+      "to": "Tandem Defense LLC",
+      "type": "issuer_reported_competitive_idiq_award",
+      "period": "2026–mid2028",
+      "claim_ids": [
+        "IRN-C013"
+      ],
+      "limits": "Ceiling only; task-order payments unresolved."
+    },
+    {
+      "from": "Unnamed defense prime contractor",
+      "to": "Agile Autonomy LLC",
+      "type": "issuer_reported_purchase_order",
+      "period": "reported2026-08-17",
+      "claim_ids": [
+        "IRN-C014"
+      ],
+      "limits": "Prime not named; no separate cash payment established."
+    },
+    {
+      "from": "Aureus Greenway Holdings Inc.",
+      "to": "Powerus Corporation",
+      "type": "legal_name_change",
+      "period": "2026-10-01",
+      "claim_ids": [
+        "IRN-C015"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Powerus Corporation",
+      "to": "Autonomous Power Corporation",
+      "type": "wholly_owned_subsidiary",
+      "period": "from2026-10-01",
+      "claim_ids": [
+        "IRN-C015"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Autonomous Power Corporation",
+      "to": "Tandem Defense LLC",
+      "type": "wholly_owned_subsidiary",
+      "period": "reported2026-03-09",
+      "claim_ids": [
+        "IRN-C016"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Autonomous Power Corporation",
+      "to": "Agile Autonomy LLC",
+      "type": "wholly_owned_subsidiary",
+      "period": "reported2026-03-09",
+      "claim_ids": [
+        "IRN-C016"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Autonomous Power Corporation",
+      "to": "Kaizen Aerospace, Inc.",
+      "type": "wholly_owned_subsidiary",
+      "period": "reported2026-03-09",
+      "claim_ids": [
+        "IRN-C016"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Donald Trump Jr.",
+      "to": "Dominari Holdings Inc.",
+      "type": "reported_beneficial_common_share_ownership",
+      "period": "proxy2026-10-28",
+      "claim_ids": [
+        "IRN-C018"
+      ],
+      "limits": "1,398,414shares/5.55%; not a direct Powerus percentage."
+    },
+    {
+      "from": "Donald Trump Jr.",
+      "to": "Powerus transaction",
+      "type": "issuer_announced_investor_connection",
+      "period": "2026-03-09",
+      "claim_ids": [
+        "IRN-C017"
+      ],
+      "limits": "Economic percentage and investment vehicle allocation unresolved; no edge to President Trump."
+    },
+    {
+      "from": "Eric Trump",
+      "to": "Dominari Holdings Inc.",
+      "type": "reported_beneficial_common_share_ownership",
+      "period": "proxy2026-10-28",
+      "claim_ids": [
+        "IRN-C019"
+      ],
+      "limits": "1,398,414shares/5.55%; not a direct Powerus percentage."
+    },
+    {
+      "from": "Eric Trump",
+      "to": "Powerus transaction",
+      "type": "issuer_announced_investor_connection",
+      "period": "2026-03-09",
+      "claim_ids": [
+        "IRN-C017"
+      ],
+      "limits": "Economic percentage and investment vehicle allocation unresolved; no edge to President Trump."
+    },
+    {
+      "from": "Dominari Holdings Inc.",
+      "to": "American Ventures Management LLC",
+      "type": "90_percent_manager_equity",
+      "period": "reported2026-10-28",
+      "claim_ids": [
+        "IRN-C020"
+      ],
+      "limits": "Manager equity is distinct from fund assets."
+    },
+    {
+      "from": "Dominari Holdings Inc.",
+      "to": "American Ventures IM LLC",
+      "type": "90_percent_manager_equity",
+      "period": "reported2026-10-28",
+      "claim_ids": [
+        "IRN-C020"
+      ],
+      "limits": "Manager equity is distinct from fund assets."
+    },
+    {
+      "from": "American Ventures Management LLC",
+      "to": "American Ventures LLC",
+      "type": "manager",
+      "period": "from2025-06-17",
+      "claim_ids": [
+        "IRN-C020"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "American Ventures IM LLC",
+      "to": "American Ventures LLC",
+      "type": "investment_manager",
+      "period": "from2025-06-17",
+      "claim_ids": [
+        "IRN-C020"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "American Ventures LLC, Series XVI AGH",
+      "to": "Aureus Greenway Holdings Inc.",
+      "type": "sold_common_shares",
+      "period": "2026-03-09 to11",
+      "claim_ids": [
+        "IRN-C021"
+      ],
+      "limits": "Gross vehicle proceeds, no proved personal distribution."
+    },
+    {
+      "from": "Stephen A. Feinberg",
+      "to": "Cerberus Capital Management, L.P.",
+      "type": "former_owner_divested",
+      "period": "through2025-03-14",
+      "claim_ids": [
+        "IRN-C022"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Stephen A. Feinberg 2025 Equity Trust",
+      "to": "Cerberus Capital Management, L.P.",
+      "type": "reported_controlling_interests",
+      "period": "from2025-03-14",
+      "claim_ids": [
+        "IRN-C022"
+      ],
+      "limits": "Trust beneficial distributions not obtained."
+    },
+    {
+      "from": "Stephen A. Feinberg",
+      "to": "Cerberus Capital Management, L.P.",
+      "type": "paid_administrative_services_and_health_arrangement",
+      "period": "continued2026",
+      "claim_ids": [
+        "IRN-C023",
+        "IRN-C024"
+      ],
+      "limits": "Fees/value unquantified; recusal obligations retained."
+    },
+    {
+      "from": "Howard W. Lutnick",
+      "to": "Cantor Fitzgerald, L.P.",
+      "type": "reported_divested_ownership",
+      "period": "completed2025-10-06",
+      "claim_ids": [
+        "IRN-C026"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Brandon Lutnick",
+      "to": "Purchaser trusts for CFGM voting shares",
+      "type": "control",
+      "period": "from2025-10-06",
+      "claim_ids": [
+        "IRN-C026"
+      ],
+      "limits": ""
+    },
+    {
+      "from": "Pete Hegseth",
+      "to": "Defense Industrials Active ETF",
+      "type": "disputed_uncompleted_purchase_inquiry",
+      "period": "alleged2026-02",
+      "claim_ids": [
+        "IRN-C027",
+        "IRN-C028",
+        "IRN-C029"
+      ],
+      "limits": "Not an ownership or cash-gain edge; direct denial retained."
+    },
+    {
+      "from": "Donald J. Trump",
+      "to": "RTX Corporation",
+      "type": "disclosed_unspecified_security_transaction",
+      "period": "September2026",
+      "claim_ids": [
+        "IRN-C030"
+      ],
+      "limits": "Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+    },
+    {
+      "from": "Donald J. Trump",
+      "to": "General Dynamics Corporation",
+      "type": "disclosed_unspecified_security_transaction",
+      "period": "September2026",
+      "claim_ids": [
+        "IRN-C031"
+      ],
+      "limits": "Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+    },
+    {
+      "from": "Donald J. Trump",
+      "to": "The Boeing Company",
+      "type": "disclosed_unspecified_security_transaction",
+      "period": "September2026",
+      "claim_ids": [
+        "IRN-C032"
+      ],
+      "limits": "Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+    },
+    {
+      "from": "Donald J. Trump",
+      "to": "Huntington Ingalls Industries, Inc.",
+      "type": "disclosed_unspecified_security_transaction",
+      "period": "September2026",
+      "claim_ids": [
+        "IRN-C033"
+      ],
+      "limits": "Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+    },
+    {
+      "from": "Donald J. Trump",
+      "to": "Northrop Grumman Corporation",
+      "type": "disclosed_unspecified_security_transaction",
+      "period": "September2026",
+      "claim_ids": [
+        "IRN-C034"
+      ],
+      "limits": "Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+    },
+    {
+      "from": "Donald J. Trump",
+      "to": "L3Harris Technologies, Inc.",
+      "type": "disclosed_unspecified_security_transaction",
+      "period": "September2026",
+      "claim_ids": [
+        "IRN-C035"
+      ],
+      "limits": "Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+    },
+    {
+      "from": "Donald J. Trump",
+      "to": "Chevron Corporation",
+      "type": "disclosed_unspecified_security_transaction",
+      "period": "September2026",
+      "claim_ids": [
+        "IRN-C036"
+      ],
+      "limits": "Filer disclosure; instrument, account owner and trade direction unresolved. Not a government payment or gain."
+    },
+    {
+      "from": "Jared Kushner",
+      "to": "Iran diplomatic negotiations",
+      "type": "reported_negotiator",
+      "period": "September2026",
+      "claim_ids": [
+        "IRN-C037"
+      ],
+      "limits": "Not Cabinet membership or an Affinity Partners payment."
+    },
+    {
+      "from": "Steve Witkoff",
+      "to": "Iran diplomatic negotiations",
+      "type": "reported_negotiator",
+      "period": "September2026",
+      "claim_ids": [
+        "IRN-C037"
+      ],
+      "limits": ""
+    }
+  ],
+  "gaps": [
+    "Latest OIG operational/cost coverage ends September30. A complete October1–December9 event and expenditure ledger, supplemental appropriation history after this report, and classified appendix are not available in this pass.",
+    "TandemDefense award PIID, signed competition record, obligated initial amount, task orders, invoices and cash receipts; determine whether any order is specifically funded for Iran operations.",
+    "AgileAutonomy unnamed prime and purchase-order identifier, actual deliveries and receipts; exclude duplicate announcements of the same $2.5million order.",
+    "Exact direct/indirect Powerus shares and SeriesXVI membership economics belonging to DonaldTrumpJr or EricTrump; cap-table reconciliation through the October1merger and subsequent sales; no assumption PresidentTrump owns the sons’ interests.",
+    "SeriesXVI share-sale cost basis, warrant exercise costs, fees, taxes and distributions. Gross proceeds are known from filed share quantities/prices; individual profit endpoints are not.",
+    "Trump278-T issuer-only rows lack security instrument, account owner and investment-manager direction. Obtain matching brokerage/annual disclosure identifiers and basis before using stock, bond, capitalgain or personal-trading labels.",
+    "Hegseth allegedETF inquiry remains denied and reportedly uncompleted. No original broker instructions, BlackRock/MorganStanley transaction records or final adjudication obtained.",
+    "Feinberg trust instruments, tax payments, Cerberus service fees, recusal screens, waivers and decision logs; do not equate divested adult-child trusts with his personal equity.",
+    "Lutnick exact current recusal/waiver file and claimed September2026 investment-review role not verified with a primary instrument. No Iran-related Cantor/Cerberus deal or private distribution established here.",
+    "Kushner/AffinityPartners Iran-specific managementfee, carriedinterest, investment and distribution records not obtained. Diplomatic involvement alone is not a cashflow.",
+    "No complete cabinet-wide transaction census. The bounded set prioritizes the named people and retrievable originals; omissions are not clean bills of health.",
+    "Iran-specific incremental contractor profit and private-gain causality remain unquantified. Bookings, maximum contractvalues, government costs, armssales approvals and securities transactions must never be added into one benefit total."
+  ]
+}
