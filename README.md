@@ -326,3 +326,9 @@ Source-linked comparison of eight administrations, financial disclosures, correc
 The election amendment covers twelve cycles, all 17 major-party nominees and seven additional national candidates, with dated company roles, findings, source links and remaining records.
 
 [Compare the candidates and open their map connections](https://prisonrecords.github.io/Map/presidential-elections/index.html) · [Plaintext amendment](https://prisonrecords.github.io/Map/presidential-elections/amendment.txt)
+
+## Receipts behind the election-map names
+
+The December 9 receipt audit attaches 275 specific claims to source documents and locators, addresses all 113 original person/entity observations, adds supported entities, and records 33 remaining record needs.
+
+[Read and search the receipts](https://prisonrecords.github.io/Map/presidential-elections/receipts.html) · [Plaintext list](https://prisonrecords.github.io/Map/presidential-elections/receipts.txt) · [Claims CSV](https://prisonrecords.github.io/Map/presidential-elections/claims.csv)

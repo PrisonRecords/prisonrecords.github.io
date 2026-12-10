@@ -1,39 +1,81 @@
 source_id,title,url
-election-source-efe29b657bf7,"Netflix: Storytelling partnership with Barack and Michelle Obama — May 21, 2018",https://about.netflix.com/en/news/netflix-to-partner-with-barack-and-michelle-obama
+election-source-efe29b657bf7,Netflix to partner with Barack and Michelle Obama,https://about.netflix.com/en/news/netflix-to-partner-with-barack-and-michelle-obama
 election-source-b06abfbb3889,SEC investment-adviser record: Climate Finance Partners LLC,https://adviserinfo.sec.gov/firm/summary/306077
-election-source-d85d3cba32d1,"New York Attorney General: Trump Foundation court-ordered payment and settlement — December 10, 2019",https://ag.ny.gov/press-release/2019/donald-j-trump-pays-court-ordered-2-million-illegally-using-trump-foundation
-election-source-e8625d18beb7,"IRS: The Clinton Family Foundation, 2018 Form 990-PF (EIN 30-0048438)",https://apps.irs.gov/pub/epostcard/cor/300048438_201812_990PF_2019071116477750.pdf
-election-source-7a335ac3aa0b,"IRS: Bill, Hillary & Chelsea Clinton Foundation, 2016 Form 990 (EIN 31-1580204)",https://apps.irs.gov/pub/epostcard/cor/311580204_201612_990_2018010915101411.pdf
-election-source-f84073c2f217,archive.dartmouthalumnimagazine.com · the-campaigner-for-less-government,https://archive.dartmouthalumnimagazine.com/article/1990/6/1/the-campaigner-for-less-government
-election-source-c88207aa2d95,archive3.fairvote.org · john-b-anderson,https://archive3.fairvote.org/who-we-are/staff-and-leadership/board-of-directors/john-b-anderson
-election-source-bdd777e9ffa2,"U.S. District Court: WTCP lease interpretation on remand — April 6, 2017 (court PDF, Justia mirror)",https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178
-election-source-693fbe23ca72,"Northeastern University, Michael Dukakis biography",https://cssh.northeastern.edu/faculty/michael-dukakis/
+election-source-658af7fa4523,"New York Attorney General: Trump Foundation court order and settlement — November 7, 2019",https://ag.ny.gov/press-release/2019/ag-james-secures-court-order-against-donald-j-trump-trump-children-and-trump
+election-source-d85d3cba32d1,New York AG: Trump pays court-ordered $2 million for illegally using Trump Foundation,https://ag.ny.gov/press-release/2019/donald-j-trump-pays-court-ordered-2-million-illegally-using-trump-foundation
+election-source-e8625d18beb7,The Clinton Family Foundation 2018 Form 990-PF,https://apps.irs.gov/pub/epostcard/cor/300048438_201812_990PF_2019071116477750.pdf
+election-source-7a335ac3aa0b,"Bill, Hillary & Chelsea Clinton Foundation 2016 Form 990",https://apps.irs.gov/pub/epostcard/cor/311580204_201612_990_2018010915101411.pdf
+election-source-f84073c2f217,"Lee Michaelides, The Campaigner for Less Government, Dartmouth Alumni Magazine",https://archive.dartmouthalumnimagazine.com/article/1990/6/1/the-campaigner-for-less-government
+election-source-c88207aa2d95,John B. Anderson: FairVote chair emeritus biography,https://archive3.fairvote.org/who-we-are/staff-and-leadership/board-of-directors/john-b-anderson
+election-source-296a8ac89f1e,"SDNY 7 World Trade Company v. United Airlines, corrected opinion and order, document 233",https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2008cv03722/324304/233/0.pdf?ts=1411560164
+election-source-97d7dba39a11,"SDNY 7 World Trade Company v. IRI, opinion dismissing for lack of subject-matter jurisdiction, document 33",https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2010cv03036/361256/33/0.pdf
+election-source-bdd777e9ffa2,"SDNY WTC property litigation opinion and order, 08 Civ. 3719/3722, document 227",https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178
+election-source-693fbe23ca72,Michael Dukakis: Northeastern faculty biography,https://cssh.northeastern.edu/faculty/michael-dukakis/
 election-source-cc8dcaaaaf9c,"Prescott Valley packet: 2019 Hensley liquor-control application, printed pages 19–24",https://d3n9y02raazwpg.cloudfront.net/pvaz/692f6fdb-c49f-44b0-a6f1-08cca5d1f11c-6a8166d0-122f-41d8-84b3-3d77400f6f1e-1578330507.pdf
-election-source-7a0eaa8f1959,"Hillary Clinton: 2015 candidate financial disclosure, signed May 2015 (government form, archival mirror)",https://documents.theblackvault.com/documents/financial/Hillary-R-Clinton-2016Form278PresidentialCandidate.pdf
-election-source-941893f6ae0f,dolearchives.ku.edu · biography,https://dolearchives.ku.edu/research/topic/senator-bob-dole/biography
-election-source-118589e3ad4f,"Port Authority of New York & New Jersey: 2008 annual financial report, Note K (New Jersey State Library)",https://dspace.njstatelib.org/server/api/core/bitstreams/4b1240c0-a2be-4c71-982b-b357763210fd/content
-election-source-86cdc0cef46f,"DOJ FARA, Alston & Bird / Mer engagement, filed May 10, 2017",https://efile.fara.gov/docs/5549-Exhibit-AB-20170510-18.pdf
+election-source-7a0eaa8f1959,"Hillary Rodham Clinton candidate financial disclosure, OGE Form 278, with reviewer comments",https://documents.theblackvault.com/documents/financial/Hillary-R-Clinton-2016Form278PresidentialCandidate.pdf
+election-source-118589e3ad4f,Port Authority of New York and New Jersey 2008 annual report and financial statements,https://dspace.njstatelib.org/server/api/core/bitstreams/4b1240c0-a2be-4c71-982b-b357763210fd/content
+election-source-555d7ca36cae,"DLA Piper LLP (US) FARA supplemental statement March 30, 2018",https://efile.fara.gov/docs/3712-Supplemental-Statement-20180330-28.pdf
+election-source-469051aec39a,"FARA registration 5549, TECRO Exhibit B and February 10, 2017 engagement letter",https://efile.fara.gov/docs/5549-Exhibit-AB-20170224-14.pdf
+election-source-86cdc0cef46f,"FARA registration 5549, Mer Exhibit A/B and April 19 engagement letter",https://efile.fara.gov/docs/5549-Exhibit-AB-20170510-18.pdf
+election-source-a0baa51362b2,"Alston & Bird FARA supplemental statement for period ending October 31, 2016",https://efile.fara.gov/docs/5549-Supplemental-Statement-20161130-26.pdf
+election-source-80df23e6e703,"Alston & Bird FARA supplemental statement for period ending April 30, 2017",https://efile.fara.gov/docs/5549-Supplemental-Statement-20170530-27.pdf
+election-source-f272a03c58f6,"Alston & Bird FARA supplemental statement for period ending October 31, 2017",https://efile.fara.gov/docs/5549-Supplemental-Statement-20171130-28.pdf
 election-source-d3fe6040e70d,Harris 2024 annual OGE disclosure,"https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/24EC0A672F738C2485258B1E007CE4F3/$FILE/Harris,%20Kamala%20D.%20%202024%20Annual%20278.pdf"
-election-source-fd6b800e93c0,"Office of Government Ethics: Donald Trump 2025 annual disclosure, signed June 13, 2025",https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf
-election-source-bd99c502766f,"Office of Government Ethics: Joe Biden annual disclosure filed May 2024, covering 2023",https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F19EEDB6A75522E785258B1E007CDCC6/%24FILE/Biden%2C%20Joseph%20R.%20%202024%20Annual%20278.pdf
+election-source-fd6b800e93c0,Donald J. Trump 2025 annual OGE Form 278e and business-asset schedule,https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf
+election-source-3d779e81f39b,"Kennedy ethics agreement certification, May 12, 2025",https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/9163736322A3860C85258C8D002C2F2F/%24FILE/Kennedy%20EA%20Certification%201%20of%201.pdf
+election-source-f309815c5999,"Kennedy May 9, 2025 periodic transaction report",https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/B410FFBD2E16727285258C8D002C7DC5/%24FILE/Robert-F-Kennedy-Jr-05.09.2025-278T.pdf
+election-source-bd99c502766f,"Joseph R. Biden, Jr. 2024 annual OGE Form 278e",https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F19EEDB6A75522E785258B1E007CDCC6/%24FILE/Biden%2C%20Joseph%20R.%20%202024%20Annual%20278.pdf
 election-source-fba05ec7b184,"Kennedy amended ethics agreement, February 1, 2025",https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf
-election-source-5da1d4c23588,fairvote.org · fairvote_celebrates_john_b_anderson,https://fairvote.org/fairvote_celebrates_john_b_anderson/
+election-source-5da1d4c23588,FairVote celebrates John B. Anderson - FairVote,https://fairvote.org/fairvote_celebrates_john_b_anderson/
+election-source-e7d40170c61a,"Clinton Global Initiative, Inc. final 2013 Form 990",https://filing-service.s3-us-west-2.amazonaws.com/scanned-pdfs/201303/271551550/4906916/27-1551550_990_201303.pdf
+election-source-8ff6833c13bd,"Companies House: HiddenLight Productions Limited, company 12417657, officers",https://find-and-update.company-information.service.gov.uk/company/12417657/officers
+election-source-b24824a86f3e,"Companies House: HiddenLight Productions Limited, company 12417657, persons with significant control",https://find-and-update.company-information.service.gov.uk/company/12417657/persons-with-significant-control
 election-source-2489c857987d,Companies House: Generation Investment Management LLP,https://find-and-update.company-information.service.gov.uk/company/OC307600
-election-source-795f58674103,"White House archive: President and Mrs. Bush release 2001 tax return — April 12, 2002",https://georgewbush-whitehouse.archives.gov/news/releases/2002/04/20020412-6.html
-election-source-556c56256d25,"Walsh final report, chapter 8, Enterprise finances (primary report mirror)",https://irp.fas.org/offdocs/walsh/chap_08.htm
-election-source-f4f6009cb064,irp.fas.org · chap_09,https://irp.fas.org/offdocs/walsh/chap_09.htm
-election-source-e4d6e09704b8,"Walsh final report, chapter 10, Hakim and Lake Resources (primary report mirror)",https://irp.fas.org/offdocs/walsh/chap_10.htm
-election-source-1768ad7ec207,irp.fas.org · chap_27,https://irp.fas.org/offdocs/walsh/chap_27.htm
-election-source-31f3ed93bce6,irp.fas.org · execsum,https://irp.fas.org/offdocs/walsh/execsum.htm
-election-source-af61483f1c90,"Walsh final report, White House findings (primary report mirror)",https://irp.fas.org/offdocs/walsh/part_ix.htm
+election-source-795f58674103,White House: President and Mrs. Bush release 2001 tax return,https://georgewbush-whitehouse.archives.gov/news/releases/2002/04/20020412-6.html
+election-source-59eb919c6aa2,Attempted source; see URL,https://iapps.courts.state.ny.us/fbem/DocumentDisplayServlet?documentId=JLJih9v_PLUS_EKSuJs36THzexg==&system=prod
+election-source-f9db0254f4b3,Walsh Iran / Contra Report - Chapter 1  United States v. Robert C. McFarlane ,https://irp.fas.org/offdocs/walsh/chap_01.htm
+election-source-bfb21da0a50c,"Walsh Final Report, 2: United States v. Oliver L. North",https://irp.fas.org/offdocs/walsh/chap_02.htm
+election-source-0f45947d26c1,"Walsh Final Report, 3: United States v. John M. Poindexter",https://irp.fas.org/offdocs/walsh/chap_03.htm
+election-source-556c56256d25,"Walsh Final Report, 8: The Enterprise and Its Finances",https://irp.fas.org/offdocs/walsh/chap_08.htm
+election-source-f4f6009cb064,"Walsh Final Report, 9: United States v. Richard V. Secord",https://irp.fas.org/offdocs/walsh/chap_09.htm
+election-source-e4d6e09704b8,"Walsh Final Report, 10: United States v. Albert Hakim and Lake Resources",https://irp.fas.org/offdocs/walsh/chap_10.htm
+election-source-1768ad7ec207,"Walsh Final Report, 27: President Reagan",https://irp.fas.org/offdocs/walsh/chap_27.htm
+election-source-9be61a887d37,"Walsh Final Report, 28: George Bush",https://irp.fas.org/offdocs/walsh/chap_28.htm
+election-source-31f3ed93bce6,Walsh Iran / Contra Report - Executive Summary,https://irp.fas.org/offdocs/walsh/execsum.htm
+election-source-af61483f1c90,"Walsh Final Report, Part IX: The White House",https://irp.fas.org/offdocs/walsh/part_ix.htm
 election-source-d10533dbe4d0,Krane/KFA September 2020 carbon-fund presentation,https://kfafunds.com/resources/presentation/2020_09_30_krbn_presentation.pdf
-election-source-7b59226b2575,"Federal Circuit, United States and Perot Systems v EDS, September 29, 1988",https://law.justia.com/cases/federal/appellate-courts/F2/857/1444/114655/
-election-source-ddef526f001a,"U.S. District Court: WTCP v. United Airlines, lease interpretation and procedural history — April 6, 2017",https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/
-election-source-1e9f5dd64833,"Manhattan District Attorney: Trump Corporation and Trump Payroll Corp. sentencing — January 13, 2023",https://manhattanda.org/d-a-bragg-trump-corporation-trump-payroll-corp-sentenced-to-pay-maximum-fines-under-law-following-felony-trial-conviction/
-election-source-dd4262ec2523,"U.S. District Court: WTCP insurance-recovery findings, 957 F. Supp. 2d 501 — August 1, 2013 (opinion mirror)",https://openjurist.org/957/fsupp2d/501/world-trade-center-properties-llc-v-united-airlines-inc-8726734
-election-source-a82fd979174d,"Center for Public Integrity, Investing in War (contemporary reporting)",https://publicintegrity.org/national-security/investing-in-war/
-election-source-117150026719,reagan.artifacts.archives.gov · objects,https://reagan.artifacts.archives.gov/people/935/george-bush/objects
-election-source-f24cc1394795,alston.com · alston-bird-remembers-bob-dole,https://www.alston.com/en/insights/news/2024/11/alston-bird-remembers-bob-dole
+election-source-637d3261344d,"Madrid v. Perot Systems, C046683: opinion filed May 26; publication/rehearing order June 20",https://law.justia.com/cases/california/court-of-appeal/2005/c046683.html
+election-source-7b59226b2575,"United States and Perot Systems Corporation v. Electronic Data Systems Federal Corporation and Planning Research Corporation, 857 F.2d 1444 (Fed. Cir.)",https://law.justia.com/cases/federal/appellate-courts/F2/857/1444/114655/
+election-source-c38315b9d4b3,"United States v. North, 920 F.2d 940 (D.C. Cir.), rehearing opinion",https://law.justia.com/cases/federal/appellate-courts/F2/920/940/2429/
+election-source-a4df54e36352,"United States v. Poindexter, 951 F.2d 369 (D.C. Cir.)",https://law.justia.com/cases/federal/appellate-courts/F2/951/369/257995/
+election-source-ddef526f001a,"SDNY WTC property litigation, document 227, HTML transcription",https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/
+election-source-1e9f5dd64833,Manhattan DA: Trump Corporation and Trump Payroll Corp. sentenced following felony convictions,https://manhattanda.org/d-a-bragg-trump-corporation-trump-payroll-corp-sentenced-to-pay-maximum-fines-under-law-following-felony-trial-conviction/
+election-source-ab8c6596084c,Jorgensen CV hosted by Clemson,https://media.clemson.edu/cbshs/cvs/jjorgen.pdf
+election-source-3326dac583b8,"Walsh Final Report: Summary of Prosecutions, pp. xxiii–xxv",https://nsarchive2.gwu.edu/NSAEBB/NSAEBB462/docs/EBB%20-%20OIC%20-%20%2801%29%20Summary%20of%20Prosecutions.pdf
+election-source-793d02af3f6b,DOJ Inspector General: Review of Marshals Service private-detention contract implementation — March 2023,https://oig.justice.gov/news/doj-oig-releases-review-specific-concerns-related-united-states-marshals-services-efforts
+election-source-06e74a587a8f,"DOJ Inspector General: USMS implementation of Executive Order 14006, Report 23-055 — March 2023",https://oig.justice.gov/sites/default/files/reports/23-055.pdf?inline=1
+election-source-dd4262ec2523,"World Trade Center Properties LLC v. United Airlines, 957 F. Supp. 2d 501",https://openjurist.org/957/fsupp2d/501/world-trade-center-properties-llc-v-united-airlines-inc-8726734
+election-source-7374d9c8ff49,Attempted source; see URL,https://publicintegrity.org/docs/harken/harken_doc4.pdf
+election-source-1e931916fe91,Attempted source; see URL,https://publicintegrity.org/docs/harken/harken_doc7.pdf
+election-source-f13b397dc227,Attempted source; see URL,https://publicintegrity.org/docs/harken/harken_memo.pdf
+election-source-e276d7709a4b,"Center for Public Integrity: A brief history of Bush, Harken and the SEC",https://publicintegrity.org/environment/a-brief-history-of-bush-harken-and-the-sec/
+election-source-a82fd979174d,"M. Asif Ismail, Investing in war",https://publicintegrity.org/national-security/investing-in-war/
+election-source-117150026719,George Bush: NARA Reagan Library museum biography,https://reagan.artifacts.archives.gov/people/935/george-bush/objects
+election-source-27d5c4219a05,"Metrodora Ventures LLC Form ADV annual amendment, CRD 323269",https://reports.adviserinfo.sec.gov/reports/ADV/323269/PDF/323269.pdf
+election-source-15a255c2c504,Kerry certificate of divestiture; BookPlum mirror,https://s.bookplum.org/live/hb2T9anuppRlDZ/OCnTpLz59Au3JJ/John-F-Kerry-oge-cd.pdf
+election-source-949b7885b728,"Kerry January 29, 2021 OGE 278e; BookPlum mirror",https://s.bookplum.org/live/hb2T9anuppRlDZ/mkbmA89ZiZm28G/John-F-Kerry-oge-278e.pdf
+election-source-7e7b7d44faf7,"Kerry certificate of divestiture, primary mirror",https://s.insidebidensbasement.org/live/hb2T9anuppRlDZ/OCnTpLz59Au3JJ/John-F-Kerry-oge-cd.pdf
+election-source-472c094470ed,"Kerry April18 2023 annual OGE disclosure, primary mirror",https://s.insidebidensbasement.org/live/hb2T9anuppRlDZ/Y2rAxrL58pIdBP/John-F-Kerry-oge-278e.pdf
+election-source-1c6bba965f41,"Kerry January29 2021 OGE financial disclosure, primary mirror",https://s.insidebidensbasement.org/live/hb2T9anuppRlDZ/mkbmA89ZiZm28G/John-F-Kerry-oge-278e.pdf
+election-source-9d1bee5de979,William J. and Hillary R. Clinton 2013 federal income tax return,https://s3.amazonaws.com/pdfs.taxnotes.com/2019/HR_Clinton_2013.pdf
+election-source-5d7a2618b3ff,William J. and Hillary R. Clinton 2014 federal income tax return,https://s3.amazonaws.com/pdfs.taxnotes.com/2019/HR_Clinton_2014.pdf
+election-source-67a13486c36d,"Joseph and Jill Biden 2017 tax-return packet, including passthrough worksheets",https://s3.amazonaws.com/pdfs.taxnotes.com/2019/J_Biden_2017.pdf
+election-source-92fc141f7f80,Kerry 2021 stock-sale transaction report; DocumentCloud mirror,https://s3.documentcloud.org/documents/20694599/kerry-stock-sales.pdf
+election-source-9c9b9e0f8cbe,"USPTO nonfinal office action, application 99072578, IMO WITH MICHELLE OBAMA AND CRAIG ROBINSON",https://tmng-al.uspto.gov/resting2/api/casedoc/cms/case/99072578/office-action/OfficeAction8014627.pdf
+election-source-e074bd75d0db,Attempted source; see URL,https://uspto.report/TM/99072578/APP20250307132710
+election-source-c06edd6fa3e4,"SEC Division of Enforcement Action Memorandum to the Commission, Harken Energy Corp., HO-2518",https://web.archive.org/web/20070629024939id_/http://www.publicintegrity.org/docs/harken/harken_doc7.pdf
+election-source-e30e1c90b855,"SEC staff memorandum, In the Matter of Trading in the Securities of Harken Energy Corp., HO-2518",https://web.archive.org/web/20071022062208id_/http://www.publicintegrity.org/docs/harken/harken_doc4.pdf
+election-source-f24cc1394795,Alston & Bird Remembers Bob Dole with Veterans Awards Program,https://www.alston.com/en/insights/news/2024/11/alston-bird-remembers-bob-dole
 election-source-fefc938b2061,"National Archives, 1980 Electoral College results",https://www.archives.gov/electoral-college/1980
 election-source-805d2167389b,"National Archives, 1984 Electoral College results",https://www.archives.gov/electoral-college/1984
 election-source-cb4fbae34f29,"National Archives, 1988 Electoral College results",https://www.archives.gov/electoral-college/1988
@@ -46,14 +88,17 @@ election-source-b534a71904ac,"National Archives, 2012 Electoral College results"
 election-source-627418b1ffd7,"National Archives, 2016 Electoral College results",https://www.archives.gov/electoral-college/2016
 election-source-9c23de1a40ce,"National Archives, 2020 Electoral College results",https://www.archives.gov/electoral-college/2020
 election-source-f5abbfcba49b,"National Archives, 2024 Electoral College results",https://www.archives.gov/electoral-college/2024
-election-source-01fd005ef067,archives.gov · walsh,https://www.archives.gov/research/investigations/walsh.html
-election-source-29b6da326aeb,bush41library.gov · george-h-w-bush-papers,https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers
-election-source-b4c0710cbb42,bush41library.gov · taking-risks,https://www.bush41library.gov/taking-risks
+election-source-29b6da326aeb,george-h-w-bush-papers,https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers
+election-source-b4c0710cbb42,Taking Risks | George H.W. Bush Presidential Library and Museum,https://www.bush41library.gov/taking-risks
 election-source-51d3ed036ccf,Clemson University: Jo Jorgensen faculty profile,https://www.clemson.edu/cbshs/about/profiles/index.html?userid=jjorgen
-election-source-fe87e707b505,"Clinton Foundation: 2013 financial-report cover letter, including CGI reconsolidation — November 19, 2014",https://www.clintonfoundation.org/wp-content/uploads/2021/07/clinton_foundation_report_public_11-19-14.pdf
-election-source-e04ed2223806,"Clinton Health Access Initiative, Inc.: Donor disclosure policy Q&A — April 2015",https://www.clintonhealthaccess.org/uncategorized/donor-disclosure-policy-qa/
-election-source-8fde5fe622a4,"Dorsey, Walter Mondale professional chronology, April 2021",https://www.dorsey.com/newsresources/news/press-releases/2021/04/remembering-walter-mondale
+election-source-37a2c420efc7,"Clinton Foundation: 2010 annual report, CHAI independent nonprofit chronology",https://www.clintonfoundation.org/wp-content/uploads/2021/07/annualreport_cf_2010.pdf
+election-source-160524913f78,"Clinton Global Initiative, Inc. Form 1023 and incorporation attachments",https://www.clintonfoundation.org/wp-content/uploads/2021/07/cgi_1023.pdf
+election-source-fe87e707b505,Clinton Foundation 2013 consolidated financial statements and Forms 990,https://www.clintonfoundation.org/wp-content/uploads/2021/07/clinton_foundation_report_public_11-19-14.pdf
+election-source-e04ed2223806,CHAI donor disclosure policy Q&A,https://www.clintonhealthaccess.org/uncategorized/donor-disclosure-policy-qa/
+election-source-4c84d84a6bd6,"Clinton Health Access Initiative, Inc. 2024 Form 990, public disclosure copy",https://www.clintonhealthaccess.org/wp-content/uploads/2025/12/Clinton-Health-Access-Initiative-2024-Public-Disclosure-Copy.pdf
+election-source-8fde5fe622a4,Remembering Walter Mondale,https://www.dorsey.com/newsresources/news/press-releases/2021/04/remembering-walter-mondale
 election-source-0f872a12896d,"Senate Ethics Manual 2003, printed page 435, footnote 19",https://www.ethics.senate.gov/wp-content/uploads/2026/07/f2eb14e3-1123-48eb-9334-8c4717102a6e-2003-senate-ethics-manual.pdf
+election-source-0dc11373f037,"Supreme Court Clerk letter, Stein certiorari denied March18 2024",https://www.fec.gov/documents/5202/sc-ltr-from-clerk-pet-for-a-writ-of-cert-denied-03-18-2024.pdf
 election-source-3d2de7541441,"FEC, official election-results archive",https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/
 election-source-7ce847b180cb,FEC case docket and Supreme Court denial,https://www.fec.gov/legal-resources/court-cases/stein-v-fec-21-1213/
 election-source-e0a7a5ab3ea7,"1996 Presidential Popular Vote Summary, updated October 1997",https://www.fec.gov/resources/cms-content/documents/1996POPULARVOTESUMMARY_nOhmtpP.pdf
@@ -70,38 +115,68 @@ election-source-180e4274e6a9,"FEC: Nader 2000 final audit, November 14, 2002",ht
 election-source-15742629c5fd,"FEC official 1980 election returns, December 31, 1980",https://www.fec.gov/resources/news_releases/1980/19801231_ElectionResults.pdf
 election-source-6f6338c3692b,"FEC: repayment determination, September 30, 2021",https://www.fec.gov/updates/fec-approves-advisory-opinion-repayment-determination-and-campaign-guide/
 election-source-f17fbbaa5ff1,"FEC: Johnson repayment, November 28, 2016",https://www.fec.gov/updates/public-funding-repayment-for-2012-gary-johnson-presidential-campaign/
-election-source-02e32e3b6bc4,gao.gov · b-164031(4)-093357.pdf,https://www.gao.gov/assets/b-164031%284%29-093357.pdf
-election-source-40370468598a,gao.gov · t-ggd-88-50.pdf,https://www.gao.gov/assets/t-ggd-88-50.pdf
+election-source-3aedcd8a75c8,Kennedy further response to Senator Wyden,https://www.finance.senate.gov/imo/media/doc/further_response_to_senator_wyden_question_for_the_record_to_robert_fkennedyjr.pdf
+election-source-13231c83605d,"Kennedy responses to Finance questions for the record, part 2",https://www.finance.senate.gov/imo/media/doc/responses_to_questions_for_the_record_to_robert_f_kennedy_jrpart2.pdf
+election-source-02e32e3b6bc4,GAO B-164031(4): Improvements Needed in Processing Medicare Claims for Physicians' Services in Texas,https://www.gao.gov/assets/b-164031%284%29-093357.pdf
+election-source-40370468598a,GAO T-GGD-88-50: The Postal Service's Sole-Source Contract with Perot Systems Corporation,https://www.gao.gov/assets/t-ggd-88-50.pdf
 election-source-2cff25552436,"GAO, USPS sole-source Perot Systems contract, August 10, 1988",https://www.gao.gov/products/t-ggd-88-50
 election-source-c39584daea80,Generation: leadership,https://www.generationim.com/our-firm/our-leadership/
 election-source-ea657178eb04,"GovInfo: Executive Order 14148, revoking EO 14006 — January 20, 2025",https://www.govinfo.gov/content/pkg/DCPD-202500115/html/DCPD-202500115.htm
 election-source-ad11461e79f7,"Federal Register: Executive Order 14006, DOJ private detention contracts — January 26, 2021",https://www.govinfo.gov/content/pkg/FR-2021-01-29/html/2021-02070.htm
-election-source-67b9e97c77f4,govinfo.gov · GOVPUB-TD-PURL-gpo27433.pdf,https://www.govinfo.gov/content/pkg/GOVPUB-TD-PURL-gpo27433/pdf/GOVPUB-TD-PURL-gpo27433.pdf
+election-source-67b9e97c77f4,DOT OIG CR-2007-074: Amtrak's Board of Directors Provides Leadership to the Corporation but Can Improve How It Carries Out Its Oversight Responsibilities,https://www.govinfo.gov/content/pkg/GOVPUB-TD-PURL-gpo27433/pdf/GOVPUB-TD-PURL-gpo27433.pdf
 election-source-fe5b9b94a274,"Congressional Record November 20, 1991, printed page 33193: Vice Chairman Rudman reports February 27 disposition",https://www.govinfo.gov/content/pkg/GPO-CRECB-1991-pt22/pdf/GPO-CRECB-1991-pt22-5-2.pdf
+election-source-a639ced647e9,"Public Law 100-440, Postal Service Appropriation Act, 1989",https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg1721.pdf
+election-source-7eaa3916c3c3,"Milano v. Perot Systems, 3:02-cv-01269-D, Document 83, Memorandum Opinion and Order",https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_02-cv-01269/pdf/USCOURTS-txnd-3_02-cv-01269-0.pdf
 election-source-33f31cb33e5e,"State Department to Senator Grassley, May 11, 2021",https://www.grassley.senate.gov/imo/media/doc/state_dept_to_grassley_kerry_conflicts_dated_5-11_recd_5-20.pdf
+election-source-fba1838e2bc3,"Paul J. Curran, Investigation of Carter's Warehouse and the National Bank of Georgia: Report to Congress; Staff Secretary folder 10/16/79 [1]",https://www.jimmycarterlibrary.gov/digital_library/sso/148878/135/SSO_148878_135_04.pdf
+election-source-158b1daf9206,Curran public report continuation; Staff Secretary folder 10/16/79 [2],https://www.jimmycarterlibrary.gov/digital_library/sso/148878/135/SSO_148878_135_05.pdf
+election-source-3070c0ca6955,Curran public report conclusion; Staff Secretary folder 10/16/79 [3],https://www.jimmycarterlibrary.gov/digital_library/sso/148878/135/SSO_148878_135_06.pdf
+election-source-5b7418732a71,presidential-files,https://www.jimmycarterlibrary.gov/research/archives/digital-library/sso/presidential-files
 election-source-ad080fbd772e,"Department of Justice: Reducing Our Use of Private Prisons memorandum — August 18, 2016",https://www.justice.gov/usdoj-media/oip/media/1305366/dl?inline=
-election-source-887c6d589014,"Georgetown Law, Emhoff private-practice chronology, 2021",https://www.law.georgetown.edu/news/distinguished-visitor-from-practice-douglas-emhoff-to-2021-graduates-be-ready-for-anything/
+election-source-887c6d589014,Georgetown 2021 Emhoff prior practice and academic appointment,https://www.law.georgetown.edu/news/distinguished-visitor-from-practice-douglas-emhoff-to-2021-graduates-be-ready-for-anything/
 election-source-ede05073f828,"DLA Piper appointment announcement reproduced by LawFuel, September 2017",https://www.lawfuel.com/entertainment-attorney-douglas-emhoff-joins-dla-piper-venable/
-election-source-e617ca8568c2,nps.gov · the-mighty-peanut,https://www.nps.gov/jica/planyourvisit/the-mighty-peanut.htm
-election-source-8d9a41b681a4,"New York Appellate Division: People v. Trump, 2025 NY Slip Op 04756 — August 21, 2025",https://www.nycourts.gov/reporter/3dseries/2025/2025_04756.shtml
-election-source-ec54984322a2,"New York Court of Appeals: People v. Trump, amicus motion on further appeals — November 19, 2026",https://www.nycourts.gov/reporter/current/motions/2026/2026_81506.shtml
+election-source-e617ca8568c2,The Mighty Peanut - Jimmy Carter National Historical Park (U.S. National Park Service),https://www.nps.gov/jica/planyourvisit/the-mighty-peanut.htm
+election-source-8d9a41b681a4,"People v. Trump, 2025 NY Slip Op 04756",https://www.nycourts.gov/reporter/3dseries/2025/2025_04756.shtml
+election-source-ec54984322a2,"People v. Trump, Court of Appeals motion 2026 NY Slip Op 81506(U)",https://www.nycourts.gov/reporter/current/motions/2026/2026_81506.shtml
+election-source-b6144e8ef535,"People v. Trump Corporation, Appellate Division motion 2023 NY Slip Op 77043(U)",https://www.nycourts.gov/reporter/motions/2023/2023_77043.pdf
+election-source-7df829be59e6,Special Prosecutor Provisions of Ethics in Government Act of 1978: Senate committee print,https://www.ojp.gov/pdffiles1/Digitization/82164NCJRS.pdf
 election-source-af5e0302095f,"Sixth Circuit Kennedy v. Benson, September 27, 2024",https://www.opn.ca6.uscourts.gov/opinions.pdf/24a0397n-06.pdf
-election-source-8faa82d2360b,presidency.ucsb.edu · carter-family-peanut-warehouse-white-house-statement-the-findings-special-investigation,https://www.presidency.ucsb.edu/documents/carter-family-peanut-warehouse-white-house-statement-the-findings-special-investigation
-election-source-57726d7b1535,presidency.ucsb.edu · the-presidents-news-conference-970,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-970
-election-source-bd4f28d933bf,"Reagan Library, January 30, 1981 trust announcement",https://www.reaganlibrary.gov/archives/speech/nominations-and-announcements-january-30-1981
-election-source-4967d70b30d9,reaganlibrary.gov · general-electric-theater-audiovisual-collection-1954-1957,https://www.reaganlibrary.gov/archives/video/general-electric-theater-audiovisual-collection-1954-1957
-election-source-c3690107397c,rossperot.com · entrepreneur-extraordinaire,https://www.rossperot.com/life-story/entrepreneur-extraordinaire
-election-source-41f8536a9e82,rossperot.com · timeline,https://www.rossperot.com/timeline
+election-source-d468c84f7463,Announcement of the Formation of a Blind Trust To Manage the President's Personal Assets,https://www.presidency.ucsb.edu/documents/announcement-the-formation-blind-trust-manage-the-presidents-personal-assets
+election-source-57726d7b1535,"Jimmy Carter, The President's News Conference",https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-970
+election-source-bd4f28d933bf,"Nominations and Announcements, January 30, 1981",https://www.reaganlibrary.gov/archives/speech/nominations-and-announcements-january-30-1981
+election-source-4967d70b30d9,"General Electric Theater audiovisual collection, 1954–1957",https://www.reaganlibrary.gov/archives/video/general-electric-theater-audiovisual-collection-1954-1957
+election-source-c3690107397c,Ross Perot: Entrepreneur Extraordinaire,https://www.rossperot.com/life-story/entrepreneur-extraordinaire
+election-source-41f8536a9e82,Ross Perot Timeline,https://www.rossperot.com/timeline
 election-source-142da09d8b57,Marriott 2013 proxy filed with SEC,https://www.sec.gov/Archives/edgar/data/1048286/000119312513143579/d445347ddef14a.htm
 election-source-3ed0061fffa4,US LEC 2001 proxy filed with SEC,https://www.sec.gov/Archives/edgar/data/1054290/000095016801500232/ddef14a.txt
 election-source-b4552fcc61fa,ChipPAC 2001 proxy filed with SEC,https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt
+election-source-ee51ead7cea7,"Expedia Group, Inc. 2026 definitive proxy statement",https://www.sec.gov/Archives/edgar/data/1324424/000132442426000022/expe-20260429.htm
 election-source-848880031056,Cannabis Sativa July 2014 8-K,https://www.sec.gov/Archives/edgar/data/1360442/000144586614000836/cannabis8k07032014.htm
 election-source-e38abf7a7ef5,Cannabis Sativa January 2016 8-K,https://www.sec.gov/Archives/edgar/data/1360442/000144586616001500/cannabis8k01072016.htm
 election-source-8eed17d153a4,Current Media January 2008 S-1 filed with SEC,https://www.sec.gov/Archives/edgar/data/1424470/000104746908000572/a2182152zs-1.htm
-election-source-9f1dc0f6c7f3,"SEC EDGAR: IAC 2025 Form 10-K/A filed 2026, Chelsea Clinton director biography",https://www.sec.gov/Archives/edgar/data/1800227/000119312526138027/iac-20251231.htm
-election-source-41051bb69aa8,"SEC EDGAR: Clover Health 8-K, Chelsea Clinton board departure effective October 31, 2025",https://www.sec.gov/Archives/edgar/data/1801170/000180117025000261/clov-20251031.htm
-election-source-08913ddbf06a,"SEC EDGAR: Harken Energy 1993 Form 10-K, filed March 29, 1994",https://www.sec.gov/Archives/edgar/data/313478/0000950134-94-000289.txt
+election-source-6b5360776597,Current Media S-1/A; original entity names and subsidiary structure,https://www.sec.gov/Archives/edgar/data/1424470/000104746908006807/a2183128zs-1a.htm
+election-source-f98a50025cbf,KraneShares 2025 registration statement; CFP agreement,https://www.sec.gov/Archives/edgar/data/1547576/000182912625004099/kraneshares_485apos.htm
+election-source-9f1dc0f6c7f3,IAC Inc. 2025 Form 10-K/A,https://www.sec.gov/Archives/edgar/data/1800227/000119312526138027/iac-20251231.htm
+election-source-a5d1289d8b91,IAC Inc. 2026 definitive proxy statement,https://www.sec.gov/Archives/edgar/data/1800227/000119312526251426/iac-20260601.htm
+election-source-41051bb69aa8,"Clover Health Investments, Corp. Form 8-K, director resignation",https://www.sec.gov/Archives/edgar/data/1801170/000180117025000261/clov-20251031.htm
+election-source-d62d0eb2a0bb,"Clover Health Investments, Corp. 2026 definitive proxy statement",https://www.sec.gov/Archives/edgar/data/1801170/000180117026000102/clov-20260428.htm
+election-source-08913ddbf06a,Harken Energy Corporation 1993 Form 10-K,https://www.sec.gov/Archives/edgar/data/313478/0000950134-94-000289.txt
 election-source-78ba36443764,Apple 2023 proxy filed with SEC,https://www.sec.gov/Archives/edgar/data/320193/000130817923000019/laap2023_def14a.htm
-election-source-da781f58fb6c,"Perot Systems 2003 Form 10-K, SEC filing",https://www.sec.gov/Archives/edgar/data/894253/000095013404003521/d13456e10vk.htm
-election-source-64e8886c097c,"SEC EDGAR: Laureate Education 2016 Form 10-K, filed 2017, Bill Clinton honorary chancellor contract",https://www.sec.gov/Archives/edgar/data/912766/000104746917002108/a2231512z10-k.htm
+election-source-e66f0338aa2f,EDGAR Filing Documents for 0000950134-02-014137,https://www.sec.gov/Archives/edgar/data/894253/000095013402014137/0000950134-02-014137-index.htm
+election-source-7e9cb2363872,perot-2002-fullsubmission.txt,https://www.sec.gov/Archives/edgar/data/894253/000095013402014137/0000950134-02-014137.txt
+election-source-e728b0815ef6,perot-2002-10q.txt,https://www.sec.gov/Archives/edgar/data/894253/000095013402014137/d01261e10vq.txt
+election-source-0b5abe7fae93,"Perot Systems Form 10-Q Exhibit 10.51: Commercial Sublease dated September 18, 2002; filed November 13, 2002",https://www.sec.gov/Archives/edgar/data/894253/000095013402014137/d01261exv10w51.txt
+election-source-da781f58fb6c,"Perot Systems Corporation FY2003 Form 10-K, filed March 15, 2004",https://www.sec.gov/Archives/edgar/data/894253/000095013404003521/d13456e10vk.htm
+election-source-57bcd1b5c05b,"Perot Systems Form 10-Q for September 30, 2005",https://www.sec.gov/Archives/edgar/data/894253/000095013405020201/d29809e10vq.htm
+election-source-22bf00e00ca3,"Perot Systems Form 10-Q for March 31, 2006",https://www.sec.gov/Archives/edgar/data/894253/000095013406008516/d35613e10vq.htm
+election-source-64e8886c097c,"Laureate Education, Inc. 2016 Form 10-K",https://www.sec.gov/Archives/edgar/data/912766/000104746917002108/a2231512z10-k.htm
+election-source-02217f9d7e7a,SEC historical Form ADV base B data: legal form and jurisdiction,https://www.sec.gov/files/adv-filing-data-20111105-20241231-part1.zip
+election-source-6e2b86659c6f,"SEC Form ADV Part1A instructions, July2024",https://www.sec.gov/files/formadv-part1a_1.pdf
+election-source-aac5cd7af6ce,"UPI, Post Office ends contract with Perot",https://www.upi.com/Archives/1988/12/16/Post-Office-ends-contract-with-Perot/6248598251600/
+election-source-6a3deaafb281,"Walden University: Bill Clinton accepts Laureate honorary-chancellor role — April 26, 2010",https://www.waldenu.edu/news-and-events/walden-news/2010/0426-clinton-accepts-chancellor-role
+election-source-4b3748547651,Senate oversight announcement September 25 2026; links to RFK response and compliance certification,https://www.warren.senate.gov/newsroom/press-releases/new-rfk-jr-reveals-to-warren-lawmakers-deviation-from-ethics-agreement/
+election-source-26fc72b2f202,"HHS response to Senator Warren, August 25, 2026",https://www.warren.senate.gov/wp-content/uploads/2026/09/8.25.26-Response-to-Senator-Warren_Gardasil2.pdf
+election-source-fddad840d51f,"Senate follow-up to Kennedy, September 24, 2026",https://www.warren.senate.gov/wp-content/uploads/2026/09/Letter-to-Sec.-Kennedy-re-Change-to-Ethics-Agreement.pdf
+election-source-0abcb41471e7,"White House limited interim Park Holdings waiver, February 18, 2025",https://www.whitehouse.gov/wp-content/uploads/2025/03/20250218102929192.pdf
 election-source-4f7fb64d9b34,"Willkie: Emhoff joins as partner, January 27, 2025",https://www.willkie.com/news/2025/01/willkie-welcomes-douglas-c-emhoff-as-partner
+election-source-45e50e01b3e4,"Wyden and Alsobrooks oversight letter concerning gifts from Gavin de Becker, November 10, 2026",https://www.wyden.senate.gov/imo/media/doc/20261110wydenalsobrookslettertosecretarykennedy.pdf

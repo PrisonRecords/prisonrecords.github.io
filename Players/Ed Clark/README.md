@@ -1,28 +1,39 @@
-# Ed Clark — election and financial record
+# Ed Clark — election financial record and receipts
 
-December 9, 2026 | Additional national candidate.
-
-Election appearances: 1980 (non-major-party candidate).
+Updated December 9, 2026.
 
 1980 Libertarian nominee, 1.06% per contemporaneous university profile and FEC results. David Koch was the running mate, not the presidential nominee.
 
-## Dated relationships
+Each receipt is a specific documented statement with a source and locator. A reported firm receipt is separate from personal income; gross revenue, net profit, stock-award value and insurance recovery are different quantities. A source capture preserves bytes; it does not independently establish the truth of every assertion in that source.
+
+[Explore the existing connections map](https://prisonrecords.github.io/Map/map.html#view=Presidential+record+%7C+Ed+Clark) · [Search the receipt register](https://prisonrecords.github.io/Map/presidential-elections/receipts.html?person=Ed%20Clark)
+
+## Dated entity relationships
 
 ### Atlantic Richfield / ARCO
 
-Oil company; corporate employer, exact historical charter not separately audited. Antitrust attorney, not verified controlling owner
+Oil company; corporate employer, exact historical charter not separately audited. Antitrust attorney, not verified controlling owner.
 
-Period: Contemporaneous profile June 1990; also reported during 1980 candidacy
+Period: Contemporaneous profile June 1990; also reported during 1980 candidacy.
 
-Record: Dartmouth alumni profile documents employment and 1980 Libertarian candidacy.
+A contemporaneous alumni profile identifies Clark as an antitrust attorney working for Atlantic Richfield.
 
-[archive.dartmouthalumnimagazine.com · the-campaigner-for-less-government](https://archive.dartmouthalumnimagazine.com/article/1990/6/1/the-campaigner-for-less-government)
+Limits: Journalistic profile, not employment contract or equity register; no controlling ownership or misconduct established.
+
+Receipts: [early-023](https://prisonrecords.github.io/Map/presidential-elections/receipts.html#early-023).
+
+## Source-level receipts
+
+### early-023 — Atlantic Richfield / ARCO
+
+A contemporaneous alumni profile identifies Clark as an antitrust attorney working for Atlantic Richfield.
+
+Period: June 1990. Status: documented.
+
+Source: [Lee Michaelides, The Campaigner for Less Government, Dartmouth Alumni Magazine](https://archive.dartmouthalumnimagazine.com/article/1990/6/1/the-campaigner-for-less-government). Document date: 1990-06. Locator: Article paragraph discussing the decade after the 1980 campaign.
+
+Limit: Journalistic profile, not employment contract or equity register; no controlling ownership or misconduct established.
 
 ## Remaining records
 
-- No personal equity/LLC register or employment contract obtained.
-- Koch Industries relationship belongs to a separately sourced David Koch node if extending to running mates; it does not establish Clark ownership.
-
-[Election comparison](https://prisonrecords.github.io/Map/presidential-elections/index.html) · [Full amendment](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/Election%20nominees%20and%20financial%20interests/index.html)
-
-[Open this person and related entities in the map](https://prisonrecords.github.io/Map/map.html#view=Presidential+record+%7C+Ed+Clark)
+- ARCO employment contract, corporate role corroboration and personal equity/LLC records. Employment link supported; primary company personnel record and personal holding register not recovered.

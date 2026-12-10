@@ -1,0 +1,365 @@
+[
+  {
+    "target": "Jimmy Carter / Carter's Warehouse",
+    "field": "legal_form",
+    "replace_with": "Georgia general partnership, per Curran public report p.7; Jimmy 62%, Lillian 23%, Billy 15%. Original partnership instrument not separately obtained.",
+    "source_urls": [
+      "https://www.jimmycarterlibrary.gov/digital_library/sso/148878/135/SSO_148878_135_04.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Jimmy Carter / Carter Farms, Inc.",
+    "field": "entity",
+    "action": "add_verified_entity",
+    "replace_with": "Georgia corporation, approximately 91% Jimmy Carter-owned; remaining stock children; Jimmy’s stock placed with trustee Charles H. Kirbo January 19, 1977.",
+    "source_urls": [
+      "https://www.jimmycarterlibrary.gov/digital_library/sso/148878/135/SSO_148878_135_04.pdf",
+      "https://www.jimmycarterlibrary.gov/digital_library/sso/148878/135/SSO_148878_135_06.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Jimmy Carter",
+    "field": "gaps",
+    "action": "replace_gap",
+    "remove": "Public Curran report inaccessible / primary outcome not retrieved",
+    "replace_with": "Original public report recovered across folders 10/16/79 [1]–[3], Container135. Separate confidential AG report and original entity/trust instruments remain uncollected.",
+    "source_urls": [
+      "https://www.jimmycarterlibrary.gov/digital_library/sso/148878/135/SSO_148878_135_04.pdf",
+      "https://www.jimmycarterlibrary.gov/digital_library/sso/148878/135/SSO_148878_135_05.pdf",
+      "https://www.jimmycarterlibrary.gov/digital_library/sso/148878/135/SSO_148878_135_06.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Jimmy Carter",
+    "field": "finding",
+    "replace_with": "Curran’s original public conclusion at printed p.176 states no criminal charges should be brought and no indictments would return. Carter Farms review p.157 found no irregularities or campaign connection.",
+    "source_urls": [
+      "https://www.jimmycarterlibrary.gov/digital_library/sso/148878/135/SSO_148878_135_06.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Bob Dole",
+    "field": "gaps",
+    "action": "remove_closed_gap",
+    "remove": "Original FARA Taiwan engagement/activity filings not retrieved",
+    "replace_with": "Original 2016–2017 supplements and February2017 TECRO contract recovered. Individual compensation, complete client history and Bob Dole Enterprises registry remain unverified.",
+    "source_urls": [
+      "https://efile.fara.gov/docs/5549-Exhibit-AB-20170224-14.pdf",
+      "https://efile.fara.gov/docs/5549-Supplemental-Statement-20161130-26.pdf",
+      "https://efile.fara.gov/docs/5549-Supplemental-Statement-20170530-27.pdf",
+      "https://efile.fara.gov/docs/5549-Supplemental-Statement-20171130-28.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Bob Dole / Mer",
+    "field": "finding",
+    "replace_with": "A&B reported $500,000 upfront compensation and Dole’s DRC policy guidance. Engagement May1–July31,2017. Receipt table prints April28,2016, conflicting with 2017 chronology; retain unresolved date discrepancy.",
+    "source_urls": [
+      "https://efile.fara.gov/docs/5549-Supplemental-Statement-20171130-28.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Bob Dole",
+    "field": "entities",
+    "action": "add_documented_clients",
+    "replace_with": [
+      "TECRO: foreign government representative office; contract and reported firm receipts, not ownership",
+      "Republic of Kosovo Ministry of Foreign Affairs: governmental client; reported outreach and firm receipts, not ownership"
+    ],
+    "source_urls": [
+      "https://efile.fara.gov/docs/5549-Supplemental-Statement-20170530-27.pdf",
+      "https://efile.fara.gov/docs/5549-Supplemental-Statement-20171130-28.pdf",
+      "https://efile.fara.gov/docs/5549-Exhibit-AB-20170224-14.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "H. Ross Perot / Perot Systems Corporation",
+    "field": "legal_form",
+    "replace_with": "Texas corporation formed1988; reincorporated in Delaware December18,1995.",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/894253/000095013404003521/d13456e10vk.htm"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "H. Ross Perot / Perot Services Company, LLC",
+    "field": "legal_form",
+    "replace_with": "Texas limited liability company, per filed 2002 sublease signature block.",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/894253/000095013402014137/d01261exv10w51.txt"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "H. Ross Perot / PSC Management Limited Partnership",
+    "field": "legal_form",
+    "replace_with": "Texas limited partnership; general partner PSC GP Corporation, a Delaware corporation.",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/894253/000095013402014137/d01261exv10w51.txt"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "H. Ross Perot / Perot Services sublease",
+    "field": "finding",
+    "replace_with": "Exact contract $15.50/sqft/year, 23,424 initial sqft, with 2,784 chairman-office sqft exempt from rent/electricity while Perot Sr. chaired PSC. Approx. $0.4m annual rent in 10-K is a rounded contractual figure, not audited collected cash.",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/894253/000095013402014137/d01261exv10w51.txt",
+      "https://www.sec.gov/Archives/edgar/data/894253/000095013404003521/d13456e10vk.htm"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "H. Ross Perot",
+    "field": "gaps",
+    "action": "partially_close_gap",
+    "replace_with": "USPS termination reported December16,1988 by UPI; original cancellation/accounting still missing. Madrid appeal affirmed dismissal; October2005 review denial reported in SEC filing. Milano dismissed with prejudice March31,2006. Complete appellate docket and separate regulatory-inquiry closure not recovered.",
+    "source_urls": [
+      "https://www.upi.com/Archives/1988/12/16/Post-Office-ends-contract-with-Perot/6248598251600/",
+      "https://law.justia.com/cases/california/court-of-appeal/2005/c046683.html",
+      "https://www.sec.gov/Archives/edgar/data/894253/000095013405020201/d29809e10vq.htm",
+      "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_02-cv-01269/pdf/USCOURTS-txnd-3_02-cv-01269-0.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Iran-Contra / Lake Resources Inc.",
+    "field": "period/status",
+    "replace_with": "Corporate guilty plea November21,1989; ordered dissolved February1,1990.",
+    "source_urls": [
+      "https://irp.fas.org/offdocs/walsh/chap_10.htm",
+      "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB462/docs/EBB%20-%20OIC%20-%20%2801%29%20Summary%20of%20Prosecutions.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Iran-Contra / Albert Hakim",
+    "field": "finding",
+    "replace_with": "Personal misdemeanor plea November21,1989; February1,1990 sentence two years probation/$5,000. Lake Resources’ corporate felony is a separate plea.",
+    "source_urls": [
+      "https://irp.fas.org/offdocs/walsh/chap_10.htm",
+      "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB462/docs/EBB%20-%20OIC%20-%20%2801%29%20Summary%20of%20Prosecutions.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Iran-Contra / Richard V. Secord",
+    "field": "finding",
+    "replace_with": "Felony false-statements plea November8,1989; January24,1990 sentence two years probation.",
+    "source_urls": [
+      "https://irp.fas.org/offdocs/walsh/chap_09.htm",
+      "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB462/docs/EBB%20-%20OIC%20-%20%2801%29%20Summary%20of%20Prosecutions.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Iran-Contra / Oliver L. North",
+    "field": "finding",
+    "replace_with": "Three trial convictions vacated; after immunity hearings the remaining counts dismissed with prejudice September16,1991.",
+    "source_urls": [
+      "https://irp.fas.org/offdocs/walsh/chap_02.htm",
+      "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB462/docs/EBB%20-%20OIC%20-%20%2801%29%20Summary%20of%20Prosecutions.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Iran-Contra / John M. Poindexter",
+    "field": "finding",
+    "replace_with": "Five convictions reversed November15,1991; rehearing denied July8,1992; SupremeCourt review denied December7,1992; indictment dismissed1993. Not a presidential pardon.",
+    "source_urls": [
+      "https://law.justia.com/cases/federal/appellate-courts/F2/951/369/257995/",
+      "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB462/docs/EBB%20-%20OIC%20-%20%2801%29%20Summary%20of%20Prosecutions.pdf"
+    ],
+    "lane": "early"
+  },
+  {
+    "target": "Iran-Contra / CSF",
+    "field": "person",
+    "action": "add_documented_controller",
+    "replace_with": "Willard Zucker, American tax lawyer in Geneva, controlled CSF according to Walsh. No conviction established here.",
+    "source_urls": [
+      "https://irp.fas.org/offdocs/walsh/chap_08.htm"
+    ],
+    "lane": "early"
+  },
+  {
+    "person": "Al Gore",
+    "entity": "INdTV Holdings, LLC",
+    "suggested_patch": "Merge into the historical-alias history of Current Media, LLC. Keep Current TV, LLC as a separate subsidiary.",
+    "reason": "The parent reused its old name for a newly created operating subsidiary, so undated name matching double-counts entities.",
+    "claim_ids": [
+      "CH-004",
+      "CH-005"
+    ],
+    "lane": "challengers"
+  },
+  {
+    "person": "John Kerry",
+    "entity": "Climate Finance Partners LLC",
+    "suggested_patch": "Replace prior unresolved ownership-percentage gap with a verified historical 10%–<25% member interest as of June 11, 2020, expressly non-control; record absence from March 2021 Schedule A.",
+    "reason": "Original SEC datasets now recovered and joined by filing ID.",
+    "claim_ids": [
+      "CH-010",
+      "CH-011",
+      "CH-012",
+      "CH-013"
+    ],
+    "lane": "challengers"
+  },
+  {
+    "person": "John Kerry",
+    "entity": "Teresa Heinz family trust established 1991",
+    "suggested_patch": "Add HJ Heinz III Marital Trust as the exact disclosed title for the identified spouse-beneficiary holding vehicle, retaining no-control/no-trustee limitations.",
+    "reason": "The full financial disclosure identifies the trust that the earlier State letter described generically.",
+    "claim_ids": [
+      "CH-023",
+      "CH-024"
+    ],
+    "lane": "challengers"
+  },
+  {
+    "person": "John McCain",
+    "entity": "Hensley & Company / family trusts",
+    "suggested_patch": "Attach exact source date 2019-11-19 and PDF 19-21; preserve 20.16%/14.53% only as 2019 family ownership.",
+    "reason": "Dating prevents transposing posthumous interests to 2008.",
+    "claim_ids": [
+      "CH-032",
+      "CH-033",
+      "CH-034"
+    ],
+    "lane": "challengers"
+  },
+  {
+    "person": "Kamala Harris / Douglas Emhoff",
+    "entity": "DLA Piper",
+    "suggested_patch": "Resolve historical entity to DLA Piper LLP (US), with Emhoff the partner from 2017-10-01, not Harris. Replace secondary appointment release with DOJ filing.",
+    "reason": "Exact legal entity and date are in primary government-hosted filing.",
+    "claim_ids": [
+      "CH-056"
+    ],
+    "lane": "challengers"
+  },
+  {
+    "person": "Ralph Nader",
+    "entity": "Nader 2000 Primary Committee, Inc.",
+    "suggested_patch": "Expand audit summary with financial-activity misstatements, payroll-source explanation and completed amendments; retain no-excess-matching-funds finding.",
+    "reason": "Original audit contains material findings beyond the stale-check figure.",
+    "claim_ids": [
+      "CH-068",
+      "CH-069",
+      "CH-071",
+      "CH-072"
+    ],
+    "lane": "challengers"
+  },
+  {
+    "person": "Jo Jorgensen",
+    "entity": "DigiTech, Inc.",
+    "suggested_patch": "Replace dates-unknown with CV-supported 1993–2007 history and ownership 1996–2007; retain corporate-registry and alias uncertainty.",
+    "reason": "Source linked from official faculty profile closes chronology without inventing registry facts.",
+    "claim_ids": [
+      "CH-073",
+      "CH-074"
+    ],
+    "lane": "challengers"
+  },
+  {
+    "person": "Robert F. Kennedy Jr.",
+    "entity": "Ethics commitments / WisnerBaum",
+    "suggested_patch": "Replace generic completion-unverified statement with dated evidence: signed May 12 certification, actual Feb 18 Park waiver, May 9 PTR, and HHS reported Feb 11 Gardasil assignment to WisnerBaum. Keep assignment-document/consideration/assignee-discrepancy questions open.",
+    "reason": "New primary documents distinguish representations and reported transfers from promises, and expose an unresolved mismatch in promised and reported assignees.",
+    "claim_ids": [
+      "CH-078",
+      "CH-079",
+      "CH-080",
+      "CH-088",
+      "CH-089",
+      "CH-095"
+    ],
+    "lane": "challengers"
+  },
+  {
+    "id": "INC-C01",
+    "person": "Chelsea Clinton",
+    "field": "Metrodora legal form / ownership",
+    "correction": "Exact name Metrodora Ventures LLC resolved. 2026 Schedule A identifies Kassie; Schedule B has no information filed. Do not assign Chelsea an ownership percentage.",
+    "lane": "incumbents"
+  },
+  {
+    "id": "INC-C02",
+    "person": "Hillary Clinton; Chelsea Clinton",
+    "field": "HiddenLight roles",
+    "correction": "Both are directors and PSCs in influence/control category from July 9, 2020; no family share percentages given.",
+    "lane": "incumbents"
+  },
+  {
+    "id": "INC-C03",
+    "person": "Clinton family",
+    "field": "Charity identity and CGI",
+    "correction": "Public Foundation 31-1580204, private Family Foundation 30-0048438, CHAI 27-1414646, historical CGI 27-1551550 are distinct. CGI separate entity dissolved March 7, 2013; later initiative is a program.",
+    "lane": "incumbents"
+  },
+  {
+    "id": "INC-C04",
+    "person": "Bill Clinton; Chelsea Clinton",
+    "field": "CHAI findings",
+    "correction": "Replace blanket no-adverse-entity-finding statement with precise self-reported 2024 country-office employee/vendor conflict finding. Preserve no family implication and services-met-standards qualification.",
+    "lane": "incumbents"
+  },
+  {
+    "id": "INC-C05",
+    "person": "George W. Bush",
+    "field": "Harken closure and resignation dates",
+    "correction": "SEC staff originals substantiate no-enforcement recommendation; formal closing letter still missing. November 19, 1993 is identified as 8-K filing date, not verified resignation effective date.",
+    "lane": "incumbents"
+  },
+  {
+    "id": "INC-C06",
+    "person": "Barack Obama",
+    "field": "Higher Ground legal suffix",
+    "correction": "USPTO original resolves Higher Ground Productions LLC; jurisdiction and ownership remain open.",
+    "lane": "incumbents"
+  },
+  {
+    "id": "INC-C07",
+    "person": "Joe Biden; Jill Biden",
+    "field": "Income measures and ownership",
+    "correction": "Tax worksheets establish ordinary passthrough income, not personal cash distribution. Giacoppa is Jill spouse interest.",
+    "lane": "incumbents"
+  },
+  {
+    "id": "INC-C08",
+    "person": "Donald Trump",
+    "field": "Holding chain/currentness",
+    "correction": "Add DTTM and member-corporation layers, preserve 2025 ownership date and separate entity token revenue from personal receipts.",
+    "lane": "incumbents"
+  },
+  {
+    "id": "INC-C09",
+    "person": "Larry Silverstein",
+    "field": "Economic ownership/control",
+    "correction": "2004 chart has successive 33⅓% links; ultimate-owner wording cannot mean 100% economic ownership. Add Silverstein WTC LLC and Silverstein WTC Properties LLC.",
+    "lane": "incumbents"
+  },
+  {
+    "id": "INC-C10",
+    "person": "Larry Silverstein",
+    "field": "1 WTC continuity",
+    "correction": "Port Authority acquired 1 World Trade Center LLC November 16, 2006. Historical chart must not imply current Silverstein ownership.",
+    "lane": "incumbents"
+  },
+  {
+    "id": "INC-C11",
+    "person": "Larry Silverstein",
+    "field": "Insurance accounting",
+    "correction": "Separate global program $4.58b, WTCP allocation $4.09b, net $4.044b and distinct Tower 7 total $830,936,584.28. None is established personal net profit.",
+    "lane": "incumbents"
+  }
+]
