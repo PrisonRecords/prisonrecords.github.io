@@ -1,6 +1,6 @@
 # Iraq and Iran. Who controlled the oil money?
 
-[Latest evidence](#the-check-and-the-fight-for-control) · [Seven US reserve awards](reserve-awards.json)
+[Latest evidence](#two-recordings-and-one-disputed-check) · [Seven US reserve awards](reserve-awards.json)
 
 [38 vendor payments](vendor-payments.json) · [English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)
 
@@ -287,3 +287,41 @@ The appellate court records more than $80,000 in payments to Rider by the time h
 The February 13 issue prints a January 13 letter. The final February 27 issue still offers three-year subscriptions and carries an editorial written at Springfield, where Flynt was held until January 27. Madalyn Murray O’Hair said Flynt granted her power of attorney on February 23. A federal court confirmed an attempted asset transfer. Jimmy became temporary conservator March 12. The dates establish a control dispute. They do not show when Jimmy stopped production or whether the January 30 Radin article influenced that decision.
 
 [Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [Ninth Circuit · United States v. Flynt](https://law.justia.com/cases/federal/appellate-courts/F2/756/1352/162027/) · [The Voice · March 23, 1984, p. 7](https://repository.stu.edu/ulma/va/3005/1984/03-23-1984.pdf#page=7) · [Federal findings · ¶¶19–22](https://cases.justia.com/federal/district-courts/ohio/ohsdce/1%3A2009cv00913/135158/165/0.pdf#page=9) · [UPI · April 10, 1984](https://www.upi.com/Archives/1984/04/10/The-wife-of-Hustler-magazine-publisher-Larry-Flynt-tried/1038450421200/) · [Don Ray · 1997 recollection](https://donraystories.wordpress.com/2012/02/11/flynt-in-flashback-sf-bay-guardian-jan-15-1997/)
+
+## Two recordings and one disputed check
+
+### The video aired 22 days before the reported check date
+
+CBS broadcast the surveillance video on October 23. On November 10 federal prosecutor Richard Drooyan identified law firm employee James J. Smith as the source and reported a $5,000 sale to Flynt. Smith’s lawyer did not confirm it. The October 28 audio played to reporters was a separate recording. A November 14 contempt hearing concerned that audio. November 14 was also the reported date of the WerBell check. Any link to the earlier video needs its own evidence of an agreement or later settlement.
+
+[Washington Post · CBS broadcast](https://www.washingtonpost.com/archive/politics/1983/10/24/lawyers-say-tv-tapes-taint-delorean-case/ec397dd6-98d7-4863-87c4-3c9ab04bcdb4/) · [Prosecutor’s account · November 10](https://www.washingtonpost.com/archive/politics/1983/11/11/us-tape-law-said-no-issue-on-delorean/50c59b0b-de59-4b21-afe1-e282af96d7df/) · [Contempt hearing · November 14](https://www.washingtonpost.com/archive/national/1983/11/15/flynt-fined-for-refusing-to-divulge-tape-source/e0532657-3fec-4b40-b9b5-8bf328c3b14c/) · [Associated Press · check dispute](https://www.latimes.com/archives/la-xpm-1988-10-28-me-232-story.html)
+
+### What the source wanted from the FBI
+
+Page 26 records a source alleging Flynt gave WerBell a million-dollar check for the video. Page 28 says the source hoped for leniency on pending charges. Page 30 shows a prosecutor seeking the autopsy results. Pages 31–32 document a death certificate and a release requirement. A second text search of all 329 PDF pages located no subsequent autopsy release. OCR can miss material. The interview does not identify a check number or establish payment.
+
+[FBI · interview pp. 26–28, referral p. 30](https://s3.documentcloud.org/documents/20706814/larry-flynt-fbi-file-2021.pdf#page=26) · [FBI · April 27, 1984 · PDF pp. 31–32](https://s3.documentcloud.org/documents/20706814/larry-flynt-fbi-file-2021.pdf#page=31)
+
+### Stopping payment and presenting the check were different events
+
+Sheriff’s investigators placed the stop-payment order in November, before WerBell died. His sons reportedly attempted collection in February. Attorney Alan Isaacman said a Georgia court retained the check after dismissing the case. No docket or bank record was recovered. The AP account names Sionics, while a separate exhibit associates the Georgia school with Cobray International. The obituary distinguishes a California consultancy. None of these records transfers the business to Rider.
+
+[Los Angeles Times · sheriff’s account](https://www.latimes.com/archives/la-xpm-1988-10-27-me-420-story.html) · [Associated Press · check dispute](https://www.latimes.com/archives/la-xpm-1988-10-28-me-232-story.html) · [AP · Georgia exhibit, p. 4](https://archives.nd.edu/Observer/v22/1988-10-28_v22_042.pdf#page=4) · [Filed material · p. 105](https://www.fec.gov/files/legal/murs/2163.pdf#page=105) · [Washington Post · December 19, 1983](https://www.washingtonpost.com/archive/local/1983/12/19/5c79a35d-b5bc-4900-977b-a019d0b3669f/)
+
+### Rider appears twice in the story behind one issue
+
+Flynt said in court that he met DeLorean. In the January 30 issue he credited Gordon Novel with introducing his security chief William Rider to DeLorean and Rider with arranging the meeting. The same issue investigated the Radin murder. Rider helped investigators years later. The editorial establishes Flynt’s account of access, not the source of either recording.
+
+[UPI · November 29, 1983](https://www.upi.com/amp/Archives/1983/11/29/Flynt-admits-meeting-with-De-Lorean/9525438930000/) · [Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [Rider v. Superior Court](https://caselaw.findlaw.com/court/ca-court-of-appeal/1761211.html) · [People v. Greenberger · facts and testimony](https://caselaw.findlaw.com/court/ca-court-of-appeal/1122061.html)
+
+### Seven appearances of an expiring promotion
+
+The Radisson and Budget offer ending December 31, 1983 appears in the premiere and all six issues of volume 2 numbered 2 through 7. It continued through the February 27 cover. Don Ray recalled being told that impressive ads were inserted without permission. A court documented unpaid house ads in separate Hustler issues. The expired offer demonstrates reuse. A contract, invoice and cash receipt would establish what The Rebel earned.
+
+[Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [Blackman v. Hustler · advertising accounting](https://law.justia.com/cases/federal/district-courts/FSupp/620/792/1456464/)
+
+### The title survived the last archived issue
+
+A federal application for The Rebel as a news magazine was filed September 28, 1984, within Jimmy’s conservatorship. It claimed first commercial use December 27, 1983. The title was registered April 23, 1985. The brothers disputed a November 1984 buyout covering enterprise and trademark claims. The Sixth Circuit dates their later settlement to November 15, 1988. The original application, specimen and buyout schedules would identify who signed and whether the deal specifically included The Rebel.
+
+[Registration 1332128 · serial 73501477](https://trademarks.justia.com/735/01/the-rebel-73501477.html) · [September 28 applications](https://trademarks.justia.com/browse-by-date/1984/september/28/) · [Sixth Circuit · docket 12-3132](https://www.govinfo.gov/content/pkg/USCOURTS-ca6-12-03132/pdf/USCOURTS-ca6-12-03132-0.pdf#page=3) · [Federal findings · ¶¶19–22](https://cases.justia.com/federal/district-courts/ohio/ohsdce/1%3A2009cv00913/135158/165/0.pdf#page=9)

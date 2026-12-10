@@ -344,6 +344,58 @@
     "appoint": [
       "UPI · April 10, 1984",
       "https://www.upi.com/Archives/1984/04/10/The-wife-of-Hustler-magazine-publisher-Larry-Flynt-tried/1038450421200/"
+    ],
+    "video23": [
+      "Washington Post · CBS broadcast",
+      "https://www.washingtonpost.com/archive/politics/1983/10/24/lawyers-say-tv-tapes-taint-delorean-case/ec397dd6-98d7-4863-87c4-3c9ab04bcdb4/"
+    ],
+    "smith83": [
+      "Prosecutor’s account · November 10",
+      "https://www.washingtonpost.com/archive/politics/1983/11/11/us-tape-law-said-no-issue-on-delorean/50c59b0b-de59-4b21-afe1-e282af96d7df/"
+    ],
+    "audio28": [
+      "Contempt hearing · November 14",
+      "https://www.washingtonpost.com/archive/national/1983/11/15/flynt-fined-for-refusing-to-divulge-tape-source/e0532657-3fec-4b40-b9b5-8bf328c3b14c/"
+    ],
+    "fbimarch": [
+      "FBI · interview pp. 26–28, referral p. 30",
+      "https://s3.documentcloud.org/documents/20706814/larry-flynt-fbi-file-2021.pdf#page=26"
+    ],
+    "stop83": [
+      "Los Angeles Times · sheriff’s account",
+      "https://www.latimes.com/archives/la-xpm-1988-10-27-me-420-story.html"
+    ],
+    "checkga": [
+      "AP · Georgia exhibit, p. 4",
+      "https://archives.nd.edu/Observer/v22/1988-10-28_v22_042.pdf#page=4"
+    ],
+    "entity": [
+      "Filed material · p. 105",
+      "https://www.fec.gov/files/legal/murs/2163.pdf#page=105"
+    ],
+    "obit83": [
+      "Washington Post · December 19, 1983",
+      "https://www.washingtonpost.com/archive/local/1983/12/19/5c79a35d-b5bc-4900-977b-a019d0b3669f/"
+    ],
+    "meet83": [
+      "UPI · November 29, 1983",
+      "https://www.upi.com/amp/Archives/1983/11/29/Flynt-admits-meeting-with-De-Lorean/9525438930000/"
+    ],
+    "mark84": [
+      "Registration 1332128 · serial 73501477",
+      "https://trademarks.justia.com/735/01/the-rebel-73501477.html"
+    ],
+    "marklist": [
+      "September 28 applications",
+      "https://trademarks.justia.com/browse-by-date/1984/september/28/"
+    ],
+    "appeal6": [
+      "Sixth Circuit · docket 12-3132",
+      "https://www.govinfo.gov/content/pkg/USCOURTS-ca6-12-03132/pdf/USCOURTS-ca6-12-03132-0.pdf#page=3"
+    ],
+    "houseads": [
+      "Blackman v. Hustler · advertising accounting",
+      "https://law.justia.com/cases/federal/district-courts/FSupp/620/792/1456464/"
     ]
   },
   "records": [
@@ -849,6 +901,81 @@
         "family",
         "appoint",
         "ray"
+      ]
+    },
+    {
+      "date": "1983-10-23 / 11-14",
+      "title": "The video aired 22 days before the reported check date",
+      "text": "CBS broadcast the surveillance video on October 23. On November 10 federal prosecutor Richard Drooyan identified law firm employee James J. Smith as the source and reported a $5,000 sale to Flynt. Smith’s lawyer did not confirm it. The October 28 audio played to reporters was a separate recording. A November 14 contempt hearing concerned that audio. November 14 was also the reported date of the WerBell check. Any link to the earlier video needs its own evidence of an agreement or later settlement.",
+      "titulo": "El video se emitió 22 días antes de la fecha atribuida al cheque",
+      "es": "CBS emitió el video el 23 de octubre. El 10 de noviembre el fiscal Richard Drooyan identificó a James J. Smith como fuente y habló de una venta de US$5.000 a Flynt. El abogado de Smith no lo confirmó. El audio presentado el 28 de octubre era otra grabación. La audiencia del 14 de noviembre trató del audio. Esa es también la fecha atribuida al cheque. Para vincularlo al video anterior falta probar un acuerdo u obligación de pago.",
+      "sources": [
+        "video23",
+        "smith83",
+        "audio28",
+        "isaac"
+      ]
+    },
+    {
+      "date": "1984-03-01 / 04-27",
+      "title": "What the source wanted from the FBI",
+      "text": "Page 26 records a source alleging Flynt gave WerBell a million-dollar check for the video. Page 28 says the source hoped for leniency on pending charges. Page 30 shows a prosecutor seeking the autopsy results. Pages 31–32 document a death certificate and a release requirement. A second text search of all 329 PDF pages located no subsequent autopsy release. OCR can miss material. The interview does not identify a check number or establish payment.",
+      "titulo": "Qué buscaba la fuente del FBI",
+      "es": "Según la página 26, una fuente afirmó que Flynt entregó a WerBell un cheque de un millón por el video. En la página 28 consta que esperaba una reducción de sus cargos. La página 30 recoge la solicitud de la autopsia. Las páginas 31–32 documentan el certificado y las condiciones de acceso. Una segunda búsqueda en 329 páginas no halló entrega posterior. El reconocimiento de texto puede omitir material. No se acredita el cobro.",
+      "sources": [
+        "fbimarch",
+        "fbi84"
+      ]
+    },
+    {
+      "date": "1983-11 / 1984-02",
+      "title": "Stopping payment and presenting the check were different events",
+      "text": "Sheriff’s investigators placed the stop-payment order in November, before WerBell died. His sons reportedly attempted collection in February. Attorney Alan Isaacman said a Georgia court retained the check after dismissing the case. No docket or bank record was recovered. The AP account names Sionics, while a separate exhibit associates the Georgia school with Cobray International. The obituary distinguishes a California consultancy. None of these records transfers the business to Rider.",
+      "titulo": "La cancelación y el intento de cobro fueron hechos distintos",
+      "es": "Los investigadores situaron la orden de suspender el pago en noviembre, antes de la muerte. Según el abogado Alan Isaacman, los hijos intentaron cobrar en febrero y un tribunal de Georgia conservó el cheque tras desestimar el caso. Faltan expediente y registro bancario. La prensa cita Sionics, otro documento asocia la escuela con Cobray International y la necrológica menciona una consultoría en California. Ninguno acredita un traspaso a Rider.",
+      "sources": [
+        "stop83",
+        "isaac",
+        "checkga",
+        "entity",
+        "obit83"
+      ]
+    },
+    {
+      "date": "1983-11 / 1984-01",
+      "title": "Rider appears twice in the story behind one issue",
+      "text": "Flynt said in court that he met DeLorean. In the January 30 issue he credited Gordon Novel with introducing his security chief William Rider to DeLorean and Rider with arranging the meeting. The same issue investigated the Radin murder. Rider helped investigators years later. The editorial establishes Flynt’s account of access, not the source of either recording.",
+      "titulo": "Rider y el número del 30 de enero",
+      "es": "Flynt dijo ante el tribunal que conoció a DeLorean. En la edición del 30 de enero escribió que Gordon Novel presentó a su jefe de seguridad William Rider a DeLorean y que Rider organizó la reunión. El mismo número investigó el asesinato de Radin. Rider colaboró años después con los investigadores. El editorial recoge la versión de Flynt sobre la reunión y no identifica al proveedor de las grabaciones.",
+      "sources": [
+        "meet83",
+        "run",
+        "civil",
+        "verdict"
+      ]
+    },
+    {
+      "date": "1983–84",
+      "title": "Seven appearances of an expiring promotion",
+      "text": "The Radisson and Budget offer ending December 31, 1983 appears in the premiere and all six issues of volume 2 numbered 2 through 7. It continued through the February 27 cover. Don Ray recalled being told that impressive ads were inserted without permission. A court documented unpaid house ads in separate Hustler issues. The expired offer demonstrates reuse. A contract, invoice and cash receipt would establish what The Rebel earned.",
+      "titulo": "Siete apariciones de una promoción",
+      "es": "La promoción de Radisson y Budget vencía el 31 de diciembre de 1983. Aparece en el estreno y en los números 2 a 7 del segundo volumen. Don Ray recordó que le hablaron de anuncios sin permiso. Un tribunal documentó anuncios internos gratuitos en otras ediciones de Hustler. La repetición de la oferta caducada demuestra reutilización. Para comprobar ingresos hacen falta contrato, factura y abono.",
+      "sources": [
+        "run",
+        "houseads"
+      ]
+    },
+    {
+      "date": "1984-09-28 / 1988-11-15",
+      "title": "The title survived the last archived issue",
+      "text": "A federal application for The Rebel as a news magazine was filed September 28, 1984, within Jimmy’s conservatorship. It claimed first commercial use December 27, 1983. The title was registered April 23, 1985. The brothers disputed a November 1984 buyout covering enterprise and trademark claims. The Sixth Circuit dates their later settlement to November 15, 1988. The original application, specimen and buyout schedules would identify who signed and whether the deal specifically included The Rebel.",
+      "titulo": "El título sobrevivió al último número archivado",
+      "es": "La solicitud de marca se presentó el 28 de septiembre de 1984, durante la administración de Jimmy. Declaró primer uso comercial el 27 de diciembre de 1983. El registro se concedió el 23 de abril de 1985. Los hermanos disputaron el acuerdo de noviembre de 1984 sobre la empresa y sus marcas. El Sexto Circuito fecha la conciliación posterior el 15 de noviembre de 1988. Faltan la solicitud original y los anexos para determinar quién firmó y si se incluyó The Rebel.",
+      "sources": [
+        "mark84",
+        "marklist",
+        "appeal6",
+        "family"
       ]
     }
   ],
