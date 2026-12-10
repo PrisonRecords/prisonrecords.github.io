@@ -1,0 +1,4 @@
+claim_id,company,product,period,currency,unit,cdc_contract_price,manufacturer_reported_private_sector_price,contract_number,source_url,locator
+COVP-007,"Moderna, Inc.",Spikevax,2023–2024 adult formulation,USD,per dose,81.61,128.0,75D30123D16646,https://archive.cdc.gov/www_cdc_gov/vaccines/programs/vfc/awardees/vaccine-management/price-list/2024/2024-06-07.html,Adult COVID-19 Vaccine Price List
+COVP-008,"Novavax, Inc.",COVID-19 Vaccine,2023–2024 adult formulation,USD,per dose,58.0,130.0,75D30123D16687,https://archive.cdc.gov/www_cdc_gov/vaccines/programs/vfc/awardees/vaccine-management/price-list/2024/2024-06-07.html,Adult COVID-19 Vaccine Price List
+COVP-009,Pfizer Inc.,Comirnaty,2023–2024 adult formulation,USD,per dose,85.1,115.0,75D30123D16650,https://archive.cdc.gov/www_cdc_gov/vaccines/programs/vfc/awardees/vaccine-management/price-list/2024/2024-06-07.html,Adult COVID-19 Vaccine Price List

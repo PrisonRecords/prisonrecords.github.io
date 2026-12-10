@@ -4,7 +4,7 @@ Start with one parish or one named relationship. Open its citation, check the da
 
 | Open | What you can check |
 | --- | --- |
-[Connections map](map.html) | 7,210 records, 10,006 relationships and 624 saved views. See [government scope and coverage](government-data/index.html). |
+[Connections map](map.html) | 7,292 records, 10,095 relationships and 635 saved views. See [government scope and coverage](government-data/index.html). |
 [Relationship review](relationships.html) · [CSV worksheet](relationship-review.csv) | Every connection has a stable ID, endpoint names, citation count, and space for a decision, note and date. |
 [Citation worksheet](citation-review.csv) | One row per citation occurrence, with the record or relationship ID. A source may appear on several items. |
 [Records and payments](records-search.html) · [Ledger CSV](ledger.csv) | 4,887 individually identified financial entries from Florida, Alabama, Georgia, Texas and Arkansas. See the parish case files for Louisiana financial evidence. The [Florida welfare subset](florida.csv) repeats 1,036 of those rows. |
@@ -116,3 +116,9 @@ The election amendment covers twelve cycles, all 17 major-party nominees and sev
 The December 9 receipt audit attaches 275 specific claims to source documents and locators, addresses all 113 original person/entity observations, adds supported entities, and records 33 remaining record needs.
 
 [Read and search the receipts](https://prisonrecords.github.io/Map/presidential-elections/receipts.html) · [Plaintext list](https://prisonrecords.github.io/Map/presidential-elections/receipts.txt) · [Claims CSV](https://prisonrecords.github.io/Map/presidential-elections/claims.csv)
+
+## COVID financial receipts: companies, executives and Fauci
+
+The December 9 amendment traces nine companies, personal awards, government support, executive equity benefits and institutional royalties through 361 source-located records. Annual tables retain later losses, partner overlap and unquantified payment gaps.
+
+[Read the financial comparison](https://prisonrecords.github.io/Map/covid-finances/index.html) · [Search the receipts](https://prisonrecords.github.io/Map/covid-finances/receipts.html) · [Plaintext amendment](https://prisonrecords.github.io/Map/covid-finances/amendment.txt)

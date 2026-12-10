@@ -1,0 +1,10 @@
+company,amount_millions,currency,period,measure,limits
+Pfizer Inc.,124047,USD,2020–2025,COVID product revenue,Revenue is not net profit. BioNTech collaboration revenue overlaps Pfizer’s sales.
+"Moderna, Inc.",47875,USD,2020–2025,COVID product revenue,COVID vaccines only; RSV excluded. Revenue is not net profit.
+BioNTech SE,44426.1,EUR,2020–2025,COVID product revenue,Revenue is not net profit. BioNTech collaboration revenue overlaps Pfizer’s sales.
+Gilead Sciences,17175,USD,2020–2025,Veklury product sales,Revenue is not net profit.
+Merck & Co.,9408,USD,2020–2025,Lagevrio product sales,Ridgeback profit share is already an expense within the collaboration.
+Regeneron Pharmaceuticals,7215.2,USD,2020–2024 identified,U.S. REGEN-COV sales + Roche collaboration revenue,Excludes development reimbursements; 2025 U.S. product line not separately established. Do not add Roche partner sales to this without removing profit-share overlap.
+AstraZeneca,8162,USD,"2020–2023, plus 2024 mAbs",Vaxzevria + Evusheld/COVID mAb sales,Includes $31m 2024 mAb sales. Vaxzevria 2024 and both 2025 product amounts remain unquantified; not a complete 2020–2025 total.
+Johnson & Johnson,5879,USD,2021–2024,Janssen COVID vaccine sales,2025 not separately quantified; manufacturing-exit costs exist.
+Novavax,2901.744,USD,2022–2025,Nuvaxovid reported product line,"Includes $603m recognized on released prior advance-purchase obligations in 2025. Excludes separate supply, grants and licensing lines."

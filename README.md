@@ -332,3 +332,9 @@ The election amendment covers twelve cycles, all 17 major-party nominees and sev
 The December 9 receipt audit attaches 275 specific claims to source documents and locators, addresses all 113 original person/entity observations, adds supported entities, and records 33 remaining record needs.
 
 [Read and search the receipts](https://prisonrecords.github.io/Map/presidential-elections/receipts.html) · [Plaintext list](https://prisonrecords.github.io/Map/presidential-elections/receipts.txt) · [Claims CSV](https://prisonrecords.github.io/Map/presidential-elections/claims.csv)
+
+## COVID financial receipts: companies, executives and Fauci
+
+The December 9 amendment traces nine companies, personal awards, government support, executive equity benefits and institutional royalties through 361 source-located records. Annual tables retain later losses, partner overlap and unquantified payment gaps.
+
+[Read the financial comparison](https://prisonrecords.github.io/Map/covid-finances/index.html) · [Search the receipts](https://prisonrecords.github.io/Map/covid-finances/receipts.html) · [Plaintext amendment](https://prisonrecords.github.io/Map/covid-finances/amendment.txt)
