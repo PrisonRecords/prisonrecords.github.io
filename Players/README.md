@@ -45,3 +45,27 @@ Source-linked comparison of eight administrations, financial disclosures, correc
 - [Barack Obama](https://prisonrecords.github.io/Players/Barack%20Obama/index.html)
 - [Donald Trump](https://prisonrecords.github.io/Players/Donald%20Trump/index.html)
 - [Joe Biden](https://prisonrecords.github.io/Players/Joe%20Biden/index.html)
+
+## Election-map amendment · December 9, 2026
+
+- [Jimmy Carter](https://prisonrecords.github.io/Players/Jimmy%20Carter/index.html)
+- [Walter Mondale](https://prisonrecords.github.io/Players/Walter%20Mondale/index.html)
+- [Michael Dukakis](https://prisonrecords.github.io/Players/Michael%20Dukakis/index.html)
+- [Bob Dole](https://prisonrecords.github.io/Players/Bob%20Dole/index.html)
+- [John B. Anderson](https://prisonrecords.github.io/Players/John%20B.%20Anderson/index.html)
+- [Ed Clark](https://prisonrecords.github.io/Players/Ed%20Clark/index.html)
+- [H. Ross Perot](https://prisonrecords.github.io/Players/H.%20Ross%20Perot/index.html)
+- [Al Gore](https://prisonrecords.github.io/Players/Al%20Gore/index.html)
+- [John Kerry](https://prisonrecords.github.io/Players/John%20Kerry/index.html)
+- [John McCain](https://prisonrecords.github.io/Players/John%20McCain/index.html)
+- [Mitt Romney](https://prisonrecords.github.io/Players/Mitt%20Romney/index.html)
+- [Kamala Harris](https://prisonrecords.github.io/Players/Kamala%20Harris/index.html)
+- [Gary Johnson](https://prisonrecords.github.io/Players/Gary%20Johnson/index.html)
+- [Jill Stein](https://prisonrecords.github.io/Players/Jill%20Stein/index.html)
+- [Ralph Nader](https://prisonrecords.github.io/Players/Ralph%20Nader/index.html)
+- [Jo Jorgensen](https://prisonrecords.github.io/Players/Jo%20Jorgensen/index.html)
+- [Robert F. Kennedy Jr.](https://prisonrecords.github.io/Players/Robert%20F.%20Kennedy%20Jr/index.html)
+- [Chelsea Clinton](https://prisonrecords.github.io/Players/Chelsea%20Clinton/index.html)
+- [Larry Silverstein](https://prisonrecords.github.io/Players/Larry%20Silverstein/index.html)
+
+[Compare all elections and financial records](https://prisonrecords.github.io/Map/presidential-elections/index.html)

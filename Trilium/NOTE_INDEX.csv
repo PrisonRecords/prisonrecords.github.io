@@ -1279,7 +1279,7 @@ GEO Group,Players/Corporate entities/GEO Group,Trilium/Players/Corporate entitie
 Corporate entities,Players/Corporate entities,Trilium/Players/Corporate entities/README.md,bb5487c2984b3ea14138a13e65392a8e9667fd066f1e70a0f21abecdc75080ae
 Documented business roles,Players/Documented business roles,Trilium/Players/Documented business roles/README.md,fbd358db8e7988ff95fb9637c81cde7828ded379d3cbf3439f1fb49939443703
 Tallulah owner payments,Players/Documented business roles/Tallulah owner payments,Trilium/Players/Documented business roles/Tallulah owner payments/README.md,a6401c925e327a65ad46d77f4588b27bcc756676440ba1d3e373b29c8a7b0552
-Players,Players,Trilium/Players/README.md,d66809942e81de0162ce4713854f2fc1211e4e7bd4f2bb97039e7b38317dd9cf
+Players,Players,Trilium/Players/README.md,4c95f08b1eba68aef86f9f660c80e7bb80de9ae04545f80676f3f7dc10617924
 Louisiana Prison Investigation,.,Trilium/README.md,3edfae20ec68d52345b7a84051b23405e27f5c3945d400b6eba5eb3c58b07f7b
 Videos,Videos,Trilium/Videos/README.md,96fcff8664363f049b47635d11955be054c67a0dbc0e373c1740265743e8fdaf
 Emergency procurement and detention spending,Pipeline/ICE and federal funding/Emergency procurement and detention spending,Trilium/Pipeline/ICE and federal funding/Emergency procurement and detention spending/README.md,2771c72e1ce15a3170dfe6c21f08fd9dce4576e1ad2f8b2048660a39fbfe848b
@@ -1309,20 +1309,49 @@ Correction versus accountability - 20261209,LLCs/Financial reporting and disclos
 Resignation and federal award crosswalk - 20261209,Law/Federal executive/Secretary of Commerce - Howard Lutnick/Public disclosures/Corporate clusters and ethics records/Resignation and federal award crosswalk - 20261209,Trilium/Law/Federal executive/Secretary of Commerce - Howard Lutnick/Public disclosures/Corporate clusters and ethics records/Resignation and federal award crosswalk - 20261209/README.md,fb85da6d6f2d2c6842523faf1335bd74f5ff7b01cb3d3dc0e74b8ff8d177a349
 SEC filing follow-up - 20261209,Law/Federal executive/Secretary of Commerce - Howard Lutnick/Public disclosures/Corporate clusters and ethics records/Resignation and federal award crosswalk - 20261209/SEC filing follow-up - 20261209,Trilium/Law/Federal executive/Secretary of Commerce - Howard Lutnick/Public disclosures/Corporate clusters and ethics records/Resignation and federal award crosswalk - 20261209/SEC filing follow-up - 20261209/README.md,717bb04ea2ad9b32b390aa26838439cc765396357a6b191c6e168996902080a4
 Historical declaration survey - 20261209,Pipeline/ICE and federal funding/Emergency procurement and detention spending/Emergency frequency and procurement comparison - 20261209/Historical declaration survey - 20261209,Trilium/Pipeline/ICE and federal funding/Emergency procurement and detention spending/Emergency frequency and procurement comparison - 20261209/Historical declaration survey - 20261209/README.md,791fa4fd64540c0ea06594d150b76ab653138bd01463701b660fdb2da3cc9762
-Ronald Reagan,Players/Ronald Reagan,Trilium/Players/Ronald Reagan/README.md,bc7c2142f62be2720a906e536d79cd437bbcc43cb8a72da9475918c0b4167725
+Ronald Reagan,Players/Ronald Reagan,Trilium/Players/Ronald Reagan/README.md,afffcc0f152278bb4d1da1fdab08cd72a6a6b93b00710f890227960ffdb7e953
 Florida and correctional property finance,Players/Ronald Reagan/Florida and correctional property finance,Trilium/Players/Ronald Reagan/Florida and correctional property finance/README.md,6dd6113d86a27d049732b9a5b14dcce96a324926784255b08b523628fd3d6e75
-George H. W. Bush,Players/George H. W. Bush,Trilium/Players/George H. W. Bush/README.md,c96cc6bcb9426a3e2b1da66e62197fe901d0e933eeb3ed3bafbd3f6d7414af2e
-Bill Clinton,Players/Bill Clinton,Trilium/Players/Bill Clinton/README.md,56c827b9c436b32d765453493b688529f9e5964b45299e339e2fc2867a534f07
-Hillary Clinton,Players/Hillary Clinton,Trilium/Players/Hillary Clinton/README.md,0953b01f3a16432cf5d37406584163159850f970e026220119134a133026241b
-George W. Bush,Players/George W. Bush,Trilium/Players/George W. Bush/README.md,b977c302a2356bab00a75a6696c5d1d0ea42d51417631f74ac7b070d3ba55989
+George H. W. Bush,Players/George H. W. Bush,Trilium/Players/George H. W. Bush/README.md,073599cf2924be34d85f28f2b74e33009b43d3d88eca647729674f0a6c364698
+Bill Clinton,Players/Bill Clinton,Trilium/Players/Bill Clinton/README.md,6521d0d8e5228325a325d56b418f9812bd362abd73d62144849d264dc0bbd220
+Hillary Clinton,Players/Hillary Clinton,Trilium/Players/Hillary Clinton/README.md,daf1436509a6906a91908736235c2d1ae407c573389130f1e3927e4b18022ce0
+George W. Bush,Players/George W. Bush,Trilium/Players/George W. Bush/README.md,56845f4a191b5ed1bcbd5975e5d420eea2e6f872e5758134e56d3fe17e30c0c9
 Dick Cheney and Halliburton,Players/George W. Bush/Dick Cheney and Halliburton,Trilium/Players/George W. Bush/Dick Cheney and Halliburton/README.md,efa91054f396f7f441c5542da8b1a556f9c459311d6d5e899c9f6c59a676c5be
-Barack Obama,Players/Barack Obama,Trilium/Players/Barack Obama/README.md,db26a2acc3ca27d3b4c802c0ad334077b83585a4d9e8f5a1a30d5d2a86b7c527
-Donald Trump,Players/Donald Trump,Trilium/Players/Donald Trump/README.md,5ba3410780251543d8a11b35d157866bd2d613f0b2a5afe76f733651efb22494
-Joe Biden,Players/Joe Biden,Trilium/Players/Joe Biden/README.md,2ddf527992516b4be891d4e563e6bf4eae4579513b612e493dc3495f2cd2384e
-Presidential policy and financial interests,Players/Presidential policy and financial interests,Trilium/Players/Presidential policy and financial interests/README.md,ccc563297ddc5395ed6561469bb0cffd040fccf3e4dd66e6b700dcb8a3a0b083
+Barack Obama,Players/Barack Obama,Trilium/Players/Barack Obama/README.md,9d231180dc1861de5ce149ec5804e8ef38a3ed3d527318d3f3fd98b7533c78ea
+Donald Trump,Players/Donald Trump,Trilium/Players/Donald Trump/README.md,a1f534f30822ca6d73ba4482031dfff8316f156fe7a9db994ef183075f5dd2be
+Joe Biden,Players/Joe Biden,Trilium/Players/Joe Biden/README.md,1e63b79c923e057f1b533b35b2378f680fc780453c71370f89bf52dce10d5628
+Presidential policy and financial interests,Players/Presidential policy and financial interests,Trilium/Players/Presidential policy and financial interests/README.md,c4018d00b7213135a91b54bae5da7f16177a795cce371c079bf69aa59fe98a79
 Institutional accumulation and public opinion,Players/Presidential policy and financial interests/Institutional accumulation and public opinion,Trilium/Players/Presidential policy and financial interests/Institutional accumulation and public opinion/README.md,bc10ef468dc75a1a152a6d8716ddefac5aa066cc4db80b61a8ed76087eb168f3
 Pre-office financial history,Players/George W. Bush/Pre-office financial history,Trilium/Players/George W. Bush/Pre-office financial history/README.md,34cc45b6c507cb4d7816a8ccea8850415d333615731ba3c5a806cb0359db100d
 Donald Rumsfeld financial interests,Players/George W. Bush/Donald Rumsfeld financial interests,Trilium/Players/George W. Bush/Donald Rumsfeld financial interests/README.md,ec81dff9ec48828b91833ac68799967c6d375ee24a3edda2a9abb2f0c2cc0265
 Carlyle ownership and government revenue,Players/George H. W. Bush/Carlyle ownership and government revenue,Trilium/Players/George H. W. Bush/Carlyle ownership and government revenue/README.md,b24865a953837db2d60c512bcb2727ad97b9e0f9926f722f70b0e0b000a6e433
 Wartime spending and corporate accountability,Players/George W. Bush/Wartime spending and corporate accountability,Trilium/Players/George W. Bush/Wartime spending and corporate accountability/README.md,98d92c729f24807f7bca61bfc294acd04e8076d87f1b9aa54af692e3b3e5456a
 Paulson and the 2008 rescue,Players/George W. Bush/Paulson and the 2008 rescue,Trilium/Players/George W. Bush/Paulson and the 2008 rescue/README.md,6527071128842f778443c5a5eb1aa077cf86c1be634b60398355896b5930fccc
+Election nominees and financial interests,Players/Presidential policy and financial interests/Election nominees and financial interests,Trilium/Players/Presidential policy and financial interests/Election nominees and financial interests/README.md,729b259bf11310899815af39a20d3822bfa8a7a964d4eab88837d234af9c1520
+Jimmy Carter,Players/Jimmy Carter,Trilium/Players/Jimmy Carter/README.md,5839fab207de9d2ac82d1115e925f76d89e0beb8f1404774084940d48fc36cfb
+Election-cycle financial record,Players/Ronald Reagan/Election-cycle financial record,Trilium/Players/Ronald Reagan/Election-cycle financial record/README.md,3aeaae174fe452ac12320119a802275ead0d6d383907642b50eafc6373709b18
+Election-cycle financial record,Players/George H. W. Bush/Election-cycle financial record,Trilium/Players/George H. W. Bush/Election-cycle financial record/README.md,488426c0460cbdc1ac8b7503bedec7ff4d469fa7c422e01a08297aba05dd3268
+Walter Mondale,Players/Walter Mondale,Trilium/Players/Walter Mondale/README.md,b6826e75bc553bdf3f719f87bf8446f6627c34d64732a6b1214c3c1480924dc8
+Michael Dukakis,Players/Michael Dukakis,Trilium/Players/Michael Dukakis/README.md,600358993def99f0c609776cc298add1adae8bfb5a0324b49aae10abb4770974
+Bob Dole,Players/Bob Dole,Trilium/Players/Bob Dole/README.md,9f5f7f2d9e131a5aad0b62c0fdc574828640b58a0f1bd5a793c1c8930e0a9c12
+John B. Anderson,Players/John B. Anderson,Trilium/Players/John B. Anderson/README.md,28f290e832cb82248f3b20b5d61c4f2f74d1d8d5213f2d9b2b99d7c3e6709b1b
+Ed Clark,Players/Ed Clark,Trilium/Players/Ed Clark/README.md,450186e21dd6413b26806a3d96d2ecaa698e96752adf520b4927cdda674b0790
+H. Ross Perot,Players/H. Ross Perot,Trilium/Players/H. Ross Perot/README.md,ab86828faa25d32e85788f2e4a8a3e83dac8a18ff99a2789d8e8d371174a02c6
+Al Gore,Players/Al Gore,Trilium/Players/Al Gore/README.md,309ca5cb02462617202020f34b0204bc6a40997990ed8e46024c334f8151967b
+John Kerry,Players/John Kerry,Trilium/Players/John Kerry/README.md,0bd91fb1b307f1c8bcb4c22fd7063a960725b7f21f245dff4eaa5089b040d051
+John McCain,Players/John McCain,Trilium/Players/John McCain/README.md,4eb3ca0ee25f830a76078bb109d8a3c530b78513f51c17aa5735afbc5ea1d002
+Mitt Romney,Players/Mitt Romney,Trilium/Players/Mitt Romney/README.md,53cbc0dbdb6db6fb7463c9fae033fa65e303bc9c62f776ebce87fa6407e0fd17
+Kamala Harris,Players/Kamala Harris,Trilium/Players/Kamala Harris/README.md,6fc223aed532f3da0b971428a0541ee278732347e8b898742695a0f63946fc33
+Gary Johnson,Players/Gary Johnson,Trilium/Players/Gary Johnson/README.md,d75ea3437eec2105206e6c4f90be081c84d6aafd341b75f1307a56126cf4a103
+Jill Stein,Players/Jill Stein,Trilium/Players/Jill Stein/README.md,fe96e0e14822ec9b3d02abddccac24c9b6a8fd2234422280afbd9db035874b3b
+Ralph Nader,Players/Ralph Nader,Trilium/Players/Ralph Nader/README.md,043b021d143a36ac09cb6ef3736f0759ead09a0ff339b19fac2b0929ac0ea317
+Jo Jorgensen,Players/Jo Jorgensen,Trilium/Players/Jo Jorgensen/README.md,3e26c0450b8c00bd37f3490f00b418e09af9861472c9b652db86b1f55deb4333
+Robert F. Kennedy Jr.,Players/Robert F. Kennedy Jr,Trilium/Players/Robert F. Kennedy Jr/README.md,953136aa6fae3895cd429c91308e3601ddb25adf2d8c624f8815d638237cbb46
+Election-cycle financial record,Players/Bill Clinton/Election-cycle financial record,Trilium/Players/Bill Clinton/Election-cycle financial record/README.md,702763df4780c1b4ab6a1dfd44cfb774b0ace41697c2a56268b3a1858b9f0478
+Election-cycle financial record,Players/Hillary Clinton/Election-cycle financial record,Trilium/Players/Hillary Clinton/Election-cycle financial record/README.md,99a911ddc8764274c729266672b48b73ecb6ffd8137f5fed2bdfed4b3bb6000d
+Chelsea Clinton,Players/Chelsea Clinton,Trilium/Players/Chelsea Clinton/README.md,b946a79427a7f33295e9d49e6715d1f723dadf165fdd27ad7649d22891d3f592
+Election-cycle financial record,Players/George W. Bush/Election-cycle financial record,Trilium/Players/George W. Bush/Election-cycle financial record/README.md,6a6bffc8738320552a91015267016d3480c1dc4c7a42e812ddd3e9b0c596a5f1
+Election-cycle financial record,Players/Barack Obama/Election-cycle financial record,Trilium/Players/Barack Obama/Election-cycle financial record/README.md,da53339b2879fc3fb1f6c7a2f201215ea4bcc3fafd414bc1622b65164b566632
+Election-cycle financial record,Players/Joe Biden/Election-cycle financial record,Trilium/Players/Joe Biden/Election-cycle financial record/README.md,3e1a24e544520b5d5e89aa952dba9bfd3a2471ed3e9df3bebf95a3275a8f9d10
+Election-cycle financial record,Players/Donald Trump/Election-cycle financial record,Trilium/Players/Donald Trump/Election-cycle financial record/README.md,60a32b356b1c70fd752320de93b74cfa0a666a8489907788330be90400d23004
+Larry Silverstein,Players/Larry Silverstein,Trilium/Players/Larry Silverstein/README.md,79b1e44ba78cd05d039e6170acbf9c3898be5a5dc24da5e4ac17a862914448d2
+Iran-Contra financial operators,Players/Ronald Reagan/Iran-Contra financial operators,Trilium/Players/Ronald Reagan/Iran-Contra financial operators/README.md,3c7e5de827fdf74b1f1900a47e4d4de00bc1cc0198fd4080d77ae05da6480ea8

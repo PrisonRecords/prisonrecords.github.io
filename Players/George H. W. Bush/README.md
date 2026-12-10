@@ -29,3 +29,9 @@ Retained NEA register: five originated entries, zero active on Dec. 3, 2026. Inh
 ## Financial history and accountability: 2001–2008
 
 - [Carlyle ownership and government revenue](https://prisonrecords.github.io/Players/George%20H.%20W.%20Bush/Carlyle%20ownership%20and%20government%20revenue/index.html)
+
+## Election-map amendment · December 9, 2026
+
+- [Election-cycle financial record](https://prisonrecords.github.io/Players/George%20H.%20W.%20Bush/Election-cycle%20financial%20record/index.html)
+
+[Compare all elections and financial records](https://prisonrecords.github.io/Map/presidential-elections/index.html)

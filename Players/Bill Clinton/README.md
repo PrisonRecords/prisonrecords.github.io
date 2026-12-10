@@ -35,3 +35,9 @@ GAO estimated in its 1999 contingency review that up to $475 million in FY1999 c
 Retained NEA register: 17 originated entries, five active December 3, 2026. This is not a finding about each declaration's legality. Actual award beneficiaries, ownership during decisions, and full financial records remain open. Hillary Clinton's official actions are tracked separately.
 
 [Presidential comparison](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+## Election-map amendment · December 9, 2026
+
+- [Election-cycle financial record](https://prisonrecords.github.io/Players/Bill%20Clinton/Election-cycle%20financial%20record/index.html)
+
+[Compare all elections and financial records](https://prisonrecords.github.io/Map/presidential-elections/index.html)

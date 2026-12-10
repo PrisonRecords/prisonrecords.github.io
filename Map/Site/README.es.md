@@ -288,3 +288,9 @@ En Richwood se puede medir cuánto recibió el municipio. En Jackson se puede le
 Comparación histórica documentada: ocho administraciones, declaraciones financieras, política penitenciaria y casos de contratación. No establece una relación causal entre intereses personales y decisiones oficiales.
 
 [Consultar capítulos y datos](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+## Presidentes, candidatos e intereses financieros
+
+La ampliación abarca doce elecciones, los 17 candidatos de los dos partidos principales y siete candidatos adicionales. Cada relación conserva su fecha, entidad, fuente y resultado.
+
+[Consultar la comparación y el mapa de relaciones](https://prisonrecords.github.io/Map/presidential-elections/index.html)

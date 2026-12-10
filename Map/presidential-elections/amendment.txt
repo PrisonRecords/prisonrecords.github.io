@@ -1,0 +1,265 @@
+AMENDMENT: PRESIDENTIAL ELECTIONS, PEOPLE AND FINANCIAL ENTITIES, 1980–2024
+Updated December 9, 2026
+
+Scope: all 17 major-party nominees; seven additional candidates meeting 1% nationally at least once; Kennedy, Chelsea Clinton and Silverstein are supplemental. Findings and ordinary relationships are separately identified.
+
+EVERY CYCLE
+1980: Ronald Reagan elected; Jimmy Carter lost. Additional >=1%: John B. Anderson, Ed Clark.
+1984: Ronald Reagan elected; Walter Mondale lost. Additional >=1%: none.
+1988: George H. W. Bush elected; Michael Dukakis lost. Additional >=1%: none.
+1992: Bill Clinton elected; George H. W. Bush lost. Additional >=1%: H. Ross Perot.
+1996: Bill Clinton elected; Bob Dole lost. Additional >=1%: H. Ross Perot.
+2000: George W. Bush elected; Al Gore lost. Additional >=1%: Ralph Nader.
+2004: George W. Bush elected; John Kerry lost. Additional >=1%: none.
+2008: Barack Obama elected; John McCain lost. Additional >=1%: none.
+2012: Barack Obama elected; Mitt Romney lost. Additional >=1%: none.
+2016: Donald Trump elected; Hillary Clinton lost. Additional >=1%: Gary Johnson, Jill Stein.
+2020: Joe Biden elected; Donald Trump lost. Additional >=1%: Jo Jorgensen.
+2024: Donald Trump elected; Kamala Harris lost. Additional >=1%: none.
+
+PEOPLE AND ENTITIES
+
+Jimmy Carter — Major-party nominee
+Carter's Warehouse — Family ownership interest; operations delegated to trustee during presidency Period: Managed family business from 1953; trustee arrangement from 1977
+Evidence and qualifications: https://prisonrecords.github.io/Players/Jimmy%20Carter/index.html
+
+Ronald Reagan — Major-party nominee
+Presidential blind trust — Personal assets managed by independent trustee Raymond J. Armstrong Period: Announced January 30, 1981
+Starwood Corp. — Trustee Armstrong was president of this firm; no Reagan ownership established Period: January 30, 1981
+General Electric — Television host, performer and corporate promotional work before presidency Period: 1950s-early 1960s; archive audiovisual material covers 1954-1957
+Evidence and qualifications: https://prisonrecords.github.io/Players/Ronald%20Reagan/Election-cycle%20financial%20record/index.html
+
+George H. W. Bush — Major-party nominee
+Bush-Overbey Oil Development Company — Co-founder with John Overbey Period: 1951
+Zapata Petroleum Corporation — Co-founder with Overbey and Hugh/Bill Liedtke Period: 1953
+Zapata Off-Shore Company — Co-founder and president Period: From 1954; Zapata split 1959; archival oil files through 1966
+The Carlyle Group / Asia advisory role — Post-presidential adviser/speaker; not demonstrated control of each portfolio company Period: Adviser from 1998 to October 2003, according to contemporary reporting; original appointment and compensation record outstanding.
+Evidence and qualifications: https://prisonrecords.github.io/Players/George%20H.%20W.%20Bush/Election-cycle%20financial%20record/index.html
+
+Walter Mondale — Major-party nominee
+Winston & Strawn — Post-vice-presidential law practice Period: After 1981 and before joining Dorsey in 1987; precise start/end unresolved
+Dorsey & Whitney LLP — Partner, then senior counsel, then retired partner Period: Partner September 1987-1993; returned partner December 1996; senior counsel 2004; retired partner late 2015
+Evidence and qualifications: https://prisonrecords.github.io/Players/Walter%20Mondale/index.html
+
+Michael Dukakis — Major-party nominee
+Northeastern University — Political science professor / professor emeritus Period: Post-governorship career; current employer biography reviewed
+Amtrak / National Railroad Passenger Corporation — Amtrak Reform Board vice-chair Period: 1998-2003
+Evidence and qualifications: https://prisonrecords.github.io/Players/Michael%20Dukakis/index.html
+
+Bob Dole — Major-party nominee
+Alston & Bird LLP — Firm member / special counsel; responsible attorney on Mer engagement Period: 2003-2021; Mer engagement April 19, 2017
+Mer Security and Communication Systems, Ltd. — Foreign principal/client of Alston & Bird; Dole responsible attorney Period: April 19, 2017 agreement; May 10, 2017 registration filing
+Evidence and qualifications: https://prisonrecords.github.io/Players/Bob%20Dole/index.html
+
+John B. Anderson — Additional national candidate
+FairVote — Founding advisory-board chair; board chair Period: Founding-era 1992 onward; board chair 1996-2008
+Evidence and qualifications: https://prisonrecords.github.io/Players/John%20B.%20Anderson/index.html
+
+Ed Clark — Additional national candidate
+Atlantic Richfield / ARCO — Antitrust attorney, not verified controlling owner Period: Contemporaneous profile June 1990; also reported during 1980 candidacy
+Evidence and qualifications: https://prisonrecords.github.io/Players/Ed%20Clark/index.html
+
+H. Ross Perot — Additional national candidate
+Electronic Data Systems Corporation (EDS) — Founder; left following GM buyout before presidential campaigns Period: Founded 1962; GM acquisition 1984; departure December 1986
+Perot Systems Corporation — Founder and chairman; Ross Perot Jr. separately identified as president/CEO in 2003 Period: Founded 1988; relevant 1988 USPS contract and FY2003 10-K filed March 15, 2004
+HWGA, Ltd. — Perot managing general partner; partnership held 31,705,000 Perot Systems shares Period: December 31, 2003 snapshot
+Perot Services Company, LLC — Owned and controlled by Ross Perot; subtenant under September 18, 2002 agreement with PSC Management Limited Partnership, within the Perot Systems group. Period: 2002 agreement disclosed in 2003 annual report
+Perot Systems Family Corporation — Licensor with Ross Perot of Perot/Perot Systems names Period: 1988 agreement discussed in 2003 annual report
+PSC Management Limited Partnership — Perot Systems group sublessor in agreement with Ross Perot-owned Perot Services Company, LLC; no direct personal ownership percentage established. Period: September 18, 2002 agreement, exhibit 10.28 in 2003 annual report.
+Evidence and qualifications: https://prisonrecords.github.io/Players/H.%20Ross%20Perot/index.html
+
+Al Gore — Major-party nominee
+Generation Investment Management LLP — Founding partner and chairman. Period: Established 2004; issuer leadership page checked December 2026.
+Current Media, LLC — Co-founder and executive chairman; formerly INdTV Holdings, LLC / INdTV, LLC. Period: September 2002 role; January 2008 SEC filing.
+Apple Inc. — Director; separate from owning or controlling Apple. Period: Director since 2003, documented in 2023 proxy; Generation now describes past board role.
+Kleiner Perkins Caufield & Byers — Partner role; not ownership of every portfolio company. Period: Since November 2007 according to 2023 Apple proxy.
+Evidence and qualifications: https://prisonrecords.github.io/Players/Al%20Gore/index.html
+
+John Kerry — Major-party nominee
+Climate Finance Partners LLC — Advisory-board chairman; SEC verifies exact LLC identity. Period: September 2020 issuer material; listed former affiliation in May 2021.
+Bank of America — Prior affiliation covered by specific-party recusal. Period: May 11, 2021 State letter.
+The Rise Fund — Prior affiliation covered by specific-party recusal. Period: May 11, 2021 State letter.
+Vietnam Sustainable Energy Corp. — Prior affiliation covered by specific-party recusal. Period: May 11, 2021 State letter.
+World War Zero — Prior affiliation covered by specific-party recusal. Period: May 11, 2021 State letter.
+Teresa Heinz family trust established 1991 — Spouse beneficiary; Kerry neither beneficiary nor trustee according to State. Period: May 11, 2021 agency explanation.
+Evidence and qualifications: https://prisonrecords.github.io/Players/John%20Kerry/index.html
+
+John McCain — Major-party nominee
+Charles Keating Jr. — Campaign-donor and regulatory-intervention connection. Period: 1987 intervention; 1991 Senate disposition.
+Lincoln Savings and Loan Association — Keating-controlled institution involved in regulator meetings; not McCain-owned. Period: 1987–1991 matter.
+Hensley & Company — Spouse/family business, not proved personal ownership by John. Period: 2019 liquor-control application.
+Cindy Hensley McCain Family Trust — Hensley shareholder 20.16%; Cindy trustee and chair/director. Period: 2019 application.
+Andrew & Lucy McCain Family Trust — Hensley shareholder 14.53%; Andrew trustee and officer. Period: 2019 application.
+Evidence and qualifications: https://prisonrecords.github.io/Players/John%20McCain/index.html
+
+Mitt Romney — Major-party nominee
+Bain Capital, Inc. — Wholly owned by Romney; managing partner of identified BCIP vehicles. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+Bain Capital Fund VI, L.P. — Holdings through general-partner chain disclosed in ChipPAC proxy. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+Bain Capital Partners VI, L.P. — General partner of Fund VI; general partner is Bain Capital Investors VI, Inc. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+Bain Capital Investors VI, Inc. — Wholly owned by Romney; general partner of Partners VI, L.P. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+BCIP Associates II — Managing partner is Romney-owned Bain Capital, Inc. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+BCIP Associates II-B — Managing partner is Romney-owned Bain Capital, Inc. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+BCIP Associates II-C — Managing partner is Romney-owned Bain Capital, Inc. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+BCIP Trust Associates II, L.P. — General partner is Romney-owned Bain Capital, Inc. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+BCIP Trust Associates II-B — General partner is Romney-owned Bain Capital, Inc. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+Sankaty High Yield Asset Partners, L.P. — General partner is Sankaty High Yield Asset Investors, LLC. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+Sankaty High Yield Asset Investors, LLC — Managing member is Sankaty High Yield Asset Investors, Ltd. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+Sankaty High Yield Asset Investors, Ltd. — Wholly owned by Romney; sits above LLC/LP chain. Period: April 5, 2001 ownership snapshot in ChipPAC proxy.
+Bain Capital CLEC Investors, LLC — Investment vehicle disclosed in US LEC proxy; Bain Fund VI administrative member. Period: 2001 proxy.
+Marriott International, Inc. — Board director; this does not establish corporate control. Period: 1993–2002, January 2009–January 2011, rejoined December 2012.
+Evidence and qualifications: https://prisonrecords.github.io/Players/Mitt%20Romney/index.html
+
+Kamala Harris — Major-party nominee
+The KDH/DCE Family Trust — Harris trustee. Period: October 2017 onward as reported in 2024 annual disclosure.
+Penguin Random House LLC — Book-publishing counterparty through imprints; not disclosed Harris-owned company. Period: 2024 annual disclosure.
+Chronicle Books LLC — Book-publishing counterparty; not disclosed Harris-owned company. Period: 2024 annual disclosure.
+Georgetown University — Spouse employment income. Period: 2024 annual disclosure.
+DLA Piper — Historical spouse Douglas Emhoff partner, not Harris partner. Period: Historical spouse role; 2017 appointment announcement and Georgetown account of prior private practice in 2021.
+Willkie Farr & Gallagher LLP — Spouse Douglas Emhoff joined as partner after Harris vice presidency. Period: January 27, 2025 announcement.
+Evidence and qualifications: https://prisonrecords.github.io/Players/Kamala%20Harris/index.html
+
+Gary Johnson — Additional national candidate
+Cannabis Sativa, Inc. — President/CEO/director; 509,558 shares or 3.4% in July 2014. Period: July 2014; resigned CEO/director effective December 31, 2015.
+Kush — Director from February 2014; became Cannabis Sativa subsidiary. Period: 2014.
+Medican Enterprises, Inc. — Directorship reported in Cannabis Sativa filing. Period: July 2014.
+Gary Johnson 2012, Inc. — Principal campaign committee; separate from commercial companies. Period: 2012 campaign; November 2016 repayment announcement.
+Evidence and qualifications: https://prisonrecords.github.io/Players/Gary%20Johnson/index.html
+
+Jill Stein — Additional national candidate
+Jill Stein for President — Authorized committee subject to public-matching-fund audit. Period: 2016 campaign; 2021 final determination; 2023 appellate ruling; 2024 cert denial.
+Evidence and qualifications: https://prisonrecords.github.io/Players/Jill%20Stein/index.html
+
+Ralph Nader — Additional national candidate
+Nader 2000 Primary Committee, Inc. — Principal campaign committee. Period: 2000 campaign; audit approved November 14, 2002.
+Evidence and qualifications: https://prisonrecords.github.io/Players/Ralph%20Nader/index.html
+
+Jo Jorgensen — Additional national candidate
+DigiTech, Inc. — Co-founder. Period: Historical role; dates not stated in primary profile.
+Clemson University — Principal lecturer; employer. Period: Faculty profile checked December 2026.
+Evidence and qualifications: https://prisonrecords.github.io/Players/Jo%20Jorgensen/index.html
+
+Robert F. Kennedy Jr. — Supplemental person
+Kennedy & Madonna, LLP — Partner; final distribution corrected to October 2024. Period: Amended February 1, 2025 ethics agreement.
+WisnerBaum — Case-referral contingency fees. Period: January 21 / February 1, 2025 agreement.
+Morgan & Morgan, P.A. — Of Counsel and referral agreement. Period: January 2025 agreement.
+J W Howard Attorneys — Salaried attorney then unpaid Of Counsel. Period: December 2024 / January 2025.
+WKP Ventures LLC — Former position; no continuing financial interest reported. Period: Resigned September 2024.
+GridBright Inc. — Former position; shares through 1986 trust. Period: Resigned March 2022; 2025 disclosure.
+Robert F. Kennedy, Jr. 1986 Trust — Vehicle holding GridBright shares. Period: 2025 ethics agreement.
+Skyhorse Publishing Inc. — Consulting and publishing agreements; royalties/advances. Period: January 2025 agreement.
+Children's Health Defense — Former board chair/chief legal counsel. Period: Resigned December 2024.
+Evidence and qualifications: https://prisonrecords.github.io/Players/Robert%20F.%20Kennedy%20Jr/index.html
+
+Bill Clinton — Major-party nominee
+WJC LLC — Income vehicle distributing reported income to Bill Clinton, identified in spouse's candidate disclosure. Period: Disclosed May 2015
+Laureate Education, Inc. — Contracted honorary chancellor of its international university network; not shown as owner. Period: Five-year contract commencing 2010
+Bill, Hillary & Chelsea Clinton Foundation — Founder/family governance connection; distinct from personal income LLCs. Period: 2016 IRS return identifies entity; roles must be separately dated
+The Clinton Family Foundation — President reported in 2018 IRS return, Attachment 9; separate charity. Period: Tax year 2018
+Clinton Health Access Initiative, Inc. — Board member named in organization statement. Period: April 2015
+Evidence and qualifications: https://prisonrecords.github.io/Players/Bill%20Clinton/Election-cycle%20financial%20record/index.html
+
+Hillary Clinton — Major-party nominee
+ZFS Holdings, LLC — Single member; speech and Hard Choices book-income pass-through. Period: March 2013 through May 2015 disclosure
+Bill, Hillary & Chelsea Clinton Foundation — Director in candidate disclosure. Period: September 2013–April 2015
+The Clinton Family Foundation — Secretary/treasurer reported in IRS return. Period: Tax year 2018
+Evidence and qualifications: https://prisonrecords.github.io/Players/Hillary%20Clinton/Election-cycle%20financial%20record/index.html
+
+Chelsea Clinton — Supplemental person
+Metrodora Ventures — Co-founder and partner per IAC issuer biography. Period: IAC 2026 filing
+IAC Inc. — Director since September 2011, including predecessor entities before June 2020. Period: September 2011 through 2026 filing
+Expedia Group, Inc. — Director. Period: March 2017 through 2026 IAC filing
+Clover Health Investments, Corp. — Former director and committee member; resigned effective October 31, 2025. Period: Ended October 31, 2025
+HiddenLight Productions Limited — Board member per IAC issuer biography. Period: IAC 2026 filing
+Bill, Hillary & Chelsea Clinton Foundation — Vice-chair. Period: March 2013 through 2026 IAC filing
+Clinton Health Access Initiative, Inc. — Board member since September 2011; vice-chair since January 2022 per IAC filing. Period: 2011/2022 through 2026 filing
+The Clinton Family Foundation — Director listed in IRS return. Period: Tax year 2018
+Evidence and qualifications: https://prisonrecords.github.io/Players/Chelsea%20Clinton/index.html
+
+George W. Bush — Major-party nominee
+Harken Energy Corporation — Historical director; issuer lists November 19, 1993 resignation report and stock-financing related-party entries. Period: Pre-presidency; resigned November 1993
+GWB Rangers Corporation — Ownership disposition generated losses reported in White House tax-release summary. Period: 2001 tax return released April 2002
+Evidence and qualifications: https://prisonrecords.github.io/Players/George%20W.%20Bush/Election-cycle%20financial%20record/index.html
+
+Barack Obama — Major-party nominee
+Higher Ground Productions — Barack and Michelle Obama established entity for Netflix production agreement. Period: Announced May 21, 2018, after presidency
+Evidence and qualifications: https://prisonrecords.github.io/Players/Barack%20Obama/Election-cycle%20financial%20record/index.html
+
+Joe Biden — Major-party nominee
+CelticCapri Corp — President from February 2017; speaking/writing entity described as dormant except potential royalties. Period: Annual disclosure filed May 2024 covering 2023
+Giacoppa Corp — Spouse's speaking/writing corporation, disclosed among spouse assets; attach to Jill Biden rather than infer Joe owns it. Period: 2023 assets in May 2024 filing
+Evidence and qualifications: https://prisonrecords.github.io/Players/Joe%20Biden/Election-cycle%20financial%20record/index.html
+
+Donald Trump — Major-party nominee
+DJT Holdings LLC — 99% Revocable Trust; 1% DJT Holdings Managing Member LLC in disclosed structure. Period: June 2025 annual disclosure
+DJT Holdings Managing Member LLC — Wholly owned by Donald J. Trump Revocable Trust; holds 1% in DJT Holdings LLC. Period: June 2025 disclosure
+CIC Digital LLC — Wholly owned by Revocable Trust; NFT licensing vehicle. Period: June 2025 disclosure
+CIC Ventures LLC — Wholly owned by Revocable Trust; separate licensing/publishing arrangements. Period: June 2025 disclosure
+DT Marks Defi LLC — Reported 75% membership interest in WLF Holdco LLC; this is an entity-level stake, not a direct personal stake of Donald Trump or a token-revenue percentage. Period: Reported in June 13, 2025 annual disclosure; not asserted current ownership
+WLF Holdco LLC — Holds sole membership interest in World Liberty Financial, Inc.; 75% DT Marks Defi and 25% third parties in filing. Period: Reported in June 13, 2025 annual disclosure; not asserted current ownership
+World Liberty Financial, Inc. — WLF Holdco membership; underlying protocol/platform and token-sale income line. Period: Reported in June 13, 2025 annual disclosure; underlying-asset description separately references December 31, 2024
+DT Marks Oman LLC — Foreign brand-license entity. Period: June 2025 disclosure
+DT Marks KSA LLC — Foreign brand-license entity; source describes the referenced license location as Dubai, UAE. Period: June 2025 disclosure
+The Trump Corporation — Trump business defendant in corporate tax prosecution. Period: Convicted December 2022; sentenced January 13, 2023
+The Trump Payroll Corp. — Separate Trump business defendant in corporate tax prosecution. Period: Convicted December 2022; sentenced January 13, 2023
+Donald J. Trump Foundation — Namesake foundation at issue in 2019 misuse litigation and dissolution. Period: 2019 disposition and December 10, 2019 payment report
+Evidence and qualifications: https://prisonrecords.github.io/Players/Donald%20Trump/Election-cycle%20financial%20record/index.html
+
+Larry Silverstein — Supplemental person
+World Trade Center Properties LLC — Indirect parent; not itself net lessee according to 2017 opinion. Period: Historical WTC leases and 2017 court opinion; specific changes must retain dates.
+1 World Trade Center LLC — Historical net lessee; ownership changes require time labels. Period: Historical WTC leases and 2017 court opinion; specific changes must retain dates.
+2 World Trade Center LLC — Net-lease SPV. Period: Historical WTC leases and 2017 court opinion; specific changes must retain dates.
+3 World Trade Center LLC — Formerly 5 World Trade Center LLC. Period: Historical WTC leases and 2017 court opinion; specific changes must retain dates.
+4 World Trade Center LLC — Net-lease SPV. Period: Historical WTC leases and 2017 court opinion; specific changes must retain dates.
+7 World Trade Center Company, LP — Tower 7 caption name and abbreviated body name; exact historical registry match not separately checked. Period: Historical WTC leases and 2017 court opinion; specific changes must retain dates.
+Evidence and qualifications: https://prisonrecords.github.io/Players/Larry%20Silverstein/index.html
+
+RELATED IRAN-CONTRA OPERATORS AND COMPANIES
+Reagan administration policy/NSC operations; George H. W. Bush was vice president. These are not established president-owned entities.
+Lake Resources Inc. — Albert Hakim principal shareholder; Swiss bank receiving account for Enterprise funds Corporate guilty plea for unlawful diversion of $16.2 million U.S. arms-sale proceeds (Established May 1985; guilty plea November 21, 1989).
+Stanford Technology Trading Group International (STTGI) — Founded/controlled by Richard Secord and Albert Hakim; Secord president/Hakim chair Walsh financial reconstruction identifies operator-control relationship (Founded 1983; Enterprise operations 1985-1986).
+Compagnie de Services Fiduciaire (CSF) — Controlled by Willard Zucker; financial management of Enterprise assets Walsh describes corporate/account formation and management (1985-1986 operations).
+Defex S.A. (Liberia) — Created through CSF for Secord and Hakim; similar name used to disguise arms mark-ups. Walsh traced more than $3 million through its Swiss bank account and described concealment of profits. (July 1985–August 1986).
+Albert Hakim — Pleaded guilty November 21, 1989 to misdemeanor supplementing Oliver North's government salary; Lake's felony plea is separate.
+Richard V. Secord — Pleaded guilty November 8, 1989 to felony false statements to Congress about gratuities to North.
+Oliver L. North — NSC operational figure; his three convictions were vacated over immunized-testimony contamination. Do not present them as standing convictions.
+John M. Poindexter — National security adviser; five convictions likewise vacated. Do not present them as standing convictions.
+Willard Zucker — CSF financial manager described by Walsh; no criminal conviction established in this review.
+Walsh found no credible evidence Reagan violated a criminal statute and no credible evidence Reagan or Bush knew the diversion. The report nevertheless documents their policy support and briefings. Keep these propositions together. Walsh also described efforts to obscure the 1985 arms sales and belated document production that impaired the investigation. The absence of charges did not establish that all conduct was proper.
+Evidence: https://prisonrecords.github.io/Players/Ronald%20Reagan/Iran-Contra%20financial%20operators/index.html
+
+PRIORITY FINDINGS
+
+Iran-Contra / Lake Resources Inc. — Lake Resources pleaded guilty to unlawful diversion of $16.2 million in U.S. arms-sale proceeds. Albert Hakim and Richard Secord have separate guilty-plea records. North and Poindexter convictions were vacated. Walsh found no credible evidence Reagan or Bush knew the diversion.
+https://irp.fas.org/offdocs/walsh/chap_10.htm
+https://irp.fas.org/offdocs/walsh/chap_09.htm
+https://www.archives.gov/research/investigations/walsh.html
+https://irp.fas.org/offdocs/walsh/part_ix.htm
+
+Trump companies and foundation — The Trump Corporation and The Trump Payroll Corp. received felony convictions and January 2023 sentences totaling $1.61 million. The Foundation matter separately involved misuse admissions and $2 million court-ordered damages. These outcomes attach to their identified parties and cases.
+https://manhattanda.org/d-a-bragg-trump-corporation-trump-payroll-corp-sentenced-to-pay-maximum-fines-under-law-following-felony-trial-conviction/
+https://ag.ny.gov/press-release/2019/donald-j-trump-pays-court-ordered-2-million-illegally-using-trump-foundation
+
+Perot Systems / USPS — GAO found inadequate sole-source justification and weak cost, termination and shared-savings safeguards. The Federal Circuit later vacated the procurement board ruling for lack of jurisdiction, without deciding the merits.
+https://www.gao.gov/products/t-ggd-88-50
+https://law.justia.com/cases/federal/appellate-courts/F2/857/1444/114655/
+
+John McCain / Keating intervention — The committee criticized poor judgment in intervening with regulators. Its vice-chair reported that linkage between official actions and contributions was not established for the four other senators and institutional action was unwarranted.
+https://www.ethics.senate.gov/wp-content/uploads/2026/07/f2eb14e3-1123-48eb-9334-8c4717102a6e-2003-senate-ethics-manual.pdf
+https://www.govinfo.gov/content/pkg/GPO-CRECB-1991-pt22/pdf/GPO-CRECB-1991-pt22-5-2.pdf
+
+Gary Johnson and Jill Stein campaign committees — Johnson 2012 repaid $333,874.75 including interest following disallowed expenses/ineligible matching-contribution findings. Stein received a $175,272 repayment order sustained on judicial review. These are campaign-fund cases, separate from their commercial interests.
+https://www.fec.gov/updates/public-funding-repayment-for-2012-gary-johnson-presidential-campaign/
+https://www.fec.gov/legal-resources/court-cases/stein-v-fec-21-1213/
+
+Bob Dole / Alston & Bird / Mer — Dole signed a three-month $500,000 firm engagement with Mer, which had been retained by the DRC. The agreement describes advisory services and does not anticipate direct U.S. government advocacy for the DRC. Personal receipt of the entire fee is not established.
+https://efile.fara.gov/docs/5549-Exhibit-AB-20170510-18.pdf
+
+PATTERN ASSESSMENT
+Public office and private financial roles recur across parties and outcomes. The roster contains business founders, investment managers, lawyers, authors, directors and household wealth. Bush, Dole, Mondale, Gore, Kerry and others show transitions between public office and private roles. The presence of these roles warrants tracing dates and counterparties; it does not by itself establish improper exchange.
+The legal vehicle changes; LLC is not the common denominator. Corporations, LLPs, limited partnerships, trusts, campaign committees and charities all appear. Genuine misuse is best located at a named transaction or adjudicated entity, as in Lake Resources or the Trump Foundation, rather than inferred from a legal suffix.
+Timing changes what a connection can explain. Romney’s 2001 ownership chains, Obama’s May 2018 Higher Ground announcement, Chelsea Clinton’s 2025 Clover resignation and Trump’s June 2025 disclosure each describe different periods. A post-office venture cannot automatically be used as a contemporaneous in-office holding.
+The strongest repeatable tests concern power, money and participation together. For each proposed conflict, require a dated financial interest, a particular government decision, the identified recipient, and evidence of the official’s participation. Then reconcile company revenue, public outlays and personal distributions. An award ceiling or company sale is not a personal receipt.
+Negative and contrary cases are part of the comparison. Dukakis’s academic and public-board career differs from Perot’s contractor ownership. Reagan’s trust arrangements and Kerry’s documented ethics response matter. Obama’s 2016 BOP reduction, Biden’s 2021 DOJ nonrenewal order and Trump’s 2025 revocation show consequential policy differences.
+This is a complete major-party roster, with a selected financial-record review. All 17 major-party nominees are covered. Their lifetime holdings, campaign donors, clients and government decisions have not been exhaustively enumerated. Unequal historical disclosure access and selected-case research prevent a defensible corruption rate, party ranking or causal estimate from this dataset.
+
+The full source-linked map: https://prisonrecords.github.io/Map/presidential-elections/index.html

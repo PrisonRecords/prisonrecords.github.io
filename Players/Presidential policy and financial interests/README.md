@@ -73,3 +73,9 @@ Federal incarceration expanded after public concern about drug abuse declined. [
 - [Carlyle ownership and government revenue](https://prisonrecords.github.io/Players/George%20H.%20W.%20Bush/Carlyle%20ownership%20and%20government%20revenue/index.html)
 - [Wartime spending and corporate accountability](https://prisonrecords.github.io/Players/George%20W.%20Bush/Wartime%20spending%20and%20corporate%20accountability/index.html)
 - [Paulson and the 2008 rescue](https://prisonrecords.github.io/Players/George%20W.%20Bush/Paulson%20and%20the%202008%20rescue/index.html)
+
+## Election-map amendment · December 9, 2026
+
+- [Election nominees and financial interests](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/Election%20nominees%20and%20financial%20interests/index.html)
+
+[Compare all elections and financial records](https://prisonrecords.github.io/Map/presidential-elections/index.html)

@@ -54,3 +54,10 @@ The historical record connects sentencing expansion, capacity pressure and promo
 - [Florida and correctional property finance](https://prisonrecords.github.io/Players/Ronald%20Reagan/Florida%20and%20correctional%20property%20finance/index.html)
 
 [Presidential comparison](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+## Election-map amendment · December 9, 2026
+
+- [Election-cycle financial record](https://prisonrecords.github.io/Players/Ronald%20Reagan/Election-cycle%20financial%20record/index.html)
+- [Iran-Contra financial operators](https://prisonrecords.github.io/Players/Ronald%20Reagan/Iran-Contra%20financial%20operators/index.html)
+
+[Compare all elections and financial records](https://prisonrecords.github.io/Map/presidential-elections/index.html)

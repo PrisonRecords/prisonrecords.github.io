@@ -39,3 +39,9 @@ No finding that the president's personal holdings benefited from a specific awar
 - [Donald Rumsfeld financial interests](https://prisonrecords.github.io/Players/George%20W.%20Bush/Donald%20Rumsfeld%20financial%20interests/index.html)
 - [Wartime spending and corporate accountability](https://prisonrecords.github.io/Players/George%20W.%20Bush/Wartime%20spending%20and%20corporate%20accountability/index.html)
 - [Paulson and the 2008 rescue](https://prisonrecords.github.io/Players/George%20W.%20Bush/Paulson%20and%20the%202008%20rescue/index.html)
+
+## Election-map amendment · December 9, 2026
+
+- [Election-cycle financial record](https://prisonrecords.github.io/Players/George%20W.%20Bush/Election-cycle%20financial%20record/index.html)
+
+[Compare all elections and financial records](https://prisonrecords.github.io/Map/presidential-elections/index.html)

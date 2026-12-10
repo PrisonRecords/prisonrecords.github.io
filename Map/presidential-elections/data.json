@@ -1,0 +1,2817 @@
+{
+  "as_of": "2026-12-09",
+  "major_party_nominees": 17,
+  "additional_threshold_nominees": 7,
+  "supplemental_profiles": 3,
+  "elections": [
+    {
+      "year": 1980,
+      "winner": "Ronald Reagan",
+      "major_party_loser": "Jimmy Carter",
+      "additional_at_least_one_percent": [
+        "John B. Anderson",
+        "Ed Clark"
+      ],
+      "source_url": "https://www.archives.gov/electoral-college/1980",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/1980",
+        "https://www.fec.gov/resources/news_releases/1980/19801231_ElectionResults.pdf"
+      ],
+      "cohort_appearances": [
+        {
+          "name": "John B. Anderson",
+          "party_labels": [
+            "Independent"
+          ],
+          "national_popular_vote_percent": 6.61,
+          "meets_one_percent_in_this_cycle": true,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/news_releases/1980/19801231_ElectionResults.pdf"
+          ]
+        },
+        {
+          "name": "Ed Clark",
+          "party_labels": [
+            "Libertarian"
+          ],
+          "national_popular_vote_percent": 1.06,
+          "meets_one_percent_in_this_cycle": true,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/news_releases/1980/19801231_ElectionResults.pdf"
+          ]
+        }
+      ],
+      "graph_view": "Presidential election | 1980"
+    },
+    {
+      "year": 1984,
+      "winner": "Ronald Reagan",
+      "major_party_loser": "Walter Mondale",
+      "additional_at_least_one_percent": [],
+      "source_url": "https://www.archives.gov/electoral-college/1984",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/1984"
+      ],
+      "cohort_appearances": [],
+      "graph_view": "Presidential election | 1984"
+    },
+    {
+      "year": 1988,
+      "winner": "George H. W. Bush",
+      "major_party_loser": "Michael Dukakis",
+      "additional_at_least_one_percent": [],
+      "source_url": "https://www.archives.gov/electoral-college/1988",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/1988"
+      ],
+      "cohort_appearances": [],
+      "graph_view": "Presidential election | 1988"
+    },
+    {
+      "year": 1992,
+      "winner": "Bill Clinton",
+      "major_party_loser": "George H. W. Bush",
+      "additional_at_least_one_percent": [
+        "H. Ross Perot"
+      ],
+      "source_url": "https://www.archives.gov/electoral-college/1992",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/1992",
+        "https://www.fec.gov/resources/cms-content/documents/federalelections92.pdf"
+      ],
+      "cohort_appearances": [
+        {
+          "name": "H. Ross Perot",
+          "party_labels": [
+            "Independent"
+          ],
+          "national_popular_vote_percent": 18.91,
+          "meets_one_percent_in_this_cycle": true,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/federalelections92.pdf"
+          ]
+        }
+      ],
+      "graph_view": "Presidential election | 1992"
+    },
+    {
+      "year": 1996,
+      "winner": "Bill Clinton",
+      "major_party_loser": "Bob Dole",
+      "additional_at_least_one_percent": [
+        "H. Ross Perot"
+      ],
+      "source_url": "https://www.archives.gov/electoral-college/1996",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/1996",
+        "https://www.fec.gov/resources/cms-content/documents/1996POPULARVOTESUMMARY_nOhmtpP.pdf"
+      ],
+      "cohort_appearances": [
+        {
+          "name": "H. Ross Perot",
+          "party_labels": [
+            "Reform"
+          ],
+          "national_popular_vote_percent": 8.4,
+          "meets_one_percent_in_this_cycle": true,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/1996POPULARVOTESUMMARY_nOhmtpP.pdf"
+          ]
+        },
+        {
+          "name": "Ralph Nader",
+          "party_labels": [
+            "Green"
+          ],
+          "national_popular_vote_percent": 0.71,
+          "meets_one_percent_in_this_cycle": false,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/1996POPULARVOTESUMMARY_nOhmtpP.pdf"
+          ]
+        }
+      ],
+      "graph_view": "Presidential election | 1996"
+    },
+    {
+      "year": 2000,
+      "winner": "George W. Bush",
+      "major_party_loser": "Al Gore",
+      "additional_at_least_one_percent": [
+        "Ralph Nader"
+      ],
+      "source_url": "https://www.archives.gov/electoral-college/2000",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/2000",
+        "https://www.fec.gov/resources/cms-content/documents/federalelections00.pdf"
+      ],
+      "cohort_appearances": [
+        {
+          "name": "Ralph Nader",
+          "party_labels": [
+            "Green"
+          ],
+          "national_popular_vote_percent": 2.74,
+          "meets_one_percent_in_this_cycle": true,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/federalelections00.pdf"
+          ]
+        }
+      ],
+      "graph_view": "Presidential election | 2000"
+    },
+    {
+      "year": 2004,
+      "winner": "George W. Bush",
+      "major_party_loser": "John Kerry",
+      "additional_at_least_one_percent": [],
+      "source_url": "https://www.archives.gov/electoral-college/2004",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/2004",
+        "https://www.fec.gov/resources/cms-content/documents/federalelections2004.pdf"
+      ],
+      "cohort_appearances": [
+        {
+          "name": "Ralph Nader",
+          "party_labels": [
+            "Reform",
+            "Populist",
+            "Independent"
+          ],
+          "national_popular_vote_percent": 0.38,
+          "meets_one_percent_in_this_cycle": false,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/federalelections2004.pdf"
+          ]
+        }
+      ],
+      "graph_view": "Presidential election | 2004"
+    },
+    {
+      "year": 2008,
+      "winner": "Barack Obama",
+      "major_party_loser": "John McCain",
+      "additional_at_least_one_percent": [],
+      "source_url": "https://www.archives.gov/electoral-college/2008",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/2008",
+        "https://www.fec.gov/resources/cms-content/documents/federalelections2008.pdf"
+      ],
+      "cohort_appearances": [
+        {
+          "name": "Ralph Nader",
+          "party_labels": [
+            "Independent",
+            "Peace and Freedom"
+          ],
+          "national_popular_vote_percent": 0.56,
+          "meets_one_percent_in_this_cycle": false,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/federalelections2008.pdf"
+          ]
+        }
+      ],
+      "graph_view": "Presidential election | 2008"
+    },
+    {
+      "year": 2012,
+      "winner": "Barack Obama",
+      "major_party_loser": "Mitt Romney",
+      "additional_at_least_one_percent": [],
+      "source_url": "https://www.archives.gov/electoral-college/2012",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/2012",
+        "https://www.fec.gov/resources/cms-content/documents/2012pres.pdf"
+      ],
+      "cohort_appearances": [
+        {
+          "name": "Gary Johnson",
+          "party_labels": [
+            "Libertarian",
+            "Independent"
+          ],
+          "national_popular_vote_percent": 0.99,
+          "meets_one_percent_in_this_cycle": false,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/2012pres.pdf"
+          ]
+        },
+        {
+          "name": "Jill Stein",
+          "party_labels": [
+            "Green",
+            "Pacific Green",
+            "Mountain",
+            "Independent"
+          ],
+          "national_popular_vote_percent": 0.36,
+          "meets_one_percent_in_this_cycle": false,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/2012pres.pdf"
+          ]
+        }
+      ],
+      "graph_view": "Presidential election | 2012"
+    },
+    {
+      "year": 2016,
+      "winner": "Donald Trump",
+      "major_party_loser": "Hillary Clinton",
+      "additional_at_least_one_percent": [
+        "Gary Johnson",
+        "Jill Stein"
+      ],
+      "source_url": "https://www.archives.gov/electoral-college/2016",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/2016",
+        "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf"
+      ],
+      "cohort_appearances": [
+        {
+          "name": "Gary Johnson",
+          "party_labels": [
+            "Libertarian",
+            "Independence",
+            "Independent"
+          ],
+          "national_popular_vote_percent": 3.28,
+          "meets_one_percent_in_this_cycle": true,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf"
+          ]
+        },
+        {
+          "name": "Jill Stein",
+          "party_labels": [
+            "Green",
+            "Mountain",
+            "Progressive",
+            "Independent"
+          ],
+          "national_popular_vote_percent": 1.07,
+          "meets_one_percent_in_this_cycle": true,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf"
+          ]
+        }
+      ],
+      "graph_view": "Presidential election | 2016"
+    },
+    {
+      "year": 2020,
+      "winner": "Joe Biden",
+      "major_party_loser": "Donald Trump",
+      "additional_at_least_one_percent": [
+        "Jo Jorgensen"
+      ],
+      "source_url": "https://www.archives.gov/electoral-college/2020",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/2020",
+        "https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf"
+      ],
+      "cohort_appearances": [
+        {
+          "name": "Jo Jorgensen",
+          "party_labels": [
+            "Libertarian",
+            "Independent"
+          ],
+          "national_popular_vote_percent": 1.18,
+          "meets_one_percent_in_this_cycle": true,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf"
+          ]
+        }
+      ],
+      "graph_view": "Presidential election | 2020"
+    },
+    {
+      "year": 2024,
+      "winner": "Donald Trump",
+      "major_party_loser": "Kamala Harris",
+      "additional_at_least_one_percent": [],
+      "source_url": "https://www.archives.gov/electoral-college/2024",
+      "all_source_urls": [
+        "https://www.archives.gov/electoral-college/2024",
+        "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf"
+      ],
+      "cohort_appearances": [
+        {
+          "name": "Jill Stein",
+          "party_labels": [
+            "Green"
+          ],
+          "national_popular_vote_percent": 0.56,
+          "meets_one_percent_in_this_cycle": false,
+          "cohort_inclusion": "At least 1% in one or more elections during 1980–2024",
+          "source_urls": [
+            "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf"
+          ]
+        }
+      ],
+      "graph_view": "Presidential election | 2024"
+    }
+  ],
+  "people": [
+    {
+      "name": "Jimmy Carter",
+      "cycles": [
+        {
+          "year": 1980,
+          "result": "major-party loser"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Carter's Warehouse",
+          "legal_form": "Family agribusiness; historical partnership form requires original entity instrument",
+          "relationship": "Family ownership interest; operations delegated to trustee during presidency",
+          "period": "Managed family business from 1953; trustee arrangement from 1977",
+          "finding": "NPS documents the business and Charles Kirbo's trusteeship. Carter's August 4, 1980 press conference expressly described the arrangement as not legally a blind trust; do not equate it with asset divestiture. White House's October 16, 1979 statement says the Curran investigation found no campaign/warehouse fund diversion.",
+          "status": "Documented relationship and investigation; White House's account of favorable findings is an interested-party statement, not a substitute for the full report",
+          "source_urls": [
+            "https://www.nps.gov/jica/planyourvisit/the-mighty-peanut.htm",
+            "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-970",
+            "https://www.presidency.ucsb.edu/documents/carter-family-peanut-warehouse-white-house-statement-the-findings-special-investigation"
+          ]
+        }
+      ],
+      "summary": "Include the 1980 defeated incumbent at the Reagan-era boundary. Financial holdings, trusteeship, and investigation are documented; do not label Carter convicted or the trust a complete divestiture.",
+      "gaps": [
+        "Full Curran report's old Carter Library URL was inaccessible; archival locator: Office of Staff Secretary, Presidential Files, 10/16/79 [1], container 135, SSO_148878_135_04.pdf.",
+        "Original warehouse partnership and Carter Farms charter/ownership instruments not retrieved.",
+        "Carter Farms Inc. appears in contemporary reporting; original charter and ownership instruments remain unretrieved."
+      ],
+      "id": "election-person-jimmy-carter",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Jimmy Carter",
+      "graph_id": "election-person-jimmy-carter",
+      "graph_view": "Presidential record | Jimmy Carter"
+    },
+    {
+      "name": "Ronald Reagan",
+      "cycles": [
+        {
+          "year": 1980,
+          "result": "winner"
+        },
+        {
+          "year": 1984,
+          "result": "winner"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Presidential blind trust",
+          "legal_form": "Trust, not LLC",
+          "relationship": "Personal assets managed by independent trustee Raymond J. Armstrong",
+          "period": "Announced January 30, 1981",
+          "finding": "Official announcement says investments were converted to cash except ranch and personal residence; trust form and trustee approved by Office of Government Ethics.",
+          "status": "Documented asset-management control; not evidence of misuse",
+          "source_urls": [
+            "https://www.reaganlibrary.gov/archives/speech/nominations-and-announcements-january-30-1981"
+          ]
+        },
+        {
+          "name": "Starwood Corp.",
+          "legal_form": "Corporation; investment firm named in contemporaneous announcement",
+          "relationship": "Trustee Armstrong was president of this firm; no Reagan ownership established",
+          "period": "January 30, 1981",
+          "finding": "This is the firm identified by the Reagan announcement; name similarity does not establish identity with any later Starwood company.",
+          "status": "Documented trustee affiliation",
+          "source_urls": [
+            "https://www.reaganlibrary.gov/archives/speech/nominations-and-announcements-january-30-1981"
+          ]
+        },
+        {
+          "name": "General Electric",
+          "legal_form": "Corporate employer/sponsor; historical General Electric company",
+          "relationship": "Television host, performer and corporate promotional work before presidency",
+          "period": "1950s-early 1960s; archive audiovisual material covers 1954-1957",
+          "finding": "Reagan Library audiovisual catalogue documents GE Theater appearances and commercials.",
+          "status": "Documented employment/sponsorship context; no ownership or misconduct inferred",
+          "source_urls": [
+            "https://www.reaganlibrary.gov/archives/video/general-electric-theater-audiovisual-collection-1954-1957"
+          ]
+        }
+      ],
+      "summary": "Presidential winner in 1980 and 1984. Iran-Contra operators belong in a separate supplemental case, not among Reagan-owned companies.",
+      "gaps": [
+        "Trust holdings and later transactions were not exhaustively reconstructed.",
+        "Do not use policy responsibility as a substitute for proof that Reagan owned an operator's company or knew the diversion; see supplemental Iran-Contra case."
+      ],
+      "id": "election-person-ronald-reagan",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Ronald Reagan/Election-cycle financial record",
+      "graph_id": "election-person-ronald-reagan",
+      "graph_view": "Presidential record | Ronald Reagan"
+    },
+    {
+      "name": "George H. W. Bush",
+      "cycles": [
+        {
+          "year": 1988,
+          "result": "winner"
+        },
+        {
+          "year": 1992,
+          "result": "major-party loser"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Bush-Overbey Oil Development Company",
+          "legal_form": "Royalty/oil business; exact original form unresolved",
+          "relationship": "Co-founder with John Overbey",
+          "period": "1951",
+          "finding": "NARA museum biography identifies this founding relationship.",
+          "status": "Documented pre-office business",
+          "source_urls": [
+            "https://reagan.artifacts.archives.gov/people/935/george-bush/objects",
+            "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers"
+          ]
+        },
+        {
+          "name": "Zapata Petroleum Corporation",
+          "legal_form": "Corporation",
+          "relationship": "Co-founder with Overbey and Hugh/Bill Liedtke",
+          "period": "1953",
+          "finding": "Presidential archive biography confirms co-founding; later successor histories must not be treated as continuous Bush ownership.",
+          "status": "Documented pre-office business",
+          "source_urls": [
+            "https://reagan.artifacts.archives.gov/people/935/george-bush/objects"
+          ]
+        },
+        {
+          "name": "Zapata Off-Shore Company",
+          "legal_form": "Historical oil company; original charter not retrieved",
+          "relationship": "Co-founder and president",
+          "period": "From 1954; Zapata split 1959; archival oil files through 1966",
+          "finding": "Bush Library documents business/presidential role; this establishes business history, not covert or criminal use.",
+          "status": "Documented pre-office business",
+          "source_urls": [
+            "https://www.bush41library.gov/taking-risks",
+            "https://reagan.artifacts.archives.gov/people/935/george-bush/objects",
+            "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers"
+          ]
+        },
+        {
+          "name": "The Carlyle Group / Asia advisory role",
+          "legal_form": "Investment group; exact contracting/advisory legal entity not identified here",
+          "relationship": "Post-presidential adviser/speaker; not demonstrated control of each portfolio company",
+          "period": "Adviser from 1998 to October 2003, according to contemporary reporting; original appointment and compensation record outstanding.",
+          "finding": "Carlyle advisory role is corroborated by contemporary reporting. Do not substitute today's corporate form for the historical employer or infer direct ownership of defense portfolio assets.",
+          "status": "Corroborated association; primary appointment/compensation document gap",
+          "source_urls": [
+            "https://publicintegrity.org/national-security/investing-in-war/"
+          ]
+        }
+      ],
+      "summary": "1988 winner and 1992 defeated incumbent. Oil-company founding, later advisory affiliation, and vice-presidential policy role are distinct relationship categories.",
+      "gaps": [
+        "Historical Carlyle contract entity, fees and holdings not verified in primary source.",
+        "Personal asset dispositions across public-office dates require filings.",
+        "Iran-Contra policy/knowledge findings are separately qualified in supplemental case."
+      ],
+      "id": "election-person-george-h-w-bush",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/George H. W. Bush/Election-cycle financial record",
+      "graph_id": "election-person-george-h-w-bush",
+      "graph_view": "Presidential record | George H. W. Bush"
+    },
+    {
+      "name": "Walter Mondale",
+      "cycles": [
+        {
+          "year": 1984,
+          "result": "major-party loser"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Winston & Strawn",
+          "legal_form": "Law firm; current LLP form must not automatically be backdated",
+          "relationship": "Post-vice-presidential law practice",
+          "period": "After 1981 and before joining Dorsey in 1987; precise start/end unresolved",
+          "finding": "Dorsey's employer biography confirms prior practice here.",
+          "status": "Documented professional association",
+          "source_urls": [
+            "https://www.dorsey.com/newsresources/news/press-releases/2021/04/remembering-walter-mondale"
+          ]
+        },
+        {
+          "name": "Dorsey & Whitney LLP",
+          "legal_form": "LLP currently; historical legal-form changes unresearched",
+          "relationship": "Partner, then senior counsel, then retired partner",
+          "period": "Partner September 1987-1993; returned partner December 1996; senior counsel 2004; retired partner late 2015",
+          "finding": "Employer account describes Asia expansion and client development. Ambassador-to-Japan service 1993-1996 interrupted firm work. He did not return as senior counsel in 1996; that title started 2004.",
+          "status": "Documented professional and client-access role; no wrongdoing shown by this source",
+          "source_urls": [
+            "https://www.dorsey.com/newsresources/news/press-releases/2021/04/remembering-walter-mondale"
+          ]
+        }
+      ],
+      "summary": "1984 losing nominee. Useful example of public-service/private-law practice transitions; clients are not thereby personally owned entities.",
+      "gaps": [
+        "No exhaustive financial disclosure, law-firm client or partnership-capital audit performed.",
+        "No supported nominee-owned suspect LLC established by these reviewed records."
+      ],
+      "id": "election-person-walter-mondale",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Walter Mondale",
+      "graph_id": "election-person-walter-mondale",
+      "graph_view": "Presidential record | Walter Mondale"
+    },
+    {
+      "name": "Michael Dukakis",
+      "cycles": [
+        {
+          "year": 1988,
+          "result": "major-party loser"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Northeastern University",
+          "legal_form": "University; not candidate-owned LLC",
+          "relationship": "Political science professor / professor emeritus",
+          "period": "Post-governorship career; current employer biography reviewed",
+          "finding": "Institutional biography documents academic role.",
+          "status": "Documented employment context",
+          "source_urls": [
+            "https://cssh.northeastern.edu/faculty/michael-dukakis/"
+          ]
+        },
+        {
+          "name": "Amtrak / National Railroad Passenger Corporation",
+          "legal_form": "Federal railroad corporation; public-board role",
+          "relationship": "Amtrak Reform Board vice-chair",
+          "period": "1998-2003",
+          "finding": "Northeastern biography and government board-history report document service. This is a governing role, not private ownership.",
+          "status": "Documented public-board service",
+          "source_urls": [
+            "https://cssh.northeastern.edu/faculty/michael-dukakis/",
+            "https://www.govinfo.gov/content/pkg/GOVPUB-TD-PURL-gpo27433/pdf/GOVPUB-TD-PURL-gpo27433.pdf"
+          ]
+        }
+      ],
+      "summary": "1988 losing nominee. Academic and public-board career is relevant comparison evidence against a claim that all candidates followed the same private-contracting pathway.",
+      "gaps": [
+        "No exhaustive assets or nonprofit-board audit; absence from reviewed sources is not a finding of zero companies."
+      ],
+      "id": "election-person-michael-dukakis",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Michael Dukakis",
+      "graph_id": "election-person-michael-dukakis",
+      "graph_view": "Presidential record | Michael Dukakis"
+    },
+    {
+      "name": "Bob Dole",
+      "cycles": [
+        {
+          "year": 1996,
+          "result": "major-party loser"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Alston & Bird LLP",
+          "legal_form": "Limited liability partnership, not LLC",
+          "relationship": "Firm member / special counsel; responsible attorney on Mer engagement",
+          "period": "2003-2021; Mer engagement April 19, 2017",
+          "finding": "Employer confirms tenure. FARA registration 5549 contains Dole-signed engagement with Mer for a $500,000 three-month firm fee.",
+          "status": "Documented paid professional/foreign-policy advisory role; fee is firm's, not established personal income",
+          "source_urls": [
+            "https://www.alston.com/en/insights/news/2024/11/alston-bird-remembers-bob-dole",
+            "https://dolearchives.ku.edu/research/topic/senator-bob-dole/biography",
+            "https://efile.fara.gov/docs/5549-Exhibit-AB-20170510-18.pdf"
+          ]
+        },
+        {
+          "name": "Mer Security and Communication Systems, Ltd.",
+          "legal_form": "Israeli corporation, according to FARA Exhibit A",
+          "relationship": "Foreign principal/client of Alston & Bird; Dole responsible attorney",
+          "period": "April 19, 2017 agreement; May 10, 2017 registration filing",
+          "finding": "Filing identifies Mer as a Mer Group subsidiary retained by Democratic Republic of Congo. Agreement covers strategy, policy and registration advice; says direct advocacy for DRC before US government not anticipated.",
+          "status": "Documented indirect DRC advisory chain; not Dole ownership, bribery finding or proof that every proposed service occurred",
+          "source_urls": [
+            "https://efile.fara.gov/docs/5549-Exhibit-AB-20170510-18.pdf"
+          ]
+        }
+      ],
+      "summary": "1996 losing nominee. A specific former-official-to-law-firm-to-foreign-client chain is documentable. Distinguish disclosed representation from adjudicated wrongdoing.",
+      "gaps": [
+        "Original FARA Taiwan engagement/activity filings not retrieved; secondary reporting alone should not establish detailed contact list.",
+        "Bob Dole Enterprises Inc. appears in secondary material but original registration not retrieved; not included as verified entity here.",
+        "No adjudicated FARA breach established by the reviewed records."
+      ],
+      "id": "election-person-bob-dole",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Bob Dole",
+      "graph_id": "election-person-bob-dole",
+      "graph_view": "Presidential record | Bob Dole"
+    },
+    {
+      "name": "John B. Anderson",
+      "cycles": [
+        {
+          "year": 1980,
+          "result": "non-major-party candidate"
+        }
+      ],
+      "entities": [
+        {
+          "name": "FairVote",
+          "legal_form": "Electoral-reform nonprofit organization; exact historical charter name not audited",
+          "relationship": "Founding advisory-board chair; board chair",
+          "period": "Founding-era 1992 onward; board chair 1996-2008",
+          "finding": "Organization documents Anderson's role, alongside university teaching.",
+          "status": "Documented civic affiliation; no nominee-owned company or misuse inferred",
+          "source_urls": [
+            "https://fairvote.org/fairvote_celebrates_john_b_anderson/",
+            "https://archive3.fairvote.org/who-we-are/staff-and-leadership/board-of-directors/john-b-anderson"
+          ]
+        }
+      ],
+      "summary": "1980 independent nominee, qualifying under the 1% rule. Former Republican member of Congress; independent candidacy must not be mislabeled major-party nominee.",
+      "gaps": [
+        "Personal holdings and historical law practice not exhaustively audited."
+      ],
+      "id": "election-person-john-b-anderson",
+      "cohort": "Additional national candidate",
+      "profile_path": "Players/John B. Anderson",
+      "graph_id": "election-person-john-b-anderson",
+      "graph_view": "Presidential record | John B. Anderson"
+    },
+    {
+      "name": "Ed Clark",
+      "cycles": [
+        {
+          "year": 1980,
+          "result": "non-major-party candidate"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Atlantic Richfield / ARCO",
+          "legal_form": "Oil company; corporate employer, exact historical charter not separately audited",
+          "relationship": "Antitrust attorney, not verified controlling owner",
+          "period": "Contemporaneous profile June 1990; also reported during 1980 candidacy",
+          "finding": "Dartmouth alumni profile documents employment and 1980 Libertarian candidacy.",
+          "status": "Documented employment/industry link; no wrongdoing inferred",
+          "source_urls": [
+            "https://archive.dartmouthalumnimagazine.com/article/1990/6/1/the-campaigner-for-less-government"
+          ]
+        }
+      ],
+      "summary": "1980 Libertarian nominee, 1.06% per contemporaneous university profile and FEC results. David Koch was the running mate, not the presidential nominee.",
+      "gaps": [
+        "No personal equity/LLC register or employment contract obtained.",
+        "Koch Industries relationship belongs to a separately sourced David Koch node if extending to running mates; it does not establish Clark ownership."
+      ],
+      "id": "election-person-ed-clark",
+      "cohort": "Additional national candidate",
+      "profile_path": "Players/Ed Clark",
+      "graph_id": "election-person-ed-clark",
+      "graph_view": "Presidential record | Ed Clark"
+    },
+    {
+      "name": "H. Ross Perot",
+      "cycles": [
+        {
+          "year": 1992,
+          "result": "non-major-party candidate"
+        },
+        {
+          "year": 1996,
+          "result": "non-major-party candidate"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Electronic Data Systems Corporation (EDS)",
+          "legal_form": "Corporation",
+          "relationship": "Founder; left following GM buyout before presidential campaigns",
+          "period": "Founded 1962; GM acquisition 1984; departure December 1986",
+          "finding": "Perot biography documents exit before 1992. GAO documents Medicare data-processing subcontracts with Texas Blue Shield beginning 1966.",
+          "status": "Documented founder/government-market history; not proof of continuing campaign-era control",
+          "source_urls": [
+            "https://www.rossperot.com/timeline",
+            "https://www.rossperot.com/life-story/entrepreneur-extraordinaire",
+            "https://www.gao.gov/assets/b-164031%284%29-093357.pdf"
+          ]
+        },
+        {
+          "name": "Perot Systems Corporation",
+          "legal_form": "Texas corporation 1988; reincorporatedDelaware December 18, 1995",
+          "relationship": "Founder and chairman; Ross Perot Jr. separately identified as president/CEO in 2003",
+          "period": "Founded 1988; relevant 1988 USPS contract and FY2003 10-K filed March 15, 2004",
+          "finding": "GAO criticized USPS sole-source award and contractual safeguards. Federal Circuit later vacated GSBCA voiding for lack of jurisdiction, expressly without reaching merits.",
+          "status": "Documented procurement criticism plus essential procedural correction; no personal criminal finding",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/894253/000095013404003521/d13456e10vk.htm",
+            "https://www.gao.gov/products/t-ggd-88-50",
+            "https://www.gao.gov/assets/t-ggd-88-50.pdf",
+            "https://law.justia.com/cases/federal/appellate-courts/F2/857/1444/114655/"
+          ]
+        },
+        {
+          "name": "HWGA, Ltd.",
+          "legal_form": "Partnership",
+          "relationship": "Perot managing general partner; partnership held 31,705,000 Perot Systems shares",
+          "period": "December 31, 2003 snapshot",
+          "finding": "SEC filing says Perot controlled roughly 28% of voting stock primarily through HWGA.",
+          "status": "Documented control vehicle, not finding of misuse",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/894253/000095013404003521/d13456e10vk.htm"
+          ]
+        },
+        {
+          "name": "Perot Services Company, LLC",
+          "legal_form": "LLC",
+          "relationship": "Owned and controlled by Ross Perot; subtenant under September 18, 2002 agreement with PSC Management Limited Partnership, within the Perot Systems group.",
+          "period": "2002 agreement disclosed in 2003 annual report",
+          "finding": "Approximately $0.4 million annual rent under disclosed related-party sublease; filing says audit committee reviewed and approved it.",
+          "status": "Verified LLC and related-party transaction; no misconduct determination",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/894253/000095013404003521/d13456e10vk.htm"
+          ]
+        },
+        {
+          "name": "Perot Systems Family Corporation",
+          "legal_form": "Corporation",
+          "relationship": "Licensor with Ross Perot of Perot/Perot Systems names",
+          "period": "1988 agreement discussed in 2003 annual report",
+          "finding": "Royalty-free name license disclosed.",
+          "status": "Documented brand-rights entity; not evidence of siphoned royalty income",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/894253/000095013404003521/d13456e10vk.htm"
+          ]
+        },
+        {
+          "name": "PSC Management Limited Partnership",
+          "legal_form": "Limited partnership",
+          "relationship": "Perot Systems group sublessor in agreement with Ross Perot-owned Perot Services Company, LLC; no direct personal ownership percentage established.",
+          "period": "September 18, 2002 agreement, exhibit 10.28 in 2003 annual report.",
+          "finding": "Documented related-party contract counterparty.",
+          "status": "documented_contract_counterparty",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/894253/000095013404003521/d13456e10vk.htm"
+          ]
+        }
+      ],
+      "summary": "Consequential independent/Reform nominee 1992/1996. Strongest new audit link is 1988 USPS contract. Preserve corporate dates and separate father from son, particularly Hillwood Enterprise L.P., controlled by Ross Jr.",
+      "gaps": [
+        "Later USPS contract performance and ultimate financial outcome not reconstructed.",
+        "All personal subsidiaries/holding vehicles not exhaustively audited.",
+        "California-energy litigation appears in SEC disclosures; avoid publishing allegations before tracing all subsequent dispositions."
+      ],
+      "id": "election-person-h-ross-perot",
+      "cohort": "Additional national candidate",
+      "profile_path": "Players/H. Ross Perot",
+      "graph_id": "election-person-h-ross-perot",
+      "graph_view": "Presidential record | H. Ross Perot"
+    },
+    {
+      "name": "Al Gore",
+      "cycles": [
+        {
+          "year": 2000,
+          "result": "major-party loser"
+        }
+      ],
+      "classification": "Democratic general-election nominee; lost",
+      "summary": "Post-vice-presidency investment and media ventures, plus corporate board and partner roles.",
+      "gaps": [
+        "Do not treat the proposed Current IPO conversion as completed.",
+        "Do not collapse UK LLP and any separately registered US LLC.",
+        "Transaction-level public-money or WTC-insurance connection not established."
+      ],
+      "entities": [
+        {
+          "name": "Generation Investment Management LLP",
+          "legal_form": "UK limited liability partnership; OC307600",
+          "relationship": "Founding partner and chairman.",
+          "period": "Established 2004; issuer leadership page checked December 2026.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "G1",
+            "G2"
+          ],
+          "source_urls": [
+            "https://find-and-update.company-information.service.gov.uk/company/OC307600",
+            "https://www.generationim.com/our-firm/our-leadership/"
+          ]
+        },
+        {
+          "name": "Current Media, LLC",
+          "legal_form": "Delaware LLC",
+          "relationship": "Co-founder and executive chairman; formerly INdTV Holdings, LLC / INdTV, LLC.",
+          "period": "September 2002 role; January 2008 SEC filing.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "G4"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1424470/000104746908000572/a2182152zs-1.htm"
+          ]
+        },
+        {
+          "name": "Apple Inc.",
+          "legal_form": "Corporation",
+          "relationship": "Director; separate from owning or controlling Apple.",
+          "period": "Director since 2003, documented in 2023 proxy; Generation now describes past board role.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "G2",
+            "G3"
+          ],
+          "source_urls": [
+            "https://www.generationim.com/our-firm/our-leadership/",
+            "https://www.sec.gov/Archives/edgar/data/320193/000130817923000019/laap2023_def14a.htm"
+          ]
+        },
+        {
+          "name": "Kleiner Perkins Caufield & Byers",
+          "legal_form": "Firm/brand; exact contracting partnership unresolved",
+          "relationship": "Partner role; not ownership of every portfolio company.",
+          "period": "Since November 2007 according to 2023 Apple proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "G2",
+            "G3"
+          ],
+          "source_urls": [
+            "https://www.generationim.com/our-firm/our-leadership/",
+            "https://www.sec.gov/Archives/edgar/data/320193/000130817923000019/laap2023_def14a.htm"
+          ]
+        }
+      ],
+      "id": "election-person-al-gore",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Al Gore",
+      "graph_id": "election-person-al-gore",
+      "graph_view": "Presidential record | Al Gore"
+    },
+    {
+      "name": "John Kerry",
+      "cycles": [
+        {
+          "year": 2004,
+          "result": "major-party loser"
+        }
+      ],
+      "classification": "Democratic general-election nominee; lost",
+      "summary": "Documented finance advisory roles and spouse-trust conflict review; State reported divestments and recusals in 2021.",
+      "gaps": [
+        "Historical Climate Finance Partners ownership percentage surfaced in secondary Form ADV aggregation but underlying historical filing not recovered.",
+        "Retrieve full 2021 disclosure for exact compensation counterparties and amounts.",
+        "State letter is the agency explanation, not an independent forensic audit."
+      ],
+      "entities": [
+        {
+          "name": "Climate Finance Partners LLC",
+          "legal_form": "LLC; CRD 306077 / SEC 801-117593",
+          "relationship": "Advisory-board chairman; SEC verifies exact LLC identity.",
+          "period": "September 2020 issuer material; listed former affiliation in May 2021.",
+          "finding": "State described specific-party recusal for former affiliation.",
+          "status": "verified_role_and_ethics_response",
+          "source_keys": [
+            "K1",
+            "K2",
+            "K3"
+          ],
+          "source_urls": [
+            "https://adviserinfo.sec.gov/firm/summary/306077",
+            "https://kfafunds.com/resources/presentation/2020_09_30_krbn_presentation.pdf",
+            "https://www.grassley.senate.gov/imo/media/doc/state_dept_to_grassley_kerry_conflicts_dated_5-11_recd_5-20.pdf"
+          ]
+        },
+        {
+          "name": "Bank of America",
+          "legal_form": "Corporate brand; exact employing subsidiary unresolved",
+          "relationship": "Prior affiliation covered by specific-party recusal.",
+          "period": "May 11, 2021 State letter.",
+          "finding": "Recusal described by State.",
+          "status": "verified_affiliation",
+          "source_keys": [
+            "K3"
+          ],
+          "source_urls": [
+            "https://www.grassley.senate.gov/imo/media/doc/state_dept_to_grassley_kerry_conflicts_dated_5-11_recd_5-20.pdf"
+          ]
+        },
+        {
+          "name": "The Rise Fund",
+          "legal_form": "Brand/fund family; exact legal fund or adviser unresolved",
+          "relationship": "Prior affiliation covered by specific-party recusal.",
+          "period": "May 11, 2021 State letter.",
+          "finding": "Recusal described by State.",
+          "status": "verified_affiliation",
+          "source_keys": [
+            "K3"
+          ],
+          "source_urls": [
+            "https://www.grassley.senate.gov/imo/media/doc/state_dept_to_grassley_kerry_conflicts_dated_5-11_recd_5-20.pdf"
+          ]
+        },
+        {
+          "name": "Vietnam Sustainable Energy Corp.",
+          "legal_form": "Corporation as named in State letter; registry identifier unresolved",
+          "relationship": "Prior affiliation covered by specific-party recusal.",
+          "period": "May 11, 2021 State letter.",
+          "finding": "Recusal described by State.",
+          "status": "verified_affiliation",
+          "source_keys": [
+            "K3"
+          ],
+          "source_urls": [
+            "https://www.grassley.senate.gov/imo/media/doc/state_dept_to_grassley_kerry_conflicts_dated_5-11_recd_5-20.pdf"
+          ]
+        },
+        {
+          "name": "World War Zero",
+          "legal_form": "Organization; legal form unresolved in reviewed record",
+          "relationship": "Prior affiliation covered by specific-party recusal.",
+          "period": "May 11, 2021 State letter.",
+          "finding": "Recusal described by State.",
+          "status": "verified_affiliation",
+          "source_keys": [
+            "K3"
+          ],
+          "source_urls": [
+            "https://www.grassley.senate.gov/imo/media/doc/state_dept_to_grassley_kerry_conflicts_dated_5-11_recd_5-20.pdf"
+          ]
+        },
+        {
+          "name": "Teresa Heinz family trust established 1991",
+          "legal_form": "Trust; exact legal title not stated",
+          "relationship": "Spouse beneficiary; Kerry neither beneficiary nor trustee according to State.",
+          "period": "May 11, 2021 agency explanation.",
+          "finding": "State reported trust stock account closed and identified potential-conflict assets divested.",
+          "status": "verified_spouse_connection_and_agency_response",
+          "source_keys": [
+            "K3"
+          ],
+          "source_urls": [
+            "https://www.grassley.senate.gov/imo/media/doc/state_dept_to_grassley_kerry_conflicts_dated_5-11_recd_5-20.pdf"
+          ]
+        }
+      ],
+      "id": "election-person-john-kerry",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/John Kerry",
+      "graph_id": "election-person-john-kerry",
+      "graph_view": "Presidential record | John Kerry"
+    },
+    {
+      "name": "John McCain",
+      "cycles": [
+        {
+          "year": 2008,
+          "result": "major-party loser"
+        }
+      ],
+      "classification": "Republican general-election nominee; lost",
+      "summary": "Keating regulatory-intervention criticism is distinct from spouse/family Hensley ownership.",
+      "gaps": [
+        "Standalone February 27, 1991 decision not retrieved; direct Senate sources now corroborate criticism and no-institutional-action outcome.",
+        "Hensley application is from 2019, after John McCain died; do not transpose its percentages into 2008."
+      ],
+      "entities": [
+        {
+          "name": "Charles Keating Jr.",
+          "legal_form": "Person, not business entity",
+          "relationship": "Campaign-donor and regulatory-intervention connection.",
+          "period": "1987 intervention; 1991 Senate disposition.",
+          "finding": "Committee criticized poor judgment; vice chairman reported that linkage between official actions and contributions was not established and no institutional action was warranted.",
+          "status": "documented_criticism_with_limiting_outcome",
+          "source_keys": [
+            "M1",
+            "M2"
+          ],
+          "source_urls": [
+            "https://www.ethics.senate.gov/wp-content/uploads/2026/07/f2eb14e3-1123-48eb-9334-8c4717102a6e-2003-senate-ethics-manual.pdf",
+            "https://www.govinfo.gov/content/pkg/GPO-CRECB-1991-pt22/pdf/GPO-CRECB-1991-pt22-5-2.pdf"
+          ]
+        },
+        {
+          "name": "Lincoln Savings and Loan Association",
+          "legal_form": "Savings and loan association",
+          "relationship": "Keating-controlled institution involved in regulator meetings; not McCain-owned.",
+          "period": "1987–1991 matter.",
+          "finding": "Committee criticized poor judgment; vice chairman reported that linkage between official actions and contributions was not established and no institutional action was warranted.",
+          "status": "documented_regulatory_intervention",
+          "source_keys": [
+            "M1",
+            "M2"
+          ],
+          "source_urls": [
+            "https://www.ethics.senate.gov/wp-content/uploads/2026/07/f2eb14e3-1123-48eb-9334-8c4717102a6e-2003-senate-ethics-manual.pdf",
+            "https://www.govinfo.gov/content/pkg/GPO-CRECB-1991-pt22/pdf/GPO-CRECB-1991-pt22-5-2.pdf"
+          ]
+        },
+        {
+          "name": "Hensley & Company",
+          "legal_form": "Arizona corporation; 00806091; DBA Hensley Beverage Company",
+          "relationship": "Spouse/family business, not proved personal ownership by John.",
+          "period": "2019 liquor-control application.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "M3"
+          ],
+          "source_urls": [
+            "https://d3n9y02raazwpg.cloudfront.net/pvaz/692f6fdb-c49f-44b0-a6f1-08cca5d1f11c-6a8166d0-122f-41d8-84b3-3d77400f6f1e-1578330507.pdf"
+          ]
+        },
+        {
+          "name": "Cindy Hensley McCain Family Trust",
+          "legal_form": "Trust",
+          "relationship": "Hensley shareholder 20.16%; Cindy trustee and chair/director.",
+          "period": "2019 application.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "M3"
+          ],
+          "source_urls": [
+            "https://d3n9y02raazwpg.cloudfront.net/pvaz/692f6fdb-c49f-44b0-a6f1-08cca5d1f11c-6a8166d0-122f-41d8-84b3-3d77400f6f1e-1578330507.pdf"
+          ]
+        },
+        {
+          "name": "Andrew & Lucy McCain Family Trust",
+          "legal_form": "Trust",
+          "relationship": "Hensley shareholder 14.53%; Andrew trustee and officer.",
+          "period": "2019 application.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "M3"
+          ],
+          "source_urls": [
+            "https://d3n9y02raazwpg.cloudfront.net/pvaz/692f6fdb-c49f-44b0-a6f1-08cca5d1f11c-6a8166d0-122f-41d8-84b3-3d77400f6f1e-1578330507.pdf"
+          ]
+        }
+      ],
+      "id": "election-person-john-mccain",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/John McCain",
+      "graph_id": "election-person-john-mccain",
+      "graph_view": "Presidential record | John McCain"
+    },
+    {
+      "name": "Mitt Romney",
+      "cycles": [
+        {
+          "year": 2012,
+          "result": "major-party loser"
+        }
+      ],
+      "classification": "Republican general-election nominee; lost",
+      "summary": "SEC filings establish formal historical ownership and fund chains. Daily operating management must be tested separately.",
+      "gaps": [
+        "2001 is not a current or 2012 ownership snapshot.",
+        "Operational retirement, legal ownership and distributions are separate facts.",
+        "Do not normalize conflicting naming in different issuers without original organizational documents."
+      ],
+      "entities": [
+        {
+          "name": "Bain Capital, Inc.",
+          "legal_form": "Delaware corporation",
+          "relationship": "Wholly owned by Romney; managing partner of identified BCIP vehicles.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "Bain Capital Fund VI, L.P.",
+          "legal_form": "Limited partnership",
+          "relationship": "Holdings through general-partner chain disclosed in ChipPAC proxy.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "Bain Capital Partners VI, L.P.",
+          "legal_form": "Limited partnership",
+          "relationship": "General partner of Fund VI; general partner is Bain Capital Investors VI, Inc.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "Bain Capital Investors VI, Inc.",
+          "legal_form": "Delaware corporation",
+          "relationship": "Wholly owned by Romney; general partner of Partners VI, L.P.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "BCIP Associates II",
+          "legal_form": "Partnership; suffix not provided",
+          "relationship": "Managing partner is Romney-owned Bain Capital, Inc.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "BCIP Associates II-B",
+          "legal_form": "Partnership; suffix not provided",
+          "relationship": "Managing partner is Romney-owned Bain Capital, Inc.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "BCIP Associates II-C",
+          "legal_form": "Partnership; suffix not provided",
+          "relationship": "Managing partner is Romney-owned Bain Capital, Inc.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "BCIP Trust Associates II, L.P.",
+          "legal_form": "Limited partnership",
+          "relationship": "General partner is Romney-owned Bain Capital, Inc.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "BCIP Trust Associates II-B",
+          "legal_form": "Partnership; suffix not provided",
+          "relationship": "General partner is Romney-owned Bain Capital, Inc.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "Sankaty High Yield Asset Partners, L.P.",
+          "legal_form": "Limited partnership",
+          "relationship": "General partner is Sankaty High Yield Asset Investors, LLC.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "Sankaty High Yield Asset Investors, LLC",
+          "legal_form": "LLC",
+          "relationship": "Managing member is Sankaty High Yield Asset Investors, Ltd.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "Sankaty High Yield Asset Investors, Ltd.",
+          "legal_form": "Bermuda corporation",
+          "relationship": "Wholly owned by Romney; sits above LLC/LP chain.",
+          "period": "April 5, 2001 ownership snapshot in ChipPAC proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "Bain Capital CLEC Investors, LLC",
+          "legal_form": "LLC",
+          "relationship": "Investment vehicle disclosed in US LEC proxy; Bain Fund VI administrative member.",
+          "period": "2001 proxy.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R2"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1054290/000095016801500232/ddef14a.txt"
+          ]
+        },
+        {
+          "name": "Marriott International, Inc.",
+          "legal_form": "Corporation",
+          "relationship": "Board director; this does not establish corporate control.",
+          "period": "1993–2002, January 2009–January 2011, rejoined December 2012.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "R3"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1048286/000119312513143579/d445347ddef14a.htm"
+          ]
+        }
+      ],
+      "id": "election-person-mitt-romney",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Mitt Romney",
+      "graph_id": "election-person-mitt-romney",
+      "graph_view": "Presidential record | Mitt Romney"
+    },
+    {
+      "name": "Kamala Harris",
+      "cycles": [
+        {
+          "year": 2024,
+          "result": "major-party loser"
+        }
+      ],
+      "classification": "Democratic general-election nominee; lost",
+      "summary": "Trustee role, pensions and book royalties; law firms are spouse connections with separate dates.",
+      "gaps": [
+        "No personal operating LLC established by the reviewed annual disclosure.",
+        "DLA firm group has multiple legal entities; exact US partnership should be resolved before entity merge.",
+        "Annual 2024 filing covers 2023 financial information, not every subsequent change."
+      ],
+      "entities": [
+        {
+          "name": "The KDH/DCE Family Trust",
+          "legal_form": "Family trust",
+          "relationship": "Harris trustee.",
+          "period": "October 2017 onward as reported in 2024 annual disclosure.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "H1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/24EC0A672F738C2485258B1E007CE4F3/$FILE/Harris,%20Kamala%20D.%20%202024%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "Penguin Random House LLC",
+          "legal_form": "LLC",
+          "relationship": "Book-publishing counterparty through imprints; not disclosed Harris-owned company.",
+          "period": "2024 annual disclosure.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "H1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/24EC0A672F738C2485258B1E007CE4F3/$FILE/Harris,%20Kamala%20D.%20%202024%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "Chronicle Books LLC",
+          "legal_form": "LLC",
+          "relationship": "Book-publishing counterparty; not disclosed Harris-owned company.",
+          "period": "2024 annual disclosure.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "H1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/24EC0A672F738C2485258B1E007CE4F3/$FILE/Harris,%20Kamala%20D.%20%202024%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "Georgetown University",
+          "legal_form": "University",
+          "relationship": "Spouse employment income.",
+          "period": "2024 annual disclosure.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "H1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/24EC0A672F738C2485258B1E007CE4F3/$FILE/Harris,%20Kamala%20D.%20%202024%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "DLA Piper",
+          "legal_form": "Law firm group; exact entity unresolved",
+          "relationship": "Historical spouse Douglas Emhoff partner, not Harris partner.",
+          "period": "Historical spouse role; 2017 appointment announcement and Georgetown account of prior private practice in 2021.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "H1",
+            "H2"
+          ],
+          "source_urls": [
+            "https://www.law.georgetown.edu/news/distinguished-visitor-from-practice-douglas-emhoff-to-2021-graduates-be-ready-for-anything/",
+            "https://www.lawfuel.com/entertainment-attorney-douglas-emhoff-joins-dla-piper-venable/"
+          ]
+        },
+        {
+          "name": "Willkie Farr & Gallagher LLP",
+          "legal_form": "Limited liability partnership",
+          "relationship": "Spouse Douglas Emhoff joined as partner after Harris vice presidency.",
+          "period": "January 27, 2025 announcement.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "H3"
+          ],
+          "source_urls": [
+            "https://www.willkie.com/news/2025/01/willkie-welcomes-douglas-c-emhoff-as-partner"
+          ]
+        }
+      ],
+      "id": "election-person-kamala-harris",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Kamala Harris",
+      "graph_id": "election-person-kamala-harris",
+      "graph_view": "Presidential record | Kamala Harris"
+    },
+    {
+      "name": "Gary Johnson",
+      "cycles": [
+        {
+          "year": 2012,
+          "result": "non-major-party candidate"
+        },
+        {
+          "year": 2016,
+          "result": "non-major-party candidate"
+        }
+      ],
+      "classification": "Libertarian general-election nominee; lost",
+      "summary": "Corporate executive/shareholder lane and campaign public-funding compliance lane are independently documented.",
+      "gaps": [
+        "Historical business holdings do not establish current ownership.",
+        "No evidence connects campaign repayment to Cannabis Sativa corporate funds."
+      ],
+      "entities": [
+        {
+          "name": "Cannabis Sativa, Inc.",
+          "legal_form": "Nevada corporation",
+          "relationship": "President/CEO/director; 509,558 shares or 3.4% in July 2014.",
+          "period": "July 2014; resigned CEO/director effective December 31, 2015.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "J1",
+            "J2"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1360442/000144586614000836/cannabis8k07032014.htm",
+            "https://www.sec.gov/Archives/edgar/data/1360442/000144586616001500/cannabis8k01072016.htm"
+          ]
+        },
+        {
+          "name": "Kush",
+          "legal_form": "Nevada corporation; no suffix in cited filing",
+          "relationship": "Director from February 2014; became Cannabis Sativa subsidiary.",
+          "period": "2014.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "J1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1360442/000144586614000836/cannabis8k07032014.htm"
+          ]
+        },
+        {
+          "name": "Medican Enterprises, Inc.",
+          "legal_form": "Corporation",
+          "relationship": "Directorship reported in Cannabis Sativa filing.",
+          "period": "July 2014.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "J1"
+          ],
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1360442/000144586614000836/cannabis8k07032014.htm"
+          ]
+        },
+        {
+          "name": "Gary Johnson 2012, Inc.",
+          "legal_form": "Campaign corporation",
+          "relationship": "Principal campaign committee; separate from commercial companies.",
+          "period": "2012 campaign; November 2016 repayment announcement.",
+          "finding": "FEC total repayment determination $333,441 for non-qualified expenses/ineligible matching contributions; final repayment $333,874.75 including interest.",
+          "status": "documented_administrative_finding_and_repayment",
+          "source_keys": [
+            "J3"
+          ],
+          "source_urls": [
+            "https://www.fec.gov/updates/public-funding-repayment-for-2012-gary-johnson-presidential-campaign/"
+          ]
+        }
+      ],
+      "id": "election-person-gary-johnson",
+      "cohort": "Additional national candidate",
+      "profile_path": "Players/Gary Johnson",
+      "graph_id": "election-person-gary-johnson",
+      "graph_view": "Presidential record | Gary Johnson"
+    },
+    {
+      "name": "Jill Stein",
+      "cycles": [
+        {
+          "year": 2012,
+          "result": "non-major-party candidate"
+        },
+        {
+          "year": 2016,
+          "result": "non-major-party candidate"
+        },
+        {
+          "year": 2024,
+          "result": "non-major-party candidate"
+        }
+      ],
+      "classification": "Green general-election nominee; lost",
+      "summary": "Use FEC/court record for concrete campaign-finance finding; no controlled investment LLC established.",
+      "gaps": [
+        "Primary 2016/2024 financial disclosures not recovered.",
+        "Index-fund exposure is not ownership/control of every underlying operating company.",
+        "This finding is not a criminal conviction or finding of personal enrichment."
+      ],
+      "entities": [
+        {
+          "name": "Jill Stein for President",
+          "legal_form": "Campaign committee; LLC form not established",
+          "relationship": "Authorized committee subject to public-matching-fund audit.",
+          "period": "2016 campaign; 2021 final determination; 2023 appellate ruling; 2024 cert denial.",
+          "finding": "$175,272 repayment for surplus and funds beyond entitlement; petition for review denied July 21, 2023; Supreme Court review denied March 18, 2024.",
+          "status": "documented_administrative_finding_sustained_on_review",
+          "source_keys": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "source_urls": [
+            "https://www.fec.gov/updates/fec-approves-advisory-opinion-repayment-determination-and-campaign-guide/",
+            "https://www.fec.gov/resources/cms-content/documents/uscadc_opinion_07-21-23.pdf",
+            "https://www.fec.gov/legal-resources/court-cases/stein-v-fec-21-1213/"
+          ]
+        }
+      ],
+      "id": "election-person-jill-stein",
+      "cohort": "Additional national candidate",
+      "profile_path": "Players/Jill Stein",
+      "graph_id": "election-person-jill-stein",
+      "graph_view": "Presidential record | Jill Stein"
+    },
+    {
+      "name": "Ralph Nader",
+      "cycles": [
+        {
+          "year": 1996,
+          "result": "non-major-party candidate"
+        },
+        {
+          "year": 2000,
+          "result": "non-major-party candidate"
+        },
+        {
+          "year": 2004,
+          "result": "non-major-party candidate"
+        },
+        {
+          "year": 2008,
+          "result": "non-major-party candidate"
+        }
+      ],
+      "classification": "Green nominee 1996/2000; independent candidate 2004/2008; lost",
+      "summary": "Specific campaign audit includes a payable stale-check amount and an express no-excess-entitlement finding.",
+      "gaps": [
+        "Primary personal financial disclosures not recovered.",
+        "Nonprofit founder roles are not equity ownership.",
+        "Stale checks are not equivalent to disallowed campaign spending, embezzlement or an LLC scheme."
+      ],
+      "entities": [
+        {
+          "name": "Nader 2000 Primary Committee, Inc.",
+          "legal_form": "Campaign corporation",
+          "relationship": "Principal campaign committee.",
+          "period": "2000 campaign; audit approved November 14, 2002.",
+          "finding": "24 stale-dated checks totaling $11,398 payable to Treasury; audit found no matching funds beyond entitlement.",
+          "status": "documented_audit_finding_with_limiting_finding",
+          "source_keys": [
+            "N1"
+          ],
+          "source_urls": [
+            "https://www.fec.gov/resources/legal-resources/enforcement/audits/2000/p00-01-11.pdf"
+          ]
+        }
+      ],
+      "id": "election-person-ralph-nader",
+      "cohort": "Additional national candidate",
+      "profile_path": "Players/Ralph Nader",
+      "graph_id": "election-person-ralph-nader",
+      "graph_view": "Presidential record | Ralph Nader"
+    },
+    {
+      "name": "Jo Jorgensen",
+      "cycles": [
+        {
+          "year": 2020,
+          "result": "non-major-party candidate"
+        }
+      ],
+      "classification": "Libertarian general-election nominee; lost",
+      "summary": "Historical business co-founder and academic employer verified by university biography.",
+      "gaps": [
+        "Company jurisdiction, registration number, ownership dates and sale terms unresolved.",
+        "No candidate-specific misuse finding identified in reviewed sources."
+      ],
+      "entities": [
+        {
+          "name": "DigiTech, Inc.",
+          "legal_form": "Corporation per university biography; registry jurisdiction unresolved",
+          "relationship": "Co-founder.",
+          "period": "Historical role; dates not stated in primary profile.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "Q1"
+          ],
+          "source_urls": [
+            "https://www.clemson.edu/cbshs/about/profiles/index.html?userid=jjorgen"
+          ]
+        },
+        {
+          "name": "Clemson University",
+          "legal_form": "University",
+          "relationship": "Principal lecturer; employer.",
+          "period": "Faculty profile checked December 2026.",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "verified_relationship",
+          "source_keys": [
+            "Q1"
+          ],
+          "source_urls": [
+            "https://www.clemson.edu/cbshs/about/profiles/index.html?userid=jjorgen"
+          ]
+        }
+      ],
+      "id": "election-person-jo-jorgensen",
+      "cohort": "Additional national candidate",
+      "profile_path": "Players/Jo Jorgensen",
+      "graph_id": "election-person-jo-jorgensen",
+      "graph_view": "Presidential record | Jo Jorgensen"
+    },
+    {
+      "name": "Robert F. Kennedy Jr.",
+      "cycles": [
+        {
+          "year": 2024,
+          "result": "independent; active campaign withdrawn/suspended"
+        }
+      ],
+      "classification": "Supplemental independent candidate; withdrew/suspended active campaign August 23, 2024; not major-party general-election nominee",
+      "summary": "2025 nominee ethics record supplies commercial and nonprofit relationships with prospective mitigation commitments.",
+      "gaps": [
+        "Do not imply he was a major-party losing nominee.",
+        "Some ballot listings persisted after campaign withdrawal.",
+        "Completion of 2025 divestment and assignment commitments not verified in this pass."
+      ],
+      "entities": [
+        {
+          "name": "Kennedy & Madonna, LLP",
+          "legal_form": "Limited liability partnership",
+          "relationship": "Partner; final distribution corrected to October 2024.",
+          "period": "Amended February 1, 2025 ethics agreement.",
+          "finding": "Partnership termination and specific-party recusal commitments.",
+          "status": "disclosed_interest_with_ethics_commitment",
+          "source_keys": [
+            "F1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf"
+          ]
+        },
+        {
+          "name": "WisnerBaum",
+          "legal_form": "Law-firm brand; precise registered suffix unresolved",
+          "relationship": "Case-referral contingency fees.",
+          "period": "January 21 / February 1, 2025 agreement.",
+          "finding": "Assignment/resignation/recusal commitments; wildfire exceptions retained.",
+          "status": "disclosed_interest_with_ethics_commitment",
+          "source_keys": [
+            "F1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf"
+          ]
+        },
+        {
+          "name": "Morgan & Morgan, P.A.",
+          "legal_form": "Professional association",
+          "relationship": "Of Counsel and referral agreement.",
+          "period": "January 2025 agreement.",
+          "finding": "Termination commitment; no outstanding referral cases reported.",
+          "status": "disclosed_role_with_ethics_commitment",
+          "source_keys": [
+            "F1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf"
+          ]
+        },
+        {
+          "name": "J W Howard Attorneys",
+          "legal_form": "Law firm; exact legal form unresolved",
+          "relationship": "Salaried attorney then unpaid Of Counsel.",
+          "period": "December 2024 / January 2025.",
+          "finding": "Resignation and recusal commitments.",
+          "status": "disclosed_role_with_ethics_commitment",
+          "source_keys": [
+            "F1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf"
+          ]
+        },
+        {
+          "name": "WKP Ventures LLC",
+          "legal_form": "LLC",
+          "relationship": "Former position; no continuing financial interest reported.",
+          "period": "Resigned September 2024.",
+          "finding": "Recusal commitment.",
+          "status": "disclosed_former_role",
+          "source_keys": [
+            "F1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf"
+          ]
+        },
+        {
+          "name": "GridBright Inc.",
+          "legal_form": "Corporation",
+          "relationship": "Former position; shares through 1986 trust.",
+          "period": "Resigned March 2022; 2025 disclosure.",
+          "finding": "Divestment commitment within 90 days of confirmation.",
+          "status": "disclosed_interest_with_ethics_commitment",
+          "source_keys": [
+            "F1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf"
+          ]
+        },
+        {
+          "name": "Robert F. Kennedy, Jr. 1986 Trust",
+          "legal_form": "Trust",
+          "relationship": "Vehicle holding GridBright shares.",
+          "period": "2025 ethics agreement.",
+          "finding": "Divestment commitment for GridBright.",
+          "status": "disclosed_interest_with_ethics_commitment",
+          "source_keys": [
+            "F1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf"
+          ]
+        },
+        {
+          "name": "Skyhorse Publishing Inc.",
+          "legal_form": "Corporation",
+          "relationship": "Consulting and publishing agreements; royalties/advances.",
+          "period": "January 2025 agreement.",
+          "finding": "Consulting termination and conflict-management commitments.",
+          "status": "disclosed_counterparty_with_ethics_commitment",
+          "source_keys": [
+            "F1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf"
+          ]
+        },
+        {
+          "name": "Children's Health Defense",
+          "legal_form": "Nonprofit organization",
+          "relationship": "Former board chair/chief legal counsel.",
+          "period": "Resigned December 2024.",
+          "finding": "Specific-party recusal commitment.",
+          "status": "disclosed_former_role",
+          "source_keys": [
+            "F1"
+          ],
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf"
+          ]
+        }
+      ],
+      "classification_source_urls": [
+        "https://www.opn.ca6.uscourts.gov/opinions.pdf/24a0397n-06.pdf"
+      ],
+      "id": "election-person-robert-f-kennedy-jr",
+      "cohort": "Supplemental person",
+      "profile_path": "Players/Robert F. Kennedy Jr",
+      "native_profile_path": "Players/Robert F. Kennedy Jr.",
+      "graph_id": "EX-US-1feefe9e79d4",
+      "graph_view": "Presidential record | Robert F. Kennedy Jr."
+    },
+    {
+      "name": "Bill Clinton",
+      "cycles": [
+        {
+          "year": 1992,
+          "result": "winner"
+        },
+        {
+          "year": 1996,
+          "result": "winner"
+        }
+      ],
+      "entities": [
+        {
+          "name": "WJC LLC",
+          "legal_form": "LLC",
+          "relationship": "Income vehicle distributing reported income to Bill Clinton, identified in spouse's candidate disclosure.",
+          "period": "Disclosed May 2015",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://documents.theblackvault.com/documents/financial/Hillary-R-Clinton-2016Form278PresidentialCandidate.pdf"
+          ]
+        },
+        {
+          "name": "Laureate Education, Inc.",
+          "legal_form": "Corporation",
+          "relationship": "Contracted honorary chancellor of its international university network; not shown as owner.",
+          "period": "Five-year contract commencing 2010",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/912766/000104746917002108/a2231512z10-k.htm"
+          ]
+        },
+        {
+          "name": "Bill, Hillary & Chelsea Clinton Foundation",
+          "legal_form": "Nonprofit corporation; public charity; EIN 31-1580204",
+          "relationship": "Founder/family governance connection; distinct from personal income LLCs.",
+          "period": "2016 IRS return identifies entity; roles must be separately dated",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://apps.irs.gov/pub/epostcard/cor/311580204_201612_990_2018010915101411.pdf"
+          ]
+        },
+        {
+          "name": "The Clinton Family Foundation",
+          "legal_form": "Private foundation; Form 990-PF; EIN 30-0048438",
+          "relationship": "President reported in 2018 IRS return, Attachment 9; separate charity.",
+          "period": "Tax year 2018",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://apps.irs.gov/pub/epostcard/cor/300048438_201812_990PF_2019071116477750.pdf"
+          ]
+        },
+        {
+          "name": "Clinton Health Access Initiative, Inc.",
+          "legal_form": "Independent charitable nonprofit",
+          "relationship": "Board member named in organization statement.",
+          "period": "April 2015",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://www.clintonhealthaccess.org/uncategorized/donor-disclosure-policy-qa/"
+          ]
+        }
+      ],
+      "summary": "Keep personal consulting income, Laureate advisory role, public charity, private family foundation and CHAI as different relationships. No cited record here adjudicates misconduct at WJC.",
+      "gaps": [
+        "Current registry status of WJC not independently retrieved.",
+        "Laureate fee totals not verified by cited issuer filing.",
+        "Foundation governance is not personal ownership; do not infer donor transfers to the family."
+      ],
+      "id": "election-person-bill-clinton",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Bill Clinton/Election-cycle financial record",
+      "graph_id": "election-person-bill-clinton",
+      "graph_view": "Presidential record | Bill Clinton"
+    },
+    {
+      "name": "Hillary Clinton",
+      "cycles": [
+        {
+          "year": 2016,
+          "result": "major-party loser"
+        }
+      ],
+      "entities": [
+        {
+          "name": "ZFS Holdings, LLC",
+          "legal_form": "LLC",
+          "relationship": "Single member; speech and Hard Choices book-income pass-through.",
+          "period": "March 2013 through May 2015 disclosure",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://documents.theblackvault.com/documents/financial/Hillary-R-Clinton-2016Form278PresidentialCandidate.pdf"
+          ]
+        },
+        {
+          "name": "Bill, Hillary & Chelsea Clinton Foundation",
+          "legal_form": "Nonprofit corporation; public charity; EIN 31-1580204",
+          "relationship": "Director in candidate disclosure.",
+          "period": "September 2013–April 2015",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://documents.theblackvault.com/documents/financial/Hillary-R-Clinton-2016Form278PresidentialCandidate.pdf",
+            "https://apps.irs.gov/pub/epostcard/cor/311580204_201612_990_2018010915101411.pdf"
+          ]
+        },
+        {
+          "name": "The Clinton Family Foundation",
+          "legal_form": "Private foundation; Form 990-PF; EIN 30-0048438",
+          "relationship": "Secretary/treasurer reported in IRS return.",
+          "period": "Tax year 2018",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://apps.irs.gov/pub/epostcard/cor/300048438_201812_990PF_2019071116477750.pdf"
+          ]
+        }
+      ],
+      "summary": "ZFS is a real disclosed income LLC; charity offices are different roles. The mirrored PDF filename contains 2016 but the underlying report is the 2015 candidacy filing.",
+      "gaps": [
+        "Current ZFS registry/ownership not verified.",
+        "2008 primary campaign is not a general-election loser cycle."
+      ],
+      "id": "election-person-hillary-clinton",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Hillary Clinton/Election-cycle financial record",
+      "graph_id": "election-person-hillary-clinton",
+      "graph_view": "Presidential record | Hillary Clinton"
+    },
+    {
+      "name": "Chelsea Clinton",
+      "cycles": [],
+      "category": "family_adjacency_not_presidential_candidate",
+      "entities": [
+        {
+          "name": "Metrodora Ventures",
+          "legal_form": "Venture-capital firm; exact legal entity suffix unverified",
+          "relationship": "Co-founder and partner per IAC issuer biography.",
+          "period": "IAC 2026 filing",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1800227/000119312526138027/iac-20251231.htm"
+          ]
+        },
+        {
+          "name": "IAC Inc.",
+          "legal_form": "Corporation",
+          "relationship": "Director since September 2011, including predecessor entities before June 2020.",
+          "period": "September 2011 through 2026 filing",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1800227/000119312526138027/iac-20251231.htm"
+          ]
+        },
+        {
+          "name": "Expedia Group, Inc.",
+          "legal_form": "Corporation",
+          "relationship": "Director.",
+          "period": "March 2017 through 2026 IAC filing",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1800227/000119312526138027/iac-20251231.htm"
+          ]
+        },
+        {
+          "name": "Clover Health Investments, Corp.",
+          "legal_form": "Corporation",
+          "relationship": "Former director and committee member; resigned effective October 31, 2025.",
+          "period": "Ended October 31, 2025",
+          "finding": "Company says resignation was not caused by disagreement about operations, policies or practices.",
+          "status": "former_relationship",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1801170/000180117025000261/clov-20251031.htm"
+          ]
+        },
+        {
+          "name": "HiddenLight Productions Limited",
+          "legal_form": "Limited company",
+          "relationship": "Board member per IAC issuer biography.",
+          "period": "IAC 2026 filing",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1800227/000119312526138027/iac-20251231.htm"
+          ]
+        },
+        {
+          "name": "Bill, Hillary & Chelsea Clinton Foundation",
+          "legal_form": "Nonprofit corporation; public charity",
+          "relationship": "Vice-chair.",
+          "period": "March 2013 through 2026 IAC filing",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1800227/000119312526138027/iac-20251231.htm",
+            "https://apps.irs.gov/pub/epostcard/cor/311580204_201612_990_2018010915101411.pdf"
+          ]
+        },
+        {
+          "name": "Clinton Health Access Initiative, Inc.",
+          "legal_form": "Independent charitable nonprofit",
+          "relationship": "Board member since September 2011; vice-chair since January 2022 per IAC filing.",
+          "period": "2011/2022 through 2026 filing",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1800227/000119312526138027/iac-20251231.htm",
+            "https://www.clintonhealthaccess.org/uncategorized/donor-disclosure-policy-qa/"
+          ]
+        },
+        {
+          "name": "The Clinton Family Foundation",
+          "legal_form": "Private foundation; Form 990-PF; EIN 30-0048438",
+          "relationship": "Director listed in IRS return.",
+          "period": "Tax year 2018",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://apps.irs.gov/pub/epostcard/cor/300048438_201812_990PF_2019071116477750.pdf"
+          ]
+        }
+      ],
+      "summary": "Include all three Clintons, but Chelsea is a family/board/investment node, not an election nominee. Clover must be marked former.",
+      "gaps": [
+        "Metrodora fund, manager and beneficial-owner structure unverified.",
+        "HiddenLight registry ownership not audited.",
+        "Board membership does not establish ownership/control of all issuer subsidiaries."
+      ],
+      "id": "election-person-chelsea-clinton",
+      "cohort": "Supplemental person",
+      "profile_path": "Players/Chelsea Clinton",
+      "graph_id": "election-person-chelsea-clinton",
+      "graph_view": "Presidential record | Chelsea Clinton"
+    },
+    {
+      "name": "George W. Bush",
+      "cycles": [
+        {
+          "year": 2000,
+          "result": "winner"
+        },
+        {
+          "year": 2004,
+          "result": "winner"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Harken Energy Corporation",
+          "legal_form": "Corporation",
+          "relationship": "Historical director; issuer lists November 19, 1993 resignation report and stock-financing related-party entries.",
+          "period": "Pre-presidency; resigned November 1993",
+          "finding": "Issuer shows $180,375 stock-purchase loan balance settled through share surrender in 1993; not a personal criminal finding.",
+          "status": "historical_relationship",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/313478/0000950134-94-000289.txt"
+          ]
+        },
+        {
+          "name": "GWB Rangers Corporation",
+          "legal_form": "Corporation",
+          "relationship": "Ownership disposition generated losses reported in White House tax-release summary.",
+          "period": "2001 tax return released April 2002",
+          "finding": "Tax release documents disposition, not fraud.",
+          "status": "historical_relationship",
+          "source_urls": [
+            "https://georgewbush-whitehouse.archives.gov/news/releases/2002/04/20020412-6.html"
+          ]
+        }
+      ],
+      "summary": "Harken and Rangers belong in pre-presidency/business chronology. Do not substitute whole-franchise control or corruption claims for the cited relationships.",
+      "gaps": [
+        "Original SEC insider-trading closure letter not independently retrieved; secondary account says no enforcement and explicitly no blanket exoneration.",
+        "Rangers investment/sale profit figures and stadium-subsidy details not audited.",
+        "White House release states taxable income $711,453, not adjusted gross income."
+      ],
+      "id": "election-person-george-w-bush",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/George W. Bush/Election-cycle financial record",
+      "graph_id": "election-person-george-w-bush",
+      "graph_view": "Presidential record | George W. Bush"
+    },
+    {
+      "name": "Barack Obama",
+      "cycles": [
+        {
+          "year": 2008,
+          "result": "winner"
+        },
+        {
+          "year": 2012,
+          "result": "winner"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Higher Ground Productions",
+          "legal_form": "Production entity; LLC suffix not established by this source",
+          "relationship": "Barack and Michelle Obama established entity for Netflix production agreement.",
+          "period": "Announced May 21, 2018, after presidency",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://about.netflix.com/en/news/netflix-to-partner-with-barack-and-michelle-obama"
+          ]
+        }
+      ],
+      "summary": "Documented post-presidency media business; chronology prevents treating the announcement as an in-office interest.",
+      "gaps": [
+        "Legal suffix/jurisdiction and ownership percentages unverified.",
+        "Netflix announcement does not disclose deal value."
+      ],
+      "id": "election-person-barack-obama",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Barack Obama/Election-cycle financial record",
+      "graph_id": "election-person-barack-obama",
+      "graph_view": "Presidential record | Barack Obama"
+    },
+    {
+      "name": "Joe Biden",
+      "cycles": [
+        {
+          "year": 2020,
+          "result": "winner"
+        }
+      ],
+      "entities": [
+        {
+          "name": "CelticCapri Corp",
+          "legal_form": "S corporation, not LLC",
+          "relationship": "President from February 2017; speaking/writing entity described as dormant except potential royalties.",
+          "period": "Annual disclosure filed May 2024 covering 2023",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F19EEDB6A75522E785258B1E007CDCC6/%24FILE/Biden%2C%20Joseph%20R.%20%202024%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "Giacoppa Corp",
+          "legal_form": "S corporation, not LLC",
+          "relationship": "Spouse's speaking/writing corporation, disclosed among spouse assets; attach to Jill Biden rather than infer Joe owns it.",
+          "period": "2023 assets in May 2024 filing",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F19EEDB6A75522E785258B1E007CDCC6/%24FILE/Biden%2C%20Joseph%20R.%20%202024%20Annual%20278.pdf"
+          ]
+        }
+      ],
+      "summary": "Correct both entity forms and distinguish spouse business from candidate-owned business. Do not merge with Hunter Biden entities by family name.",
+      "gaps": [
+        "Current corporate status after presidency not audited.",
+        "Tax-avoidance accusations are not established by the disclosure; no legal conclusion offered."
+      ],
+      "id": "election-person-joe-biden",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Joe Biden/Election-cycle financial record",
+      "graph_id": "election-person-joe-biden",
+      "graph_view": "Presidential record | Joe Biden"
+    },
+    {
+      "name": "Donald Trump",
+      "cycles": [
+        {
+          "year": 2016,
+          "result": "winner"
+        },
+        {
+          "year": 2020,
+          "result": "major-party loser"
+        },
+        {
+          "year": 2024,
+          "result": "winner"
+        }
+      ],
+      "entities": [
+        {
+          "name": "DJT Holdings LLC",
+          "legal_form": "LLC",
+          "relationship": "99% Revocable Trust; 1% DJT Holdings Managing Member LLC in disclosed structure.",
+          "period": "June 2025 annual disclosure",
+          "finding": "Also named in civil-fraud litigation; 2025 appellate disposition vacated monetary disgorgement and otherwise affirmed; further appeals evidenced November 2026.",
+          "status": "disclosed_and_civil_finding_with_appeal_qualification",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf",
+            "https://www.nycourts.gov/reporter/3dseries/2025/2025_04756.shtml",
+            "https://www.nycourts.gov/reporter/current/motions/2026/2026_81506.shtml"
+          ]
+        },
+        {
+          "name": "DJT Holdings Managing Member LLC",
+          "legal_form": "LLC",
+          "relationship": "Wholly owned by Donald J. Trump Revocable Trust; holds 1% in DJT Holdings LLC.",
+          "period": "June 2025 disclosure",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "CIC Digital LLC",
+          "legal_form": "LLC",
+          "relationship": "Wholly owned by Revocable Trust; NFT licensing vehicle.",
+          "period": "June 2025 disclosure",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "CIC Ventures LLC",
+          "legal_form": "LLC",
+          "relationship": "Wholly owned by Revocable Trust; separate licensing/publishing arrangements.",
+          "period": "June 2025 disclosure",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "DT Marks Defi LLC",
+          "legal_form": "LLC; formerly DT Tower II LLC",
+          "relationship": "Reported 75% membership interest in WLF Holdco LLC; this is an entity-level stake, not a direct personal stake of Donald Trump or a token-revenue percentage.",
+          "period": "Reported in June 13, 2025 annual disclosure; not asserted current ownership",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "WLF Holdco LLC",
+          "legal_form": "LLC",
+          "relationship": "Holds sole membership interest in World Liberty Financial, Inc.; 75% DT Marks Defi and 25% third parties in filing.",
+          "period": "Reported in June 13, 2025 annual disclosure; not asserted current ownership",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "World Liberty Financial, Inc.",
+          "legal_form": "Delaware nonstock corporation",
+          "relationship": "WLF Holdco membership; underlying protocol/platform and token-sale income line.",
+          "period": "Reported in June 13, 2025 annual disclosure; underlying-asset description separately references December 31, 2024",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "DT Marks Oman LLC",
+          "legal_form": "LLC",
+          "relationship": "Foreign brand-license entity.",
+          "period": "June 2025 disclosure",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "DT Marks KSA LLC",
+          "legal_form": "LLC",
+          "relationship": "Foreign brand-license entity; source describes the referenced license location as Dubai, UAE.",
+          "period": "June 2025 disclosure",
+          "finding": "No adverse finding established by the cited relationship record.",
+          "status": "documented_relationship",
+          "source_urls": [
+            "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf"
+          ]
+        },
+        {
+          "name": "The Trump Corporation",
+          "legal_form": "Corporation",
+          "relationship": "Trump business defendant in corporate tax prosecution.",
+          "period": "Convicted December 2022; sentenced January 13, 2023",
+          "finding": "Nine felonies; $810,000 maximum statutory fine in January 2023 sentencing. Corporate conviction, not a conviction of Trump personally.",
+          "status": "historical_criminal_conviction",
+          "source_urls": [
+            "https://manhattanda.org/d-a-bragg-trump-corporation-trump-payroll-corp-sentenced-to-pay-maximum-fines-under-law-following-felony-trial-conviction/"
+          ]
+        },
+        {
+          "name": "The Trump Payroll Corp.",
+          "legal_form": "Corporation",
+          "relationship": "Separate Trump business defendant in corporate tax prosecution.",
+          "period": "Convicted December 2022; sentenced January 13, 2023",
+          "finding": "Eight felonies; $800,000 maximum statutory fine in January 2023 sentencing. Corporate conviction.",
+          "status": "historical_criminal_conviction",
+          "source_urls": [
+            "https://manhattanda.org/d-a-bragg-trump-corporation-trump-payroll-corp-sentenced-to-pay-maximum-fines-under-law-following-felony-trial-conviction/"
+          ]
+        },
+        {
+          "name": "Donald J. Trump Foundation",
+          "legal_form": "Charitable nonprofit",
+          "relationship": "Namesake foundation at issue in 2019 misuse litigation and dissolution.",
+          "period": "2019 disposition and December 10, 2019 payment report",
+          "finding": "Court-ordered $2 million damages paid to charities; admissions concerning misuse and dissolution reported by NYAG.",
+          "status": "adjudicated_and_admitted_charitable_misuse",
+          "source_urls": [
+            "https://ag.ny.gov/press-release/2019/donald-j-trump-pays-court-ordered-2-million-illegally-using-trump-foundation"
+          ]
+        }
+      ],
+      "summary": "Separate actual corporate convictions/Foundation findings from mere disclosed ownership. The civil case's original disgorgement amount was vacated on appeal; not an affirmed current penalty.",
+      "gaps": [
+        "Crypto ownership percentages can change; this is a June 2025 disclosure snapshot.",
+        "Do not double count income through holding layers.",
+        "Appellate currentness of 2022 corporate tax convictions not fully audited; sentence reported historically.",
+        "Civil further appeal is ongoing in November 2026 source, not decided on merits there."
+      ],
+      "id": "election-person-donald-trump",
+      "cohort": "Major-party nominee",
+      "profile_path": "Players/Donald Trump/Election-cycle financial record",
+      "graph_id": "EX-US-f51c35b516d9",
+      "graph_view": "Presidential record | Donald Trump"
+    },
+    {
+      "id": "election-person-larry-silverstein",
+      "name": "Larry Silverstein",
+      "cohort": "Supplemental person",
+      "cycles": [],
+      "profile_path": "Players/Larry Silverstein",
+      "summary": "WTC leaseholding, property-insurance and redevelopment relationships. The financial records identify corporate recipients and obligations; they do not establish responsibility for the attacks.",
+      "gaps": [
+        "Insurance receipts, rent, debt repayment, rebuilding expenditure and personal profit are different quantities.",
+        "The main-site insurance program and Tower 7 are separate.",
+        "Exact historical registry identity of every leaseholding entity has not been audited."
+      ],
+      "entities": [
+        {
+          "name": "World Trade Center Properties LLC",
+          "legal_form": "LLC",
+          "relationship": "Indirect parent; not itself net lessee according to 2017 opinion.",
+          "period": "Historical WTC leases and 2017 court opinion; specific changes must retain dates.",
+          "finding": "Commercial insurance and lease relationship; no misconduct conclusion in cited record.",
+          "status": "documented_lease_insurance_relationship",
+          "source_urls": [
+            "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/",
+            "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178"
+          ]
+        },
+        {
+          "name": "1 World Trade Center LLC",
+          "legal_form": "LLC",
+          "relationship": "Historical net lessee; ownership changes require time labels.",
+          "period": "Historical WTC leases and 2017 court opinion; specific changes must retain dates.",
+          "finding": "Commercial insurance and lease relationship; no misconduct conclusion in cited record.",
+          "status": "documented_lease_insurance_relationship",
+          "source_urls": [
+            "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/",
+            "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178"
+          ]
+        },
+        {
+          "name": "2 World Trade Center LLC",
+          "legal_form": "LLC",
+          "relationship": "Net-lease SPV.",
+          "period": "Historical WTC leases and 2017 court opinion; specific changes must retain dates.",
+          "finding": "Commercial insurance and lease relationship; no misconduct conclusion in cited record.",
+          "status": "documented_lease_insurance_relationship",
+          "source_urls": [
+            "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/",
+            "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178"
+          ]
+        },
+        {
+          "name": "3 World Trade Center LLC",
+          "legal_form": "LLC",
+          "relationship": "Formerly 5 World Trade Center LLC.",
+          "period": "Historical WTC leases and 2017 court opinion; specific changes must retain dates.",
+          "finding": "Commercial insurance and lease relationship; no misconduct conclusion in cited record.",
+          "status": "documented_lease_insurance_relationship",
+          "source_urls": [
+            "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/",
+            "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178"
+          ]
+        },
+        {
+          "name": "4 World Trade Center LLC",
+          "legal_form": "LLC",
+          "relationship": "Net-lease SPV.",
+          "period": "Historical WTC leases and 2017 court opinion; specific changes must retain dates.",
+          "finding": "Commercial insurance and lease relationship; no misconduct conclusion in cited record.",
+          "status": "documented_lease_insurance_relationship",
+          "source_urls": [
+            "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/",
+            "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178"
+          ]
+        },
+        {
+          "name": "7 World Trade Center Company, LP",
+          "legal_form": "Limited partnership",
+          "relationship": "Tower 7 caption name and abbreviated body name; exact historical registry match not separately checked.",
+          "period": "Historical WTC leases and 2017 court opinion; specific changes must retain dates.",
+          "finding": "Commercial insurance and lease relationship; no misconduct conclusion in cited record.",
+          "status": "documented_lease_insurance_relationship",
+          "source_urls": [
+            "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/",
+            "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178"
+          ]
+        }
+      ],
+      "graph_id": "election-person-larry-silverstein",
+      "graph_view": "Presidential record | Larry Silverstein"
+    }
+  ],
+  "priorities": [
+    {
+      "name": "Iran-Contra / Lake Resources Inc.",
+      "scope": "Criminal outcome at the operating company",
+      "finding": "Lake Resources pleaded guilty to unlawful diversion of $16.2 million in U.S. arms-sale proceeds. Albert Hakim and Richard Secord have separate guilty-plea records. North and Poindexter convictions were vacated. Walsh found no credible evidence Reagan or Bush knew the diversion.",
+      "source_urls": [
+        "https://irp.fas.org/offdocs/walsh/chap_10.htm",
+        "https://irp.fas.org/offdocs/walsh/chap_09.htm",
+        "https://www.archives.gov/research/investigations/walsh.html",
+        "https://irp.fas.org/offdocs/walsh/part_ix.htm"
+      ]
+    },
+    {
+      "name": "Trump companies and foundation",
+      "scope": "Separate corporate convictions and charitable misuse",
+      "finding": "The Trump Corporation and The Trump Payroll Corp. received felony convictions and January 2023 sentences totaling $1.61 million. The Foundation matter separately involved misuse admissions and $2 million court-ordered damages. These outcomes attach to their identified parties and cases.",
+      "source_urls": [
+        "https://manhattanda.org/d-a-bragg-trump-corporation-trump-payroll-corp-sentenced-to-pay-maximum-fines-under-law-following-felony-trial-conviction/",
+        "https://ag.ny.gov/press-release/2019/donald-j-trump-pays-court-ordered-2-million-illegally-using-trump-foundation"
+      ]
+    },
+    {
+      "name": "Perot Systems / USPS",
+      "scope": "Documented procurement deficiencies",
+      "finding": "GAO found inadequate sole-source justification and weak cost, termination and shared-savings safeguards. The Federal Circuit later vacated the procurement board ruling for lack of jurisdiction, without deciding the merits.",
+      "source_urls": [
+        "https://www.gao.gov/products/t-ggd-88-50",
+        "https://law.justia.com/cases/federal/appellate-courts/F2/857/1444/114655/"
+      ]
+    },
+    {
+      "name": "John McCain / Keating intervention",
+      "scope": "Ethics criticism with limiting outcome",
+      "finding": "The committee criticized poor judgment in intervening with regulators. Its vice-chair reported that linkage between official actions and contributions was not established for the four other senators and institutional action was unwarranted.",
+      "source_urls": [
+        "https://www.ethics.senate.gov/wp-content/uploads/2026/07/f2eb14e3-1123-48eb-9334-8c4717102a6e-2003-senate-ethics-manual.pdf",
+        "https://www.govinfo.gov/content/pkg/GPO-CRECB-1991-pt22/pdf/GPO-CRECB-1991-pt22-5-2.pdf"
+      ]
+    },
+    {
+      "name": "Gary Johnson and Jill Stein campaign committees",
+      "scope": "Public-funding compliance findings",
+      "finding": "Johnson 2012 repaid $333,874.75 including interest following disallowed expenses/ineligible matching-contribution findings. Stein received a $175,272 repayment order sustained on judicial review. These are campaign-fund cases, separate from their commercial interests.",
+      "source_urls": [
+        "https://www.fec.gov/updates/public-funding-repayment-for-2012-gary-johnson-presidential-campaign/",
+        "https://www.fec.gov/legal-resources/court-cases/stein-v-fec-21-1213/"
+      ]
+    },
+    {
+      "name": "Bob Dole / Alston & Bird / Mer",
+      "scope": "Specific disclosed advisory contract",
+      "finding": "Dole signed a three-month $500,000 firm engagement with Mer, which had been retained by the DRC. The agreement describes advisory services and does not anticipate direct U.S. government advocacy for the DRC. Personal receipt of the entire fee is not established.",
+      "source_urls": [
+        "https://efile.fara.gov/docs/5549-Exhibit-AB-20170510-18.pdf"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "heading": "Public office and private financial roles recur across parties and outcomes.",
+      "assessment": "The roster contains business founders, investment managers, lawyers, authors, directors and household wealth. Bush, Dole, Mondale, Gore, Kerry and others show transitions between public office and private roles. The presence of these roles warrants tracing dates and counterparties; it does not by itself establish improper exchange."
+    },
+    {
+      "heading": "The legal vehicle changes; LLC is not the common denominator.",
+      "assessment": "Corporations, LLPs, limited partnerships, trusts, campaign committees and charities all appear. Genuine misuse is best located at a named transaction or adjudicated entity, as in Lake Resources or the Trump Foundation, rather than inferred from a legal suffix."
+    },
+    {
+      "heading": "Timing changes what a connection can explain.",
+      "assessment": "Romney’s 2001 ownership chains, Obama’s May 2018 Higher Ground announcement, Chelsea Clinton’s 2025 Clover resignation and Trump’s June 2025 disclosure each describe different periods. A post-office venture cannot automatically be used as a contemporaneous in-office holding."
+    },
+    {
+      "heading": "The strongest repeatable tests concern power, money and participation together.",
+      "assessment": "For each proposed conflict, require a dated financial interest, a particular government decision, the identified recipient, and evidence of the official’s participation. Then reconcile company revenue, public outlays and personal distributions. An award ceiling or company sale is not a personal receipt."
+    },
+    {
+      "heading": "Negative and contrary cases are part of the comparison.",
+      "assessment": "Dukakis’s academic and public-board career differs from Perot’s contractor ownership. Reagan’s trust arrangements and Kerry’s documented ethics response matter. Obama’s 2016 BOP reduction, Biden’s 2021 DOJ nonrenewal order and Trump’s 2025 revocation show consequential policy differences."
+    },
+    {
+      "heading": "This is a complete major-party roster, with a selected financial-record review.",
+      "assessment": "All 17 major-party nominees are covered. Their lifetime holdings, campaign donors, clients and government decisions have not been exhaustively enumerated. Unequal historical disclosure access and selected-case research prevent a defensible corruption rate, party ranking or causal estimate from this dataset."
+    }
+  ],
+  "policy_controls": [
+    {
+      "person": "Barack Obama administration",
+      "date": "2016-08-18",
+      "action": "DOJ/BOP private-prison nonrenewal or substantial contract reduction memorandum.",
+      "source_urls": [
+        "https://www.justice.gov/usdoj-media/oip/media/1305366/dl?inline="
+      ]
+    },
+    {
+      "person": "Joe Biden",
+      "date": "2021-01-26",
+      "action": "EO 14006: nonrenewal of DOJ privately operated criminal-detention contracts consistent with law.",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/FR-2021-01-29/html/2021-02070.htm"
+      ]
+    },
+    {
+      "person": "Donald Trump",
+      "date": "2025-01-20",
+      "action": "EO 14148 revokes EO 14006.",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/DCPD-202500115/html/DCPD-202500115.htm"
+      ]
+    }
+  ],
+  "iran_contra": {
+    "name": "Iran-Contra private operators and corporate funds",
+    "relationship_to_presidents": "Reagan administration policy/NSC operations; George H. W. Bush was vice president. These are not established president-owned entities.",
+    "entities": [
+      {
+        "name": "Lake Resources Inc.",
+        "legal_form": "Panamanian shell corporation",
+        "relationship": "Albert Hakim principal shareholder; Swiss bank receiving account for Enterprise funds",
+        "period": "Established May 1985; guilty plea November 21, 1989",
+        "finding": "Corporate guilty plea for unlawful diversion of $16.2 million U.S. arms-sale proceeds",
+        "status": "Documented corporate felony plea",
+        "source_urls": [
+          "https://irp.fas.org/offdocs/walsh/chap_10.htm"
+        ]
+      },
+      {
+        "name": "Stanford Technology Trading Group International (STTGI)",
+        "legal_form": "Private company; not Stanford University; exact charter not retrieved",
+        "relationship": "Founded/controlled by Richard Secord and Albert Hakim; Secord president/Hakim chair",
+        "period": "Founded 1983; Enterprise operations 1985-1986",
+        "finding": "Walsh financial reconstruction identifies operator-control relationship",
+        "status": "Investigative finding; separate from individual charge disposition",
+        "source_urls": [
+          "https://irp.fas.org/offdocs/walsh/chap_08.htm"
+        ]
+      },
+      {
+        "name": "Compagnie de Services Fiduciaire (CSF)",
+        "legal_form": "Swiss fiduciary firm; precise charter type not verified",
+        "relationship": "Controlled by Willard Zucker; financial management of Enterprise assets",
+        "period": "1985-1986 operations",
+        "finding": "Walsh describes corporate/account formation and management",
+        "status": "Investigative finding; no claim here of a Zucker conviction",
+        "source_urls": [
+          "https://irp.fas.org/offdocs/walsh/chap_08.htm"
+        ]
+      },
+      {
+        "name": "Defex S.A. (Liberia)",
+        "legal_form": "Liberian shell corporation; distinct from Defex in Portugal",
+        "relationship": "Created through CSF for Secord and Hakim; similar name used to disguise arms mark-ups.",
+        "period": "July 1985–August 1986",
+        "finding": "Walsh traced more than $3 million through its Swiss bank account and described concealment of profits.",
+        "status": "Investigative financial finding; no separate corporate conviction established here",
+        "source_urls": [
+          "https://irp.fas.org/offdocs/walsh/chap_08.htm"
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "Albert Hakim",
+        "finding": "Pleaded guilty November 21, 1989 to misdemeanor supplementing Oliver North's government salary; Lake's felony plea is separate.",
+        "source_urls": [
+          "https://irp.fas.org/offdocs/walsh/chap_10.htm"
+        ]
+      },
+      {
+        "name": "Richard V. Secord",
+        "finding": "Pleaded guilty November 8, 1989 to felony false statements to Congress about gratuities to North.",
+        "source_urls": [
+          "https://irp.fas.org/offdocs/walsh/chap_09.htm"
+        ]
+      },
+      {
+        "name": "Oliver L. North",
+        "finding": "NSC operational figure; his three convictions were vacated over immunized-testimony contamination. Do not present them as standing convictions.",
+        "source_urls": [
+          "https://www.archives.gov/research/investigations/walsh.html"
+        ]
+      },
+      {
+        "name": "John M. Poindexter",
+        "finding": "National security adviser; five convictions likewise vacated. Do not present them as standing convictions.",
+        "source_urls": [
+          "https://www.archives.gov/research/investigations/walsh.html"
+        ]
+      }
+    ],
+    "counterevidence": "Walsh found no credible evidence Reagan violated a criminal statute and no credible evidence Reagan or Bush knew the diversion. The report nevertheless documents their policy support and briefings. Keep these propositions together. Walsh also described efforts to obscure the 1985 arms sales and belated document production that impaired the investigation. The absence of charges did not establish that all conduct was proper.",
+    "source_urls": [
+      "https://irp.fas.org/offdocs/walsh/execsum.htm",
+      "https://irp.fas.org/offdocs/walsh/part_ix.htm",
+      "https://irp.fas.org/offdocs/walsh/chap_27.htm"
+    ]
+  },
+  "wtc": {
+    "person": "Larry Silverstein",
+    "scope": "Commercial leases, insurance and redevelopment; no inference of responsibility for attacks.",
+    "entities": [
+      {
+        "name": "World Trade Center Properties LLC",
+        "relationship": "Indirect parent; not itself net lessee according to 2017 opinion."
+      },
+      {
+        "name": "1 World Trade Center LLC",
+        "relationship": "Historical net lessee; ownership changes require time labels."
+      },
+      {
+        "name": "2 World Trade Center LLC",
+        "relationship": "Net-lease SPV."
+      },
+      {
+        "name": "3 World Trade Center LLC",
+        "aliases": [
+          "5 World Trade Center LLC"
+        ],
+        "relationship": "Formerly 5 World Trade Center LLC."
+      },
+      {
+        "name": "4 World Trade Center LLC",
+        "relationship": "Net-lease SPV."
+      },
+      {
+        "name": "7 World Trade Center Company, LP",
+        "aliases": [
+          "7 World Trade Company, LP"
+        ],
+        "relationship": "Tower 7 caption name and abbreviated body name; exact historical registry match not separately checked."
+      }
+    ],
+    "amounts": [
+      {
+        "amount_usd": 4570000000,
+        "approximate": true,
+        "scope": "Port Authority audited report aggregate net-lessee settlement recovery",
+        "source_date": "2008 annual financial report",
+        "source_url": "https://dspace.njstatelib.org/server/api/core/bitstreams/4b1240c0-a2be-4c71-982b-b357763210fd/content"
+      },
+      {
+        "amount_usd": 4581794675,
+        "approximate": false,
+        "scope": "Main-site insurance-program settled payments by July 2007 in 2013 trial findings; Tower 7 is separate",
+        "source_date": "2013-08-01",
+        "source_url": "https://openjurist.org/957/fsupp2d/501/world-trade-center-properties-llc-v-united-airlines-inc-8726734"
+      },
+      {
+        "amount_usd": 4091364040,
+        "approximate": false,
+        "scope": "WTCP allocation from main-site insurance program in 2013 findings; balance of that program total to Westfield",
+        "source_date": "2013-08-01",
+        "source_url": "https://openjurist.org/957/fsupp2d/501/world-trade-center-properties-llc-v-united-airlines-inc-8726734"
+      },
+      {
+        "amount_usd": 4044082315,
+        "approximate": false,
+        "scope": "WTCP main-site recovery net of specified claims/appraisal fees and premiums in 2013 findings; not net personal profit",
+        "source_date": "2013-08-01",
+        "source_url": "https://openjurist.org/957/fsupp2d/501/world-trade-center-properties-llc-v-united-airlines-inc-8726734"
+      }
+    ],
+    "source_urls": [
+      "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/",
+      "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178",
+      "https://dspace.njstatelib.org/server/api/core/bitstreams/4b1240c0-a2be-4c71-982b-b357763210fd/content"
+    ],
+    "qualification": "2013 judgment affirmed in part and vacated/remanded in part in 2015. The 2017 opinion explains that remand concerned leasehold valuation and prejudgment interest and repeats $4.044 billion insurance recovery. Preserve historical payment findings without presenting the 2013 tort-damages judgment as fully affirmed. Tower 7 recoveries are separate. These amounts are not unqualified personal profit."
+  },
+  "source_titles": {
+    "https://find-and-update.company-information.service.gov.uk/company/OC307600": "Companies House: Generation Investment Management LLP",
+    "https://www.generationim.com/our-firm/our-leadership/": "Generation: leadership",
+    "https://www.sec.gov/Archives/edgar/data/320193/000130817923000019/laap2023_def14a.htm": "Apple 2023 proxy filed with SEC",
+    "https://www.sec.gov/Archives/edgar/data/1424470/000104746908000572/a2182152zs-1.htm": "Current Media January 2008 S-1 filed with SEC",
+    "https://adviserinfo.sec.gov/firm/summary/306077": "SEC investment-adviser record: Climate Finance Partners LLC",
+    "https://kfafunds.com/resources/presentation/2020_09_30_krbn_presentation.pdf": "Krane/KFA September 2020 carbon-fund presentation",
+    "https://www.grassley.senate.gov/imo/media/doc/state_dept_to_grassley_kerry_conflicts_dated_5-11_recd_5-20.pdf": "State Department to Senator Grassley, May 11, 2021",
+    "https://www.ethics.senate.gov/wp-content/uploads/2026/07/f2eb14e3-1123-48eb-9334-8c4717102a6e-2003-senate-ethics-manual.pdf": "Senate Ethics Manual 2003, printed page 435, footnote 19",
+    "https://www.govinfo.gov/content/pkg/GPO-CRECB-1991-pt22/pdf/GPO-CRECB-1991-pt22-5-2.pdf": "Congressional Record November 20, 1991, printed page 33193: Vice Chairman Rudman reports February 27 disposition",
+    "https://d3n9y02raazwpg.cloudfront.net/pvaz/692f6fdb-c49f-44b0-a6f1-08cca5d1f11c-6a8166d0-122f-41d8-84b3-3d77400f6f1e-1578330507.pdf": "Prescott Valley packet: 2019 Hensley liquor-control application, printed pages 19–24",
+    "https://www.sec.gov/Archives/edgar/data/1093779/000101287001500504/ddef14a.txt": "ChipPAC 2001 proxy filed with SEC",
+    "https://www.sec.gov/Archives/edgar/data/1054290/000095016801500232/ddef14a.txt": "US LEC 2001 proxy filed with SEC",
+    "https://www.sec.gov/Archives/edgar/data/1048286/000119312513143579/d445347ddef14a.htm": "Marriott 2013 proxy filed with SEC",
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/24EC0A672F738C2485258B1E007CE4F3/$FILE/Harris,%20Kamala%20D.%20%202024%20Annual%20278.pdf": "Harris 2024 annual OGE disclosure",
+    "https://www.lawfuel.com/entertainment-attorney-douglas-emhoff-joins-dla-piper-venable/": "DLA Piper appointment announcement reproduced by LawFuel, September 2017",
+    "https://www.willkie.com/news/2025/01/willkie-welcomes-douglas-c-emhoff-as-partner": "Willkie: Emhoff joins as partner, January 27, 2025",
+    "https://www.sec.gov/Archives/edgar/data/1360442/000144586614000836/cannabis8k07032014.htm": "Cannabis Sativa July 2014 8-K",
+    "https://www.sec.gov/Archives/edgar/data/1360442/000144586616001500/cannabis8k01072016.htm": "Cannabis Sativa January 2016 8-K",
+    "https://www.fec.gov/updates/public-funding-repayment-for-2012-gary-johnson-presidential-campaign/": "FEC: Johnson repayment, November 28, 2016",
+    "https://www.fec.gov/updates/fec-approves-advisory-opinion-repayment-determination-and-campaign-guide/": "FEC: repayment determination, September 30, 2021",
+    "https://www.fec.gov/resources/cms-content/documents/uscadc_opinion_07-21-23.pdf": "D.C. Circuit opinion, July 21, 2023, FEC-hosted",
+    "https://www.fec.gov/legal-resources/court-cases/stein-v-fec-21-1213/": "FEC case docket and Supreme Court denial",
+    "https://www.fec.gov/resources/legal-resources/enforcement/audits/2000/p00-01-11.pdf": "FEC: Nader 2000 final audit, November 14, 2002",
+    "https://www.clemson.edu/cbshs/about/profiles/index.html?userid=jjorgen": "Clemson University: Jo Jorgensen faculty profile",
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F3C8425ED335BB5685258C1A00565D57/%24FILE/Kennedy%2C%20Jr.%2C%20Robert%20F.%20%20AMENDED%20finalEA.pdf": "Kennedy amended ethics agreement, February 1, 2025",
+    "https://www.opn.ca6.uscourts.gov/opinions.pdf/24a0397n-06.pdf": "Sixth Circuit Kennedy v. Benson, September 27, 2024",
+    "https://www.fec.gov/resources/news_releases/1980/19801231_ElectionResults.pdf": "FEC official 1980 election returns, December 31, 1980",
+    "https://www.fec.gov/resources/cms-content/documents/federalelections92.pdf": "Federal Elections 92, June 1993",
+    "https://www.fec.gov/resources/cms-content/documents/1996POPULARVOTESUMMARY_nOhmtpP.pdf": "1996 Presidential Popular Vote Summary, updated October 1997",
+    "https://www.fec.gov/resources/cms-content/documents/federalelections00.pdf": "Federal Elections 2000",
+    "https://www.fec.gov/resources/cms-content/documents/federalelections2004.pdf": "Federal Elections 2004",
+    "https://www.fec.gov/resources/cms-content/documents/federalelections2008.pdf": "Federal Elections 2008",
+    "https://www.fec.gov/resources/cms-content/documents/2012pres.pdf": "2012 Presidential Popular Vote Summary (Updated), page 5",
+    "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf": "Federal Elections 2016",
+    "https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf": "Federal Elections 2020",
+    "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf": "2024 Official Presidential General Election Results",
+    "https://www.archives.gov/electoral-college/1980": "National Archives, 1980 Electoral College results",
+    "https://www.archives.gov/electoral-college/1984": "National Archives, 1984 Electoral College results",
+    "https://www.archives.gov/electoral-college/1988": "National Archives, 1988 Electoral College results",
+    "https://www.archives.gov/electoral-college/1992": "National Archives, 1992 Electoral College results",
+    "https://www.archives.gov/electoral-college/1996": "National Archives, 1996 Electoral College results",
+    "https://www.archives.gov/electoral-college/2000": "National Archives, 2000 Electoral College results",
+    "https://www.archives.gov/electoral-college/2004": "National Archives, 2004 Electoral College results",
+    "https://www.archives.gov/electoral-college/2008": "National Archives, 2008 Electoral College results",
+    "https://www.archives.gov/electoral-college/2012": "National Archives, 2012 Electoral College results",
+    "https://www.archives.gov/electoral-college/2016": "National Archives, 2016 Electoral College results",
+    "https://www.archives.gov/electoral-college/2020": "National Archives, 2020 Electoral College results",
+    "https://www.archives.gov/electoral-college/2024": "National Archives, 2024 Electoral College results",
+    "https://about.netflix.com/en/news/netflix-to-partner-with-barack-and-michelle-obama": "Netflix: Storytelling partnership with Barack and Michelle Obama — May 21, 2018",
+    "https://ag.ny.gov/press-release/2019/donald-j-trump-pays-court-ordered-2-million-illegally-using-trump-foundation": "New York Attorney General: Trump Foundation court-ordered payment and settlement — December 10, 2019",
+    "https://apps.irs.gov/pub/epostcard/cor/300048438_201812_990PF_2019071116477750.pdf": "IRS: The Clinton Family Foundation, 2018 Form 990-PF (EIN 30-0048438)",
+    "https://apps.irs.gov/pub/epostcard/cor/311580204_201612_990_2018010915101411.pdf": "IRS: Bill, Hillary & Chelsea Clinton Foundation, 2016 Form 990 (EIN 31-1580204)",
+    "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/0.pdf?ts=1491578178": "U.S. District Court: WTCP lease interpretation on remand — April 6, 2017 (court PDF, Justia mirror)",
+    "https://documents.theblackvault.com/documents/financial/Hillary-R-Clinton-2016Form278PresidentialCandidate.pdf": "Hillary Clinton: 2015 candidate financial disclosure, signed May 2015 (government form, archival mirror)",
+    "https://dspace.njstatelib.org/server/api/core/bitstreams/4b1240c0-a2be-4c71-982b-b357763210fd/content": "Port Authority of New York & New Jersey: 2008 annual financial report, Note K (New Jersey State Library)",
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4EC9A8E6DD078F2985258CA9002C9377/%24FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf": "Office of Government Ethics: Donald Trump 2025 annual disclosure, signed June 13, 2025",
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/F19EEDB6A75522E785258B1E007CDCC6/%24FILE/Biden%2C%20Joseph%20R.%20%202024%20Annual%20278.pdf": "Office of Government Ethics: Joe Biden annual disclosure filed May 2024, covering 2023",
+    "https://georgewbush-whitehouse.archives.gov/news/releases/2002/04/20020412-6.html": "White House archive: President and Mrs. Bush release 2001 tax return — April 12, 2002",
+    "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2008cv03719/324321/227/": "U.S. District Court: WTCP v. United Airlines, lease interpretation and procedural history — April 6, 2017",
+    "https://manhattanda.org/d-a-bragg-trump-corporation-trump-payroll-corp-sentenced-to-pay-maximum-fines-under-law-following-felony-trial-conviction/": "Manhattan District Attorney: Trump Corporation and Trump Payroll Corp. sentencing — January 13, 2023",
+    "https://openjurist.org/957/fsupp2d/501/world-trade-center-properties-llc-v-united-airlines-inc-8726734": "U.S. District Court: WTCP insurance-recovery findings, 957 F. Supp. 2d 501 — August 1, 2013 (opinion mirror)",
+    "https://www.clintonfoundation.org/wp-content/uploads/2021/07/clinton_foundation_report_public_11-19-14.pdf": "Clinton Foundation: 2013 financial-report cover letter, including CGI reconsolidation — November 19, 2014",
+    "https://www.clintonhealthaccess.org/uncategorized/donor-disclosure-policy-qa/": "Clinton Health Access Initiative, Inc.: Donor disclosure policy Q&A — April 2015",
+    "https://www.govinfo.gov/content/pkg/DCPD-202500115/html/DCPD-202500115.htm": "GovInfo: Executive Order 14148, revoking EO 14006 — January 20, 2025",
+    "https://www.govinfo.gov/content/pkg/FR-2021-01-29/html/2021-02070.htm": "Federal Register: Executive Order 14006, DOJ private detention contracts — January 26, 2021",
+    "https://www.justice.gov/usdoj-media/oip/media/1305366/dl?inline=": "Department of Justice: Reducing Our Use of Private Prisons memorandum — August 18, 2016",
+    "https://www.nycourts.gov/reporter/3dseries/2025/2025_04756.shtml": "New York Appellate Division: People v. Trump, 2025 NY Slip Op 04756 — August 21, 2025",
+    "https://www.nycourts.gov/reporter/current/motions/2026/2026_81506.shtml": "New York Court of Appeals: People v. Trump, amicus motion on further appeals — November 19, 2026",
+    "https://www.sec.gov/Archives/edgar/data/1800227/000119312526138027/iac-20251231.htm": "SEC EDGAR: IAC 2025 Form 10-K/A filed 2026, Chelsea Clinton director biography",
+    "https://www.sec.gov/Archives/edgar/data/1801170/000180117025000261/clov-20251031.htm": "SEC EDGAR: Clover Health 8-K, Chelsea Clinton board departure effective October 31, 2025",
+    "https://www.sec.gov/Archives/edgar/data/313478/0000950134-94-000289.txt": "SEC EDGAR: Harken Energy 1993 Form 10-K, filed March 29, 1994",
+    "https://www.sec.gov/Archives/edgar/data/912766/000104746917002108/a2231512z10-k.htm": "SEC EDGAR: Laureate Education 2016 Form 10-K, filed 2017, Bill Clinton honorary chancellor contract",
+    "https://www.clintonfoundation.org/wp-content/uploads/2021/07/annualreport_cf_2010.pdf": "Clinton Foundation: 2010 annual report, CHAI independent nonprofit chronology",
+    "https://www.waldenu.edu/news-and-events/walden-news/2010/0426-clinton-accepts-chancellor-role": "Walden University: Bill Clinton accepts Laureate honorary-chancellor role — April 26, 2010",
+    "https://ag.ny.gov/press-release/2019/ag-james-secures-court-order-against-donald-j-trump-trump-children-and-trump": "New York Attorney General: Trump Foundation court order and settlement — November 7, 2019",
+    "https://oig.justice.gov/sites/default/files/reports/23-055.pdf?inline=1": "DOJ Inspector General: USMS implementation of Executive Order 14006, Report 23-055 — March 2023",
+    "https://oig.justice.gov/news/doj-oig-releases-review-specific-concerns-related-united-states-marshals-services-efforts": "DOJ Inspector General: Review of Marshals Service private-detention contract implementation — March 2023",
+    "https://www.gao.gov/products/t-ggd-88-50": "GAO, USPS sole-source Perot Systems contract, August 10, 1988",
+    "https://law.justia.com/cases/federal/appellate-courts/F2/857/1444/114655/": "Federal Circuit, United States and Perot Systems v EDS, September 29, 1988",
+    "https://www.sec.gov/Archives/edgar/data/894253/000095013404003521/d13456e10vk.htm": "Perot Systems 2003 Form 10-K, SEC filing",
+    "https://efile.fara.gov/docs/5549-Exhibit-AB-20170510-18.pdf": "DOJ FARA, Alston & Bird / Mer engagement, filed May 10, 2017",
+    "https://irp.fas.org/offdocs/walsh/chap_10.htm": "Walsh final report, chapter 10, Hakim and Lake Resources (primary report mirror)",
+    "https://irp.fas.org/offdocs/walsh/chap_08.htm": "Walsh final report, chapter 8, Enterprise finances (primary report mirror)",
+    "https://irp.fas.org/offdocs/walsh/part_ix.htm": "Walsh final report, White House findings (primary report mirror)",
+    "https://publicintegrity.org/national-security/investing-in-war/": "Center for Public Integrity, Investing in War (contemporary reporting)",
+    "https://www.reaganlibrary.gov/archives/speech/nominations-and-announcements-january-30-1981": "Reagan Library, January 30, 1981 trust announcement",
+    "https://www.dorsey.com/newsresources/news/press-releases/2021/04/remembering-walter-mondale": "Dorsey, Walter Mondale professional chronology, April 2021",
+    "https://cssh.northeastern.edu/faculty/michael-dukakis/": "Northeastern University, Michael Dukakis biography",
+    "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/": "FEC, official election-results archive",
+    "https://www.law.georgetown.edu/news/distinguished-visitor-from-practice-douglas-emhoff-to-2021-graduates-be-ready-for-anything/": "Georgetown Law, Emhoff private-practice chronology, 2021"
+  }
+}

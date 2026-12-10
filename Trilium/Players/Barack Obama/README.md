@@ -28,3 +28,9 @@ A 2011 Senate committee report records the administration's estimated cost of th
 Retained NEA register: 12 original listed entries, nine active December 3, 2026. Full term disclosures, contracts, immigrant detention trends and selected foreign-policy decisions remain subject to consistent independent review.
 
 [Presidential comparison](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+## Election-map amendment · December 9, 2026
+
+- [Election-cycle financial record](https://prisonrecords.github.io/Players/Barack%20Obama/Election-cycle%20financial%20record/index.html)
+
+[Compare all elections and financial records](https://prisonrecords.github.io/Map/presidential-elections/index.html)

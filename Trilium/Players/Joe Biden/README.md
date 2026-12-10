@@ -30,3 +30,9 @@ The US military withdrawal from Afghanistan in August 2021 followed the 2020 Doh
 Retained NEA register: 11 original listed entries, eight active December 3, 2026. No causal determination about personal wealth and decisions. Full presidential and earlier legislative financial records, dated decision evidence and spending comparisons remain open.
 
 [Presidential comparison](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+## Election-map amendment · December 9, 2026
+
+- [Election-cycle financial record](https://prisonrecords.github.io/Players/Joe%20Biden/Election-cycle%20financial%20record/index.html)
+
+[Compare all elections and financial records](https://prisonrecords.github.io/Map/presidential-elections/index.html)

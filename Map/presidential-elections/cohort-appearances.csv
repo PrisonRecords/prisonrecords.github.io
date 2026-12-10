@@ -1,0 +1,15 @@
+year,name,party_labels,national_popular_vote_percent,meets_one_percent_in_this_cycle,source_urls
+1980,John B. Anderson,Independent,6.61,True,https://www.fec.gov/resources/news_releases/1980/19801231_ElectionResults.pdf
+1980,Ed Clark,Libertarian,1.06,True,https://www.fec.gov/resources/news_releases/1980/19801231_ElectionResults.pdf
+1992,H. Ross Perot,Independent,18.91,True,https://www.fec.gov/resources/cms-content/documents/federalelections92.pdf
+1996,H. Ross Perot,Reform,8.4,True,https://www.fec.gov/resources/cms-content/documents/1996POPULARVOTESUMMARY_nOhmtpP.pdf
+1996,Ralph Nader,Green,0.71,False,https://www.fec.gov/resources/cms-content/documents/1996POPULARVOTESUMMARY_nOhmtpP.pdf
+2000,Ralph Nader,Green,2.74,True,https://www.fec.gov/resources/cms-content/documents/federalelections00.pdf
+2004,Ralph Nader,Reform; Populist; Independent,0.38,False,https://www.fec.gov/resources/cms-content/documents/federalelections2004.pdf
+2008,Ralph Nader,Independent; Peace and Freedom,0.56,False,https://www.fec.gov/resources/cms-content/documents/federalelections2008.pdf
+2012,Gary Johnson,Libertarian; Independent,0.99,False,https://www.fec.gov/resources/cms-content/documents/2012pres.pdf
+2012,Jill Stein,Green; Pacific Green; Mountain; Independent,0.36,False,https://www.fec.gov/resources/cms-content/documents/2012pres.pdf
+2016,Gary Johnson,Libertarian; Independence; Independent,3.28,True,https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf
+2016,Jill Stein,Green; Mountain; Progressive; Independent,1.07,True,https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf
+2020,Jo Jorgensen,Libertarian; Independent,1.18,True,https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf
+2024,Jill Stein,Green,0.56,False,https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf

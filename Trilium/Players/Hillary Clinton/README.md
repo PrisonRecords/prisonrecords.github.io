@@ -22,3 +22,9 @@ Contemporary reporting in October 2015 describes the campaign's announcement tha
 Remaining: obtain complete available ethics agreements, financial disclosures and specific documented decision reviews; reconcile campaign contribution and disposition records; compare identified public actions with dated financial interests. No inference about Obama or other officials from political association.
 
 [Presidential comparison](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+## Election-map amendment · December 9, 2026
+
+- [Election-cycle financial record](https://prisonrecords.github.io/Players/Hillary%20Clinton/Election-cycle%20financial%20record/index.html)
+
+[Compare all elections and financial records](https://prisonrecords.github.io/Map/presidential-elections/index.html)

@@ -320,3 +320,9 @@ In Richwood, the town’s accounts show its share of detention revenue. In Jacks
 Source-linked comparison of eight administrations, financial disclosures, corrections policy and selected contracting cases. The evidence does not establish a causal relationship between personal interests and official decisions.
 
 [Read the comparison, chapters and data](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+## Presidents, challengers and their financial interests
+
+The election amendment covers twelve cycles, all 17 major-party nominees and seven additional national candidates, with dated company roles, findings, source links and remaining records.
+
+[Compare the candidates and open their map connections](https://prisonrecords.github.io/Map/presidential-elections/index.html) · [Plaintext amendment](https://prisonrecords.github.io/Map/presidential-elections/amendment.txt)

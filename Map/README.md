@@ -4,7 +4,7 @@ Start with one parish or one named relationship. Open its citation, check the da
 
 | Open | What you can check |
 | --- | --- |
-[Connections map](map.html) | 3,446 records, 5,470 relationships and 446 saved views. See [government scope and coverage](government-data/index.html). |
+[Connections map](map.html) | 7,130 records, 9,896 relationships and 620 saved views. See [government scope and coverage](government-data/index.html). |
 [Relationship review](relationships.html) · [CSV worksheet](relationship-review.csv) | Every connection has a stable ID, endpoint names, citation count, and space for a decision, note and date. |
 [Citation worksheet](citation-review.csv) | One row per citation occurrence, with the record or relationship ID. A source may appear on several items. |
 [Records and payments](records-search.html) · [Ledger CSV](ledger.csv) | 4,887 individually identified financial entries from Florida, Alabama, Georgia, Texas and Arkansas. See the parish case files for Louisiana financial evidence. The [Florida welfare subset](florida.csv) repeats 1,036 of those rows. |
@@ -20,7 +20,7 @@ In a downloaded checkout, open `map.html` or `relationships.html` in your browse
 2. Open each citation and compare the names, date, role, and page or row. Record what the document actually establishes. A company filing can establish a management role. A payment requires its own transaction evidence.
 3. In a working copy of the CSV, enter your decision, note and date. Keep the stable ID if you add a page reference or correction. Existing check, invoice and voucher entries retain their original basis.
 
-Of the 1,755 relationships, 1,436 carry at least one citation. 72 are labeled chapter navigation. The remaining 247 have no citation attached to the relationship and require tracing through endpoint records or obtaining a source. A source link marks material to inspect. Human review decisions begin blank.
+Of the 9,896 relationships, 9,316 carry at least one citation and 580 have no citation attached to the relationship. Some uncited links organize the map; substantive links need their endpoint records or additional sources checked. A citation marks evidence to inspect, not an automatic verification. Existing review decisions are preserved in the downloadable worksheet.
 
 ## Follow the ICE money
 
@@ -104,3 +104,9 @@ Open the saved view in the map, then use the review sheet to inspect individual 
 
 - [Montana | Slate financing and ownership](map.html#view=Montana+%7C+Slate+financing+and+ownership) — [verified loan records and remaining document targets](../Law/Louisiana/Disclosed%20interests/Montana%20financing/README.md).
 - [Louisiana | Landry disclosure crosswalk](map.html#view=Louisiana+%7C+Landry+disclosure+crosswalk) — identity cross-references; these are not additional assets or payments.
+
+## Presidents, challengers and their financial interests
+
+The election amendment covers twelve cycles, all 17 major-party nominees and seven additional national candidates, with dated company roles, findings, source links and remaining records.
+
+[Compare the candidates and open their map connections](https://prisonrecords.github.io/Map/presidential-elections/index.html) · [Plaintext amendment](https://prisonrecords.github.io/Map/presidential-elections/amendment.txt)

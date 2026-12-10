@@ -34,3 +34,9 @@ The earlier Appleton case must retain exact price concepts. CoreCivic's reported
 The existing current-term Nvidia, Lutnick, emergency and audit chapters remain distinct. A full foreign-policy decision/financial-interest crosswalk and adjudicated causal conclusion are not established.
 
 [Presidential comparison](https://prisonrecords.github.io/Players/Presidential%20policy%20and%20financial%20interests/index.html)
+
+## Election-map amendment · December 9, 2026
+
+- [Election-cycle financial record](https://prisonrecords.github.io/Players/Donald%20Trump/Election-cycle%20financial%20record/index.html)
+
+[Compare all elections and financial records](https://prisonrecords.github.io/Map/presidential-elections/index.html)
