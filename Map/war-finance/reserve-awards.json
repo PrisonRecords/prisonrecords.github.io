@@ -1,0 +1,239 @@
+{
+  "scope": "Face amounts as published. Exchange terms require oil to be returned with a premium. No inference of delivery, income or realized gain. Company labels retained. Prefix totals group variants of Vitol and Trafigura.",
+  "total_barrels": 174110000,
+  "vitol_barrels": 10150000,
+  "trafigura_barrels": 39525000,
+  "records": [
+    {
+      "date": "March 20, 2026",
+      "rfp": "DE-RP96-26PO00001",
+      "source": "https://www.spr.doe.gov/posting/EXCHANGE/archive/FY26%20SPR%20Oil%20Release%20No.%201/1-Request%20for%20Proposal/FY26%20SPR%20Oil%20Release%20No.%201%20Award%20Information.pdf",
+      "sha256": "b07c66318bbaa585db76e86cb6ed0d1c9ae8b3939d5662f7e601c225ca9bd87e",
+      "total_barrels": 45220000,
+      "awards": [
+        {
+          "company": "BP Products North America",
+          "barrels": 5000000
+        },
+        {
+          "company": "Energy Transfer Crude Marketing LLC",
+          "barrels": 375000
+        },
+        {
+          "company": "Gunvor USA LLC",
+          "barrels": 3085000
+        },
+        {
+          "company": "Marathon Petroleum Company LP",
+          "barrels": 7700000
+        },
+        {
+          "company": "Mercuria Energy America LLC",
+          "barrels": 2000000
+        },
+        {
+          "company": "Shell Trading (US) Company",
+          "barrels": 16200000
+        },
+        {
+          "company": "Trafigura Trading LLC",
+          "barrels": 8860000
+        },
+        {
+          "company": "Vitol Inc.",
+          "barrels": 2000000
+        }
+      ]
+    },
+    {
+      "date": "April 10, 2026",
+      "rfp": "DE-RP96-26PO00002",
+      "source": "https://www.spr.doe.gov/posting/EXCHANGE/archive/FY26%20SPR%20Oil%20Release%20No.%201.a/1-Request%20for%20Proposal/FY26%20SPR%20Oil%20Release%20No.%201.a%20Award%20Information.pdf",
+      "sha256": "e6a16b83923fd413dacb32cef5af2df2eba43ef93a2aee39ffd3f3327e73e97f",
+      "total_barrels": 8480000,
+      "awards": [
+        {
+          "company": "Gunvor USA LLC",
+          "barrels": 1100000
+        },
+        {
+          "company": "Macquarie Commodities Trading US",
+          "barrels": 2000000
+        },
+        {
+          "company": "Phillips 66 Company",
+          "barrels": 2900000
+        },
+        {
+          "company": "Trafigura Trading LLC",
+          "barrels": 2480000
+        }
+      ]
+    },
+    {
+      "date": "April 17, 2026",
+      "rfp": "DE-RP96-26PO00003",
+      "source": "https://www.spr.doe.gov/posting/EXCHANGE/archive/FY26%20SPR%20Oil%20Release%20No.%201.b/1-Request%20for%20Proposal/FY26%20SPR%20Oil%20Release%20No.%201.b%20Award%20Information.pdf",
+      "sha256": "ce471a90ede13808dd539f9f886a29a894e5ed00c74cf39de0c1855d6ee96d6f",
+      "total_barrels": 26030000,
+      "awards": [
+        {
+          "company": "Alon USA",
+          "barrels": 1000000
+        },
+        {
+          "company": "BP Products North America",
+          "barrels": 1000000
+        },
+        {
+          "company": "Energy Transfer Crude Marketing",
+          "barrels": 1100000
+        },
+        {
+          "company": "ExxonMobil Oil Corporation",
+          "barrels": 3000000
+        },
+        {
+          "company": "Macquarie Commodities Trading US",
+          "barrels": 2500000
+        },
+        {
+          "company": "Marathon Petroleum Company",
+          "barrels": 2000000
+        },
+        {
+          "company": "Shell Trading (US) Company",
+          "barrels": 1900000
+        },
+        {
+          "company": "Trafigura Trading LLC",
+          "barrels": 10030000
+        },
+        {
+          "company": "Vitol",
+          "barrels": 3500000
+        }
+      ]
+    },
+    {
+      "date": "May 11, 2026",
+      "rfp": "DE-RP96-26PO00004",
+      "source": "https://www.spr.doe.gov/posting/EXCHANGE/archive/FY26%20SPR%20Oil%20Release%20No.%202/1-Request%20for%20Proposal/FY26%20SPR%20Oil%20Release%20No.%202%20Award%20Information.pdf",
+      "sha256": "b0a40aa1f4665903178a640b6baab649094e36fa26f1d908b0795dbc1ba8e005",
+      "total_barrels": 53330000,
+      "awards": [
+        {
+          "company": "Atlantic Trading & Marketing",
+          "barrels": 1700000
+        },
+        {
+          "company": "BP Products North America",
+          "barrels": 2100000
+        },
+        {
+          "company": "Energy Transfer Crude Marketing",
+          "barrels": 1050000
+        },
+        {
+          "company": "ExxonMobil Oil Corporation",
+          "barrels": 11400000
+        },
+        {
+          "company": "Macquarie Commodities Trading US",
+          "barrels": 6550000
+        },
+        {
+          "company": "Marathon Petroleum Company",
+          "barrels": 12400000
+        },
+        {
+          "company": "Mercuria Energy America",
+          "barrels": 2500000
+        },
+        {
+          "company": "Phillips 66",
+          "barrels": 2650000
+        },
+        {
+          "company": "Trafigura Trading LLC",
+          "barrels": 12980000
+        }
+      ]
+    },
+    {
+      "date": "June 22, 2026",
+      "rfp": "DE-RP96-26PO00005",
+      "source": "https://www.spr.doe.gov/posting/EXCHANGE/archive/FY26%20SPR%20Oil%20Release%20No.%203/1-Request%20for%20Proposal/FY26%20SPR%20Oil%20Release%20No.%203%20Award%20Information.pdf",
+      "sha256": "22443fe3ee97882ca0caed4ea9f2e1135a759fa620e658355da9d9865ea199d3",
+      "total_barrels": 500000,
+      "awards": [
+        {
+          "company": "Vitol Inc.",
+          "barrels": 500000
+        }
+      ]
+    },
+    {
+      "date": "October 13, 2026",
+      "rfp": "DE-RP96-26PO00006",
+      "source": "https://www.spr.doe.gov/posting/EXCHANGE/2-FY26%20SPR%20Oil%20Release%20No.%204/1-Request%20for%20Proposal/FY26%20SPR%20Oil%20Release%20No.%204%20Award%20Information.pdf",
+      "sha256": "4c3e591fe74a9eee0bb0d612eb7123911fe25da2f70c01a1d908dff709e4f719",
+      "total_barrels": 23800000,
+      "awards": [
+        {
+          "company": "Atlantic Trading & Marketing",
+          "barrels": 2450000
+        },
+        {
+          "company": "Energy Transfer Crude Marketing",
+          "barrels": 550000
+        },
+        {
+          "company": "ExxonMobil Oil Corporation",
+          "barrels": 16000000
+        },
+        {
+          "company": "Gunvor USA",
+          "barrels": 1350000
+        },
+        {
+          "company": "Macquarie Commodities Trading US",
+          "barrels": 3150000
+        },
+        {
+          "company": "Trafigura Trading LLC",
+          "barrels": 300000
+        }
+      ]
+    },
+    {
+      "date": "October 28, 2026",
+      "rfp": "DE-RP96-27PO00001",
+      "source": "https://www.spr.doe.gov/posting/EXCHANGE/1-FY27%20SPR%20Oil%20Release%20No.%201/1-Request%20for%20Proposal/FY27%20SPR%20Oil%20Release%20No.%201%20Award%20Information.pdf",
+      "sha256": "279d960aba48ea9f035c3ae622c9cf1c78cbdab3bf78ec34e455f3ae773682ea",
+      "total_barrels": 16750000,
+      "awards": [
+        {
+          "company": "Gunvor USA",
+          "barrels": 4600000
+        },
+        {
+          "company": "Macquarie Commodities Trading US",
+          "barrels": 1775000
+        },
+        {
+          "company": "Phillips 66 Company",
+          "barrels": 1350000
+        },
+        {
+          "company": "Trafigura Trading LLC",
+          "barrels": 4875000
+        },
+        {
+          "company": "Vitol Inc.",
+          "barrels": 4150000
+        }
+      ]
+    }
+  ]
+}

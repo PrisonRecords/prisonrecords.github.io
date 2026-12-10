@@ -1,5 +1,7 @@
 # Iraq and Iran. Who controlled the oil money?
 
+[Latest evidence](#contracts-and-control) · [Seven US reserve awards](reserve-awards.json)
+
 [38 vendor payments](vendor-payments.json) · [English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)
 
 ## 9/11 and Iraq
@@ -151,3 +153,47 @@ GAO found the Army Corps paid KBR about $57 million in performance awards across
 The National Writers Union reported recovering nearly $40,000 from The Rebel for unpaid commissions after publication ceased. Its brochure does not name the recipients. The individual disposition of Philip Agee’s claim remains unresolved.
 
 [National Writers Union · archived brochure, p. 77](https://archive.computerhistory.org/resources/access/text/2024/05/102734481-05-0011-acc.pdf#page=77)
+
+## Contracts and control
+
+### Who chose KPMG and who paid?
+
+State issued a sole-source order under schedule GS-00F-275CA. After limited research it cited urgency, specialized capability and acceptance by Venezuela’s central bank. Venezuela bears the cost under a time-and-materials arrangement estimated at up to $84,384,634.38 with all four option years. The $18,175,707 ledger debit is dated the day of the award. The justification invokes an independent auditor. KPMG’s report excludes a professional audit. The invoice, hours, deliverables and independent approval remain unverified.
+
+[sam.gov](https://sam.gov/workspace/contract/opp/27fd5f73259a41cebae691a748e26a1c/view) · [State · sole-source justification §§3–6](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/cbcb8d769f0e4b35874ecc9d2cbbd229/download) · [thecatchengine.com](https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/)
+
+### Two traders account for most deposits
+
+The two largest rows add to $7,544,461,108.57, or 61.52% of resource deposits. The New York Times identifies the pair as Trafigura and Vitol. All three gold deposits belong to the $4.102 billion row. Reporting on Trafigura’s gold purchases supports matching it to that row and Vitol to the $3.443 billion row. The public table masks the names. These are deposits into Venezuela’s account.
+
+[inquirer.com](https://www.inquirer.com/news/nation-world/veneuela-oil-natural-resource-revenues-us-receive-disburse-kmg-report-rubio-20261110.html) · [thecatchengine.com](https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/) · [finance.senate.gov](https://www.finance.senate.gov/ranking-members-news/wyden-seeks-answers-on-massive-us-venezuela-gold-deal-brokered-by-trump-administration/)
+
+### Two buyers and a measurable spread
+
+Reuters linked Vitol cargoes to Valero and Phillips 66. Traders reportedly bought at $15 below Brent and sold delivered at $8.50–$9.50 below Brent. Subtracting $2.50–$3.50 freight from the $5.50–$6.50 spread leaves about $2–$4 per barrel before other costs. Cargo volumes and realized profit are undisclosed.
+
+[ca.investing.com](https://ca.investing.com/news/commodities-news/exclusivevalero-buys-venezuelan-oil-cargo-as-part-of-washingtons-deal-with-caracas-4412946)
+
+### From Vitol to the Energy Secretary’s advisory board
+
+John Addison said JD Vance had vouched for him to Energy Secretary Chris Wright. Wright called on January 5. Energy Department minutes on July 20 name Addison, then retired from Vitol, as co-chair of Wright’s advisory board alongside Scott Strazik. Board membership establishes access. It does not identify who scored any award.
+
+[investing.com](https://www.investing.com/news/commodities-news/exclusivehow-a-vitol-traders-ties-to-jd-vance-helped-land-a-prized-venezuela-oil-contract-5018354) · [energy.gov](https://www.energy.gov/sites/default/files/2026-08/SEAB%20Meeting%20Minutes%20-%20July%202026.pdf) · [hassan.senate.gov](https://www.hassan.senate.gov/imo/media/doc/vitol_letter_to_vice_president_vance.pdf)
+
+### The same traders received 49.675 million barrels in US exchange awards
+
+DOE linked the emergency exchange to Iranian supply disruptions. Seven award sheets total 174.11 million barrels. Trafigura accounts for 39.525 million and Vitol for 10.15 million, together 28.53%. The sheets exceed DOE’s 172 million commitment by 2.11 million. Actual deliveries need separate reconciliation. Companies owe the oil back plus a premium.
+
+[energy.gov](https://www.energy.gov/articles/energy-department-initiates-strategic-petroleum-reserve-emergency-exchange-stabilize) · [energy.gov](https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president) · [Seven DOE award sheets and calculations](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Map/war-finance/reserve-awards.json)
+
+### War in Iran changed the market for Iraqi oil
+
+Reuters reported that Vitol bought at least 25 million barrels of Iraqi crude in September as the Iran war disrupted Iraq’s exports. An Iraqi tender offered discounts of $15–$20.80 per barrel against official prices. Vitol’s individual terms remain private. In October, Vitol Bahrain director Tom Baker described the trading opportunities created by disrupted routes.
+
+[fidelity.com](https://www.fidelity.com/news/article/default/202609241214RTRSNEWSCOMBINED_L1N45G0M8_1) · [thenationalnews.com](https://www.thenationalnews.com/business/energy/2026/10/07/iran-war-disruption-creates-huge-oil-trading-opportunities-vitol-says/)
+
+### Iran • Four suppliers identified in an SEC filing
+
+VTTI disclosed AED 3,817,125,217.97 in 2016 purchases by Vitol Bahrain from NIOC, Naftiran Intertrade, Persian Gulf Petrochemical Industry Trading and Kharg Petrochemical. It separately reported AED 392,952,507.48 of gasoline sales to NIOC. These dated sales cannot establish drawdown or repayment of the separate financing arrangement reported in 2017.
+
+[sec.gov](https://www.sec.gov/Archives/edgar/data/1605725/000160572517000004/a2016vtti20-f.htm) · [arabnews.com](https://www.arabnews.com/business/vitol-clinches-1-billion-pre-finance-deal-with-iran-1034121)
