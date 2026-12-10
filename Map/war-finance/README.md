@@ -1,6 +1,6 @@
 # Iraq and Iran. Who controlled the oil money?
 
-[Latest evidence](#contracts-and-control) · [Seven US reserve awards](reserve-awards.json)
+[Latest evidence](#who-received-the-money) · [Seven US reserve awards](reserve-awards.json)
 
 [38 vendor payments](vendor-payments.json) · [English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)
 
@@ -197,3 +197,41 @@ Reuters reported that Vitol bought at least 25 million barrels of Iraqi crude in
 VTTI disclosed AED 3,817,125,217.97 in 2016 purchases by Vitol Bahrain from NIOC, Naftiran Intertrade, Persian Gulf Petrochemical Industry Trading and Kharg Petrochemical. It separately reported AED 392,952,507.48 of gasoline sales to NIOC. These dated sales cannot establish drawdown or repayment of the separate financing arrangement reported in 2017.
 
 [sec.gov](https://www.sec.gov/Archives/edgar/data/1605725/000160572517000004/a2016vtti20-f.htm) · [arabnews.com](https://www.arabnews.com/business/vitol-clinches-1-billion-pre-finance-deal-with-iran-1034121)
+
+## Who received the money
+
+### The cash records continue beyond the public table
+
+Of $549,760,000 in banknotes delivered, $356,904,800 was cleared and distributed by September 30. The other $192,855,200 awaited authorization. Banesco handled $99,418,800, BBVA Provincial $80,175,600, Mercantil $79,341,600, Banco Nacional de Crédito $64,235,900 and Banco de Venezuela $33,732,900. Section 7.4.3 says State and KPMG receive transaction and recipient details through the central bank. The published table ends at the banks.
+
+[Custody report · archived text](https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/) · [Five banks · monthly data](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Map/war-finance/banknotes.json)
+
+### Numisma Bank supplies dollars in Libya and Venezuela
+
+Libya’s central bank identified Numisma as its dollar supplier at an April 16 meeting with CEO Vivek Tyagi and adviser Randal Quarles, a former Federal Reserve vice chair for supervision. Quarles previously acknowledged investing in its predecessor. Venezuela’s central bank agreement took effect July 1. Three Numisma service debits total $2,766,916. The ledger does not identify personal distributions.
+
+[cbl.gov.ly](https://cbl.gov.ly/en/central-bank-of-libya-discusses-with-numisma-bank-the-continuation-of-foreign-currency-supply-and-ways-to-strengthen-monetary-stability/) · [bankingdive.com](https://www.bankingdive.com/news/small-bank-receives-rare-conditional-fed-master-account-numisma/717125/) · [Custody report · archived text](https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/)
+
+### The lawyers negotiating oil contracts
+
+On June 18 Greenberg Traurig confirmed it advised Venezuela’s state oil company PDVSA on prospective contracts and compliance. The resource ledger records $2 million on July 31 and $3 million on September 3 for legal and professional advice. The matter numbers and invoices would show which deals those payments covered.
+
+[news.bloomberglaw.com](https://news.bloomberglaw.com/ip-law/venezuela-hires-law-firm-to-help-negotiate-oil-production-deals) · [Custody report · archived text](https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/)
+
+### Medical suppliers • A shipment four days before payment
+
+Landsteiner Scientific, Allbe Enterprises and SINTEC account for $48,711,646.21 in recorded debits. Mexican and Panamanian records respectively identify José Luis Cruz Cebreros and María Lorena Hernández Martínez as representatives of Landsteiner and SINTEC. The public ledger omits tax IDs. Bill HLCUME3260814133 lists PiSA Global and Allbe Enterprises C.A. for medicines on September 17, four days before the $11,554,414.89 Allbe debit. Match invoice and delivery before attributing payment to that shipment.
+
+[Custody report · archived text](https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/) · [IMSS · Landsteiner](https://reposipot.imss.gob.mx/medicamentos/CABCS/2025/Adjudicaciones/AA-12-NEF-012NEF001-I-31-2025/LSC9801296MA.pdf) · [Panamá Emprende · SINTEC](https://www.panamaemprende.gob.pa/pdf-certificado/1124221/2) · [importkey.com](https://importkey.com/i/allbe-enterprises-c-a)
+
+### Iraqi oil • Access was on the agenda before the invasion
+
+The November 2001 Pentagon notes proposed a recipient for future oil revenues. On October 31, 2002, BP, Shell and British Gas told UK trade minister Baroness Symons they feared exclusion from reconstruction by US deals. Britain’s Washington embassy reported seeing no evidence of such deals. In 2009 Iraq’s ministry initiated the Rumaila technical service agreement with BP as lead contractor alongside PetroChina and Iraq’s state marketer. The records establish prewar lobbying and a later award. They do not establish a prior promise.
+
+[nsarchive2.gwu.edu](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB326/doc08.pdf) · [Iraq Inquiry · paras 573–577](https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=464) · [Rumaila · service contract](https://rumaila.iq/english/about-us/our-partners/)
+
+### The next government and the oil agreements
+
+Secretary of State Marco Rubio warned a future Venezuelan government against undoing US-negotiated oil deals. His remarks followed reports that an opposition adviser had raised possible renegotiation. The agreements’ duration, termination provisions and compensation terms determine how much latitude a successor government has.
+
+[axios.com](https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections)

@@ -1,0 +1,47 @@
+{
+  "source": "https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/",
+  "locator": "Figure 16 and section 7.4.3",
+  "months": [
+    "2026-07",
+    "2026-08",
+    "2026-09"
+  ],
+  "distributed_usd_by_month": {
+    "Banesco": [
+      26922000,
+      43598500,
+      28898300
+    ],
+    "BBVA Provincial": [
+      29870300,
+      23717500,
+      26587800
+    ],
+    "Mercantil": [
+      11611100,
+      42701300,
+      25029200
+    ],
+    "Banco Nacional de Crédito": [
+      31629300,
+      15852500,
+      16754100
+    ],
+    "Banco de Venezuela": [
+      0,
+      9121700,
+      24611200
+    ]
+  },
+  "distributed_usd_by_bank": {
+    "Banesco": 99418800,
+    "BBVA Provincial": 80175600,
+    "Mercantil": 79341600,
+    "Banco Nacional de Crédito": 64235900,
+    "Banco de Venezuela": 33732900
+  },
+  "delivered_usd": 549760000,
+  "distributed_usd": 356904800,
+  "pending_usd": 192855200,
+  "scope": "Banknote face values, not vendor fees. This table stops at banks and does not identify end customers."
+}
