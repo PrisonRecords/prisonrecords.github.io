@@ -4,11 +4,17 @@
 
 ## 9/11 and Iraq
 
-### 2001-09-17 / 18 · Six days after 9/11, Iraqi oil fields were in the contingency plan
+### 2001-09-11 / 2001-09-18 · Iraq was discussed on the day of the attacks
 
-The 9/11 Commission says Bush instructed the Pentagon to prepare options if Iraq acted against U.S. interests. Those options included occupying Iraqi oil fields. The next day, a White House review found no compelling case that Iraq had planned or carried out the attacks. The Commission reconstructs the meeting from testimony and reporting.
+Stephen Cambone’s notes place Iraq in Pentagon discussions on September 11. Six days later, according to the 9/11 Commission, Bush instructed the Pentagon to prepare options if Iraq acted against U.S. interests. Those options included occupying Iraqi oil fields. The next day, a White House review found no compelling case that Iraq had planned or carried out the attacks. The Commission reconstructs the meeting from testimony and reporting.
 
-[9/11 Commission · chapter 10.3](https://www.9-11commission.gov/report/911Report_Ch10.htm) · [Commission notes 71–72](https://www.9-11commission.gov/report/911Report_Notes.htm)
+[9/11 Commission · chapter 10.3](https://www.9-11commission.gov/report/911Report_Ch10.htm) · [Commission notes 71–72](https://www.9-11commission.gov/report/911Report_Notes.htm) · [National Security Archive · Documents 7 and 8](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB326/index.htm)
+
+### 2001-11-27 · Who would control the oil proceeds after Saddam Hussein?
+
+Donald Rumsfeld’s briefing notes for General Tommy Franks put two issues in one document. Under possible triggers for war, they ask whether a link between Saddam Hussein and 9/11 or the anthrax attacks might emerge. Under provisional government, they propose releasing frozen Iraqi assets to that government and giving it control of oil sale proceeds from captured fields. The link to 9/11 was hypothetical. The proposed recipient of the money was explicit.
+
+[Pentagon · November 27 planning notes](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB326/doc08.pdf) · [National Security Archive · Documents 7 and 8](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB326/index.htm)
 
 ### 2002-10-16 / 2003-03-18 · What Congress required Bush to certify
 

@@ -104,18 +104,38 @@
     "afghan": [
       "Afghanistan · 355 F.3d 697",
       "https://law.justia.com/cases/federal/appellate-courts/F3/355/697/500478/"
+    ],
+    "planning": [
+      "National Security Archive · Documents 7 and 8",
+      "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB326/index.htm"
+    ],
+    "november": [
+      "Pentagon · November 27 planning notes",
+      "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB326/doc08.pdf"
     ]
   },
   "records": [
     {
-      "date": "2001-09-17 / 18",
-      "title": "Six days after 9/11, Iraqi oil fields were in the contingency plan",
-      "text": "The 9/11 Commission says Bush instructed the Pentagon to prepare options if Iraq acted against U.S. interests. Those options included occupying Iraqi oil fields. The next day, a White House review found no compelling case that Iraq had planned or carried out the attacks. The Commission reconstructs the meeting from testimony and reporting.",
-      "titulo": "Seis días después del 11-S, los planes ya incluían los campos petroleros iraquíes",
-      "es": "Según la Comisión del 11-S, Bush pidió al Pentágono opciones por si Irak actuaba contra intereses estadounidenses. Una era ocupar campos petroleros. Al día siguiente, una evaluación de la Casa Blanca concluyó que no había pruebas convincentes de que Irak hubiera organizado o ejecutado los ataques. La Comisión reconstruyó la reunión con testimonios y publicaciones.",
+      "date": "2001-09-11 / 2001-09-18",
+      "title": "Iraq was discussed on the day of the attacks",
+      "text": "Stephen Cambone’s notes place Iraq in Pentagon discussions on September 11. Six days later, according to the 9/11 Commission, Bush instructed the Pentagon to prepare options if Iraq acted against U.S. interests. Those options included occupying Iraqi oil fields. The next day, a White House review found no compelling case that Iraq had planned or carried out the attacks. The Commission reconstructs the meeting from testimony and reporting.",
+      "titulo": "Se habló de Irak el mismo día de los atentados",
+      "es": "Las notas de Stephen Cambone sitúan a Irak en las deliberaciones del Pentágono el 11 de septiembre. El día 17 se abordaron los campos petroleros. Según la Comisión del 11-S, Bush pidió al Pentágono opciones por si Irak actuaba contra intereses estadounidenses. Una era ocupar campos petroleros. Al día siguiente, una evaluación de la Casa Blanca concluyó que no había pruebas convincentes de que Irak hubiera organizado o ejecutado los ataques. La Comisión reconstruyó la reunión con testimonios y publicaciones.",
       "sources": [
         "commission",
-        "notes"
+        "notes",
+        "planning"
+      ]
+    },
+    {
+      "date": "2001-11-27",
+      "title": "Who would control the oil proceeds after Saddam Hussein?",
+      "text": "Donald Rumsfeld’s briefing notes for General Tommy Franks put two issues in one document. Under possible triggers for war, they ask whether a link between Saddam Hussein and 9/11 or the anthrax attacks might emerge. Under provisional government, they propose releasing frozen Iraqi assets to that government and giving it control of oil sale proceeds from captured fields. The link to 9/11 was hypothetical. The proposed recipient of the money was explicit.",
+      "titulo": "¿Quién controlaría los ingresos petroleros después de Sadam Husein?",
+      "es": "Las notas de Donald Rumsfeld para el general Tommy Franks reúnen dos asuntos. Entre los posibles detonantes de la guerra se preguntan si surgiría un vínculo de Husein con el 11-S o los ataques con ántrax. Proponen entregar al gobierno provisional los activos iraquíes congelados y el control de los ingresos petroleros de los campos capturados. El vínculo era hipotético. El destinatario propuesto era explícito.",
+      "sources": [
+        "november",
+        "planning"
       ]
     },
     {
