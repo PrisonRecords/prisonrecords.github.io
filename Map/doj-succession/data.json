@@ -5,7 +5,7 @@
     "research_rule": "Primary legal and occupancy sources; expressly attributed credible press for unavailable internal staffing memoranda",
     "question": "Test new succession mechanism, intentional vacancy, Antitrust rank, and claim that December7 reassignment created the only vacancy",
     "source_capture": "Hashes identify locally retained public source files. Blank hashes denote review without an archived copy.",
-    "update": "December 10, 2026 · C060–066. Commerce licensing, board communications, funding, succession and settlement routing."
+    "update": "December 10, 2026 · C067–074. Board inquiry, October notice process, H200 approval arithmetic and reported staffing scope."
   },
   "claims": [
     {
@@ -2023,6 +2023,242 @@
       "capture_sha256": "4567a75fcf38ffcf598c93213f232f344f676b6ab2b76578e72e0976b3a1fbf4",
       "document_date": "2026-08-21",
       "source_class": "primary_government"
+    },
+    {
+      "id": "DOJ-C067",
+      "subject": "The directors brought Huang back while their inquiry was open",
+      "claim": "The board opened an investigation on November 8. Independent directors named former acting U.S. Attorney Joon Kim and Wachtell on November 10. Huang returned November 22. The next day the board said its inquiry would continue. The December 9 filing still described it as ongoing, 17 days after reinstatement.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "November 8 – December 9, 2026",
+      "measure": "",
+      "status": "documented",
+      "source_ids": [
+        "DOJ-S124",
+        "DOJ-S125",
+        "DOJ-S059"
+      ],
+      "source_urls": [
+        "https://investor.nvidia.com/news/press-release-details/2026/Statement-from-the-Independent-Members-of-the-NVIDIA-Board/default.aspx",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      ],
+      "locator": "November 10 and 23 board statements · 10-Q, November 8 and 22 passages and risk factors",
+      "limits": "The filing separately includes board decisions about Huang among matters under government investigation. It does not assign every topic to every agency. The identity of the lawyer who passed along the White House assurances remains unconfirmed.",
+      "category": "Who intervened for Huang?",
+      "source_id": "DOJ-S124",
+      "source_url": "https://investor.nvidia.com/news/press-release-details/2026/Statement-from-the-Independent-Members-of-the-NVIDIA-Board/default.aspx",
+      "source_title": "NVIDIA · appointment of Joon Kim",
+      "capture_sha256": "",
+      "document_date": "2026-11-10",
+      "source_class": "corporate"
+    },
+    {
+      "id": "DOJ-C068",
+      "subject": "Jay Clayton helped connect directors with administration officials",
+      "claim": "Trump said he consulted Attorney General Todd Blanche and Director of National Intelligence Jay Clayton before recommending Huang’s return. CBS reported Clayton reviewed intelligence and connected directors with officials for private conversations. Its reporting places him outside the final weekend negotiations.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "November 2026",
+      "measure": "",
+      "status": "attributed reporting",
+      "source_ids": [
+        "DOJ-S126",
+        "DOJ-S127",
+        "DOJ-S059"
+      ],
+      "source_urls": [
+        "https://www.cbsnews.com/news/trump-jensen-huang-nvidia-ceo-reinstated/",
+        "https://abcnews.com/US/trump-administration-assured-nvidia-huang-facing-criminal-charges/story?id=138405808",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      ],
+      "locator": "CBS November 25, Clayton paragraphs · ABC November 24 · 10-Q reinstatement paragraph",
+      "limits": "The contact chain narrows the search for dated communications. Neither report identifies Clayton as the author of the assurance delivered through outside counsel.",
+      "category": "Who intervened for Huang?",
+      "source_id": "DOJ-S126",
+      "source_url": "https://www.cbsnews.com/news/trump-jensen-huang-nvidia-ceo-reinstated/",
+      "source_title": "CBS · contacts with directors",
+      "capture_sha256": "",
+      "document_date": "2026-11-25",
+      "source_class": "reporting"
+    },
+    {
+      "id": "DOJ-C069",
+      "subject": "DOJ created a route for notice before charges",
+      "claim": "The Attorney General’s memo consolidated the January AI task force into a new DOJ Super Intelligence Task Force. It named Woodward and Stephen Weiss as designated co-chairs in the Attorney General’s stead. Representatives include Antitrust, Criminal, National Security and the FBI. When requested, offices should notify the group when seeking to open covered investigations and before seeking charges or finalizing a resolution.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "October 13, 2026",
+      "measure": "",
+      "status": "documented",
+      "source_ids": [
+        "DOJ-S128"
+      ],
+      "source_urls": [
+        "https://www.justice.gov/opa/media/1470291/dl?inline="
+      ],
+      "locator": "October 13 memo pp. 1–2 and notes 3–4",
+      "limits": "The task force was to develop a process that would not delay action, with exceptions for urgent cases. No veto appears. The protocol, request dates and notices would establish whether it was used.",
+      "category": "Who controls Antitrust work?",
+      "source_id": "DOJ-S128",
+      "source_url": "https://www.justice.gov/opa/media/1470291/dl?inline=",
+      "source_title": "Attorney General · Super Intelligence Task Force",
+      "capture_sha256": "42963b6279ac7155e7ac4f7b72b091a0d85b46ade7bd6b79c4c3c43f40ff2993",
+      "document_date": "2026-10-13",
+      "source_class": "primary_government"
+    },
+    {
+      "id": "DOJ-C070",
+      "subject": "Clayton’s earlier case reappears in a superseding indictment",
+      "claim": "As U.S. Attorney, Clayton announced the March charges against Liaw and Chang. By November 25 the White House identified him as chair of the federal Super Intelligence Force. The October DOJ memo makes its separate task force the department’s principal liaison to that force. On December 8 DOJ described the expanded Liaw case involving Megaspeed and NVIDIA technology as a Super Intelligence matter in its announcement.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "March 19 – December 8, 2026",
+      "measure": "",
+      "status": "cross-record comparison",
+      "source_ids": [
+        "DOJ-S129",
+        "DOJ-S130",
+        "DOJ-S128",
+        "DOJ-S062"
+      ],
+      "source_urls": [
+        "https://www.justice.gov/usao-sdny/pr/three-charged-conspiring-unlawfully-divert-us-artificial-intelligence-technology-china",
+        "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/",
+        "https://www.justice.gov/opa/media/1470291/dl?inline=",
+        "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+      ],
+      "locator": "March 19 SDNY release · November 25 White House release · October memo p. 1 · December 8 DOJ headline and opening",
+      "limits": "The indictment concerns alleged diversion by named defendants. The wording warrants checking for notice. It does not show the DOJ task force notified Clayton, that Huang was charged or that the separate Groq inquiry entered this channel.",
+      "category": "Who controls Antitrust work?",
+      "source_id": "DOJ-S129",
+      "source_url": "https://www.justice.gov/usao-sdny/pr/three-charged-conspiring-unlawfully-divert-us-artificial-intelligence-technology-china",
+      "source_title": "SDNY · original Liaw charges",
+      "capture_sha256": "",
+      "document_date": "2026-03-19",
+      "source_class": "primary_government"
+    },
+    {
+      "id": "DOJ-C071",
+      "subject": "Two recipients of draft terms account for 25.87% of NVIDIA approvals",
+      "claim": "Teter confidently named Alibaba and ByteDance. The May table lists NVIDIA applications for Alibaba Group and Beijing ByteDance at 75,000 each, both approved and unshipped. The House counts 879,868 approved chips across 21 applications. Subtract four AMD approvals of 75,000 each to get 579,868 across 17 NVIDIA applications. The two rows account for 150,000 of those chips.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "May 11 snapshot · December 2 testimony",
+      "measure": "",
+      "status": "calculated from public table",
+      "source_ids": [
+        "DOJ-S131",
+        "DOJ-S132",
+        "DOJ-S080"
+      ],
+      "source_urls": [
+        "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-of-BIS-License-Decisions.pdf",
+        "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-HFAC-Summary.pdf",
+        "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/Teter-TI_Redacted.pdf"
+      ],
+      "locator": "BIS pp. 1–2 · House summary p. 1 · Teter pp. 158–159",
+      "limits": "The names identify consignee or operator groups. Approval does not establish direct purchaser, delivery, payment or acceptance of proposed language. The House flags incomplete coverage of applications.",
+      "category": "Who intervened for Huang?",
+      "source_id": "DOJ-S131",
+      "source_url": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-of-BIS-License-Decisions.pdf",
+      "source_title": "House publication · May 11 BIS table",
+      "capture_sha256": "5b23b3786b827183a0dbbf1dde347862d8bf682fc5cd73212464a4f04128ce4a",
+      "document_date": "2026-11-19",
+      "source_class": "primary_government"
+    },
+    {
+      "id": "DOJ-C072",
+      "subject": "Which restrictions changed and what shipped?",
+      "claim": "Teter said Commerce initially wanted very few server builders. NVIDIA argued capacity was insufficient, proposed more and removed firms Commerce would not accept. The House found four recurring possible installers on all but two NVIDIA applications it reviewed. All reviewed NVIDIA and AMD applications characterized diversion risk as low. NVIDIA later reported partial H200 shipments, a $400 million inventory and purchase-obligation charge and no tariff pass-through. It announced in November that H200 shipments to China had stopped.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "December 2–9, 2026",
+      "measure": "",
+      "status": "testimony and filing",
+      "source_ids": [
+        "DOJ-S080",
+        "DOJ-S132",
+        "DOJ-S059"
+      ],
+      "source_urls": [
+        "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/Teter-TI_Redacted.pdf",
+        "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-HFAC-Summary.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      ],
+      "locator": "Teter pp. 97–98 and 170–171 · House p. 1 · 10-Q H200 discussion",
+      "limits": "The applications are proposals. Signed license annexes and shipment records would identify accepted installers. The charge covers the first nine months of fiscal 2027. The wider $2.4 billion quarterly China Hopper figure cannot be used as the tariff base.",
+      "category": "Who intervened for Huang?",
+      "source_id": "DOJ-S080",
+      "source_url": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/Teter-TI_Redacted.pdf",
+      "source_title": "House interview of Tim Teter",
+      "capture_sha256": "3e5d80f308033052c78d14124cb55d63c456ae2c3cecda0bb2070b92d8c1e442",
+      "document_date": "2026-12-02",
+      "source_class": "primary_government"
+    },
+    {
+      "id": "DOJ-C073",
+      "subject": "A shareholder asked a court to order completion of the review",
+      "claim": "A derivative complaint filed on behalf of NVIDIA asks Delaware Chancery to require completion of an independent investigation, recover specified costs and compel surrender of compensation linked to alleged breaches.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "December 4, 2026",
+      "measure": "",
+      "status": "pleading",
+      "source_ids": [
+        "DOJ-S133",
+        "DOJ-S125"
+      ],
+      "source_urls": [
+        "https://www.courthousenews.com/wp-content/uploads/2026/12/jennis-v-huang-complaint-chancery-delaware.pdf",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+      ],
+      "locator": "Jennis v. Huang, complaint pp. 91–92, prayer D–F",
+      "limits": "These are requested remedies. The board had already said its investigation would continue. No finding or award follows from filing the complaint.",
+      "category": "Who intervened for Huang?",
+      "source_id": "DOJ-S133",
+      "source_url": "https://www.courthousenews.com/wp-content/uploads/2026/12/jennis-v-huang-complaint-chancery-delaware.pdf",
+      "source_title": "Jennis v. Huang · shareholder complaint",
+      "capture_sha256": "0aae94de5d631b4b17289f61e05febf9d2e27c5efafce9354f7da877902a6e35",
+      "document_date": "2026-12-04",
+      "source_class": "court_pleading"
+    },
+    {
+      "id": "DOJ-C074",
+      "subject": "The reported assignment pool included criminal Antitrust lawyers",
+      "claim": "Bloomberg Law reported that criminal attorneys within Antitrust were also directed to support the immigration workload. The earlier emphasis was on civil litigators. Count civil and criminal time separately before estimating enforcement work displaced.",
+      "amount": null,
+      "currency": "",
+      "unit": "",
+      "period": "December 7, 2026",
+      "measure": "",
+      "status": "attributed reporting",
+      "source_ids": [
+        "DOJ-S134",
+        "DOJ-S135",
+        "DOJ-S043"
+      ],
+      "source_urls": [
+        "https://news.bloomberglaw.com/us-law-week/doj-starts-habeas-surge-by-redirecting-cases-to-antitrust-unit",
+        "https://www.pymnts.com/cpi-posts/doj-taps-antitrust-lawyers-as-immigration-detention-lawsuits-mount/",
+        "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/"
+      ],
+      "locator": "December 7 Bloomberg Law reporting, summarized by CPI · CBS staffing coverage",
+      "limits": "CPI relies on Bloomberg. This is one reporting chain. Criminal Antitrust staff and the prosecutors of the Megaspeed export case are distinct. No individual assignment or displaced NVIDIA deadline is established.",
+      "category": "Who controls Antitrust work?",
+      "source_id": "DOJ-S134",
+      "source_url": "https://news.bloomberglaw.com/us-law-week/doj-starts-habeas-surge-by-redirecting-cases-to-antitrust-unit",
+      "source_title": "Bloomberg Law · Antitrust staffing",
+      "capture_sha256": "",
+      "document_date": "2026-12-07",
+      "source_class": "reporting"
     }
   ],
   "sources": [
@@ -4570,6 +4806,258 @@
       "capture_kind": "web review",
       "capture_id": "DOJ-S123-20261210",
       "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S124",
+      "source_id": "DOJ-S124",
+      "title": "NVIDIA · appointment of Joon Kim",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/Statement-from-the-Independent-Members-of-the-NVIDIA-Board/default.aspx",
+      "final_url": "https://investor.nvidia.com/news/press-release-details/2026/Statement-from-the-Independent-Members-of-the-NVIDIA-Board/default.aspx",
+      "date": "2026-11-10",
+      "document_date": "2026-11-10",
+      "source_type": "corporate",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": null,
+      "mime_type": "text/html",
+      "capture_kind": "web review",
+      "capture_id": "DOJ-S124-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S125",
+      "source_id": "DOJ-S125",
+      "title": "NVIDIA · review continues after reinstatement",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+      "final_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+      "date": "2026-11-23",
+      "document_date": "2026-11-23",
+      "source_type": "corporate",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": null,
+      "mime_type": "text/html",
+      "capture_kind": "web review",
+      "capture_id": "DOJ-S125-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S126",
+      "source_id": "DOJ-S126",
+      "title": "CBS · contacts with directors",
+      "url": "https://www.cbsnews.com/news/trump-jensen-huang-nvidia-ceo-reinstated/",
+      "final_url": "https://www.cbsnews.com/news/trump-jensen-huang-nvidia-ceo-reinstated/",
+      "date": "2026-11-25",
+      "document_date": "2026-11-25",
+      "source_type": "reporting",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": null,
+      "mime_type": "text/html",
+      "capture_kind": "web review",
+      "capture_id": "DOJ-S126-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S127",
+      "source_id": "DOJ-S127",
+      "title": "ABC · Trump describes consultations",
+      "url": "https://abcnews.com/US/trump-administration-assured-nvidia-huang-facing-criminal-charges/story?id=138405808",
+      "final_url": "https://abcnews.com/US/trump-administration-assured-nvidia-huang-facing-criminal-charges/story?id=138405808",
+      "date": "2026-11-24",
+      "document_date": "2026-11-24",
+      "source_type": "reporting",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": null,
+      "mime_type": "text/html",
+      "capture_kind": "web review",
+      "capture_id": "DOJ-S127-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S128",
+      "source_id": "DOJ-S128",
+      "title": "Attorney General · Super Intelligence Task Force",
+      "url": "https://www.justice.gov/opa/media/1470291/dl?inline=",
+      "final_url": "https://www.justice.gov/opa/media/1470291/dl?inline=",
+      "date": "2026-10-13",
+      "document_date": "2026-10-13",
+      "source_type": "primary_government",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "downloaded",
+      "access_status": "captured",
+      "sha256": "42963b6279ac7155e7ac4f7b72b091a0d85b46ade7bd6b79c4c3c43f40ff2993",
+      "bytes": 258655,
+      "http_status": 200,
+      "mime_type": "application/pdf",
+      "capture_kind": "original",
+      "capture_id": "DOJ-S128-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S129",
+      "source_id": "DOJ-S129",
+      "title": "SDNY · original Liaw charges",
+      "url": "https://www.justice.gov/usao-sdny/pr/three-charged-conspiring-unlawfully-divert-us-artificial-intelligence-technology-china",
+      "final_url": "https://www.justice.gov/usao-sdny/pr/three-charged-conspiring-unlawfully-divert-us-artificial-intelligence-technology-china",
+      "date": "2026-03-19",
+      "document_date": "2026-03-19",
+      "source_type": "primary_government",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": null,
+      "mime_type": "text/html",
+      "capture_kind": "web review",
+      "capture_id": "DOJ-S129-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S130",
+      "source_id": "DOJ-S130",
+      "title": "White House · federal force leadership",
+      "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/",
+      "final_url": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/",
+      "date": "2026-11-25",
+      "document_date": "2026-11-25",
+      "source_type": "primary_government",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": null,
+      "mime_type": "text/html",
+      "capture_kind": "web review",
+      "capture_id": "DOJ-S130-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S131",
+      "source_id": "DOJ-S131",
+      "title": "House publication · May 11 BIS table",
+      "url": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-of-BIS-License-Decisions.pdf",
+      "final_url": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-of-BIS-License-Decisions.pdf",
+      "date": "2026-11-19",
+      "document_date": "2026-11-19",
+      "source_type": "primary_government",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "downloaded",
+      "access_status": "captured",
+      "sha256": "5b23b3786b827183a0dbbf1dde347862d8bf682fc5cd73212464a4f04128ce4a",
+      "bytes": 89354,
+      "http_status": 200,
+      "mime_type": "application/pdf",
+      "capture_kind": "original",
+      "capture_id": "DOJ-S131-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S132",
+      "source_id": "DOJ-S132",
+      "title": "House · national interest determination",
+      "url": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-HFAC-Summary.pdf",
+      "final_url": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-HFAC-Summary.pdf",
+      "date": "2026-11-19",
+      "document_date": "2026-11-19",
+      "source_type": "primary_government",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "downloaded",
+      "access_status": "captured",
+      "sha256": "30561cce2526d35487249219193b94e6785bcec9b86e7e87f13b4bd70b602f27",
+      "bytes": 152276,
+      "http_status": 200,
+      "mime_type": "application/pdf",
+      "capture_kind": "original",
+      "capture_id": "DOJ-S132-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S133",
+      "source_id": "DOJ-S133",
+      "title": "Jennis v. Huang · shareholder complaint",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/jennis-v-huang-complaint-chancery-delaware.pdf",
+      "final_url": "https://www.courthousenews.com/wp-content/uploads/2026/12/jennis-v-huang-complaint-chancery-delaware.pdf",
+      "date": "2026-12-04",
+      "document_date": "2026-12-04",
+      "source_type": "court_pleading",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "downloaded",
+      "access_status": "captured",
+      "sha256": "0aae94de5d631b4b17289f61e05febf9d2e27c5efafce9354f7da877902a6e35",
+      "bytes": 4329094,
+      "http_status": 200,
+      "mime_type": "application/pdf",
+      "capture_kind": "original",
+      "capture_id": "DOJ-S133-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S134",
+      "source_id": "DOJ-S134",
+      "title": "Bloomberg Law · Antitrust staffing",
+      "url": "https://news.bloomberglaw.com/us-law-week/doj-starts-habeas-surge-by-redirecting-cases-to-antitrust-unit",
+      "final_url": "https://news.bloomberglaw.com/us-law-week/doj-starts-habeas-surge-by-redirecting-cases-to-antitrust-unit",
+      "date": "2026-12-07",
+      "document_date": "2026-12-07",
+      "source_type": "reporting",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": null,
+      "mime_type": "text/html",
+      "capture_kind": "web review",
+      "capture_id": "DOJ-S134-20261210",
+      "privacy_note": "Public source"
+    },
+    {
+      "id": "DOJ-S135",
+      "source_id": "DOJ-S135",
+      "title": "CPI · summary of Bloomberg reporting",
+      "url": "https://www.pymnts.com/cpi-posts/doj-taps-antitrust-lawyers-as-immigration-detention-lawsuits-mount/",
+      "final_url": "https://www.pymnts.com/cpi-posts/doj-taps-antitrust-lawyers-as-immigration-detention-lawsuits-mount/",
+      "date": "2026-12-07",
+      "document_date": "2026-12-07",
+      "source_type": "reporting",
+      "reviewed_as_of": "2026-12-10 America/Denver",
+      "retrieved_at": "2026-12-10",
+      "capture_status": "web review only",
+      "access_status": "read online, no local copy",
+      "sha256": "",
+      "bytes": null,
+      "http_status": null,
+      "mime_type": "text/html",
+      "capture_kind": "web review",
+      "capture_id": "DOJ-S135-20261210",
+      "privacy_note": "Public source"
     }
   ],
   "relationships": [
@@ -5044,6 +5532,86 @@
         "DOJ-C066"
       ],
       "limits": "The settlement does not specify the arch. The reported memo postdates the August agreement. The deposit date, account classification, authority for subsequent use and actual vendor disbursements require separate records. This is a comparator involving the same official, with no NVIDIA funds traced here."
+    },
+    {
+      "from": "Independent directors",
+      "to": "Joon Kim and Wachtell",
+      "type": "retained_for_inquiry",
+      "period": "November 8 – December 9, 2026",
+      "claim_ids": [
+        "DOJ-C067"
+      ],
+      "limits": "The filing separately includes board decisions about Huang among matters under government investigation. It does not assign every topic to every agency. The identity of the lawyer who passed along the White House assurances remains unconfirmed."
+    },
+    {
+      "from": "Jay Clayton",
+      "to": "NVIDIA directors",
+      "type": "reported_introductions",
+      "period": "November 2026",
+      "claim_ids": [
+        "DOJ-C068"
+      ],
+      "limits": "The contact chain narrows the search for dated communications. Neither report identifies Clayton as the author of the assurance delivered through outside counsel."
+    },
+    {
+      "from": "DOJ components",
+      "to": "DOJ Super Intelligence Task Force",
+      "type": "conditional_notice",
+      "period": "October 13, 2026",
+      "claim_ids": [
+        "DOJ-C069"
+      ],
+      "limits": "The task force was to develop a process that would not delay action, with exceptions for urgent cases. No veto appears. The protocol, request dates and notices would establish whether it was used."
+    },
+    {
+      "from": "SDNY Liaw prosecution",
+      "to": "December superseding indictment",
+      "type": "same_proceeding",
+      "period": "March 19 – December 8, 2026",
+      "claim_ids": [
+        "DOJ-C070"
+      ],
+      "limits": "The indictment concerns alleged diversion by named defendants. The wording warrants checking for notice. It does not show the DOJ task force notified Clayton, that Huang was charged or that the separate Groq inquiry entered this channel."
+    },
+    {
+      "from": "Alibaba and ByteDance",
+      "to": "NVIDIA approvals in May table",
+      "type": "identified_draft_recipients",
+      "period": "May 11 snapshot · December 2 testimony",
+      "claim_ids": [
+        "DOJ-C071"
+      ],
+      "limits": "The names identify consignee or operator groups. Approval does not establish direct purchaser, delivery, payment or acceptance of proposed language. The House flags incomplete coverage of applications."
+    },
+    {
+      "from": "NVIDIA",
+      "to": "Commerce",
+      "type": "negotiated_builder_list",
+      "period": "December 2–9, 2026",
+      "claim_ids": [
+        "DOJ-C072"
+      ],
+      "limits": "The applications are proposals. Signed license annexes and shipment records would identify accepted installers. The charge covers the first nine months of fiscal 2027. The wider $2.4 billion quarterly China Hopper figure cannot be used as the tariff base."
+    },
+    {
+      "from": "Jennis Trust",
+      "to": "NVIDIA derivative action",
+      "type": "requested_relief",
+      "period": "December 4, 2026",
+      "claim_ids": [
+        "DOJ-C073"
+      ],
+      "limits": "These are requested remedies. The board had already said its investigation would continue. No finding or award follows from filing the complaint."
+    },
+    {
+      "from": "Criminal Antitrust staff",
+      "to": "Immigration workload",
+      "type": "reported_scope",
+      "period": "December 7, 2026",
+      "claim_ids": [
+        "DOJ-C074"
+      ],
+      "limits": "CPI relies on Bloomberg. This is one reporting chain. Criminal Antitrust staff and the prosecutors of the Megaspeed export case are distinct. No individual assignment or displaced NVIDIA deadline is established."
     }
   ],
   "occupancy_roster": [
@@ -5369,6 +5937,7 @@
     "Series XII final administrator statement, custodian disbursements, member allocations and closing ADV schedules. Confirm any individual dividend against the May record-date register and warrant deferrals.",
     "Match Groq staffing and production priority changes to comparable investigations. Separate receipt, processing, and attorney review dates.",
     "Groq original basis redemption and cancellation schedule, June closing reconciliation, final Series A cap table, and separate employment equity award terms.",
-    "Commerce version history and response receipts, DOJ payroll coding and case continuity, EO routing drafts, Treasury posting and Interior expenditure vouchers."
+    "Commerce version history and response receipts, DOJ payroll coding and case continuity, EO routing drafts, Treasury posting and Interior expenditure vouchers.",
+    "DOJ-SITF notification process and application, director introductions and assurances, approved installer annexes, civil versus criminal Antitrust assignment totals."
   ]
 }

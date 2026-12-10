@@ -464,6 +464,18 @@
     "dec1026": [
       "Arab News · December 10",
       "https://www.arabnews.pk/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3009614"
+    ],
+    "sector": [
+      "Trafigura · pp. 16, 51",
+      "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=51"
+    ],
+    "rights": [
+      "Trafigura · pp. 28, 55, 110",
+      "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=55"
+    ],
+    "bella26": [
+      "D.D.C. 1:26-cv-00992 · entry 16",
+      "https://dockets.justia.com/docket/district-of-columbia/dcdce/1%3A2026cv00992/290660"
     ]
   },
   "records": [
@@ -1174,6 +1186,51 @@
         "gulf26",
         "zero26",
         "dec1026"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Energy earned more than the entire increase in operating profit",
+      "text": "Page 51 of Trafigura’s financial statements shows Energy operating profit rose from $3.0904 billion to $9.9567 billion. That $6.8663 billion increase exceeded the whole group’s $6.8462 billion increase. Metals and Minerals fell $78.1 million and the corporate loss narrowed by $58 million. The company describes supply disruptions and its purchases of U.S. reserve oil. The segment includes other trades. Its result cannot isolate the impact of the war or any one contract.",
+      "titulo": "Energía aportó más que todo el aumento del beneficio operativo",
+      "es": "En la página 51, la ganancia operativa de Energía subió de 3.090,4 a 9.956,7 millones de dólares. El aumento de 6.866,3 millones superó al del grupo, de 6.846,2 millones. Metales y Minerales cayó 78,1 millones y la pérdida corporativa se redujo en 58 millones. Trafigura describe las interrupciones del suministro y las compras de la reserva estadounidense. El segmento incluye otras operaciones y no permite aislar el efecto de la guerra ni de un solo contrato.",
+      "sources": [
+        "sector",
+        "fy26"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Who decides which shareholders can sell?",
+      "text": "Over 1,400 senior employees hold shares. Employees receive preference shares in Trafigura Beheer with economic rights and limited votes. Trafigura Control Holdings decides awards after consultation and controls permission to sell. In FY2026 the group granted 674,537 immediately vested shares worth $53.6 million and 2,572,604 longer-term shares worth $204.4 million. The $258 million grant value is distinct from cash redemptions. Individual payouts require the parent’s redemption register.",
+      "titulo": "Quién decide qué accionistas pueden vender",
+      "es": "Más de 1.400 empleados sénior tienen acciones. Las preferentes de Trafigura Beheer dan derechos económicos y voto limitado. Trafigura Control Holdings decide la asignación tras consultar al grupo y controla los permisos de venta. En 2026 se otorgaron 674.537 acciones de adquisición inmediata por 53,6 millones de dólares y 2.572.604 de adquisición diferida por 204,4 millones. Los 258 millones son el valor otorgado. Los pagos individuales se comprueban con el registro de rescates de la matriz.",
+      "sources": [
+        "rights",
+        "parent26",
+        "cash26"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The Bella 1 had different operating, management and ownership companies",
+      "text": "Treasury cites crew interviews identifying Moldova’s Zolos Shipping as operator. It says Singapore’s Equus Mare helped manage the ship and Russia’s Burevestmarin took ownership in December 2025. The same vessel number, 9230880, appears in the September 3 amended U.S. forfeiture docket alongside $9,940 in currency. The docket entry identifies property sought. It provides no sale price for oil or evidence connecting the vessel to the separate Hong Kong payer in record 59.",
+      "titulo": "El Bella 1 tenía distintas empresas de operación, gestión y propiedad",
+      "es": "El Tesoro cita entrevistas que identifican a Zolos Shipping de Moldavia como operador. Según el Tesoro, Equus Mare de Singapur colaboró en la gestión y Burevestmarin de Rusia adquirió la propiedad en diciembre de 2025. El mismo número 9230880 figura en la demanda de decomiso modificada el 3 de septiembre junto con 9.940 dólares. El expediente identifica bienes reclamados. No acredita una venta de crudo ni un vínculo con el pagador de Hong Kong del registro 59.",
+      "sources": [
+        "link26",
+        "bella26"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The $61.19 million freeze preceded the 2026 war",
+      "text": "The complaint describes Company-1 as a Hong Kong petroleum business. It alleges a cluster of at least seven addresses handled over $1.5 billion in Iranian oil proceeds. Separately, the ten addresses targeted for forfeiture break into seven frozen June 15, 2025 holding 36,119,174.71 USDT and three frozen July 26 holding 25,073,192.88 USDT. The sum matches paragraph 52 exactly. The ten targets overlap the larger network. Do not add wallet traffic, bank transfers and frozen balances.",
+      "titulo": "La congelación de 61,19 millones precedió a la guerra de 2026",
+      "es": "La demanda describe a Company-1 como empresa petrolera de Hong Kong. Atribuye a un grupo de al menos siete direcciones más de 1.500 millones de dólares en operaciones. De las diez direcciones objeto de decomiso, siete congeladas el 15 de junio de 2025 tenían 36.119.174,71 USDT y tres congeladas el 26 de julio tenían 25.073.192,88 USDT. La suma coincide con el párrafo 52. Hay solapamiento entre las direcciones. No se deben sumar movimientos, transferencias bancarias y saldos congelados.",
+      "sources": [
+        "wire26",
+        "seize26"
       ]
     }
   ],

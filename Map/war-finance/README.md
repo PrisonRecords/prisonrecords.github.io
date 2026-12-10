@@ -2,7 +2,7 @@
 
 [How the money moved](https://prisonrecords.github.io/Map/money-trails/index.html) · [Cómo se movió el dinero](https://prisonrecords.github.io/Map/money-trails/es.html) · [48 summaries and original sources](https://prisonrecords.github.io/Map/money-trails/index.html#files)
 
-[Latest evidence](#iran-war-costs-and-the-oil-accounts) · [Seven US reserve awards](reserve-awards.json)
+[Latest evidence](#energy-earnings-and-intermediary-companies) · [Seven US reserve awards](reserve-awards.json)
 
 [38 vendor payments](vendor-payments.json) · [English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)
 
@@ -397,3 +397,29 @@ On December 8 Treasury attributed operations of the Bella 1 to the network of Vi
 Treasury reported no new Iranian oil loadings since August 25 and more than two billion barrels shipped by Gulf partners to international markets under U.S. protection. On December 10 the U.S. commander estimated Iran had lost over $35 billion in potential oil revenue. These are government claims. The estimate requires a baseline volume, prices and collection dates. Neither figure measures U.S. receipts.
 
 [Treasury · December 8](https://home.treasury.gov/news/press-releases/sb0707) · [Treasury · December 2](https://home.treasury.gov/news/press-releases/sb0701) · [Arab News · December 10](https://www.arabnews.pk/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3009614)
+
+## Energy earnings and intermediary companies
+
+### Energy earned more than the entire increase in operating profit
+
+Page 51 of Trafigura’s financial statements shows Energy operating profit rose from $3.0904 billion to $9.9567 billion. That $6.8663 billion increase exceeded the whole group’s $6.8462 billion increase. Metals and Minerals fell $78.1 million and the corporate loss narrowed by $58 million. The company describes supply disruptions and its purchases of U.S. reserve oil. The segment includes other trades. Its result cannot isolate the impact of the war or any one contract.
+
+[Trafigura · pp. 16, 51](https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=51) · [Trafigura · December 8](https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/)
+
+### Who decides which shareholders can sell?
+
+Over 1,400 senior employees hold shares. Employees receive preference shares in Trafigura Beheer with economic rights and limited votes. Trafigura Control Holdings decides awards after consultation and controls permission to sell. In FY2026 the group granted 674,537 immediately vested shares worth $53.6 million and 2,572,604 longer-term shares worth $204.4 million. The $258 million grant value is distinct from cash redemptions. Individual payouts require the parent’s redemption register.
+
+[Trafigura · pp. 28, 55, 110](https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=55) · [Trafigura · pp. 47, 54, 98](https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=47) · [Trafigura · pp. 46, 86, 92, 111](https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=46)
+
+### The Bella 1 had different operating, management and ownership companies
+
+Treasury cites crew interviews identifying Moldova’s Zolos Shipping as operator. It says Singapore’s Equus Mare helped manage the ship and Russia’s Burevestmarin took ownership in December 2025. The same vessel number, 9230880, appears in the September 3 amended U.S. forfeiture docket alongside $9,940 in currency. The docket entry identifies property sought. It provides no sale price for oil or evidence connecting the vessel to the separate Hong Kong payer in record 59.
+
+[Treasury · Baranskyi network](https://home.treasury.gov/news/press-releases/sb0706) · [D.D.C. 1:26-cv-00992 · entry 16](https://dockets.justia.com/docket/district-of-columbia/dcdce/1%3A2026cv00992/290660)
+
+### The $61.19 million freeze preceded the 2026 war
+
+The complaint describes Company-1 as a Hong Kong petroleum business. It alleges a cluster of at least seven addresses handled over $1.5 billion in Iranian oil proceeds. Separately, the ten addresses targeted for forfeiture break into seven frozen June 15, 2025 holding 36,119,174.71 USDT and three frozen July 26 holding 25,073,192.88 USDT. The sum matches paragraph 52 exactly. The ten targets overlap the larger network. Do not add wallet traffic, bank transfers and frozen balances.
+
+[SDNY · 26-cv-08010 ¶¶49–54](https://www.justice.gov/usao-sdny/media/1461216/dl#page=17) · [SDNY · forfeiture complaint](https://www.justice.gov/usao-sdny/pr/us-attorney-seeks-forfeiture-61-million-cryptocurrency-iranian-militarys-black-market)

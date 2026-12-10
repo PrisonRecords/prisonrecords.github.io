@@ -5,6 +5,89 @@ Stanley Woodward had authority over Antitrust personnel before the December 9 su
 [Explore the records](index.html#deep) · [Claims](claims.csv) · [Sources](source-captures.csv) · [Relationships](relationships.csv)
 
 
+
+## The open inquiry and the October DOJ memo
+
+### DOJ-C067 · The directors brought Huang back while their inquiry was open
+
+November 8 – December 9, 2026 · documented
+
+The board opened an investigation on November 8. Independent directors named former acting U.S. Attorney Joon Kim and Wachtell on November 10. Huang returned November 22. The next day the board said its inquiry would continue. The December 9 filing still described it as ongoing, 17 days after reinstatement. The filing separately includes board decisions about Huang among matters under government investigation. It does not assign every topic to every agency. The identity of the lawyer who passed along the White House assurances remains unconfirmed.
+
+November 10 and 23 board statements · 10-Q, November 8 and 22 passages and risk factors
+
+[NVIDIA · appointment of Joon Kim](https://investor.nvidia.com/news/press-release-details/2026/Statement-from-the-Independent-Members-of-the-NVIDIA-Board/default.aspx) · [NVIDIA · review continues after reinstatement](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/) · [NVIDIA Form 10-Q · Legal proceedings and risk factors](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+### DOJ-C068 · Jay Clayton helped connect directors with administration officials
+
+November 2026 · attributed reporting
+
+Trump said he consulted Attorney General Todd Blanche and Director of National Intelligence Jay Clayton before recommending Huang’s return. CBS reported Clayton reviewed intelligence and connected directors with officials for private conversations. Its reporting places him outside the final weekend negotiations. The contact chain narrows the search for dated communications. Neither report identifies Clayton as the author of the assurance delivered through outside counsel.
+
+CBS November 25, Clayton paragraphs · ABC November 24 · 10-Q reinstatement paragraph
+
+[CBS · contacts with directors](https://www.cbsnews.com/news/trump-jensen-huang-nvidia-ceo-reinstated/) · [ABC · Trump describes consultations](https://abcnews.com/US/trump-administration-assured-nvidia-huang-facing-criminal-charges/story?id=138405808) · [NVIDIA Form 10-Q · Legal proceedings and risk factors](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+### DOJ-C069 · DOJ created a route for notice before charges
+
+October 13, 2026 · documented
+
+The Attorney General’s memo consolidated the January AI task force into a new DOJ Super Intelligence Task Force. It named Woodward and Stephen Weiss as designated co-chairs in the Attorney General’s stead. Representatives include Antitrust, Criminal, National Security and the FBI. When requested, offices should notify the group when seeking to open covered investigations and before seeking charges or finalizing a resolution. The task force was to develop a process that would not delay action, with exceptions for urgent cases. No veto appears. The protocol, request dates and notices would establish whether it was used.
+
+October 13 memo pp. 1–2 and notes 3–4
+
+[Attorney General · Super Intelligence Task Force](https://www.justice.gov/opa/media/1470291/dl?inline=)
+
+### DOJ-C070 · Clayton’s earlier case reappears in a superseding indictment
+
+March 19 – December 8, 2026 · cross-record comparison
+
+As U.S. Attorney, Clayton announced the March charges against Liaw and Chang. By November 25 the White House identified him as chair of the federal Super Intelligence Force. The October DOJ memo makes its separate task force the department’s principal liaison to that force. On December 8 DOJ described the expanded Liaw case involving Megaspeed and NVIDIA technology as a Super Intelligence matter in its announcement. The indictment concerns alleged diversion by named defendants. The wording warrants checking for notice. It does not show the DOJ task force notified Clayton, that Huang was charged or that the separate Groq inquiry entered this channel.
+
+March 19 SDNY release · November 25 White House release · October memo p. 1 · December 8 DOJ headline and opening
+
+[SDNY · original Liaw charges](https://www.justice.gov/usao-sdny/pr/three-charged-conspiring-unlawfully-divert-us-artificial-intelligence-technology-china) · [White House · federal force leadership](https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/) · [Attorney General · Super Intelligence Task Force](https://www.justice.gov/opa/media/1470291/dl?inline=) · [DOJ · superseding indictment and prosecution team](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china)
+
+### DOJ-C071 · Two recipients of draft terms account for 25.87% of NVIDIA approvals
+
+May 11 snapshot · December 2 testimony · calculated from public table
+
+Teter confidently named Alibaba and ByteDance. The May table lists NVIDIA applications for Alibaba Group and Beijing ByteDance at 75,000 each, both approved and unshipped. The House counts 879,868 approved chips across 21 applications. Subtract four AMD approvals of 75,000 each to get 579,868 across 17 NVIDIA applications. The two rows account for 150,000 of those chips. The names identify consignee or operator groups. Approval does not establish direct purchaser, delivery, payment or acceptance of proposed language. The House flags incomplete coverage of applications.
+
+BIS pp. 1–2 · House summary p. 1 · Teter pp. 158–159
+
+[House publication · May 11 BIS table](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-of-BIS-License-Decisions.pdf) · [House · national interest determination](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-HFAC-Summary.pdf) · [House interview of Tim Teter](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/Teter-TI_Redacted.pdf)
+
+### DOJ-C072 · Which restrictions changed and what shipped?
+
+December 2–9, 2026 · testimony and filing
+
+Teter said Commerce initially wanted very few server builders. NVIDIA argued capacity was insufficient, proposed more and removed firms Commerce would not accept. The House found four recurring possible installers on all but two NVIDIA applications it reviewed. All reviewed NVIDIA and AMD applications characterized diversion risk as low. NVIDIA later reported partial H200 shipments, a $400 million inventory and purchase-obligation charge and no tariff pass-through. It announced in November that H200 shipments to China had stopped. The applications are proposals. Signed license annexes and shipment records would identify accepted installers. The charge covers the first nine months of fiscal 2027. The wider $2.4 billion quarterly China Hopper figure cannot be used as the tariff base.
+
+Teter pp. 97–98 and 170–171 · House p. 1 · 10-Q H200 discussion
+
+[House interview of Tim Teter](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/Teter-TI_Redacted.pdf) · [House · national interest determination](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-HFAC-Summary.pdf) · [NVIDIA Form 10-Q · Legal proceedings and risk factors](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+### DOJ-C073 · A shareholder asked a court to order completion of the review
+
+December 4, 2026 · pleading
+
+A derivative complaint filed on behalf of NVIDIA asks Delaware Chancery to require completion of an independent investigation, recover specified costs and compel surrender of compensation linked to alleged breaches. These are requested remedies. The board had already said its investigation would continue. No finding or award follows from filing the complaint.
+
+Jennis v. Huang, complaint pp. 91–92, prayer D–F
+
+[Jennis v. Huang · shareholder complaint](https://www.courthousenews.com/wp-content/uploads/2026/12/jennis-v-huang-complaint-chancery-delaware.pdf) · [NVIDIA · review continues after reinstatement](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)
+
+### DOJ-C074 · The reported assignment pool included criminal Antitrust lawyers
+
+December 7, 2026 · attributed reporting
+
+Bloomberg Law reported that criminal attorneys within Antitrust were also directed to support the immigration workload. The earlier emphasis was on civil litigators. Count civil and criminal time separately before estimating enforcement work displaced. CPI relies on Bloomberg. This is one reporting chain. Criminal Antitrust staff and the prosecutors of the Megaspeed export case are distinct. No individual assignment or displaced NVIDIA deadline is established.
+
+December 7 Bloomberg Law reporting, summarized by CPI · CBS staffing coverage
+
+[Bloomberg Law · Antitrust staffing](https://news.bloomberglaw.com/us-law-week/doj-starts-habeas-surge-by-redirecting-cases-to-antitrust-unit) · [CPI · summary of Bloomberg reporting](https://www.pymnts.com/cpi-posts/doj-taps-antitrust-lawyers-as-immigration-detention-lawsuits-mount/) · [CBS News — DOJ’s No. 3 orders antitrust lawyers to assist with immigration detention lawsuits](https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/)
+
 ## December 10 · Commerce and DOJ
 
 ### DOJ-C060 · Commerce asked NVIDIA to circulate proposed license terms
