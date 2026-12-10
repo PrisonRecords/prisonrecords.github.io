@@ -62,6 +62,8 @@ Each study has its own records and financial chronology: [war, WTC, COVID and Ir
 
 [Oil control and contractor payments](https://prisonrecords.github.io/Map/financial-history/oil-comparison/index.html) · [Iraq diagram](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iraq-war-oil-contracts-20261209.png) · [Iran diagram](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iran-war-oil-contracts-20261209.png)
 
+[Political events and financial interests: 40 dated case summaries and receipts](https://prisonrecords.github.io/Map/political-events/index.html)
+
 ## Check and use the records
 
 [Evidence map](https://prisonrecords.github.io/Map/map.html) · [Payment search](https://prisonrecords.github.io/Map/records-search.html) · [Notebook](https://prisonrecords.github.io/Trilium/index.html) · [Database and schema](https://prisonrecords.github.io/Map/database/index.html) · [Download SQLite](https://prisonrecords.github.io/Map/database/prison-records.sqlite)

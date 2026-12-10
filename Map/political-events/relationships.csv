@@ -1,0 +1,103 @@
+id,case_id,from_entity,to_entity,type,relation_type,period,claim_ids,limits
+EVT-REL-b91c5cbf8a440914,EVT01,U.S. Congress / Ronald Reagan,Taxpayers subject to ERTA and TRA 1986,changed_tax_liability,authorization,1981–1991,"[""EAR-C001"",""EAR-C002"",""EAR-C003"",""EAR-C004"",""EAR-C005""]",Population-level rules; no named personal receipt assigned.
+EVT-REL-ebdbac0d19aa50a0,EVT02,U.S. Department of Defense,SDIO R&D programs,funded,budget,Through FY 1991,"[""EAR-C006"",""EAR-C007""]",
+EVT-REL-225b1dddf53f6a4f,EVT02,Sperry / Unisys Corporation,Consultants including Robert M. Brooks and Robert O. Old,inflated_consulting_fees_for_contributions,litigation,1980s; convictions 1991,"[""EAR-C012""]",
+EVT-REL-b3472d65803094fd,EVT02,Charles F. Gardner,Government procurement / illicit funds scheme,criminally_adjudicated_participation,litigation,1989,"[""EAR-C011""]",
+EVT-REL-c364918f285daf1e,EVT03,American Continental Corporation,Lincoln Savings and Loan Association,owned,ownership,1980s,"[""EAR-C017""]",
+EVT-REL-244c984136377b47,EVT03,"Charles H. Keating, Jr.",American Continental Corporation,controlled,ownership,1980s,"[""EAR-C017""]",
+EVT-REL-21acbe4c90072ff0,EVT03,Lincoln subsidiaries,Hotel Pontchartrain Limited Partnership,related_party_lending,budget,1980s,"[""EAR-C018""]",Subsidiaries require transaction-level identification before separate legal-entity nodes.
+EVT-REL-c1e9294103b460aa,EVT03,Federal taxpayers,S&L resolution system,absorbed_estimated_losses,budget,Cost estimated 1999-12-31,"[""EAR-C016""]",
+EVT-REL-77db349e26b94452,EVT04,Coalition contributing governments,U.S. defense funding,cash_contribution,budget,1991,"[""EAR-C021""]",
+EVT-REL-fdc0a9af4750d335,EVT04,Kuwait oil rehabilitation program,"Bechtel, Inc. and named firefighting operators",contractor_participation,contract_reported,1991,"[""EAR-C024"",""EAR-C025""]",Amount per firm not established.
+EVT-REL-58ddfd5cae57064c,EVT05,US/Canada/Mexico governments,Cross-border traders and investors,changed_market_access_and_investor_rights,authorization,1994 onward,"[""EAR-C026"",""EAR-C027"",""EAR-C028""]",
+EVT-REL-4a722c1c1c564913,EVT05,U.S. Treasury Exchange Stabilization Fund,Government of Mexico,provided_stabilization_facility,budget,1995,"[""EAR-C029""]",
+EVT-REL-2b7c39826e01975b,EVT05,Government of Mexico,U.S. Treasury,repaid_and_paid_interest,budget,1995–1997,"[""EAR-C030""]",
+EVT-REL-f4454215cecf1103,EVT06,US Congress/Bill Clinton,China trade treatment,authorized_permanent_normal_relations,authorization,2000,"[""EAR-C031""]",
+EVT-REL-1f4c94a9c035c0fb,EVT06,George W. Bush,China trade treatment,implemented_PNTR,authorization,2001–2002,"[""EAR-C032"",""EAR-C033""]",
+EVT-REL-2ac9e9d352eeded6,EVT06,PNTR tariff-risk reduction,Exposed US manufacturing industries,empirically_linked_to_employment_decline,disclosure,Post 2001,"[""EAR-C035""]",Study-level causal design; no firm-level wrongdoing inference.
+EVT-REL-e3a719112d96de36,EVT07,US Department of Justice/OJP,Eligible state correctional programs,awarded_grants,budget,FY 1996–1999,"[""EAR-C039"",""EAR-C041""]",Do not add overlapping TIS and combined VOI/TIS totals.
+EVT-REL-b5861a927f07c1ea,EVT07,Federal TIS grant eligibility,Some state sentencing choices,reported_policy_influence,disclosure,1990s,"[""EAR-C040""]",Self-reported influence in15of27recipientstates; decisive in4.
+EVT-REL-1a493d4bfc1d90b5,EVT08,State/local TANF agencies,Named nonprofit and for-profit service providers,contracted_services,contract_executed,2001,"[""EAR-C044"",""EAR-C045"",""EAR-C046""]",
+EVT-REL-1ad87f5b7fe60d3f,EVT08,"Affiliated Computer Services, Inc.",Lockheed Martin IMS,acquired,ownership,August 2001,"[""EAR-C046""]",GAO naming; underlying subsidiary legal form unverified.
+EVT-REL-4dc097de38458942,EVT09,FCC / Telecommunications Act 1996,Radio ownership market,relaxed_ownership_caps,authorization,1996,"[""EAR-C048""]",
+EVT-REL-0ce5904b25387a2b,EVT09,Clear Channel Communications Inc.,AMFM Inc.,proposed_acquisition,disclosure,2000,"[""EAR-C050""]",
+EVT-REL-1694b9b7420cb78b,EVT09,US Department of Justice,Clear Channel/AMFM transaction,required_divestitures,litigation,2000,"[""EAR-C051"",""EAR-C052""]",
+EVT-REL-6b1f3577a32720e7,EVT09,Spectrum license purchasers,USGovernment,paid_auction_collections,budget,FY 1995; FY 2000,"[""EAR-C049""]",
+EVT-REL-f2e2ffcf04b12e07,EVT10,US Congress/Bill Clinton,Financialholdingcompanies,expanded_affiliation_authority,authorization,1999,"[""EAR-C053""]",
+EVT-REL-0af12f26b832b8d1,EVT10,Citigroup Inc.,Robert E. Rubin,employment_and_compensation,service,1999–2005,"[""EAR-C056"",""EAR-C057""]",
+EVT-REL-95afecf6db1334fa,EVT10,Citigroup Inc.,Associates First Capital Corporation,acquired,ownership,2000,"[""EAR-C055""]",FCICuses Associates First; exactcorporateform shouldbecheckedagainstmergerfiling beforecanonicalmerge.
+EVT-REL-e52f7e910c8fa736,EVT11,US Army,Brown and Root Services,contracted_support_services,contract_executed,1995–2000,"[""EAR-C060"",""EAR-C061""]",Award-levellegalentityformnotverified; donotrelabellater KBRLLCas 1995recipient.
+EVT-REL-67d77f742ae18789,EVT11,Halliburton Company,Dick Cheney,paid_executive_compensation,disclosure,1995–2000,"[""EAR-C063"",""EAR-C064"",""EAR-C065""]",Noallocationofpaytothiscontract.
+EVT-REL-e9a36ff92e729234,EVT11,Halliburton Company,Brown & Root Services Corporation,subsidiary,ownership,1998; reported2004,"[""EAR-C066""]",Exact match to the GAO contractor short name requires the award document.
+EVT-REL-993baa52bc6fbfc6,EVT11,Brown & Root Services Corporation,"Kellogg Brown & Root, Inc.",merged_into,ownership,By2004 proxy,"[""EAR-C066""]",Merger effective date not stated in the cited paragraph.
+EVT-REL-82a97ce26a9155ef,EVT12,Federal tax code,Eligible taxpayers,tax_liability_reduction,authorization,2001–2003,"[""MID-C001"",""MID-C002"",""MID-C003"",""MID-C004"",""MID-C005"",""MID-C006""]",Class-level relationship; not an entity-specific cash grant.
+EVT-REL-e7ab09f789e943bf,EVT13,TSA,Unisys Corporation,managed_IT_award,contract_executed,2002,"[""MID-C008""]","Initial ceiling, not total paid."
+EVT-REL-c3957edfd4f17ae0,EVT13,DHS,Accenture,US_VISIT_prime_contract,contract_executed,2004,"[""MID-C011""]",Exact subsidiary unresolved.
+EVT-REL-889e6646673dc1ba,EVT14,CMS,Humana Inc.,Part_D_contract_and_subsidy_administration,management,2016,"[""MID-C019""]",Federal revenue share is broader than Part D.
+EVT-REL-4175026416c862fa,EVT14,Drug manufacturers,Part D plan sponsors,rebates_via_PBMs,contract_reported,2016,"[""MID-C016"",""MID-C018""]",Concessions and fee income must be distinguished.
+EVT-REL-8107d0e19f53e3f2,EVT15,FEMA,Four initial housing primes,temporary_housing_payments,contract_reported,2005-09–2007-01,"[""MID-C020""]",
+EVT-REL-6b56eb3c25b7171d,EVT15,FEMA,"Clearbrook, LLC",base_camp_contract,contract_executed,2005–2006,"[""MID-C024""]",No misconduct finding inferred from contractor listing.
+EVT-REL-e9c5f4ea3d03b306,EVT16,Federal Reserve Bank of New York,Maiden Lane III LLC,senior_loan,budget,2008,"[""MID-C030""]",
+EVT-REL-7e13861f1bfe78cb,EVT16,Maiden Lane III LLC,AIG Financial Products counterparties,CDO_purchase_and_CDS_termination,budget,2008,"[""MID-C031""]",
+EVT-REL-6b9ea924b60e0dc8,EVT16,Maiden Lane III LLC,BlackRock Financial Management Inc.,investment_management_fees,contract_reported,2008–2010,"[""MID-C033""]",
+EVT-REL-66462f8b2041c3fb,EVT17,Chrysler Group LLC,U.S. Treasury,loan_repayment,budget,2011-05-24,"[""MID-C039""]",Cancellation of the additional $2.1 billion commitment is not cash repayment.
+EVT-REL-082af839ef94f688,EVT17,Fiat,U.S. Treasury,purchase_of_Chrysler_stake_and_rights,ownership,2011-07-21,"[""MID-C040""]",
+EVT-REL-4437c12419db1e2b,EVT17,General Motors Holdings LLC,U.S. Treasury,debt_obligation_and_repayment_ledger,budget,2009–2013,"[""MID-C042""]",
+EVT-REL-16ee6f405054699d,EVT18,"Solyndra, Inc.","Solyndra Fab 2, LLC",wholly_owned_project_borrower,ownership,2009-03-11,"[""MID-C045""]",
+EVT-REL-6cf47036f07c6b3f,EVT18,DOE,"Solyndra Fab 2, LLC",loan_guarantee,budget,2009,"[""MID-C044"",""MID-C045""]",
+EVT-REL-d58af6e44189b2f2,EVT18,DOE,"Tesla Motors, Inc.",ATVM_loan_repaid,budget,2010–2013,"[""MID-C048"",""MID-C049""]",
+EVT-REL-f30ad3518dfb052b,EVT19,Federal premium tax credits,Private marketplace insurers,premium_financing_for_eligible_households,budget,2014,"[""MID-C051"",""MID-C052""]",Aggregate flow; not insurer net income.
+EVT-REL-ef145f64381063fc,EVT19,Insurers below MLR standard,Enrollees and employer plans,mandatory_rebates,budget,2011–2012,"[""MID-C054"",""MID-C055""]",
+EVT-REL-4f181010ee2c5d9e,EVT20,BP Exploration and Production Inc.,U.S. criminal enforcement and designated recipients,criminal_fines_and_penalties,litigation,2013,"[""MID-C060""]",
+EVT-REL-5dd2a4689cb9d2e7,EVT20,Transocean Ocean Holdings LLC,U.S. civil enforcement,Clean_Water_Act_settlement,litigation,2013,"[""MID-C061"",""MID-C062""]",Agreement announcement; later court/payment status separate.
+EVT-REL-1eaad7f1cb4e013b,EVT20,Halliburton Energy Services Inc.,U.S. criminal enforcement,evidence_destruction_fine,litigation,2013,"[""MID-C063""]",
+EVT-REL-b783ba115228ed70,EVT21,2018 law and 2019 Fed tailoring,SVB Financial Group,reduced_or_delayed_prudential_requirements,authorization,2018–2023,"[""MID-C065"",""MID-C066""]",
+EVT-REL-9916c64a2af3b253,EVT21,Signature Bank,Scott Shay,executive_compensation,disclosure,2022,"[""MID-C070""]",Total grant-date compensation; not all cash.
+EVT-REL-8cbbaa3201d86915,EVT22,U.S. Treasury/OFAC,Libyan authorities,unblocks_access_to_Libyan_assets,custodial_transfer,2011,"[""MID-C073"",""MID-C075""]",Release of foreign-owned assets; not a U.S. payment.
+EVT-REL-f6c4b787993750be,EVT22,Libyan National Oil Company,Marathon Oil Corporation,pre_existing_oil_sales,contract_reported,2010,"[""MID-C078""]","Revenue share, not profit."
+EVT-REL-b15301b8c7e78ead,EVT23,Public Law 115-97,C corporations,tax_rate_reduction,authorization,2018 onward,"[""REC-C001""]",
+EVT-REL-aaf2590f3eb258a7,EVT23,Public Law 115-97,Eligible pass-through owners,tax_deduction,authorization,Original TCJA regime,"[""REC-C002""]",No individual tax saving quantified.
+EVT-REL-c8e1e8e57f1a0c92,EVT24,Public Law 119-21,Eligible business owners,permanent_tax_preference,authorization,2025 onward,"[""REC-C012""]",
+EVT-REL-4a9184165b3cc784,EVT25,USDA Market Facilitation Program,Agricultural producer recipients,direct_program_payment,budget,2018–2019,"[""REC-C013"",""REC-C014""]",
+EVT-REL-b19586bc521b5066,EVT25,USDA Food Purchase and Distribution Program,JBS USA,procurement_award,contract_executed,By May 2019,"[""REC-C016""]",Congressional reported award value; exact legal awardee unresolved.
+EVT-REL-2fc2df52ac64c779,EVT25,JBS S.A.,JBS USA,parent_ownership,ownership,2019,"[""REC-C016""]",Ownership as reported in Senate oversight letter.
+EVT-REL-9ad09b9a001ac4fe,EVT26,IEEPA tariff executive orders,Importers,duty_assessment,authorization,2025–2026,"[""REC-C019"",""REC-C020""]",Court invalidated this statutory basis.
+EVT-REL-a0c8afa54d994e9a,EVT26,CBP,Treasury refund process,refund_certification,budget,September 2026,"[""REC-C021"",""REC-C022"",""REC-C023""]",Transmission is not every importer receipt.
+EVT-REL-edad88b51ce46772,EVT27,USMCA rules of origin,U.S. automotive parts producers,market_access_and_sourcing_effect,authorization,2024 modeled effects,"[""REC-C027"",""REC-C028"",""REC-C029""]",Economic model rather than a payment ledger.
+EVT-REL-59a103f2fface1ab,EVT27,USMCA labor enforcement,Panasonic Automotive Systems workers,labor_remedy,litigation,July 2022,"[""REC-C030""]","26 offers, no aggregate cash total."
+EVT-REL-6bbb05d4c094b931,EVT28,FTA,Gateway Development Commission,grant_agreement,budget,July 2024,"[""REC-C035""]",
+EVT-REL-9eb686a2315ab5d0,EVT28,Federal RRIF program,Hudson Tunnel local-share borrowers,loan_commitment,budget,July 2024,"[""REC-C035""]",Repayable financing.
+EVT-REL-bc6faad837d58709,EVT28,Gateway Development Commission,Schiavone/Dragados/Lane JV,construction_award,contract_executed,August 2024,"[""REC-C036""]",
+EVT-REL-22d828b763031002,EVT28,SPC Construction Co. LLC,Schiavone/Dragados/Lane JV,joint_venture_membership,ownership,November 2026,"[""REC-C036""]",Contractor statement; executed JV agreement not obtained.
+EVT-REL-794d3ca70aa08462,EVT29,Department of Commerce,Intel,grant_disbursement,budget,By April 2026,"[""REC-C039"",""REC-C040""]",
+EVT-REL-8fb5d0c36f3cbfa4,EVT29,Intel,Department of Commerce,government_equity_interest,ownership,August 2025,"[""REC-C041""]","Government stake, not an official personal holding."
+EVT-REL-3a144ba2ffdb8dff,EVT29,Department of Commerce,"GlobalWafers America, LLC and MEMC LLC",direct_funding_award,budget,January 2025 catalog,"[""REC-C042""]",Combined $406 million ceiling.
+EVT-REL-05f858980af811cd,EVT29,Department of Commerce,HPI Federal LLC,direct_funding_award,budget,January 2025 catalog,"[""REC-C043""]","Up to $53 million, not disbursed total."
+EVT-REL-f772df61d2ee61db,EVT29,Department of Commerce,"Samsung Austin Semiconductor, LLC",direct_funding_award,budget,January 2025 catalog,"[""REC-C043""]","Up to $4.745 billion, not disbursed total."
+EVT-REL-74d198f73f31402d,EVT30,Department of Energy,"Holtec Palisades, LLC",closed_loan,budget,September 2024,"[""REC-C047""]",Drawdowns and repayments not captured.
+EVT-REL-73cf1ba3250e4db8,EVT30,CMS negotiated prices,Medicare patients,projected_cost_reduction,disclosure,2026 prices,"[""REC-C052"",""REC-C053""]","Forecast and counterfactual, not final paid claims."
+EVT-REL-8e3d17d4fb60ec32,EVT31,Hancock JV Bidco L.L.C.,SIG CRE 2023 Venture LLC,equity_purchase,ownership,December 2023,"[""REC-C056""]",20% equity for $1.2 billion.
+EVT-REL-ec12563a34977205,EVT31,FDIC receivership,SIG CRE 2023 Venture LLC,retained_equity_and_seller_financing,ownership,December 2023,"[""REC-C057"",""REC-C058""]",80% equity retained and approximately $6 billion note.
+EVT-REL-4464b1d104f3771d,EVT31,Assessed insured banks,Deposit Insurance Fund,special_assessment_recovery,budget,Through September 2025,"[""REC-C059"",""REC-C060""]",
+EVT-REL-f5b3b4451425fb66,EVT32,Federal Student Aid,Federal loan servicers,performance_fee_withholding,budget,Before February 2025,"[""REC-C067""]","$850,000 aggregate; company split not obtained."
+EVT-REL-95794adf71a53079,EVT32,Maximus Education LLC,Aidvantage,does_business_as,disclosure,November 2025,"[""REC-C068""]",
+EVT-REL-74e3f66bda0da492,EVT33,Da Afghanistan Bank reserves,Fund for the Afghan People,reserve_asset_transfer,custodial_transfer,September 2022,"[""REC-C071""]",
+EVT-REL-1842fdf73c6ab6e0,EVT33,Fund for the Afghan People,Bank for International Settlements,banking_custody,custodial_transfer,2022 founding structure,"[""REC-C072""]",BIS does not approve distributions.
+EVT-REL-e97abc21b835f931,EVT33,Guillaume Braidi,Poncet Turrettini,disclosed_professional_affiliation,service,At December 2026 cutoff,"[""REC-C077""]",No payment amount or ownership of fund assets established.
+EVT-REL-9c3448878d46275e,EVT34,US Army,Javelin Joint Venture,production award,contract_executed,2023–2024,"[""CUR-C003"",""CUR-C004""]",
+EVT-REL-3303f420f65ec3f6,EVT34,USAID,Deloitte Consulting LLP,oversight contractor,management,2022–2025,"[""CUR-C005""]",
+EVT-REL-f5298fe447bed6f8,EVT34,USAID,KPMG,oversight contractor,management,2022–2025,"[""CUR-C005""]",
+EVT-REL-7b05fb7fe98f8300,EVT35,State Department,Government of Israel,emergency arms-sale authorization,authorization,2023–2026,"[""CUR-C009"",""CUR-C010""]",
+EVT-REL-e7bbd07e92bd00d7,EVT35,Government of Israel,Boeing,proposed FMF procurement,contract_reported,2024 notification,"[""CUR-C011""]","Proposed value, not cash received."
+EVT-REL-879fdaaf08a2d935,EVT36,Secretary of State,US Treasury,directs sovereign-fund disbursements,executive_direction,2026,"[""CUR-C014""]",
+EVT-REL-adedb41b16f5676b,EVT36,OFAC,Chevron Corporation,licensed oil/gas operations,authorization,2026,"[""CUR-C016""]",Authorization is not proof of realized income.
+EVT-REL-6b68214549a3bd8c,EVT37,Elon Musk,White House Office,special government employee and adviser,service,2025,"[""CUR-C021""]",
+EVT-REL-08bbd66f84159969,EVT37,Space Systems Command,Space Exploration Technologies Corp.,competitive requirements contract,contract_executed,2025,"[""CUR-C022""]",
+EVT-REL-0616198e1bbe04ec,EVT37,Space Systems Command,United Launch Services LLC,competitive requirements contract,contract_executed,2025,"[""CUR-C023""]",
+EVT-REL-006b1b5523f22a83,EVT37,Space Systems Command,Blue Origin LLC,competitive requirements contract,contract_executed,2025,"[""CUR-C023""]",
+EVT-REL-9031dfd578b7f7f7,EVT38,Citizens United ruling,Independent corporate spending,removes expenditure restriction,authorization,2010,"[""CUR-C025""]",
+EVT-REL-b3732cc793d49483,EVT38,SpeechNow ruling,Independent-expenditure-only committees,removes contribution limit,authorization,2010,"[""CUR-C026""]",
+EVT-REL-1fa01f0ca863a4b2,EVT39,Save America,Hudson Digital LLC,reported vendor payments,contract_reported,2021–2022,"[""CUR-C031""]",
+EVT-REL-2a2f7b9b947d8939,EVT39,MAGA PAC,2M Document Management & Imaging LLC,recount-account document-review payments,contract_reported,2021,"[""CUR-C034""]",
+EVT-REL-ed21e50ca5860f6c,EVT39,Save America,"National Public Affairs, LLC",reported consulting payments,contract_reported,through 2022,"[""CUR-C035""]",
+EVT-REL-2e774370b69f2f0e,EVT40,2011 debt-limit delay,US Treasury borrowing costs,estimated increase,disclosure,FY2011,"[""CUR-C037""]",

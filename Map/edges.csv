@@ -15844,3 +15844,1113 @@ Status: verified_primary
 Limit: An acting DOJ title does not mean the person has never been Senate-confirmed. This fact alone is not an AG designation.
 
 Relationship limit: Separate concurrent HUD PAS office","[{""title"":""DOJ — Acting Civil Rights AAG Craig W. Trainor"",""url"":""https://www.justice.gov/crt/staff-profile/acting-assistant-attorney-general"",""locator"":""biography web lines47–50,62; claim DOJ-C022""}]",service
+political-edge-dd070bcfc83bd032889b,political-entity-u-s-congress-ronald-reagan-1236aa3b09,political-entity-taxpayers-subject-to-erta-and-tra-1986-ac77c2dc8d,changed tax liability · 1981–1991,False,True,"EAR-C001 — The 1981 law phased in a 23% reduction in individual rates, reduced the top rate from 70% to 50%, and indexed individual income-tax parameters starting in 1985.
+Period: 1981–1985
+Measure: statutory rate change
+Amount: 23 percent rate reduction
+Status: documented_policy
+Limit:
+
+EAR-C002 — The 1981 law accelerated depreciation through ACRS and expanded estate-tax and IRA provisions; these changed tax liabilities rather than issuing procurement payments.
+Period: 1981 onward
+Measure: tax-base and timing rules
+Amount: null None
+Status: documented_policy
+Limit:
+
+EAR-C003 — TRA 1986 reduced the top statutory individual rate from 50% to 28% and the corporate rate from 46% to 34%; a 33% individual phaseout band also applied at intermediate income levels.
+Period: 1986 law, phased implementation
+Measure: statutory rates
+Amount: null None
+Status: documented_policy
+Limit: A top statutory rate does not equal every taxpayer’s effective rate.
+
+EAR-C004 — The five-year 1987–1991 estimate projected individual income-tax receipts lower by $121.9 billion, corporate receipts higher by $120.3 billion, and excises higher by $1.5 billion.
+Period: FY 1987–1991
+Measure: projected individual revenue reduction
+Amount: 121900000000 USD USD
+Status: government_budget_estimate
+Limit: Ex ante estimate; not measured realized savings or an amount paid to a named person.
+
+EAR-C005 — TRA 1986 repealed the investment tax credit, broadened business taxable income and expanded corporate AMT. The IRS study describes incentives to elect S-corporation status or distribute deductible payments.
+Period: 1984–1990 study window
+Measure: statutory changes and observed organizational response
+Amount: null None
+Status: documented_policy
+Limit:
+
+Relationship limit: Population-level rules; no named personal receipt assigned.","[{""title"":""Treasury OTA81 Revenue Effects of Major Tax Bills"",""url"":""https://home.treasury.gov/system/files/131/WP-81.pdf"",""locator"":""OTA81 p12, Economic Recovery Tax Act 1981 bullet list; claim EAR-C001""},{""title"":""Treasury OTA81 Revenue Effects of Major Tax Bills"",""url"":""https://home.treasury.gov/system/files/131/WP-81.pdf"",""locator"":""OTA81 p12, ERTA bullet list; claim EAR-C002""},{""title"":""IRS SOI Corporate Business Activity Before and After TRA1986"",""url"":""https://www.irs.gov/pub/irs-soi/86cobusact.pdf"",""locator"":""Figure A, Major Changes in Investment Taxation; claim EAR-C003""},{""title"":""Senate Finance Republican Staff Tax Reform Report"",""url"":""https://www.govinfo.gov/content/pkg/CPRT-113SPRT91797/pdf/CPRT-113SPRT91797.pdf"",""locator"":""Printed p22, fn86 citing JCT 1987 p1378; claim EAR-C004""},{""title"":""IRS SOI Corporate Business Activity Before and After TRA1986"",""url"":""https://www.irs.gov/pub/irs-soi/86cobusact.pdf"",""locator"":""Figure A and introductory discussion pp1–2; claim EAR-C005""}]",authorization
+political-edge-f55ab5ec4e7cf1baeb27,history-u-s-department-of-defense-14c9054a,political-entity-sdio-r-d-programs-7b341c3a7c,funded · Through FY 1991,False,True,"EAR-C006 — GAO reported that SDIO received $20.9 billion for ballistic-missile-defense research and development through fiscal 1991.
+Period: Through FY 1991
+Measure: R&D funding received
+Amount: 20900000000 USD USD
+Status: documented_program_funding
+Limit:
+
+EAR-C007 — GAO found unrealistic funding requests and optimistic schedules impaired efficient R&D, with major energy demonstrations cancelled or reduced after investment.
+Period: Review 1991
+Measure: audit assessment
+Amount: null None
+Status: audit_finding
+Limit:
+
+Relationship limit:","[{""title"":""GAO T-NSIAD-91-33, Strategic Defense Initiative"",""url"":""https://www.gao.gov/products/t-nsiad-91-33"",""locator"":""GAO T-NSIAD-91-33 Highlights, finding1; claim EAR-C006""},{""title"":""GAO T-NSIAD-91-33, Strategic Defense Initiative"",""url"":""https://www.gao.gov/products/t-nsiad-91-33"",""locator"":""Highlights, findings2–5; claim EAR-C007""}]",budget
+political-edge-993a12e3750a3d057054,political-entity-sperry-unisys-corporation-931eb7cadb,political-entity-consultants-including-robert-m-brooks-and--48173fd3be,inflated consulting fees for contributions · 1980s; convictions 1991,False,True,"EAR-C012 — DOJ’s 1991 report says Sperry/Unisys paid inflated consultant fees to fund contributions in other people’s names. Robert M. Brooks and Robert O. Old pleaded guilty and each received a $2,000 fine.
+Period: 1991
+Measure: fine per named defendant
+Amount: 2000 USD USD
+Status: adjudicated_misconduct
+Limit:
+
+Relationship limit:","[{""title"":""DOJ Public Integrity Section report1991"",""url"":""https://www.justice.gov/criminal/criminal-pin/file/1340416/dl?inline="",""locator"":""Operation Illwind, United States v. Brooks and United States v. Old; claim EAR-C012""}]",litigation
+political-edge-7ccc907bc38aa837dec8,political-entity-charles-f-gardner-f510c5a1ce,political-entity-government-procurement-illicit-funds-schem-56991503fb,criminally adjudicated participation · 1989,False,True,"EAR-C011 — DOJ reports Charles F. Gardner pleaded guilty to conspiracy, bribery and a tax-return offense. On September 15, 1989, he was sentenced to 32 months and a $40,000 fine, with a reduced sentence for cooperation.
+Period: 1989
+Measure: criminal fine
+Amount: 40000 USD USD
+Status: adjudicated_misconduct
+Limit: Case-specific defendant; not a finding against every defense supplier or policy official.
+
+Relationship limit:","[{""title"":""DOJ Public Integrity Section report1989"",""url"":""https://www.justice.gov/usdoj-media/criminal/media/1107001/dl?inline="",""locator"":""United States v. Gardner, Operation Illwind section; claim EAR-C011""}]",litigation
+political-edge-978ecbe005a5e156f906,political-entity-american-continental-corporation-d172b35d8f,election-entity-8db4ef8eb15ebc35,owned · 1980s,False,True,"EAR-C017 — OTS found Lincoln Savings and Loan Association was wholly owned by American Continental Corporation, with Charles H. Keating, Jr. as ACC chairman and controlling shareholder.
+Period: 1980s; order 1993
+Measure: ownership and control
+Amount: null None
+Status: administrative_finding
+Limit:
+
+Relationship limit:","[{""title"":""OTS final decision and order Charles Keating AP93-85"",""url"":""https://www.occ.gov/static/ots/enforcement/93870.pdf"",""locator"":""Decision pp1,7–8; claim EAR-C017""}]",ownership
+political-edge-2027371e3cff2a250488,political-entity-charles-h-keating-jr-47eba65815,political-entity-american-continental-corporation-d172b35d8f,controlled · 1980s,False,True,"EAR-C017 — OTS found Lincoln Savings and Loan Association was wholly owned by American Continental Corporation, with Charles H. Keating, Jr. as ACC chairman and controlling shareholder.
+Period: 1980s; order 1993
+Measure: ownership and control
+Amount: null None
+Status: administrative_finding
+Limit:
+
+Relationship limit:","[{""title"":""OTS final decision and order Charles Keating AP93-85"",""url"":""https://www.occ.gov/static/ots/enforcement/93870.pdf"",""locator"":""Decision pp1,7–8; claim EAR-C017""}]",ownership
+political-edge-a1ac4c56de817803291b,political-entity-lincoln-subsidiaries-5552930f88,political-entity-hotel-pontchartrain-limited-partnership-6edc6309a9,related party lending · 1980s,False,True,"EAR-C018 — OTS found Keating caused Lincoln subsidiaries to lend to Hotel Pontchartrain Limited Partnership, a tax shelter in which he, family members and related officers were partners. Nonpayment caused approximately $24.2 million in Lincoln losses.
+Period: Transaction 1980s; decision 1993
+Measure: institution loss in specified related-party transaction
+Amount: 24200000 USD USD
+Status: administrative_finding
+Limit: A limited partnership, not an LLC; loss is not the amount personally received by Keating.
+
+Relationship limit: Subsidiaries require transaction-level identification before separate legal-entity nodes.","[{""title"":""OTS final decision and order Charles Keating AP93-85"",""url"":""https://www.occ.gov/static/ots/enforcement/93870.pdf"",""locator"":""Decision pp2,8–11, HPLP transaction; claim EAR-C018""}]",budget
+political-edge-e86301af236e747e12da,political-entity-federal-taxpayers-58295a4242,political-entity-s-l-resolution-system-390b27b01e,absorbed estimated losses · Cost estimated 1999-12-31,False,True,"EAR-C016 — FDIC researchers estimated total S&L cleanup cost of $152.9 billion as of December 31, 1999: $123.8 billion for taxpayers and $29.1 billion for the thrift industry.
+Period: Estimate as of 1999-12-31
+Measure: estimated cleanup loss
+Amount: 152900000000 USD USD
+Status: government_cost_estimate
+Limit: Includes indirect costs; excludes financing interest on federal debt; not gross failed-bank assets.
+
+Relationship limit:","[{""title"":""Curry and Shibut Cost of Savings and Loan Crisis, FDIC Banking Review"",""url"":""https://archive.fdic.gov/view/fdic/9804/fdic_9804_DS1.pdf"",""locator"":""Table4 and concluding cost discussion pp32–33; claim EAR-C016""}]",budget
+political-edge-9a2aeac48b7f87959d5b,political-entity-coalition-contributing-governments-56aa351801,political-entity-u-s-defense-funding-13cbafbda0,cash contribution · 1991,False,True,"EAR-C021 — GAO recorded $48.3 billion in allied cash pledges and $42.4 billion in cash received as of September 12, 1991.
+Period: 1991-09-12
+Measure: cash contributions received
+Amount: 42400000000 USD USD
+Status: documented_flow
+Limit: Pledges and receipts are different; exclude in-kind support from cash total.
+
+Relationship limit:","[{""title"":""GAO NSIAD-91-304, Operation Desert Shield/Storm"",""url"":""https://www.gao.gov/assets/nsiad-91-304.pdf"",""locator"":""Results in Brief and allied contributions section; claim EAR-C021""}]",budget
+political-edge-45dc7cd4da389d903e27,political-entity-kuwait-oil-rehabilitation-program-011bb1ef8e,political-entity-bechtel-inc-and-named-firefighting-operato-9cc9def010,contractor participation · 1991,False,True,"EAR-C024 — DoD’s oil-fire history names Bechtel, Inc. for construction and logistics, and Red Adair, Boots and Coots, Safety Boss and Wild Well Control, Inc. for early firefighting. OGE Drilling-Kuwait, Inc. coordinated teams.
+Period: March 1991 onward
+Measure: identified contractor participation
+Amount: null None
+Status: documented_operational_role
+Limit: Historical names as reported; exact affiliates and contract signatories require originals.
+
+EAR-C025 — DoD’s historical account says Kuwait’s oil-industry rehabilitation exceeded $5 billion and Kuwait spent an estimated $1.5 billion on firefighting alone.
+Period: 1991 restoration
+Measure: rehabilitation spending lower bound
+Amount: 5000000000 USD USD
+Status: government_historical_estimate
+Limit: Firefighting is a subset, not an amount to add; no company-by-company allocation.
+
+Relationship limit: Amount per firm not established.","[{""title"":""DoD GulfLINK TabC Fighting the Oil Well Fires"",""url"":""https://gulflink.osd.mil/owf_ii/owf_ii_tabc.htm"",""locator"":""Tab C, initial contractor paragraphs; claim EAR-C024""},{""title"":""DoD GulfLINK TabC Fighting the Oil Well Fires"",""url"":""https://gulflink.osd.mil/owf_ii/owf_ii_tabc.htm"",""locator"":""Tab C final paragraph, notes237–239; claim EAR-C025""}]",contract_reported
+political-edge-ac7b1fa6770086420437,political-entity-us-canada-mexico-governments-548f0cfc21,political-entity-cross-border-traders-and-investors-77ab2d153c,changed market access and investor rights · 1994 onward,False,True,"EAR-C026 — GAO’s 1993 analysis describes tariff and licensing liberalization plus investor protections concerning capital transfers, expropriation, discrimination and arbitration.
+Period: 1993 agreement; effective 1994
+Measure: trade and investor rules
+Amount: null None
+Status: documented_policy
+Limit:
+
+EAR-C027 — USITC described positive but modest aggregate effects in its review of NAFTA’s first three years, with sector outcomes varying.
+Period: 1994–1996
+Measure: modeled trade/economic effects
+Amount: null None
+Status: government_economic_analysis
+Limit: Observed trade growth is not all attributable to NAFTA.
+
+EAR-C028 — The USITC review estimated that NAFTA increased US exports to Mexico by 3.2% and imports from Mexico by 6.4% in 1996 relative to a no-NAFTA model baseline.
+Period: 1996
+Measure: model-estimated trade effect
+Amount: null None
+Status: econometric_estimate
+Limit: Model counterfactual; not a payment or direct job count.
+
+Relationship limit:","[{""title"":""GAO T-GGD-93-44, NAFTA issues"",""url"":""https://www.gao.gov/products/t-ggd-93-44"",""locator"":""Highlights findings on goods and investment; claim EAR-C026""},{""title"":""USITC Publication 3103, Year in Trade 1997"",""url"":""https://www.usitc.gov/publications/332/pub3103.pdf"",""locator"":""NAFTA section, review of Publication3045; claim EAR-C027""},{""title"":""USITC Publication 3103, Year in Trade 1997"",""url"":""https://www.usitc.gov/publications/332/pub3103.pdf"",""locator"":""NAFTA economic effects bullet list, printedpp70–71; claim EAR-C028""}]",authorization
+political-edge-12a9e44142a7acae7dbc,political-entity-u-s-treasury-exchange-stabilization-fund-97375fd68b,political-entity-government-of-mexico-c03007170f,provided stabilization facility · 1995,False,True,"EAR-C029 — The presidential report described up to $20 billion in US Exchange Stabilization Fund support under the February 21, 1995 agreements.
+Period: 1995
+Measure: facility commitment ceiling
+Amount: 20000000000 USD USD
+Status: documented_financing_authority
+Limit: Separate decision from NAFTA; commitment ceiling exceeds actual draws.
+
+Relationship limit:","[{""title"":""Presidential Report on Mexican Economic Crisis, H.Doc104-44"",""url"":""https://www.govinfo.gov/content/pkg/CDOC-104hdoc44/pdf/CDOC-104hdoc44.pdf"",""locator"":""Support package and agreements summary; claim EAR-C029""}]",budget
+political-edge-a11bcd50079e3e7e7431,political-entity-government-of-mexico-c03007170f,political-entity-u-s-treasury-14274f4b89,repaid and paid interest · 1995–1997,False,True,"EAR-C030 — The January 15, 1997 White House fact sheet reports a final $3.5 billion repayment, full repayment more than three years early, and nearly $580 million in net interest gain to the United States.
+Period: Final repayment 1997-01-15
+Measure: reported net interest gain
+Amount: 580000000 USD USD
+Status: government_reported_repayment
+Limit: Administration account; interest gain is not total principal and is not personal income.
+
+Relationship limit:","[{""title"":""White House fact sheet, Mexico debt repayment"",""url"":""https://clintonwhitehouse6.archives.gov/1997/01/1997-01-15-fact-sheet-on-mexico-debt-repayment.html"",""locator"":""Final three substantive paragraphs; claim EAR-C030""}]",budget
+political-edge-a9b20623fde02148756a,political-entity-us-congress-bill-clinton-90f7c304c7,political-entity-china-trade-treatment-5b22dc97b8,authorized permanent normal relations · 2000,False,True,"EAR-C031 — Enrolled H.R. 4444 authorized termination of annual Jackson-Vanik treatment for China subject to conditions tied to WTO accession and established monitoring provisions.
+Period: 2000
+Measure: statutory authorization
+Amount: null None
+Status: documented_policy
+Limit:
+
+Relationship limit:","[{""title"":""China PNTR Enrolled HR4444"",""url"":""https://www.govinfo.gov/content/pkg/BILLS-106hr4444enr/pdf/BILLS-106hr4444enr.pdf"",""locator"":""Sections101–103 and monitoring titles; claim EAR-C031""}]",authorization
+political-edge-da590315d584661baa14,election-person-george-w-bush,political-entity-china-trade-treatment-5b22dc97b8,implemented PNTR · 2001–2002,False,True,"EAR-C032 — The US proclamation states China became a WTO member on December 11, 2001.
+Period: 2001-12-11
+Measure: accession date
+Amount: null None
+Status: documented_event
+Limit:
+
+EAR-C033 — President George W. Bush proclaimed normal trade relations effective January 1, 2002, following certification of the accession terms.
+Period: 2002-01-01
+Measure: effective date
+Amount: null None
+Status: documented_policy
+Limit:
+
+Relationship limit:","[{""title"":""Presidential proclamation, China normal trade relations"",""url"":""https://georgewbush-whitehouse.archives.gov/news/releases/2001/12/text/20011227-1.html"",""locator"":""Proclamation recital4; claim EAR-C032""},{""title"":""Presidential proclamation, China normal trade relations"",""url"":""https://georgewbush-whitehouse.archives.gov/news/releases/2001/12/text/20011227-1.html"",""locator"":""Recitals5–6; operative paragraph1; claim EAR-C033""}]",authorization
+political-edge-4cdbd3acd3e004b84cca,political-entity-pntr-tariff-risk-reduction-9cd8b3ac59,political-entity-exposed-us-manufacturing-industries-3d64f96c24,empirically linked to employment decline · Post 2001,False,True,"EAR-C035 — Pierce and Schott’s Federal Reserve working paper links removal of potential US tariff increases to larger manufacturing employment declines in more-exposed industries after 2001, accompanied by greater imports and more Chinese trading firms.
+Period: Post 2001 study; workingpaper 2014
+Measure: econometric association and identification result
+Amount: null None
+Status: primary_research_finding
+Limit: Working-paper authors’ empirical finding; not a universal employment estimate or evidence of personal payment.
+
+Relationship limit: Study-level causal design; no firm-level wrongdoing inference.","[{""title"":""Pierce and Schott, US Manufacturing Employment, FEDS2014-04"",""url"":""https://www.federalreserve.gov/pubs/feds/2014/201404/201404abs.html"",""locator"":""Abstract, FEDS 2014-04; claim EAR-C035""}]",disclosure
+political-edge-57e651e9a5569dd6b98e,political-entity-us-department-of-justice-ojp-5693a05b9d,political-entity-eligible-state-correctional-programs-f18892a90f,awarded grants · FY 1996–1999,False,True,"EAR-C039 — GAO reports $195.8 million in TIS grants to 25 states in fiscal 1996 and $234.9 million to 27 states in fiscal 1997.
+Period: FY 1997
+Measure: TIS grants awarded
+Amount: 234900000 USD USD
+Status: documented_flow
+Limit: TIS subset; not total crime-bill spending or private-prison revenue.
+
+EAR-C041 — OJP’s national evaluation reports more than $1.8 billion awarded in fiscal 1996–1999 out of approximately $10 billion authorized through fiscal 2000 for combined VOI/TIS grants.
+Period: FY 1996–1999
+Measure: combined grants awarded lower bound
+Amount: 1800000000 USD USD
+Status: government_evaluation
+Limit: Authorization is a ceiling, not cash spent; includes TIS sums already shown.
+
+Relationship limit: Do not add overlapping TIS and combined VOI/TIS totals.","[{""title"":""GAO GGD98-42, Truth in Sentencing"",""url"":""https://www.gao.gov/assets/ggd-98-42.pdf"",""locator"":""Printedpp3–4 andtable1; claim EAR-C039""},{""title"":""OJP national evaluation VOI/TIS program"",""url"":""https://www.ojp.gov/ncjrs/virtual-library/abstracts/national-evaluation-violent-offender-incarcerationtruth-sentencing"",""locator"":""Abstract, program funding paragraph; claim EAR-C041""}]",budget
+political-edge-1dab7bd4f37d6ebc7761,political-entity-federal-tis-grant-eligibility-d47501698c,political-entity-some-state-sentencing-choices-47a7929a43,reported policy influence · 1990s,False,True,"EAR-C040 — Of 27 eligible states GAO contacted, four called federal grants a key factor, eleven a partial factor and twelve not a factor in their truth-in-sentencing laws.
+Period: 1997 survey; report 1998
+Measure: state-official survey
+Amount: null None
+Status: audit_finding
+Limit: Self-reported influence; several state laws predated the 1994act.
+
+Relationship limit: Self-reported influence in15of27recipientstates; decisive in4.","[{""title"":""GAO GGD98-42, Truth in Sentencing"",""url"":""https://www.gao.gov/assets/ggd-98-42.pdf"",""locator"":""Results in Brief printedp3; figure1 pp5–6; claim EAR-C040""}]",disclosure
+political-edge-b75baf406082f1e474ab,political-entity-state-local-tanf-agencies-43191b324f,political-entity-named-nonprofit-and-for-profit-service-pro-85e1eaf221,contracted services · 2001,False,True,"EAR-C044 — GAO’s 2001 survey estimated more than $1.5 billion in federal TANF and state MOE contracted services, at least 13% of service expenditures.
+Period: 2001 survey
+Measure: contracted services lower bound
+Amount: 1500000000 USD USD
+Status: audit_finding
+Limit:
+
+EAR-C045 — Approximately 87% of state-level contracted dollars and 73% of state-level contracts were with nonprofit providers; the remainder were with for-profit providers.
+Period: 2001 survey
+Measure: state-level contracted dollars going to nonprofits
+Amount: 87 percent
+Status: audit_finding
+Limit: Not necessarily the same share for all local contracts.
+
+EAR-C046 — GAO names Curtis & Associates, Inc.; Maximus; America Works; and Affiliated Computer Services, Inc. as high-value multistate providers. ACS acquired Lockheed Martin IMS in August 2001.
+Period: 2001
+Measure: identified service contractors and acquisition
+Amount: null None
+Status: documented_contracting
+Limit: GAO’sshort names Maximus, America Works and Lockheed Martin IMS do not establish their exact contracting subsidiaries.
+
+Relationship limit:","[{""title"":""GAO02-661, Welfare Reform, Contracting With Tangible Outcomes"",""url"":""https://www.gao.gov/assets/a234842.html"",""locator"":""Results in Brief and TANF-Funded Contracts Exceed $1.5B section; claim EAR-C044""},{""title"":""GAO02-245, States and localities increasingly contract for services"",""url"":""https://www.gao.gov/products/gao-02-245"",""locator"":""Highlights / Results in Brief and figure1; claim EAR-C045""},{""title"":""GAO02-661, Welfare Reform, Contracting With Tangible Outcomes"",""url"":""https://www.gao.gov/assets/a234842.html"",""locator"":""Highlights / Results in Brief and figure1; claim EAR-C045""},{""title"":""GAO02-661, Welfare Reform, Contracting With Tangible Outcomes"",""url"":""https://www.gao.gov/assets/a234842.html"",""locator"":""Provider discussion and footnote14; claim EAR-C046""}]",contract_executed
+political-edge-eedc3ea12b8b503d3322,political-entity-affiliated-computer-services-inc-8b5646cee6,political-entity-lockheed-martin-ims-800c39594a,acquired · August 2001,False,True,"EAR-C046 — GAO names Curtis & Associates, Inc.; Maximus; America Works; and Affiliated Computer Services, Inc. as high-value multistate providers. ACS acquired Lockheed Martin IMS in August 2001.
+Period: 2001
+Measure: identified service contractors and acquisition
+Amount: null None
+Status: documented_contracting
+Limit: GAO’sshort names Maximus, America Works and Lockheed Martin IMS do not establish their exact contracting subsidiaries.
+
+Relationship limit: GAO naming; underlying subsidiary legal form unverified.","[{""title"":""GAO02-661, Welfare Reform, Contracting With Tangible Outcomes"",""url"":""https://www.gao.gov/assets/a234842.html"",""locator"":""Provider discussion and footnote14; claim EAR-C046""}]",ownership
+political-edge-799203c0a36e99f0168b,political-entity-fcc-telecommunications-act-1996-6b0be61d60,political-entity-radio-ownership-market-34c469c6e4,relaxed ownership caps · 1996,False,True,"EAR-C048 — FCC’s March 1996 rule implementing the Telecommunications Act eliminated national numerical radio-ownership limits and relaxed local caps.
+Period: 1996-03-15
+Measure: ownership-rule change
+Amount: null None
+Status: documented_policy
+Limit:
+
+Relationship limit:","[{""title"":""FCC1996 ownership rule, Federal Register96-6207"",""url"":""https://www.govinfo.gov/content/pkg/FR-1996-03-15/html/96-6207.htm"",""locator"":""Summary and section202implementation discussion; claim EAR-C048""}]",authorization
+political-edge-c536427243724b863e81,political-entity-clear-channel-communications-inc-d81db34008,political-entity-amfm-inc-6e1808b750,proposed acquisition · 2000,False,True,"EAR-C050 — DOJ described the proposed Clear Channel Communications Inc.–AMFM Inc. merger as a $23.5 billion transaction.
+Period: 2000
+Measure: announced private merger value
+Amount: 23500000000 USD USD
+Status: documented_transaction
+Limit: Not government spending and not an amount paid to a single owner.
+
+Relationship limit:","[{""title"":""DOJ requires divestiture for Clear Channel AMFM merger"",""url"":""https://www.justice.gov/archive/atr/public/press_releases/2000/5183.htm"",""locator"":""Opening paragraphs; claim EAR-C050""}]",disclosure
+political-edge-7c8fba5d17d50541efb0,prv2-node-01c3106f2dc15a,political-entity-clear-channel-amfm-transaction-defee471b5,required divestitures · 2000,False,True,"EAR-C051 — DOJ required divestiture of 99 stations in 27 markets, with an estimated $3.4 billion asset value, to address radio-advertising competition concerns.
+Period: 2000
+Measure: estimated divestiture asset value
+Amount: 3400000000 USD USD
+Status: enforcement_remedy
+Limit: Divestiture value is not a fine; realization and proceeds require sale records.
+
+EAR-C052 — DOJ’s case docket contains the complaint, proposed final judgment and competitive-impact record for United States v. Clear Channel Communications and AMFM.
+Period: 2000
+Measure: merger enforcement record
+Amount: null None
+Status: documented_enforcement
+Limit:
+
+Relationship limit:","[{""title"":""DOJ requires divestiture for Clear Channel AMFM merger"",""url"":""https://www.justice.gov/archive/atr/public/press_releases/2000/5183.htm"",""locator"":""Opening paragraphs and affected-markets discussion; claim EAR-C051""},{""title"":""DOJ United States v Clear Channel Communications and AMFM case"",""url"":""https://www.justice.gov/atr/case/us-v-clear-channel-communications-and-amfm"",""locator"":""Case filings listed under 2000merger action; claim EAR-C052""}]",litigation
+political-edge-d8ffead60f190359956e,political-entity-spectrum-license-purchasers-09efbb0359,political-entity-usgovernment-dc62453744,paid auction collections · FY 1995; FY 2000,False,True,"EAR-C049 — FCC’s fiscal 2021 budget table records auction collections of $8,234,321,194 in fiscal 1995 and $1,335,043,185 in fiscal 2000.
+Period: FY 1995
+Measure: auction collections
+Amount: 8234321194 USD USD
+Status: documented_government_receipt
+Limit: Collections run from buyers to public Treasury; they are not profits paid to telecom firms. Auctions began before the 1996act.
+
+Relationship limit:","[{""title"":""FCC FY2021 Budget Estimates, spectrum collections table"",""url"":""https://docs.fcc.gov/public/attachments/DOC-362381A1.pdf"",""locator"":""Printedp54, spectrum auction receipts table; claim EAR-C049""}]",budget
+political-edge-6e9c03f3ef4b480d3dfa,political-entity-us-congress-bill-clinton-90f7c304c7,political-entity-financialholdingcompanies-910dfd62a1,expanded affiliation authority · 1999,False,True,"EAR-C053 — GLBA repealed specified bank-affiliation restrictions and established a financial-holding-company framework permitting broader banking, securities and insurance combinations.
+Period: 1999-11-12
+Measure: statutory financial affiliation rules
+Amount: null None
+Status: documented_policy
+Limit: Not a repeal of every Glass-Steagallprovision or every financial safeguard.
+
+Relationship limit:","[{""title"":""Gramm Leach Bliley Act1999"",""url"":""https://www.govinfo.gov/content/pkg/PLAW-106publ102/pdf/PLAW-106publ102.pdf"",""locator"":""Title I, especiallysections101–103; claim EAR-C053""}]",authorization
+political-edge-28ffb9e5187a73f804d6,political-entity-citigroup-inc-b231245352,political-entity-robert-e-rubin-1685ec07d5,employment and compensation · 1999–2005,False,True,"EAR-C056 — Citigroup’s 2004 proxy identifies Rubin’s October 26, 1999 employment agreement for board and senior roles, including a $1 million annual salary and $14 million annual bonus terms for 2000–2004.
+Period: Agreement 1999; terms through 2004
+Measure: annual contractual base salary
+Amount: 1000000 USD USD
+Status: issuer_disclosure
+Limit: Bonus terms are separate; deferrals/stock/options mean contractual compensation is not all contemporaneous cash.
+
+EAR-C057 — Citigroup’s 2007 proxy lists $59,681,994 in historical trust contributions for Rubin’s 1999–2005 annual incentives and distinguishes those contributions from cumulative investment earnings.
+Period: 1999–2005 contributions; disclosure 2007
+Measure: deferred incentive contributions
+Amount: 59681994 USD USD
+Status: issuer_disclosure
+Limit: Previously reported annual compensation; adding this to the same annual bonuses would double-count.
+
+Relationship limit:","[{""title"":""Citigroup Inc 2004 proxy"",""url"":""https://www.sec.gov/Archives/edgar/data/831001/000095012304003380/y93686def14a.htm"",""locator"":""Employment Protection Agreements, Robert Rubin paragraph; claim EAR-C056""},{""title"":""Citigroup Inc 2007 proxy"",""url"":""https://www.sec.gov/Archives/edgar/data/831001/000119312507053577/ddef14a.htm"",""locator"":""Nonqualified Deferred Compensation discussion andtable; claim EAR-C057""}]",service
+political-edge-147c47de7eed52d329ba,political-entity-citigroup-inc-b231245352,political-entity-associates-first-capital-corporation-0a173a6046,acquired · 2000,False,True,"EAR-C055 — FCIC states GLBA validated the 1998 Citigroup–Travelers combination and records Citigroup’s $31 billion acquisition of Associates First in 2000.
+Period: 2000
+Measure: private acquisition price
+Amount: 31000000000 USD USD
+Status: government_inquiry_finding
+Limit: Not a government payment; acquisition price does not equal later profit.
+
+Relationship limit: FCICuses Associates First; exactcorporateform shouldbecheckedagainstmergerfiling beforecanonicalmerge.","[{""title"":""Financial Crisis Inquiry Commission Final Report"",""url"":""https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf"",""locator"":""Chapter5, Citigroup: Invited Regulatory Scrutiny; claim EAR-C055""}]",ownership
+political-edge-d1626f297ec18e0e12bb,history-u-s-army-c93d8fd6,political-entity-brown-and-root-services-5a32817bd5,contracted support services · 1995–2000,False,True,"EAR-C060 — GAO identifies approximately $2.2 billion in Balkans Support Contract costs since December 1995 and names Brown and Root Services as the primary contractor.
+Period: December 1995–2000 review
+Measure: contractcosts
+Amount: 2200000000 USD USD
+Status: documented_contracting
+Limit: Costs/revenuebasis, notnet profit; contract historycoverspredecessor arrangements.
+
+EAR-C061 — GAO describes a cost-reimbursement, performance-based contract with BRS discretion in service provision, and finds excessive services, weak cost controls and incomplete guidance.
+Period: 2000 review
+Measure: contractmechanismandauditfinding
+Amount: null None
+Status: audit_finding
+Limit:
+
+Relationship limit: Award-levellegalentityformnotverified; donotrelabellater KBRLLCas 1995recipient.","[{""title"":""GAO NSIAD00-225, Contingency Operations Balkans Support Contract"",""url"":""https://www.gao.gov/assets/nsiad-00-225.pdf"",""locator"":""Introduction printedp4; table1; claim EAR-C060""},{""title"":""GAO NSIAD00-225, Contingency Operations Balkans Support Contract"",""url"":""https://www.gao.gov/assets/nsiad-00-225.pdf"",""locator"":""Resultsin Brief; scope/cost-controlchapters; claim EAR-C061""}]",contract_executed
+political-edge-4bbff4804d534b910a42,history-halliburton-company-eb414d8b,political-entity-dick-cheney-6b29ff6548,paid executive compensation · 1995–2000,False,True,"EAR-C063 — Halliburton’s 2001 proxy states Cheney was CEO from October 1995 through August 16, 2000, overlapping the Balkans support work.
+Period: 1995-10–2000-08-16
+Measure: executivetenure
+Amount: null None
+Status: issuer_disclosure
+Limit: Clintonwas President; Cheneywasaprivatecompanyexecutiveduringthisperiod.
+
+EAR-C064 — Halliburton’s proxy discloses $21,964,254 in value realized through 826,667 options exercised by Cheney in 2000.
+Period: Calendar 2000
+Measure: grossoptionexercisegain
+Amount: 21964254 USD USD
+Status: issuer_disclosure
+Limit: Not Balkanscontractprofit; predatesvice presidency,9/11 and 2003 Iraq war.
+
+EAR-C065 — Halliburton’s proxy reports Cheney’s 2000 salary as $806,332.
+Period: Calendar 2000
+Measure: salary
+Amount: 806332 USD USD
+Status: issuer_disclosure
+Limit: Do notaddhousehold AGIasifseparatecompanypayment.
+
+Relationship limit: Noallocationofpaytothiscontract.","[{""title"":""Halliburton Company 2001 proxy, SEC filing"",""url"":""https://www.sec.gov/Archives/edgar/data/45012/000093066101000887/0000930661-01-000887.txt"",""locator"":""Compensation Committee Reportp11; Summary Compensation Tablefn6p17; claim EAR-C063""},{""title"":""Halliburton Company 2001 proxy, SEC filing"",""url"":""https://www.sec.gov/Archives/edgar/data/45012/000093066101000887/0000930661-01-000887.txt"",""locator"":""Aggregated Option Exercisesin Last Fiscal Year, p18; claim EAR-C064""},{""title"":""Halliburton Company 2001 proxy, SEC filing"",""url"":""https://www.sec.gov/Archives/edgar/data/45012/000093066101000887/0000930661-01-000887.txt"",""locator"":""Summary Compensation Table;2000taxreleasenarrative; claim EAR-C065""},{""title"":""Cheney calendar year2000 tax return release"",""url"":""https://georgewbush-whitehouse.archives.gov/news/releases/2001/04/20010413-5.html"",""locator"":""Summary Compensation Table;2000taxreleasenarrative; claim EAR-C065""}]",disclosure
+political-edge-72fddf1e75f13368bc65,history-halliburton-company-eb414d8b,political-entity-brown-root-services-corporation-32e53665b3,subsidiary · 1998; reported2004,False,True,"EAR-C066 — Halliburton’s 2004 proxy identifies Brown & Root Services Corporation as its subsidiary, party to Robert R. Harl’s September 29, 1998 employment agreement, and subsequently merged into Kellogg Brown & Root, Inc.
+Period: 1998 employment agreement; subsequent merger reported2004
+Measure: historical subsidiary identity and merger
+Amount: null None
+Status: issuer_disclosure
+Limit: This verifies historical corporate form and parent relationship. Exact Balkans award signatory still requires the contract.
+
+Relationship limit: Exact match to the GAO contractor short name requires the award document.","[{""title"":""Halliburton Company 2004 proxy: Brown & Root subsidiary and merger history"",""url"":""https://www.sec.gov/Archives/edgar/data/45012/000095012904001822/h12681ddef14a.txt"",""locator"":""Employment Contracts, Mr. Harl paragraph; original text lines1737–1740; claim EAR-C066""}]",ownership
+political-edge-8420781465ea1768c4b1,political-entity-brown-root-services-corporation-32e53665b3,history-kellogg-brown-root-inc-c3ee3b6b,merged into · By2004 proxy,False,True,"EAR-C066 — Halliburton’s 2004 proxy identifies Brown & Root Services Corporation as its subsidiary, party to Robert R. Harl’s September 29, 1998 employment agreement, and subsequently merged into Kellogg Brown & Root, Inc.
+Period: 1998 employment agreement; subsequent merger reported2004
+Measure: historical subsidiary identity and merger
+Amount: null None
+Status: issuer_disclosure
+Limit: This verifies historical corporate form and parent relationship. Exact Balkans award signatory still requires the contract.
+
+Relationship limit: Merger effective date not stated in the cited paragraph.","[{""title"":""Halliburton Company 2004 proxy: Brown & Root subsidiary and merger history"",""url"":""https://www.sec.gov/Archives/edgar/data/45012/000095012904001822/h12681ddef14a.txt"",""locator"":""Employment Contracts, Mr. Harl paragraph; original text lines1737–1740; claim EAR-C066""}]",ownership
+political-edge-13d4f24fbbba12f6acda,political-entity-federal-tax-code-7617c6530e,political-entity-eligible-taxpayers-5adcb0c4e0,tax liability reduction · 2001–2003,False,True,"MID-C001 — CBO/JCT projected that H.R.1836 would reduce governmental receipts by about $1.26 trillion over FY2001–2011.
+Period: FY2001–2011
+Measure: forecast_revenue_reduction
+Amount: 1260000000000 USD USD
+Status: contemporaneous_estimate
+Limit: Forecast at enactment, not audited realized cash or private profit.
+
+MID-C002 — The same estimate projected $92 billion additional direct spending over FY2001–2011, chiefly refundable provisions and advance refunds.
+Period: FY2001–2011
+Measure: forecast_direct_spending
+Amount: 92000000000 USD USD
+Status: contemporaneous_estimate
+Limit: Do not add this to the $1.35 trillion total again.
+
+MID-C003 — The projected total surplus reduction was approximately $1.35 trillion over FY2001–2011.
+Period: FY2001–2011
+Measure: forecast_budget_effect
+Amount: 1350000000000 USD USD
+Status: contemporaneous_estimate
+Limit: Includes revenue and spending effects; not a payment to a corporation.
+
+MID-C004 — The 2001 act created a 10% bracket, phased up the child credit to $1,000, reduced upper individual rates and scheduled estate-tax repeal in 2010.
+Period: 2001–2010
+Measure: statutory_tax_benefits
+Amount: null None
+Status: documented
+Limit: Beneficiary classes differ; no single LLC is the recipient of a tax code change.
+
+MID-C005 — The 2003 act capped qualifying dividend tax rates at 15%, or 5% for taxpayers otherwise in the 10%/15% brackets.
+Period: Tax years beginning in 2003
+Measure: statutory_rate
+Amount: 15 percent
+Status: documented
+Limit: Tax savings depend on taxable dividends and individual circumstances.
+
+MID-C006 — The 2003 act reduced the ordinary top long-term capital-gains rate from 20% to 15% for qualifying sales after May 5, 2003, with a lower rate for the lowest brackets.
+Period: 2003–2008 original statutory schedule
+Measure: statutory_rate
+Amount: 15 percent
+Status: documented
+Limit: Later extensions and amendments are separate events.
+
+Relationship limit: Class-level relationship; not an entity-specific cash grant.","[{""title"":""CBO, H.R.1836 pay-as-you-go estimate"",""url"":""https://www.cbo.gov/sites/default/files/107th-congress-2001-2002/costestimate/hr1836omb0.pdf"",""locator"":""Summary, p.1; claim MID-C001""},{""title"":""CBO, H.R.1836 pay-as-you-go estimate"",""url"":""https://www.cbo.gov/sites/default/files/107th-congress-2001-2002/costestimate/hr1836omb0.pdf"",""locator"":""Summary and estimated budgetary impact; claim MID-C002""},{""title"":""CBO, H.R.1836 pay-as-you-go estimate"",""url"":""https://www.cbo.gov/sites/default/files/107th-congress-2001-2002/costestimate/hr1836omb0.pdf"",""locator"":""Summary, p.1; claim MID-C003""},{""title"":""CBO, H.R.1836 pay-as-you-go estimate"",""url"":""https://www.cbo.gov/sites/default/files/107th-congress-2001-2002/costestimate/hr1836omb0.pdf"",""locator"":""Major provisions, pp.2–3; claim MID-C004""},{""title"":""Treasury, Jobs and Growth Tax Relief provisions"",""url"":""https://home.treasury.gov/news/press-releases/js408"",""locator"":""Dividends provision; claim MID-C005""},{""title"":""Treasury, Jobs and Growth Tax Relief provisions"",""url"":""https://home.treasury.gov/news/press-releases/js408"",""locator"":""Capital gains provision; claim MID-C006""}]",authorization
+political-edge-ffc75d5b60fc2b0ec27b,political-entity-tsa-23bd6ea044,political-entity-unisys-corporation-0a0866682d,managed IT award · 2002,False,True,"MID-C008 — TSA awarded Unisys a managed IT services contract in August 2002 with an initial $1 billion ceiling.
+Period: 2002
+Measure: contract_ceiling
+Amount: 1000000000 USD USD
+Status: documented
+Limit: Ceiling is not cash paid, profit, or a finding that the whole contract was improper.
+
+Relationship limit: Initial ceiling, not total paid.","[{""title"":""DHS OIG, TSA Information Technology Managed Services Contract OIG-06-23"",""url"":""https://www.oig.dhs.gov/sites/default/files/assets/Mgmt/OIG_06-23_Feb06.pdf"",""locator"":""OIG-06-23 background; claim MID-C008""}]",contract_executed
+political-edge-bc2c03dd08a9d3721e6f,political-entity-dhs-7f153556cd,political-entity-accenture-6cd9e83c5d,US VISIT prime contract · 2004,False,True,"MID-C011 — DHS awarded an indefinite-delivery/indefinite-quantity prime contract to Accenture and partners in May 2004 for integration, consolidation and the strategic solution.
+Period: 2004-05
+Measure: contract_award
+Amount: null None
+Status: documented
+Limit: Report uses the Accenture name; exact contracting subsidiary and award-level payments need contract records.
+
+Relationship limit: Exact subsidiary unresolved.","[{""title"":""GAO-06-296, US-VISIT contract management"",""url"":""https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-06-296/html/GAOREPORTS-GAO-06-296.htm"",""locator"":""Acquisition and implementation strategy; claim MID-C011""}]",contract_executed
+political-edge-d9f942439f7fcbfe97d6,political-entity-cms-c0b6a0226b,political-entity-humana-inc-6f053273db,Part D contract and subsidy administration · 2016,False,True,"MID-C019 — Humana disclosed that 75% of 2016 premiums and services revenue derived from federal contracts; its Part D note identifies CMS reinsurance/low-income subsidies and manufacturer discounts that it administers without assuming the associated risk.
+Period: 2016
+Measure: corporate_revenue_mix
+Amount: 75 percent
+Status: documented
+Limit: The 75% includes Medicare Advantage and other federal business; it is not a Part D-only number or profit.
+
+Relationship limit: Federal revenue share is broader than Part D.","[{""title"":""Humana Inc., 2016 Form 10-K"",""url"":""https://www.sec.gov/Archives/edgar/data/49071/000004907117000019/hum-20161231x10k.htm"",""locator"":""Business overview and Note 6 Medicare Part D; claim MID-C019""}]",management
+political-edge-0f2988f842f2013d3e09,political-entity-drug-manufacturers-899c3b2415,political-entity-part-d-plan-sponsors-a3494ee93d,rebates via PBMs · 2016,False,True,"MID-C016 — GAO reported $29.0 billion in rebates and other price concessions and $116.1 billion net drug expenditures in 2016.
+Period: 2016
+Measure: rebates_and_price_concessions
+Amount: 29000000000 USD USD
+Status: documented
+Limit: Net amount equals gross less concessions; do not add all three values.
+
+MID-C018 — PBMs negotiated about $18 billion of $26.7 billion manufacturer rebates in 2016 and retained less than 1% of the rebates they negotiated, passing nearly all to plan sponsors.
+Period: 2016
+Measure: negotiated_manufacturer_rebates
+Amount: 18000000000 USD USD
+Status: documented
+Limit: PBMs also earned fees; pass-through to sponsors does not establish the final household benefit. Pass-through was nearly all of this amount, not an exact $18 billion measured transfer.
+
+Relationship limit: Concessions and fee income must be distinguished.","[{""title"":""GAO-19-498, Part D PBMs and rebates"",""url"":""https://www.gao.gov/assets/gao-19-498.pdf"",""locator"":""Drug expenditures figure/table; claim MID-C016""},{""title"":""GAO-19-498, Part D PBMs and rebates"",""url"":""https://www.gao.gov/assets/gao-19-498.pdf"",""locator"":""Highlights and rebate retention section; claim MID-C018""}]",contract_reported
+political-edge-a75bb06f2dfbfb2a1b04,history-fema-cd7488ab,political-entity-four-initial-housing-primes-1493a27ccc,temporary housing payments · 2005-09–2007-01,False,True,"MID-C020 — FEMA paid almost $3 billion to Bechtel, Fluor, Shaw and CH2M Hill from September 2005 through January 2007 for temporary housing work.
+Period: 2005-09–2007-01
+Measure: contract_payments
+Amount: 3000000000 USD USD
+Status: audited_approximate
+Limit: Nearly $3 billion, not an exact total; total is not the amount found wasteful.
+
+Relationship limit:","[{""title"":""GAO-08-106, FEMA trailer maintenance fraud, waste and abuse"",""url"":""https://www.gao.gov/assets/a269554.html"",""locator"":""Background: initial housing contracts; claim MID-C020""}]",contract_reported
+political-edge-fc27dc7f4a7c8d50fa97,history-fema-cd7488ab,political-entity-clearbrook-llc-23caf2b625,base camp contract · 2005–2006,False,True,"MID-C024 — GAO identified Bechtel National, Inc., Fluor Enterprises, Inc., CH2M Hill Constructors, Inc. and Clearbrook, LLC among contractors; Clearbrook provided base camp construction/operation.
+Period: 2005–2006
+Measure: contractor_identity
+Amount: null None
+Status: documented
+Limit: Listing a firm does not mean every firm committed misconduct or received the same contract.
+
+Relationship limit: No misconduct finding inferred from contractor listing.","[{""title"":""GAO-06-461R, Hurricane Katrina contracting observations"",""url"":""https://www.gao.gov/assets/a94092.html"",""locator"":""Contractor product/service table; claim MID-C024""}]",contract_executed
+political-edge-063238ff7d44c4644b58,political-entity-federal-reserve-bank-of-new-york-47f48d1951,political-entity-maiden-lane-iii-llc-c14d3c37d6,senior loan · 2008,False,True,"MID-C030 — FRBNY lent Maiden Lane III LLC about $24.3 billion and AIG provided $5 billion equity for a $29.3 billion fair-value CDO purchase; the assets had $62.1 billion par value.
+Period: 2008
+Measure: public_senior_loan
+Amount: 24300000000 USD USD
+Status: documented
+Limit: Par value and purchase price are different measures; $62.1 billion is not new Fed cash.
+
+Relationship limit:","[{""title"":""FRBNY, Maiden Lane Transactions and financial accounts"",""url"":""https://www.newyorkfed.org/markets/maidenlane/"",""locator"":""ML III terms and portfolio; claim MID-C030""}]",budget
+political-edge-b69dc8eb0b8ad3e17a9a,political-entity-maiden-lane-iii-llc-c14d3c37d6,political-entity-aig-financial-products-counterparties-c709253ef6,CDO purchase and CDS termination · 2008,False,True,"MID-C031 — Maiden Lane III LLC paid AIG Financial Products counterparties $26.8 billion and AIGFP $2.5 billion in the CDO/CDS termination transaction.
+Period: 2008-11–2008-12
+Measure: counterparty_cash
+Amount: 26800000000 USD USD
+Status: documented
+Limit: This is the FRBNY net transaction presentation; it is not the total of all forms of AIG assistance.
+
+Relationship limit:","[{""title"":""FRBNY, Maiden Lane Transactions and financial accounts"",""url"":""https://www.newyorkfed.org/markets/maidenlane/"",""locator"":""ML III portfolio acquisition; claim MID-C031""}]",budget
+political-edge-f3913462fb3880ffb4bb,political-entity-maiden-lane-iii-llc-c14d3c37d6,political-entity-blackrock-financial-management-inc-41fc02140c,investment management fees · 2008–2010,False,True,"MID-C033 — GAO reports $50,031,879 in 2008–2010 fees for BlackRock’s noncompetitively awarded Maiden Lane III investment-management contract dated November 25, 2008.
+Period: 2008–2010
+Measure: vendor_fees
+Amount: 50031879 USD USD
+Status: audit_finding
+Limit: This is one facility contract, not BlackRock’s entire crisis-era compensation or profit.
+
+Relationship limit:","[{""title"":""GAO-11-696, Federal Reserve emergency-assistance governance"",""url"":""https://www.gao.gov/assets/gao-11-696.pdf"",""locator"":""GAO Table 16, printed p.177; FRBNY manager identity; claim MID-C033""},{""title"":""FRBNY, Maiden Lane Transactions and financial accounts"",""url"":""https://www.newyorkfed.org/markets/maidenlane/"",""locator"":""GAO Table 16, printed p.177; FRBNY manager identity; claim MID-C033""}]",contract_reported
+political-edge-8070bbbffc87f4ba23ee,political-entity-chrysler-group-llc-3d0e354ca3,political-entity-u-s-treasury-14274f4b89,loan repayment · 2011-05-24,False,True,"MID-C039 — On May 24, 2011, Chrysler Group LLC repaid $5.1 billion in TARP loans and cancelled access to a further $2.1 billion commitment.
+Period: 2011-05-24
+Measure: loan_repayment
+Amount: 5100000000 USD USD
+Status: documented
+Limit: Cancelled commitments are not cash repayments.
+
+Relationship limit: Cancellation of the additional $2.1 billion commitment is not cash repayment.","[{""title"":""Treasury exits investment in Chrysler Group LLC"",""url"":""https://home.treasury.gov/news/press-releases/tg1253"",""locator"":""Exit announcement; claim MID-C039""}]",budget
+political-edge-94c9e0825b07e7287bce,political-entity-fiat-0e2632cda5,political-entity-u-s-treasury-14274f4b89,purchase of Chrysler stake and rights · 2011-07-21,False,True,"MID-C040 — Treasury received $560 million on July 21, 2011 from Fiat: $500 million for Treasury’s 6% fully diluted Chrysler Group LLC stake and $60 million for UAW-trust-related rights.
+Period: 2011-07-21
+Measure: equity_and_rights_sale_proceeds
+Amount: 560000000 USD USD
+Status: documented
+Limit: Fiat acquired assets/rights; this was a recovery to Treasury.
+
+Relationship limit:","[{""title"":""Treasury exits investment in Chrysler Group LLC"",""url"":""https://home.treasury.gov/news/press-releases/tg1253"",""locator"":""Exit announcement; claim MID-C040""}]",ownership
+political-edge-3906e734080adc851abd,political-entity-general-motors-holdings-llc-ba99c85cd5,political-entity-u-s-treasury-14274f4b89,debt obligation and repayment ledger · 2009–2013,False,True,"MID-C042 — Treasury’s July 2013 transaction ledger distinguishes General Motors Company, General Motors Holdings LLC, Motors Liquidation Company, Chrysler Group and Old Carco Liquidation Trust.
+Period: 2013-07 ledger
+Measure: legal_entity_and_transaction_identity
+Amount: null None
+Status: documented
+Limit: A corporation, LLC and liquidation trust are separate legal/accounting entities.
+
+Relationship limit:","[{""title"":""Treasury, TARP July 2013 report to Congress"",""url"":""https://home.treasury.gov/system/files/136/July%202013%20Monthly%20Report%20to%20Congress.pdf"",""locator"":""Automotive Industry Financing Program transaction tables; claim MID-C042""}]",budget
+political-edge-24b31ec5695e57785db9,political-entity-solyndra-inc-baee7c0dd9,political-entity-solyndra-fab-2-llc-c3c34c022d,wholly owned project borrower · 2009-03-11,False,True,"MID-C045 — The DOE credit paper identifies Solyndra Fab 2, LLC as the wholly owned project borrower of parent Solyndra, Inc.; Solyndra Fab 1, LLC was another wholly owned subsidiary with no operational purpose at that time.
+Period: 2009-03-11 credit paper
+Measure: legal_entity_structure
+Amount: null None
+Status: documented
+Limit: The credit paper is contemporaneous, not a statement that the same ownership persisted after restructuring.
+
+Relationship limit:","[{""title"":""House hearing, Solyndra loan guarantee; credit-paper exhibits"",""url"":""https://www.govinfo.gov/content/pkg/CHRG-112hhrg74404/pdf/CHRG-112hhrg74404.pdf"",""locator"":""Printed p.127, credit paper p.24; claim MID-C045""}]",ownership
+political-edge-e79fd738ac126aba95c9,political-entity-doe-c558ca848b,political-entity-solyndra-fab-2-llc-c3c34c022d,loan guarantee · 2009,False,True,"MID-C044 — DOE approved a $535 million Solyndra loan guarantee in September 2009 and disbursed over $500 million before the company ceased operations and filed bankruptcy in September 2011.
+Period: 2009–2011
+Measure: guarantee_ceiling
+Amount: 535000000 USD USD
+Status: inspector_general_finding
+Limit: Guarantee amount and disbursements are distinct; final recovery-adjusted loss requires bankruptcy ledger.
+
+MID-C045 — The DOE credit paper identifies Solyndra Fab 2, LLC as the wholly owned project borrower of parent Solyndra, Inc.; Solyndra Fab 1, LLC was another wholly owned subsidiary with no operational purpose at that time.
+Period: 2009-03-11 credit paper
+Measure: legal_entity_structure
+Amount: null None
+Status: documented
+Limit: The credit paper is contemporaneous, not a statement that the same ownership persisted after restructuring.
+
+Relationship limit:","[{""title"":""DOE OIG, Solyndra loan guarantee Special Report 11-0078-I"",""url"":""https://www.energy.gov/sites/default/files/2015/08/f26/11-0078-I.pdf"",""locator"":""Report introduction; claim MID-C044""},{""title"":""House hearing, Solyndra loan guarantee; credit-paper exhibits"",""url"":""https://www.govinfo.gov/content/pkg/CHRG-112hhrg74404/pdf/CHRG-112hhrg74404.pdf"",""locator"":""Printed p.127, credit paper p.24; claim MID-C045""}]",budget
+political-edge-d296185eb3a480e53ae4,political-entity-doe-c558ca848b,political-entity-tesla-motors-inc-83dc358c0c,ATVM loan repaid · 2010–2013,False,True,"MID-C048 — DOE issued a roughly $465 million ATVM loan to Tesla Motors, Inc. in January 2010 for vehicle and powertrain manufacturing.
+Period: 2010-01
+Measure: government_loan
+Amount: 465000000 USD USD
+Status: documented
+Limit: Corporate financing benefit, not Elon Musk personal cash income.
+
+MID-C049 — Tesla repaid its entire ATVM loan with interest in May 2013, nine years ahead of schedule.
+Period: 2013-05
+Measure: loan_repayment
+Amount: 465000000 USD USD
+Status: repaid
+Limit: Amount is original principal; total interest is not quantified here.
+
+Relationship limit:","[{""title"":""DOE, Federal Financing Programs for Clean Energy"",""url"":""https://www.energy.gov/sites/prod/files/2014/09/f18/Federal%20Financing%20Guide%2009%2018%2014.pdf"",""locator"":""Tesla case study, p.10; claim MID-C048""},{""title"":""DOE, Federal Financing Programs for Clean Energy"",""url"":""https://www.energy.gov/sites/prod/files/2014/09/f18/Federal%20Financing%20Guide%2009%2018%2014.pdf"",""locator"":""Tesla case study; ATVM overview; claim MID-C049""},{""title"":""DOE, ATVM Program Application Overview"",""url"":""https://www.energy.gov/sites/prod/files/2014/05/f16/ATVM-Program-Application-Overview.pdf"",""locator"":""Tesla case study; ATVM overview; claim MID-C049""}]",budget
+political-edge-77d669a63d615f817bc4,political-entity-federal-premium-tax-credits-823c7bf41d,political-entity-private-marketplace-insurers-b3681799b7,premium financing for eligible households · 2014,False,True,"MID-C051 — The ACA marketplace design uses premium tax credits to reduce eligible households’ premiums for private insurance; HHS’s 2014 analysis measures the effect on federally facilitated marketplace plan selections.
+Period: 2014
+Measure: subsidized_private_insurance_architecture
+Amount: null None
+Status: documented
+Limit: Tax-credit support is an insurance-financing flow, not a direct measure of insurer profit.
+
+MID-C052 — HHS found eligible marketplace plan selectors’ premiums fell by 76% on average after tax credits in the 2014 federally facilitated marketplace analysis.
+Period: 2014
+Measure: average_premium_reduction
+Amount: 76 percent
+Status: government_analysis
+Limit: Applies to eligible subsidized plan selectors in the studied marketplaces, not all Americans.
+
+Relationship limit: Aggregate flow; not insurer net income.","[{""title"":""HHS ASPE, Marketplace premium affordability and competition"",""url"":""https://aspe.hhs.gov/reports/premium-affordability-competition-choice-health-insurance-marketplace-2014-0"",""locator"":""Premium affordability analysis; claim MID-C051""},{""title"":""HHS ASPE, Marketplace premium affordability and competition"",""url"":""https://aspe.hhs.gov/reports/premium-affordability-competition-choice-health-insurance-marketplace-2014-0"",""locator"":""Executive summary; claim MID-C052""}]",budget
+political-edge-7df4d56ef5841c19827e,political-entity-insurers-below-mlr-standard-df0086aa8f,political-entity-enrollees-and-employer-plans-a8493f759e,mandatory rebates · 2011–2012,False,True,"MID-C054 — GAO reported approximately $1.1 billion in rebates for the first MLR reporting year, 2011.
+Period: 2011 coverage year
+Measure: consumer_employer_rebates
+Amount: 1100000000 USD USD
+Status: audit_finding
+Limit: Rebates often go via employers/plan arrangements; not all are direct household checks.
+
+MID-C055 — GAO reported about $520 million in MLR rebates for 2012, down from 2011.
+Period: 2012 coverage year
+Measure: consumer_employer_rebates
+Amount: 520000000 USD USD
+Status: audit_finding
+Limit: Lower rebates alone do not measure coverage quality or insurer net profitability.
+
+Relationship limit:","[{""title"":""GAO-14-580, Private Health Insurance MLR rebates"",""url"":""https://www.gao.gov/products/gao-14-580"",""locator"":""What GAO found; claim MID-C054""},{""title"":""GAO-14-580, Private Health Insurance MLR rebates"",""url"":""https://www.gao.gov/products/gao-14-580"",""locator"":""What GAO found; claim MID-C055""}]",budget
+political-edge-c5afd20a879d22f6b118,political-entity-bp-exploration-and-production-inc-16db74d3e1,political-entity-u-s-criminal-enforcement-and-designated-re-4191b66726,criminal fines and penalties · 2013,False,True,"MID-C060 — BP Exploration and Production Inc. pleaded guilty to 14 counts and was sentenced January 29, 2013 to $4 billion criminal fines and penalties, including 11 felony manslaughter counts and obstruction of Congress.
+Period: 2013-01-29
+Measure: criminal_sentence
+Amount: 4000000000 USD USD
+Status: guilty_plea_and_sentence
+Limit: Separate criminal resolution from the later civil settlement.
+
+Relationship limit:","[{""title"":""DOJ, BP guilty plea and $4 billion sentence"",""url"":""https://www.justice.gov/archives/opa/pr/bp-exploration-and-production-inc-pleads-guilty-sentencedto-pay-record-4-billion-crimes"",""locator"":""Opening and case description; claim MID-C060""}]",litigation
+political-edge-f622cb768e9e0e7d72c4,political-entity-transocean-ocean-holdings-llc-9cf2785473,political-entity-u-s-civil-enforcement-9fc13eace5,Clean Water Act settlement · 2013,False,True,"MID-C061 — DOJ announced Transocean Deepwater Inc.’s agreement to plead guilty and pay $400 million criminal penalties, and a related $1 billion civil CWA settlement.
+Period: 2013-01-03
+Measure: combined_criminal_civil_agreement
+Amount: 1400000000 USD USD
+Status: plea_agreement_and_proposed_decree
+Limit: This source announces agreements subject to court approval; EPA later records sentencing.
+
+MID-C062 — The civil settlement named Transocean Ocean Holdings LLC, Transocean Offshore Deepwater Drilling Inc., Transocean Deepwater Inc. and Triton Asset Leasing GMBH.
+Period: 2013
+Measure: named_settlement_defendants
+Amount: null None
+Status: documented
+Limit: LLC, corporations and GmbH are different legal forms; parent-group labels do not replace defendants.
+
+Relationship limit: Agreement announcement; later court/payment status separate.","[{""title"":""DOJ, Transocean guilty-plea agreement and civil settlement"",""url"":""https://www.justice.gov/archives/opa/pr/transocean-agrees-plead-guilty-environmental-crime-and-enter-civil-settlement-resolve-us"",""locator"":""Opening and agreement terms; claim MID-C061""},{""title"":""DOJ, Transocean guilty-plea agreement and civil settlement"",""url"":""https://www.justice.gov/archives/opa/pr/transocean-agrees-plead-guilty-environmental-crime-and-enter-civil-settlement-resolve-us"",""locator"":""Civil consent decree paragraph; claim MID-C062""}]",litigation
+political-edge-42df05c6a7237b90559c,political-entity-halliburton-energy-services-inc-4fe72a6672,political-entity-u-s-criminal-enforcement-1fb97fa85a,evidence destruction fine · 2013,False,True,"MID-C063 — Halliburton Energy Services Inc. pleaded guilty September 19, 2013 to destroying Deepwater Horizon evidence and received the statutory maximum $200,000 fine and three years’ probation.
+Period: 2013-09-19
+Measure: criminal_fine
+Amount: 200000 USD USD
+Status: guilty_plea_and_sentence
+Limit: This fine is not the company’s total spill-related civil cost.
+
+Relationship limit:","[{""title"":""EPA, April–September 2013 Semiannual Report to Congress"",""url"":""https://www.epa.gov/sites/default/files/2015-09/documents/semiannual_report_to_congress-sep_2013.pdf"",""locator"":""Halliburton section, printed p.14; claim MID-C063""}]",litigation
+political-edge-98ccc765c9fb9563ecb6,political-entity-2018-law-and-2019-fed-tailoring-9f767945a5,political-entity-svb-financial-group-49aed42eff,reduced or delayed prudential requirements · 2018–2023,False,True,"MID-C065 — The 2018 EGRRCPA raised the general enhanced-prudential-standards threshold to $250 billion and allowed Fed discretion for firms with $100–250 billion assets.
+Period: 2018 law
+Measure: regulatory_asset_threshold
+Amount: 250000000000 USD USD
+Status: documented
+Limit: Some requirements and discretion remained; not complete deregulation of all affected banks.
+
+MID-C066 — The Fed’s 2023 review concluded that 2018 statutory changes and 2019 tailoring materially affected the requirements applicable to SVB Financial Group.
+Period: 2018–2023
+Measure: regulatory_postmortem
+Amount: null None
+Status: official_review_finding
+Limit: A regulatory contribution does not establish that a single law alone caused the failure.
+
+Relationship limit:","[{""title"":""Federal Reserve SVB review: Federal Reserve Regulation"",""url"":""https://www.federalreserve.gov/publications/2023-April-SVB-Federal-Reserve-Regulation.htm"",""locator"":""Regulation overview; claim MID-C065""},{""title"":""Federal Reserve SVB review: Federal Reserve Regulation"",""url"":""https://www.federalreserve.gov/publications/2023-April-SVB-Federal-Reserve-Regulation.htm"",""locator"":""Impact of tailoring rules; claim MID-C066""}]",authorization
+political-edge-2477289e0956c75a2fb9,political-entity-signature-bank-016bb8c398,political-entity-scott-shay-973a570b6a,executive compensation · 2022,False,True,"MID-C070 — GAO’s analysis of the 2023 proxy records $6,071,453 in 2022 total compensation for Signature Bank Executive Chairman Scott Shay.
+Period: 2022 compensation
+Measure: executive_total_compensation
+Amount: 6071453 USD USD
+Status: corporate_filing_as_audited
+Limit: Includes stock award valuation and other compensation; not all cash or proceeds realized before failure, and not a payment to a legislator.
+
+Relationship limit: Total grant-date compensation; not all cash.","[{""title"":""GAO-25-107032, Financial institution executive compensation"",""url"":""https://files.gao.gov/reports/GAO-25-107032/index.html"",""locator"":""Table of named executive compensation; claim MID-C070""}]",disclosure
+political-edge-81a3a14a9e75c52d8fe1,political-entity-u-s-treasury-ofac-b089efdd73,political-entity-libyan-authorities-da39c11c3f,unblocks access to Libyan assets · 2011,False,True,"MID-C073 — On December 16, 2011 Treasury issued General License 11 unblocking more than $30 billion of Libyan government, central-bank and Libyan Arab Foreign Bank assets for access by Libyan authorities.
+Period: 2011-12-16
+Measure: foreign_assets_unblocked
+Amount: 30000000000 USD USD
+Status: more_than
+Limit: Libyan-owned assets, not U.S. appropriations, U.S. oil revenue or contractor payments.
+
+MID-C075 — Treasury stated it had already released more than $1.5 billion in recent months for fuel, social services, wounded persons, civilian infrastructure/government and banking operations.
+Period: 2011 through December
+Measure: foreign_assets_released
+Amount: 1500000000 USD USD
+Status: more_than
+Limit: Purpose statement does not identify final payees or prove final spending delivery.
+
+Relationship limit: Release of foreign-owned assets; not a U.S. payment.","[{""title"":""Treasury, Lifting sanctions on the Government of Libya"",""url"":""https://home.treasury.gov/news/press-releases/tg1387"",""locator"":""General License 11 section; claim MID-C073""},{""title"":""Treasury, Lifting sanctions on the Government of Libya"",""url"":""https://home.treasury.gov/news/press-releases/tg1387"",""locator"":""Assistance section; claim MID-C075""}]",custodial_transfer
+political-edge-0781f38d1e2f04915671,political-entity-libyan-national-oil-company-d7fa713e8d,political-entity-marathon-oil-corporation-8dd8652c43,pre existing oil sales · 2010,False,True,"MID-C078 — Marathon’s 2012 Form 10-K says sales to the Libyan National Oil Company accounted for approximately 13% of total revenue in 2010, before the intervention.
+Period: 2010
+Measure: pre_existing_revenue_share
+Amount: 13 percent
+Status: corporate_disclosure
+Limit: Pre-existing commercial access is relevant to testing claims that the intervention first created that access.
+
+Relationship limit: Revenue share, not profit.","[{""title"":""Marathon Oil Corporation, 2012 Form 10-K"",""url"":""https://www.sec.gov/Archives/edgar/data/101778/000010177813000006/mro-20121231x10k.htm"",""locator"":""Major customers and Libya discussion; claim MID-C078""}]",contract_reported
+political-edge-36d11a12a7be52656e59,political-entity-public-law-115-97-59caed1b27,political-entity-c-corporations-3603b79232,tax rate reduction · 2018 onward,False,True,"REC-C001 — The TCJA reduced the top federal corporate income-tax rate from 35% to a flat 21% for tax years beginning after December 31, 2017.
+Period: 2018 onward
+Measure: statutory tax rate
+Amount: 21 percent
+Status: enacted rule
+Limit: A rate is not a payment or the effective tax rate of each company.
+
+Relationship limit:","[{""title"":""IRS: Tax Cuts and Jobs Act—comparison for businesses"",""url"":""https://www.irs.gov/newsroom/tax-cuts-and-jobs-act-a-comparison-for-businesses"",""locator"":""Business tax rates comparison; claim REC-C001""}]",authorization
+political-edge-332e35f1609eeb82693b,political-entity-public-law-115-97-59caed1b27,political-entity-eligible-pass-through-owners-4c37a523bc,tax deduction · Original TCJA regime,False,True,"REC-C002 — Section 199A allowed eligible noncorporate taxpayers a deduction of up to 20% of qualified business income, subject to statutory limitations.
+Period: Original TCJA regime
+Measure: maximum deduction percentage
+Amount: 20 percent
+Status: enacted rule
+Limit: An LLC is a legal form; its tax classification and owner's eligibility determine treatment.
+
+Relationship limit: No individual tax saving quantified.","[{""title"":""IRS: Tax Cuts and Jobs Act—comparison for businesses"",""url"":""https://www.irs.gov/newsroom/tax-cuts-and-jobs-act-a-comparison-for-businesses"",""locator"":""Qualified business income deduction; claim REC-C002""}]",authorization
+political-edge-c2c16db4fe28a9600346,political-entity-public-law-119-21-b1c023272b,political-entity-eligible-business-owners-ad69d295a6,permanent tax preference · 2025 onward,False,True,"REC-C012 — The law made the Section 199A qualified-business-income deduction permanent and restored immediate deductions for qualifying domestic research and experimental expenditures.
+Period: 2025 law and subsequent implementation
+Measure: tax treatment
+Amount: null tax eligibility rule
+Status: enacted and IRS-described
+Limit: Does not identify each claimant or the value of its claim.
+
+Relationship limit:","[{""title"":""Public Law 119-21"",""url"":""https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf"",""locator"":""Sections 70105 and 70302; IRS business provisions script; claim REC-C012""},{""title"":""IRS: Understanding the Working Families Tax Cuts business tax provisions"",""url"":""https://www.irs.gov/newsroom/understanding-the-working-families-tax-cuts-business-tax-provisions-youtube-video-text-script"",""locator"":""Sections 70105 and 70302; IRS business provisions script; claim REC-C012""}]",authorization
+political-edge-7ae9f8ba546a14edcd5b,political-entity-usda-market-facilitation-program-f1249f6c3e,political-entity-agricultural-producer-recipients-7369f937ab,direct program payment · 2018–2019,False,True,"REC-C013 — GAO reported approximately $23 billion in MFP payments across the 2018 and 2019 programs.
+Period: 2018–2019 programs
+Measure: direct program payments
+Amount: 23 billion USD
+Status: GAO reported
+Limit: These are farm-program payments, not food procurement or COVID CFAP.
+
+REC-C014 — GAO reported approximately $8.6 billion for the 2018 MFP and $14.4 billion for the 2019 MFP.
+Period: 2018 and 2019 separately
+Measure: direct program payments
+Amount: null billion USD
+Status: GAO reported
+Limit: Two program years; do not add $23 billion again.
+
+Relationship limit:","[{""title"":""GAO-22-104259: Market Facilitation Program"",""url"":""https://www.gao.gov/assets/gao-22-104259.pdf"",""locator"":""Highlights and payment-summary discussion; claim REC-C013""},{""title"":""GAO-22-104259: Market Facilitation Program"",""url"":""https://www.gao.gov/assets/gao-22-104259.pdf"",""locator"":""Payment totals for the two program years; claim REC-C014""}]",budget
+political-edge-2faecfad59132608a87a,political-entity-usda-food-purchase-and-distribution-progra-609fe89ac4,political-entity-jbs-usa-aff428440d,procurement award · By May 2019,False,True,"REC-C016 — A May 30, 2019 Senate Agriculture letter reported nearly $62.5 million in pork purchasing contracts awarded to JBS USA, owned by JBS S.A.
+Period: By 2019-05-30
+Measure: awarded contract value
+Amount: 62.5 million USD
+Status: congressional oversight assertion
+Limit: Exact awardee legal entity and cash paid require original contract records.
+
+Relationship limit: Congressional reported award value; exact legal awardee unresolved.","[{""title"":""Senate Agriculture: Senators raise concerns about foreign corporations receiving trade aid"",""url"":""https://www.agriculture.senate.gov/newsroom/dem/press/release/senators-raise-concerns-that-usda-trade-aid-will-continue-to-benefit-foreign-corporations"",""locator"":""Letter paragraph beginning 'Under the Food Purchase and Distribution Program'; claim REC-C016""}]",contract_executed
+political-edge-1c043389da60b9bd0606,political-entity-jbs-s-a-23cab82e70,political-entity-jbs-usa-aff428440d,parent ownership · 2019,False,True,"REC-C016 — A May 30, 2019 Senate Agriculture letter reported nearly $62.5 million in pork purchasing contracts awarded to JBS USA, owned by JBS S.A.
+Period: By 2019-05-30
+Measure: awarded contract value
+Amount: 62.5 million USD
+Status: congressional oversight assertion
+Limit: Exact awardee legal entity and cash paid require original contract records.
+
+Relationship limit: Ownership as reported in Senate oversight letter.","[{""title"":""Senate Agriculture: Senators raise concerns about foreign corporations receiving trade aid"",""url"":""https://www.agriculture.senate.gov/newsroom/dem/press/release/senators-raise-concerns-that-usda-trade-aid-will-continue-to-benefit-foreign-corporations"",""locator"":""Letter paragraph beginning 'Under the Food Purchase and Distribution Program'; claim REC-C016""}]",ownership
+political-edge-90c42010e092bfb387c8,political-entity-ieepa-tariff-executive-orders-1860b3758d,political-entity-importers-04c376d954,duty assessment · 2025–2026,False,True,"REC-C019 — On February 20, 2026, the Supreme Court held that IEEPA did not authorize the challenged tariffs.
+Period: 2026-02-20
+Measure: legal authority
+Amount: null judicial holding
+Status: Supreme Court decision
+Limit: Does not invalidate every tariff imposed under other statutes.
+
+REC-C020 — CBP's October 5, 2026 notice estimated $166 billion of IEEPA tariffs assessed from February 3, 2025 through February 24, 2026, across more than 53 million entry summaries.
+Period: 2025-02-03 to 2026-02-24
+Measure: assessed duties
+Amount: 166 billion USD
+Status: agency estimate
+Limit: The source calls these assessed tariffs; not a net revenue or private-profit figure.
+
+Relationship limit: Court invalidated this statutory basis.","[{""title"":""Supreme Court: Learning Resources v Trump"",""url"":""https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf"",""locator"":""Syllabus and holding, Learning Resources v Trump; claim REC-C019""},{""title"":""CBP Federal Register notice on IEEPA duty refunds"",""url"":""https://www.govinfo.gov/content/pkg/FR-2026-10-05/html/2026-20228.htm"",""locator"":""Background paragraph beginning 'The tariffs assessed under IEEPA'; claim REC-C020""}]",authorization
+political-edge-f734997b77ffeb20ea41,political-entity-cbp-0df9378744,political-entity-treasury-refund-process-b55b5c5986,refund certification · September 2026,False,True,"REC-C021 — CBP declared that $134.7 billion in potential and certified refunds had been accepted for processing as of September 11, 2026.
+Period: As of 2026-09-11
+Measure: refunds accepted for processing
+Amount: 134.7 billion USD
+Status: sworn agency declaration
+Limit: Potential and certified refunds are combined; not all disbursed cash.
+
+REC-C022 — CBP declared that approximately $122 billion in duties plus interest had been completed, certified and sent to Treasury for disbursement.
+Period: As of 2026-09-11
+Measure: certified refund obligations
+Amount: 122 billion USD
+Status: sworn agency declaration
+Limit: Certification/transmission is not proof of receipt in every importer's bank account.
+
+REC-C023 — CBP declared that 20,184 refunds totaling approximately $1.3 billion had not been transmitted to Treasury because ACH account information was missing.
+Period: As of 2026-09-11
+Measure: administratively held refunds
+Amount: 1.3 billion USD
+Status: sworn agency declaration
+Limit: A processing hold; not evidence of confiscation or a personal diversion.
+
+Relationship limit: Transmission is not every importer receipt.","[{""title"":""CIT: Thirteenth Declaration of Brandon Lord, Freestyle World v United States"",""url"":""https://www.cit.uscourts.gov/sites/cit/files/13th%20CBP%20Decl.pdf"",""locator"":""Paragraph 5; claim REC-C021""},{""title"":""CIT: Thirteenth Declaration of Brandon Lord, Freestyle World v United States"",""url"":""https://www.cit.uscourts.gov/sites/cit/files/13th%20CBP%20Decl.pdf"",""locator"":""Paragraph 5; claim REC-C022""},{""title"":""CIT: Thirteenth Declaration of Brandon Lord, Freestyle World v United States"",""url"":""https://www.cit.uscourts.gov/sites/cit/files/13th%20CBP%20Decl.pdf"",""locator"":""Paragraph 6; claim REC-C023""}]",budget
+political-edge-97de34b1286c7a01a813,political-entity-usmca-rules-of-origin-23481cccbe,political-entity-u-s-automotive-parts-producers-b025af7ec0,market access and sourcing effect · 2024 modeled effects,False,True,"REC-C027 — USITC's 2025 model estimated a net increase of 5,085 U.S. automotive jobs attributable to the rules of origin in 2024, approximately 0.0032% of total nonfarm employment.
+Period: 2024 modeled counterfactual
+Measure: modeled employment effect
+Amount: 5085 jobs
+Status: USITC estimate
+Limit: A modeled difference, not a census of individually identified jobs.
+
+REC-C028 — USITC estimated $3,419.1 million more U.S. parts-production revenue and $250.8 million less U.S. vehicle-production revenue.
+Period: 2024 modeled counterfactual
+Measure: sector revenue effects
+Amount: null million USD
+Status: USITC estimate
+Limit: Revenue changes are not profits; different subsectors move in opposite directions.
+
+REC-C029 — USITC estimated the automotive rules increased average vehicle prices by $33.33.
+Period: 2024 modeled counterfactual
+Measure: modeled price effect
+Amount: 33.33 dollars per vehicle USD
+Status: USITC estimate
+Limit: Model isolates rules of origin; not the entire observed vehicle-price increase.
+
+Relationship limit: Economic model rather than a payment ledger.","[{""title"":""USITC: USMCA Automotive Rules of Origin—Economic Impact and Operation, 2025"",""url"":""https://www.usitc.gov/publications/332/pub5642.pdf"",""locator"":""Printed p.104; Table ES.1 p.20; claim REC-C027""},{""title"":""USITC: USMCA Automotive Rules of Origin—Economic Impact and Operation, 2025"",""url"":""https://www.usitc.gov/publications/332/pub5642.pdf"",""locator"":""Table ES.1, printed p.20; claim REC-C028""},{""title"":""USITC: USMCA Automotive Rules of Origin—Economic Impact and Operation, 2025"",""url"":""https://www.usitc.gov/publications/332/pub5642.pdf"",""locator"":""Table ES.1, printed p.20; claim REC-C029""}]",authorization
+political-edge-27ce065919c8aff5690d,political-entity-usmca-labor-enforcement-f7aab52634,political-entity-panasonic-automotive-systems-workers-553db1bc4f,labor remedy · July 2022,False,True,"REC-C030 — USTR's July 2022 resolution reported offers of reinstatement and backpay to 26 workers, reimbursement of unpaid wages, and recognition of the independent union SNITIS.
+Period: 2022-07-14
+Measure: labor remedy
+Amount: 26 workers offered reinstatement and backpay
+Status: USTR reported outcome
+Limit: An offer of reinstatement is not proof that all 26 accepted; no aggregate payment amount is supplied.
+
+Relationship limit: 26 offers, no aggregate cash total.","[{""title"":""USTR: Successful resolution of Panasonic rapid-response labor matter"",""url"":""https://www.ustr.gov/about-us/policy-offices/press-office/press-releases/2022/july/united-states-announces-successful-resolution-rapid-response-labor-mechanism-matter-panasonic-auto"",""locator"":""Actions taken by the facility; claim REC-C030""}]",litigation
+political-edge-fc2b4623b53afa5379c2,history-fta-74ef82a4,political-entity-gateway-development-commission-c615bf4058,grant agreement · July 2024,False,True,"REC-C035 — The monitor reported a July 8, 2024 $6.88 billion full-funding grant agreement and $4.06 billion of RRIF loans funding the local share.
+Period: 2024 financing agreements
+Measure: grant and loan commitments
+Amount: null billion USD
+Status: government monitor reported
+Limit: Loan principal is repayable financing, not an equal-sized grant.
+
+Relationship limit:","[{""title"":""FTA: Hudson Tunnel Project quarterly monitoring report, December 2024"",""url"":""https://www.transit.dot.gov/sites/fta.dot.gov/files/2025-10/Quarterly-Monitoring-Report-NJ-NY-Hudson-Tunnel-Project-December-2024_0.pdf"",""locator"":""Executive summary and financial-plan discussion; claim REC-C035""}]",budget
+political-edge-b96d13c862276bc7e0a3,political-entity-federal-rrif-program-d97096f385,political-entity-hudson-tunnel-local-share-borrowers-b3fbecdf6f,loan commitment · July 2024,False,True,"REC-C035 — The monitor reported a July 8, 2024 $6.88 billion full-funding grant agreement and $4.06 billion of RRIF loans funding the local share.
+Period: 2024 financing agreements
+Measure: grant and loan commitments
+Amount: null billion USD
+Status: government monitor reported
+Limit: Loan principal is repayable financing, not an equal-sized grant.
+
+Relationship limit: Repayable financing.","[{""title"":""FTA: Hudson Tunnel Project quarterly monitoring report, December 2024"",""url"":""https://www.transit.dot.gov/sites/fta.dot.gov/files/2025-10/Quarterly-Monitoring-Report-NJ-NY-Hudson-Tunnel-Project-December-2024_0.pdf"",""locator"":""Executive summary and financial-plan discussion; claim REC-C035""}]",budget
+political-edge-159c7de873722137073f,political-entity-gateway-development-commission-c615bf4058,political-entity-schiavone-dragados-lane-jv-3176e24c48,construction award · August 2024,False,True,"REC-C036 — FTA identified the Schiavone/Dragados/Lane JV as the August 2024 Palisades awardee. A November 2026 contractor statement identified SPC Construction Co. LLC, The Lane Construction Corporation and FlatironDragados as JV members.
+Period: 2024 award; 2026 member statement
+Measure: recipient identity
+Amount: null contractor identity
+Status: government record plus contractor statement
+Limit: Legal succession/member identity is attributed to the contractor; original JV agreement not obtained.
+
+Relationship limit:","[{""title"":""FTA: Hudson Tunnel Project quarterly monitoring report, December 2024"",""url"":""https://www.transit.dot.gov/sites/fta.dot.gov/files/2025-10/Quarterly-Monitoring-Report-NJ-NY-Hudson-Tunnel-Project-December-2024_0.pdf"",""locator"":""FTA Package 1A discussion; November 20, 2026 contractor release; claim REC-C036""},{""title"":""Lane: Palisades second tunnel-boring-machine launch and joint-venture members"",""url"":""https://www.laneconstruct.com/media/news/spc-lane-flatirondragados-announce-launch-of-the-second-tunnel-boring-machine-for-the-palisades-tunnel-project/"",""locator"":""FTA Package 1A discussion; November 20, 2026 contractor release; claim REC-C036""}]",contract_executed
+political-edge-5d38c77460be321b0edf,political-entity-spc-construction-co-llc-5192282b64,political-entity-schiavone-dragados-lane-jv-3176e24c48,joint venture membership · November 2026,False,True,"REC-C036 — FTA identified the Schiavone/Dragados/Lane JV as the August 2024 Palisades awardee. A November 2026 contractor statement identified SPC Construction Co. LLC, The Lane Construction Corporation and FlatironDragados as JV members.
+Period: 2024 award; 2026 member statement
+Measure: recipient identity
+Amount: null contractor identity
+Status: government record plus contractor statement
+Limit: Legal succession/member identity is attributed to the contractor; original JV agreement not obtained.
+
+Relationship limit: Contractor statement; executed JV agreement not obtained.","[{""title"":""FTA: Hudson Tunnel Project quarterly monitoring report, December 2024"",""url"":""https://www.transit.dot.gov/sites/fta.dot.gov/files/2025-10/Quarterly-Monitoring-Report-NJ-NY-Hudson-Tunnel-Project-December-2024_0.pdf"",""locator"":""FTA Package 1A discussion; November 20, 2026 contractor release; claim REC-C036""},{""title"":""Lane: Palisades second tunnel-boring-machine launch and joint-venture members"",""url"":""https://www.laneconstruct.com/media/news/spc-lane-flatirondragados-announce-launch-of-the-second-tunnel-boring-machine-for-the-palisades-tunnel-project/"",""locator"":""FTA Package 1A discussion; November 20, 2026 contractor release; claim REC-C036""}]",ownership
+political-edge-b13647ea3fc56a349b9d,political-entity-department-of-commerce-6c8bb9ab92,political-entity-intel-9dbe1a97a6,grant disbursement · By April 2026,False,True,"REC-C039 — GAO reported $7.865 billion in disbursements to Intel, largely under its amended eligible-cost agreement.
+Period: As of April 2026
+Measure: direct grant disbursements
+Amount: 7.865 billion USD
+Status: GAO reported
+Limit: Part of the $13.1 billion total, not additional to it.
+
+REC-C040 — In August 2025 Commerce removed Intel's outstanding original project milestones and deemed the projects complete once eligible costs equaled $7.865 billion; Commerce determined those costs had already been incurred.
+Period: August 2025 amendment
+Measure: contractual completion rule
+Amount: null award control change
+Status: GAO documented
+Limit: An agency completion determination under changed terms, not proof the original physical milestones were finished.
+
+Relationship limit:","[{""title"":""GAO-26-109121: CHIPS implementation and award amendments"",""url"":""https://files.gao.gov/reports/GAO-26-109121/index.html"",""locator"":""Other disbursements following milestone analysis; claim REC-C039""},{""title"":""GAO-26-109121: CHIPS implementation and award amendments"",""url"":""https://files.gao.gov/reports/GAO-26-109121/index.html"",""locator"":""Milestone Changes, Intel paragraph; claim REC-C040""}]",budget
+political-edge-5a9976eb7062b7b1ff6b,political-entity-intel-9dbe1a97a6,political-entity-department-of-commerce-6c8bb9ab92,government equity interest · August 2025,False,True,"REC-C041 — Intel's amended agreement provided Commerce 9.9% of outstanding shares, valued at $8.9 billion at the time.
+Period: August 2025 agreement
+Measure: government equity interest
+Amount: 9.9 percent of outstanding shares
+Status: GAO documented
+Limit: Public asset; stated valuation is not realized sale proceeds or personal ownership.
+
+Relationship limit: Government stake, not an official personal holding.","[{""title"":""GAO-26-109121: CHIPS implementation and award amendments"",""url"":""https://files.gao.gov/reports/GAO-26-109121/index.html"",""locator"":""Equity and Profit-Sharing Changes; claim REC-C041""}]",ownership
+political-edge-5782d0be2af93d0d87cc,political-entity-department-of-commerce-6c8bb9ab92,political-entity-globalwafers-america-llc-and-memc-llc-68548df8fc,direct funding award · January 2025 catalog,False,True,"REC-C042 — NIST's January 2025 catalog records up to $406 million combined direct funding to GlobalWafers America, LLC and MEMC LLC.
+Period: Award catalog as of January 2025
+Measure: award ceiling
+Amount: 406 million USD
+Status: historical award announcement
+Limit: Combined ceiling, not $406 million each; later amendments/disbursements require separate records.
+
+Relationship limit: Combined $406 million ceiling.","[{""title"":""NIST: CHIPS Program Office Vision for Success, appendix"",""url"":""https://www.nist.gov/system/files/documents/2025/01/10/Appendix%20-%20The%20CHIPS%20Program%20Office%20Vision%20for%20Success%20-%20Two%20Years%20Later.pdf"",""locator"":""Printed p.2, GlobalWafers; claim REC-C042""}]",budget
+political-edge-ab0d790bcfc2961df749,political-entity-department-of-commerce-6c8bb9ab92,political-entity-hpi-federal-llc-43ffc0a36a,direct funding award · January 2025 catalog,False,True,"REC-C043 — The same catalog records up to $53 million to HPI Federal LLC and up to $4.745 billion to Samsung Austin Semiconductor, LLC.
+Period: Award catalog as of January 2025
+Measure: award ceilings
+Amount: null million/billion as stated USD
+Status: historical award announcements
+Limit: Ceilings as of the catalog, not current cash paid.
+
+Relationship limit: Up to $53 million, not disbursed total.","[{""title"":""NIST: CHIPS Program Office Vision for Success, appendix"",""url"":""https://www.nist.gov/system/files/documents/2025/01/10/Appendix%20-%20The%20CHIPS%20Program%20Office%20Vision%20for%20Success%20-%20Two%20Years%20Later.pdf"",""locator"":""Printed pp.3–4, HP Inc. and Samsung Electronics; claim REC-C043""}]",budget
+political-edge-813b4a428ec69982c54b,political-entity-department-of-commerce-6c8bb9ab92,political-entity-samsung-austin-semiconductor-llc-4356e81be1,direct funding award · January 2025 catalog,False,True,"REC-C043 — The same catalog records up to $53 million to HPI Federal LLC and up to $4.745 billion to Samsung Austin Semiconductor, LLC.
+Period: Award catalog as of January 2025
+Measure: award ceilings
+Amount: null million/billion as stated USD
+Status: historical award announcements
+Limit: Ceilings as of the catalog, not current cash paid.
+
+Relationship limit: Up to $4.745 billion, not disbursed total.","[{""title"":""NIST: CHIPS Program Office Vision for Success, appendix"",""url"":""https://www.nist.gov/system/files/documents/2025/01/10/Appendix%20-%20The%20CHIPS%20Program%20Office%20Vision%20for%20Success%20-%20Two%20Years%20Later.pdf"",""locator"":""Printed pp.3–4, HP Inc. and Samsung Electronics; claim REC-C043""}]",budget
+political-edge-6b09b66a038f1f54e93a,political-entity-department-of-energy-4d042d764d,political-entity-holtec-palisades-llc-1525e08081,closed loan · September 2024,False,True,"REC-C047 — DOE's current project record identifies Holtec Palisades, LLC as borrower for a $1.52 billion loan closed in September 2024.
+Period: September 2024 closing
+Measure: closed loan commitment
+Amount: 1.52 billion USD
+Status: DOE project record
+Limit: Not a grant or evidence that all principal was already drawn; differs from GAO's rounded earlier program accounting.
+
+Relationship limit: Drawdowns and repayments not captured.","[{""title"":""DOE: Palisades project and Holtec Palisades LLC loan"",""url"":""https://www.energy.gov/edf/palisades"",""locator"":""Project Summary and Financial Summary; claim REC-C047""}]",budget
+political-edge-21e001618136087cedc4,political-entity-cms-negotiated-prices-75c37b4ef8,political-entity-medicare-patients-521e5780be,projected cost reduction · 2026 prices,False,True,"REC-C052 — CMS estimated that first-round negotiated prices effective January 1, 2026 would have reduced 2023 net covered drug costs by $6 billion, or 22%, if then in force.
+Period: 2023 counterfactual for 2026 prices
+Measure: modeled net drug-cost saving
+Amount: 6 billion USD
+Status: CMS estimate
+Limit: Counterfactual estimate, not an audited 2026 realized saving or manufacturer subsidy.
+
+REC-C053 — CMS projected approximately $1.5 billion in aggregate patient out-of-pocket savings in 2026 from the first negotiated prices.
+Period: 2026 forecast
+Measure: projected patient savings
+Amount: 1.5 billion USD
+Status: CMS estimate
+Limit: Forecast and benefit-design assumptions, not final 2026 claims accounting.
+
+Relationship limit: Forecast and counterfactual, not final paid claims.","[{""title"":""CMS: Negotiated prices for initial price applicability year 2026"",""url"":""https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-negotiated-prices-initial-price-applicability-year-2026"",""locator"":""Estimated Savings section; claim REC-C052""},{""title"":""CMS: Negotiated prices for initial price applicability year 2026"",""url"":""https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-negotiated-prices-initial-price-applicability-year-2026"",""locator"":""Projected Savings for People with Medicare Part D Coverage; claim REC-C053""}]",disclosure
+political-edge-5b473bd6c286cd079bfc,political-entity-hancock-jv-bidco-l-l-c-d8d12eed8e,political-entity-sig-cre-2023-venture-llc-9bbbf38481,equity purchase · December 2023,False,True,"REC-C056 — On December 14, 2023 Hancock JV Bidco L.L.C., indirectly controlled by Blackstone and other investors, paid $1.2 billion for 20% of SIG CRE 2023 Venture LLC.
+Period: 2023-12-14
+Measure: equity purchase price
+Amount: 1.2 billion USD
+Status: completed FDIC transaction
+Limit: A 20% equity purchase, not ownership of the entire loan portfolio.
+
+Relationship limit: 20% equity for $1.2 billion.","[{""title"":""FDIC: Signature commercial real estate portfolio equity transaction"",""url"":""https://content.govdelivery.com/accounts/USFDIC/bulletins/3800d21"",""locator"":""Main transaction paragraph; claim REC-C056""}]",ownership
+political-edge-0f5ce80166b4bf136c43,political-entity-fdic-receivership-4e1e3b8b90,political-entity-sig-cre-2023-venture-llc-9bbbf38481,retained equity and seller financing · December 2023,False,True,"REC-C057 — FDIC retained 80% of the venture; the venture held approximately $16.8 billion of commercial real-estate loans.
+Period: 2023-12-14
+Measure: retained receivership equity
+Amount: 80 percent equity retained
+Status: completed FDIC transaction
+Limit: Loan unpaid principal is not fair value; retained equity value and recoveries require subsequent accounts.
+
+REC-C058 — The venture issued an approximately $6 billion purchase-money note to FDIC, representing financing equal to 50% of the venture's value.
+Period: 2023-12-14
+Measure: seller-financing note principal
+Amount: 6 billion USD
+Status: completed FDIC transaction
+Limit: This note is a receivership asset, not a grant to the buyer.
+
+Relationship limit: 80% equity retained and approximately $6 billion note.","[{""title"":""FDIC: Signature commercial real estate portfolio equity transaction"",""url"":""https://content.govdelivery.com/accounts/USFDIC/bulletins/3800d21"",""locator"":""Transaction announcement and asset-transfer agreement; claim REC-C057""},{""title"":""FDIC: SIG CRE 2023 Venture LLC asset-transfer agreement"",""url"":""https://www.fdic.gov/system/files/2024-06/asset-transfer-agreement_0.pdf"",""locator"":""Transaction announcement and asset-transfer agreement; claim REC-C057""},{""title"":""FDIC: Signature commercial real estate portfolio equity transaction"",""url"":""https://content.govdelivery.com/accounts/USFDIC/bulletins/3800d21"",""locator"":""Financing paragraph; claim REC-C058""}]",ownership
+political-edge-00012bed49a8544731db,political-entity-assessed-insured-banks-e14335946d,political-entity-deposit-insurance-fund-ef3b9b5bbc,special assessment recovery · Through September 2025,False,True,"REC-C059 — FDIC's December 2025 rule reported a $16.7 billion estimated SVB/Signature loss attributable to protection of uninsured depositors as of September 30, 2025.
+Period: As of 2025-09-30
+Measure: estimated systemic-risk loss
+Amount: 16.7 billion USD
+Status: dated FDIC estimate
+Limit: Not the whole loss from all three bank failures or a final liquidation cost.
+
+REC-C060 — FDIC reported $12.7 billion collected through six quarterly special-assessment collections as of September 30, 2025.
+Period: Through 2025-09-30
+Measure: collected industry assessments
+Amount: 12.7 billion USD
+Status: FDIC reported
+Limit: A recorded recovery from assessed institutions; later expected collections are not included as already paid.
+
+Relationship limit:","[{""title"":""FDIC: Interim final rule modifying special assessment collection"",""url"":""https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23425.htm"",""locator"":""Section III.A, Reduction in Rate for Eighth Special Assessment Collection; claim REC-C059""},{""title"":""FDIC: Interim final rule modifying special assessment collection"",""url"":""https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23425.htm"",""locator"":""Section III.A; claim REC-C060""}]",budget
+political-edge-759329f8f3ed4b8ed9b3,political-entity-federal-student-aid-a4e52fc2a7,political-entity-federal-loan-servicers-a0fccae2b7,performance fee withholding · Before February 2025,False,True,"REC-C067 — Before the halt, four of five servicers missed the accuracy standard in at least one of two assessed quarters; FSA withheld approximately $850,000.
+Period: Two assessed quarters before February 2025
+Measure: withheld contractor compensation
+Amount: 850000 dollars USD
+Status: GAO reported
+Limit: Aggregate withholding; not a separate $850,000 penalty for each company.
+
+Relationship limit: $850,000 aggregate; company split not obtained.","[{""title"":""GAO-26-108534: Student loan servicer oversight"",""url"":""https://files.gao.gov/reports/GAO-26-108534/index.html"",""locator"":""Accuracy findings and financial penalties discussion; claim REC-C067""}]",budget
+political-edge-a82984cc664751ffb7b6,political-entity-maximus-education-llc-fc9ee84b96,political-entity-aidvantage-2105d27f40,does business as · November 2025,False,True,"REC-C068 — Education's November 2025 servicer list identifies Maximus Education LLC doing business as Aidvantage.
+Period: November 2025 list
+Measure: verified LLC recipient class
+Amount: null contractor identity
+Status: government servicer list
+Limit: Identity alone does not establish current fee amount or wrongdoing.
+
+Relationship limit:","[{""title"":""Education: Complete list of Federal Student Aid loan servicers"",""url"":""https://www.ed.gov/media/document/complete-list-of-federal-student-aid-loan-servicers-2025-112495.pdf"",""locator"":""Aidvantage/Maximus Education LLC entry; claim REC-C068""}]",disclosure
+political-edge-5d2d1c435cdd99d8ca54,political-entity-da-afghanistan-bank-reserves-98ee3ec4b1,political-entity-fund-for-the-afghan-people-c5bf21e6f1,reserve asset transfer · September 2022,False,True,"REC-C071 — Treasury announced a Swiss foundation for $3.5 billion of Da Afghanistan Bank reserves in September 2022, under Executive Order 14064 and an OFAC license.
+Period: September 2022 establishment
+Measure: Afghan reserve assets transferred/authorized
+Amount: 3.5 billion USD
+Status: official custody announcement
+Limit: Afghan reserve assets, not a new U.S. taxpayer appropriation.
+
+Relationship limit:","[{""title"":""Treasury and State: Establishment of Fund for the People of Afghanistan"",""url"":""https://home.treasury.gov/news/press-releases/jy0947"",""locator"":""Opening paragraphs and Legal Basis section; claim REC-C071""}]",custodial_transfer
+political-edge-5b008935027fc9ad4582,political-entity-fund-for-the-afghan-people-c5bf21e6f1,political-entity-bank-for-international-settlements-1ed992e83c,banking custody · 2022 founding structure,False,True,"REC-C072 — The fund maintains an account at the Bank for International Settlements; Treasury states BIS is an intermediary bank and does not approve the fund's disbursements.
+Period: 2022 founding structure
+Measure: banking versus governance roles
+Amount: null custody arrangement
+Status: official description
+Limit: Bank custody is not beneficial ownership or authority to select recipients.
+
+Relationship limit: BIS does not approve distributions.","[{""title"":""Treasury and State: Establishment of Fund for the People of Afghanistan"",""url"":""https://home.treasury.gov/news/press-releases/jy0947"",""locator"":""Location of Assets; claim REC-C072""}]",custodial_transfer
+political-edge-7e4a3d26ca7ae938e9f9,political-entity-guillaume-braidi-3dfe633155,political-entity-poncet-turrettini-2f24d8ccc9,disclosed professional affiliation · At December 2026 cutoff,False,True,"REC-C077 — The foundation lists Ahady and Mehrabi as co-chairs, Leitner and Greenstein as board members, and Braidi as executive secretary; Braidi's biography identifies his Poncet Turrettini partnership.
+Period: Website at December 9, 2026 cutoff
+Measure: disclosed roles
+Amount: null governance and professional affiliation
+Status: foundation primary disclosure
+Limit: Role/affiliation is not proof of a fee, ownership of fund assets or a conflict violation.
+
+Relationship limit: No payment amount or ownership of fund assets established.","[{""title"":""Afghan Fund: Foundation, governance, resources and board statements"",""url"":""https://www.afghanfund.ch/"",""locator"":""Board members and Executive Secretary; June meeting statement; claim REC-C077""},{""title"":""Afghan Fund: June 16 2026 board meeting press statement"",""url"":""https://www.afghanfund.ch/files/2026-08-19_press-statement_2026-06-16.pdf"",""locator"":""Board members and Executive Secretary; June meeting statement; claim REC-C077""}]",service
+political-edge-3626c2ac0bcf8406701f,history-u-s-army-c93d8fd6,political-entity-javelin-joint-venture-ee51d59c5f,production award · 2023–2024,False,True,"CUR-C003 — The Army awarded a $1.02 billion base-period Javelin production contract, with a $7.2 billion IDIQ ceiling; it covers US services and international customers.
+Period: 2023-05-03
+Measure: base-period contract value
+Amount: 1020000000 dollars USD
+Status: documented
+Limit: Not all value is Ukraine-specific; ceiling is not cash or profit.
+
+CUR-C004 — RTX reported a $1.3 billion FY2024 production follow-on award to the Lockheed Martin/Raytheon joint venture.
+Period: 2024-08-29
+Measure: announced award value
+Amount: 1300000000 dollars USD
+Status: documented
+Limit: Corporate primary statement; no allocation of entire award to Ukraine.
+
+Relationship limit:","[{""title"":""Army announces contract award for Javelin Missile System"",""url"":""https://www.army.mil/article/266368/army_announces_contract_award_for_javelin_missile_system"",""locator"":""award announcement; claim CUR-C003""},{""title"":""Javelin Joint Venture follow-on production contract"",""url"":""https://www.rtx.com/news/news-center/2024/08/29/us-army-awards-the-javelin-joint-venture-contract"",""locator"":""opening paragraphs; claim CUR-C004""}]",contract_executed
+political-edge-d622d388874f56bbbda7,political-entity-usaid-bc86f1b9a1,political-entity-deloitte-consulting-llp-6b4bdcc8ac,oversight contractor · 2022–2025,False,True,"CUR-C005 — USAID OIG found nearly one-third of Deloitte deliverables late and none of six KPMG audit reports submitted on time or at all at the audit cutoff.
+Period: 2026-03-03 report
+Measure: oversight finding
+Amount: null
+Status: documented
+Limit: Finding does not mean every dollar was lost.
+
+Relationship limit:","[{""title"":""USAID OIG: Direct Budget Support, 9-121-26-001-P"",""url"":""https://oig.usaid.gov/node/8069"",""locator"":""What We Found; claim CUR-C005""},{""title"":""GAO: Ukraine direct budget support oversight, GAO-24-107520"",""url"":""https://www.gao.gov/products/gao-24-107520"",""locator"":""What We Found; claim CUR-C005""}]",management
+political-edge-752fe313aee155d496f5,political-entity-usaid-bc86f1b9a1,political-entity-kpmg-8c8cf63faf,oversight contractor · 2022–2025,False,True,"CUR-C005 — USAID OIG found nearly one-third of Deloitte deliverables late and none of six KPMG audit reports submitted on time or at all at the audit cutoff.
+Period: 2026-03-03 report
+Measure: oversight finding
+Amount: null
+Status: documented
+Limit: Finding does not mean every dollar was lost.
+
+Relationship limit:","[{""title"":""USAID OIG: Direct Budget Support, 9-121-26-001-P"",""url"":""https://oig.usaid.gov/node/8069"",""locator"":""What We Found; claim CUR-C005""},{""title"":""GAO: Ukraine direct budget support oversight, GAO-24-107520"",""url"":""https://www.gao.gov/products/gao-24-107520"",""locator"":""What We Found; claim CUR-C005""}]",management
+political-edge-9ef470267ece64d26e71,political-entity-state-department-31b727ff5f,political-entity-government-of-israel-2176798fe8,emergency arms-sale authorization · 2023–2026,False,True,"CUR-C009 — The Biden administration used emergency arms-sale review waivers for $106.5 million tank ammunition and $147.5 million artillery-related sales in December 2023.
+Period: 2023-12
+Measure: combined proposed sale estimates
+Amount: 254000000 dollars USD
+Status: documented
+Limit: The underlying notices describe inventory sales; no automatic equivalent new contractor award.
+
+CUR-C010 — CRS records emergency arms-sale review waivers in February 2025, March 2026 and May 2026 for Israel.
+Period: 2025–2026
+Measure: statutory review waiver
+Amount: null
+Status: documented
+Limit: Waiver bypasses review waiting period; does not by itself establish unlawful payment.
+
+Relationship limit:","[{""title"":""CRS RL33222: US foreign aid to Israel"",""url"":""https://www.everycrsreport.com/reports/RL33222.html"",""locator"":""emergency arms-sale sections; claim CUR-C009""},{""title"":""CRS RL31675: Arms sales congressional review process"",""url"":""https://www.everycrsreport.com/files/2026-12-03_RL31675_4d275f16b8b15be3edd0a7346bc013e9a1f30527.html"",""locator"":""emergency arms-sale sections; claim CUR-C009""},{""title"":""CRS RL31675: Arms sales congressional review process"",""url"":""https://www.everycrsreport.com/files/2026-12-03_RL31675_4d275f16b8b15be3edd0a7346bc013e9a1f30527.html"",""locator"":""2025 Sale / 2026 Sales to Israel; claim CUR-C010""}]",authorization
+political-edge-40a71198ac3b31c94a28,political-entity-government-of-israel-2176798fe8,political-entity-boeing-8622dc1c50,proposed FMF procurement · 2024 notification,False,True,"CUR-C011 — The F-15IA/F-15I+ notification identifies Boeing as prime contractor and a potential $18.82 billion sale financed through FMF.
+Period: notified 2024-08-13; FR published 2025-11-18
+Measure: estimated proposed sale value
+Amount: 18820000000 dollars USD
+Status: documented
+Limit: Potential sale is not obligated or disbursed amount; deliveries estimated from 2029 in notice.
+
+Relationship limit: Proposed value, not cash received.","[{""title"":""DSCA Israel F-15IA/F-15I+ proposed sale, transmittal 24-01"",""url"":""https://www.govinfo.gov/content/pkg/FR-2025-11-18/html/2025-20065.htm"",""locator"":""Transmittal 24-01; claim CUR-C011""}]",contract_reported
+political-edge-ec1fdf988b080a08cb31,political-entity-secretary-of-state-3a3895b1b9,political-entity-u-s-treasury-14274f4b89,directs sovereign-fund disbursements · 2026,False,True,"CUR-C014 — The order directs Treasury to hold the funds in custody and comply with State’s instructions on disbursement and transfer.
+Period: 2026-01-09
+Measure: custody and disbursement authority
+Amount: null
+Status: documented
+Limit: Not US ownership or personal ownership by an official.
+
+Relationship limit:","[{""title"":""Executive Order 14373: Venezuelan oil revenue"",""url"":""https://ofac.treasury.gov/system/files/2026-01/eo14373.pdf"",""locator"":""sections 4–5; claim CUR-C014""}]",executive_direction
+political-edge-dcd4d38dc82d6bad1f7d,oil-doj-ofac-d81dc6d22f,history-chevron-corporation-192e1dc4,licensed oil/gas operations · 2026,False,True,"CUR-C016 — GL50C lists BP PLC, Chevron Corporation, Eni S.p.A., Établissements Maurel & Prom SA, Repsol S.A. and Shell PLC as covered entities.
+Period: 2026-08-27
+Measure: licensed company list
+Amount: 6 entities
+Status: documented
+Limit: License eligibility does not establish actual receipts or profit.
+
+Relationship limit: Authorization is not proof of realized income.","[{""title"":""Venezuela General License 50C"",""url"":""https://ofac.treasury.gov/media/936821/download?inline="",""locator"":""annex; claim CUR-C016""}]",authorization
+political-edge-b0a33487da33ebe0200e,inv26-musk,political-entity-white-house-office-3de9f06b9b,special government employee and adviser · 2025,False,True,"CUR-C021 — GAO documents Musk as a White House special government employee and senior adviser who led the overall DOGE effort and left that position in May 2025.
+Period: 2025
+Measure: government role
+Amount: null
+Status: documented
+Limit: Musk did not hold the USDS administrator position.
+
+Relationship limit:","[{""title"":""GAO-26-108403: DOGE personnel and ethics activities"",""url"":""https://files.gao.gov/reports/GAO-26-108403/index.html"",""locator"":""DOGE Leaders in EOP; claim CUR-C021""}]",service
+political-edge-921bd10ce31af95f95a7,political-entity-space-systems-command-7d3cd83b82,inv26-sx,competitive requirements contract · 2025,False,True,"CUR-C022 — April 2025 NSSL award anticipated $5,923,580,297 for SpaceX; the notice states four offers were received and $75,922,000 would be obligated in the first order year for specified support.
+Period: 2025-04-04
+Measure: anticipated requirements-contract value
+Amount: 5923580297 dollars USD
+Status: documented
+Limit: Not cash paid or proof that Musk directed the award.
+
+Relationship limit:","[{""title"":""Defense Department contracts, April 4, 2025"",""url"":""https://www.war.gov/News/Contracts/Contract/Article/4146543/contracts-for-apr-4-2025/"",""locator"":""Air Force contract FA8811-25-D-B002; claim CUR-C022""}]",contract_executed
+political-edge-d078fdcb8ac86ce0b94a,political-entity-space-systems-command-7d3cd83b82,political-entity-united-launch-services-llc-037589598b,competitive requirements contract · 2025,False,True,"CUR-C023 — The same competitive launch procurement anticipated $5,366,439,406 for United Launch Services LLC and $2,386,234,812 for Blue Origin LLC.
+Period: 2025-04-04
+Measure: anticipated requirements-contract values
+Amount: null
+Status: documented
+Limit: Each value is anticipated program business, not cash paid.
+
+Relationship limit:","[{""title"":""Defense Department contracts, April 4, 2025"",""url"":""https://www.war.gov/News/Contracts/Contract/Article/4146543/contracts-for-apr-4-2025/"",""locator"":""Air Force contracts FA8811-25-D-B003/B005; claim CUR-C023""}]",contract_executed
+political-edge-22b427df835ac0f09230,political-entity-space-systems-command-7d3cd83b82,political-entity-blue-origin-llc-da512fb8c8,competitive requirements contract · 2025,False,True,"CUR-C023 — The same competitive launch procurement anticipated $5,366,439,406 for United Launch Services LLC and $2,386,234,812 for Blue Origin LLC.
+Period: 2025-04-04
+Measure: anticipated requirements-contract values
+Amount: null
+Status: documented
+Limit: Each value is anticipated program business, not cash paid.
+
+Relationship limit:","[{""title"":""Defense Department contracts, April 4, 2025"",""url"":""https://www.war.gov/News/Contracts/Contract/Article/4146543/contracts-for-apr-4-2025/"",""locator"":""Air Force contracts FA8811-25-D-B003/B005; claim CUR-C023""}]",contract_executed
+political-edge-4c38b55c626879fd1a8d,political-entity-citizens-united-ruling-4f5efd08c4,political-entity-independent-corporate-spending-3b4f260620,removes expenditure restriction · 2010,False,True,"CUR-C025 — The Supreme Court removed restrictions on independent corporate and union election spending but retained disclosure requirements and did not remove the corporate direct-contribution ban.
+Period: 2010-01-21
+Measure: court ruling
+Amount: null
+Status: documented
+Limit: Independent spending and direct candidate donations are different legal categories.
+
+Relationship limit:","[{""title"":""FEC: Citizens United v. FEC"",""url"":""https://www.fec.gov/legal-resources/court-cases/citizens-united-v-fec/"",""locator"":""Summary; claim CUR-C025""}]",authorization
+political-edge-114960312d202d00bb27,political-entity-speechnow-ruling-a663df9f84,political-entity-independent-expenditure-only-committees-538d6471e5,removes contribution limit · 2010,False,True,"CUR-C026 — The DC Circuit invalidated contribution limits for an independent-expenditure-only group while retaining registration and reporting requirements.
+Period: 2010-03-26
+Measure: court ruling
+Amount: null
+Status: documented
+Limit: Does not authorize coordinated candidate spending.
+
+Relationship limit:","[{""title"":""FEC: SpeechNow.org v. FEC"",""url"":""https://www.fec.gov/legal-resources/court-cases/speechnoworg-v-fec/"",""locator"":""Appellate decision; claim CUR-C026""}]",authorization
+political-edge-3b30f70015433fa4e2d6,political-entity-save-america-1e4a3d3124,political-entity-hudson-digital-llc-8943472c81,reported vendor payments · 2021–2022,False,True,"CUR-C031 — The committee reported over $420,000 in Save America payments, a $20,000 monthly rate, and an FEC payee address associated with Dan and Catherine Scavino.
+Period: through 2022 report
+Measure: committee-reported vendor receipts, lower bound
+Amount: 420000 dollars USD
+Status: documented
+Limit: Address association is not independently verified beneficial ownership.
+
+Relationship limit:","[{""title"":""January 6 Select Committee final report, Appendix 3"",""url"":""https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/html-submitted/app3.html"",""locator"":""Outlays to Trump-Associated Individuals and Companies; claim CUR-C031""}]",contract_reported
+political-edge-f9359f0f89fab78657fc,political-entity-maga-pac-67a14cb8e6,political-entity-2m-document-management-imaging-llc-a04af1c2c3,recount-account document-review payments · 2021,False,True,"CUR-C034 — The committee found nearly $1 million paid March–May2021 from the recount account for reviewing documents relating solely to the House COVID subcommittee.
+Period: 2021-03 to 2021-05
+Measure: committee-reported expenditure, approximate
+Amount: 1000000 dollars USD
+Status: documented
+Limit: Approximate amount; attributed congressional finding on use and reporting purpose.
+
+Relationship limit:","[{""title"":""January 6 Select Committee final report, Appendix 3"",""url"":""https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/html-submitted/app3.html"",""locator"":""Payments to 2M Management LLC; claim CUR-C034""}]",contract_reported
+political-edge-26a9f5d6cae2efe8faf9,political-entity-save-america-1e4a3d3124,political-entity-national-public-affairs-llc-9c4fcaa301,reported consulting payments · through 2022,False,True,"CUR-C035 — The committee reported over $140,000 to the firm started by Bill Stepien and Justin Clark.
+Period: through 2022 report
+Measure: committee-reported vendor receipts, lower bound
+Amount: 140000 dollars USD
+Status: documented
+Limit: Does not establish net profit or unlawful services.
+
+Relationship limit:","[{""title"":""January 6 Select Committee final report, Appendix 3"",""url"":""https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/html-submitted/app3.html"",""locator"":""Outlays section; claim CUR-C035""}]",contract_reported
+political-edge-63430cd33b2f3837a890,political-entity-2011-debt-limit-delay-0c8aa79f15,political-entity-us-treasury-borrowing-costs-868d7b1c5a,estimated increase · FY2011,False,True,"CUR-C037 — GAO estimated that delayed action on the 2011 debt limit increased FY2011 Treasury borrowing costs by about $1.3 billion.
+Period: FY2011
+Measure: estimated additional borrowing cost
+Amount: 1300000000 dollars USD
+Status: documented
+Limit: Estimate does not capture all future costs of affected debt.
+
+Relationship limit:","[{""title"":""GAO-12-701: Debt limit and borrowing costs"",""url"":""https://www.gao.gov/products/gao-12-701"",""locator"":""What GAO Found; claim CUR-C037""}]",disclosure

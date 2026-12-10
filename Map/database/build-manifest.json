@@ -1,36 +1,93 @@
 {
   "schema_version": "1.1",
-  "built_at_utc": "2026-12-10T05:54:04.959161+00:00",
-  "git_commit": "efda13e43c8f1b024c161ce50e753d47ae9eb80c",
-  "git_tree": "5a832e1db0920a801136e36f6c1b084ddd8bfdaa",
+  "built_at_utc": "2026-12-10T06:58:58.529038+00:00",
+  "git_commit": "66c87f863554b0f6c33c9d65af58e8e66b603632",
+  "git_tree": "390e4a9a06e9b62133664ffe9bceaaa0b36529c9",
   "git_identity_source": "supplied_snapshot_identity",
   "input_requirement": "all_listed_inputs",
   "scope": "Current map, ledger, question register and listed election/COVID and supplemental war/WTC/Iran receipt registers",
   "identity_rule": "Original dataset IDs retained; no name-based entity merging",
   "money_rule": "Original ledger basis retained; no combined spending or profit total",
   "database_filename": "prison-records.sqlite",
-  "database_sha256": "b94c29b88f30af47b9cc0b4a1c647e7170e0e70977e53d60e094c9c664f48245",
-  "database_bytes": 68038656,
+  "database_sha256": "1868268394abd0c97a7eec281a419b2d217cd08cf13f7bc732ef3db2a564d8fb",
+  "database_bytes": 71053312,
   "counts": {
-    "datasets": 14,
-    "raw_rows": 24390,
-    "items": 24390,
-    "nodes": 7566,
-    "relationships": 10337,
-    "documents": 4392,
-    "citations": 37874,
+    "datasets": 16,
+    "raw_rows": 25113,
+    "items": 25113,
+    "nodes": 7764,
+    "relationships": 10439,
+    "documents": 4551,
+    "citations": 38928,
     "financial_entries": 4887,
-    "claims": 1077,
+    "claims": 1338,
     "evidence_questions": 57,
-    "source_captures": 466,
+    "source_captures": 628,
     "relationship_types": 34,
-    "relationships_with_citations": 9757,
-    "map_nodes_citations": 16536,
-    "map_relationships_citations": 14866,
+    "relationships_with_citations": 9859,
+    "map_nodes_citations": 17156,
+    "map_relationships_citations": 15022,
     "financial_ledger_citations": 4887,
-    "source_index_rows": 36289
+    "source_index_rows": 37065
   },
   "inputs": [
+    {
+      "id": "political_event_claims",
+      "path": "Map/political-events/claims.csv",
+      "title": "Political events and financial interests claims",
+      "columns": [
+        "id",
+        "case_id",
+        "subject",
+        "claim",
+        "amount",
+        "currency",
+        "unit",
+        "period",
+        "measure",
+        "category",
+        "status",
+        "source_class",
+        "source_id",
+        "source_ids",
+        "source_url",
+        "source_urls",
+        "source_title",
+        "capture_sha256",
+        "document_date",
+        "locator",
+        "limits"
+      ],
+      "sha256": "5117619f4ae0b8bcc4d2e08e71760e01e54b071da4344cea2543bd7e9d8723cf",
+      "git_blob_sha1": "7b38e44e9885f5647f4468fba229dc31dcc3e409",
+      "bytes": 190108,
+      "row_count": 261
+    },
+    {
+      "id": "political_event_captures",
+      "path": "Map/political-events/source-captures.csv",
+      "title": "Political events and financial interests captures",
+      "columns": [
+        "id",
+        "capture_id",
+        "source_id",
+        "title",
+        "url",
+        "document_date",
+        "retrieved_at",
+        "sha256",
+        "bytes",
+        "mime_type",
+        "access_status",
+        "capture_status",
+        "capture_kind",
+        "privacy_note"
+      ],
+      "sha256": "ad05682a6d7ddd0dbe9c261a88f46fd26a8679da3d2974fc75120b56a875ca3c",
+      "git_blob_sha1": "c8fc799cc0c19a87999d4a7232480c8c6b470cf6",
+      "bytes": 67820,
+      "row_count": 162
+    },
     {
       "id": "oil_claims",
       "path": "Map/financial-history/oil-comparison/claims.csv",
@@ -153,10 +210,10 @@
         "notes",
         "sources"
       ],
-      "sha256": "d5b9402a748246de5d08e8852c431d54929b7ac911374bfd867207ce3d01c9aa",
-      "git_blob_sha1": "314e01f84a7be1eab059caae31cc86f5350e46f7",
-      "bytes": 6604617,
-      "row_count": 7566
+      "sha256": "db8e3efda5e87c182f0bf6cd3301f2851b1a2ea91d6f7bd8842102c7b417da4b",
+      "git_blob_sha1": "b1299ba7cef3a83c036ec85234fe1f67b8c5865a",
+      "bytes": 7056625,
+      "row_count": 7764
     },
     {
       "id": "map_relationships",
@@ -173,10 +230,10 @@
         "sources",
         "relation_type"
       ],
-      "sha256": "6d1bbcf9e08c6a4d9e23970f18c6ac78bda0b6710bcdb4bde982f3f4c8c1a70a",
-      "git_blob_sha1": "6e889acdb58c7c2021f978978686903e4c7b0b7d",
-      "bytes": 5821120,
-      "row_count": 10337
+      "sha256": "94732bd851b8ea15ef462e735ea3204ce8b365afebfde4cf17bc777684f0c7ab",
+      "git_blob_sha1": "4fa9244dd46324b4b8083110f0439a4e1e0a4205",
+      "bytes": 5932618,
+      "row_count": 10439
     },
     {
       "id": "financial_ledger",
@@ -411,7 +468,7 @@
   },
   "source_index": {
     "filename": "map-source-links.csv",
-    "row_count": 36289,
-    "sha256": "5aec1a50d4460f8a5b44c736955ae0467b27f82e44c1773fb2aaf2b6e739d787"
+    "row_count": 37065,
+    "sha256": "15a9de34949185a826da9530c8eb20bfbb91b5f719ae1fb7ca4b1f9cf1ef1679"
   }
 }

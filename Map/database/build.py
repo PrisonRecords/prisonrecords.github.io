@@ -29,6 +29,8 @@ from urllib.parse import urldefrag
 
 SCHEMA_VERSION = "1.1"
 INPUTS = (
+    ('political_event_claims', 'Map/political-events/claims.csv', 'Political events and financial interests claims', 'claims', False),
+    ('political_event_captures', 'Map/political-events/source-captures.csv', 'Political events and financial interests captures', 'captures', False),
     ('oil_claims', 'Map/financial-history/oil-comparison/claims.csv', 'Oil control and contractor payments claims', 'claims', False),
     ('oil_captures', 'Map/financial-history/oil-comparison/source-captures.csv', 'Oil control and contractor payments captures', 'captures', False),
     ('doj_claims', 'Map/doj-succession/claims.csv', 'DOJ succession and Antitrust staffing — December 9, 2026 claims', 'claims', False),
@@ -511,7 +513,7 @@ def main():
     parser.add_argument("--source-index", type=Path, help="Explicit output path for regenerated map-source-links.csv")
     parser.add_argument("--source-commit", help="Complete Git commit SHA for an isolated public snapshot; default: detect checkout HEAD")
     parser.add_argument("--source-tree", help="Complete Git tree SHA for an isolated public snapshot; default: detect checkout HEAD tree")
-    parser.add_argument("--require-all", action="store_true", help="Require every listed input, including elections/COVID claims and captures, for publication")
+    parser.add_argument("--require-all", action="store_true", help="Require every listed input and receipt register for publication")
     args = parser.parse_args()
     manifest_path = args.manifest or args.output.parent / "build-manifest.json"
     try:

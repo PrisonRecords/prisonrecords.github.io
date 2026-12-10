@@ -241,3 +241,7 @@ Receipt IDs above provide the claim, exact locator, status and limitations. Sour
 ## Oil control and DOJ oversight: December 9 additions
 
 [Oil control and contractor payments](https://prisonrecords.github.io/Map/financial-history/oil-comparison/index.html) · [Iraq diagram](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iraq-war-oil-contracts-20261209.png) · [Iran diagram](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iran-war-oil-contracts-20261209.png) · [DOJ succession and Antitrust staffing](https://prisonrecords.github.io/Map/doj-succession/index.html)
+
+## Political events and financial interests
+
+[Political events and financial interests: 40 dated case summaries and receipts](https://prisonrecords.github.io/Map/political-events/index.html)

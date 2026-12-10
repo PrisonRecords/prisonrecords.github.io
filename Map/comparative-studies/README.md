@@ -2,6 +2,12 @@
 
 [Start with the detention investigation](https://prisonrecords.github.io/)
 
+## Political events and financial interests
+
+40 dated cases trace authority, recipients, financial instruments and oversight from Reagan onward.
+
+[Open the study](https://prisonrecords.github.io/Map/political-events/index.html).
+
 ## Oil control and contractor payments
 
 Iraq oil revenues and Iran payment restrictions, with distinct contractor and personal-benefit measures.

@@ -62,6 +62,8 @@ Cada estudio tiene sus documentos y cronología financiera: [finanzas de las gue
 
 [Control del petróleo y pagos a contratistas](https://prisonrecords.github.io/Map/financial-history/oil-comparison/index.html) · [Irak](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iraq-war-oil-contracts-20261209.png) · [Irán](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iran-war-oil-contracts-20261209.png)
 
+[Acontecimientos políticos e intereses financieros: 40 resúmenes con fuentes](https://prisonrecords.github.io/Map/political-events/index.html)
+
 ## Consultar y utilizar los documentos
 
 [Mapa de pruebas](https://prisonrecords.github.io/Map/map.html) · [Buscar pagos](https://prisonrecords.github.io/Map/records-search.html) · [Cuaderno](https://prisonrecords.github.io/Trilium/index.html) · [Base de datos y estructura](https://prisonrecords.github.io/Map/database/index.html) · [Descargar SQLite](https://prisonrecords.github.io/Map/database/prison-records.sqlite)
