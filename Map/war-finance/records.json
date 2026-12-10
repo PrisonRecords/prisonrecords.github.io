@@ -420,6 +420,50 @@
     "adcomplaint": [
       "FEC 1651 · complaint, pp. 209–210",
       "https://www.fec.gov/files/legal/murs/1651.pdf#page=209"
+    ],
+    "reserve26": [
+      "Trafigura · pp. 11, 84, 92",
+      "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=92"
+    ],
+    "cash26": [
+      "Trafigura · pp. 46, 86, 92, 111",
+      "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=46"
+    ],
+    "parent26": [
+      "Trafigura · pp. 47, 54, 98",
+      "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=47"
+    ],
+    "fy26": [
+      "Trafigura · December 8",
+      "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/"
+    ],
+    "ig26": [
+      "Lead Inspector General · PDF p. 10",
+      "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf#page=10"
+    ],
+    "wire26": [
+      "SDNY · 26-cv-08010 ¶¶49–54",
+      "https://www.justice.gov/usao-sdny/media/1461216/dl#page=17"
+    ],
+    "seize26": [
+      "SDNY · forfeiture complaint",
+      "https://www.justice.gov/usao-sdny/pr/us-attorney-seeks-forfeiture-61-million-cryptocurrency-iranian-militarys-black-market"
+    ],
+    "gulf26": [
+      "Treasury · December 8",
+      "https://home.treasury.gov/news/press-releases/sb0707"
+    ],
+    "zero26": [
+      "Treasury · December 2",
+      "https://home.treasury.gov/news/press-releases/sb0701"
+    ],
+    "link26": [
+      "Treasury · Baranskyi network",
+      "https://home.treasury.gov/news/press-releases/sb0706"
+    ],
+    "dec1026": [
+      "Arab News · December 10",
+      "https://www.arabnews.pk/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3009614"
     ]
   },
   "records": [
@@ -1051,6 +1095,85 @@
         "adcomplaint",
         "advote",
         "run"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The Iran war drew on existing accounts",
+      "text": "The Lead Inspector General reports a $46.6 billion military cost estimate through September 30. State separately reported $124.6 million. Without a dedicated FY2026 appropriation for the operation, Defense used existing accounts, including funding normally used for training and maintenance. The $87.6 billion supplemental request included $67.1 billion for defense. Adding the request to the costs would misstate spending. An audit is testing whether reserved funds can be released.",
+      "titulo": "La guerra se financió con partidas existentes",
+      "es": "El inspector general informa que el costo militar estimado hasta el 30 de septiembre fue de 46.600 millones de dólares. El Departamento de Estado informó por separado otros 124,6 millones. Sin una partida específica para la operación en 2026, Defensa usó fondos existentes, incluidos recursos para capacitación y mantenimiento. La solicitud adicional de 87.600 millones incluía 67.100 millones para Defensa. Sumar la solicitud al costo inflaría el gasto. Una auditoría examina los fondos reservados.",
+      "sources": [
+        "ig26"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Trafigura booked an obligation to return the oil",
+      "text": "The seven U.S. reserve award sheets in record 28 allocate 39.525 million barrels to Trafigura. On December 8 the group put the transaction value on its September 30 balance sheet near $3.5 billion. Page 92 records $3.381 billion in commodity return obligations, settled by delivering oil. Page 84 ties much of the deposit increase to bank collateral for those awards. To calculate the trading margin, match actual deliveries, sales, replacement oil, premium, hedges, freight and financing.",
+      "titulo": "Trafigura registró la obligación de devolver petróleo",
+      "es": "Las siete adjudicaciones de la reserva estadounidense del registro 28 asignan 39,525 millones de barriles a Trafigura. El 8 de diciembre el grupo valoró la operación en casi 3.500 millones de dólares en su balance al 30 de septiembre. La página 92 registra obligaciones por 3.381 millones que se liquidan entregando petróleo. La página 84 vincula el aumento de depósitos a garantías bancarias. El margen depende de entregas, ventas, reposición, prima, coberturas, fletes y financiación.",
+      "sources": [
+        "sheets",
+        "ref_spr",
+        "reserve26",
+        "fy26"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Declared dividends and cash paid differ by $4.8901 billion",
+      "text": "Trafigura earned $8.343 billion across the group. It declared $8.050 billion in ordinary dividends. The cash-flow statement shows $3.1599 billion on the dividend and parent share-redemption line. Related-party payables rose from $106.3 million to $4.9562 billion. The company attributes most of that increase to dividends payable. The measures have different scopes. Neither the difference nor group profit isolates earnings from the U.S. oil exchange.",
+      "titulo": "La diferencia entre dividendos declarados y pagos fue de 4.890,1 millones de dólares",
+      "es": "Trafigura ganó 8.343 millones de dólares en todo el grupo. Declaró dividendos ordinarios por 8.050 millones. El flujo de caja muestra 3.159,9 millones en dividendos y rescates de acciones de la matriz. Las cuentas por pagar a partes relacionadas pasaron de 106,3 a 4.956,2 millones. La empresa atribuye la mayor parte del aumento a dividendos pendientes. Las partidas tienen distinto alcance. Ninguna identifica la utilidad del canje estadounidense.",
+      "sources": [
+        "cash26",
+        "reserve26",
+        "fy26"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Who controls the parent and who receives the cash?",
+      "text": "The immediate parent is Trafigura Beheer Limited. The ultimate parent is Trafigura Control Holdings Pte. Ltd. in Singapore. The group says Panama’s Farringford Foundation holds decisive voting power without rights to variable returns from that involvement. The company links most dividend cash payments to parent share redemptions. The redemption register and bank settlements would identify individual recipients. Voting control alone cannot do that.",
+      "titulo": "Quién controla la matriz y quién cobra",
+      "es": "La matriz inmediata es Trafigura Beheer Limited. La matriz última es Trafigura Control Holdings Pte. Ltd., en Singapur. Según el grupo, la fundación panameña Farringford tiene poder de voto decisivo sin derecho a rendimientos variables por esa participación. La empresa vincula la mayoría de los pagos de dividendos con rescates de acciones de la matriz. Para identificar a cada beneficiario hacen falta el registro de rescates y los pagos bancarios.",
+      "sources": [
+        "parent26",
+        "cash26"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "One unnamed payer and 43 alleged transfers",
+      "text": "A September federal complaint alleges that Company-1 sent about $37.15 million to Hexa Whale in 11 wires and $443.49 million to Blessed Trust in 32 transfers through U.S. correspondent banking. Total alleged flows were $480.64 million in 2024–25, before the war. Exclude $27.495 million in internal moves. The separate forfeiture target of about 61.19 million USDT is frozen property. The complaint does not establish final recovery or identify Company-1 publicly.",
+      "titulo": "Un pagador sin identificar y 43 transferencias presuntas",
+      "es": "Según una demanda federal de septiembre, Company-1 envió unos 37,15 millones de dólares a Hexa Whale en 11 giros y 443,49 millones a Blessed Trust en 32 transferencias mediante corresponsales estadounidenses. Suman 480,64 millones en 2024 y 2025, antes de la guerra. Se excluyen movimientos internos por 27,495 millones. Los 61,19 millones de USDT congelados son objeto de una acción de decomiso. La demanda no acredita su recuperación final ni identifica públicamente a Company-1.",
+      "sources": [
+        "wire26",
+        "seize26"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Treasury connects Iran and Venezuela through a named operator",
+      "text": "On December 8 Treasury attributed operations of the Bella 1 to the network of Viktor Baranskyi. Treasury says the vessel attempted to carry Iranian oil to Venezuela before its seizure. That gives a named network and a proposed destination. A completed sale, buyer payment or common ownership with the reserve traders would each require additional evidence.",
+      "titulo": "El Tesoro vincula a Irán y Venezuela mediante un operador identificado",
+      "es": "El 8 de diciembre el Tesoro atribuyó las operaciones del Bella 1 a la red de Viktor Baranskyi. Según el Tesoro, el buque intentó llevar petróleo iraní a Venezuela antes de su incautación. Se identifican una red y un destino previsto. Una venta consumada, un pago del comprador o propietarios comunes con los operadores de la reserva requieren pruebas adicionales.",
+      "sources": [
+        "link26"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Two billion barrels and $35 billion measure different things",
+      "text": "Treasury reported no new Iranian oil loadings since August 25 and more than two billion barrels shipped by Gulf partners to international markets under U.S. protection. On December 10 the U.S. commander estimated Iran had lost over $35 billion in potential oil revenue. These are government claims. The estimate requires a baseline volume, prices and collection dates. Neither figure measures U.S. receipts.",
+      "titulo": "Dos mil millones de barriles y 35.000 millones de dólares miden cosas distintas",
+      "es": "El Tesoro informó que Irán no había cargado petróleo desde el 25 de agosto y que socios del Golfo habían enviado más de dos mil millones de barriles a mercados internacionales bajo protección estadounidense. El 10 de diciembre el mando estadounidense estimó en más de 35.000 millones de dólares los ingresos potenciales perdidos por Irán. Para verificarlo hacen falta volúmenes de referencia, precios y fechas de cobro. Ninguna cifra mide ingresos estadounidenses.",
+      "sources": [
+        "gulf26",
+        "zero26",
+        "dec1026"
       ]
     }
   ],

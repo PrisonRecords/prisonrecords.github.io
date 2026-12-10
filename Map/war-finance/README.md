@@ -1,6 +1,6 @@
 # Iraq and Iran. Who controlled the oil money?
 
-[Latest evidence](#the-call-dated-eleven-days-after-werbell-died) · [Seven US reserve awards](reserve-awards.json)
+[Latest evidence](#iran-war-costs-and-the-oil-accounts) · [Seven US reserve awards](reserve-awards.json)
 
 [38 vendor payments](vendor-payments.json) · [English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)
 
@@ -351,3 +351,47 @@ In November Judge Robert Takasugi sought the source of the DeLorean audio. Flynt
 An August 10, 1983 internal Hustler memo calls the proposed Republican ad a parody and supplies the correct contribution address. The November ad urged readers to send money to the Republican National Committee. Flynt acknowledged placing it and objected when asked who paid. The Democratic Congressional Campaign Committee complained March 16, 1984, after The Rebel’s last archived cover. FEC counsel challenged the parody defense. A corporate probable-cause motion failed 2–3 and the commission closed the file 5–0. No donation or party payment is established.
 
 [FEC 1651 · declaration and memo, pp. 115–116](https://www.fec.gov/files/legal/murs/1651.pdf#page=115) · [FEC 1651 · counsel’s brief, pp. 40–46](https://www.fec.gov/files/legal/murs/1651.pdf#page=40) · [FEC 1651 · complaint, pp. 209–210](https://www.fec.gov/files/legal/murs/1651.pdf#page=209) · [FEC 1651 · votes, pp. 6–7](https://www.fec.gov/files/legal/murs/1651.pdf#page=6) · [Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23)
+
+## Iran war costs and the oil accounts
+
+### The Iran war drew on existing accounts
+
+The Lead Inspector General reports a $46.6 billion military cost estimate through September 30. State separately reported $124.6 million. Without a dedicated FY2026 appropriation for the operation, Defense used existing accounts, including funding normally used for training and maintenance. The $87.6 billion supplemental request included $67.1 billion for defense. Adding the request to the costs would misstate spending. An audit is testing whether reserved funds can be released.
+
+[Lead Inspector General · PDF p. 10](https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf#page=10)
+
+### Trafigura booked an obligation to return the oil
+
+The seven U.S. reserve award sheets in record 28 allocate 39.525 million barrels to Trafigura. On December 8 the group put the transaction value on its September 30 balance sheet near $3.5 billion. Page 92 records $3.381 billion in commodity return obligations, settled by delivering oil. Page 84 ties much of the deposit increase to bank collateral for those awards. To calculate the trading margin, match actual deliveries, sales, replacement oil, premium, hedges, freight and financing.
+
+[Seven DOE award sheets and calculations](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Map/war-finance/reserve-awards.json) · [energy.gov](https://www.energy.gov/articles/energy-department-initiates-strategic-petroleum-reserve-emergency-exchange-stabilize) · [Trafigura · pp. 11, 84, 92](https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=92) · [Trafigura · December 8](https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/)
+
+### Declared dividends and cash paid differ by $4.8901 billion
+
+Trafigura earned $8.343 billion across the group. It declared $8.050 billion in ordinary dividends. The cash-flow statement shows $3.1599 billion on the dividend and parent share-redemption line. Related-party payables rose from $106.3 million to $4.9562 billion. The company attributes most of that increase to dividends payable. The measures have different scopes. Neither the difference nor group profit isolates earnings from the U.S. oil exchange.
+
+[Trafigura · pp. 46, 86, 92, 111](https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=46) · [Trafigura · pp. 11, 84, 92](https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=92) · [Trafigura · December 8](https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-annual-results/)
+
+### Who controls the parent and who receives the cash?
+
+The immediate parent is Trafigura Beheer Limited. The ultimate parent is Trafigura Control Holdings Pte. Ltd. in Singapore. The group says Panama’s Farringford Foundation holds decisive voting power without rights to variable returns from that involvement. The company links most dividend cash payments to parent share redemptions. The redemption register and bank settlements would identify individual recipients. Voting control alone cannot do that.
+
+[Trafigura · pp. 47, 54, 98](https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=47) · [Trafigura · pp. 46, 86, 92, 111](https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf#page=46)
+
+### One unnamed payer and 43 alleged transfers
+
+A September federal complaint alleges that Company-1 sent about $37.15 million to Hexa Whale in 11 wires and $443.49 million to Blessed Trust in 32 transfers through U.S. correspondent banking. Total alleged flows were $480.64 million in 2024–25, before the war. Exclude $27.495 million in internal moves. The separate forfeiture target of about 61.19 million USDT is frozen property. The complaint does not establish final recovery or identify Company-1 publicly.
+
+[SDNY · 26-cv-08010 ¶¶49–54](https://www.justice.gov/usao-sdny/media/1461216/dl#page=17) · [SDNY · forfeiture complaint](https://www.justice.gov/usao-sdny/pr/us-attorney-seeks-forfeiture-61-million-cryptocurrency-iranian-militarys-black-market)
+
+### Treasury connects Iran and Venezuela through a named operator
+
+On December 8 Treasury attributed operations of the Bella 1 to the network of Viktor Baranskyi. Treasury says the vessel attempted to carry Iranian oil to Venezuela before its seizure. That gives a named network and a proposed destination. A completed sale, buyer payment or common ownership with the reserve traders would each require additional evidence.
+
+[Treasury · Baranskyi network](https://home.treasury.gov/news/press-releases/sb0706)
+
+### Two billion barrels and $35 billion measure different things
+
+Treasury reported no new Iranian oil loadings since August 25 and more than two billion barrels shipped by Gulf partners to international markets under U.S. protection. On December 10 the U.S. commander estimated Iran had lost over $35 billion in potential oil revenue. These are government claims. The estimate requires a baseline volume, prices and collection dates. Neither figure measures U.S. receipts.
+
+[Treasury · December 8](https://home.treasury.gov/news/press-releases/sb0707) · [Treasury · December 2](https://home.treasury.gov/news/press-releases/sb0701) · [Arab News · December 10](https://www.arabnews.pk/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3009614)

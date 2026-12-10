@@ -4,6 +4,79 @@ Stanley Woodward had authority over Antitrust personnel before the December 9 su
 
 [Explore the records](index.html#deep) · [Claims](claims.csv) · [Sources](source-captures.csv) · [Relationships](relationships.csv)
 
+
+## December 10 · Commerce and DOJ
+
+### DOJ-C060 · Commerce asked NVIDIA to circulate proposed license terms
+
+December 2, 2026 · interview
+
+NVIDIA general counsel Tim Teter testified that Commerce official Jeffrey Kessler asked him to coordinate a single H200 license form customers could accept. Teter described sending draft conditions to Alibaba and ByteDance and collecting changes. He disputed that the edits weakened the terms. The interview establishes customer input. Compare the dated Commerce draft, each response, the consolidated edits and the issued conditions to identify whose language survived. The November letter separately examines access to investigators.
+
+Teter pp. 158–159 and 92–93 · House letter pp. 1–2
+
+[House interview of Tim Teter](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/Teter-TI_Redacted.pdf) · [House members to Commerce · contacts with NVIDIA](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/signed-doc-letter.pdf)
+
+### DOJ-C061 · Where the vice presidential assurance reached the board
+
+December 1, 2026 · interview
+
+Huang described passing an assurance from the vice president to his board. He said he took no notes and did not know the basis for the assurance. Asked about a separate contact with the board, he could not identify the official and said he thought he would have returned anyway. The board record and the CEO’s account answer different questions. Neither identifies an instruction to a prosecutor. Match board minutes and communications with any contemporaneous DOJ contact.
+
+Huang pp. 153 lines 6–18 and 251
+
+[House interview of Jensen Huang](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf) · [Associated Press · board pressure and congressional inquiry](https://apnews.com/article/80e060ae08258803638e588ab1c1a921)
+
+### DOJ-C062 · Huang returned to Congress after two document deadlines
+
+December 10, 2026 · reporting and correspondence
+
+AP obtained prepared remarks in which Huang acknowledged poor security judgment and discussed retaining ownership of some systems. The House scheduled a classified session. Members had sought Commerce correspondence by December 1 and a March 30 warning memo from State by December 8. Senate Banking lists Commerce Secretary Howard Lutnick for December 17. Prepared remarks do not disclose the closed testimony. Public deadlines establish when records were requested. Delivery, refusal and the contents of any classified response remain unverified.
+
+House calendar 119632 · AP December 10 · November 19 letter p. 2 · December 4 request
+
+[House Intelligence · December 10 meeting](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632) · [Associated Press · board pressure and congressional inquiry](https://apnews.com/article/80e060ae08258803638e588ab1c1a921) · [House members to Commerce · contacts with NVIDIA](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/signed-doc-letter.pdf) · [House members seek March warning memo](https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-carson-castro-crow-gottheimer-houlahan-quigley-demand-rubio) · [Senate Banking · Lutnick hearing](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/)
+
+### DOJ-C063 · Who paid for the lawyers sent to immigration cases?
+
+December 7–10, 2026 · statutes and reported directive
+
+Congress set a $245 million annual level for Antitrust enforcement and related work. The continuing law carried the relevant provision into December. The reported instruction contemplated up to five active immigration detention cases per lawyer at once. DOJ has broad statutory power to deploy its personnel. Match district rosters to actual time charges, payroll accounts, reimbursement entries and transfer notices where applicable. Five is a ceiling. No identified Groq attorney, diverted dollar or missed case deadline follows from the instruction alone.
+
+Division A, Title II and §§205, 505 · continuing law §§101(2), 106 · 28 USC §530C(a) · assignment email
+
+[P.L. 119-74 · DOJ appropriation](https://www.govinfo.gov/content/pkg/PLAW-119publ74/html/PLAW-119publ74.htm) · [P.L. 119-103 · continuing appropriations](https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm) · [28 USC §530C · deployment authority](https://uscode.house.gov/us/usc/119-124/t28/s530C/) · [Axios · Antitrust assignments](https://www.axios.com/2026/12/08/doj-antitrust-attorneys-habeas-corpus-immigration-lawsuits) · [CBS News — DOJ’s No. 3 orders antitrust lawyers to assist with immigration detention lawsuits](https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/)
+
+### DOJ-C064 · National Security already had a place in succession
+
+November 2016 – December 2026 · order comparison
+
+The signed 2016 Lynch order put National Security fifth after the Attorney General, with Civil seventh. The December 9 list places them sixth and eleventh. Legal Policy, Fraud, Civil Rights and Antitrust appear before Civil in the new list. Antitrust is tenth. This ten-year comparison does not establish the last internal list in force on December 8. Succession to acting Attorney General and supervision of an individual investigation are separate powers.
+
+FOIA release PDF p. 3 · December 9 order §§1–2
+
+[Attorney General Lynch · signed order 3777-2016](https://s3.documentcloud.org/documents/4375701/DOJ-Order-of-Succession-as-of-November-2016.pdf) · [Providing an Order of Succession Within the Department of Justice — December 9, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/)
+
+### DOJ-C065 · How to date the plan before signature
+
+December 9, 2026 · investigative test
+
+Executive Order 11030 describes a transmittal letter explaining the purpose and background of a proposed order, OMB routing and legal review. In 2018 DOJ published its legal analysis of the Whitaker appointment after the appointment itself. Find the earliest draft naming Antitrust, its author, routing timestamps, edits and any expedited handling. A signature dates the completed instrument. A draft predating December 7 would establish advance planning, while its stated purpose and case contacts would test motive.
+
+EO 11030 §2 · OLC November 14, 2018, opening discussion · December order §2(d)
+
+[Executive Order 11030 · drafting and routing](https://www.archives.gov/federal-register/codification/executive-order/11030.html) · [OLC · appointment of an acting Attorney General](https://www.justice.gov/d9/opinions/attachments/2018/11/17/2018-11-14-acting-ag.pdf) · [Providing an Order of Succession Within the Department of Justice — December 9, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/)
+
+### DOJ-C066 · A separate $300 million decision involving DOJ
+
+August – December 2026 · agreement and attributed reporting
+
+TikTok’s agreement specified $300 million to the Treasurer within 14 days and another $100 million subject to a condition involving the 2019 decree. The Washington Post reported the first sum reached a Treasury-managed Interior account for the proposed arch. CBS reported Vance confirmed the financing arrangement. Reporting describes a September Woodward memo addressing gifts to other agencies. The settlement does not specify the arch. The reported memo postdates the August agreement. The deposit date, account classification, authority for subsequent use and actual vendor disbursements require separate records. This is a comparator involving the same official, with no NVIDIA funds traced here.
+
+Settlement payment clause · December 6–9 reporting
+
+[Signed TikTok agreement · payment terms](https://www.justice.gov/sites/default/files/2026-10/settlement_scan.pdf) · [Washington Post · the Interior account](https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/) · [CBS · Vance on arch financing](https://www.cbsnews.com/news/trumps-triumphal-arch-d-c-makeover-tiktok-settlement/) · [PolitiFact · Woodward memo and DOJ response](https://politifact.com/factchecks/2026/dic/09/todd-blanche/tiktok-settlement-trump-arch-300-million-doj/)
+
 ## Who controls Antitrust work?
 
 ### DOJ-C035 · Woodward already had personnel authority
