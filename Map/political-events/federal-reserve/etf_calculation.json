@@ -1,0 +1,138 @@
+{
+  "source_id": "INT-S009",
+  "as_of": "2020-12-31",
+  "method": "Sum column D for rows 2–17 of Position Summary-ETF. Flag funds whose column B name begins with iShares.",
+  "all_etfs_usd": "8776257895.00",
+  "iShares_usd": "4314498020.01",
+  "iShares_share_percent": "49.1610",
+  "rows": [
+    {
+      "source_row": 2,
+      "ticker": "ANGL",
+      "name": "VanEck Vectors Fallen Angel High Yield Bond ETF",
+      "iShares": false,
+      "shares": 1129770,
+      "market_value_usd": "36265617.00"
+    },
+    {
+      "source_row": 3,
+      "ticker": "HYG",
+      "name": "iShares iBoxx High Yield Corporate Bond ETF",
+      "iShares": true,
+      "shares": 3875790,
+      "market_value_usd": "338356467.00"
+    },
+    {
+      "source_row": 4,
+      "ticker": "HYLB",
+      "name": "Xtrackers US Dollar High Yield Corporate Bond ETF",
+      "iShares": false,
+      "shares": 1644970,
+      "market_value_usd": "82396547.30"
+    },
+    {
+      "source_row": 5,
+      "ticker": "IGIB",
+      "name": "iShares Intermediate-Term Corporate Bond ETF",
+      "iShares": true,
+      "shares": 8046720,
+      "market_value_usd": "497206828.80"
+    },
+    {
+      "source_row": 6,
+      "ticker": "IGSB",
+      "name": "iShares Short-Term Corporate Bond ETF",
+      "iShares": true,
+      "shares": 12448466,
+      "market_value_usd": "686781869.22"
+    },
+    {
+      "source_row": 7,
+      "ticker": "JNK",
+      "name": "SPDR Bloomberg Barclays High Yield Bond ETF",
+      "iShares": false,
+      "shares": 5285048,
+      "market_value_usd": "575753129.12"
+    },
+    {
+      "source_row": 8,
+      "ticker": "LQD",
+      "name": "iShares iBoxx US Dollar Investment Grade Corporate Bond ETF",
+      "iShares": true,
+      "shares": 17860663,
+      "market_value_usd": "2467093380.19"
+    },
+    {
+      "source_row": 9,
+      "ticker": "SHYG",
+      "name": "iShares 0-5 Year High Yield Corporate Bond ETF",
+      "iShares": true,
+      "shares": 685850,
+      "market_value_usd": "31165024.00"
+    },
+    {
+      "source_row": 10,
+      "ticker": "SJNK",
+      "name": "SPDR Bloomberg Barclays Short Term High Yield Bond ETF",
+      "iShares": false,
+      "shares": 1220506,
+      "market_value_usd": "32892636.70"
+    },
+    {
+      "source_row": 11,
+      "ticker": "SLQD",
+      "name": "iShares 0-5 Year Investment Grade Corporate Bond ETF",
+      "iShares": true,
+      "shares": 841975,
+      "market_value_usd": "43967934.50"
+    },
+    {
+      "source_row": 12,
+      "ticker": "SPIB",
+      "name": "SPDR Portfolio Intermediate Term Corporate Bond ETF",
+      "iShares": false,
+      "shares": 13181447,
+      "market_value_usd": "490086199.46"
+    },
+    {
+      "source_row": 13,
+      "ticker": "SPSB",
+      "name": "SPDR Portfolio Short Term Corporate Bond ETF",
+      "iShares": false,
+      "shares": 8954460,
+      "market_value_usd": "281170044.00"
+    },
+    {
+      "source_row": 14,
+      "ticker": "USHY",
+      "name": "iShares Broad US Dollar High Yield Corporate Bond ETF",
+      "iShares": true,
+      "shares": 1555865,
+      "market_value_usd": "64194989.90"
+    },
+    {
+      "source_row": 15,
+      "ticker": "USIG",
+      "name": "iShares Broad US Dollar Investment Grade Corporate Bond ETF",
+      "iShares": true,
+      "shares": 2997120,
+      "market_value_usd": "185731526.40"
+    },
+    {
+      "source_row": 16,
+      "ticker": "VCIT",
+      "name": "Vanguard Intermediate-Term Corporate Bond ETF",
+      "iShares": false,
+      "shares": 14875069,
+      "market_value_usd": "1444964202.66"
+    },
+    {
+      "source_row": 17,
+      "ticker": "VCSH",
+      "name": "Vanguard Short-Term Corporate Bond ETF",
+      "iShares": false,
+      "shares": 18237015,
+      "market_value_usd": "1518231498.75"
+    }
+  ]
+}

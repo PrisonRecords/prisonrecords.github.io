@@ -1,0 +1,814 @@
+{
+  "as_of": "2026-12-10",
+  "title": "Federal Reserve | Who got a seat at the table?",
+  "entries": [
+    {
+      "id": "FED-ORIGINS-01",
+      "title": "Panic leads to a congressional inquiry",
+      "date": "1907 – 1908-05-30",
+      "finding": "The National Monetary Commission attributed its creation to the 1907 panic. It described how suspensions in New York cut off banks elsewhere. The Aldrich–Vreeland Act created an eighteen-member commission, half senators and half representatives, to recommend changes to Congress.",
+      "context": "This explains a documented public need for the reform.",
+      "sources": [
+        {
+          "url": "https://fraser.stlouisfed.org/files/docs/historical/nmc/nmc_243_1912.pdf",
+          "locator": "Opening discussion of the panic, PDF p. 6; discussion of New York bank suspensions, PDF p. 33.",
+          "sha256": "8c82b80642e709a08b33c493fdfe7cd512ce0ed1ad34c5b786e620563a4e804d"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-35/pdf/STATUTE-35-Pg546.pdf",
+          "locator": "35 Stat. 552–553, §§17–19, PDF pp. 7–8.",
+          "sha256": "bde5cce452c7dbbcebf955ead4d21b39ff76bd54b8ff4f65d668bfbcc990908d"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-02",
+      "title": "Who had advance access",
+      "date": "1910-11",
+      "finding": "Senator Nelson W. Aldrich, Treasury Assistant Secretary A. Piatt Andrew, National City Bank of New York president Frank A. Vanderlip, Henry P. Davison of J. P. Morgan & Co., and Paul M. Warburg of Kuhn, Loeb & Co. were among those involved in the private Jekyll Island, Georgia, meeting.",
+      "context": "Partial roster. Recollections differ on additional attendees. Do not identify Benjamin Strong as an undisputed attendee. The commission report identifies Arthur B. Shelton as commission secretary but does not establish his attendance.",
+      "sources": [
+        {
+          "url": "https://federalexpression.wordpress.com/wp-content/uploads/2013/01/ch-21-from-from-farm-boy-to-financier.pdf",
+          "locator": "Chapter XXI, pp. 210–214 and 217, PDF pp. 1–5 and 8.",
+          "sha256": "7ad51b906fc125b984f8d59bfc0dd91decc4d5a6137a0b4b173cbdb0d996a133"
+        },
+        {
+          "url": "https://fraser.stlouisfed.org/files/docs/publications/books/frsorigin1930/frsorigin_warburg_1930v1.pdf",
+          "locator": "Vol. 1, pp. 58–60 (meeting and month) and p. 43 (November 1910 affiliation report, PDF p. 63).",
+          "sha256": "d2f61ad5dc0063b8195bd31e12e2f8adc696b9c3f898f3afb233b195cdb0383b"
+        },
+        {
+          "url": "https://fraser.stlouisfed.org/title/rand-mcnally-bankers-directory-105/january-1910-579678/content/fulltext/rmbd_191001_06_newyork",
+          "locator": "National City Bank of New York advertisement, OFFICERS, January 1910.",
+          "sha256": "998a4444cd6dbad5b8bd7d804f2e343296c1b5c3648bb0d32256d082e7128698"
+        },
+        {
+          "url": "https://fraser.stlouisfed.org/files/docs/historical/nmc/nmc_243_1912.pdf",
+          "locator": "Signatures after proposed §59: Aldrich chairman, Andrew assistant, Shelton secretary.",
+          "sha256": "8c82b80642e709a08b33c493fdfe7cd512ce0ed1ad34c5b786e620563a4e804d"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-03",
+      "title": "What participants concealed and why",
+      "date": "1910-11",
+      "finding": "Warburg wrote that “Aldrich pledged all participants to secrecy.” Vanderlip recalled instructions to avoid surnames, and said disclosure of Wall Street’s part in drafting the proposal could ruin its chances in Congress. He also said the participants believed reform would prevent repeats of 1907.",
+      "context": "These are participant accounts written two decades later. The draft was a precursor, not the final Federal Reserve Act.",
+      "sources": [
+        {
+          "url": "https://fraser.stlouisfed.org/files/docs/publications/books/frsorigin1930/frsorigin_warburg_1930v1.pdf",
+          "locator": "Vol. 1, pp. 58–60, especially p. 60 n. 2 (PDF p. 80).",
+          "sha256": "d2f61ad5dc0063b8195bd31e12e2f8adc696b9c3f898f3afb233b195cdb0383b"
+        },
+        {
+          "url": "https://federalexpression.wordpress.com/wp-content/uploads/2013/01/ch-21-from-from-farm-boy-to-financier.pdf",
+          "locator": "Chapter XXI, pp. 210, 213–214, 217–219.",
+          "sha256": "7ad51b906fc125b984f8d59bfc0dd91decc4d5a6137a0b4b173cbdb0d996a133"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-04",
+      "title": "Private foreknowledge shaped public advocacy",
+      "date": "1910-12 – 1911-01",
+      "finding": "Warburg said he brought the New York Chamber of Commerce, Merchants’ Association and Produce Exchange together for a joint resolution. He knew Aldrich’s unpublished proposal and wanted the resolution to align with it, but could not tell colleagues the details. He described delegates discovering the close match in the newspapers on their way to Washington.",
+      "context": "This is direct testimony about undisclosed influence on an endorsement. It does not establish other delegates were insincere, paid or coerced.",
+      "sources": [
+        {
+          "url": "https://fraser.stlouisfed.org/files/docs/publications/books/frsorigin1930/frsorigin_warburg_1930v1.pdf",
+          "locator": "Vol. 1, pp. 61–63 (PDF pp. 81–83), especially “a rather peculiar situation.”",
+          "sha256": "d2f61ad5dc0063b8195bd31e12e2f8adc696b9c3f898f3afb233b195cdb0383b"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-05",
+      "title": "The endorsement became a campaign",
+      "date": "1911-01-18 – 1911-01-30",
+      "finding": "After the plan became public, Warburg chaired the 11-person committee considering the joint resolution he had helped prepare. It called for copies to go to the president, the National Monetary Commission and every senator and representative. The January 30 delegates’ report also described a separate resolution to organize a Business Men’s Monetary Reform League. Vanderlip recalled that he and Benjamin Strong had helped prepare an accompanying report for Aldrich while the senator was ill.",
+      "context": "Vanderlip did not establish that he and Strong authored the entire final commission report or the 1913 statute.",
+      "sources": [
+        {
+          "url": "https://fraser.stlouisfed.org/files/docs/publications/books/frsorigin1930/frsorigin_warburg_1930v1.pdf",
+          "locator": "Vol. 1, pp. 63–65 (resolution), pp. 567–571 (PDF pp. 587–591), New York State Chamber of Commerce delegates’ report dated January 30, 1911. See p. 568 for the January 18 committee and timing of public release.",
+          "sha256": "d2f61ad5dc0063b8195bd31e12e2f8adc696b9c3f898f3afb233b195cdb0383b"
+        },
+        {
+          "url": "https://federalexpression.wordpress.com/wp-content/uploads/2013/01/ch-21-from-from-farm-boy-to-financier.pdf",
+          "locator": "Chapter XXI, pp. 217–218.",
+          "sha256": "7ad51b906fc125b984f8d59bfc0dd91decc4d5a6137a0b4b173cbdb0d996a133"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-06",
+      "title": "Who would have governed under the Aldrich plan",
+      "date": "1912-01-09",
+      "finding": "The commission proposed a National Reserve Association with 15 branches. Branch boards would pick 30 of the 46 national directors, including 15 representing nonfinancial interests. Their delegates would select nine more on a share-weighted basis. Seven would serve ex officio. The president would choose the governor from a board-provided shortlist.",
+      "context": "This was a proposal. The bank-connected selection process would have extended to the national board, although 39 seats did not mean 39 bankers.",
+      "sources": [
+        {
+          "url": "https://fraser.stlouisfed.org/files/docs/historical/nmc/nmc_243_1912.pdf",
+          "locator": "Report pp. 12–13; annexed bill §§5, 9–10 (PDF pp. 47, 51–53).",
+          "sha256": "8c82b80642e709a08b33c493fdfe7cd512ce0ed1ad34c5b786e620563a4e804d"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-07",
+      "title": "The final congressional votes were public",
+      "date": "1913-12-22 – 1913-12-23",
+      "finding": "The House approved the conference report on H.R. 7837 by 298 to 60 on December 22. The Senate approved it by 43 to 25 on December 23. President Woodrow Wilson signed it on December 23.",
+      "context": "These were final conference votes, not the earlier Senate 54–34 vote. Recorded votes totaled 358 in the House and 68 in the Senate.",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt2-v51/pdf/GPO-CRECB-1914-pt2-v51-5.pdf",
+          "locator": "December 22, Congressional Record pp. 1463–1464, PDF pp. 139–140.",
+          "sha256": "77d42926004a9d579730e49ea2380ae86f5e58ce81703a7e6ed42aab5e629ed2"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt2-v51/pdf/GPO-CRECB-1914-pt2-v51-6.pdf",
+          "locator": "December 23, Congressional Record p. 1488, PDF p. 21.",
+          "sha256": "6268f2e9fd3823178a319381056a2650508d9964c03bc59df503ecb3b639b51c"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt11-v53/pdf/GPO-CRECB-1916-pt11-v53-14-2.pdf",
+          "locator": "Congressional Record, p. 11409, Federal Reserve Law, PDF p. 11, both House date/count and Wilson signature.",
+          "sha256": "6f82f73074f1742e053c5b53b8c4cf4d021bf020f565cdd8ecc2517a955cffbb"
+        },
+        {
+          "url": "https://fraser.stlouisfed.org/title/federal-reserve-act-975/fulltext",
+          "locator": "H.R. 7837, approval line below §30.",
+          "sha256": "94ab12524aa7d491cf8fd554e5a57400d1e34dbc8f1f01566c7fb26030fdd1e9"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-08",
+      "title": "Different national and regional power",
+      "date": "1913-12-23",
+      "finding": "The enacted law provided an original national Board with the Treasury secretary and comptroller of the currency, plus five presidential appointees confirmed by the Senate. Member banks elected six directors at each regional Reserve Bank. Of those six, three represented banks and the other three could not be bank officers, directors or employees. The federal Board selected the remaining three.",
+      "context": "The 1912 draft’s §58 placed a ten-year timing condition on its express reservation of amendments. Enacted §30 expressly reserved amendment or repeal without that qualifier. This concerns original 1913 governance, not present-day national Board composition.",
+      "sources": [
+        {
+          "url": "https://fraser.stlouisfed.org/title/federal-reserve-act-975/fulltext",
+          "locator": "§§2, 4, 10, 30.",
+          "sha256": "94ab12524aa7d491cf8fd554e5a57400d1e34dbc8f1f01566c7fb26030fdd1e9"
+        },
+        {
+          "url": "https://fraser.stlouisfed.org/files/docs/historical/nmc/nmc_243_1912.pdf",
+          "locator": "Annexed bill §58.",
+          "sha256": "8c82b80642e709a08b33c493fdfe7cd512ce0ed1ad34c5b786e620563a4e804d"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-09",
+      "title": "Financial entitlement and limits",
+      "date": "1913-12-23",
+      "finding": "The original law gave Reserve Bank stockholders a cumulative annual dividend of 6% on paid-in capital after expenses. Residual earnings went to the United States, subject to a mandatory surplus allocation. Eligible paper could be rediscounted, giving banks a route to liquidity.",
+      "context": "Six percent of capital paid in, not of assets, government spending or all profits. This describes the original statute, not the current dividend formula.",
+      "sources": [
+        {
+          "url": "https://fraser.stlouisfed.org/title/federal-reserve-act-975/fulltext",
+          "locator": "§§2, 5, 7, 13.",
+          "sha256": "94ab12524aa7d491cf8fd554e5a57400d1e34dbc8f1f01566c7fb26030fdd1e9"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-10",
+      "title": "A private drafter joined the first national Board",
+      "date": "1914-08-10",
+      "finding": "Paul Warburg served on the first Federal Reserve Board. The Board recorded an August 10 oath of office; its first report bears his name. The statute barred Board members from serving as bank officers or directors and holding bank stock.",
+      "context": "Selection for public office demonstrates continuity in personnel. It does not establish continuing private ownership or a payoff.",
+      "sources": [
+        {
+          "url": "https://fraser.stlouisfed.org/title/annual-report-board-governors-federal-reserve-system-117/1914-2472/fulltext",
+          "locator": "Opening paragraph on the Board’s organization; signed report, p. 23.",
+          "sha256": "f84e99690333e1b04f1ec0381d41bd7d90961927844bd262f74a47e4fa0e0d6f"
+        },
+        {
+          "url": "https://fraser.stlouisfed.org/title/federal-reserve-act-975/fulltext",
+          "locator": "§10, pp. 11–12.",
+          "sha256": "94ab12524aa7d491cf8fd554e5a57400d1e34dbc8f1f01566c7fb26030fdd1e9"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-11",
+      "title": "A measurable change on opening day",
+      "date": "1914-11-16",
+      "finding": "Twelve regional Reserve Banks began operations. The Federal Reserve Board reported that central reserve city member banks’ required reserves against demand deposits fell from 25% to 18%. That freed $7 per $100 of those deposits from the requirement. The Board reported more room for lending and lower rates for borrowers.",
+      "context": "The $7 difference is balance-sheet capacity, not profit, a cash transfer, or a measure of actual loans. The Board said it could not provide an accurate total for released reserves.",
+      "sources": [
+        {
+          "url": "https://fraser.stlouisfed.org/title/annual-report-board-governors-federal-reserve-system-117/1914-2472/fulltext",
+          "locator": "Opening pages, “Readjustment of Reserves,” p. 11, and discussion of the cotton fund.",
+          "sha256": "f84e99690333e1b04f1ec0381d41bd7d90961927844bd262f74a47e4fa0e0d6f"
+        },
+        {
+          "url": "https://fraser.stlouisfed.org/title/federal-reserve-act-975/fulltext",
+          "locator": "§19.",
+          "sha256": "94ab12524aa7d491cf8fd554e5a57400d1e34dbc8f1f01566c7fb26030fdd1e9"
+        }
+      ]
+    },
+    {
+      "id": "FED-ORIGINS-12",
+      "title": "A formal advisory channel for bankers",
+      "date": "1914-12-15 – 1914-12-18",
+      "finding": "Section 12 gave one adviser per region direct access to recommend discount policy, reserves, securities transactions and other matters. In December 1914, J. P. Morgan of J. P. Morgan & Co. represented New York and served on the first Federal Advisory Council’s executive committee. Its December 18 minutes place the meeting at the Morgan Library and say the committee left press releases to the federal Board.",
+      "context": "These are powers to advise, not a vote on the federal Board. The 1914 report lists the representative as J. P. Morgan of J. P. Morgan & Co.",
+      "sources": [
+        {
+          "url": "https://fraser.stlouisfed.org/title/federal-reserve-act-975/fulltext",
+          "locator": "§12, especially the powers of the council.",
+          "sha256": "94ab12524aa7d491cf8fd554e5a57400d1e34dbc8f1f01566c7fb26030fdd1e9"
+        },
+        {
+          "url": "https://fraser.stlouisfed.org/title/annual-report-board-governors-federal-reserve-system-117/1914-2472/fulltext",
+          "locator": "Exhibit F, p. 185, district 2 and executive committee roster.",
+          "sha256": "f84e99690333e1b04f1ec0381d41bd7d90961927844bd262f74a47e4fa0e0d6f"
+        },
+        {
+          "url": "https://fraser.stlouisfed.org/title/minutes-recommendations-federal-advisory-council-1152/meeting-documents-december-15-18-1914-1663/fulltext",
+          "locator": "Closing entry, December 18, 1914 executive committee, “Morgan Library in New York”.",
+          "sha256": "9bb3d1cc19aab21cf5ee9b85f435907e3930da6c599b4d6ccb447cb72792a1ca"
+        }
+      ]
+    },
+    {
+      "id": "member-capital",
+      "finding": "Member banks subscribe to regional Reserve Bank stock as a legal condition of membership. It cannot be transferred or pledged. The general subscription is 6% of the member’s capital and surplus; half paid in and half callable. The separate dividend percentage applies only to paid-in stock.",
+      "locator": "Federal Reserve Act §§2, 5; 2025 financials, Note 3(o), PDF p.23.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/section2.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/section5.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/faqs/about_14986.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/files/combinedfinstmt2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "board",
+      "finding": "The U.S. President nominates and Senate confirms the seven governors. The Board oversees the 12 separately incorporated Reserve Banks and is accountable to Congress.",
+      "locator": "Federal Reserve Act §10; Board FAQ.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/section10.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/faqs/about_14986.htm"
+        }
+      ]
+    },
+    {
+      "id": "districts",
+      "finding": "For each regional bank, member banks elect three class A directors to represent banks and three class B directors to represent the public; the federal Board appoints three class C public representatives. Only B and C directors appoint the regional president, subject to Board approval. A regional board seat is not an FOMC vote.",
+      "locator": "Federal Reserve Act §4, particularly paragraphs on appointment of officers and board classes; Board explanations.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/directors/about.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/faqs/how-is-a-federal-reserve-bank-president-selected.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/section4.htm"
+        }
+      ]
+    },
+    {
+      "id": "votes",
+      "finding": "The Federal Open Market Committee has 12 votes: seven governors, the New York Fed president, and four rotating regional presidents. All presidents participate in discussions.",
+      "locator": "Composition and rotation.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/faqs/about_12844.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm"
+        }
+      ]
+    },
+    {
+      "id": "statutory-access",
+      "finding": "Federal Reserve Act §12 created an advisory channel: district boards select the 12 banking industry representatives on the Federal Advisory Council. The council may confer directly with the Board and make representations. It meets at least four times yearly. It does not set rates or approve loans.",
+      "locator": "§12: organization and powers.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/section12.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/fac.htm"
+        }
+      ]
+    },
+    {
+      "id": "policy-record",
+      "finding": "The Fed, FDIC and OCC publicly proposed changes to large-bank leverage rules on June 27, 2025. In the Sept. 4, 2025 meeting the Federal Advisory Council supported the proposed changes and suggested additional relief. On Nov. 25 the agencies issued a final rule effective April 1, 2026. They projected less than a 2% aggregate reduction in affected holding companies’ Tier 1 capital requirements and broadly unchanged actual capital. The proposal preceded this consultation. This record demonstrates access, not that the council caused the rule.",
+      "locator": "Meeting record PDF p.7; proposed and final rule press releases.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20250627a.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/regreform/rr-commpublic/fac-meeting-20250904.pdf"
+        },
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/files/fac-20250904.pdf"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20251125b.htm"
+        }
+      ]
+    },
+    {
+      "id": "2008-authority",
+      "finding": "Congress first authorized interest payments in 2006 for an Oct. 1, 2011 start. The 2008 Emergency Economic Stabilization Act moved legal authority to Oct. 1, 2008. The Board announced on Oct. 6 that implementation would take effect Oct. 9, 2008. This payment mechanism was not part of the 1913 founding.",
+      "locator": "Board press release, Oct. 6, 2008.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/20081006a.htm"
+        }
+      ]
+    },
+    {
+      "id": "iorb",
+      "finding": "The Board sets the interest rate on reserve balances to influence short-term market rates within the FOMC target range. Eligible institutions under Regulation D §204.2(y) include depositories, trust companies, certain international banking corporations and foreign bank branches/agencies. The Fed consolidated expense also covers some other deposits including balances of designated financial market utilities; the whole amount is not a bank-only reserve interest subtotal. Gross interest revenue is not net profit.",
+      "locator": "Regulation D §204.2(y), Board IORB FAQ, 2025 audited statements Note 3(m), PDF p.22.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/frrs/regulations/section-2042-definitions.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/iorb-faqs.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/files/combinedfinstmt2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dividend-rate",
+      "finding": "For 2025 the dividend rate was 6% on paid-in stock for member banks with total consolidated assets of $12.8 billion or less. Above that year-specific cutoff, the dividend is the lower of 6% and the latest applicable 10-year Treasury auction high yield. This is distinct from reserve interest.",
+      "locator": "Federal Reserve Act §7; Note 3(o), PDF p.23.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/section7.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/files/combinedfinstmt2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "treasury",
+      "finding": "Net excess earnings after operating costs, member dividends and surplus provisions go to Treasury. Each Reserve Bank assesses weekly remittances; some transferred excess earnings even as the system incurred losses. A deferred asset records future earnings needed before the affected Reserve Bank resumes transfers. It is not a Treasury IOU or cash bailout.",
+      "locator": "2025 annual audited statements released March 25, 2026; PDF pp.6–7, 24 and 61–62; Notes 3(r), 12.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/aboutthefed/files/combinedfinstmt2025.pdf"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260325a.htm"
+        }
+      ]
+    },
+    {
+      "id": "emergency-links",
+      "finding": "GAO found at least 18 current or former directors of nine Reserve Banks affiliated with emergency program users. Four were former directors who served in 2006–07. GAO did not find that regional boards directly authorized, set terms or approved borrowers for these facilities. Nor did its review find systemic bias favoring eligible institutions or directors receiving nonpublic emergency-program information.",
+      "locator": "Oct. 19, 2011, search: “at least 18”, “participated directly”, “systemic bias”.",
+      "sources": [
+        {
+          "url": "https://www.gao.gov/assets/a585808.html",
+          "sha256": "c4cf8fd556357466beb1d9c2c778da9950c752ab3612fee801fe3b715e324cf0"
+        }
+      ]
+    },
+    {
+      "id": "ge",
+      "finding": "The New York Fed consulted General Electric among major issuers while designing emergency support for commercial paper. GE CEO Jeffrey R. Immelt was a class B New York Fed director. Officials reported contacting issuers regardless of board ties. GAO counted $16.1 billion in cumulative unsecured commercial paper from the GE group (2.2% of issuance) through Commercial Paper Funding Facility LLC. Parent-level financing is not profit, grant money or CEO income.",
+      "locator": "New York Fed 2008 annual report printed p.84/PDF p.83; GAO-12-18 “General Electric”; GAO-11-696 July 21, 2011, Table 20 p.196/PDF p.209, rank 12.",
+      "sources": [
+        {
+          "url": "https://www.newyorkfed.org/medialibrary/media/aboutthefed/annual/annual08/annual.pdf",
+          "sha256": "c68831f025a79a9dffe7d1ad4fa2a6869c6d11a577168dce9b0c55fd90a817e7"
+        },
+        {
+          "url": "https://www.gao.gov/assets/a585808.html",
+          "sha256": "c4cf8fd556357466beb1d9c2c778da9950c752ab3612fee801fe3b715e324cf0"
+        },
+        {
+          "url": "https://www.gao.gov/assets/gao-11-696.pdf",
+          "sha256": "351ef3ae3190fe0b3512337cda854420b701d5a324edcd71989d18c1aff625e9"
+        },
+        {
+          "url": "https://www.federalreserve.gov/regreform/reform-cpff.htm"
+        },
+        {
+          "url": "https://www.newyorkfed.org/medialibrary/media/aboutthefed/annual/annual09/ar09_cpff_llc.pdf",
+          "sha256": "450dfe8cd9c9469b3162093c6f004d18a3a16c8e9e092a86fb19262020fe712d"
+        }
+      ]
+    },
+    {
+      "id": "cpff",
+      "finding": "The New York Fed lent to Commercial Paper Funding Facility LLC to buy qualifying short-term commercial paper. Purchases began Oct. 27, 2008, and the program closed Feb. 1, 2010. The LLC was dissolved Aug. 30, 2010. The Fed reports full repayment of loans made to the LLC.",
+      "locator": "Board program overview; 2009 LLC financial statements.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/regreform/reform-cpff.htm"
+        },
+        {
+          "url": "https://www.newyorkfed.org/medialibrary/media/aboutthefed/annual/annual09/ar09_cpff_llc.pdf",
+          "sha256": "450dfe8cd9c9469b3162093c6f004d18a3a16c8e9e092a86fb19262020fe712d"
+        }
+      ]
+    },
+    {
+      "id": "jpmorgan",
+      "finding": "James (Jamie) Dimon was a class A New York Fed director while JPMorgan Chase participated in emergency facilities and served as a clearing bank. The two available tri-party clearing banks both served. Separately, JPMorgan Chase was paid $16,248,051 during 2008–10 under a competitively awarded Dec. 31, 2008 administration and custody contract for the agency mortgage-backed securities program. This is gross company fee revenue, not loan principal, net profit or compensation to Dimon.",
+      "locator": "Annual report printed p.84/PDF p.83; GAO-12-18 “JP Morgan Chase”; GAO-11-696 Table 11 p.153/PDF p.166.",
+      "sources": [
+        {
+          "url": "https://www.newyorkfed.org/medialibrary/media/aboutthefed/annual/annual08/annual.pdf",
+          "sha256": "c68831f025a79a9dffe7d1ad4fa2a6869c6d11a577168dce9b0c55fd90a817e7"
+        },
+        {
+          "url": "https://www.gao.gov/assets/a585808.html",
+          "sha256": "c4cf8fd556357466beb1d9c2c778da9950c752ab3612fee801fe3b715e324cf0"
+        },
+        {
+          "url": "https://www.gao.gov/assets/gao-11-696.pdf",
+          "sha256": "351ef3ae3190fe0b3512337cda854420b701d5a324edcd71989d18c1aff625e9"
+        }
+      ]
+    },
+    {
+      "id": "friedman",
+      "finding": "New York Fed chairman Stephen Friedman was a Goldman Sachs director and shareholder. Goldman became a bank holding company Sept. 21, 2008, making Friedman ineligible under Board policy. The NY Fed sought a waiver in October. Its counsel regarded the rules as in abeyance during review. GAO describes an automatic purchase plan unknown to the NY Fed. SEC Form 4 records a Dec. 17 purchase of 37,300 common shares at weighted average $80.7792, about $3.013 million spent, not a realized gain. A one-year waiver was approved Jan. 21, 2009; he resigned May 7. The timeline does not establish insider trading.",
+      "locator": "Annual report printed p.84/PDF p.83, GAO-12-18 Fig. 10, SEC Form 4 non-derivative table and footnote 1, New York Fed May 7, 2009 statement.",
+      "sources": [
+        {
+          "url": "https://www.newyorkfed.org/medialibrary/media/aboutthefed/annual/annual08/annual.pdf",
+          "sha256": "c68831f025a79a9dffe7d1ad4fa2a6869c6d11a577168dce9b0c55fd90a817e7"
+        },
+        {
+          "url": "https://www.gao.gov/assets/a585808.html",
+          "sha256": "c4cf8fd556357466beb1d9c2c778da9950c752ab3612fee801fe3b715e324cf0"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1029607/000076999308001135/friedmaneep1_ex.xml",
+          "sha256": "ee0606ec3b78e30b58c3b92d767be4f9720169b3171af033146823ca6e315cff"
+        },
+        {
+          "url": "https://www.newyorkfed.org/newsevents/news/aboutthefed/2009/oa090507.html",
+          "sha256": "83463f016e80739683b0517847205c08cc7c4275b77e1dc0087781f14a76eaed"
+        }
+      ]
+    },
+    {
+      "id": "INT-01",
+      "title": "A written waiver allowed the markets chief to advise on two companies in his portfolio",
+      "date": "2008-09-19",
+      "names": [
+        "Timothy F. Geithner",
+        "William C. Dudley",
+        "Martin C. Grant",
+        "Federal Reserve Bank of New York",
+        "American International Group, Inc.",
+        "General Electric Company"
+      ],
+      "finding": "Three days after the Federal Reserve Board authorized emergency assistance for AIG, New York Fed president Timothy Geithner granted markets chief William Dudley a waiver covering GE and AIG. Ethics officer Martin Grant recommended it. The record shows personal financial exposure while advising on company matters.",
+      "holdings_at_2008_09_18_open": [
+        {
+          "ticker": "AIG",
+          "shares": 500,
+          "usd_per_share": "2.40",
+          "value_usd": 1200
+        },
+        {
+          "ticker": "GE",
+          "shares": 4500,
+          "usd_per_share": "23.74",
+          "value_usd": 106830
+        }
+      ],
+      "limits": "AIG fell below the then-applicable $15,000 threshold. The ethics review cited the importance of Dudley’s work, the risk of divestment while holding nonpublic information and combined stakes under 5% of his financial holdings. Geithner retained final authority. These values establish neither gains nor misconduct. The waiver followed the initial authorization.",
+      "sources": [
+        {
+          "title": "New York Fed William Dudley waiver records",
+          "url": "https://www.newyorkfed.org/medialibrary/media/aboutthefed/Dudley_Financials_2008_2010.pdf",
+          "sha256": "4cc454ba79da86be803c3bd36ccc0c2c0cd9812a36d271506befebad471b32a1",
+          "locator": "PDF pp. 90, 96–100, document pp. 87, 93–97. Audit Committee table, Martin C. Grant memorandum to Timothy F. Geithner and Geithner waiver determination."
+        },
+        {
+          "title": "GAO-11-696 Federal Reserve System emergency assistance",
+          "url": "https://www.gao.gov/assets/gao-11-696.pdf",
+          "sha256": "351ef3ae3190fe0b3512337cda854420b701d5a324edcd71989d18c1aff625e9",
+          "locator": "GAO-11-696 printed pp. 55, 57–58, 61–62, 70, 76–77, 79–81, 104. Tables 15–17 on printed pp. 174, 177, 184."
+        }
+      ]
+    },
+    {
+      "id": "INT-02",
+      "title": "AIG counterparties retained collateral and received settlement payments without negotiated discounts",
+      "date": "2008-11 to 2008-12",
+      "names": [
+        "Maiden Lane III LLC",
+        "AIG Financial Products Corp.",
+        "Goldman Sachs",
+        "Société Générale",
+        "UBS",
+        "Federal Reserve Bank of New York"
+      ],
+      "finding": "Maiden Lane III LLC bought mortgage-linked securities. The sellers surrendered the securities, terminated AIG credit protection and retained collateral. Combined consideration approached face value. SIGTARP reported that seven of eight approached firms resisted concessions. UBS was willing to accept 2% if others made a similar concession. New York Fed officials told GAO that further delay risked an AIG downgrade.",
+      "amounts_usd_billions_rounded": {
+        "frbny_senior_loan": 24.3,
+        "aig_equity": 5.0,
+        "cash_to_counterparties": 26.8,
+        "cash_to_AIGFP_for_excess_collateral": 2.5,
+        "portfolio_face_value": 62.1,
+        "selected_counterparties_within_26_8": {
+          "Société Générale": {
+            "cash": 6.9,
+            "prior_collateral_as_of_nov_7": 9.6
+          },
+          "Goldman Sachs": {
+            "cash": 5.6,
+            "prior_collateral_as_of_nov_7": 8.4
+          }
+        }
+      },
+      "limits": "Gross settlement proceeds include compensation for surrendered assets and canceled obligations. The sums do not measure bank profits. The 2% condition cannot be applied across the portfolio. The New York Fed later reported $6.65 billion in net realized gain and income on this vehicle, included in INT-03.",
+      "sources": [
+        {
+          "title": "New York Fed Maiden Lane transactions",
+          "url": "https://www.newyorkfed.org/markets/maidenlane",
+          "sha256": "20f7401ec91865639289aeb0542110fbb665f50a747c1fea2ce5bfb0608d6f4e",
+          "locator": "Financial Overview of the Facilities as of Jan. 31, 2019. Introduction, Maiden Lane III transaction details and notes 13–14."
+        },
+        {
+          "title": "GAO-11-616 Federal Reserve financial assistance to AIG",
+          "url": "https://www.gao.gov/assets/gao-11-616.pdf",
+          "sha256": "1b699e5677c7cd8e81671bb1d7c54a2d5797641399ad023f5618f812bdc5113c",
+          "locator": "GAO-11-616 printed pp. 59, 69–73, 78–80. New York Fed rationale, discounts and concession accounts."
+        },
+        {
+          "title": "SIGTARP Factors Affecting Efforts to Limit Payments to AIG Counterparties",
+          "url": "https://fraser.stlouisfed.org/files/docs/historical/fct/sigtarp_report_paymentstoaig_20091117.pdf",
+          "sha256": "433f629921a146a7961d3659efec7932c1610e3ecff972f3f818ce509a49a72b",
+          "locator": "SIGTARP 10-003, printed pp. 15, 20, PDF pp. 19, 24. Conditional UBS concession and counterparty cash and collateral."
+        },
+        {
+          "title": "AIG discloses counterparties",
+          "url": "https://media.corporate-ir.net/media_files/irol/76/76115/releases/031509.pdf",
+          "sha256": "586c329d003deac121f3eccfd4dc682d3450a8c3a7fe4568fce820e764d4d26f",
+          "locator": "Page 4, Maiden Lane III payments by counterparty."
+        }
+      ]
+    },
+    {
+      "id": "INT-03",
+      "title": "Three directly awarded Maiden Lane mandates produced $181.8 million in fees",
+      "date": "2008–2010 fee window, 2019-01-31 outcome",
+      "names": [
+        "BlackRock Financial Management, Inc.",
+        "Federal Reserve Bank of New York",
+        "Maiden Lane LLC",
+        "Maiden Lane II LLC",
+        "Maiden Lane III LLC"
+      ],
+      "finding": "GAO recorded all three investment management mandates as noncompetitive. The New York Fed cited BlackRock’s earlier valuation work for AIG as a reason to select it for II and III. GAO found the contract awards consistent with emergency procurement policy and reported opportunities to improve competition and oversight.",
+      "fees_paid_2008_2010_usd": {
+        "Maiden Lane LLC": 107648136,
+        "Maiden Lane II LLC": 24102579,
+        "Maiden Lane III LLC": 50031879
+      },
+      "fees_total_usd": 181782594,
+      "frbny_net_realized_gain_and_income_usd_millions": {
+        "Maiden Lane LLC": 2486,
+        "Maiden Lane II LLC": 2900,
+        "Maiden Lane III LLC": 6650
+      },
+      "total_gain_and_income_usd_millions": 12036,
+      "limits": "Vendor fees measure company revenue over the GAO window. All three senior loans were repaid with interest by June 2012. New York Fed gains include interest and residual proceeds. No inference of a personal payout or unlawful favoritism follows from these entries.",
+      "sources": [
+        {
+          "title": "GAO-11-696 Federal Reserve System emergency assistance",
+          "url": "https://www.gao.gov/assets/gao-11-696.pdf",
+          "sha256": "351ef3ae3190fe0b3512337cda854420b701d5a324edcd71989d18c1aff625e9",
+          "locator": "GAO-11-696 printed pp. 55, 57–58, 61–62, 70, 76–77, 79–81, 104. Tables 15–17 on printed pp. 174, 177, 184."
+        },
+        {
+          "title": "New York Fed Maiden Lane transactions",
+          "url": "https://www.newyorkfed.org/markets/maidenlane",
+          "sha256": "20f7401ec91865639289aeb0542110fbb665f50a747c1fea2ce5bfb0608d6f4e",
+          "locator": "Financial Overview of the Facilities as of Jan. 31, 2019. Introduction, Maiden Lane III transaction details and notes 13–14."
+        }
+      ]
+    },
+    {
+      "id": "INT-04",
+      "title": "A second round of directly negotiated mandates and an ETF revenue offset",
+      "date": "2020–2021 contracts, 2024-06-30 accounting",
+      "names": [
+        "Corporate Credit Facilities LLC",
+        "BlackRock Financial Management, Inc.",
+        "BlackRock Financial Markets Advisory",
+        "Federal Reserve Bank of New York",
+        "U.S. Department of the Treasury"
+      ],
+      "finding": "The New York Fed contracted directly with BlackRock for both facilities under Corporate Credit Facilities LLC. The primary-market facility bought no assets. Its contract included fixed quarterly program fees. At 2020 year-end the secondary-market facility held $4.314 billion in eight iShares funds, 49.16% of its $8.776 billion ETF book. The contract credited back qualifying BlackRock ETF management and securities-lending income against variable fees, subject to a zero floor.",
+      "fees_usd": {
+        "PMCCF_management_advisory": 5739469,
+        "SMCCF_management_advisory_gross": 8172327,
+        "SMCCF_ETF_revenue_credit": -6544399,
+        "SMCCF_after_credit": 1627928,
+        "both_after_credit": 7367397
+      },
+      "earnings_distributed_usd": {
+        "treasury": 480215000,
+        "new_york_fed": 51453000,
+        "total": 531668000
+      },
+      "limits": "The ETF dollar figures are market values of holdings, distinct from payments to BlackRock. Vendor figures are final program fees before company expenses. Distributions are cumulative earnings separate from the return of Treasury capital. OIG found general adherence to procedures and documented procurement clarifications.",
+      "calculation_file": "etf_calculation.json",
+      "sources": [
+        {
+          "title": "Corporate Credit Facilities LLC 2020 financial statements",
+          "url": "https://www.federalreserve.gov/aboutthefed/files/ccfllcfinstmt2020.pdf",
+          "sha256": "46911313a1dbfd4b1c0c9d12c636afbda6d51a011b431556b7c60630513b4799",
+          "locator": "Note 1, PDF p. 9. No PMCCF purchases."
+        },
+        {
+          "title": "New York Fed 13(3) vendor costs, Q2 2024",
+          "url": "https://www.newyorkfed.org/medialibrary/media/markets/13-3-facilities/13-3-Facilities-Vendor-Costs-q2-2024.pdf",
+          "sha256": "5d7be19052eb5073319f716b0904df974a171cd9f1b4b6908049d05536ddb689",
+          "locator": "Page 2, life-to-date vendor rows for PMCCF and SMCCF. Page 3, notes 2–3 on revenue credits and final payments."
+        },
+        {
+          "title": "PMCCF Investment Management Agreement",
+          "url": "https://www.newyorkfed.org/medialibrary/media/markets/pmccf/PMCCF-Investment-Management-Agreement",
+          "sha256": "7b0cfb3412d9ffd6338b3e3ad9bce738b7d7104c5a388c003416036d104c2b0a",
+          "locator": "Opening party names and Exhibit D, printed p. 54, PDF p. 56, fixed and variable program fees."
+        },
+        {
+          "title": "SMCCF Investment Management Agreement",
+          "url": "https://www.newyorkfed.org/medialibrary/media/markets/SMCCF_Investment_Management_Agreement.pdf",
+          "sha256": "369b8cfab8dd65fa0c252d9865e340ed69778d6c4832e3ae100b01b3ff2891d6",
+          "locator": "Opening party names and Exhibit D part IV, printed p. 58, PDF p. 95, revenue credit and floor."
+        },
+        {
+          "title": "Terms of BlackRock SMCCF assignment",
+          "url": "https://www.newyorkfed.org/medialibrary/media/markets/special_facilities/SMCCF_Terms_BlackRock.pdf",
+          "sha256": "559bb62a06bb7fc1e6caa74896b9594bb2c7e4ebe36012d7ba5426ed436b4269",
+          "locator": "Pages 1–2. Fee structure and credit of BlackRock ETF earnings."
+        },
+        {
+          "title": "SMCCF Transaction-specific disclosures, 11 January 2021 report to Congress",
+          "url": "https://www.federalreserve.gov/publications/files/smccf-transaction-specific-disclosures-01-11-21.xlsx",
+          "sha256": "9ba062c90b0b51b31ed05ae6ea9c5e6cc63f146a1d2ee7bc6a0d230a32d92cfd",
+          "locator": "Position Summary-ETF, A1:D17. Market value as of December 31, 2020. See ETF calculation table."
+        },
+        {
+          "title": "New York Fed primary market corporate credit facility",
+          "url": "https://www.newyorkfed.org/markets/primary-market-corporate-credit-facility",
+          "sha256": "0c7ac5c62e80506ec1086e56da74f120571c143265c9a2b0d14510cf04f9d22b",
+          "locator": "Vendor section, appointment and termination of the PMCCF investment manager."
+        },
+        {
+          "title": "New York Fed secondary market corporate credit facility",
+          "url": "https://www.newyorkfed.org/markets/secondary-market-corporate-credit-facility",
+          "sha256": "46f4edda6f02ba152536912e0c5bfa9683abf12ca77cf8b59eb2d9d50eb2e1bb",
+          "locator": "Vendor section, appointment and replacement as cash investment manager."
+        },
+        {
+          "title": "OIG review of New York Fed lending facility contracts",
+          "url": "https://oig.federalreserve.gov/reports/board-lending-facility-contracts-apr2023.pdf",
+          "sha256": "36748aa387d9fbbb4ab3dd8af9700fdba954810ed797d9467926ac3b361ec075",
+          "locator": "OIG 2023-FMIC-B-005, executive summary p. 2 and vendor table p. 20, both mandates directly negotiated."
+        },
+        {
+          "title": "Corporate Credit Facilities LLC 2021 financial statements",
+          "url": "https://www.federalreserve.gov/aboutthefed/files/ccfllcfinstmt2021b.pdf",
+          "sha256": "756fa23a4ce99a4d93be7568863081f211ad3b514d7745582691043a13cb37d3",
+          "locator": "Note 6, PDF pp. 16–17, distribution of capital and cumulative operating income in thousands of dollars."
+        }
+      ]
+    },
+    {
+      "id": "INT-05",
+      "title": "Federal Reserve officials faced different ethics findings",
+      "date": "2021–2024 investigations and reforms",
+      "names": [
+        "Raphael Bostic",
+        "Robert Kaplan",
+        "Eric Rosengren",
+        "Jerome Powell",
+        "Richard Clarida"
+      ],
+      "finding": "In September 2024 the inspector general found Atlanta Fed president Raphael Bostic violated blackout, disclosure, prohibited-holdings and preclearance rules. His Treasury holdings exceeded the $50,000 limit. Investigators verified third-party control of specific trades, found an appearance of conflict and found neither an actual financial conflict nor evidence that trades used confidential FOMC information.",
+      "other_outcomes": [
+        "The January 2024 report found an appearance of conflict for both Robert Kaplan and Eric Rosengren. Investigators identified omitted and inconsistent transactions in Rosengren’s disclosures. They found no trading violation by Kaplan under the standards examined.",
+        "Investigators did not substantiate alleged trading violations by Jerome Powell or Richard Clarida under the rules then in force.",
+        "In 2022 the FOMC adopted restrictions including an individual-stock purchase ban and advance notice and approval for covered trades. It expanded the policy in January 2024."
+      ],
+      "limits": "Policy violations, appearances of conflict and trading on confidential information are distinct findings. These investigations do not document insider-trading profit.",
+      "sources": [
+        {
+          "title": "OIG 22-0028-I Board trading activity",
+          "url": "https://oig.federalreserve.gov/releases/investigation-closing-board-trading.pdf",
+          "sha256": "121a467d8a1657937469efcea29b23543cac589584ad08d085fd1dfed376737c",
+          "locator": "Executive summary on pp. 1–2. Investigation closed July 2022, detailed report dated January 18, 2024."
+        },
+        {
+          "title": "OIG Reserve Bank trading activity",
+          "url": "https://oig.federalreserve.gov/releases/investigation-closing-reserve-bank-trading.pdf",
+          "sha256": "b406a575afe02df67e13d17fcc6d9f4684be59ecb53411f15e4c4c0f0281ea5e",
+          "locator": "Executive summary on pp. 1–3. Dallas and Boston findings."
+        },
+        {
+          "title": "OIG 23-0020-I Atlanta trading activity",
+          "url": "https://oig.federalreserve.gov/releases/investigation-closing-frb-atlanta-trading.pdf",
+          "sha256": "59540d2b4e24ca8bbabd6213152f33bf6f9e35d0a4be4f9fc035d57526c8ca77",
+          "locator": "Executive summary on pp. 1–3. Four categories of violations, third-party management, conflict findings."
+        },
+        {
+          "title": "FOMC adopts investment and trading rules",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220218a.htm",
+          "sha256": "0f67d1401fef3b7a5d68405c286f4fe82af92d1d434d1164773c5f2511a7905b",
+          "locator": "Restrictions on senior Federal Reserve officials and dates of implementation."
+        },
+        {
+          "title": "FOMC expands investment and trading rules",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131c.htm",
+          "sha256": "28b8a008867b2c481816dd36d245a6e702d18e1b3f75c31b42f664abcf96e524",
+          "locator": "Expanded coverage and compliance verification."
+        }
+      ]
+    },
+    {
+      "id": "testimony",
+      "finding": "On March 5, 2003, Governor Donald Kohn told Congress the Board backed legislation authorizing interest on balances held at Reserve Banks.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/boarddocs/testimony/2003/20030305/default.htm",
+          "locator": "Opening statement and discussion of reserve balances."
+        }
+      ]
+    },
+    {
+      "id": "zero",
+      "finding": "Effective March 26, 2020 the Board set required reserve ratios to zero. Interest on actual reserve balances remained an instrument to guide market rates.",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/reservereq.htm"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/iorb-faqs.htm"
+        }
+      ]
+    },
+    {
+      "id": "accord",
+      "finding": "The 1951 Treasury-Fed Accord separated monetary policy from management of the national debt.",
+      "sources": [
+        {
+          "url": "https://www.federalreservehistory.org/essays/treasury-fed-accord"
+        }
+      ]
+    }
+  ],
+  "accounts_2025": {
+    "scope": "Combined Federal Reserve Banks and consolidated variable interest entity as applicable. Calendar year ended December 31, 2025. Expenses listed positive, net losses negative. Monetary unit: U.S. dollars in millions. These lines are not additive.",
+    "source": "https://www.federalreserve.gov/aboutthefed/files/combinedfinstmt2025.pdf",
+    "locator": "Combined Statements of Condition and Operations (PDF pp.6–7); Notes 3(m), 3(o), 3(r), 12.",
+    "interest_income": 155299,
+    "interest_expense_depository_institutions_and_others": 147662,
+    "interest_expense_reverse_repos": 19719,
+    "interest_expense_total": 167381,
+    "net_interest": -12082,
+    "operating_result_reserve_banks": -18747,
+    "net_result_before_remittances_including_consolidated_vie": -18761,
+    "other_comprehensive_result": -796,
+    "comprehensive_result": -19557,
+    "member_bank_dividends": 1688,
+    "actual_earnings_transferred_to_treasury": 6281,
+    "net_earnings_remittances_accounting_line": -21245,
+    "deferred_asset_open": 215955,
+    "deferred_asset_increase": 27526,
+    "deferred_asset_close": 243481
+  }
+}

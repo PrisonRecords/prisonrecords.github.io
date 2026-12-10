@@ -1,15 +1,15 @@
 {
   "schema": "prisonrecords.public-notebook.v1",
   "notes": 1393,
-  "previous_browser_notes": 1388,
+  "previous_browser_notes": 1393,
   "previous_index_notes": 1393,
   "added_index_notes": [],
   "existing_paths_preserved": true,
   "all_parents_resolve": true,
   "index_hashes_reconciled": [],
-  "input_index_sha256": "d74fbe9c6de637792d5bd663cdbceb435f7108449b743366fe7d225ab01faf7f",
-  "index_sha256": "d74fbe9c6de637792d5bd663cdbceb435f7108449b743366fe7d225ab01faf7f",
-  "html_sha256": "a9ba4da34aca93654655960050c38c892cf31487455211333ee7ac853154ae02",
+  "input_index_sha256": "b1c7e5c03feca266ba8ec9a0244a002c2ce4276f6dafbfc1d444f5b066be5af6",
+  "index_sha256": "b1c7e5c03feca266ba8ec9a0244a002c2ce4276f6dafbfc1d444f5b066be5af6",
+  "html_sha256": "ecaf583e1f9ee8f29b3c9d03f46680a9c15698c56cd437921bc8c7336ad0b36b",
   "public_markdown_inputs": [
     {
       "path": "Trilium/LLCs/Contracting and related parties/Ethics obligations survive entity separation/README.md",
@@ -6953,8 +6953,8 @@
     },
     {
       "path": "Trilium/Pipeline/Political events and financial interests/README.md",
-      "sha256": "fb4689debc93099b4dd1860b1a8773f7678cc090c70194dc3ab38a81faa5e004",
-      "bytes": 1368
+      "sha256": "0d20b58d74d4b8b21df17db788584695a2e286cac10a420446f0746812284d21",
+      "bytes": 3475
     },
     {
       "path": "Trilium/Pipeline/Political events and financial interests/Reagan-Clinton/README.md",
