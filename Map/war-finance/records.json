@@ -396,6 +396,30 @@
     "houseads": [
       "Blackman v. Hustler · advertising accounting",
       "https://law.justia.com/cases/federal/district-courts/FSupp/620/792/1456464/"
+    ],
+    "call28": [
+      "FBI · cassette summary, pp. 27–28",
+      "https://s3.documentcloud.org/documents/20706814/larry-flynt-fbi-file-2021.pdf#page=28"
+    ],
+    "novelissue": [
+      "The Rebel · vol. 2, no. 3 · publisher’s column",
+      "https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23/Rebel_Magazine_Vol2_No3_1984-01-30/"
+    ],
+    "admemo": [
+      "FEC 1651 · declaration and memo, pp. 115–116",
+      "https://www.fec.gov/files/legal/murs/1651.pdf#page=115"
+    ],
+    "adbrief": [
+      "FEC 1651 · counsel’s brief, pp. 40–46",
+      "https://www.fec.gov/files/legal/murs/1651.pdf#page=40"
+    ],
+    "advote": [
+      "FEC 1651 · votes, pp. 6–7",
+      "https://www.fec.gov/files/legal/murs/1651.pdf#page=6"
+    ],
+    "adcomplaint": [
+      "FEC 1651 · complaint, pp. 209–210",
+      "https://www.fec.gov/files/legal/murs/1651.pdf#page=209"
     ]
   },
   "records": [
@@ -976,6 +1000,57 @@
         "marklist",
         "appeal6",
         "family"
+      ]
+    },
+    {
+      "date": "1983-12-16 / 1983-12-27",
+      "title": "Who was supposed to receive the message?",
+      "text": "Mitchell WerBell III died December 16 at UCLA. An FBI interview report dates a recorded Gordon Novel–Larry Flynt call to December 27 at 6:50 p.m. Agents describe Flynt discussing a publisher’s statement in The Rebel, then asking Novel to tell General Mitch WerBell something. The message is blacked out. The filing for the magazine’s trademark gives December 27 as first commercial use. That coincidence cannot authenticate the call. Check the original cassette, label and full transcript before relying on the date, the intended recipient or what Flynt knew.",
+      "titulo": "¿A quién iba dirigido el mensaje?",
+      "es": "Mitchell WerBell III murió el 16 de diciembre en UCLA. Un informe del FBI fecha una llamada grabada entre Gordon Novel y Larry Flynt el 27 de diciembre a las 6:50 p. m. Según el resumen, Flynt comentó una nota editorial de The Rebel y pidió a Novel que le dijera algo al general Mitch WerBell. El mensaje está tachado. La solicitud de marca indica el 27 de diciembre como primer uso comercial. La coincidencia no autentica la llamada. Faltan la cinta original, su etiqueta y la transcripción íntegra para comprobar la fecha, el destinatario y lo que sabía Flynt.",
+      "sources": [
+        "call28",
+        "obit83",
+        "mark84"
+      ]
+    },
+    {
+      "date": "1983-11 / 1984-01",
+      "title": "What Novel reportedly offered",
+      "text": "In the January 30 issue, Flynt wrote that around November 13 Novel asked him to hold back disputed recordings in exchange for a possible prosecution of people involved in Flynt’s 1978 shooting. Flynt also wrote that Novel disclaimed authority to speak for Reagan and proposed a meeting with an attorney. The FBI summary independently places discussion of the magazine and recordings on a cassette. It does not report White House authorization. The proposed lawyer, appointment and communications remain unverified.",
+      "titulo": "Lo que Novel habría ofrecido",
+      "es": "En el número del 30 de enero, Flynt escribió que hacia el 13 de noviembre Novel le propuso retener unas grabaciones controvertidas a cambio de una posible acción penal contra los implicados en el atentado que sufrió en 1978. Según Flynt, Novel dijo que no podía hablar en nombre de Reagan y propuso una reunión con un abogado. El resumen del FBI también describe una conversación sobre la revista y las grabaciones. No acredita autorización de la Casa Blanca. Falta verificar quién era el abogado, la cita y las comunicaciones.",
+      "sources": [
+        "novelissue",
+        "run",
+        "call28"
+      ]
+    },
+    {
+      "date": "1983-11 / 1984-02",
+      "title": "Two judges and two reasons for contempt",
+      "text": "In November Judge Robert Takasugi sought the source of the DeLorean audio. Flynt’s December 6 column attributed his imprisonment to protecting sources. On December 12, at a separate arraignment, his courtroom remarks triggered another case. Judge Manuel Real imposed fifteen months on January 31. Four February covers followed. The Ninth Circuit later reversed all five courtroom contempt convictions for abuses of discretion. Don Ray’s account of a lost phone connection and a shutdown order still lacks a dated phone log or business directive.",
+      "titulo": "Dos jueces y dos motivos de desacato",
+      "es": "En noviembre el juez Robert Takasugi exigió la fuente del audio de DeLorean. En su columna del 6 de diciembre, Flynt atribuyó su encarcelamiento a la protección de sus fuentes. El 12 de diciembre, sus palabras en otra audiencia dieron lugar a un proceso distinto. El juez Manuel Real le impuso quince meses el 31 de enero. Cuatro portadas llevan fechas de febrero. El Noveno Circuito revocó las cinco condenas por desacato en sala por abuso de discreción. Aún falta un registro telefónico o una orden empresarial con fecha que confirme el relato de Don Ray sobre el cierre.",
+      "sources": [
+        "audio28",
+        "run",
+        "court84",
+        "ray"
+      ]
+    },
+    {
+      "date": "1983-08 / 1985-09",
+      "title": "The anonymous appeal had a real donation address",
+      "text": "An August 10, 1983 internal Hustler memo calls the proposed Republican ad a parody and supplies the correct contribution address. The November ad urged readers to send money to the Republican National Committee. Flynt acknowledged placing it and objected when asked who paid. The Democratic Congressional Campaign Committee complained March 16, 1984, after The Rebel’s last archived cover. FEC counsel challenged the parody defense. A corporate probable-cause motion failed 2–3 and the commission closed the file 5–0. No donation or party payment is established.",
+      "titulo": "La dirección para donar era auténtica",
+      "es": "Un memorando interno de Hustler del 10 de agosto de 1983 llama parodia al anuncio republicano e incluye la dirección correcta para donar. El anuncio de noviembre pedía dinero para el Comité Nacional Republicano. Flynt reconoció haberlo colocado y objetó la pregunta sobre quién pagó. El comité demócrata de campañas al Congreso denunció el anuncio el 16 de marzo de 1984, después de la última portada archivada de The Rebel. La asesoría de la FEC cuestionó la defensa de parodia. La moción de causa probable contra las empresas fracasó por 2 votos contra 3. La comisión cerró el caso por 5 a 0. No se acreditó una donación ni un pago del partido.",
+      "sources": [
+        "admemo",
+        "adbrief",
+        "adcomplaint",
+        "advote",
+        "run"
       ]
     }
   ],

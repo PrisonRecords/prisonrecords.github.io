@@ -1,6 +1,6 @@
 # Iraq and Iran. Who controlled the oil money?
 
-[Latest evidence](#two-recordings-and-one-disputed-check) · [Seven US reserve awards](reserve-awards.json)
+[Latest evidence](#the-call-dated-eleven-days-after-werbell-died) · [Seven US reserve awards](reserve-awards.json)
 
 [38 vendor payments](vendor-payments.json) · [English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)
 
@@ -325,3 +325,29 @@ The Radisson and Budget offer ending December 31, 1983 appears in the premiere a
 A federal application for The Rebel as a news magazine was filed September 28, 1984, within Jimmy’s conservatorship. It claimed first commercial use December 27, 1983. The title was registered April 23, 1985. The brothers disputed a November 1984 buyout covering enterprise and trademark claims. The Sixth Circuit dates their later settlement to November 15, 1988. The original application, specimen and buyout schedules would identify who signed and whether the deal specifically included The Rebel.
 
 [Registration 1332128 · serial 73501477](https://trademarks.justia.com/735/01/the-rebel-73501477.html) · [September 28 applications](https://trademarks.justia.com/browse-by-date/1984/september/28/) · [Sixth Circuit · docket 12-3132](https://www.govinfo.gov/content/pkg/USCOURTS-ca6-12-03132/pdf/USCOURTS-ca6-12-03132-0.pdf#page=3) · [Federal findings · ¶¶19–22](https://cases.justia.com/federal/district-courts/ohio/ohsdce/1%3A2009cv00913/135158/165/0.pdf#page=9)
+
+## The call dated eleven days after WerBell died
+
+### Who was supposed to receive the message?
+
+Mitchell WerBell III died December 16 at UCLA. An FBI interview report dates a recorded Gordon Novel–Larry Flynt call to December 27 at 6:50 p.m. Agents describe Flynt discussing a publisher’s statement in The Rebel, then asking Novel to tell General Mitch WerBell something. The message is blacked out. The filing for the magazine’s trademark gives December 27 as first commercial use. That coincidence cannot authenticate the call. Check the original cassette, label and full transcript before relying on the date, the intended recipient or what Flynt knew.
+
+[FBI · cassette summary, pp. 27–28](https://s3.documentcloud.org/documents/20706814/larry-flynt-fbi-file-2021.pdf#page=28) · [Washington Post · December 19, 1983](https://www.washingtonpost.com/archive/local/1983/12/19/5c79a35d-b5bc-4900-977b-a019d0b3669f/) · [Registration 1332128 · serial 73501477](https://trademarks.justia.com/735/01/the-rebel-73501477.html)
+
+### What Novel reportedly offered
+
+In the January 30 issue, Flynt wrote that around November 13 Novel asked him to hold back disputed recordings in exchange for a possible prosecution of people involved in Flynt’s 1978 shooting. Flynt also wrote that Novel disclaimed authority to speak for Reagan and proposed a meeting with an attorney. The FBI summary independently places discussion of the magazine and recordings on a cassette. It does not report White House authorization. The proposed lawyer, appointment and communications remain unverified.
+
+[The Rebel · vol. 2, no. 3 · publisher’s column](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23/Rebel_Magazine_Vol2_No3_1984-01-30/) · [Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [FBI · cassette summary, pp. 27–28](https://s3.documentcloud.org/documents/20706814/larry-flynt-fbi-file-2021.pdf#page=28)
+
+### Two judges and two reasons for contempt
+
+In November Judge Robert Takasugi sought the source of the DeLorean audio. Flynt’s December 6 column attributed his imprisonment to protecting sources. On December 12, at a separate arraignment, his courtroom remarks triggered another case. Judge Manuel Real imposed fifteen months on January 31. Four February covers followed. The Ninth Circuit later reversed all five courtroom contempt convictions for abuses of discretion. Don Ray’s account of a lost phone connection and a shutdown order still lacks a dated phone log or business directive.
+
+[Contempt hearing · November 14](https://www.washingtonpost.com/archive/national/1983/11/15/flynt-fined-for-refusing-to-divulge-tape-source/e0532657-3fec-4b40-b9b5-8bf328c3b14c/) · [Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [Ninth Circuit · United States v. Flynt](https://law.justia.com/cases/federal/appellate-courts/F2/756/1352/162027/) · [Don Ray · 1997 recollection](https://donraystories.wordpress.com/2012/02/11/flynt-in-flashback-sf-bay-guardian-jan-15-1997/)
+
+### The anonymous appeal had a real donation address
+
+An August 10, 1983 internal Hustler memo calls the proposed Republican ad a parody and supplies the correct contribution address. The November ad urged readers to send money to the Republican National Committee. Flynt acknowledged placing it and objected when asked who paid. The Democratic Congressional Campaign Committee complained March 16, 1984, after The Rebel’s last archived cover. FEC counsel challenged the parody defense. A corporate probable-cause motion failed 2–3 and the commission closed the file 5–0. No donation or party payment is established.
+
+[FEC 1651 · declaration and memo, pp. 115–116](https://www.fec.gov/files/legal/murs/1651.pdf#page=115) · [FEC 1651 · counsel’s brief, pp. 40–46](https://www.fec.gov/files/legal/murs/1651.pdf#page=40) · [FEC 1651 · complaint, pp. 209–210](https://www.fec.gov/files/legal/murs/1651.pdf#page=209) · [FEC 1651 · votes, pp. 6–7](https://www.fec.gov/files/legal/murs/1651.pdf#page=6) · [Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23)
