@@ -1,0 +1,422 @@
+[
+  {
+    "id": "01-federal",
+    "lang": "en",
+    "file": "01-federal-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 120950
+  },
+  {
+    "id": "01-federal",
+    "lang": "es",
+    "file": "01-federal-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 119650
+  },
+  {
+    "id": "02-louisiana",
+    "lang": "en",
+    "file": "02-louisiana-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 131284
+  },
+  {
+    "id": "02-louisiana",
+    "lang": "es",
+    "file": "02-louisiana-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 119596
+  },
+  {
+    "id": "03-empty-beds",
+    "lang": "en",
+    "file": "03-empty-beds-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 103675
+  },
+  {
+    "id": "03-empty-beds",
+    "lang": "es",
+    "file": "03-empty-beds-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 105407
+  },
+  {
+    "id": "04-related-companies",
+    "lang": "en",
+    "file": "04-related-companies-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 110830
+  },
+  {
+    "id": "04-related-companies",
+    "lang": "es",
+    "file": "04-related-companies-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 103440
+  },
+  {
+    "id": "05-accountability",
+    "lang": "en",
+    "file": "05-accountability-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 120584
+  },
+  {
+    "id": "05-accountability",
+    "lang": "es",
+    "file": "05-accountability-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 114316
+  },
+  {
+    "id": "06-revolving-door",
+    "lang": "en",
+    "file": "06-revolving-door-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 112608
+  },
+  {
+    "id": "06-revolving-door",
+    "lang": "es",
+    "file": "06-revolving-door-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 112679
+  },
+  {
+    "id": "07-proven-exchanges",
+    "lang": "en",
+    "file": "07-proven-exchanges-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 124820
+  },
+  {
+    "id": "07-proven-exchanges",
+    "lang": "es",
+    "file": "07-proven-exchanges-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 117017
+  },
+  {
+    "id": "08-recurring-revenue",
+    "lang": "en",
+    "file": "08-recurring-revenue-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 104207
+  },
+  {
+    "id": "08-recurring-revenue",
+    "lang": "es",
+    "file": "08-recurring-revenue-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 103026
+  },
+  {
+    "id": "09-concurrent-emergencies",
+    "lang": "en",
+    "file": "09-concurrent-emergencies-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 98368
+  },
+  {
+    "id": "09-concurrent-emergencies",
+    "lang": "es",
+    "file": "09-concurrent-emergencies-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 95966
+  },
+  {
+    "id": "10-urgency-procurement",
+    "lang": "en",
+    "file": "10-urgency-procurement-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 98126
+  },
+  {
+    "id": "10-urgency-procurement",
+    "lang": "es",
+    "file": "10-urgency-procurement-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 93723
+  },
+  {
+    "id": "11-federal-state",
+    "lang": "en",
+    "file": "11-federal-state-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 126602
+  },
+  {
+    "id": "11-federal-state",
+    "lang": "es",
+    "file": "11-federal-state-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 119015
+  },
+  {
+    "id": "12-iraq-iran",
+    "lang": "en",
+    "file": "12-iraq-iran-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 134204
+  },
+  {
+    "id": "12-iraq-iran",
+    "lang": "es",
+    "file": "12-iraq-iran-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 128120
+  },
+  {
+    "id": "13-libya-venezuela",
+    "lang": "en",
+    "file": "13-libya-venezuela-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 139160
+  },
+  {
+    "id": "13-libya-venezuela",
+    "lang": "es",
+    "file": "13-libya-venezuela-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 131137
+  },
+  {
+    "id": "14-war-interests",
+    "lang": "en",
+    "file": "14-war-interests-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 129957
+  },
+  {
+    "id": "14-war-interests",
+    "lang": "es",
+    "file": "14-war-interests-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 124808
+  },
+  {
+    "id": "15-public-finance",
+    "lang": "en",
+    "file": "15-public-finance-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 121728
+  },
+  {
+    "id": "15-public-finance",
+    "lang": "es",
+    "file": "15-public-finance-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 116923
+  },
+  {
+    "id": "16-outbreaks",
+    "lang": "en",
+    "file": "16-outbreaks-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 95610
+  },
+  {
+    "id": "16-outbreaks",
+    "lang": "es",
+    "file": "16-outbreaks-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 95696
+  },
+  {
+    "id": "17-climate-capital",
+    "lang": "en",
+    "file": "17-climate-capital-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 126680
+  },
+  {
+    "id": "17-climate-capital",
+    "lang": "es",
+    "file": "17-climate-capital-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 113977
+  },
+  {
+    "id": "18-reproductive-finance",
+    "lang": "en",
+    "file": "18-reproductive-finance-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 125556
+  },
+  {
+    "id": "18-reproductive-finance",
+    "lang": "es",
+    "file": "18-reproductive-finance-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 115456
+  },
+  {
+    "id": "19-political-spending",
+    "lang": "en",
+    "file": "19-political-spending-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 116746
+  },
+  {
+    "id": "19-political-spending",
+    "lang": "es",
+    "file": "19-political-spending-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 114442
+  },
+  {
+    "id": "20-historical-timeline",
+    "lang": "en",
+    "file": "20-historical-timeline-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 117161
+  },
+  {
+    "id": "20-historical-timeline",
+    "lang": "es",
+    "file": "20-historical-timeline-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 118920
+  },
+  {
+    "id": "21-wtc-security",
+    "lang": "en",
+    "file": "21-wtc-security-en.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 117839
+  },
+  {
+    "id": "21-wtc-security",
+    "lang": "es",
+    "file": "21-wtc-security-es.png",
+    "size": [
+      1600,
+      1040
+    ],
+    "bytes": 123083
+  }
+]

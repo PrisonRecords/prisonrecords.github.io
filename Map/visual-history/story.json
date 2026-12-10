@@ -1,0 +1,1783 @@
+{
+  "items": [
+    {
+      "id": "01-federal",
+      "anchor": "federal",
+      "type": "flow",
+      "links": [
+        [
+          "Federal evidence",
+          "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/index.html"
+        ],
+        [
+          "GEO political finance",
+          "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/index.html"
+        ],
+        [
+          "ICE spending and oversight",
+          "https://www.gao.gov/products/gao-27-108665"
+        ]
+      ],
+      "en": {
+        "title": "Emergency authority and detention contracts",
+        "lead": "The federal sequence: authority, selection and recorded payments.",
+        "panels": [
+          {
+            "label": "JAN 20, 2025",
+            "headline": "Emergency",
+            "body": "President Trump declares a national border emergency."
+          },
+          {
+            "label": "FEB 4, 2025",
+            "headline": "Rules relaxed",
+            "body": "DHS suspends specified planning and single-bid reporting requirements."
+          },
+          {
+            "label": "MAR–APR 2025",
+            "headline": "3 contracts",
+            "body": "ICE invokes urgency; one source and one offer recorded for each."
+          },
+          {
+            "label": "DEC 8, 2026",
+            "headline": "$214.21M",
+            "body": "Outlays across the three contract vehicles. $409.65M committed."
+          }
+        ],
+        "notes": [
+          {
+            "label": "SEPARATE POLITICAL RECORDS",
+            "body": "$1M from CoreCivic and GEO to the inaugural committee in Dec. 2024; $5.628M from GEO subsidiaries to MAGA Inc., Oct. 2025–2026."
+          },
+          {
+            "label": "DISCLOSED STOCK PURCHASES",
+            "body": "Jan. 30, 2025: CoreCivic $1,001–15,000; GEO $15,001–50,000. No evidence here of a contract-for-contribution exchange."
+          }
+        ],
+        "story": "Start with the federal transaction. The emergency preceded three contracts issued under the urgency exception. The recorded outlays concern all orders under those vehicles; they are not corporate profit. In separate disclosures, the two companies' inaugural contributions preceded the emergency, GEO subsidiaries later contributed to MAGA Inc., and Trump reported stock purchases. These records raise a question about conflicts of interest; they do not establish personal receipt of contract proceeds or an exchange of contributions for awards.",
+        "source": "Proclamation 10886 · DHS class deviation 25-02 · USAspending · FEC · financial disclosures"
+      },
+      "es": {
+        "title": "Emergencia y contratos de detención",
+        "lead": "La secuencia federal: autoridad, selección y pagos registrados.",
+        "panels": [
+          {
+            "label": "20 ENE 2025",
+            "headline": "Emergencia",
+            "body": "El presidente Trump declara la emergencia nacional fronteriza."
+          },
+          {
+            "label": "4 FEB 2025",
+            "headline": "Requisitos",
+            "body": "DHS suspende ciertos requisitos de planificación e informes de oferta única."
+          },
+          {
+            "label": "MAR–ABR 2025",
+            "headline": "3 contratos",
+            "body": "ICE invoca urgencia; registra un proveedor invitado y una oferta por contrato."
+          },
+          {
+            "label": "8 DIC 2026",
+            "headline": "$214.21M",
+            "body": "Desembolsos de las tres vías contractuales. $409.65M comprometidos."
+          }
+        ],
+        "notes": [
+          {
+            "label": "REGISTROS POLÍTICOS SEPARADOS",
+            "body": "$1M de CoreCivic y GEO al comité inaugural en dic. 2024; $5.628M de filiales de GEO a MAGA Inc. entre oct. 2025 y 2026."
+          },
+          {
+            "label": "COMPRAS DE ACCIONES DECLARADAS",
+            "body": "30 ene 2025: CoreCivic $1,001–15,000; GEO $15,001–50,000. No se acredita un intercambio de contratos por aportaciones."
+          }
+        ],
+        "story": "La emergencia precedió a tres contratos adjudicados mediante la excepción de urgencia. Los desembolsos corresponden a todas las órdenes de esas vías contractuales, no a ganancias empresariales. Por separado, constan aportaciones al comité inaugural, aportaciones posteriores de filiales de GEO a MAGA Inc. y compras de acciones declaradas por Trump. Estos datos permiten investigar conflictos de interés, pero no demuestran un intercambio de aportaciones por contratos ni pagos personales procedentes de ellos.",
+        "source": "Proclamación 10886 · DHS 25-02 · USAspending · FEC · declaraciones financieras"
+      }
+    },
+    {
+      "id": "02-louisiana",
+      "anchor": "louisiana",
+      "type": "flow",
+      "links": [
+        [
+          "Camp 57 agreement and payment records",
+          "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/index.html"
+        ]
+      ],
+      "en": {
+        "title": "A new LLC receives a detention agreement",
+        "lead": "Louisiana: a state repair emergency becomes an authority used for ICE-funded work.",
+        "panels": [
+          {
+            "label": "JUL 25 / AUG 25, 2025",
+            "headline": "Emergency",
+            "body": "Landry declares and renews the Camp J emergency; the renewal suspends relevant bid requirements."
+          },
+          {
+            "label": "AUG 5, 2025",
+            "headline": "ICE 47 LLC",
+            "body": "The Secretary of State registers the new operating company."
+          },
+          {
+            "label": "AUG 29, 2025",
+            "headline": "$50.31M",
+            "body": "Operating agreement ceiling; signed 24 days after registration. $949,000 fixed monthly fee."
+          },
+          {
+            "label": "DEC 2025–OCT 2026",
+            "headline": "$15.43M",
+            "body": "Ten state payment documents identify ICE 47 as the recipient."
+          }
+        ],
+        "notes": [
+          {
+            "label": "SEPARATE RENOVATION STREAM",
+            "body": "$10M renovation authorization. The final repair vendors and the invoices supporting the operator postings remain open records questions."
+          },
+          {
+            "label": "POLITICAL CONTRIBUTIONS",
+            "body": "8 contributions totaling $39,500 to Landry's campaign from LaSalle companies at the same listed office suite, 2021–25. Ownership of ICE 47 is not established by the shared address."
+          }
+        ],
+        "story": "The Camp J emergency order cited state prison needs. Later agreements invoked it for ICE-funded renovation and operations. ICE 47 Processing Center LLC was only 24 days old when Louisiana signed the operating agreement. The operating ceiling, renovation authorization and recorded payments are different measures. The returned documents do not identify the complete selection process or all final recipients. Companies sharing the listed office suite contributed to Landry's campaign; a shared address does not prove ICE 47 ownership or an exchange for a contract.",
+        "source": "JML 25-084 / 25-094 · signed CEA · Louisiana Checkbook · ethics and registry records"
+      },
+      "es": {
+        "title": "Una nueva LLC recibe un contrato de detención",
+        "lead": "Luisiana: una emergencia de reparación sirve de autoridad para trabajos financiados por ICE.",
+        "panels": [
+          {
+            "label": "25 JUL / 25 AGO 2025",
+            "headline": "Emergencia",
+            "body": "Landry declara y renueva la emergencia de Camp J; suspende requisitos de licitación aplicables."
+          },
+          {
+            "label": "5 AGO 2025",
+            "headline": "ICE 47 LLC",
+            "body": "El registro estatal incorpora la nueva empresa operadora."
+          },
+          {
+            "label": "29 AGO 2025",
+            "headline": "$50.31M",
+            "body": "Tope del acuerdo, firmado 24 días después del registro. Cuota fija de $949,000 al mes."
+          },
+          {
+            "label": "DIC 2025–OCT 2026",
+            "headline": "$15.43M",
+            "body": "Diez documentos de pago estatal identifican a ICE 47."
+          }
+        ],
+        "notes": [
+          {
+            "label": "REPARACIÓN POR SEPARADO",
+            "body": "$10M autorizados para renovar el recinto. Aún faltan los proveedores finales y las facturas de los pagos al operador."
+          },
+          {
+            "label": "APORTACIONES POLÍTICAS",
+            "body": "8 aportaciones de $39,500 en total a la campaña de Landry, 2021–25, de empresas LaSalle en la misma oficina declarada. La dirección no prueba propiedad común con ICE 47."
+          }
+        ],
+        "story": "La orden de Camp J citaba necesidades penitenciarias estatales. Después fue invocada en acuerdos de renovación y operación financiados por ICE. ICE 47 Processing Center LLC llevaba 24 días registrada al firmarse el acuerdo operativo. El tope contractual, la autorización de renovación y los pagos registrados no se suman como gastos independientes. Faltan documentos de selección y destinatarios finales. Las aportaciones de empresas con la misma oficina declarada no prueban un intercambio por contratos ni la propiedad de ICE 47.",
+        "source": "JML 25-084 / 25-094 · acuerdo firmado · Louisiana Checkbook · ética y registro"
+      }
+    },
+    {
+      "id": "03-empty-beds",
+      "anchor": "capacity",
+      "type": "cards",
+      "links": [
+        [
+          "GAO November 2026",
+          "https://files.gao.gov/reports/GAO-27-108665/index.html"
+        ],
+        [
+          "Richwood finances",
+          "https://prisonrecords.github.io/Parishes/Ouachita%20Parish/Richwood%20Correctional%20Center/Finances/index.html"
+        ]
+      ],
+      "en": {
+        "title": "A guaranteed payment does not require a full bed",
+        "lead": "The government can pay for contracted capacity even when it is not used.",
+        "panels": [
+          {
+            "label": "APRIL 2026",
+            "headline": "46,688",
+            "body": "Fixed beds ICE committed to pay for across 64 facilities."
+          },
+          {
+            "label": "OCT 2025–APR 2026",
+            "headline": "9,733",
+            "body": "Average empty guaranteed beds per day that ICE had to pay for."
+          },
+          {
+            "label": "CALIFORNIA CITY",
+            "headline": "$5.02M",
+            "body": "GAO estimated monthly payments for 1,207 unused fixed beds."
+          }
+        ],
+        "notes": [
+          {
+            "label": "EARLIER LOCAL EXAMPLE",
+            "body": "DHS OIG found more than $8.5M paid for unused capacity at Richwood during July 2021–June 2022."
+          },
+          {
+            "label": "WHAT THIS MEANS",
+            "body": "Guarantees can secure urgent capacity. They also shift occupancy risk to the government. The auditor's estimates are not contractor profit."
+          }
+        ],
+        "story": "A guarantee can be useful when a government urgently needs capacity, but it can also transfer the cost of unused space to taxpayers. GAO's November 2026 review documents both the contracted capacity and the average empty beds for which ICE was required to pay. The monthly California City amount is GAO's estimate, not a separate invoice. The Richwood audit is an earlier, distinct case. Compare occupancy, invoices, fixed charges and actual operating costs.",
+        "source": "GAO-27-108665, table 3 · DHS OIG-23-18"
+      },
+      "es": {
+        "title": "Se puede cobrar aunque la cama esté vacía",
+        "lead": "El gobierno puede pagar capacidad contratada aunque no se utilice.",
+        "panels": [
+          {
+            "label": "ABRIL 2026",
+            "headline": "46,688",
+            "body": "Camas fijas cuyo pago ICE se comprometió a cubrir en 64 centros."
+          },
+          {
+            "label": "OCT 2025–ABR 2026",
+            "headline": "9,733",
+            "body": "Promedio diario de camas garantizadas vacías que ICE debía pagar."
+          },
+          {
+            "label": "CALIFORNIA CITY",
+            "headline": "$5.02M",
+            "body": "Estimación mensual de GAO por 1,207 camas fijas sin ocupar."
+          }
+        ],
+        "notes": [
+          {
+            "label": "OTRO CASO LOCAL",
+            "body": "DHS OIG halló más de $8.5M pagados por capacidad sin usar en Richwood, julio 2021–junio 2022."
+          },
+          {
+            "label": "QUÉ SIGNIFICA",
+            "body": "La garantía puede asegurar capacidad urgente, pero traslada el riesgo de ocupación al gobierno. Las estimaciones no equivalen a ganancias."
+          }
+        ],
+        "story": "Una garantía puede ser útil ante una necesidad urgente, pero también traslada al contribuyente el costo de espacios vacíos. GAO documentó la capacidad contratada y las camas sin uso cuyo pago ICE debía cubrir. La cifra mensual de California City es una estimación, no una factura independiente. Richwood es un caso anterior y separado. Deben cotejarse ocupación, facturas, cuotas y costos reales.",
+        "source": "GAO-27-108665, tabla 3 · DHS OIG-23-18"
+      }
+    },
+    {
+      "id": "04-related-companies",
+      "anchor": "companies",
+      "type": "cards",
+      "links": [
+        [
+          "Tallulah owner payments and auditor report",
+          "https://prisonrecords.github.io/Players/Documented%20business%20roles/Tallulah%20owner%20payments/index.html"
+        ],
+        [
+          "Related-party accounting",
+          "https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html"
+        ]
+      ],
+      "en": {
+        "title": "One facility, several companies, the same owners",
+        "lead": "Tallulah: the state auditor examined separate corporate books and distributions.",
+        "panels": [
+          {
+            "label": "OPERATIONS",
+            "headline": "TADA",
+            "body": "Trans-American Development Associates operated the youth facility."
+          },
+          {
+            "label": "PROPERTY",
+            "headline": "FBA",
+            "body": "A related company held the property arrangement."
+          },
+          {
+            "label": "PHONE SERVICE",
+            "headline": "Frostline",
+            "body": "A separate related company provided phone services."
+          }
+        ],
+        "notes": [
+          {
+            "label": "AUDITED OWNER PAYMENTS",
+            "body": "$7.03M in dividends (Aug. 1996–Apr. 2001) + $1.71M in salary (1995–1998) = $8.74M combined across those periods."
+          },
+          {
+            "label": "WHY THE BOOKS MATTER",
+            "body": "The same three owners established the companies. Match invoices, related-party charges and distributions. Timing alone does not identify the exact funding source of a dividend."
+          }
+        ],
+        "story": "An expense in the operating company's books may be income to a related supplier. In Tallulah, the Louisiana Legislative Auditor identified three companies established by the same owners and traced $7,028,847 in dividends and $1,712,402 in salaries to the named owners over different periods. The combined $8,741,249 is documented, but not every dollar can be assigned to a particular public contract without the underlying records.",
+        "source": "Louisiana Legislative Auditor · Tallulah Correctional Center for Youth · May 16, 2001, pp. 1–3, 8"
+      },
+      "es": {
+        "title": "Un centro, varias empresas, los mismos dueños",
+        "lead": "Tallulah: el auditor estatal examinó libros empresariales y distribuciones por separado.",
+        "panels": [
+          {
+            "label": "OPERACIÓN",
+            "headline": "TADA",
+            "body": "Trans-American Development Associates operaba el centro juvenil."
+          },
+          {
+            "label": "PROPIEDAD",
+            "headline": "FBA",
+            "body": "Una empresa relacionada mantenía el acuerdo inmobiliario."
+          },
+          {
+            "label": "TELEFONÍA",
+            "headline": "Frostline",
+            "body": "Otra empresa relacionada prestaba servicios telefónicos."
+          }
+        ],
+        "notes": [
+          {
+            "label": "PAGOS A DUEÑOS AUDITADOS",
+            "body": "$7.03M en dividendos (ago. 1996–abr. 2001) + $1.71M en salarios (1995–1998) = $8.74M en esos periodos."
+          },
+          {
+            "label": "POR QUÉ IMPORTAN LOS LIBROS",
+            "body": "Los mismos tres dueños crearon las empresas. Hay que cotejar facturas, cargos entre empresas y distribuciones; la fecha no identifica por sí sola el origen de un dividendo."
+          }
+        ],
+        "story": "Un gasto en los libros de la operadora puede ser ingreso de un proveedor relacionado. En Tallulah, el Auditor Legislativo identificó tres empresas creadas por los mismos dueños y documentó $7,028,847 en dividendos y $1,712,402 en salarios en distintos periodos. El total combinado de $8,741,249 está documentado, pero atribuir cada dólar a un contrato concreto requiere los documentos subyacentes.",
+        "source": "Auditor Legislativo de Luisiana · Tallulah Correctional Center for Youth · 16 mayo 2001, pp. 1–3, 8"
+      }
+    },
+    {
+      "id": "05-accountability",
+      "anchor": "accounts",
+      "type": "gap",
+      "links": [
+        [
+          "Camp 57 records and reconciliation",
+          "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/index.html"
+        ],
+        [
+          "Audit findings versus enforcement",
+          "https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Audit%20findings%20versus%20actual%20enforcement/Correction%20versus%20accountability%20-%2020261209/index.html"
+        ]
+      ],
+      "en": {
+        "title": "A public payment is not the end of the ledger",
+        "lead": "Trace what is recorded, what the agreement requires and what remains unavailable.",
+        "panels": [
+          {
+            "label": "RECORD FOUND",
+            "headline": "Authority",
+            "body": "Signed emergency and operating agreements."
+          },
+          {
+            "label": "RECORD FOUND",
+            "headline": "$15.43M",
+            "body": "Ten state postings to ICE 47 identify the vendor."
+          },
+          {
+            "label": "RECORD NEEDED",
+            "headline": "Invoices",
+            "body": "Monthly accounts, itemized bills and supporting expense documents."
+          },
+          {
+            "label": "RECORD NEEDED",
+            "headline": "Final recipients",
+            "body": "Vendor costs, related-party transfers and owner distributions."
+          }
+        ],
+        "notes": [
+          {
+            "label": "DEC 7, 2026 RETURN",
+            "body": "The returned records did not include supporting invoices for the ten postings. Missing records are not proof that money was stolen."
+          },
+          {
+            "label": "AUDIT ≠ RECOVERY",
+            "body": "At the Aug. 2018 Louisiana hearing, the auditor recommended no funding cuts for the three cases presented. That bounded example is not a statewide sanction count."
+          }
+        ],
+        "story": "Public payment records can identify who was paid without revealing the contractor's subsequent spending. The Camp 57 agreement calls for monthly revenue accounting, itemized invoices and supporting expense documents. The December 7 production did not include the invoices behind the ten identified postings. Audit findings also need follow-through: a corrective response, verified correction, recovered funds and imposed sanctions are separate outcomes.",
+        "source": "Camp 57 CEA · Dec. 7 public-records inventory · Louisiana Legislative Audit Advisory Council, Aug. 30, 2018"
+      },
+      "es": {
+        "title": "El pago público no es el final de la contabilidad",
+        "lead": "Distingue los registros disponibles, los exigidos y los que faltan.",
+        "panels": [
+          {
+            "label": "REGISTRO DISPONIBLE",
+            "headline": "Autoridad",
+            "body": "Acuerdos de emergencia y de operación firmados."
+          },
+          {
+            "label": "REGISTRO DISPONIBLE",
+            "headline": "$15.43M",
+            "body": "Diez registros de pago estatal identifican a ICE 47."
+          },
+          {
+            "label": "REGISTRO PENDIENTE",
+            "headline": "Facturas",
+            "body": "Cuentas mensuales, facturas detalladas y justificantes de gastos."
+          },
+          {
+            "label": "REGISTRO PENDIENTE",
+            "headline": "Destino final",
+            "body": "Costos de proveedores, pagos entre empresas y distribuciones a dueños."
+          }
+        ],
+        "notes": [
+          {
+            "label": "ENTREGA DEL 7 DIC 2026",
+            "body": "No incluyó las facturas de respaldo de los diez registros de pago. La ausencia de documentos no demuestra robo."
+          },
+          {
+            "label": "AUDITORÍA ≠ RECUPERACIÓN",
+            "body": "En la audiencia de agosto de 2018, el auditor no recomendó retirar fondos a los tres casos presentados. No es un recuento estatal de sanciones."
+          }
+        ],
+        "story": "Un registro de pago público puede identificar al proveedor sin mostrar sus gastos posteriores. El acuerdo de Camp 57 exige contabilidad mensual, facturas detalladas y justificantes. La entrega del 7 de diciembre no contenía las facturas de respaldo de los diez pagos identificados. Además, un hallazgo de auditoría, su corrección verificada, la recuperación de dinero y una sanción son resultados distintos.",
+        "source": "Acuerdo Camp 57 · inventario del 7 dic. · consejo de auditoría de Luisiana, 30 ago 2018"
+      }
+    },
+    {
+      "id": "06-revolving-door",
+      "anchor": "interests",
+      "type": "cards",
+      "links": [
+        [
+          "Boeing conflict case",
+          "https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT54"
+        ],
+        [
+          "Gilead and Rumsfeld",
+          "https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html#EVT61"
+        ]
+      ],
+      "en": {
+        "title": "The revolving door: interests and actual conflicts",
+        "lead": "Two different evidence standards: a guilty plea versus a disclosed interest.",
+        "panels": [
+          {
+            "label": "BOEING · 2000–02",
+            "headline": "Job offers",
+            "body": "Air Force acquisition official Darleen Druyun handled Boeing contracts while family hiring and her own recruitment occurred."
+          },
+          {
+            "label": "BOEING · 2006",
+            "headline": "$615M",
+            "body": "Combined corporate resolution. Druyun and Boeing CFO Sears pleaded guilty to conflict-of-interest offenses."
+          },
+          {
+            "label": "GILEAD · 2004",
+            "headline": "Ethics memo",
+            "body": "Defense counsel addressed Donald Rumsfeld's retained Gilead interest and restrictions on affected official decisions."
+          }
+        ],
+        "notes": [
+          {
+            "label": "ESTABLISHED CONFLICT",
+            "body": "Druyun admitted employment favors influenced contracting decisions. The $615M resolution covers several matters, not only her conduct."
+          },
+          {
+            "label": "DISCLOSED INTEREST",
+            "body": "Rumsfeld's retained interest is documented; that alone does not establish that he violated the restrictions or directed a purchase for personal gain."
+          }
+        ],
+        "story": "The revolving door can involve lawful work, disclosed holdings or a criminal conflict. The Boeing case provides an established example: an acquisition official admitted employment favors influenced decisions. Rumsfeld's retained Gilead interest and defense counsel's restrictions provide a separate conflict-risk example. The cases require different labels. Follow the job negotiations, holdings, recusals, decisions and actual compensation.",
+        "source": "DOJ June 30, 2006 · Defense counsel memo Mar. 8, 2004 · Gilead filings"
+      },
+      "es": {
+        "title": "Puerta giratoria: intereses y conflictos reales",
+        "lead": "Dos niveles de evidencia: una declaración de culpabilidad y un interés declarado.",
+        "panels": [
+          {
+            "label": "BOEING · 2000–02",
+            "headline": "Empleos",
+            "body": "Darleen Druyun gestionaba contratos de Boeing mientras se contrataba a familiares y se negociaba su propio puesto."
+          },
+          {
+            "label": "BOEING · 2006",
+            "headline": "$615M",
+            "body": "Acuerdo empresarial combinado. Druyun y el director financiero Sears se declararon culpables de delitos de conflicto de interés."
+          },
+          {
+            "label": "GILEAD · 2004",
+            "headline": "Ética",
+            "body": "El asesor jurídico de Defensa abordó las acciones de Gilead de Donald Rumsfeld y las restricciones aplicables a sus decisiones."
+          }
+        ],
+        "notes": [
+          {
+            "label": "CONFLICTO ACREDITADO",
+            "body": "Druyun admitió que los favores laborales influyeron en sus decisiones. Los $615M abarcan varias investigaciones."
+          },
+          {
+            "label": "INTERÉS DECLARADO",
+            "body": "Las acciones de Rumsfeld están documentadas; no prueban que incumpliera las restricciones ni que dirigiera compras para enriquecerse."
+          }
+        ],
+        "story": "La puerta giratoria puede implicar empleos lícitos, intereses declarados o conflictos delictivos. Boeing ofrece un ejemplo acreditado: una funcionaria admitió que los favores laborales influyeron en sus decisiones. Las acciones de Rumsfeld y las restricciones jurídicas constituyen un caso distinto de riesgo de conflicto. Deben distinguirse las negociaciones laborales, los intereses, las recusaciones y las decisiones.",
+        "source": "DOJ, 30 jun 2006 · memorando de Defensa, 8 mar 2004 · informes de Gilead"
+      }
+    },
+    {
+      "id": "07-proven-exchanges",
+      "anchor": "enforcement",
+      "type": "cards",
+      "links": [
+        [
+          "FirstEnergy case",
+          "https://prisonrecords.github.io/Map/political-events/policy-finance/index.html#EVT80"
+        ],
+        [
+          "ComEd case",
+          "https://prisonrecords.github.io/Map/political-events/recurring-finance/index.html#EVT106"
+        ]
+      ],
+      "en": {
+        "title": "When an exchange of money for influence is proved",
+        "lead": "Two separate cases with corporate admissions and criminal verdicts.",
+        "panels": [
+          {
+            "label": "OHIO · FIRSTENERGY",
+            "headline": "$60M",
+            "body": "Approximate scheme through Generation Now, a nonprofit; linked to the effort to pass and uphold a $1B nuclear bailout."
+          },
+          {
+            "label": "ILLINOIS · COMED",
+            "headline": "Jobs & payments",
+            "body": "The utility admitted arranging jobs, subcontract payments and other benefits for political associates to influence legislation."
+          },
+          {
+            "label": "LEGAL OUTCOMES",
+            "headline": "Convictions",
+            "body": "Householder: convicted 2023. Madigan: convicted 2025; Supreme Court declined review Dec. 7, 2026."
+          }
+        ],
+        "notes": [
+          {
+            "label": "FIRSTENERGY",
+            "body": "$230M corporate penalty agreed in 2021. The subsidy, scheme payments and penalty are different accounting measures."
+          },
+          {
+            "label": "COMED",
+            "body": "$200M corporate penalty agreed in 2020. Separate case. Political contributions in other investigations are not equivalent to these established exchanges."
+          }
+        ],
+        "story": "FirstEnergy and Commonwealth Edison demonstrate how prosecutors can establish a link between private payments and official action. Corporate admissions, trial evidence and convictions distinguish these cases from a mere coincidence of timing. The FirstEnergy nuclear subsidy, the scheme's payments and the corporate penalty must not be added together. ComEd is a separate case with its own corporate agreement and individual verdicts.",
+        "source": "DOJ FirstEnergy agreement (2021) · Householder verdict (2023) · ComEd agreement (2020) · Madigan (2025–26)"
+      },
+      "es": {
+        "title": "Cuando se acredita el intercambio de dinero por influencia",
+        "lead": "Dos casos distintos con admisiones empresariales y veredictos penales.",
+        "panels": [
+          {
+            "label": "OHIO · FIRSTENERGY",
+            "headline": "$60M",
+            "body": "Esquema aproximado mediante Generation Now, vinculado a aprobar y mantener un rescate nuclear de $1B."
+          },
+          {
+            "label": "ILLINOIS · COMED",
+            "headline": "Empleos y pagos",
+            "body": "La empresa admitió empleos, subcontratos y pagos para allegados políticos destinados a influir en leyes."
+          },
+          {
+            "label": "RESULTADOS JUDICIALES",
+            "headline": "Condenas",
+            "body": "Householder: condenado en 2023. Madigan: condenado en 2025; la Corte Suprema rechazó revisar el caso el 7 dic. 2026."
+          }
+        ],
+        "notes": [
+          {
+            "label": "FIRSTENERGY",
+            "body": "Sanción empresarial acordada: $230M en 2021. El subsidio, los pagos y la sanción son medidas distintas."
+          },
+          {
+            "label": "COMED",
+            "body": "Sanción empresarial acordada: $200M en 2020. Las aportaciones políticas de otros casos no equivalen a estos intercambios acreditados."
+          }
+        ],
+        "story": "FirstEnergy y Commonwealth Edison muestran cómo pueden acreditarse pagos privados ligados a decisiones públicas. Las admisiones empresariales, los juicios y las condenas distinguen estos casos de una mera coincidencia temporal. No deben sumarse el rescate nuclear, los pagos del esquema y la sanción. ComEd es un caso distinto, con su propio acuerdo y veredictos.",
+        "source": "DOJ FirstEnergy (2021) · Householder (2023) · ComEd (2020) · Madigan (2025–26)"
+      }
+    },
+    {
+      "id": "08-recurring-revenue",
+      "anchor": "history",
+      "type": "cards",
+      "links": [
+        [
+          "Health emergency histories",
+          "https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html"
+        ],
+        [
+          "Policy finance",
+          "https://prisonrecords.github.io/Map/political-events/policy-finance/index.html"
+        ],
+        [
+          "Recurring finance",
+          "https://prisonrecords.github.io/Map/political-events/recurring-finance/index.html"
+        ]
+      ],
+      "en": {
+        "title": "Private revenue can continue between crises",
+        "lead": "Public decisions create several distinct financial arrangements.",
+        "panels": [
+          {
+            "label": "PREPAREDNESS",
+            "headline": "$156.8M",
+            "body": "Bavarian Nordic announced a BARDA order in Aug. 2024, partly to replenish stocks used in 2022."
+          },
+          {
+            "label": "TAX INCENTIVES",
+            "headline": ">$108B",
+            "body": "Qualified Opportunity Funds held this much in assets at end-2024. Not the cost of the tax break."
+          },
+          {
+            "label": "PUBLIC CREDIT",
+            "headline": "$22.525B",
+            "body": "NFIP debt outstanding to Treasury in Mar. 2026. Not insurance-company profit."
+          }
+        ],
+        "notes": [
+          {
+            "label": "DIFFERENT MONEY FLOWS",
+            "body": "A purchase order, fund assets and public debt measure three different things. None can be added as one loss."
+          },
+          {
+            "label": "THE TEST",
+            "body": "Compare beneficiaries, prices, ownership, service delivered and independent oversight. Commercial benefit does not establish misconduct."
+          }
+        ],
+        "story": "Some public programs generate recurring business rather than a one-time emergency payment. The case library examines recurring medical stockpile purchases, energy and housing incentives, municipal bonds, insurance, government-backed credit, education and healthcare. These arrangements have different purposes and accounting measures. A commercial beneficiary is not necessarily a wrongdoer; examine each decision and payment independently.",
+        "source": "Bavarian Nordic Aug. 8, 2024 · GAO-26-108132 · CRS IN10784, Mar. 10, 2026"
+      },
+      "es": {
+        "title": "Los ingresos privados pueden continuar entre crisis",
+        "lead": "Las decisiones públicas generan distintos acuerdos financieros.",
+        "panels": [
+          {
+            "label": "PREPARACIÓN",
+            "headline": "$156.8M",
+            "body": "Bavarian Nordic anunció un pedido de BARDA en ago. 2024, en parte para reponer reservas usadas en 2022."
+          },
+          {
+            "label": "INCENTIVOS FISCALES",
+            "headline": ">$108B",
+            "body": "Activos de fondos Qualified Opportunity Funds al cierre de 2024. No es el costo fiscal."
+          },
+          {
+            "label": "CRÉDITO PÚBLICO",
+            "headline": "$22.525B",
+            "body": "Deuda del NFIP con el Tesoro en mar. 2026. No equivale a ganancias de aseguradoras."
+          }
+        ],
+        "notes": [
+          {
+            "label": "FLUJOS DISTINTOS",
+            "body": "Un pedido, los activos de fondos y la deuda pública son medidas distintas. No se suman como una pérdida."
+          },
+          {
+            "label": "LA PRUEBA",
+            "body": "Compara beneficiarios, precios, propiedad, servicios y supervisión independiente. El beneficio comercial no acredita delito."
+          }
+        ],
+        "story": "Algunos programas públicos generan actividad comercial recurrente, no solo pagos durante una emergencia. La colección incluye reservas médicas, incentivos energéticos e inmobiliarios, bonos, seguros, crédito público, educación y salud. Sus objetivos y medidas contables son distintos. Ser beneficiario comercial no implica haber cometido un delito: cada decisión y pago necesita su propia evidencia.",
+        "source": "Bavarian Nordic, 8 ago 2024 · GAO-26-108132 · CRS IN10784, 10 mar 2026"
+      }
+    },
+    {
+      "id": "09-concurrent-emergencies",
+      "anchor": "emergencies",
+      "type": "cards",
+      "links": [
+        [
+          "Historical emergency register and method",
+          "https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html"
+        ],
+        [
+          "National Emergencies Act register",
+          "https://www.brennancenter.org/our-work/research-reports/declared-national-emergencies-under-national-emergencies-act"
+        ]
+      ],
+      "en": {
+        "title": "Emergency authority accumulates",
+        "lead": "A declaration can last across presidents. Count declarations, renewals and waivers separately.",
+        "panels": [
+          {
+            "label": "DEC 3, 2026",
+            "headline": "51",
+            "body": "Active national emergency entries; 24 were at least ten years old."
+          },
+          {
+            "label": "2006 → 2026",
+            "headline": "20 → 51",
+            "body": "Active national emergencies in the historical reconstruction."
+          },
+          {
+            "label": "FY2015 → FY2025",
+            "headline": "177 → 439",
+            "body": "Governor declarations in NEMA surveys. Different measure from federal national emergencies."
+          }
+        ],
+        "notes": [
+          {
+            "label": "LOUISIANA, 2024–2026",
+            "body": "264 declaration-related executive order titles, including 203 explicit renewal/extension titles, among 446 indexed orders."
+          },
+          {
+            "label": "READ THE COUNTS CORRECTLY",
+            "body": "Historical register and title classification; not a count of simultaneous state emergencies or procurement exemptions."
+          }
+        ],
+        "story": "Repeated declarations and renewals are a major part of the story. The December 9 research identified 51 active national emergency entries on December 3, and 24 had been active for at least ten years. Its separate NEMA survey comparison counts 439 governor declarations in FY2025. In Louisiana, 203 of 264 declaration-related titles explicitly referred to renewal or extension. These measures use different definitions and must not be combined as one count of emergencies.",
+        "source": "Brennan Center NEA register · NEMA / CRS R49336 · Louisiana executive order archive"
+      },
+      "es": {
+        "title": "La autoridad de emergencia se acumula",
+        "lead": "Una declaración puede durar varios gobiernos. Separa declaraciones, renovaciones y excepciones.",
+        "panels": [
+          {
+            "label": "3 DIC 2026",
+            "headline": "51",
+            "body": "Emergencias nacionales activas; 24 llevaban al menos diez años."
+          },
+          {
+            "label": "2006 → 2026",
+            "headline": "20 → 51",
+            "body": "Emergencias nacionales activas en la reconstrucción histórica."
+          },
+          {
+            "label": "FY2015 → FY2025",
+            "headline": "177 → 439",
+            "body": "Declaraciones de gobernadores en encuestas NEMA. Medida distinta de las nacionales."
+          }
+        ],
+        "notes": [
+          {
+            "label": "LUISIANA, 2024–2026",
+            "body": "264 títulos de órdenes relacionados con emergencias; 203 eran renovaciones o prórrogas explícitas, de 446 órdenes indexadas."
+          },
+          {
+            "label": "CÓMO LEER LAS CIFRAS",
+            "body": "Registro histórico y clasificación por título; no es un recuento de emergencias estatales simultáneas ni de excepciones de compras."
+          }
+        ],
+        "story": "Las declaraciones y renovaciones repetidas son parte central de la historia. El estudio del 9 de diciembre identificó 51 emergencias nacionales activas el día 3, 24 desde hacía al menos diez años. La encuesta NEMA contó por separado 439 declaraciones de gobernadores en FY2025. En Luisiana, 203 de 264 títulos relacionados indicaban renovación o prórroga. Son medidas de distinto alcance.",
+        "source": "Registro NEA del Brennan Center · NEMA / CRS R49336 · archivo de órdenes de Luisiana"
+      },
+      "chart": "emergency-history"
+    },
+    {
+      "id": "10-urgency-procurement",
+      "anchor": "urgency",
+      "type": "chart",
+      "links": [
+        [
+          "Matched procurement comparison",
+          "https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html"
+        ],
+        [
+          "FAR 6.302-2 urgency exception",
+          "https://www.acquisition.gov/far/6.302-2"
+        ]
+      ],
+      "en": {
+        "title": "Urgency contracting: ICE versus all agencies",
+        "lead": "Comparable annual windows: Jan. 20–Sep. 30. Share of net prime-award obligations.",
+        "panels": [
+          {
+            "label": "2024",
+            "headline": "0.037%",
+            "body": "ICE: $0.98M net obligations classified as urgency."
+          },
+          {
+            "label": "2025",
+            "headline": "3.067%",
+            "body": "ICE: $106.42M in the same conservative classification."
+          },
+          {
+            "label": "2026",
+            "headline": "9.597%",
+            "body": "ICE: $670.56M; government-wide urgency share was 0.729%."
+          }
+        ],
+        "notes": [
+          {
+            "label": "THE COMPARISON",
+            "body": "All-federal urgency shares: 0.749%, 0.765%, 0.729%. ICE rose while the government-wide measure stayed roughly stable."
+          },
+          {
+            "label": "WHAT THE CLASSIFICATION MEASURES",
+            "body": "Net obligations, not outlays or illegality. Processed USAspending archive mirror; reporting lags and coverage require verification."
+          }
+        ],
+        "story": "The same January 20–September 30 window gives a more useful comparison than raw counts. The conservative urgency category increased sharply for ICE from 2024 through 2026, while the all-federal share stayed near three-quarters of a percent. That identifies a change in procurement classification and dollars committed, not a causal proof that each action resulted from a specific declaration.",
+        "source": "USAspending processed archive mirror · FPDS competition classifications · matched windows"
+      },
+      "es": {
+        "title": "Contratos por urgencia: ICE frente al total federal",
+        "lead": "Misma ventana anual: 20 ene–30 sep. Proporción de obligaciones netas de contratos principales.",
+        "panels": [
+          {
+            "label": "2024",
+            "headline": "0.037%",
+            "body": "ICE: $0.98M en obligaciones netas clasificadas por urgencia."
+          },
+          {
+            "label": "2025",
+            "headline": "3.067%",
+            "body": "ICE: $106.42M con la misma clasificación conservadora."
+          },
+          {
+            "label": "2026",
+            "headline": "9.597%",
+            "body": "ICE: $670.56M; proporción federal total de 0.729%."
+          }
+        ],
+        "notes": [
+          {
+            "label": "LA COMPARACIÓN",
+            "body": "Total federal: 0.749%, 0.765%, 0.729%. ICE aumentó; el total se mantuvo aproximadamente estable."
+          },
+          {
+            "label": "ALCANCE DE LAS CIFRAS",
+            "body": "Obligaciones netas, no desembolsos ni infracciones. Espejo de datos USAspending; faltan comprobaciones de cobertura y retrasos."
+          }
+        ],
+        "story": "El mismo periodo anual permite una comparación más útil que un simple conteo. La categoría conservadora de urgencia aumentó en ICE de 2024 a 2026, mientras la proporción federal general se mantuvo cerca del 0.75%. Esto identifica un cambio de clasificación y compromisos, no prueba que cada contrato derivara de una declaración específica.",
+        "source": "Archivo procesado USAspending · clasificación FPDS · ventanas anuales iguales"
+      },
+      "values": [
+        {
+          "year": "2024",
+          "ice": 0.0373,
+          "all": 0.7494
+        },
+        {
+          "year": "2025",
+          "ice": 3.0672,
+          "all": 0.7646
+        },
+        {
+          "year": "2026",
+          "ice": 9.597,
+          "all": 0.7294
+        }
+      ]
+    },
+    {
+      "id": "11-federal-state",
+      "anchor": "comparison",
+      "type": "compare",
+      "links": [
+        [
+          "Federal detention evidence",
+          "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/index.html"
+        ],
+        [
+          "Louisiana detention evidence",
+          "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/index.html"
+        ]
+      ],
+      "en": {
+        "title": "Trump and Landry: two routes to detention payments",
+        "lead": "Compare the documented legal steps, recipients and financial interests—not a presumed common conspiracy.",
+        "panels": [
+          {
+            "label": "FEDERAL · JAN–APR 2025",
+            "headline": "Trump → ICE",
+            "body": "Border emergency; DHS reporting deviation; urgency awards to CoreCivic and GEO. $214.21M in recorded outlays across three contracts."
+          },
+          {
+            "label": "LOUISIANA · JUL–AUG 2025",
+            "headline": "Landry → ICE 47",
+            "body": "State repair emergency; renewal suspends bidding rules; operating agreement signed with a 24-day-old LLC. $15.43M in state payment postings."
+          }
+        ],
+        "notes": [
+          {
+            "label": "FEDERAL POLITICAL RECORDS",
+            "body": "$1M to inaugural committee before emergency; $5.628M later from GEO subsidiaries to MAGA Inc. Stock purchases disclosed Jan. 30, 2025."
+          },
+          {
+            "label": "LOUISIANA POLITICAL RECORDS",
+            "body": "$39,500 to Landry's campaign from LaSalle companies at ICE 47's listed suite, 2021–25. Neither trail establishes a quid pro quo."
+          }
+        ],
+        "story": "Both paths involve exceptional procurement authority and private detention operators. The legal instruments and payers differ: ICE's direct awards versus Louisiana's interagency and operating agreements. The financial interests are dated, separate records. Use the side-by-side comparison to identify the procurement approvals, ownership records and distributions needed to test each relationship.",
+        "source": "Proclamation 10886 · JML 25-094 · USAspending · Louisiana Checkbook · FEC and Ethics records"
+      },
+      "es": {
+        "title": "Trump y Landry: dos vías de pago por detención",
+        "lead": "Compara los pasos jurídicos, destinatarios e intereses documentados, no una conspiración supuesta.",
+        "panels": [
+          {
+            "label": "FEDERAL · ENE–ABR 2025",
+            "headline": "Trump → ICE",
+            "body": "Emergencia fronteriza, excepción administrativa de DHS y contratos por urgencia a CoreCivic y GEO. $214.21M desembolsados."
+          },
+          {
+            "label": "LUISIANA · JUL–AGO 2025",
+            "headline": "Landry → ICE 47",
+            "body": "Emergencia de reparación, prórroga que suspende licitación y acuerdo con una LLC de 24 días. $15.43M en registros de pago estatal."
+          }
+        ],
+        "notes": [
+          {
+            "label": "REGISTROS POLÍTICOS FEDERALES",
+            "body": "$1M al comité inaugural antes de la emergencia; $5.628M posteriores de filiales GEO a MAGA Inc. Acciones declaradas el 30 ene 2025."
+          },
+          {
+            "label": "REGISTROS POLÍTICOS DE LUISIANA",
+            "body": "$39,500 a la campaña de Landry de empresas LaSalle en la misma oficina, 2021–25. No se acredita un intercambio por contratos."
+          }
+        ],
+        "story": "Las dos vías incluyen autoridad excepcional y operadores privados. Los instrumentos y pagadores son distintos: contratos directos de ICE frente a convenios interadministrativos y de operación en Luisiana. Los intereses económicos constan en documentos separados. La comparación muestra qué registros de selección, propiedad y distribuciones faltan.",
+        "source": "Proclamación 10886 · JML 25-094 · USAspending · Louisiana Checkbook · FEC y ética"
+      }
+    },
+    {
+      "id": "12-iraq-iran",
+      "anchor": "war",
+      "type": "compare",
+      "links": [
+        [
+          "Full oil-control comparison",
+          "https://prisonrecords.github.io/Map/financial-history/oil-comparison/index.html"
+        ],
+        [
+          "Iraq DFI accounting",
+          "https://www.gao.gov/assets/a247272.html"
+        ],
+        [
+          "Iran oil licensing record",
+          "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm"
+        ]
+      ],
+      "en": {
+        "title": "Iraq and Iran: war changes the money channels",
+        "lead": "Two campaigns; two different methods of controlling access to oil revenues.",
+        "panels": [
+          {
+            "label": "IRAQ · 2003–04",
+            "headline": "Occupation control",
+            "body": "The CPA directed DFI spending. Nearly $21B deposited and $14B disbursed. CPA allocated $1.4B of DFI funds to additional KBR oil-restoration orders."
+          },
+          {
+            "label": "IRAN · 2026",
+            "headline": "Financial restrictions",
+            "body": "U.S. sanctions restrict access to oil commerce. June–July oil permissions were revoked; specified wind-down payments were blocked. $46.6B reported campaign cost through Sept. 30."
+          }
+        ],
+        "notes": [
+          {
+            "label": "PRIVATE COMMERCIAL BENEFIT",
+            "body": "Halliburton Iraq revenue: $20.8B (2003–06); operating income: $501M. RTX: $96B defense bookings Jan.–Sept. 2026, not Iran-only revenue."
+          },
+          {
+            "label": "TWO DISTINCT LEDGERS",
+            "body": "Iraqi oil-derived funds supported a documented contractor program. No recorded transfer of blocked Iranian oil proceeds to named defense firms."
+          }
+        ],
+        "story": "The comparison traces how military and financial power change the control of sovereign resources and the opportunities available to private contractors. In Iraq, CPA spending authority over the DFI linked Iraqi funds directly to additional oil-restoration orders. In Iran, sanctions and expired licensing arrangements restricted payments. Defense contracting and Iranian oil accounts are distinct ledgers. The records show commercial gains and access; they do not by themselves establish that private enrichment caused either war.",
+        "source": "UNSCR 1483 · GAO-05-876 · SIGIR · OFAC GL X/X1 · DoD cost reports · SEC filings"
+      },
+      "es": {
+        "title": "Irak e Irán: la guerra cambia las vías del dinero",
+        "lead": "Dos campañas, dos métodos distintos de controlar el acceso a ingresos petroleros.",
+        "panels": [
+          {
+            "label": "IRAK · 2003–04",
+            "headline": "Ocupación",
+            "body": "La CPA dirigió el gasto del DFI. Casi $21B depositados y $14B desembolsados. Asignó $1.4B a órdenes adicionales de KBR para restauración petrolera."
+          },
+          {
+            "label": "IRÁN · 2026",
+            "headline": "Restricciones",
+            "body": "Sanciones limitan el comercio de petróleo. Se revocaron permisos de junio–julio y se bloquearon ciertos pagos de cierre. Costo de campaña estimado: $46.6B al 30 sep."
+          }
+        ],
+        "notes": [
+          {
+            "label": "BENEFICIO COMERCIAL",
+            "body": "Halliburton: $20.8B en ingresos de Irak (2003–06); $501M de resultado operativo. RTX: $96B en pedidos de defensa ene–sep 2026, no exclusivos de Irán."
+          },
+          {
+            "label": "DOS CONTABILIDADES DISTINTAS",
+            "body": "Fondos iraquíes financiaron un programa de contratos. No consta un traspaso de petróleo iraní bloqueado a contratistas de defensa."
+          }
+        ],
+        "story": "La comparación examina cómo el poder militar y financiero cambia el control de los recursos y las oportunidades comerciales. En Irak, la CPA dirigió el gasto del DFI y asignó fondos a órdenes de restauración petrolera. En Irán, sanciones y licencias ya vencidas restringieron pagos. Los contratos militares y las cuentas petroleras iraníes son vías distintas; los beneficios no prueban por sí solos el motivo de la guerra.",
+        "source": "UNSCR 1483 · GAO-05-876 · SIGIR · OFAC GL X/X1 · costos de Defensa · SEC"
+      }
+    },
+    {
+      "id": "13-libya-venezuela",
+      "anchor": "regime-change",
+      "type": "compare",
+      "links": [
+        [
+          "Libya case 22",
+          "https://prisonrecords.github.io/Map/political-events/index.html#EVT22"
+        ],
+        [
+          "Venezuela case 36",
+          "https://prisonrecords.github.io/Map/political-events/index.html#EVT36"
+        ],
+        [
+          "Treasury Libya unblocking statement",
+          "https://home.treasury.gov/news/press-releases/tg1387"
+        ],
+        [
+          "Venezuela executive order 14373",
+          "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00831.htm"
+        ],
+        [
+          "Venezuela sanctions and licenses",
+          "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions"
+        ]
+      ],
+      "en": {
+        "title": "Gaddafi and Maduro: political transitions and control of oil money",
+        "lead": "Compare financial authority before and after changes in political leadership.",
+        "panels": [
+          {
+            "label": "LIBYA · 2011",
+            "headline": ">$30B unblocked",
+            "body": "UN civilian-protection intervention; U.S. sanctions froze state assets. After Gaddafi's fall, Treasury GL 11 released access to much of the government's blocked property."
+          },
+          {
+            "label": "VENEZUELA · 2026",
+            "headline": "Protected funds",
+            "body": "After Maduro's January arrest, EO 14373 restricts transfers and attachment of designated resource-sale proceeds in U.S. custody. OFAC authorizes selected oil-sector activity."
+          }
+        ],
+        "notes": [
+          {
+            "label": "LIBYA COMMERCIAL EXPOSURE",
+            "body": "Marathon Oil reported $756M net investment in Libyan plant/equipment at year-end 2011; production had been disrupted. Asset value, not war profit."
+          },
+          {
+            "label": "VENEZUELA COMMERCIAL ACCESS",
+            "body": "OFAC GL 50C names BP, Chevron, Eni, Maurel & Prom, Repsol and Shell. Protected deposits remain Venezuelan sovereign property; actual proceeds and recipients require accounts."
+          }
+        ],
+        "story": "The Libyan and Venezuelan cases are financially comparable in a precise sense: executive financial rules altered access to sovereign assets and commercial activity during changes in leadership. The 2011 U.S. Treasury action made over $30B of Libyan assets available to the new authorities, with exceptions. The 2026 Venezuela order defines a protected custody channel and regulates disbursement. The interventions and legal instruments are not identical; neither custody nor corporate market access proves private appropriation of a country's oil.",
+        "source": "UNSCR 1973 · Treasury GL 11 (2011) · Marathon SEC filing · DOJ (2026) · EO 14373 · OFAC"
+      },
+      "es": {
+        "title": "Gadafi y Maduro: transición política y control del dinero petrolero",
+        "lead": "Compara la autoridad financiera antes y después de cambios de liderazgo.",
+        "panels": [
+          {
+            "label": "LIBIA · 2011",
+            "headline": ">$30B liberados",
+            "body": "Intervención bajo mandato de protección civil y sanciones que congelaron activos. Tras la caída de Gadafi, GL 11 liberó el acceso a buena parte de los activos estatales."
+          },
+          {
+            "label": "VENEZUELA · 2026",
+            "headline": "Fondos protegidos",
+            "body": "Tras el arresto de Maduro en enero, EO 14373 restringe transferencias y embargos de ingresos de recursos bajo custodia estadounidense. OFAC autoriza ciertas actividades petroleras."
+          }
+        ],
+        "notes": [
+          {
+            "label": "EXPOSICIÓN COMERCIAL EN LIBIA",
+            "body": "Marathon Oil declaró $756M de inversión neta en instalaciones libias a fin de 2011; su producción había sido interrumpida. Activos, no ganancias de guerra."
+          },
+          {
+            "label": "ACCESO COMERCIAL EN VENEZUELA",
+            "body": "GL 50C nombra BP, Chevron, Eni, Maurel & Prom, Repsol y Shell. Los depósitos son propiedad soberana venezolana; faltan cuentas de ingresos y destino final."
+          }
+        ],
+        "story": "Libia y Venezuela muestran cómo las reglas financieras del Ejecutivo pueden alterar el acceso a activos soberanos y actividad comercial durante cambios de liderazgo. En 2011, el Tesoro permitió el acceso a más de $30B de activos libios con excepciones. En 2026, la orden venezolana definió custodia protegida y reguló desembolsos. Los instrumentos no son idénticos: custodia y acceso comercial no prueban apropiación privada del petróleo.",
+        "source": "UNSCR 1973 · Tesoro GL 11 (2011) · SEC Marathon · DOJ (2026) · EO 14373 · OFAC"
+      }
+    },
+    {
+      "id": "14-war-interests",
+      "anchor": "war-interests",
+      "type": "compare",
+      "links": [
+        [
+          "War-related financial interests",
+          "https://prisonrecords.github.io/Map/financial-history/topics/war_interests/index.html"
+        ],
+        [
+          "Iran financial interests",
+          "https://prisonrecords.github.io/Map/financial-history/topics/iran_finances/index.html"
+        ]
+      ],
+      "en": {
+        "title": "War, contractors and political financial interests",
+        "lead": "Named businesses, dated interests and accounting measures—rather than a speculative profit estimate.",
+        "panels": [
+          {
+            "label": "IRAQ · CHENEY / HALLIBURTON",
+            "headline": "$747,146",
+            "body": "Reported 2002–05 deferred compensation under a prior fixed arrangement. Halliburton's Iraq business reported $20.8B revenue in 2003–06."
+          },
+          {
+            "label": "IRAN · TRUMP FAMILY / DOMINARI",
+            "headline": "5.55% each",
+            "body": "Reported interests of Donald Trump Jr. and Eric Trump in Dominari. The company owns 90% of two investment managers; fund interests and manager equity differ."
+          }
+        ],
+        "notes": [
+          {
+            "label": "IRAQ CONTRACT ADVANTAGE",
+            "body": "GAO found the $1.9M oil-planning assignment outside LOGCAP's scope and that it positioned KBR for execution. A separate CPA bid-rigging case produced convictions."
+          },
+          {
+            "label": "IRAN FAMILY INVESTMENT",
+            "body": "American Ventures LLC, Series XVI AGH disclosed about $7.45M gross share-sale proceeds. Personal distributions and Iran-specific profit are not established."
+          }
+        ],
+        "story": "The strongest Iraq link is the documented procurement advantage and actual corporate revenue; Cheney's deferred compensation came under terms established before the war and net proceeds of designated options were assigned to charity. In the Iran research, disclosed family stakes and fund-level share sales identify specific economic interests. The records must not equate fund proceeds with personal distributions or government payments.",
+        "source": "Halliburton proxy and tax releases · GAO-04-605 · SEC ownership and transaction disclosures · financial-history receipts"
+      },
+      "es": {
+        "title": "Guerra, contratistas e intereses económicos políticos",
+        "lead": "Empresas identificadas, intereses fechados y medidas contables, no una estimación especulativa de ganancias.",
+        "panels": [
+          {
+            "label": "IRAK · CHENEY / HALLIBURTON",
+            "headline": "$747,146",
+            "body": "Compensación diferida declarada 2002–05 bajo acuerdo previo. Halliburton declaró $20.8B de ingresos en Irak en 2003–06."
+          },
+          {
+            "label": "IRÁN · FAMILIA TRUMP / DOMINARI",
+            "headline": "5.55% cada uno",
+            "body": "Participaciones declaradas de Donald Trump Jr. y Eric Trump. Dominari posee el 90% de dos gestoras; no es propiedad del fondo."
+          }
+        ],
+        "notes": [
+          {
+            "label": "VENTAJA CONTRACTUAL EN IRAK",
+            "body": "GAO halló que una orden de planificación petrolera de $1.9M estaba fuera del alcance de LOGCAP y posicionó a KBR. Otro caso de contratos amañados acabó en condenas."
+          },
+          {
+            "label": "INVERSIÓN FAMILIAR EN IRÁN",
+            "body": "American Ventures LLC, Series XVI AGH declaró unos $7.45M brutos por ventas de acciones. No constan distribuciones personales ni ganancias específicas de Irán."
+          }
+        ],
+        "story": "En Irak, la ventaja contractual y los ingresos empresariales están documentados; la compensación diferida de Cheney se pactó antes de la guerra y los ingresos netos de ciertas opciones se destinaron a entidades benéficas. Para Irán, las participaciones declaradas y ventas a nivel de fondo identifican intereses concretos, pero no distribuciones personales.",
+        "source": "Informes Halliburton · GAO-04-605 · declaraciones SEC · registros del estudio"
+      }
+    },
+    {
+      "id": "15-public-finance",
+      "anchor": "finance",
+      "type": "cards",
+      "links": [
+        [
+          "Financial crisis rescue case",
+          "https://prisonrecords.github.io/Map/political-events/index.html#EVT16"
+        ],
+        [
+          "Federal Reserve supplement",
+          "https://prisonrecords.github.io/Map/political-events/federal-reserve/index.html"
+        ],
+        [
+          "Mortgage finance",
+          "https://prisonrecords.github.io/Map/political-events/recurring-finance/index.html#EVT103"
+        ]
+      ],
+      "en": {
+        "title": "Public risk, private fees and recoveries",
+        "lead": "Financial rescue programs create private revenue—but the public's net outcome must also be counted.",
+        "panels": [
+          {
+            "label": "TARP",
+            "headline": "$443.5B",
+            "body": "Treasury disbursements; $425.5B recovered and $13.1B financing costs. Net cost $31.1B."
+          },
+          {
+            "label": "FED / MAIDEN LANE",
+            "headline": "$50.03M",
+            "body": "GAO identified fees for BlackRock's noncompetitive Maiden Lane III management contract, 2008–10."
+          },
+          {
+            "label": "FED RECOVERIES",
+            "headline": "$12.036B",
+            "body": "Combined realized income/gain on three Maiden Lane vehicles through Jan. 2019; senior loans repaid in 2012."
+          }
+        ],
+        "notes": [
+          {
+            "label": "MORTGAGE MARKET",
+            "body": "Fannie and Freddie: $191.5B combined Treasury draws by Jan. 2021; Treasury warrants for 79.9% of each company's diluted common stock."
+          },
+          {
+            "label": "DISTINGUISH THE MEASURES",
+            "body": "Capital, fees, principal repaid, dividends, net cost and asset claims are different. A rescue ceiling is not a private profit."
+          }
+        ],
+        "story": "Emergency finance is another route from public authority to private institutions. TARP capital, Fed asset vehicles, management fees and repaid principal must be traced separately. The Federal Reserve cases show both noncompetitive vendor contracts and substantial recoveries. Fannie and Freddie illustrate ongoing public support and the value of legal claims on future ownership.",
+        "source": "Treasury TARP accounting · GAO-11-696 · Federal Reserve Bank of New York · FHFA/Treasury PSPAs"
+      },
+      "es": {
+        "title": "Riesgo público, honorarios privados y recuperaciones",
+        "lead": "Los rescates generan ingresos privados; también hay que contar el resultado neto público.",
+        "panels": [
+          {
+            "label": "TARP",
+            "headline": "$443.5B",
+            "body": "Desembolsos del Tesoro; $425.5B recuperados y $13.1B de financiación. Costo neto $31.1B."
+          },
+          {
+            "label": "FED / MAIDEN LANE",
+            "headline": "$50.03M",
+            "body": "Honorarios de BlackRock por contrato no competitivo de gestión de Maiden Lane III, 2008–10."
+          },
+          {
+            "label": "RECUPERACIÓN DE LA FED",
+            "headline": "$12.036B",
+            "body": "Resultado/ingreso realizado de los tres vehículos a enero de 2019; préstamos principales devueltos en 2012."
+          }
+        ],
+        "notes": [
+          {
+            "label": "MERCADO HIPOTECARIO",
+            "body": "Fannie y Freddie: $191.5B de desembolsos del Tesoro hasta enero de 2021; derechos sobre 79.9% de las acciones ordinarias diluidas de cada empresa."
+          },
+          {
+            "label": "MEDIDAS DISTINTAS",
+            "body": "Capital, honorarios, devolución del principal, dividendos, costo neto y derechos sobre activos son medidas distintas."
+          }
+        ],
+        "story": "Las finanzas de emergencia constituyen otra vía hacia instituciones privadas. Se deben separar el capital TARP, los vehículos de la Fed, honorarios y devoluciones. Los registros muestran contratos no competitivos y recuperaciones importantes. Fannie y Freddie ilustran apoyo público duradero y derechos sobre futuras participaciones.",
+        "source": "Tesoro TARP · GAO-11-696 · Banco de Reserva Federal de Nueva York · FHFA/Tesoro"
+      }
+    },
+    {
+      "id": "16-outbreaks",
+      "anchor": "health",
+      "type": "chart",
+      "links": [
+        [
+          "Gilead SEC annual report",
+          "https://www.sec.gov/Archives/edgar/data/882095/000119312511050041/d10k.htm"
+        ],
+        [
+          "Health emergencies collection",
+          "https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html"
+        ],
+        [
+          "COVID financial research",
+          "https://prisonrecords.github.io/Map/covid-finances/index.html"
+        ]
+      ],
+      "en": {
+        "title": "Outbreaks, stockpiles and pharmaceutical royalties",
+        "lead": "Gilead's worldwide Tamiflu royalties are a documented recurring revenue stream.",
+        "panels": [
+          {
+            "label": "2004",
+            "headline": "$44.6M",
+            "body": "Annual Tamiflu royalties as reported by Gilead."
+          },
+          {
+            "label": "2007",
+            "headline": "$414.5M",
+            "body": "Royalty revenue after expanded influenza planning and stockpiling."
+          },
+          {
+            "label": "2009",
+            "headline": "$392.7M",
+            "body": "Reported annual royalties during the H1N1 pandemic."
+          }
+        ],
+        "notes": [
+          {
+            "label": "BEFORE COVID",
+            "body": "Moderna's 2016 Zika BARDA agreement: $125.8M maximum, $117.3M available after options by March 2020."
+          },
+          {
+            "label": "CONTINUING PROCUREMENT",
+            "body": "Bavarian Nordic's $156.8M BARDA order (Aug. 2024) partly replenished inventory used in 2022. Funding and disease origins are separate questions."
+          }
+        ],
+        "story": "Pharmaceutical contracts and royalties can span several emergencies. Gilead reported worldwide royalty revenue from Roche that rose with pandemic planning and purchasing. The company retained revenue between outbreaks. Moderna's Zika agreement and Bavarian Nordic's replenishment order demonstrate different parts of the longer preparedness market. These records do not show that the outbreaks were fabricated.",
+        "source": "Gilead Forms 10-K (2006, 2007, 2010) · Moderna Q1 2020 filing · Bavarian Nordic Aug. 8, 2024"
+      },
+      "es": {
+        "title": "Brotes, reservas y regalías farmacéuticas",
+        "lead": "Las regalías mundiales de Tamiflu declaradas por Gilead son ingresos recurrentes documentados.",
+        "panels": [
+          {
+            "label": "2004",
+            "headline": "$44.6M",
+            "body": "Regalías anuales de Tamiflu según Gilead."
+          },
+          {
+            "label": "2007",
+            "headline": "$414.5M",
+            "body": "Ingresos tras ampliar la preparación y reservas contra influenza."
+          },
+          {
+            "label": "2009",
+            "headline": "$392.7M",
+            "body": "Regalías declaradas durante la pandemia H1N1."
+          }
+        ],
+        "notes": [
+          {
+            "label": "ANTES DE COVID",
+            "body": "Acuerdo BARDA de Moderna para Zika (2016): máximo $125.8M; $117.3M disponibles con opciones a marzo de 2020."
+          },
+          {
+            "label": "COMPRAS CONTINUAS",
+            "body": "Pedido BARDA de Bavarian Nordic de $156.8M (ago. 2024), en parte para reponer reservas usadas en 2022. Financiación y origen de brotes son cuestiones distintas."
+          }
+        ],
+        "story": "Los contratos y regalías pueden abarcar varias emergencias. Gilead declaró regalías mundiales de Roche que crecieron con la preparación y compras. El acuerdo de Moderna sobre Zika y el pedido de reposición de Bavarian Nordic ilustran otras partes del mercado. Los registros financieros no demuestran que los brotes fueran fabricados.",
+        "source": "Gilead Forms 10-K (2006, 2007, 2010) · Moderna Q1 2020 · Bavarian Nordic 8 ago 2024"
+      },
+      "royalties": [
+        {
+          "year": "2004",
+          "v": 44.6
+        },
+        {
+          "year": "2005",
+          "v": 161.6
+        },
+        {
+          "year": "2006",
+          "v": 364.6
+        },
+        {
+          "year": "2007",
+          "v": 414.5
+        },
+        {
+          "year": "2008",
+          "v": 155.5
+        },
+        {
+          "year": "2009",
+          "v": 392.7
+        },
+        {
+          "year": "2010",
+          "v": 386.5
+        }
+      ]
+    },
+    {
+      "id": "17-climate-capital",
+      "anchor": "climate",
+      "type": "cards",
+      "links": [
+        [
+          "Climate finance cases",
+          "https://prisonrecords.github.io/Map/political-events/policy-finance/index.html#EVT69"
+        ],
+        [
+          "Energy subsidy analysis",
+          "https://www.eia.gov/analysis/requests/subsidy/"
+        ],
+        [
+          "Carbon capture audit",
+          "https://www.gao.gov/products/gao-22-105111"
+        ]
+      ],
+      "en": {
+        "title": "Climate policy creates several financial markets",
+        "lead": "Grant financing, industrial subsidies and private credits require different controls.",
+        "panels": [
+          {
+            "label": "GGRF · 2024",
+            "headline": "$20B",
+            "body": "EPA selected eight nonprofit financing recipients from the $27B program; grant terminations were litigated."
+          },
+          {
+            "label": "ENERGY · FY2016–22",
+            "headline": "$183.3B",
+            "body": "EIA estimate of defined energy-specific federal support in 2022 dollars. About 46% renewable; other categories include end uses."
+          },
+          {
+            "label": "CARBON CAPTURE",
+            "headline": "~$300M",
+            "body": "GAO estimated additional spending on four coal-related facilities never built, within a 2021 audit of demonstration projects."
+          }
+        ],
+        "notes": [
+          {
+            "label": "PROVEN FRAUD CASE",
+            "body": "Washakie renewable-fuel credit prosecution: >$511M paid by IRS; >$1B fraudulently claimed. Overlapping measures."
+          },
+          {
+            "label": "KEEP POLICY AND FINANCE SEPARATE",
+            "body": "Climate science, program effectiveness and proof of misconduct are distinct questions. Evaluate fossil-fuel and clean-energy support alike."
+          }
+        ],
+        "story": "Climate and energy policy span nonprofit finance, private industry, tax credits and infrastructure. GAO found specific cost-control failures in carbon-capture projects; the Washakie convictions establish separate tax-credit fraud. Energy-subsidy totals cover more than renewable producers. The evidence supports program-specific financial evaluation, not rejection of climate science.",
+        "source": "EPA GGRF selections · EIA FY2016–22 · GAO-22-105111 · DOJ Washakie sentencing"
+      },
+      "es": {
+        "title": "La política climática crea distintos mercados financieros",
+        "lead": "Financiación, subsidios industriales y créditos privados requieren controles diferentes.",
+        "panels": [
+          {
+            "label": "GGRF · 2024",
+            "headline": "$20B",
+            "body": "EPA seleccionó ocho entidades financieras sin fines de lucro del programa de $27B; cancelaciones impugnadas."
+          },
+          {
+            "label": "ENERGÍA · FY2016–22",
+            "headline": "$183.3B",
+            "body": "Estimación EIA de apoyo federal definido, dólares de 2022. Cerca del 46% renovables; incluye otros usos."
+          },
+          {
+            "label": "CAPTURA DE CARBONO",
+            "headline": "~$300M",
+            "body": "GAO estimó gasto adicional en cuatro instalaciones de carbón nunca construidas, dentro de auditoría de 2021."
+          }
+        ],
+        "notes": [
+          {
+            "label": "FRAUDE ACREDITADO",
+            "body": "Caso Washakie: IRS pagó >$511M; se reclamaron >$1B fraudulentamente. Medidas que se solapan."
+          },
+          {
+            "label": "SEPARA CIENCIA Y FINANZAS",
+            "body": "La ciencia climática, la eficacia del programa y las pruebas de delito son cuestiones distintas. Examina apoyo fósil y renovable por igual."
+          }
+        ],
+        "story": "La política climática y energética incluye financiación de entidades, industria, créditos e infraestructura. GAO documentó fallas de control de costos en proyectos de captura; las condenas de Washakie acreditan un fraude fiscal distinto. Los totales energéticos incluyen más que productores renovables. Las pruebas permiten evaluar programas concretos.",
+        "source": "EPA GGRF · EIA FY2016–22 · GAO-22-105111 · DOJ Washakie"
+      }
+    },
+    {
+      "id": "18-reproductive-finance",
+      "anchor": "reproductive",
+      "type": "compare",
+      "links": [
+        [
+          "Planned Parenthood funding",
+          "https://prisonrecords.github.io/Map/political-events/policy-finance/index.html#EVT71"
+        ],
+        [
+          "Pregnancy center funding",
+          "https://prisonrecords.github.io/Map/political-events/policy-finance/index.html#EVT72"
+        ],
+        [
+          "Foreign aid eligibility",
+          "https://prisonrecords.github.io/Map/political-events/policy-finance/index.html#EVT73"
+        ]
+      ],
+      "en": {
+        "title": "Public funding and political advocacy: two distinct sides",
+        "lead": "Separate healthcare and service payments from political committee spending.",
+        "panels": [
+          {
+            "label": "PLANNED PARENTHOOD AFFILIATES",
+            "headline": "$1.54B",
+            "body": "Medicare, Medicaid and CHIP payments, 2019–21; $148M in federal grants/cooperative agreements. Not exclusively abortion."
+          },
+          {
+            "label": "PREGNANCY CENTERS",
+            "headline": "≥$34M",
+            "body": "Direct HHS obligations to 16 identified centers, FY2018–24; total federal support could not be determined."
+          }
+        ],
+        "notes": [
+          {
+            "label": "SEPARATE POLITICAL ENTITIES",
+            "body": "2023–24 receipts: Planned Parenthood Votes $19.46M; Women Speak Out PAC $11.94M. These are distinct accounts and populations."
+          },
+          {
+            "label": "STATE AND FOREIGN POLICY",
+            "body": "Texas program reported $89.04M FY2026 spending. Abortion-related global health eligibility rules affected ~$12B planned awards in 2018."
+          }
+        ],
+        "story": "Public programs and political organizations can operate on both sides of a contested issue. The relevant question is whether funds were properly separated, whether services were delivered and whether political spending complied with applicable law. These figures cover different dates, scopes and entities, not equal-size comparative populations or proven government-to-PAC transfers.",
+        "source": "GAO-24-106215 · GAO-26-108137 · Texas HHSC FY2026 report · FEC · GAO-20-347"
+      },
+      "es": {
+        "title": "Fondos públicos y actividad política: dos lados",
+        "lead": "Separa pagos por servicios de los gastos de comités políticos.",
+        "panels": [
+          {
+            "label": "AFILIADAS DE PLANNED PARENTHOOD",
+            "headline": "$1.54B",
+            "body": "Pagos Medicare, Medicaid y CHIP, 2019–21; $148M de subvenciones y acuerdos federales. No son exclusivamente abortos."
+          },
+          {
+            "label": "CENTROS DE APOYO AL EMBARAZO",
+            "headline": "≥$34M",
+            "body": "Obligaciones directas HHS a 16 centros identificados, FY2018–24; total federal desconocido."
+          }
+        ],
+        "notes": [
+          {
+            "label": "ENTIDADES POLÍTICAS SEPARADAS",
+            "body": "Ingresos 2023–24: Planned Parenthood Votes $19.46M; Women Speak Out PAC $11.94M. Cuentas y poblaciones distintas."
+          },
+          {
+            "label": "POLÍTICA ESTATAL Y EXTERIOR",
+            "body": "Texas declaró $89.04M de gastos FY2026. Reglas de elegibilidad de ayuda sanitaria afectaban ~$12B previstos en 2018."
+          }
+        ],
+        "story": "Hay programas públicos y organizaciones políticas a ambos lados de la controversia. Se debe verificar la separación de fondos, los servicios y el cumplimiento legal. Las cifras corresponden a periodos, alcances y entidades distintas: no demuestran traspasos de dinero público a PACs.",
+        "source": "GAO-24-106215 · GAO-26-108137 · Texas HHSC FY2026 · FEC · GAO-20-347"
+      }
+    },
+    {
+      "id": "19-political-spending",
+      "anchor": "political-money",
+      "type": "cards",
+      "links": [
+        [
+          "Outside political money case",
+          "https://prisonrecords.github.io/Map/political-events/index.html#EVT38"
+        ],
+        [
+          "Federal donations and awards",
+          "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/index.html"
+        ],
+        [
+          "GEO chronology",
+          "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/index.html"
+        ]
+      ],
+      "en": {
+        "title": "Political money has its own ledger",
+        "lead": "A corporate payment, an independent expenditure and a public award are not the same transaction.",
+        "panels": [
+          {
+            "label": "2010",
+            "headline": "Rules change",
+            "body": "Citizens United and SpeechNow changed independent election spending and contribution limits for independent-only groups."
+          },
+          {
+            "label": "2024 · AMERICA PAC",
+            "headline": "$263.49M",
+            "body": "Reported receipts in its 2024 reporting period."
+          },
+          {
+            "label": "2023–24 · FF PAC",
+            "headline": "$559.29M",
+            "body": "Reported receipts; independent expenditures of $503.32M are a subset of spending."
+          }
+        ],
+        "notes": [
+          {
+            "label": "DETENTION EXAMPLE",
+            "body": "GEO subsidiaries' documented $5.628M in contributions to MAGA Inc. is a separate political ledger from federal awards."
+          },
+          {
+            "label": "THE REQUIRED BRIDGE",
+            "body": "Dates and financial interests identify where to investigate; proven bribery requires evidence connecting benefits and official actions."
+          }
+        ],
+        "story": "Private political spending is a distinct funding mechanism. Compare receipts, spending, related entities and the dates of government decisions. The historical case collection documents political financing under multiple administrations and actual bribery cases, but a campaign contribution alone is not proof of an illegal exchange.",
+        "source": "FEC 2010 advisory opinion and filings · 2024 America PAC / FF PAC · GEO contribution register"
+      },
+      "es": {
+        "title": "El dinero político tiene su propia contabilidad",
+        "lead": "Un pago empresarial, gasto independiente y adjudicación pública no son la misma operación.",
+        "panels": [
+          {
+            "label": "2010",
+            "headline": "Cambian reglas",
+            "body": "Citizens United y SpeechNow modificaron reglas del gasto electoral independiente y aportaciones a grupos de gasto independiente."
+          },
+          {
+            "label": "2024 · AMERICA PAC",
+            "headline": "$263.49M",
+            "body": "Ingresos declarados en su periodo de 2024."
+          },
+          {
+            "label": "2023–24 · FF PAC",
+            "headline": "$559.29M",
+            "body": "Ingresos declarados; $503.32M de gastos independientes forman parte de los gastos."
+          }
+        ],
+        "notes": [
+          {
+            "label": "EJEMPLO DE DETENCIÓN",
+            "body": "$5.628M de aportaciones de filiales de GEO a MAGA Inc. pertenecen a una contabilidad política separada de contratos federales."
+          },
+          {
+            "label": "EL VÍNCULO NECESARIO",
+            "body": "Fechas e intereses señalan qué investigar; para acreditar soborno se requiere conexión entre beneficios y decisiones oficiales."
+          }
+        ],
+        "story": "El gasto político privado es un mecanismo distinto. Compara ingresos, gastos, entidades y fechas de decisiones. Hay casos de financiación política en varios gobiernos y sobornos probados; una aportación por sí sola no demuestra intercambio ilegal.",
+        "source": "Opinión consultiva FEC 2010 · informes America PAC / FF PAC · registro GEO"
+      }
+    },
+    {
+      "id": "20-historical-timeline",
+      "anchor": "chronology",
+      "type": "timeline",
+      "links": [
+        [
+          "Unified historical case library",
+          "https://prisonrecords.github.io/Map/political-events/all-cases/index.html"
+        ],
+        [
+          "Comparative studies",
+          "https://prisonrecords.github.io/Map/comparative-studies/index.html"
+        ]
+      ],
+      "en": {
+        "title": "Four decades of decisions and financial mechanisms",
+        "lead": "Selected milestones—not a single chain of causation.",
+        "panels": [
+          {
+            "label": "1980s–90s",
+            "headline": "Rules and finance",
+            "body": "Tax restructuring; S&L rescue; prison grants; NAFTA; private military logistics."
+          },
+          {
+            "label": "2000s",
+            "headline": "War and rescues",
+            "body": "Iraq; security expansion; Katrina emergency contracts; TARP and Federal Reserve vehicles."
+          },
+          {
+            "label": "2010s",
+            "headline": "Markets and sanctions",
+            "body": "Libya; political spending; healthcare subsidies; settlements; Opportunity Zones."
+          },
+          {
+            "label": "2020–26",
+            "headline": "New crises and programs",
+            "body": "COVID; emergency financing; CHIPS and IRA; detention expansion; Iran and Venezuela."
+          }
+        ],
+        "notes": [
+          {
+            "label": "READ BY MECHANISM",
+            "body": "Authority → award/financial rule → recipient → payment or benefit → oversight → recoveries and unresolved records."
+          },
+          {
+            "label": "KEEP EACH CASE DISTINCT",
+            "body": "A repeated financial structure is a research comparison, not evidence of a single coordinating actor."
+          }
+        ],
+        "story": "The numbered library provides a chronological route into the broader public-finance study. It covers ordinary legislation and extraordinary powers, corporate benefits and proven fraud, remedies and recoveries. Each case contains its own records and accounting measures.",
+        "source": "PrisonRecords historical case register 01–106 · individual source registers"
+      },
+      "es": {
+        "title": "Cuatro décadas de decisiones y mecanismos financieros",
+        "lead": "Hitos seleccionados, no una única cadena causal.",
+        "panels": [
+          {
+            "label": "1980–90",
+            "headline": "Reglas y finanzas",
+            "body": "Reforma fiscal, rescate de cajas de ahorro, subvenciones penitenciarias, TLCAN y logística militar."
+          },
+          {
+            "label": "2000–09",
+            "headline": "Guerras y rescates",
+            "body": "Irak, seguridad, contratos de Katrina, TARP y vehículos de la Fed."
+          },
+          {
+            "label": "2010–19",
+            "headline": "Mercados y sanciones",
+            "body": "Libia, gasto político, subsidios sanitarios, acuerdos judiciales y Opportunity Zones."
+          },
+          {
+            "label": "2020–26",
+            "headline": "Crisis y programas",
+            "body": "COVID, financiación de emergencia, CHIPS e IRA, expansión de detención, Irán y Venezuela."
+          }
+        ],
+        "notes": [
+          {
+            "label": "LEE POR MECANISMO",
+            "body": "Autoridad → adjudicación/regla → destinatario → pago/beneficio → supervisión → recuperaciones y registros pendientes."
+          },
+          {
+            "label": "CASOS DISTINTOS",
+            "body": "Una estructura repetida permite comparar; no acredita un único actor coordinador."
+          }
+        ],
+        "story": "La colección ofrece un recorrido cronológico por las finanzas públicas: leyes ordinarias y poderes excepcionales, beneficios empresariales, fraudes acreditados, correcciones y recuperaciones. Cada caso tiene sus documentos y medidas.",
+        "source": "Registro histórico PrisonRecords 01–106 · registros de fuentes individuales"
+      }
+    },
+    {
+      "id": "21-wtc-security",
+      "anchor": "wtc-security",
+      "type": "cards",
+      "links": [
+        [
+          "WTC recovery and financial records",
+          "https://prisonrecords.github.io/Map/financial-history/topics/wtc_finances/index.html"
+        ],
+        [
+          "Homeland-security buildout",
+          "https://prisonrecords.github.io/Map/political-events/index.html#EVT13"
+        ]
+      ],
+      "en": {
+        "title": "9/11: recovery finance and security procurement",
+        "lead": "Insurance, reconstruction borrowing and public contracts are separate financial channels.",
+        "panels": [
+          {
+            "label": "WTC LEASEHOLDERS",
+            "headline": "$4.58B",
+            "body": "Insurance paid through July 2007 across the main WTC lease claims, including retail; not profit."
+          },
+          {
+            "label": "WTC 7 · SEPARATE",
+            "headline": "$830.94M",
+            "body": "Insurance paid in two settlements, 2005 and 2011; approximately $1.497B claimed."
+          },
+          {
+            "label": "TSA IT · AUG. 2002",
+            "headline": "$1B",
+            "body": "Initial ceiling of Unisys managed IT contract. Not a cash payment."
+          }
+        ],
+        "notes": [
+          {
+            "label": "REBUILDING FINANCE",
+            "body": "WTC 7 received $475M in tax-exempt Liberty Bond financing. Loan proceeds, insurance and profit must be distinguished."
+          },
+          {
+            "label": "SECURITY PROGRAMS",
+            "body": "US-VISIT: $962M obligated by Oct. 2005. GAO identified cost-estimate and management shortcomings. Financial benefits do not establish advance knowledge of 9/11."
+          }
+        ],
+        "story": "The WTC rebuilding and insurance records show large, separately accounted financial transactions. Post-9/11 homeland-security requirements created new technology procurement. Insurance compensation, loans, obligations and net earnings have different meanings. These records establish financial consequences and commercial opportunities; they do not establish that the attacks were planned by beneficiaries.",
+        "source": "WTC insurance settlements and 2012 financing statement · GAO homeland-security acquisition review"
+      },
+      "es": {
+        "title": "11-S: financiación de reconstrucción y compras de seguridad",
+        "lead": "Seguros, préstamos para reconstrucción y contratos públicos son vías distintas.",
+        "panels": [
+          {
+            "label": "ARRENDATARIOS DEL WTC",
+            "headline": "$4.58B",
+            "body": "Seguros pagados hasta julio de 2007 por reclamaciones del complejo principal, incluido comercio; no ganancias."
+          },
+          {
+            "label": "WTC 7 · POR SEPARADO",
+            "headline": "$830.94M",
+            "body": "Seguros pagados en acuerdos de 2005 y 2011; unos $1.497B reclamados."
+          },
+          {
+            "label": "INFORMÁTICA TSA · AGO 2002",
+            "headline": "$1B",
+            "body": "Tope inicial del contrato de servicios informáticos con Unisys. No es dinero desembolsado."
+          }
+        ],
+        "notes": [
+          {
+            "label": "FINANCIACIÓN DE RECONSTRUCCIÓN",
+            "body": "WTC 7 recibió $475M mediante bonos Liberty exentos de impuestos. Préstamos, seguros y ganancias son distintos."
+          },
+          {
+            "label": "PROGRAMAS DE SEGURIDAD",
+            "body": "US-VISIT: $962M comprometidos hasta oct. 2005. GAO identificó problemas de estimación y gestión. El beneficio no acredita conocimiento previo del 11-S."
+          }
+        ],
+        "story": "Los registros de seguros y reconstrucción documentan grandes transacciones contabilizadas por separado. La seguridad posterior al 11-S generó nuevos contratos de tecnología. Las indemnizaciones, préstamos, compromisos e ingresos netos no se deben confundir. Los documentos muestran consecuencias financieras, no participación de los beneficiarios en la planificación del atentado.",
+        "source": "Acuerdos de seguros WTC y financiación de 2012 · auditoría GAO de compras de seguridad"
+      }
+    }
+  ]
+}

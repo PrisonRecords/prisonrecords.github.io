@@ -1,0 +1,1385 @@
+01. Reagan tax restructuring: 1981 cuts and 1986 base broadening
+
+Authority: Reagan and Congress changed federal taxation through the 1981 Economic Recovery Tax Act and the 1986 Tax Reform Act. The first phased in a 23% reduction in individual rates, cut the highest statutory rate from 70% to 50%, accelerated business depreciation and indexed individual tax parameters beginning in 1985. The second lowered the top individual statutory rate to 28% and the corporate rate from 46% to 34%, with additional phaseout bands.
+
+Money: The benefit operated through tax liabilities and the timing of deductions. It was not a procurement payment. The 1986 law also repealed the investment tax credit, broadened business taxable income and expanded corporate alternative minimum taxation. IRS research describes incentives to elect S-corporation status or change deductible distributions. Those business-form changes are relevant to an ownership map, but an S-corporation tax election does not make a business an LLC.
+
+Interests: The five-year congressional estimate for 1987–1991 projected individual income-tax receipts lower by $121.9B, corporate receipts higher by $120.3B and excises higher by $1.5B. The package was about revenue neutral in that estimate. These were forecasts, not measured savings for a named official. Lower headline rates therefore cannot be treated as the net benefit to every corporation or wealthy owner. Needed personal records would be before-and-after tax returns, ownership schedules and a provision-level calculation that includes lost deductions. This establishes a large change in tax treatment and business incentives; it does not assign an unsupported dollar benefit to Reagan or another politician. Exact incidence requires matching each taxpayer’s income and assets to the rules applicable in that year. The two laws must remain separate in any calculation of cumulative changes in tax liability.
+
+---
+
+02. Defense buildup, SDI and Operation Illwind
+
+Authority: The Reagan-era defense buildup expanded weapons procurement and strategic-defense research. GAO reported that the Strategic Defense Initiative Organization received $20.9B for missile-defense research through fiscal 1991. It found optimistic budgets and schedules impaired efficient development and that some major demonstrations were cancelled or reduced after investment.
+
+Money: Operation Illwind exposed a separate, criminally established procurement mechanism: consultants and defense insiders traded protected bidding information and arranged corrupt payments. The FBI reports more than 60 prosecutions and $622M in combined fines, recoveries, restitution and forfeitures. DOJ’s retrospective identifies 64 convictions and a $190M Unisys sanction. Those enforcement amounts are not contractor profit or the amount of the entire defense budget lost to fraud.
+
+Interests: DOJ identifies Charles F. Gardner, a vice president in the Sperry/Unisys defense business, who pleaded guilty to conspiracy, bribery and a tax offense. His 1989 sentence included 32 months and a $40,000 fine, with a reduction for cooperation. The charging narrative describes nominal consulting work used to create funds for bribery, illegal contributions and personal use. DOJ separately records guilty pleas by consultants Robert M. Brooks and Robert O. Old for using their names in campaign contributions funded by others. Each received a $2,000 fine. Unisys Corporation and its historical Sperry predecessor belong on the entity map; the exact predecessor form should follow the relevant filing. The pattern is a specified procurement network exploiting information and consultant invoices. Original contract numbers, plea exhibits and final collection records would identify each award and reconcile the money recovered. The sources do not establish presidential enrichment from the scheme.
+
+---
+
+03. S&L deregulation, insolvencies and the RTC rescue
+
+Authority: The savings-and-loan crisis combined interest-rate mismatch, weak capital, expanded lending powers and regulatory forbearance. The deposit-insurance ceiling rose from $40,000 to $100,000 in 1980, before Reagan took office. Federal Reserve history reports thrift assets growing 56% during 1982–1985, compared with 24% at banks. The 1989 rescue created the Resolution Trust Corporation to resolve failed institutions and dispose of assets.
+
+Money: RTC handled 747 thrifts. FDIC researchers’ December 1999 estimate put total cleanup cost at $152.9B: $123.8B for taxpayers and $29.1B for the thrift industry. That estimate includes specified indirect costs and excludes interest on the federal debt used to finance the cleanup. Gross assets of failed institutions are a different measure and cannot be counted as additional taxpayer losses.
+
+Interests: The 1993 Office of Thrift Supervision decision provides a named insider example. American Continental Corporation wholly owned Lincoln Savings and Loan Association, and Charles H. Keating, Jr. controlled ACC. OTS found that Lincoln subsidiaries financed Hotel Pontchartrain Limited Partnership, a tax shelter in which Keating, family members and related officers were partners. Nonpayment caused about $24.2M in Lincoln losses. OTS found deliberate manipulation for personal benefit and ordered restitution and an industry-wide prohibition. HPLP was a limited partnership, not an LLC. This administrative finding is separate from the criminal cases and their appeals. The remaining money trail is actual restitution collected and the purchasers, prices, fees and subsequent resales in RTC asset dispositions. The record supports a specific public-loss and insider-benefit mechanism without treating every thrift failure or asset buyer as the same transaction. Restitution ordered is not proof that the money was collected.
+
+---
+
+04. 1990–1991 Gulf War: allied financing and Kuwait oil restoration
+
+Authority: George H. W. Bush’s administration, with Dick Cheney as defense secretary, directed the 1990–1991 campaign to expel Iraq from Kuwait. Military funding and oil restoration involved different payers and recipients. GAO found OMB’s $47.5B incremental funding requirement overstated because some maintenance, replacement and procurement assumptions exceeded actual needs.
+
+Money: By September 12, 1991, allies had supplied $42.4B in cash against $48.3B in cash pledges. GAO concluded that a separate $15B regional-defense appropriation would be unnecessary if those pledges were fulfilled. DoD’s January 1992 snapshot used a broader $61.1B total incremental military-cost estimate and reported $47B in allied cash plus $5.6B in kind. These measures and dates cannot be added together.
+
+Interests: Oil restoration generated substantial commercial work. DoD names Bechtel, Inc. for construction and logistics; Red Adair, Boots and Coots, Safety Boss and Wild Well Control, Inc. for initial firefighting; and OGE Drilling-Kuwait, Inc. for coordination. It estimates Kuwait spent $1.5B on firefighting and more than $5B on oil-industry rehabilitation overall. Firefighting is a subset of that total. These were restoration activities in Kuwait; the cited records do not establish US ownership of the oil. Bush and Cheney belong on the decision side, while the contractors belong on the recipient side. A personal-payment connection needs contemporaneous ownership, compensation and the particular contract. Kuwait Oil Company and USACE agreements, invoices and company margins are the next records needed. The financing includes substantial allied support and Kuwaiti restoration spending, a meaningful distinction from later US-funded reconstruction programs. The exact paying entity must be traced for each award.
+
+---
+
+05. NAFTA and the adjacent 1995 Mexico stabilization decision
+
+Authority: NAFTA reduced trade barriers and strengthened covered investors’ rights beginning in 1994. GAO’s 1993 review describes tariff and licensing changes, capital-transfer protections and arbitration provisions. The agreement changed commercial opportunities; it was not a single government fund distributed to companies. The 1995 Mexico rescue was a separate decision that belongs beside it in the financial map.
+
+Money: Exporters, importers and cross-border investors could gain through lower costs, access or reduced legal risk. USITC described positive but modest aggregate effects in the first three years, with uneven sector results. Its model estimated that NAFTA raised US exports to Mexico by 3.2% and imports from Mexico by 6.4% in 1996 against a no-NAFTA baseline. Those are model estimates, not personal receipts or a measure of every change caused by the peso crisis.
+
+Interests: The emergency stabilization package authorized up to $20B through the US Exchange Stabilization Fund. That was a commitment ceiling, not an amount lost. The January 15, 1997 White House record reports a final $3.5B repayment, full repayment more than three years early and nearly $580M in net interest gain for the United States. Principal recovered and interest earned must remain in the ledger alongside benefits to creditors and trade-dependent businesses. No named official’s private receipt is established by these records. Further entity-level evidence is company customs exposure, Mexico operations, profit changes, investor-arbitration awards and creditor holdings. A company could benefit from market access while competing producers or workers faced adjustment costs. Those distributional outcomes need their own measurements. The record is a change in trade and investor rules plus a sovereign credit operation that was repaid, not an unexplained transfer of the facility’s entire ceiling to private owners.
+
+---
+
+06. China PNTR and WTO accession
+
+Authority: China’s permanent normal trade relations decision crossed administrations. Congress’s 2000 legislation, signed under Bill Clinton, authorized PNTR subject to conditions tied to World Trade Organization accession. China joined the WTO on December 11, 2001. George W. Bush’s proclamation made US PNTR treatment effective January 1, 2002. Passage, accession and implementation were separate dates.
+
+Money: Permanence removed annual uncertainty over whether much higher US tariffs might apply. That changed the risk attached to sourcing relationships, factories and long-term investments. China also undertook tariff bindings, phased reductions and other market-access obligations. GAO’s accession review provides a schedule against which implementation can be checked. A negotiated commitment is not proof that every obligation was subsequently fulfilled.
+
+Interests: Federal Reserve researchers Justin Pierce and Peter Schott linked the removal of potential tariff increases to larger post-2001 manufacturing employment declines in industries more exposed to the policy change. Their paper also finds greater imports and more Chinese trading firms in those industries. This analysis, not the number of all jobs affected by trade or evidence of payments to officials. Next: company-level sourcing, China sales, margins, plant investment and executive equity before and after the change. US importers could gain from cheaper inputs; exporters could gain from access; competing producers and workers could lose income. A personal-interest connection requires contemporaneous holdings and a measured benefit at the relevant company. The sources establish legal chronology, a durable change in tariff risk and a documented distributional consequence. They do not identify a named politician’s private payment or justify assigning every later China-related business gain to this one law.
+
+---
+
+07. Drug mandatory minimums and 1994 crime-law prison grants
+
+Authority: The 1986 drug law created the 100:1 crack-to-powder weight thresholds behind federal five- and ten-year mandatory minimums. The 1988 law expanded penalty exposure, incl. drug conspiracies and specified crack simple-possession cases. The 1994 crime law added a different mechanism: grants to expand correctional capacity, with truth-in-sentencing conditions that included an 85%-of-sentence criterion for covered violent offenders and statutory alternatives.
+
+Money: GAO reports $195.8M in truth-in-sentencing grants to 25 states in fiscal 1996 and $234.9M to 27 states in 1997. OJP’s broader evaluation reports more than $1.8B in combined violent-offender-incarceration and truth-in-sentencing awards during 1996–1999. That broader figure already includes the narrower grant category. These were state awards, not private-prison revenue; authorization ceilings and actual spending are different again.
+
+Interests: The financial incentive influenced some states. Four of the 27 recipient states told GAO the grants were a key factor in their laws, eleven called them a partial factor and twelve said they were not a factor. Several state laws predated the federal act. This is a survey of officials’ reported reasons, not proof that Washington caused every sentencing change. The downstream recipients require state procurement records: prison construction, financing, leases, food, transport, medical services and any private operating agreements. Existing prison-company research should connect at the verified contract. A personal-gain claim then needs ownership, compensation or distributions tied to that recipient and period. The record supports a measurable incentive for prison capacity and tougher sentencing in some jurisdictions. It does not make the whole crime-law budget an owner’s profit or establish that every prison contractor received these particular funds.
+
+---
+
+08. 1996 welfare restructuring and service-contract markets
+
+Authority: The 1996 welfare law replaced Aid to Families with Dependent Children with Temporary Assistance for Needy Families. TANF used state block grants and expanded state and local discretion over service delivery. GAO describes an annual federal block grant of $16.5B through fiscal 2002. That program amount was not the amount paid to private companies.
+
+Money: GAO’s 2001 survey estimated more than $1.5B in contracted services using federal TANF and state maintenance-of-effort funds, at least 13% of service expenditures. About 87% of state-level contracted dollars went to nonprofit providers. The balance went to for-profit organizations. The detailed audit names Curtis & Associates, Inc., Maximus, America Works and Affiliated Computer Services, Inc. among high-value multistate providers. It also records ACS’s August 2001 acquisition of Lockheed Martin IMS. The short names in that report do not establish every subsidiary’s legal form.
+
+Interests: GAO found that HHS did not systematically use state single-audit findings. Fifteen states had monitoring weaknesses in 1999–2000 audits. At five of eight reviewed local sites with performance targets, most contractors missed at least one target. Those site findings document problems but are not a national failure rate for every provider. The financial mechanism is clear: federal and state funds passed through local procurement into service contracts, with gaps in performance oversight. Personal enrichment requires another layer—vendor ownership, executive compensation, selection-panel conflicts and actual payments. The next receipts are signed contracts and amendments, vendor identifiers, invoices and final resolutions of disallowed costs. Recoveries belong in the same account as payments. The case supports scrutiny of a large service market and its supervision while keeping nonprofit funding, corporate revenue and owner profit distinct.
+
+---
+
+09. 1996 telecom act and radio consolidation
+
+Authority: The 1996 Telecommunications Act opened a major consolidation channel. FCC’s implementing rule removed the national numerical limit on radio-station ownership and relaxed local caps. This changed which acquisitions were permitted. It did not itself pay a broadcaster or transfer an entire merger’s value from taxpayers.
+
+Money: The proposed Clear Channel Communications Inc.–AMFM Inc. merger provides a concrete transaction. DOJ described its value as $23.5B and required divestiture of 99 stations in 27 markets, with divested assets estimated at $3.4B. The concern was competition in local radio advertising. The merger figure is a private acquisition value; the divestiture estimate is an asset value, not a fine or an individual’s income. Actual shareholder proceeds depend on ownership, consideration and debt arrangements.
+
+Interests: Spectrum auctions form another large flow, with purchasers paying the government for usage rights. FCC’s receipts table lists $8.234B collected in fiscal 1995 and $1.335B in fiscal 2000. Auctions began before the 1996 act, so their entire revenue cannot be attributed to that law. The next personal-interest records are merger proxies, beneficial-ownership schedules, executive option treatment and station-sale proceeds. Market-specific advertising prices and margins would test whether consolidation produced persistent market-power gains. DOJ’s required divestitures must also remain on the map as an enforcement intervention, rather than treating regulatory permission as unlimited. The current records establish changed ownership rules, large private asset transfers and public auction receipts. They do not establish that Clinton or an FCC or DOJ official personally received part of the merger. A useful ledger keeps acquisition price, financing, company revenue, shareholder consideration, executive compensation and public license receipts in separate fields.
+
+---
+
+10. Bank deregulation and Rubin at Citigroup
+
+Authority: The 1999 Gramm-Leach-Bliley Act removed specified affiliation barriers and established the financial-holding-company framework for banking, securities and insurance combinations. The 2000 Commodity Futures Modernization Act excluded major classes of eligible over-the-counter derivatives from CFTC regulation and restricted SEC jurisdiction. Some authority, incl. securities antifraud rules, remained.
+
+Money: The Financial Crisis Inquiry Commission describes GLBA as validating the 1998 Citigroup–Travelers combination. It records Citigroup’s $31B acquisition of Associates First in 2000 and examines related oversight and lending problems. These were private transactions, not government appropriations. The commission’s majority attributed the later crisis to multiple failures; dissenting commissioners offered different causal accounts.
+
+Interests: Robert Rubin’s later private compensation is directly documented. Citigroup Inc.’s 2004 proxy identifies an employment agreement dated October 26, 1999 for board and senior roles, with a $1M annual salary and $14M annual bonus terms for 2000–2004. Its 2007 proxy lists $59,681,994 in historical deferred incentive contributions for 1999–2005. That amount was already reported as annual compensation; adding it again to the bonuses would double-count. The filing distinguishes contributions from investment earnings. This establishes a paid connection between a former Treasury secretary and a major financial conglomerate. Connecting the compensation to a particular official action requires Treasury advocacy, recusal and employment-negotiation records, together with provision-specific business benefits. The supported finding is a concrete revolving-door financial interest. The remaining question is whether an official decision was exchanged for that benefit. Contractual awards, deferred funds, investment returns and cash distributions must remain distinct measures.
+
+---
+
+11. Balkans interventions and outsourced military logistics
+
+Authority: The Clinton administration’s Bosnia and Kosovo operations relied on substantial outsourced military logistics before 9/11. GAO identified about $2.2B in Balkans Support Contract costs since December 1995, with Brown and Root Services providing base support. The arrangement reimbursed costs and used performance standards while giving the contractor considerable discretion.
+
+Money: The Army paid for housing, food and other support services. Contract costs are not the same as net profit. GAO found weak cost controls, excessive services and incomplete operating guidance. Its later recommendation record reports implemented improvements in cost review, training, standards and oversight continuity. Those corrections belong beside the initial findings; the follow-up does not quantify all savings or recovered overcharges.
+
+Interests: Halliburton Company’s 2001 proxy states that Dick Cheney was CEO from October 1995 until August 16, 2000, overlapping the Balkans work. It reports $806,332 in salary for 2000 and $21,964,254 realized through stock-option exercises that year. Those disclosures establish substantial private compensation. They do not allocate it to Bosnia, Kosovo or a particular contract. The option gain also predates his vice presidency, 9/11 and the Iraq invasion. Clinton was president during these operations; Cheney was then a private-company executive. The map can connect military support contracts to the business and the business to executive pay, while leaving war-specific personal profit unquantified. Contract fees, segment margins, incentive calculations and audit-disallowance collections would close that gap. Halliburton’s 2004 proxy names Brown & Root Services Corporation as its subsidiary, later merged into Kellogg Brown & Root, Inc. The award document must confirm the actual signatory. A later subsidiary’s LLC name cannot be applied retrospectively.
+
+---
+
+12. Bush tax cuts: income, dividends and capital gains
+
+Authority: George W. Bush and Congress changed the tax code in 2001 and 2003. The first law introduced a 10% income-tax bracket, expanded child credits, reduced upper rates and scheduled estate-tax repeal. The second accelerated reductions and lowered taxes on qualifying dividends and long-term capital gains. This moved money through tax liabilities rather than a government contract.
+
+Money: CBO and the Joint Committee on Taxation projected that the 2001 law would reduce federal receipts by about $1.26T and increase direct spending by $92B over fiscal 2001–2011. Together, those changes reduced projected surpluses by about $1.35T. These are enactment forecasts, not an audited count of money received by particular people. In 2003, qualifying dividends became subject to a maximum 15% rate, while the ordinary top long-term capital-gains rate fell from 20% to 15%. Investors benefited per their taxable holdings and realized transactions; families benefited through different provisions.
+
+Oversight: The strongest documented connection is between a policy choice and a beneficiary class: people holding taxable investment income received a more favorable schedule. No single LLC was the recipient. An LLC owner could benefit through income passed to the owner, but identifying an entity does not establish the owner's actual tax reduction. The next decisive records are dated ownership disclosures, tax returns and income schedules, matched to each provision. A donor list alone cannot supply that calculation. The legislative score also includes refundable credits, so describing the entire $1.35T as a transfer to wealthy shareholders would erase other beneficiaries. This event belongs in the map as a large, measurable change in distribution through the tax system, with personal gains to be established from the relevant returns.
+
+---
+
+13. Homeland-security buildout: TSA IT and biometric border systems
+
+Authority: After September 11, Congress and the Bush administration expanded transportation and border-security infrastructure. TSA's creation required a rapid airport and workforce IT buildout. DHS's US-VISIT program added biometric identity and entry/exit systems. Those mandates created an enduring market for private technology and integration services.
+
+Money: TSA awarded Unisys Corporation a managed IT contract in August 2002 with an initial $1B ceiling. A ceiling authorizes possible orders; it is not the amount paid or the contractor's profit. Separately, GAO reported that US-VISIT had received about $1.4B in appropriations and obligated about $962M by October 2005. In May 2004 DHS awarded Accenture and its partners an integration contract using an indefinite-delivery/indefinite-quantity structure. The exact Accenture contracting subsidiary and its share of actual payments need the award and task-order records.
+
+Oversight: GAO found that US-VISIT's June 2005 cost-benefit analysis met only four of eight OMB criteria. Cost estimates were incomplete or unreliable, and progress on important program-management recommendations was slow. GAO tracked 18 recommendations addressing acquisition, economic justification, staffing, estimates and testing. These findings identify a specific vulnerability: security mandates and funding moved faster than a demonstrated business case and mature controls. The contracting opportunity is documented; a payment to a president or cabinet official is not established by these records. To complete the ownership chain, the map needs invoices, contract modifications, subcontractors and ethics disclosures. Unisys and Accenture are corporate names, not evidence that an unnamed LLC received the same sums. Iraq and Afghanistan contracts remain separate entries, preventing domestic-security appropriations from being counted again as war spending.
+
+---
+
+14. Medicare Part D: publicly financed private drug plans
+
+Authority: The 2003 Medicare law created Part D through private drug plans. Its original noninterference rule barred the HHS Secretary from intervening in negotiations between plans, manufacturers and pharmacies. Public policy therefore financed a major medicine market while assigning much of its price negotiation to private intermediaries. Later changes to selected-drug negotiation require their own dated entry.
+
+Money: Federal subsidies, premiums and beneficiary payments support plan sponsors, which purchase services from pharmacy benefit managers and pay pharmacies and manufacturers. Humana Inc. is an identifiable corporate participant. Its 2016 filing says 75% of premiums and services revenue came from federal contracts, a figure encompassing Medicare Advantage and other programs as well as Part D. Its Part D note also identifies subsidies and discounts administered without taking the associated insurance risk. That accounting prevents pass-through amounts from being treated as Humana profit.
+
+Oversight: GAO measured $145.1B in gross Part D drug spending in 2016, reduced by $29.0B of rebates and other concessions to $116.1B net. PBMs provided 74% of benefit-management services. They negotiated about $18B of manufacturer rebates and retained less than 1% of the rebates they negotiated, passing nearly all to sponsors while also earning service fees. The relevant question is therefore who retained the net margin after rebates, fees, claims and beneficiary charges. Calling the entire gross bill a pharmaceutical or PBM profit would misread the ledger. These receipts establish private financial interests within a public benefit, but they do not identify personal payments to legislators or HHS officials. Needed records: sponsor-level CMS payments, manufacturer net sales, fee schedules and ownership disclosures, tied to the actual contracting subsidiaries rather than an undifferentiated list of LLCs.
+
+---
+
+15. Katrina emergency housing: no-bid primes and failed payment controls
+
+Authority: Hurricane Katrina forced FEMA to obtain temporary housing, installation and maintenance at speed. Advance contracting proved inadequate, and the initial housing response relied on major noncompetitive awards. The money path then continued through maintenance task orders and invoices, where GAO found specific failures of price selection and verification.
+
+Money: FEMA paid almost $3B to Bechtel, Fluor, Shaw and CH2M Hill from September 2005 through January 2007. The exact entities found in GAO's contractor table include Bechtel National, Inc., Fluor Enterprises, Inc. and CH2M Hill Constructors, Inc. Clearbrook, LLC appears also as a base-camp construction and operation contractor. Being on that table establishes participation; it does not assign every later finding to every company. The initial prime-contract payments also differ from the narrower maintenance transactions GAO investigated.
+
+Oversight: For Mississippi maintenance contracts from June 2006 through January 2007, GAO estimated about $30M in wasteful, improper or potentially fraudulent payments. Examples included up to $16M from failing to use the lowest-priced contractors and almost $16M from unsupported or improper invoices. The latter included roughly $15M for inspections without evidence they occurred and $600,000 for repairs to units absent from FEMA's inventory. These components overlap and must not be added into a new headline total. FEMA agreed with all six recommendations; potentially criminal matters went to DOJ. A referral is distinct from a conviction. This is strong misuse entry because the oversight report connects weak controls to measurable payments. Completing the personal-interest chain requires the identities behind anonymized transactions, original orders and the disposition of referrals. The record supports those targeted questions rather than treating all disaster spending as stolen money.
+
+---
+
+16. Financial crisis rescues: TARP, AIG and the Maiden Lane LLCs
+
+Authority: During the financial crisis, Treasury used TARP capital while the Federal Reserve used emergency lending and asset vehicles. Henry Paulson, Ben Bernanke and Timothy Geithner occupied key decision roles. The Treasury program and the Fed facilities are separate ledgers, although both protected institutions and counterparties from immediate financial collapse.
+
+Money: Treasury ultimately disbursed $443.5B through TARP. It collected $425.5B within TARP; adding $13.1B financing expense gives a $31.1B net cost. Another $17.5B from non-TARP AIG shares is reported separately. FRBNY separately created Maiden Lane LLC, Maiden Lane II LLC and Maiden Lane III LLC. The third vehicle used about $24.3B in Fed lending plus $5B of AIG equity to buy CDOs valued at $29.3B. Their $62.1B face value was not a new cash payment. FRBNY records $26.8B paid to AIG Financial Products counterparties and $2.5B to AIGFP.
+
+Oversight: GAO identified $50,031,879 in 2008–2010 fees for BlackRock's noncompetitive Maiden Lane III investment-management contract. BlackRock Financial Management Inc. is the identified manager. Across emergency activities, Reserve Banks awarded 103 vendor contracts worth $659.4M; eight of the ten largest were noncompetitive. GAO found procurement and conflict-policy weaknesses. The recovery side matters equally: all Maiden Lane senior loans were repaid with interest by June 2012. FRBNY's January 2019 table reports combined realized gain/income of $12.036B for the three vehicles, incl. interest and residual proceeds. These records show private counterparties protected and advisers paid, alongside public recoveries. They do not show rescue money reaching Paulson's, Bernanke's or Geithner's personal accounts. Counterparty reconciliations and ethics records are the next links.
+
+---
+
+17. Auto rescue: public ownership, bankruptcy and recoveries
+
+Authority: The Bush and Obama administrations used TARP financing and bankruptcy reorganizations to sustain the auto industry. Treasury accepted debt and equity claims instead of buying vehicles. The public took risk, and the final outcome depended on the sale of each surviving business, repayment of its loans and recovery from its failed predecessor.
+
+Money: Treasury invested about $80B across the program. It recovered $39.7B from its $51B GM investment and exited GM stock in December 2013. Ally Financial Inc., formerly GMAC, returned $19.6B against $17.2B invested. Chrysler Group LLC repaid $5.1B of loans in May 2011 and cancelled a further $2.1B commitment. The cancelled draw was not cash repaid. In July 2011 Fiat paid Treasury $560M for its remaining Chrysler stake and related rights. Those proceeds returned to the government.
+
+Oversight: Treasury reports a completed auto-program cost of $9.3B. That public loss coexists with substantial recoveries and Ally's positive result. The legal names matter: General Motors Company, General Motors Holdings LLC, Motors Liquidation Company, Chrysler Group LLC and Old Carco Liquidation Trust represented different operating businesses, debt obligations and liquidation claims. Repayment by one borrower did not erase losses on every other claim. Treasury's transaction ledger allows those obligations to be separated rather than hidden behind the GM or Chrysler brand. The records establish corporate support and taxpayer outcomes; they do not establish a personal payment to Bush, Obama, Paulson or Geithner. To map private winners precisely, the next documents are creditor distributions, investor holdings before and after bankruptcy, adviser invoices and equity-sale agreements. Workers, suppliers, creditors, shareholders and Fiat held different interests. Combining them into one recipient would conceal who actually retained value.
+
+---
+
+18. Recovery Act and clean-energy finance: Solyndra versus Tesla
+
+Authority: The 2009 Recovery Act expanded federal spending and tax relief; CBO initially projected a $787B deficit effect over 2009–2019. Federal energy finance also offered guarantees and direct loans to manufacturers. These programs lowered financing barriers while exposing taxpayers to default and owners to business losses and gains.
+
+Money: DOE approved a $535M Solyndra guarantee in September 2009 and disbursed over $500M before bankruptcy in September 2011. The credit paper names Solyndra Fab 2, LLC as the wholly owned project borrower of Solyndra, Inc. Solyndra Fab 1, LLC was another subsidiary, described then as nonoperating. Tesla Motors, Inc. also received an about $465M ATVM loan in January 2010. Congress created ATVM in 2007, so Tesla's financing should not be relabeled as the same Recovery Act guarantee used for Solyndra.
+
+Oversight: DOE's inspector general found that Solyndra officials supplied inaccurate or misleading statements and omitted information relevant to loan decisions. DOE's due diligence also failed to resolve warning signs. Employees described general pressure to process guarantees, but the report does not identify a personal payment to Barack Obama or Energy Secretary Steven Chu. Its investigative assessment is distinct from a criminal conviction. Tesla provides a useful comparison: it repaid the entire ATVM loan with interest in May 2013, nine years early. Both firms received valuable government financing; their repayment outcomes differ sharply. The next Solyndra records are the executed restructuring and subordination agreements, bankruptcy distributions and final recovery ledger. Those establish which investor claims outranked the government and the final public loss. The guarantee ceiling alone cannot answer either question. The strongest comparison follows borrower identity, diligence, priority and recovery, rather than assuming every energy loan ended alike.
+
+---
+
+19. Affordable Care Act: subsidized premiums and insurer constraints
+
+Authority: The Affordable Care Act expanded coverage through public programs and subsidized private insurance. Marketplace premium tax credits helped eligible households buy coverage from private insurers. This increased the flow of premium dollars to insurers and payment for treatment to providers, while imposing rules on how much premium income could be retained for nonmedical uses.
+
+Money: HHS found that tax credits reduced premiums by an average 76% for eligible plan selectors in the 2014 federally facilitated marketplace analysis. This figure describes the studied subsidized group, not every insured person. Premium receipts also fund claims, administration and other expenses; they are not the same as insurer profit. Humana Inc. is an identifiable corporate participant. Its 2016 filing recorded a $583M reduction in premiums revenue from writing off commercial risk-corridor receivables. A booked receivable and a write-off are different from cash that the firm actually collected.
+
+Oversight: CMS's medical-loss-ratio standards generally require at least 80% of individual and small-group premium income, or 85% in large-group insurance, to support clinical care and quality improvement. Falling below the required standard triggers rebates. The remaining share includes administration and other costs as well as any profit; it is not an automatic 20% profit allowance. GAO reported roughly $1.1B in rebates for 2011 and $520M for 2012. These safeguards and the Humana write-off are relevant offsets when testing whether coverage expansion generated excessive private gains. They do not establish that every insurer lost money or that no firm benefited. The next comparison needs issuer-level subsidies, claims, rebates, net earnings and later risk-corridor recoveries, matched to subsidiaries and years. Records show public financing and consumer relief, but no personal transfer to Obama or HHS officials.
+
+---
+
+20. Deepwater Horizon: private extraction and public enforcement recoveries
+
+Authority: The 2010 Deepwater Horizon disaster linked private offshore oil production to public enforcement. The Obama administration and Gulf states pursued criminal penalties, civil damages and restoration payments. This event provides concrete evidence because several companies admitted offenses and settlements identify the legal entities.
+
+Money: DOJ announced a $20.8B global BP civil resolution in October 2015. It included a $5.5B Clean Water Act penalty plus interest, with 80% directed to Gulf restoration, and $8.1B in natural-resource damages that already included $1B committed to early restoration. These are multiyear obligations and components of a larger total, not separate figures to add repeatedly. BP Exploration and Production Inc. pleaded guilty in January 2013 to 14 criminal counts and received $4B in criminal fines and penalties.
+
+Oversight: Transocean's January 2013 agreements combined $400M in criminal penalties with a $1B civil settlement. The civil defendants included Transocean Ocean Holdings LLC, Transocean Offshore Deepwater Drilling Inc., Transocean Deepwater Inc. and Triton Asset Leasing GMBH. Halliburton Energy Services Inc. pleaded guilty in September 2013 to destroying evidence and received a $200,000 fine, the statutory maximum, plus probation. That fine is not Halliburton's entire spill-related cost. These receipts establish wrongdoing through guilty pleas rather than through corporate association alone. They also show a large money flow back from companies to enforcement, compensation and restoration. To complete the financial outcome, annual payment schedules should be reconciled with actual receipts, insurance recoveries and restoration expenditures. The records do not identify personal payments to Obama or Attorney General Eric Holder. The key map connects operating entities, admitted conduct, payment obligations and the public recipients.
+
+---
+
+21. Dodd-Frank and the 2018 rollback: supervision, risk and incentives
+
+Authority: Dodd-Frank imposed stronger post-crisis supervision in 2010. The 2018 law signed by Donald Trump then raised the general threshold for enhanced prudential standards from $50B to $250B of bank assets, with Federal Reserve discretion over firms between $100B and $250B. The Fed's 2019 tailoring rules implemented further distinctions. These thresholds measure coverage, not expenditure.
+
+Money: Lighter requirements can reduce compliance costs and constraints on bank activity, benefiting owners and managers while changing public exposure to failure. CBO estimated the 2018 bill would increase deficits by $671M over 2018–2027 and slightly increase a small probability of systemic failure or crisis. That estimate is not the eventual bill for the 2023 failures. The Fed's SVB review later concluded that the statutory and regulatory changes materially affected the requirements applicable to SVB Financial Group.
+
+Oversight: GAO found another persistent gap: as of January 2025, six regulators still had not finalized Dodd-Frank's Section 956 incentive-pay rules or guidelines, despite an April 2011 statutory deadline. The audit documents executive interests. Signature Bank Executive Chairman Scott Shay received $6,071,453 in total reported 2022 compensation, incl. stock-award valuation and other components rather than solely cash. That personal financial interest does not prove he or a legislator caused the failure for profit. The records do not establish payments to Trump, Obama, Christopher Dodd or Barney Frank. Completing that separate influence question requires lobbying contacts, drafting communications, ownership and post-public-service compensation records. The strongest pattern is repeated relaxation or delayed implementation of controls, followed by an official review showing why those controls mattered; bank management and supervision remain part of the causal account.
+
+---
+
+22. Libya intervention: military spending, frozen assets and oil exposure
+
+Authority: In 2011 the Obama administration joined military operations in Libya while using sanctions to control access to Libyan state assets. The White House said operations used existing Defense appropriations without a supplemental. A Senate report records the administration's contemporaneous $1.104B cost projection for March 19 through September 30. That projection is separate from oil revenue or frozen foreign property.
+
+Money: In December 2011 Treasury unblocked more than $30B of Libyan government, Central Bank of Libya and Libyan Arab Foreign Bank assets for access by Libyan authorities. Certain previously blocked Libyan Investment Authority and Libyan Africa Investment Portfolio funds remained frozen, as did designated Qadhafi-related property. Treasury also reported earlier releases exceeding $1.5B for fuel, social services, wounded people, civilian institutions and banking. Those were Libyan-owned assets, not U.S. appropriations paid to an American LLC.
+
+Oversight: Oil-company filings complicate a simple windfall story. Marathon Oil Corporation reported that production stopped in early 2011; limited Waha production resumed in the fourth quarter, but the firm made no hydrocarbon deliveries that quarter. Its year-end Libyan assets included about $756M of net plant and equipment and 239M barrels of oil-equivalent proved reserves. These assets are not realized profits. Marathon also reported that sales to the Libyan National Oil Company had represented 13% of its total 2010 revenue, establishing commercial access before the intervention. Needed records: oil-contract amendments, fuel-payment recipients, OFAC license schedules and actual weapons-replenishment orders. The reviewed evidence shows military expenditure, financial control and disrupted oil business. The records do not trace released Libyan funds to Obama, Hillary Clinton or Timothy Geithner.
+
+---
+
+23. Tax Cuts and Jobs Act of 2017
+
+The TCJA created an unusually clear path from a government decision to private financial benefit: it lowered taxes owed. The corporate rate fell from 35% to 21%, and eligible owners of pass-through businesses received a deduction of up to 20% of qualified business income. An LLC can sit in that second channel, but its name alone reveals neither its tax classification nor the owner's eligible income. The beneficiary unit is the taxable corporation or qualifying owner, not every entity carrying an LLC suffix.
+
+The budget receipt is the Joint Committee on Taxation's December 2017 analysis. Its conventional estimate put the ten-year revenue reduction at about $1.456T. JCT also modeled $451B of additional revenue from economic feedback and $66B of additional interest costs. Its projected average GDP-level increase was 0.7%. Those are contemporaneous forecasts with an explicit counterfactual; they are not a list of checks issued and should not be relabeled as observed corporate profit.
+
+Donald Trump belongs here as the signing president. Assigning him a personal dollar gain requires the next accounting step: taxable profits, ownership percentages, depreciation schedules, K-1s, and the taxes that would have been owed under the previous rules. The same standard applies to cabinet members, legislators, donors, and investors. This source bundle does not contain those calculations, so it adds no invented Trump-company payout.
+
+The pattern this case contributes is preferential tax treatment embedded in general law, with eligibility classes that can include the people who enact the law. That is materially different from an emergency contract, an unpaid loan, or diverted public cash. To test favoritism further, match the enacted provisions to dated ownership and lobbying records, then quantify the benefit using actual filings. The 2025 extension and modification of the business-tax structure is recorded also in EVT24.
+
+---
+
+24. Public Law 119-21: 2025 reconciliation and tax changes
+
+Public Law 119-21 extended a large part of the earlier tax structure and changed spending at the same time. Enacted on July 4, 2025, the law made the qualified-business-income deduction permanent and restored immediate deductions for qualifying domestic research expenditures. The financial channel is reduced tax liability for eligible owners and businesses, alongside changes in federal program payments and rescinded balances.
+
+The enacted-law score, rather than an earlier bill estimate, is the starting receipt. On July 21, 2025, CBO estimated roughly $4.5T less revenue and $1.1T less direct spending over FYs 2025–2034, producing about $3.4T of additional deficits.
+
+CBO's February 2026 update used a different treatment of economic feedback and financing costs. Appendix A, Table A-1 put the same 2025–2034 window at $3.115T of primary-deficit effects plus $1.123T of interest, or $4.238T altogether. Keeping the date and accounting basis attached prevents a misleading claim that two different estimates represent two separate transfers.
+
+The law also changes the current map of older programs. Energy-credit termination dates and rescinded loan-program balances belong in EVT30, because a 2022 authorization cannot be treated as a 2026 payment after those changes. There is no defensible single “LLC recipient list” for this law: eligibility operates through millions of returns and multiple appropriation channels.
+
+Donald Trump is identified as the signing decision-maker. Named personal gains require returns, business schedules and ownership records that this bundle has not retrieved. The established pattern is durable tax preference and selective program contraction, with measurable budget consequences. The remaining personal-interest test is whether a specific provision produced a calculable benefit for a decision-maker's specific holdings.
+
+---
+
+25. 2018–2020 trade retaliation and agricultural mitigation
+
+The trade-war agriculture case has two different money routes. USDA's Market Facilitation Program paid producers directly: GAO reported about $8.6B for the 2018 program and $14.4B for 2019, about $23B combined. These payments compensated agricultural losses associated with trade disruption. They are distinct from COVID-era farm support and from the food that USDA purchased from commercial suppliers.
+
+The second route was the Food Purchase and Distribution Program. USDA's Agricultural Marketing Service reports about $2.3B of purchases across FYs 2019 and 2020. Food moved into assistance programs, so both suppliers receiving sales revenue and households receiving food belong on the beneficiary map.
+
+The named-company receipt is a May 30, 2019 Senate Agriculture oversight letter. It reports nearly $62.5M of pork contracts awarded to JBS USA, identified as owned by Brazil's JBS S.A. It also reports a $240,000 Smithfield Foods contract and says USDA permitted Smithfield to terminate that contract at the firm's request. The letter quotes USDA's defense that purchases went to the lowest bidder. The JBS figure is therefore a dated contract claim, not a completed reconstruction of payment transactions; the Smithfield award should not be reported as fully paid.
+
+This creates a traceable sequence: trade action, export damage, compensating public expenditure, and commercial revenue for selected suppliers. The foreign-parent issue matters because a program described as helping American producers could also generate revenue for foreign-owned processors operating domestically.
+
+The strongest control finding is GAO's call for better risk-based compliance reviews, incl. high-value and first-time applicants. The missing receipt is the contract-level identity and disbursement ledger for the named vendors. No cited record assigns those revenues to Trump, Sonny Perdue or Ted McKinney personally.
+
+---
+
+26. 2025–2026 emergency tariffs, judicial invalidation and refunds
+
+This case now includes a court-ordered reversal, which substantially changes the financial story. On February 20, 2026, the Supreme Court held that the International Emergency Economic Powers Act did not authorize the challenged tariffs.
+
+CBP's October 5, 2026 notice estimated about $166B in IEEPA tariffs assessed from February 3, 2025 through February 24, 2026, covering more than 53M entry summaries. The notice describes assessments, so this ledger does not automatically label the whole amount collected cash or permanent revenue. The Court of International Trade then supervised implementation of refunds through CBP's CAPE process.
+
+The September 15 sworn declaration provides useful accounting stages. As of September 11, roughly $134.7B of potential and certified refunds had entered processing. About $122B of duties plus interest had been completed, certified and sent to Treasury for disbursement. Separately, 20,184 refunds totaling about $1.3B had not been transmitted because the importer or authorized designee had not provided ACH information.
+
+Learning Resources, Inc., Atmus Filtration, Inc., and Freestyle World Inc. appear as litigants, not automatically as recipients of the aggregate refund totals. Refunds reach importers under customs rules; a customer who previously absorbed a higher retail price is not necessarily the recipient.
+
+The established pattern is executive control over trade charges followed by successful judicial limitation and a large reverse flow. The next personal-interest test is specific: compare ownership disclosures with exemption decisions, duties actually paid, refunds and related-party transactions. The records here do not transform Treasury receipts into Trump's or a cabinet member's private income. Final settlement records and company-level pricing evidence would establish who ultimately retained the economic benefit.
+
+---
+
+27. USMCA: trade and worker remedies
+
+USMCA distributes benefits mainly through trade rules rather than federal checks. Entering into force on July 1, 2020, it changed the conditions for preferential market access, incl. automotive sourcing requirements. Companies can benefit from tariff preferences or increased demand for qualifying components, while other producers and consumers can bear additional costs.
+
+The U.S. International Trade Commission's 2025 study isolates the automotive rules of origin. Its model estimated a net gain of 5,085 U.S. automotive jobs in 2024 compared with its counterfactual. It estimated about $3.419B more revenue for U.S. parts production, $250.8M less for vehicle production, and a $33.33 increase in average vehicle prices. The economy-wide GDP and employment effects were below 0.01%.
+
+There is also a documented worker-benefit route. In July 2022, USTR reported a resolution at Panasonic Automotive Systems' Reynosa facility. The actions included recognizing the independent SNITIS union, offering reinstatement and backpay to 26 workers, and reimbursing unpaid wages. Records show the remedy and the offers; it does not give an aggregate cash total or show that every worker accepted reinstatement. Katherine Tai appears as the enforcing U.S. Trade Representative.
+
+Current status matters. Jamieson Greer's July 1, 2026 statement said the United States did not agree to renew the agreement in its existing form, while expressly stating that it remained in force. Nonextension at that review therefore cannot be described as immediate cancellation.
+
+The financial pattern is selective market access, sourcing incentives and enforcement leverage. A personal-interest allegation needs another link: a decision-maker's dated ownership, a firm-specific gain attributable to the rules, and evidence connecting that gain to the decision. This case also demonstrates why the map needs worker remedies and consumer costs alongside corporate beneficiaries.
+
+---
+
+28. Infrastructure Investment and Jobs Act and major construction contracts
+
+The infrastructure case follows a layered payment chain: Congress supplies authority, an agency commits funds, a public sponsor receives grants or loans, and contractors invoice for construction. GAO's 2026 review illustrates the differences. For EPA, Interior, NTIA and DOT, it identified about $574.7B of fiscal-year 2022–2025 IIJA authority, $434.2B obligated and $235.6B disbursed.
+
+The Hudson Tunnel Project supplies a named recipient example. FTA's December 2024 monitoring report put the estimated total project cost at $16.041B. Construction contracts worth $777M had been awarded, while $159M had been spent. The financing included a $6.88B federal grant agreement and $4.06B in RRIF loans for the local share. A repayable loan should not be counted as an equal-sized grant or as contractor profit.
+
+The public sponsor is the Gateway Development Commission. FTA identified the Schiavone/Dragados/Lane joint venture as the Palisades tunnel awardee. A November 2026 contractor statement identifies the members as SPC Construction Co. LLC, The Lane Construction Corporation and FlatironDragados, explaining the Schiavone name transition. That establishes a real public-sponsor-to-joint-venture connection and a verified LLC entry, while the executed JV agreement remains a useful missing record.
+
+The program also changed after the presidency changed. GAO documented executive-driven reviews, incl. approvals, modifications, cancellations and pending decisions. Its combined IIJA/IRA review figures cannot be presented as IIJA-only losses or cash recovered.
+
+The pattern is public capital spending converted into private contract revenue and public infrastructure. Testing misuse requires bid evaluations, contract changes, progress payments, delivery quality and ownership conflicts. These records identify the chain and funding stages; they do not establish a private payment to Biden or Trump.
+
+---
+
+29. CHIPS semiconductor awards and the 2025–2026 equity shift
+
+CHIPS connects federal industrial policy to identifiable private recipients. The January 2025 NIST award catalog names GlobalWafers America, LLC and MEMC LLC for a combined ceiling of $406M, HPI Federal LLC for up to $53M, and Samsung Austin Semiconductor, LLC for up to $4.745B. These are historical award ceilings, not proof that the full amounts reached corporate bank accounts or remained unchanged in 2026.
+
+GAO supplies the newer cash accounting. Its report body states that Commerce had disbursed $13.1B of $31.2B in direct awards as of April 2026. Intel accounted for $7.865B of those disbursements.
+
+The strongest control-change receipt concerns Intel. In August 2025, Commerce removed outstanding original project milestones and replaced them with an eligible-cost test equal to the award amount. Commerce considered the projects complete because the costs had already been incurred, and no longer required progress reports against the removed milestones. That is a change in contractual accountability, not proof that original construction and production milestones were physically completed.
+
+The agreement also provided the government 9.9% of Intel's outstanding shares, valued at $8.9B when negotiated. That belongs on the public-asset side of the ledger. It is neither an official's private holding nor realized sale proceeds. Separately, GAO reported cancellation of R&D awards representing about $7.8B and identified missing plans for meeting statutory requirements.
+
+The pattern is public support for selected companies, followed by a shift in conditions and public ownership. Further personal-interest records would be executed amendments, equity restrictions, dated official disclosures and divestiture records. The established finding is altered oversight and a concentrated payment channel; a private payoff to Trump or another official is not established in this bundle.
+
+---
+
+30. Inflation Reduction Act energy finance, tax credits and Medicare negotiation
+
+The IRA contains several financial systems that should not be collapsed into one “giveaway” total: energy tax credits, grants, repayable loans and Medicare price reductions. A named energy recipient is Holtec Palisades, LLC. DOE records a $1.52B loan closing in September 2024 for the nuclear-plant restart. A closed loan commitment is not evidence that all principal was drawn, and its repayment claim belongs on the government's asset ledger.
+
+The scale distinction is substantial. GAO reported $250B of original Energy Infrastructure Reinvestment loan authority but only one about $1.4B loan by September 30, 2024. Its updated record says the 2025 law rescinded nearly $9.6B in unobligated funds across four DOE lending programs. In January 2026, DOE announced revision, restructuring or elimination of over $83B in loans and conditional commitments.
+
+EPA accounting is similarly bounded. In a reviewed subset unaffected by terminations and litigation, GAO reported about $10.2B obligated and $686M expended as of March 2026. It found standard competitive-selection procedures. Other grants funded by $30B of appropriations had been terminated and were being challenged as of June 2026.
+
+Medicare supplies a reverse benefit channel: lower prices for the payer and patients. CMS estimated $6B in lower net drug costs if the first negotiated 2026 prices had applied in 2023, and projected $1.5B in patient savings for 2026. Those are estimates, not finalized 2026 accounting.
+
+Current rules also ended clean-vehicle credits for acquisitions after September 30, 2025, with separate transition tests. The pattern is selective finance followed by changes in eligibility and political control. Personal enrichment requires named ownership, loan decisions and actual distributions; these sources establish program recipients and safeguards, not a payment to either president.
+
+---
+
+31. 2023 regional-bank failures, asset sales and loss recovery
+
+The 2023 bank failures produced both protected depositors and private asset buyers. FDIC's annual report identifies First-Citizens Bank & Trust Company as SVB's assuming institution, Flagstar Bank, National Association for Signature, and JPMorgan Chase Bank, National Association for First Republic.
+
+The clearest LLC receipt is Signature's commercial-property venture. On December 14, 2023, Hancock JV Bidco L.L.C., indirectly controlled by Blackstone and other investors, paid $1.2B for 20% of SIG CRE 2023 Venture LLC. FDIC retained 80%. The venture held about $16.8B of loan principal and issued an about $6B purchase-money note to FDIC. Describing this as “Blackstone bought $16.8B for $1.2B” erases the retained public equity, financing claim and distinction between loan principal and market value.
+
+Recovery also belongs in the story. FDIC's December 2025 rule put the estimated cost of protecting SVB and Signature uninsured deposits at $16.7B as of September 30, 2025. It reported $12.7B already collected through six industry special-assessment installments. These are costs and recoveries of a defined systemic-risk intervention, not the total for all three bank failures.
+
+The strongest adverse finding arrived in November 2026. FDIC's inspector general documented missing reconciliations, incomplete valuation reviews, departures from guidance, weak supporting records and unreliable expense estimates. FDIC accepted five recommendations. These failures weaken confidence that the best available valuations informed the deals.
+
+That makes this a priority case for bid files, valuation assumptions, venture distributions and final recoveries. The identified private buyers are real, and the oversight failures are established. Whether specific assets were underpriced, and whether any official personally benefited, requires the unredacted transaction evidence and ownership trail.
+
+---
+
+32. Student-loan pause, forgiveness litigation and servicer oversight
+
+Student-loan policy moves money through household relief and contractor administration, which are separate accounts. GAO estimated about $102B in additional federal loan cost for pandemic relief from March 13, 2020 through April 30, 2022.
+
+The Supreme Court's June 30, 2023 ruling invalidated the broad HEROES Act forgiveness plan. Its description of roughly $430B in proposed balance cancellation cannot be counted as completed forgiveness or a cash payout. Current repayment programs also require separate treatment: Federal Student Aid says SAVE ended by court order in March 2026, with transition notices beginning July 1 and borrower-specific selection deadlines.
+
+The clearest contractor receipt concerns accountability. GAO reported that FSA stopped measuring servicer accuracy and call quality in February 2025 because of staffing capacity. FSA staff fell from 1,433 to 777 during the reported 2025 period. Before monitoring stopped, four of five servicers missed the accuracy standard in at least one assessed quarter, and about $850,000 had been withheld.
+
+Maximus Education LLC, doing business as Aidvantage, is a verified legal entity on Education's servicer list. The other servicing names include Edfinancial, Central Research, MOHELA and Nelnet. Their contract fees must be obtained from invoices and payment records; neither federal loan principal nor a large contract ceiling can substitute for actual company revenue.
+
+This case's strongest pattern is a payment-related performance check removed while contractors continued administering loans. Education disputed GAO's recommendation to restore the checks; GAO maintained that alternatives were insufficient. To quantify the resulting benefit, obtain company-level fees and forgone penalties, along with subsequent corrective actions. No cited record turns that control failure into a private payment to Trump or Biden.
+
+---
+
+33. Afghanistan withdrawal and the custody of central-bank reserves
+
+After the Taliban takeover, access to Afghanistan's central-bank reserves became a dispute over authority and custody. In September 2022, Treasury announced the Fund for the Afghan People, a Swiss foundation receiving $3.5B of Da Afghanistan Bank reserves. These were Afghan reserve assets, not a new U.S. defense appropriation and not the private property of the people administering the fund.
+
+The structure separates custody from decision-making. The account is at the Bank for International Settlements, which Treasury says does not approve disbursements. Trustees govern the foundation. The stated long-term goal is to return unused funds to DAB after conditions concerning independence, anti-money-laundering controls, assessment and monitoring are met.
+
+The money has accumulated. A board statement covering the June 16, 2026 meeting says the trustees approved the 2025 audited financial statements: financial assets were about $4.11B at year-end, roughly $170M above 2024. The foundation's later chart reports $4.225B at September 30, 2026. The chart includes realized and accrued investment revenues.
+
+The named governance chain includes Anwar ul-Haq Ahady, Shah Mohammed Mehrabi, Markus Leitner and Jonathan Greenstein. Executive secretary Guillaume Braidi publicly identifies a partnership at Poncet Turrettini. That affiliation is a concrete relationship to check through engagement contracts and fees, not evidence that the law firm owns the reserves.
+
+The June meeting also approved disbursement and conflict-of-interest policies. The unresolved accountability question is how these controls translated into distributions, service fees and decisions. This case contributes a custody-and-control pattern after intervention: who can release assets, under which conditions, and for whose measurable benefit. The next receipts are the full audited notes, disbursement register, fee contracts and board votes.
+
+---
+
+34. Ukraine aid, replenishment and frozen Russian assets
+
+Russia’s 2022 invasion triggered a U.S. response that sent weapons, supported Ukraine’s government and replenished American stocks. These are different money routes. The official FY2026 first-quarter snapshot records $187.7B appropriated for the wider response, $109.5B disbursed and $64.5B obligated but unpaid. The appropriation total is therefore not a single cash payment to Kyiv. The audit keeps the different destinations visible.
+
+Domestic recipients include Lockheed Martin and Raytheon/RTX. Their Javelin Joint Venture received a $1.02B base-period production award in May 2023, under a $7.2B ceiling covering American services and international customers. RTX later announced a $1.3B follow-on award. The documents establish additional weapons business; they do not assign the entire contract to Ukraine or identify that revenue as profit.
+
+Budget support followed a separate route through World Bank funds, with Deloitte Consulting LLP and KPMG providing oversight services. A March 2026 inspector-general report found nearly one-third of Deloitte deliverables late and none of six required KPMG audit reports delivered on time or at all at the audit cutoff. It also identified duplicate reimbursements for four displaced people and incomplete checks on recipients living abroad. Those findings expose specific control failures, not a measured loss equal to the whole aid budget.
+
+Treasury separately disbursed a $20B U.S. loan contribution in December 2024, within the G7’s $50B initiative, with repayment linked to earnings from immobilized Russian sovereign assets. The financial story is procurement demand, public support and control of asset income. The decisive follow-up is to match individual awards, invoices, recoveries and overdue audit reports; the cited records do not trace these payments into Biden’s or Trump’s personal accounts.
+
+---
+
+35. Israel aid and emergency arms-sale approvals
+
+U.S. policy after October 7, 2023 combined military aid, additional appropriations, arms deliveries and expedited approvals. The Congressional Research Service records $12.5B in FY2024 aid obligations to Israel: $6.8B in military assistance and $5.7B in missile-defense funding. These are obligations, not manufacturers’ profits.
+
+The money route often returns to U.S. industry through Foreign Military Financing and purchases of American systems. A notified F-15 aircraft package named Boeing as prime contractor, with an estimated value of $18.82B. A notification authorizes a possible sale; it does not show Boeing received the full amount. Lockheed Martin, RTX, General Dynamics and Caterpillar appear in other equipment categories documented by CRS.
+
+The shared mechanism is procedural. Antony Blinken used emergency authority in December 2023 for proposed tank-ammunition and artillery-related sales valued at $106.5M and $147.5M. Marco Rubio used the same statutory route in February 2025 and again in March and May 2026. That route permits the executive branch to bypass the normal congressional review waiting period. It makes the approval date, claimed emergency and eventual delivery record essential parts of the financial map.
+
+This sits within a longer financing relationship: the 2016 memorandum contemplated $38B over FYs 2019–2028, subject to Congress providing the funds. Annual appropriations, supplemental assistance and notified sales overlap, so adding them indiscriminately would inflate the total.
+
+The documented setup is public financing, executive approval and orders for identifiable suppliers. Its strongest audit targets are the gap between approved ceilings and actual payments, the use of emergency waivers, and enforcement of end-use conditions. The cited records identify those authorities and beneficiaries; they do not establish a payment from these arms sales into a president’s personal business.
+
+---
+
+36. Venezuelan oil revenues
+
+Venezuela supplies one of the clearest examples of political power controlling an oil-payment channel. On January 9, 2026, Trump issued Executive Order 14373, declaring an emergency over the risk that creditors could attach designated Venezuelan funds. It bars unauthorized transfers and judicial attachment of covered money derived from natural-resource sales or sales of diluents to Venezuela.
+
+The order defines these deposits as Venezuelan sovereign property held in U.S. custody. Treasury must follow the Secretary of State’s instructions on transfers and disbursements. That concentrates practical control over when protected funds can move, while expressly preserving Venezuelan ownership. The question is who directs and receives each payment.
+
+The commercial gate is OFAC licensing. General License 46E, effective September 28, 2026, authorizes covered oil and petrochemical activity and generally directs monetary payments owed to blocked parties into the protected funds or another account specified by Treasury. Local taxes and fees are treated separately. General License 50C names BP PLC, Chevron Corporation, Eni S.p.A., Établissements Maurel & Prom SA, Repsol S.A. and Shell PLC. These are corporate names, not LLCs.
+
+The financial advantage is access to a restricted market, with an executive-controlled route for the associated sovereign proceeds. Export reporting under GL46E identifies transaction parties, quantities, values, destinations and government payments. Those reports could connect legal permission to actual business.
+
+The missing receipt is a reconciled ledger: opening balances, sales, trading and transport fees, interest, State instructions and final distributions. The reviewed orders establish the control structure and eligible operators. They do not establish the account balance, the firms’ realized profit or a personal transfer to an American official. Those are separate transactions the map must trace.
+
+---
+
+37. DOGE savings and federal suppliers
+
+Trump’s 2025 restructuring initiative put DOGE teams into federal spending and staffing decisions. GAO documents Elon Musk as a White House special government employee and presidential adviser who led the overall effort, while Amy Gleason held the formal USDS administrator position. Musk left his White House role in May 2025. Those roles identify different responsibilities.
+
+The strongest receipt is the government’s own accounting audit. In August 2026, GAO found that DOGE’s roughly $110B of reported contract, grant and lease savings included unsupported or incorrect figures. One Defense Health Agency IT contract was credited with more than $1.7B in savings despite no termination, scope reduction, funding reduction or deobligation. GAO also found $77.8M in potential savings from deobligations in a selected 21-contract review; that sample cannot establish a program-wide net total.
+
+A separate trail concerns companies benefiting from federal purchasing. In April 2025, Space Exploration Technologies Corp. received a launch contract with anticipated value of $5.924B. United Launch Services LLC and Blue Origin LLC received related awards valued at about $5.366B and $2.386B. The official notice describes competitive procurement with four offers. These are expected values, not cash or personal income.
+
+NASA had also awarded SpaceX a potential $843M deorbit-vehicle contract in June 2024, before DOGE existed. Keeping that date prevents older business from being misattributed to the new initiative.
+
+The documented pattern is concentrated administrative influence alongside large private contracting interests, with serious weaknesses in public savings claims. To establish favoritism in a particular award, the missing records are recusals, conflict reviews, source-selection decisions and communications connecting the adviser to the award. The audit already supports challenging the savings arithmetic on its own terms.
+
+---
+
+38. Outside political money
+
+Two 2010 court decisions changed how private wealth could finance federal political influence. Citizens United removed restrictions on independent corporate and union election spending. SpeechNow then struck down limits on contributions to groups that make only independent expenditures. The FEC applied that framework in Advisory Opinion 2010-11 for Commonsense Ten. 
+
+The rules did not erase every boundary. Corporate donations directly to candidates remained prohibited, reporting requirements survived, and spending coordinated with a campaign falls under different rules. Super PACs and the independent-spending accounts of hybrid PACs can accept unlimited permitted contributions; foreign nationals and other prohibited sources remain restricted. Those distinctions define what an audit must test.
+
+The scale is visible in federal filings. America PAC reported $263,494,648.67 in receipts for its 2024 reporting period. The FEC’s March 2025 table records $559,289,966 in 2023–2024 receipts for FF PAC and $503,317,964 in independent expenditures. These are private political funds, not Treasury spending; adding receipts to expenditures would double-count money.
+
+Donor money enters a committee and pays for advertising, organizing, polling and consultants intended to influence elections. A committee can disclose a corporate or nonprofit donor without that entry necessarily revealing every person who financed the intermediary. Following ownership and upstream contributions therefore matters alongside the disclosed checks.
+
+Relevant entities include Citizens United, SpeechNow.org, Commonsense Ten, America PAC and FF PAC; they are not all LLCs. The useful follow-up is to match itemized donations, vendor payments, ownership and campaign relationships. This event changes the rules under which influence is financed. A further transaction must show whether an official action rewarded a donor or enriched an officeholder.
+
+---
+
+39. Post-election fundraising
+
+The post-2020 election campaign created a money trail separate from federal spending. The January 6 committee reported Trump and the Republican National Committee raised more than $250M after the election while soliciting support for election challenges. Its investigation found that the advertised “Official Election Defense Fund” was a marketing label rather than a separate actual fund. Donations moved through joint fundraising arrangements, campaign accounts and Save America.
+
+The committee named concrete payees: Hudson Digital LLC, Red State Partners LLC, Pericles LLC, Gabriel Strategies LLC and National Public Affairs, LLC. Reported payments included over $420,000 to Hudson Digital, $170,000 to Red State Partners, $352,700 to Pericles and $167,674 to Gabriel Strategies. Some links involved named corporate officers; others were FEC addresses associated with former officials. An address match alone does not establish ownership.
+
+Another found vendor was 2M Document Management & Imaging LLC. Investigators reported nearly $1M paid from a recount account during March–May 2021 actually funded document review concerning the House COVID subcommittee. That is a specific finding about the relationship between the stated account purpose and the service purchased.
+
+FEC records provide another view: Save America reported $109,290,510.18 in receipts during 2021–2022, incl. $108,035,602.57 in transfers from affiliated committees. Those figures cover a different period and entity from the $250M total and must not be added together.
+
+The mechanism is a claimed political emergency turning small donations into a durable political fund and payments to identifiable vendors. The committee’s findings are investigative conclusions, not a criminal verdict. The remaining financial questions concern the contracts, work delivered, ownership and ultimate distributions behind each LLC, alongside the allocation language donors actually saw.
+
+---
+
+40. Debt-limit confrontations, sequestration and shutdowns
+
+Debt-limit confrontations and government shutdowns deserve a financial check because a policy advertised as fiscal discipline can itself generate costs. In the 2011 confrontation, Congress and President Obama eventually enacted the Budget Control Act. GAO estimated that the delay in increasing the borrowing limit added about $1.3B to Treasury’s borrowing costs in fiscal 2011 alone. That is financing expense, not an found politician’s LLC payment.
+
+The subsequent sequestration process reduced federal budgetary resources. The original March 2013 order targeted $85.3B; final appropriations reduced the amount to $80.5B. GAO found reduced public services, delayed investment and disruptions across the agencies it reviewed. It also criticized the lack of publicly documented criteria for some exemptions. Budget cuts and immediate cash savings differ because payments occur on different schedules.
+
+The 2018–2019 shutdown under Trump supplies another measurable case. CBO estimated about $18B in delayed discretionary spending and a combined $11B reduction in economic output across the affected quarters. Much activity later rebounded, but roughly $3B in output was expected never to be recovered. Federal workers faced delayed pay; contractors and other businesses experienced lost or postponed business. These different measures cannot be added together.
+
+Unlike a no-bid award, this case does not produce a single recipient company to put at the end of the arrow. Its money story is increased financing costs, payment disruption and the distribution of economic losses. The receipts are Treasury borrowing data, stop-work records, contractor settlements and CBO’s estimation method.
+
+Not every harmful decision enriches an identifiable insider. Here, the records demonstrate costly bargaining and disrupted services. A personal-benefit allegation would require an additional transaction that these estimates do not supply.
+
+---
+
+41. Federal Reserve: access, authority and financial interests
+
+In November 1910, Senator Nelson Aldrich met secretly on Jekyll Island with bankers including Paul Warburg of Kuhn, Loeb & Co., Henry Davison of J.P. Morgan & Co. and Frank Vanderlip of National City Bank. They helped draft a plan to overhaul American banking after the Panic of 1907.
+
+What happened next is more revealing. Warburg wrote that he helped three New York business groups prepare a joint resolution while he knew the unpublished plan and could not tell his colleagues what it contained. The outline went public the day before the conference. Warburg then chaired the committee that reviewed the resolution. It called for copies to go to the president and every member of Congress.
+
+Congress rejected the Aldrich plan. The law Woodrow Wilson signed on December 23, 1913 put a public board in Washington, but member banks elected six of nine directors at each regional Reserve Bank. Warburg joined the first Federal Reserve Board. J.P. Morgan Jr. served on the first Federal Advisory Council's executive committee.
+
+On opening day, November 16, 1914, central reserve city banks needed $18 instead of $25 in reserves per $100 of demand deposits. That released $7 from the requirement, not $7 of profit. The Fed also reported lower borrowing rates.
+
+In 2008 the New York Fed consulted General Electric and other companies while designing an emergency financing program. GE chief Jeffrey Immelt sat on its board. The GE group later raised $16.1 billion through Commercial Paper Funding Facility LLC. The Fed's loans to the LLC were repaid.
+
+The recurring advantage is access. Some firms had a chance to shape proposals before the terms were final. GAO found no evidence that regional boards directly approved individual borrowers.
+
+---
+
+42. Jack Abramoff: lobbying fees and public corruption
+
+Michael Scanlon owned Capital Campaign Strategies LLC (CCS). Lobbyist Jack Abramoff directed tribal gaming clients to CCS for public-relations services. Both admitted concealing their financial arrangement from clients. DOJ's 2011 sentencing account reports about $39.5M in net profits for CCS and about $20M paid to Abramoff within that amount. The clients included tribes in Louisiana, Mississippi, Texas and Michigan.
+
+The connection to public authority is explicit: former Representative Robert Ney received benefits and agreed to official acts benefiting the lobbyists and their clients. Ney pleaded guilty in 2006 and was sentenced to 30 months. Former Interior Deputy Secretary J. Steven Griles pleaded guilty to obstructing the Senate investigation, a distinct offense.
+
+DOJ's 2008 sentencing account reports more than $23M in Abramoff's illicit receipts across his schemes, and $23,134,695 in ordered restitution. This supersedes treating the earlier approximate $25M plea figure as an exact final amount. Scanlon was ordered to pay $20,191,537 in restitution in 2011. Restitution obligations may overlap and are not proof of collections.
+
+---
+
+43. Enron and the Western electricity crisis
+
+The 2000–2001 Western power crisis combined shortages, inadequate infrastructure and flawed market rules. FERC found that market manipulation by Enron and other firms aggravated the harm. The agency reports $6.3B in monetary settlements across its crisis investigations, not a single Enron profit figure.
+
+California's attorney general announced a proposed $1.52B multistate Enron settlement in July 2005. The announced terms included $875M in unsecured bankruptcy claims, $47.5M in cash and a $600M subordinated penalty. Because Enron was insolvent, the face value was not the expected amount collected. The proposal required FERC and bankruptcy-court approval.
+
+Enron's corporate-accounting case is separate from the electricity market case. The SEC pursued CFO Andrew Fastow over conflicts and related-party accounting. Its 2004 settlement called for more than $23M in disgorgement, without admitting or denying the civil allegations; Fastow also entered a related criminal guilty plea. The evidence shows both deficient market design and insider financial conflicts, not a payment to a president. The SEC's 2002 complaint identifies LJM Cayman, L.P. and LJM2 Co-Investment, L.P. and describes a conflict waiver by Enron's board.
+
+---
+
+44. PPP and EIDL: emergency lending and fraud controls
+
+SBA distributed about $1.2T through PPP and COVID EIDL during the pandemic. The programs had distinct loan and forgiveness rules. In June 2023, SBA's inspector general estimated over $200B in potentially fraudulent funding (at least 17% of the disbursed total), and reported nearly $30B seized or returned through joint recovery efforts. A risk estimate is not an adjudicated loss or a finding against every borrower.
+
+GAO's April 2025 review found at least 3,096 defendants publicly charged across pandemic-relief programs through December 2024, and reported more than 650 civil settlements and judgments totaling over $500M. These figures span more programs than PPP and EIDL and cannot simply be added to the SBA estimate.
+
+The Louisiana comparison has a concrete docket lead. DOJ reported that Mya Carter and nine co-defendants were indicted May 7, 2026; twelve funded loans allegedly produced about $260,000 in losses, and further applications sought over $1M. The latter is attempted funding, not paid money. The cited announcement establishes charges, not convictions, and does not identify a connection to the detention contractors or state officials.
+
+---
+
+45. Opioid industry: Purdue, consulting and enforcement
+
+Purdue Pharma L.P. pleaded guilty in November 2020 to fraud and anti-kickback conspiracies involving prescription opioids. The court accepted the plea and sentenced Purdue on April 28, 2026. Its $3.544B criminal fine is to be assessed in bankruptcy; the $2B forfeiture permits up to $1.775B in conditional credits for public-benefit value. These are not equivalent to cash collected. DOJ's 2020 civil agreement separately included a $2.8B bankruptcy claim and $225M Sackler-family civil settlement.
+
+The consulting connection is specific. In December 2024 McKinsey & Company Inc. agreed to a $650M criminal-and-civil resolution regarding its Purdue work. DOJ describes more than $93M in fees paid by Purdue over 2004–2019, forming the forfeiture component. The resolution included allegations concerning McKinsey's concurrent FDA work and undisclosed conflicts. Those civil allegations must remain separate from the admitted corporate conduct and individual cases.
+
+The central issue is financial incentives conflicting with public-health regulation and patient safety. These records document corporate fees, admitted violations and penalties; the value of the bankruptcy estate and actual distributions to affected communities are different measures. They do not prove personal payments to FDA officials or a president.
+
+---
+
+46. LIBOR and foreign-exchange benchmark manipulation
+
+Benchmark exchange and interest rates affect prices throughout global finance. DOJ announced parent-level guilty pleas in May 2015 by Citicorp, JPMorgan Chase & Co., Barclays PLC and Royal Bank of Scotland plc for collusion in the FX market. The agreed criminal fines were $925M, $550M, $650M and $395M respectively: $2.52B combined.
+
+UBS AG separately agreed to a $203M criminal penalty and a guilty plea involving LIBOR and other benchmark rates after DOJ found its prior non-prosecution agreement had been breached. Barclays also agreed to an additional $60M criminal penalty concerning its earlier agreement. BNP Paribas USA Inc. later pleaded guilty in a separate currency-market conspiracy and agreed to a $90M fine in 2018.
+
+This is evidence of firms manipulating markets for financial advantage, not of every transaction being corrupt. Fines are penalties, not a calculation of trading profit, customer damages or government payments. Reconcile the civil and regulatory settlements by institution and event before adding totals. No named public official's financial receipt is established here.
+
+---
+
+47. Goldman Sachs and 1MDB sovereign funds
+
+1Malaysia Development Berhad was a Malaysian state-owned investment fund. Goldman Sachs underwrote roughly $6.5B in three bond transactions in 2012–2013. DOJ's 2020 resolution records admissions by The Goldman Sachs Group Inc. and Goldman Sachs (Malaysia) Sdn. Bhd. involving bribery of Malaysian and Abu Dhabi officials. The parent entered a deferred prosecution agreement; the Malaysian subsidiary pleaded guilty.
+
+DOJ's 2023 trial-based sentencing account reports about $600M in Goldman fees and revenues from the fund, more than $35M received by former managing director Roger Ng for his role, and more than $2.7B misappropriated by the conspirators. Ng was sentenced to ten years. Bond principal, corporate fees, diverted assets and personal receipts are separate and overlap.
+
+The 2020 coordinated resolution exceeded $2.9B across jurisdictions. It is a penalty/settlement figure, not a new transfer from the sovereign fund. The case supplies a documented public-asset-to-private-financial-benefit chain and actual bribery evidence. It does not establish that American elected officials shared the proceeds or that every Goldman government transaction was connected.
+
+---
+
+48. Duke Cunningham: defense-contract bribery
+
+Representative Randall 'Duke' Cunningham admitted accepting bribes and using his position to influence spending and contract decisions. DOJ's 2008 account names defense contractor Brent Wilkes, sentenced in 2008, and Mitchell Wade, who pleaded guilty and admitted more than $1M in improper payments to Cunningham as well as other corruption offenses. These are established official-act and financial links, rather than conclusions drawn from donations alone.
+
+Cunningham was sentenced in March 2006 to 100 months in prison; the judgment included $1,804,031.50 restitution and $1,851,508 forfeiture. The $2.4M minimum in admitted bribes is a different measure from those obligations. The restitution and forfeiture amounts must be reconciled with collections and possible overlap.
+
+President Trump granted Cunningham clemency in January 2021, expressly preserving the restitution and forfeiture obligations and requiring any unpaid balances to remain payable. This is a later exercise of executive authority; the grant did not establish a new defense contract or erase the historical plea. The evidence supports mapping contractor payments, specific official decisions, criminal accountability and subsequent clemency as separate dated events.
+
+---
+
+49. Mortgage-backed securities misconduct and settlements
+
+Mortgage-backed securities enforcement is distinct from the 2008 rescue programs. DOJ's November 2013 settlement with JPMorgan covered misleading representations connected to securities issued by JPMorgan, Bear Stearns and Washington Mutual before 2009. The $13B federal/state civil resolution included an acknowledgment of serious misrepresentations.
+
+Bank of America Corporation agreed to a $16.65B global resolution in August 2014 covering its own conduct and subsidiaries including Countrywide Financial Corporation and Merrill Lynch. It included a $5B civil penalty and $7B in consumer relief. Those components belong inside the total, not on top of it. DOJ also records a $7B Citigroup RMBS civil settlement.
+
+These cases show that commercial gains and public financial support can coexist with later accountability. The three announced amounts total $36.65B, but encompass penalties, claims and consumer relief rather than one cash recovery account. The settlements are not a measurement of the entire crisis loss or proof that officials personally received any of the money.
+
+---
+
+50. Medicare Advantage: public payments and private plans
+
+CMS pays private Medicare Advantage plans to cover beneficiaries, with risk adjustments reflecting expected health costs. MedPAC projects $615B in 2026 payments and $76B (14%) more than its estimate for comparable traditional Medicare beneficiaries. This is a modeled payment difference, not insurer profit; it includes effects of favorable selection and coding, and finances some supplemental benefits.
+
+Enforcement gives named, narrower examples. DOJ announced $117.7M in a civil resolution with Aetna Inc. in March 2026 and $556M with Kaiser Permanente affiliates in January, concerning allegations involving inaccurate or invalid diagnoses. The Villages Health System LLC agreed to a $541.5M settlement in August 2026 after self-disclosing related allegations. These are civil settlements, not findings that every claim or plan was fraudulent.
+
+The financial issue is whether public payment formulas and oversight sufficiently reflect the actual cost of care. The projected aggregate payment difference must not be added to settlements or treated as illegal profit. A recipient-level audit needs plan payments, medical costs, valid risk scores, rebates and repayments, along with dated ownership and conflict records.
+
+---
+
+51. Federal property, leasing and construction contracts
+
+Federal tenants generate rents and construction demand through public and private property arrangements. GAO's September 2026 report identifies about 1,500 GSA-owned properties and 7,300 leased locations. Federal property has been on GAO's high-risk list since 2003; estimated deferred repair needs across agencies rose from $170B to $370B from FY2017 to FY2024. The backlog is not a measure of stolen cash.
+
+There is a named corruption case within the property system. Former GSA contracting representative Lennie Lamont Miller pleaded guilty in January 2026 to conspiracies involving construction work directed to businesses owned by Christopher Brackins and James Tillman. DOJ's plea announcement describes more than $100,000 in cash and other benefits to Miller. He was sentenced to three years in September 2026. The construction firms are anonymized in the cited releases; their legal names cannot be inferred.
+
+This case joins oversight weaknesses in the property portfolio to an independently established contract-bribery example without implying that the entire lease market was corrupt. Property title, actual rents, subcontracts and corporate ownership are separate records. The proof needed for a particular private landlord is its signed lease and its dated beneficial owners, not a geographic or mailing-address match.
+
+---
+
+52. Congressional securities trading and disclosure
+
+The 2012 STOCK Act prohibits congressional use of nonpublic information from official positions for personal benefit. House ethics guidance requires reporting covered securities transactions above $1,000 by the earlier of 30 days after learning of the trade or 45 days after the trade. Disclosure does not itself determine whether a trade was improper.
+
+A proved insider-trading case involves Representative Christopher Collins, who was also an Innate Immunotherapeutics Ltd. board member. The information at issue came from his corporate board role, not a demonstrated congressional briefing. He pleaded guilty; DOJ reported a 26-month sentence and $200,000 fine in January 2020. SEC said Cameron Collins and Stephen Zarsky avoided more than $700,000 in combined losses and agreed to proposed disgorgement with interest of $634,299 and $159,880 respectively.
+
+President Trump subsequently pardoned Christopher Collins in December 2020. The historical conviction and separate civil proceedings remain distinct from clemency. For an official-interest audit, transaction dates, disclosed ranges, the relevant source of information and actual economic results matter more than timing alone. No inference of guilt follows from a politician holding a stock.
+
+---
+
+53. Offshore ownership: Panama Papers enforcement
+
+The Panama Papers exposed an international network of offshore service providers. Offshore companies, trusts and foundations can have lawful uses; their legal form or appearance in a leak does not establish criminal conduct. U.S. criminal cases offer more definite evidence for particular participants.
+
+Former U.S. taxpayer Harald Joachim von der Goltz and accountant Richard Gaffey pleaded guilty to offenses involving concealed offshore ownership and tax reporting, connected to Mossack Fonseca & Co. Von der Goltz was sentenced to 48 months in September 2020 and ordered to pay $5,373,609 forfeiture, $3,448,848 restitution and a $30,000 fine. Gaffey was sentenced to 39 months and ordered to pay the same stated forfeiture amount, $3,459,315 restitution and a $25,000 fine.
+
+The repeated forfeiture figure must not automatically be counted twice, and the legal orders do not establish full recovery. These proceedings show the importance of identifying beneficial ownership and actual financial reporting. A name in a separate leak or political relationship needs its own corroboration; this sample does not establish a comprehensive official offshore-asset roster.
+
+---
+
+54. The revolving door: Boeing and defense acquisition
+
+GAO found that 14 major contractors it examined employed 1,718 recent former Defense senior or acquisition officials in 2019. This count establishes a substantial labor-market connection, not a count of ethics violations. Post-government employment restrictions and ethics opinions define the relevant legal boundaries.
+
+A specific prohibited conflict is documented in DOJ's Boeing case. Darleen Druyun was a senior Air Force acquisition official before retiring in 2002. Boeing employed members of her family and offered her an executive role while she had responsibility for Boeing contracts. Druyun and Boeing CFO Michael Sears pleaded guilty to conflict-of-interest offenses; Druyun admitted the employment favors influenced contracting decisions.
+
+DOJ finalized a $615M Boeing resolution in June 2006 covering the Druyun matter and separate launch-contract allegations. That combined amount is not a calculation of Druyun's compensation or the value of one award. A large proposed procurement she handled was canceled. This establishes a concrete exchange between career opportunity and official decision-making, distinct from lawful subsequent employment.
+
+---
+
+55. Federal crop insurance: public risk and insurer earnings
+
+The Federal Crop Insurance Corporation and USDA's Risk Management Agency work with approved private insurers under reinsurance agreements. Farmers obtain coverage against agricultural losses; government subsidies help finance premiums, administration and risk-sharing. Private insurers can earn underwriting gains or incur losses.
+
+GAO reports a total federal crop-insurance cost of $17.3B in 2022, including about $3.7B in compensation to insurance companies: $2.2B in administrative/operating subsidies and $1.5B in underwriting gains. Between 2011 and 2022 the companies averaged a 16.8% return on retained premiums, versus GAO's 10.2% market-based benchmark. That comparison concerns underwriting returns, not whole-company net profit.
+
+Chubb's 2025 report identifies its U.S. crop business through Rain and Hail and its participation in the federal reinsurance program. The record establishes commercial participation, not that Chubb received the entire industry compensation. The accountability question is whether the program can provide comparable protection at lower public cost, after accounting for actual underwriting risk, expenses and benefits to growers.
+
+---
+
+56. Intelligence contractors and public financial visibility
+
+Congress appropriated $73.3B for the National Intelligence Program in FY2025, including supplements. ODNI disclosed the aggregate while withholding classified budget details. Its FY2027 request was $81.9B, a request rather than an enacted appropriation. Neither number identifies contractor payments or the separate military intelligence budget.
+
+Public financial statements supply recipient evidence within broader government contracting. Booz Allen Hamilton Holding Corporation reported about 98% of FY2024–2026 revenue from U.S. government contracts, including prime and subcontract work. This is all government business, not solely intelligence revenue.
+
+DOJ's 2023 $377,453,150 civil resolution with Booz Allen concerned allegations that unrelated commercial and international costs were billed to government contracts during roughly 2011–2021. It is a government-wide contracting case, not a finding limited to classified contracts. The agreement settled allegations rather than establishing criminal guilt. The useful comparison is the relationship between concentrated public demand, cost accountability and restricted access to transaction records.
+
+---
+
+57. Telecommunications surveillance and public reimbursement
+
+Federal law creates a commercial reimbursement channel for authorized communications-assistance services. The 2024 codification of 50 USC 1881a includes compensation to covered providers. This is a dated legal reference, not a claim about the current December 2026 authorization status or a description of surveillance techniques.
+
+In April 2015 Sprint Communications Inc. agreed to pay $15.5M to resolve False Claims Act allegations concerning costs charged to federal law-enforcement agencies for court-authorized assistance during 2007–2010. Sprint did not admit wrongdoing. The case identifies a specific accountability issue over whether expenses were reimbursable, separate from intelligence collection and its legality.
+
+A broader telecom procurement case involved Verizon Communications Inc. and MCI Communications Services Inc. (doing business as Verizon Business Services). DOJ reports Verizon paid $93,525,410.96 in 2011 to settle GSA government-wide voice and data contract billing allegations. It was not an intelligence-only contract. Separate statutory compensation, ordinary telecom procurement, oversight and remedies rather than assigning either payment to an undisclosed surveillance budget.
+
+---
+
+58. Defense financial audits: accountability and remediation
+
+DoD received a department-wide disclaimer of opinion for FY2025, its eighth year of full-scope audits. This means the auditor lacked adequate evidence to express an opinion, not that the reported asset value vanished. GAO describes 26 material weaknesses, down from 28 in FY2024, and 11 of 28 reporting entities with disclaimers. Those entities represented at least 43% of reported assets and 64% of budgetary resources.
+
+Progress is uneven. Eleven reporting entities sustained clean opinions in FY2024 and FY2025, including the Marine Corps. GAO reports that FY2024 components with clean opinions accounted for $1.8T in reported assets, mostly attributable to the Military Retirement Fund. Congress requires a clean DoD-wide opinion by the end of 2028.
+
+The broader federal FY2025 audit also lacked an overall opinion, with DoD problems among several causes. These records establish long-running accounting and internal-control deficiencies. They do not establish an amount of missing money equal to total assets or prove specific contractor fraud. To tie an audit problem to a private recipient, match the questioned transaction, contract, legal owner, invoice and recovery.
+
+---
+
+59. Foreign assistance: Pakistan reimbursements and Haiti reconstruction
+
+After 2001, U.S. Coalition Support Funds reimbursed partner governments for support costs. By May 2008 Pakistan had received about $5.56B, 81% of the $6.88B total. GAO found more than $2B of Pakistan claims paid without detail sufficient for an independent recalculation. This is deficient documentation, not a finding of $2B stolen. Reimbursements entered Pakistan's treasury and became sovereign funds.
+
+Civilian reconstruction follows a different channel. GAO reported that USAID allocated nearly $2.3B for Haiti reconstruction and development from FY2010–2020, with 95% obligated and 89% disbursed by September 2020. U.S.-based organizations implemented 269 of 440 activities; that is a count of projects, not their share of cash or profit.
+
+Earlier GAO review identified $170.6M allocated for power and port facilities supporting Haiti's Caracol Industrial Park and noted delays and sustainability concerns. These allocations sit within the broader assistance history. The comparison shows why recipient-government transfers, contractor implementation, delivered services and recoveries require different records. The cited audits do not identify personal gains for U.S. officials.
+
+---
+
+60. Multinational tax disputes and government revenue
+
+Multinational groups may report profits across several jurisdictions. The relevant distinction is lawful tax planning versus a disputed or adjudicated tax advantage; corporate subsidiaries alone do not show evasion. The financial records must distinguish proposed adjustments, tax actually owed, interest and cash paid.
+
+Microsoft's FY2026 annual report says the IRS issued proposed adjustments on September 26, 2023 for tax years 2004–2013, primarily involving intercompany transfer pricing, seeking $28.9B plus penalties and interest. Microsoft disagrees and is contesting the proposals. The same filing reports $21.188B of total income taxes paid net of refunds in FY2026. Those actual payments are distinct from the disputed historical assessment.
+
+A separate adjudicated case concerns Apple Sales International and Apple Operations Europe. On September 10, 2024 the EU Court of Justice confirmed the European Commission decision requiring Ireland to recover unlawful state aid, estimated at €13B, relating to 1991–2014 tax rulings. This is a final EU state-aid judgment, not a U.S. criminal tax conviction. Keep the euro amount separate from Microsoft’s contested dollar assessment.
+
+---
+
+61. Bird flu: Rumsfeld, Gilead and Roche
+
+Donald Rumsfeld resigned as chairman of Gilead Sciences in January 2001 to become George W. Bush's defense secretary, but retained a financial interest in the company.
+
+A March 8, 2004 Pentagon legal memorandum directly addressed that interest. Gilead received royalties from Roche's Tamiflu sales. Defense Department counsel advised Rumsfeld against official actions that would directly and predictably affect his Gilead interests. Delegation or divestiture were identified as alternatives.
+
+As governments expanded influenza preparedness and stockpiling, Gilead's reported Tamiflu royalties rose from $44.6M in 2004 to $161.6M in 2005, $364.6M in 2006 and $414.5M in 2007: $985.3M across four years.
+
+Gilead and Roche amended their licensing agreement in November 2005, eliminating a manufacturing-cost adjustment and retaining royalties ranging from 14% to 22% of annual worldwide net sales. The 2005 revenue included adjustments relating to earlier years.
+
+The documented connection is a serving defense secretary with retained financial interests in a company benefiting from government preparedness purchases. The remaining records needed are his stock transactions, actual realized gains and compliance with the conflict restrictions. Corporate royalty revenue is not his personal income.
+
+---
+
+62. H1N1: emergency purchasing and pharmaceutical revenue
+
+During the 2009 H1N1 influenza pandemic, the Obama administration and Congress mobilized emergency funding. GAO reported $6.15B available to HHS, of which approximately $4.17B had been spent by December 2010.
+
+About $1.72B financed vaccine production, purchases and associated supplies. The government purchased more than 190 million doses. Manufacturers included Sanofi Pasteur, Novartis, CSL, MedImmune LLC and ID Biomedical, whose vaccine was distributed by GSK.
+
+Roche and Gilead also benefited through their existing influenza-drug business. Gilead recognized Tamiflu royalties of $155.5M in 2008, $392.7M in 2009 and $386.5M in 2010. Its filings attributed the increase primarily to worldwide pandemic planning and purchasing.
+
+Some government vaccine purchase agreements were linked to WHO's pandemic declaration. The 2011 review committee recommended stronger transparency and conflict-of-interest procedures but found no evidence that commercial interests improperly influenced WHO's decisions.
+
+The financial mechanism involved public emergency appropriations, concentrated manufacturers, established licensing agreements and a major increase in purchasing. Individual contracts, inventory write-offs and executive disclosures are needed to establish the final distribution of those benefits.
+
+---
+
+63. HIV/AIDS: PEPFAR, procurement and contractor oversight
+
+George W. Bush announced the $15B President's Emergency Plan for AIDS Relief in 2003. He appointed Randall Tobias, formerly chairman and CEO of Eli Lilly and Company, as its first global AIDS coordinator.
+
+By January 2025, State Department records reported more than $110B invested through PEPFAR and estimated 26 million lives saved. This funding includes treatment, prevention, infrastructure and services, not solely pharmaceutical purchases.
+
+GAO identified $1.239B in antiretroviral purchases during FY2005–2011. Switching toward generic drugs generated estimated savings of $934M. Reported treatment costs per patient fell from about $1,053 to $339.
+
+In April 2015, USAID awarded Chemonics International Inc. a global health supply-chain contract with a $9.5B maximum ordering limit covering HIV/AIDS and other health programs. A 2021 inspector-general audit identified procurement-planning and performance-oversight weaknesses.
+
+In December 2024, Chemonics agreed to pay $3,119,582 to resolve False Claims Act allegations involving overbilling by its Nigerian subcontractor, Zenith Carex. Chemonics had disclosed the billing issue in 2020.
+
+This case connects pharmaceutical procurement, former industry leadership, concentrated contracting and a documented enforcement outcome. The full contract ceiling is not Chemonics' profit or exclusively PEPFAR spending.
+
+---
+
+64. Ebola: public research, licensing and improper reimbursements
+
+The 2014–2016 West African Ebola epidemic triggered substantial emergency spending. Congress allocated approximately $2.526B to USAID and the State Department. By July 2016, $1.477B had been obligated and $875M disbursed.
+
+GAO identified 21 reimbursements exceeding $60M that did not comply with appropriation requirements. USAID reversed improper reimbursements in August 2017 and subsequently introduced additional procedures.
+
+A separate commercial chain involved Ebola vaccine technology developed by the Public Health Agency of Canada. BioProtection Systems Corporation, a subsidiary of NewLink Genetics Corporation, held licensing rights.
+
+In November 2014, NewLink granted Merck Sharp & Dohme Corp. exclusive commercial rights under a licensing and development agreement. NewLink received $30M upfront in 2014 and another $20M milestone payment in 2015, with contractual rights to potential royalties.
+
+In June 2018, Merck replaced NewLink as prime contractor on related BARDA and Defense Threat Reduction Agency grants.
+
+The financial record establishes publicly developed technology passing through a private licensing chain, measurable corporate payments and continuing government development support. The USAID reimbursement failures are a separate accounting issue; they are not evidence that the licensing arrangement was fraudulent.
+
+---
+
+65. Zika: emergency funding and Moderna before COVID
+
+On September 29, 2016, President Obama signed approximately $1.1B in emergency Zika appropriations. Before passage, the administration redirected existing funding, including Ebola resources. USAID and State identified $215M in Ebola-account funds for reprogramming to international Zika activities.
+
+GAO reported that HHS had obligated nearly all $932M in its reviewed Zika supplemental funding by September 2017. By December 2017, approximately $195.5M had been disbursed. BARDA's $245M obligation was part of the HHS total.
+
+Moderna Inc.'s September 2016 BARDA agreement had a maximum value of $125.8M. By March 2020, three options had been exercised, providing $117.3M in available funding. Moderna reported $2.8M and $1.5M in recognized revenue under the agreement for the first quarters of 2020 and 2019, respectively.
+
+Sanofi Pasteur separately received a $43.2M funding commitment for development in 2016. In August 2017, BARDA curtailed support and Sanofi announced it would pause the project rather than pursue the planned license.
+
+This establishes government-backed commercial development years before COVID. The important financial comparison is between announced ceilings, funds committed, actual revenue, terminated projects and public research rights. The records do not show that every funded product generated a commercial return.
+
+---
+
+66. Mpox: Bavarian Nordic and recurring preparedness revenue
+
+WHO declared international public-health emergencies for mpox from July 2022 to May 2023 and from August 2024 to September 2025. These were emergency designations, not separate global influenza pandemics.
+
+On August 8, 2024, Bavarian Nordic A/S announced a $156.8M BARDA order. The company said $139.7M of the contract related to bulk product planned for manufacturing and invoicing in 2024, partly replacing inventory used during the 2022 outbreak. Replenishment also supported an existing U.S. preparedness contract.
+
+Bavarian Nordic's March 2026 results presentation reported Public Preparedness revenue of DKK 1.730B in 2022, DKK 5.027B in 2023, DKK 3.206B in 2024 and DKK 3.105B in 2025. The segment includes preparedness business beyond mpox alone.
+
+Management described a normal annual preparedness business of DKK 1.5–2B, with temporary increases associated with outbreaks. In March 2026 it reported roughly DKK 1.4B in orders already secured for 2026. Those are orders, not realized revenue.
+
+The financial mechanism is especially clear: emergency demand can draw down existing stocks and create subsequent replenishment contracts. A continuing preparedness market exists even after emergency designations end. The records establish commercial benefits, not improper influence over WHO's decisions.
+
+---
+
+67. SARS and MERS: research funding before COVID
+
+SARS emerged in 2002–2003 and MERS in 2012. Both generated research investment well before the COVID-19 pandemic. A 2020 study of public and philanthropic coronavirus research identified 445 awards totaling $533M between 2000 and 2019. SARS-related projects accounted for $359M of that total.
+
+The researchers found the largest pre-COVID funding year was 2004, at $158M. Their study covers identified awards, not every worldwide research expense or private company profit.
+
+In April 2018, Inovio Pharmaceuticals Inc. entered agreements with the Coalition for Epidemic Preparedness Innovations (CEPI) for MERS and Lassa fever vaccine development. CEPI agreed to fund up to $56M in combined costs over five years, conditional on milestones. Inovio reported $6.5M in upfront funding during 2018.
+
+The company and CEPI discontinued the two development programs in November 2022. Inovio's 2024 filing reported $1.6M received that year for final grant closeout, after $1.8M received in 2023. These were research-related payments, not sales from approved products.
+
+The financial chain is funder to developer, conditional milestones, research expense offsets and program termination. It demonstrates that preparedness financing predates emergencies, and that funding does not guarantee a marketable product or corporate profit.
+
+---
+
+68. Permanent preparedness: contracts between outbreaks
+
+U.S. preparedness financing expanded before the 2009 pandemic. GAO reported $5.683B in HHS pandemic-influenza appropriations for FY2006, including about $3.2B allocated to vaccines and $1.1B to antivirals.
+
+From FY2005 through March 2011, HHS and DoD awarded approximately $2.1B for alternative influenza vaccine technologies. HHS obligations included $274.8M to GlaxoSmithKline, $220.5M to Novartis Vaccines, $242.3M to DynPort Vaccine Company LLC working with Baxter International Inc., and $169.5M to MedImmune LLC. A separate Novartis facility contract was valued at $486.6M. Not all development programs continued.
+
+GAO later found nearly $5B in non-COVID stockpile purchasing obligations during FY2015–2021, alongside $6.1B obligated from COVID relief funds for stockpile supplies. Annual reviews to guide purchases were not completed for FY2020–2022; later reviews initially failed to meet most statutory requirements.
+
+HHS subsequently updated its review procedures in June 2024, and GAO marked related recommendations implemented.
+
+The mechanism is recurring public investment in research, manufacturing capacity, inventory and replacement. Long-running commercial relationships can be valuable without any new outbreak. A proper audit must track actual payments, deliveries, contract cancellations, costs and oversight rather than infer misconduct from preparedness spending itself.
+
+---
+
+69. Climate financing: Greenhouse Gas Reduction Fund
+
+The 2022 Inflation Reduction Act established the $27B Greenhouse Gas Reduction Fund. In 2024, EPA selected eight nonprofit financing organizations for $20B under two programs. Climate United Fund was selected for $6.97B, Coalition for Green Capital for $5B and Power Forward Communities for $2B.
+
+Power Forward's coalition included Enterprise Community Partners, LISC, Rewiring America, Habitat for Humanity and United Way. Its CEO Tim Mayopoulos previously headed Fannie Mae. Treasury used Citibank, N.A. as financial agent. The arrangement was intended to fund eligible downstream projects, not provide unrestricted income to the nonprofits.
+
+In March 2025, EPA terminated the eight grants. The new administration alleged conflicts and weak controls, citing former government officials in leadership roles and questions about recipient capacity. Those allegations are not adjudicated findings. Congress repealed the authorizing provision in July 2025.
+
+On August 4, 2026, the D.C. Circuit affirmed a preliminary injunction against the terminations. EPA and Citibank petitioned the Supreme Court in November (26-589 and 26-594). Responses were due December 15, 2026; neither petition had been decided as of December 10. Grant values are not personal profits. The missing links are actual disbursements, downstream awards, compensation and selection records.
+
+---
+
+70. Carbon capture: cost overruns and tax-credit oversight
+
+GAO reported in December 2021 that DOE had invested $1.1B in 11 carbon-capture demonstration projects since 2009. Seven of the eight coal projects were not built, largely because of deteriorating economic conditions.
+
+GAO found that senior management directed staff to bypass some financial controls for struggling projects. DOE spent almost $300M more than originally planned on four facilities that were never built.
+
+Section 45Q offers a tax credit for qualifying carbon capture and storage or use. Congress created it in 2008 and subsequently expanded it, including in the 2022 Inflation Reduction Act and 2025 reconciliation law. GAO's August 2026 report found claims had more than tripled from 2019 to 2023. No agency was specifically tasked with evaluating the credit's results and the law lacked clear evaluation goals.
+
+The audit should track each award and credit recipient, completed facilities, verified performance and realized tax benefits. The documented management failures are separate from the scientific evidence for human-caused climate change.
+
+---
+
+71. Planned Parenthood: healthcare funding and campaign finance
+
+GAO reported that Planned Parenthood affiliates received about $148M in HHS grants and cooperative agreements and $1.54B in Medicare, Medicaid and CHIP payments during 2019–2021. Affiliates also received 44 PPP loans totaling about $89M; the entire amount including accrued interest was forgiven.
+
+These totals cover eligible healthcare services and organizational support, not exclusively abortion. Federal appropriations generally restrict federal abortion funding to the rape, incest and life-endangerment exceptions. States may use their own revenues for other lawful coverage.
+
+Planned Parenthood Votes (FEC C00489799), a separate independent-expenditure committee, reported $19,457,685.84 in receipts and $21,625,252.94 in spending for 2023–2024, including $4,102,970.87 in independent expenditures.
+
+The relevant audit is whether funds were properly separated among service providers and political entities. The public reimbursements and private political contributions are distinct; their coexistence does not establish an unlawful transfer.
+
+---
+
+72. Anti-abortion programs: public service funding and PACs
+
+GAO's March 2026 report found at least $34M in direct HHS obligations to 16 crisis pregnancy centers in FY2018–2024. GAO could not determine the full total because the centers were difficult to identify in spending data.
+
+Texas's December 2026 Thriving Texas Families report lists $99,210,378 in grant awards and $89,040,176 in FY2026 expenditures. Texas Pregnancy Care Network accounted for $59,393,663 of expenditures. Texas had 25 agreements with 22 providers and hired Elite Research LLC to conduct an impact evaluation. The program reported serving 157,663 distinct clients.
+
+Women Speak Out PAC (FEC C00530766), a separate anti-abortion political committee, reported $11,938,802.40 in receipts and $12,600,289.61 in spending for 2023–2024. Independent expenditures accounted for $7,003,104.
+
+These figures establish substantial service funding and political spending on this side of the debate too. They do not show that Texas grant money funded the PAC. The audit should test provider contracts, outcomes, compensation and actual inter-entity payments.
+
+---
+
+73. Abortion-related foreign aid eligibility
+
+The Reagan administration introduced the Mexico City Policy in 1984. Later administrations repeatedly reversed or reinstated it. In 2017, the Trump administration extended restrictions on foreign nonprofit eligibility to broader global-health assistance.
+
+GAO found that as of September 30, 2018, the policy affected over 1,300 awards representing approximately $12B in planned funding. About two-thirds supported HIV/AIDS assistance. Seven prime awards and 47 subawards were declined, with $153.264M remaining in estimated funding not obligated.
+
+Marie Stopes International and the international Planned Parenthood organization accounted for roughly $79M in planned funding that was not obligated. The award values were not sums already paid to the organizations.
+
+This is a specific mechanism by which executive policy changes eligible recipients while underlying assistance appropriations can remain. The next step is to identify replacement awards and actual service delivery. The GAO report does not establish political favoritism or personal enrichment from those reallocations.
+
+---
+
+74. Energy subsidies across technologies and administrations
+
+EIA estimated $183.309B of energy-specific federal financial interventions and subsidies across FY2016–2022, measured in constant 2022 dollars. Approximately $129.099B consisted of tax expenditures, $42.847B direct expenditures, $11.197B research and development, and $166M loan-guarantee subsidy cost.
+
+Renewables accounted for about 46% of the measured total, and energy end uses about 35%. Renewable support rose from $7.4B in FY2016 to $15.6B in FY2022. Natural gas and petroleum tax provisions produced net revenue in 2016 and 2017 but became a $2.1B net tax expenditure in FY2022.
+
+The comparison is not comprehensive: EIA excludes state and local subsidies and measures only specified energy-related federal interventions with identifiable budget effects. The remaining percentage is not exclusively fossil fuels.
+
+Tax benefits, grants, household energy assistance and loan subsidy costs are different mechanisms. A recipient-level audit must match tax provisions and actual awards to company ownership, lobbying and financial statements.
+
+---
+
+75. Affordable housing: tax-credit oversight and Florida fraud
+
+The Low-Income Housing Tax Credit was created in 1986. GAO estimated $8B of forgone federal revenue in 2014. State housing finance agencies allocate credits to qualified projects, allowing developers to raise private investment.
+
+GAO's 2018 audit identified inconsistent cost data and oversight weaknesses. As of August 2026, IRS had not implemented several recommendations intended to improve cost verification, standardized data and review of syndication expenses.
+
+A Florida prosecution supplies a concrete case. Carlisle Development Group and Biscayne Housing Group executives and associated contractors were involved in inflated project costs and kickbacks. DOJ's December 2016 sentencing announcement describes a $36M fraud case and reported recovery of more than $22M by that date.
+
+This demonstrates misconduct within specific housing projects, alongside a broader documented oversight gap. It does not establish that all affordable housing programs are fraudulent. Compare project-level credits, authorized fees, real construction costs and amounts recovered.
+
+---
+
+76. Education choice: charter school finance and enforcement
+
+Public charter schools are distinct from private-school vouchers. Their funding can flow through education management entities, creating a need to verify enrollment, services and related-party spending.
+
+California's State Controller reported in September 2023 that the A3 Education network of online charter schools, operated by Sean McManus and Jason Schrock, brought in roughly $400M in revenue over several years. The operators agreed in criminal plea arrangements to surrender remaining cash and assets; the Controller reported at least $215M expected to return to the state.
+
+A separate Indiana case reached a jury verdict on November 10, 2026. Former online charter-school director Phillip Holden was convicted in a scheme involving more than $60M in state education funding. Founder Thomas Stoughton had pleaded guilty before trial. The schools were Indiana Virtual School and Indiana Virtual Pathways Academy.
+
+These are proven failures involving named operators, not estimates of all charter or voucher spending. The public funding mechanism needs independent service verification, related-party oversight and final recovery accounting.
+
+---
+
+77. Carbon credits: CQC Impact Investors LLC
+
+Voluntary carbon credit markets allow private developers to earn revenue from projects credited with emissions reductions. Their value depends on the reliability of project measurements and certification.
+
+In October 2024, the SEC announced an enforcement settlement with CQC Impact Investors LLC, known as C-Quest. The company admitted facts concerning manipulated carbon-credit data and misleading statements to institutional investors. The SEC described a $250M securities offering fraud and entered a cease-and-desist order.
+
+DOJ separately announced that it declined prosecution of CQC itself after voluntary disclosure, cooperation, remediation and an agreement to cancel or void credits. This corporate decision is distinct from criminal charges brought against individuals in 2024.
+
+The records demonstrate a specific private-market integrity failure, not a finding against climate science or all carbon credits. The offering amount is not a measure of federal grant money or verified investor losses. Follow final court outcomes, cancelled credits and actual restitution.
+
+---
+
+78. Faith-based social services and grant accountability
+
+Under the Bush administration's Faith-Based and Community Initiative, GAO found more than $500M in competitive grants across reviewed programs between FY2002 and FY2005. These programs supported both religious and nonreligious community organizations; some used intermediaries. The aggregate was not exclusively church funding.
+
+GAO recommended improvements in monitoring compliance with safeguards and assessing performance. One recommendation concerning audit guidance was eventually closed without implementation.
+
+A separate enforcement example involved Castle Cares Community Ministry Inc., operating as The Warrior's Refuge. DOJ reported that it received about $1.3M from Veterans Affairs and $500,000 from Labor in connection with 2020 applications. Its former executive director Clifford Wayne Robertson admitted misappropriating grant funds, with a loss of $180,216.96 for unprovided counseling services. He was sentenced to 42 months in December 2025.
+
+Religious status alone proves nothing about compliance. The case supports applying the same grant-accounting, service-delivery and conflict checks to all recipients.
+
+---
+
+79. Broadband subsidies and overlapping funding programs
+
+GAO identified more than 133 federal broadband-related funding programs across 15 agencies in its 2023 testimony. Twenty-five had broadband as their main purpose. The agency warned of fragmentation and overlapping objectives.
+
+The Infrastructure Investment and Jobs Act created the Broadband Equity, Access, and Deployment program with over $42B in funding. In August 2026, GAO reported that all nine deployment programs it reviewed had begun distributing funding as of February 2026; it recommended improving the targeting of underserved areas and assessing sustainability.
+
+A separate school-connectivity case provides an established enforcement example. In January 2026, school consultant Richard Bernstein pleaded guilty to a kickback conspiracy involving the E-Rate and Emergency Connectivity Fund programs. DOJ reported more than $100,000 in kickbacks received by his consulting business and an agreement to forfeit $137,576.64.
+
+That prosecution is not a BEAD fraud case. It illustrates why recipient-level cost, award and related-party records are necessary when evaluating overlapping internet-access subsidies.
+
+---
+
+80. FirstEnergy: political nonprofits and the Ohio nuclear bailout
+
+In 2019, Ohio enacted House Bill 6, providing approximately $1B in nuclear-power subsidies benefiting FirstEnergy-related interests.
+
+FirstEnergy Corp. subsequently admitted conspiring to pay public officials in exchange for favorable official actions. Its July 2021 deferred prosecution agreement required a $230M monetary penalty.
+
+The federal investigation identified approximately $60M in payments routed through Generation Now, a 501(c)(4) nonprofit controlled for the benefit of Ohio House Speaker Larry Householder.
+
+Funds supported political campaigns, efforts to preserve the legislation and personal expenditures. Householder and former Ohio Republican Party chairman Mathew Borges were convicted in March 2023.
+
+Borges created 17 Consulting Group LLC and agreed to route $1.62M through it. DOJ reported that he paid himself $360,000 from the proceeds.
+
+Householder received a 20-year prison sentence and Borges received five years in June 2023.
+
+This case establishes a documented financial connection between corporate interests, a nonprofit intermediary, an LLC, political power and favorable legislation. The corporate agreement, individual convictions and public subsidy are separate accounting and legal events.
+
+---
+
+81. Renewable fuel subsidies: the Washakie fraud
+
+Federal renewable-fuel incentives included refundable tax credits intended to encourage alternative fuel production.
+
+Between 2010 and 2018, individuals associated with Washakie Renewable Energy fraudulently claimed more than $1B in renewable-fuel tax credits. DOJ established that the IRS paid more than $511M to the Utah-based company, owned by Jacob and Isaiah Kingston.
+
+Following criminal proceedings, five participants were sentenced in April 2023. Jacob Kingston received 18 years, Isaiah Kingston 12 years and businessman Lev Dermen 40 years.
+
+The distinction between the amount fraudulently claimed and the amount actually paid is essential: the $1B and $511M figures are not separate losses that can be added together.
+
+This case demonstrates how a legitimate environmental subsidy can become the subject of substantial fraud when financial claims are not adequately verified.
+
+The relevant follow-up records are corporate ownership histories, judgments, forfeiture collections and the effectiveness of subsequent IRS controls. The convictions establish wrongdoing in this particular program, not fraud throughout the renewable-energy industry.
+
+---
+
+82. Homelessness spending: measurement gaps and named fraud
+
+California's April 2024 audit reported that the state allocated nearly $24B for homelessness and housing from FY2018–19 through FY2022–23. The statewide council had not consistently updated spending and outcome information, limiting oversight.
+
+Of five reviewed programs, the auditor found Homekey and CalWORKs Housing Support appeared cost-effective. The other three could not be fully assessed because outcome data were insufficient. The $24B is an allocation estimate, not missing money.
+
+A separate Virginia case provides an adjudicated example. RVA Sister's Keeper received more than $995,000 from HUD and the City of Richmond to operate a shelter. Director Kia A. Player was sentenced in February 2026 to three years for wire fraud involving funds designated for the shelter.
+
+These cases illustrate two different issues: incomplete system-level performance measurement and proven wrongdoing by a particular operator. The evidence does not show that California's entire allocation was misused or that homelessness services are inherently ineffective.
+
+---
+
+83. Child nutrition: Feeding Our Future
+
+Federal child nutrition programs finance meals for eligible children through state agencies and sponsoring organizations. During the pandemic, Feeding Our Future participated as a nonprofit sponsor in Minnesota.
+
+DOJ described a $250M fraud scheme involving sites under the sponsor. A federal jury convicted founder Aimee Bock and former Safari Restaurant co-owner Salim Said in 2025. Bock was sentenced to 500 months in May 2026; Said was sentenced to 360 months in October 2026.
+
+The criminal cases establish misuse of public funding by specific people and businesses. Other participants were convicted or pleaded guilty in separate proceedings. The $250M scheme estimate is not a separate loss for each defendant.
+
+The relevant comparison is between grant-program design, sponsor supervision, documented service provision and enforcement recovery. The convictions do not establish wrongdoing by all meal providers or by public officials who approved the underlying nutrition program.
+
+---
+
+84. Border construction: emergency authority and contract competition
+
+Following the February 2019 national emergency declaration, the U.S. Army Corps of Engineers received Department of Defense and other funding for southern border construction.
+
+GAO reported $10.7B in Corps obligations supporting border barrier efforts during FY2018–2020, almost entirely on construction contracts. The Corps awarded $4.3B in noncompetitive contracts. GAO also found that several contracts began before terms and costs were finalized, raising the risk of higher costs.
+
+A January 2021 proclamation paused work to the extent permitted by law. GAO later concluded that DHS's implementation of the pause and continuing obligations did not violate the Impoundment Control Act in its reviewed period. The change in policy created a separate closeout and completion accounting question.
+
+The financial issue is emergency procurement, competition, actual payments and completion, not a determination that every noncompetitive award was unlawful. Trace award recipients, beneficial ownership, modifications, termination costs and final delivery records.
+
+---
+
+85. Asset forfeiture: institutional financial incentives
+
+The Justice Assets Forfeiture Fund was established in 1984. Federal forfeiture proceeds can support authorized law-enforcement expenses, victim compensation and payments to cooperating agencies. This includes both civil and criminal forfeiture activity.
+
+DOJ reported $2.287B in FY2025 fund receipts, $1.991B in expenses including transfers, $540M in equitable sharing and $378M in payments to victims and other third parties. These measures overlap: sharing and compensation are expenditure components.
+
+DOJ's inspector general issued a February 2026 financial-statement audit with seven recommendations, including improvements to expense-control monitoring and risk assessment.
+
+The structure creates an institutional financial incentive because participating agencies may receive forfeiture proceeds. That does not establish that a particular seizure was improper or that proceeds were paid personally to officers. A financial audit should distinguish final forfeitures from seizures, legal authorization, returned property, recipient budgets and documented spending.
+
+---
+
+86. Clean-energy grant cancellations: oversight of reversals
+
+DOE established the Office of Clean Energy Demonstrations in December 2021 to manage approximately $27B appropriated under the infrastructure law. By May 2025, it had committed about $18B to 104 projects covering multiple technologies.
+
+After a change in administration, a May 2025 review led to termination of 35 projects valued at approximately $6.4B. GAO's December 8, 2026 audit found DOE did not fully document its reasons, complicating review and accountability.
+
+By September 2026, 24 awardees had pursued administrative appeals. Thirteen projects remained under consideration and DOE had reinstated five previously terminated projects.
+
+Terminated award values are not necessarily actual savings: spending already incurred, cancellation costs, reinstatements and future obligations require separate accounting. This case applies the same evidentiary standard to cancelling subsidies as to awarding them.
+
+The documented issue is insufficient review documentation, not a conclusion that the original grants were all proper or that every termination was improper. Obtain award-level decisions, appealed outcomes, net costs and actual savings.
+
+---
+
+87. Public pension funds: political influence and investment fees
+
+Public pension funds invest billions of dollars through private asset managers, creating valuable opportunities for investment partnerships, consultants and placement agents.
+
+In November 2010, the SEC charged former Quadrangle Group principal Steven Rattner with participating in a pay-to-play scheme involving the New York State Common Retirement Fund.
+
+The SEC alleged that Quadrangle paid more than $1M in sham placement fees to Henry Morris, a political adviser and fundraiser for former State Comptroller Alan Hevesi. Rattner also allegedly arranged a $50,000 campaign contribution to Hevesi.
+
+Approximately one month later, the pension fund increased its investment with Quadrangle from $100M to $150M. The SEC estimated Rattner's personal share of the resulting management fees at approximately $3M.
+
+Rattner agreed to pay $6.2M and accept a temporary securities-industry restriction without admitting or denying the SEC's allegations.
+
+The financial mechanism connects public retirement assets, political fundraising, private investment partnerships and management fees. The $150M investment was not itself a payment to Rattner; his alleged personal benefit arose through his partnership interest.
+
+---
+
+88. Municipal bond investments: Wall Street bid-rigging
+
+State and local governments frequently issue bonds to finance public projects. Financial institutions can earn additional revenue by managing bond proceeds before the money is spent.
+
+Federal investigations established anticompetitive conduct involving municipal investment contracts. Employees of major financial institutions manipulated competitive bidding, depriving public entities of fair competition.
+
+In 2011, UBS AG agreed to pay $160M, JPMorgan Chase & Co. $228M and Wachovia Bank N.A. $148M through coordinated federal and state resolutions.
+
+GE Funding Capital Market Services Inc. separately agreed to pay $70M and accepted responsibility for anticompetitive conduct by former traders. Bank of America agreed to a separate $137.3M resolution.
+
+The five announced resolutions totaled $743.3M, encompassing penalties, restitution and disgorgement. These are agreed amounts, not exclusively recovered corporate profits.
+
+This case demonstrates that financial institutions can benefit not only from financing government debt but also from managing the proceeds of that debt.
+
+The audit should distinguish bond principal, underwriting fees, investment-management income, losses attributable to misconduct and actual recoveries.
+
+---
+
+89. Opportunity Zones: private investment and tax incentives
+
+The 2017 Tax Cuts and Jobs Act created Opportunity Zones to encourage investment in economically distressed communities.
+
+Eligible investors can receive tax benefits through Qualified Opportunity Funds. These investment vehicles can hold real estate and other qualifying assets, creating opportunities for developers, investment managers and property-owning partnerships.
+
+GAO reported in August 2026 that Qualified Opportunity Funds held more than $108B in assets at the end of 2024. The original program encompassed nearly 9,000 designated census tracts containing approximately 10% of the U.S. population.
+
+GAO found that investment appeared concentrated in urban real estate development. Most states lacked sufficient information to determine the program's overall community benefits.
+
+The 2025 reconciliation law made the incentive permanent, modified eligibility requirements and introduced additional rural investment incentives and reporting requirements.
+
+The financial mechanism is reduced tax liability rather than direct government spending. The $108B represents fund assets, not the public cost of the tax incentive.
+
+The remaining investigation should identify fund owners, development partnerships, realized tax benefits, property appreciation and the economic outcomes experienced by existing residents.
+
+---
+
+90. Professional sports stadiums: private businesses and public subsidies
+
+Professional sports franchises can benefit from publicly financed construction, infrastructure and tax-exempt municipal bonds.
+
+A 2016 Brookings study examined 45 stadiums constructed or substantially renovated since 2000. It estimated that federal tax exemptions generated approximately $3.2B in stadium financing subsidies and $3.7B in total forgone federal revenue, using a 3% discount rate.
+
+The new Yankee Stadium illustrates the arrangement. Its estimated $2.5B construction cost included approximately $1.7B financed through tax-exempt municipal bonds issued by New York City.
+
+The researchers estimated a $431M federal subsidy benefiting stadium financing and an additional $61M tax benefit accruing to bondholders.
+
+These are estimated economic benefits rather than direct federal checks to team owners. They also exclude other potential state and local subsidies.
+
+The financial chain includes public authorities, private franchises, construction contractors, bond underwriters and investors. The decisive records are lease agreements, ownership structures, construction payments, tax provisions and independently measured economic benefits to the host communities.
+
+---
+
+91. Tobacco settlements: public health and bond financing
+
+The 1998 Master Settlement Agreement required participating tobacco companies to make continuing payments to 46 states following litigation over tobacco-related healthcare costs.
+
+GAO reported that the states received approximately $52.6B during FY2000–2005. Of that amount, $36.5B came directly from tobacco companies, while approximately $16B represented advance proceeds from bonds issued by 15 states against future settlement revenue.
+
+Annual tobacco-company payments depend partly on cigarette sales volumes, inflation and market-share adjustments.
+
+The agreement did not require states to spend the proceeds exclusively on tobacco prevention or treatment. GAO reported that states allocated approximately $16.8B to healthcare and $12.8B toward budget shortfalls or deficit reduction.
+
+Securitization converted future settlement receipts into immediate state financing while creating long-term obligations to private bond investors.
+
+This introduces potentially competing financial and public-health interests. Governments and bondholders may receive revenue influenced by continued tobacco sales, even while public-health authorities seek to reduce consumption.
+
+The financial arrangement does not prove intentional interference with tobacco prevention. The remaining records are bond prospectuses, underwriting fees, repayment schedules and actual prevention expenditures.
+
+---
+
+92. Pharmacy benefit managers: prescription pricing and intermediary revenue
+
+Pharmacy benefit managers (PBMs) negotiate drug prices, rebates and reimbursement arrangements between insurers, manufacturers and pharmacies.
+
+The three largest PBMs are Caremark Rx, Express Scripts and OptumRx, operating within larger healthcare corporations and alongside affiliated purchasing organizations.
+
+In September 2024, the Federal Trade Commission brought an administrative case alleging that these companies engaged in rebate practices that artificially increased insulin list prices.
+
+On February 4, 2026, the FTC announced a settlement with Express Scripts and its affiliates. The agency projected that the required reforms could reduce patients' out-of-pocket prescription costs by as much as $7B over ten years.
+
+On July 14, 2026, the FTC announced another settlement agreement involving Caremark Rx LLC and Zinc Health Services LLC.
+
+These proceedings expose the financial importance of intermediaries whose compensation and purchasing arrangements influence prescription costs. Projected consumer savings are not recovered historical profits.
+
+The remaining audit should trace manufacturer rebates, affiliated purchasing organizations, pharmacy reimbursements and actual savings following the settlements.
+
+---
+
+93. The 340B drug discount program: healthcare margins and oversight
+
+The federal 340B program requires participating pharmaceutical manufacturers to sell outpatient drugs at discounted prices to eligible hospitals, clinics and other healthcare organizations.
+
+Participating organizations can benefit from the difference between discounted acquisition costs and reimbursement received from insurers. They may also contract with private pharmacies to administer the program.
+
+A December 2020 GAO report identified 1,536 compliance findings from audits conducted during FY2012–2019.
+
+These included 561 eligibility-related findings, 546 findings concerning drugs provided to ineligible patients and 429 involving possible duplicate discounts.
+
+The findings do not represent 1,536 criminal convictions or establish a single monetary loss. GAO also identified statutory ambiguities that complicated enforcement.
+
+The program is intended to help eligible healthcare providers extend limited resources and services. Its financial structure nevertheless requires scrutiny of how savings are retained, distributed and used.
+
+The audit should compare acquisition costs, insurance reimbursements, contract-pharmacy fees, patient benefits and corrective payments at individual participating organizations.
+
+---
+
+94. Nonprofit hospitals: tax exemptions and community benefits
+
+Nonprofit hospitals can receive federal income-tax exemptions and benefit from tax-exempt financing. They are expected to serve charitable purposes and satisfy applicable healthcare and tax requirements.
+
+The IRS evaluates community benefits using several factors rather than a universal minimum expenditure threshold.
+
+In 2020, GAO identified 30 hospital organizations reporting no community-benefit spending in 2016, suggesting potential noncompliance. It also found weaknesses in the IRS's ability to demonstrate that it was reviewing community-benefit activities as required.
+
+Following GAO recommendations, the IRS updated its review guidance in 2021 and established a dedicated audit-tracking code. GAO documented these changes in 2023.
+
+The financial mechanism involves reduced tax liabilities alongside revenue from insurance, government healthcare programs and patient charges. Nonprofit organizations can also pay executives and private contractors.
+
+Tax-exempt status does not establish that all revenue is charitable spending, nor does substantial executive compensation automatically establish misconduct.
+
+The relevant records are Form 990 filings, compensation disclosures, related-party contracts, charity-care expenses and measurable community benefits.
+
+---
+
+95. Medicaid: provider taxes and state-directed payments
+
+Medicaid combines state financing with federal matching funds. States can use approved payment arrangements to direct managed-care organizations to increase payments to specified healthcare providers.
+
+A June 2026 KFF analysis estimated approximately $137B in annual state-directed payments across 40 states and Washington, D.C., including $93B in federal funding.
+
+Approximately 84% of the estimated total spending supported hospital services.
+
+State financing can include provider taxes and transfers from public hospitals. Consequently, the gross payments received by a provider may include amounts that offset its previous contributions to the financing system.
+
+The 2025 reconciliation law introduced tighter limits on these payment arrangements, creating significant potential changes in federal funding and provider revenue.
+
+The mechanism is important because public financing may circulate among healthcare organizations, state governments and federal matching accounts. Gross reimbursement does not necessarily equal new provider income.
+
+The audit should reconcile provider taxes, intergovernmental transfers, federal matching payments, actual net receipts and the services delivered. The funding structure alone does not establish fraud.
+
+---
+
+96. Nursing homes: layered ownership and public reimbursement
+
+Nursing homes receive public funding through Medicare and Medicaid. Their operating businesses, property owners, management companies and investors may be separate legal entities.
+
+GAO estimated in 2023 that approximately 5% of the 14,800 Medicare-enrolled nursing homes had private-equity owners in 2022. Government ownership data alone were insufficient to produce this estimate.
+
+GAO identified incomplete ownership reporting and difficulties identifying private-equity investors through Medicare's existing records.
+
+A separate enforcement example involved ReNew Health Group LLC, ReNew Health Consulting Services LLC and two executives. In April 2024, they agreed to a $7.084M civil settlement concerning allegations of improper Medicare billing under pandemic-era reimbursement waivers.
+
+That case establishes a specific billing investigation involving multiple related entities, not proof that those entities were private-equity-owned or that all nursing homes engaged in similar conduct.
+
+The financial investigation should distinguish operating revenue, property rent, management fees, investor distributions and actual care expenditures. Ownership complexity can obstruct accountability without necessarily establishing unlawful conduct.
+
+---
+
+97. For-profit colleges: federal student loans and private revenue
+
+For-profit colleges receive tuition financed partly through federally supported student loans. The educational institution receives revenue while students assume debt and the government bears substantial lending risk.
+
+Corinthian Colleges Inc. operated institutions including Everest, WyoTech and Heald College before collapsing in 2015.
+
+Federal authorities investigated misleading employment claims, private student lending and improper debt collection. In October 2015, the CFPB obtained a default judgment exceeding $530M against Corinthian.
+
+The company had already entered bankruptcy and lacked sufficient assets to satisfy that judgment.
+
+Separate enforcement efforts secured approximately $480M in private student-loan relief in 2015 and another $183M in 2017.
+
+In June 2022, the Biden administration announced approximately $5.8B in federal student-loan cancellation for 560,000 former Corinthian borrowers.
+
+The financial mechanism connects publicly supported lending, private educational revenue and subsequent government debt cancellation. The face value discharged does not by itself establish net budgetary losses.
+
+The judgment, private debt cancellation and federal loan discharges are distinct measures. The remaining investigation should identify historical shareholders, executive compensation, tuition receipts and bankruptcy distributions.
+
+---
+
+98. Private-school vouchers: public funding and accountability
+
+State school-choice programs allow families to direct public education funding toward private-school tuition or other eligible educational expenses.
+
+In a report released December 3, 2026, GAO identified 24 universal school-choice programs operating across 19 states.
+
+GAO reviewed Arizona's Empowerment Scholarship Account, Florida's Family Empowerment Scholarship and Indiana's Choice Scholarship Program.
+
+All three states imposed fewer financial, academic and administrative accountability requirements on participating private schools than on public schools. None required participating private schools to undergo routine financial audits comparable to those required for public schools.
+
+Arizona and Florida auditors identified instances of improper spending and recommended stronger controls. Indiana had not audited its universal choice program as of October 2026.
+
+Congress also created a federal education tax-credit program in 2025, scheduled to begin January 1, 2027.
+
+These arrangements create private educational revenue through public funding and tax incentives. The remaining audit should trace school owners, management companies, scholarship intermediaries, property leases and actual educational outcomes.
+
+---
+
+99. Tax preparation: private revenue from compulsory public obligations
+
+Americans must comply with federal tax-filing requirements, creating a recurring market for private tax-preparation businesses.
+
+The IRS Free File program partnered with private companies to provide eligible taxpayers with free filing services.
+
+In May 2022, Intuit Inc., owner of TurboTax, agreed to a $141M multistate settlement concerning allegations that eligible consumers were misled into paying for services they could have obtained free.
+
+All 50 states and Washington, D.C., joined the agreement.
+
+Intuit had withdrawn from the IRS Free File program in 2021. The settlement required changes to marketing and disclosures.
+
+In May 2023, New York's attorney general announced that payments were being distributed to approximately 4.4 million affected consumers.
+
+The financial mechanism involves government filing requirements generating private service revenue, alongside potential conflicts between commercial incentives and access to free alternatives.
+
+The settlement establishes a specific consumer-protection case, not that all paid tax preparation is improper. The broader investigation should examine industry lobbying, government agreements, customer fees and the development of publicly provided filing alternatives.
+
+---
+
+100. The sugar industry: government protection and consumer costs
+
+The U.S. sugar program supports domestic producers through loan arrangements, marketing restrictions and limits on imports.
+
+A November 2023 GAO report reviewed research estimating that the program generated approximately $1.4B to $2.7B in additional annual benefits for domestic sugar producers.
+
+Other studies estimated annual costs to consumers of $2.5B to $3.5B, producing a net economic cost of roughly $1B per year.
+
+In 2022, American consumers and food manufacturers paid approximately twice the world price for sugar.
+
+Trade restrictions provide another financial mechanism. Following agreements between the United States and Mexico in 2014, Mexican sugar imports became subject to minimum-price and quantity restrictions. GAO reported that imports subsequently declined and domestic prices increased.
+
+GAO also found that federal officials allocated certain sugar import quotas using decades-old information.
+
+The economic benefit arises partly through higher market prices rather than direct government subsidies.
+
+The remaining investigation should identify sugar-producing companies, beneficial owners, lobbying expenditures, campaign contributions and the measurable costs imposed on competing manufacturers and consumers.
+
+---
+
+101. National Flood Insurance Program: public risk and private compensation
+
+The National Flood Insurance Program was established in 1968 to provide flood coverage where private insurance was often unavailable or prohibitively expensive.
+
+Under FEMA's Write Your Own program, private insurers receive compensation for issuing policies, administering coverage and processing claims. The federal program bears most underlying insurance risk, while separate reinsurance arrangements transfer some risk to private entities.
+
+In 2017, Congress cancelled $16B of the program's Treasury debt. By March 2026, outstanding debt had reached $22.525B, including another $2B borrowed in February 2025.
+
+A 2017 GAO report examined ten participating insurance companies that had received approximately 60% of FEMA's insurer compensation during 2008–2014.
+
+GAO identified inconsistencies in expense reporting that made it difficult to determine actual insurer profitability and whether government compensation was appropriate.
+
+The financial structure separates insurance administration from much of the underlying financial risk. Private companies receive compensation while catastrophic claims can increase federal liabilities.
+
+The remaining audit should reconcile insurer compensation, administrative expenses, subcontractor payments, premium receipts, claims and Treasury debt. Program indebtedness is not equivalent to private insurer profit.
+
+---
+
+102. Export-Import Bank: public credit supporting private exporters
+
+The Export-Import Bank of the United States provides government-backed financing, insurance and loan guarantees to support American exports.
+
+A specific transaction approved on July 17, 2025 illustrates the financial structure. EXIM authorized nearly $297M in financing support for TAAG Angola Airlines to acquire aircraft and related equipment.
+
+The named suppliers were Boeing and GE Aircraft Engines. EXIM's board minutes identified JPMorgan Chase Bank N.A. as the guaranteed lender.
+
+The arrangement therefore connected a foreign purchaser, American manufacturers, a private financial institution and federal credit support.
+
+EXIM estimated that the transaction would support approximately 1,400 American jobs.
+
+In September 2026, GAO found that EXIM generally followed its underwriting procedures but did not fully utilize available government databases to identify applicants with delinquent federal debts.
+
+Government guarantees create commercial opportunities while transferring specified credit risks to the public sector. The approved financing amount is not a direct grant or corporate profit.
+
+The investigation should trace guarantee fees, loan repayments, defaults, actual public losses, supplier revenues and the decision-makers' disclosed financial interests.
+
+---
+
+103. Fannie Mae and Freddie Mac: government support and shareholder interests
+
+Fannie Mae and Freddie Mac support the American mortgage market by purchasing mortgages and facilitating mortgage-backed financing.
+
+During the 2008 financial crisis, both enterprises entered federal conservatorship. Treasury provided financial support through Senior Preferred Stock Purchase Agreements.
+
+In return, Treasury obtained senior preferred shares and warrants allowing it to acquire 79.9% of each company's common stock on a fully diluted basis.
+
+By January 2021, Treasury reported $191.5B in combined funding draws. Its combined senior preferred liquidation preference had reached $228.7B, including noncash increases.
+
+The original agreements provided for preferred-stock dividends. Amendments in 2012, 2019 and 2021 changed the dividend and capital-retention arrangements.
+
+In January 2025, Treasury and FHFA amended the agreements again, restoring Treasury's consent rights over release from conservatorship.
+
+The financial stakes involve taxpayers, mortgage lenders, private shareholders and investors whose holdings may change substantially in value depending on future government decisions.
+
+The audit must distinguish Treasury funding, dividends received, preferred-stock claims, warrant valuations and private shareholder gains. Changes in public policy could redistribute substantial value without constituting direct government payments.
+
+---
+
+104. Credit-rating agencies: financial conflicts before the 2008 crisis
+
+Credit-rating agencies influence the marketability of financial securities. Their business relationships with the institutions issuing those securities can create conflicts between commercial revenue and independent risk assessment.
+
+In February 2015, the Justice Department announced a $1.375B settlement with Standard & Poor's Financial Services LLC and its parent, McGraw Hill Financial Inc.
+
+The resolution addressed allegations involving misleading ratings of mortgage-backed securities and collateralized debt obligations before the financial crisis.
+
+S&P acknowledged in an agreed statement of facts that commercial considerations influenced certain decisions involving its rating models. It also acknowledged continuing to issue favorable ratings despite growing awareness of problems affecting the underlying securities.
+
+The settlement allocated $687.5M to the federal government and another $687.5M to 19 states and Washington, D.C.
+
+This establishes a documented conflict within an important financial oversight institution. Commercial considerations affected assessments on which investors depended.
+
+The settlement amount is not a measurement of the entire financial crisis or the company's historical profits. The relevant additional records are issuer fees, executive compensation, regulatory decisions and investor recoveries.
+
+---
+
+105. EB-5 investor immigration: private financing and public oversight
+
+Congress created the EB-5 immigrant investor program in 1990 to encourage investment and employment creation in the United States.
+
+The program connects immigration eligibility with private capital investment. Regional Centers facilitate investments in projects that can include major real-estate developments.
+
+GAO reported in 2023 that Regional Centers accounted for approximately 93% of EB-5 petitions submitted during FY2016–2021.
+
+GAO identified weaknesses in tracking program-specific fraud, project outcomes and reasons for terminating Regional Centers. USCIS subsequently implemented recommended improvements to its fraud-monitoring records.
+
+A criminal case involving Vermont's AnC investment project provides a concrete example. Prosecutors reported that the project raised more than $80M from over 160 immigrant investors.
+
+Developer Ariel Quiros pleaded guilty to three felony charges involving fraud, money laundering and concealment of material information. In April 2022, he received a five-year prison sentence and was ordered to pay $8,338,600.77 in restitution.
+
+This case connects a government-administered immigration benefit to private investment and documented financial misconduct.
+
+Investor capital, developer profits, diverted funds and restitution obligations must remain separate accounting measures.
+
+---
+
+106. Commonwealth Edison: utility profits and legislative corruption
+
+Commonwealth Edison Company, known as ComEd, operates a major regulated electricity utility in Illinois.
+
+In July 2020, ComEd entered a deferred prosecution agreement requiring a $200M monetary penalty.
+
+The company admitted arranging employment, vendor subcontracts and associated payments for political allies of a powerful Illinois official between approximately 2011 and 2019.
+
+Some recipients performed little or no legitimate work. The arrangements were intended to influence and reward legislative actions affecting ComEd's business, including electricity-rate regulation.
+
+The official was Illinois House Speaker Michael Madigan.
+
+In February 2025, a federal jury convicted Madigan on ten counts, including bribery, conspiracy and wire fraud. He was acquitted on several other counts, while the jury could not reach verdicts on six.
+
+In June 2025, Madigan received a seven-and-a-half-year prison sentence and a $2.5M fine.
+
+On December 7, 2026, DOJ announced that the Supreme Court had declined to review his case, leaving the convictions in place.
+
+This establishes a documented connection between regulated corporate interests, private payments, political associates and legislative authority. It closely parallels the FirstEnergy case while remaining a separate criminal matter.

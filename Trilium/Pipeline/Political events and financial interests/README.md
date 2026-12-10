@@ -40,3 +40,11 @@ The linked report includes the September 2008 Geithner waiver, the three Maiden 
 ## Policy finance and public accountability — December 10, 2026
 
 [Cases 69–86: copyable summaries and supporting records](https://prisonrecords.github.io/Map/political-events/policy-finance/index.html). 18 additional cases; earlier cases and the Federal Reserve supplement remain available.
+
+## Recurring finance and public accountability — December 10, 2026
+
+[Cases 87–106: copyable summaries and supporting records](https://prisonrecords.github.io/Map/political-events/recurring-finance/index.html). 20 additional cases; earlier cases and the Federal Reserve supplement remain available.
+
+## Complete reading edition
+
+[106 case histories](https://prisonrecords.github.io/Map/political-events/all-cases/index.html) · [Visual reading guide](https://prisonrecords.github.io/Map/visual-history/index.html) · [Original graphics archive](https://prisonrecords.github.io/Map/visual-history/archive.html)

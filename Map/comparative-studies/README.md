@@ -1,5 +1,7 @@
 # Comparative studies
 
+[All 106 case summaries](https://prisonrecords.github.io/Map/political-events/all-cases/index.html) · [Visual reading guide](https://prisonrecords.github.io/Map/visual-history/index.html)
+
 [Start with the detention investigation](https://prisonrecords.github.io/)
 
 ## Political events and financial interests
@@ -25,6 +27,12 @@
 18 additional cases (69–86), with copyable summaries, source receipts, quantified measures and unresolved records.
 
 [Open the study](https://prisonrecords.github.io/Map/political-events/policy-finance/index.html).
+
+## Recurring finance and public accountability
+
+20 additional cases (87–106), with copyable summaries, source receipts, quantified measures and unresolved records.
+
+[Open the study](https://prisonrecords.github.io/Map/political-events/recurring-finance/index.html).
 
 ## Oil control and contractor payments
 

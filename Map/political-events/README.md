@@ -1,5 +1,9 @@
 # Political events and financial interests
 
+[All 106 case summaries](https://prisonrecords.github.io/Map/political-events/all-cases/index.html) · [Visual reading guide](https://prisonrecords.github.io/Map/visual-history/index.html)
+
+[Cases 87–106: recurring finance and public accountability](https://prisonrecords.github.io/Map/political-events/recurring-finance/index.html) — 20 additional copyable summaries and records.
+
 [Cases 69–86: policy finance and public accountability](https://prisonrecords.github.io/Map/political-events/policy-finance/index.html) — 18 additional copyable summaries and records.
 
 [Cases 61–68: health emergencies and preparedness](https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html) — 8 additional copyable summaries and records.
