@@ -1,3 +1,239 @@
+# Who controls the NVIDIA investigations?
+
+Stanley Woodward had authority over Antitrust personnel before the December 9 succession order. A judge documented how he stepped into another merger negotiation. The unanswered question is whether the December 7 immigration assignments took time away from the Groq inquiry.
+
+[Explore the records](index.html#deep) · [Claims](claims.csv) · [Sources](source-captures.csv) · [Relationships](relationships.csv)
+
+## Who controls Antitrust work?
+
+### DOJ-C035 · Woodward already had personnel authority
+
+1977 – 2026 · documented
+
+Stanley Woodward was a senior counselor to Trump. As Associate Attorney General he helps oversee Antitrust. Federal regulations give that office final authority over specified personnel matters for lawyers and law students at GS-15 and below in assigned units. The Antitrust chief has a separate mandate to supervise competition enforcement. His office has followed the Deputy Attorney General under §508 since 1977. December 9 did not create that position or give him a new power to transfer the Groq case.
+
+DOJ biography · 28 CFR §§0.19(a)–(b), 0.40(a) · 28 USC §508(b)
+
+[DOJ Woodward biography](https://www.justice.gov/asg/staff-profile/meet-associate-attorney-general) · [28 CFR §0.19](https://www.law.cornell.edu/cfr/text/28/0.19) · [28 CFR §0.40](https://www.law.cornell.edu/cfr/text/28/0.40) · [28 USC §508](https://www.law.cornell.edu/uscode/text/28/508) · [Providing an Order of Succession Within the Department of Justice — December 9, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/)
+
+### DOJ-C036 · The company sent DOJ a draft of its own court filing
+
+June 2025 – August 2026 · court record and attributed testimony
+
+In HPE–Juniper, HPE escalated talks beyond Antitrust staff. Around June 25, 2025, Woodward took over negotiations. On June 27 at 7:08 p.m., HPE’s John Schultz sent him a draft competitive impact statement. DOJ official William Rinner testified that apart from removing a price commitment, DOJ made no significant changes. Judge P. Casey Pitts found that leadership had overridden staff opinions. The court approved the settlement under the public-interest standard. This supplies a documented example of intervention in a different case. It does not establish the outcome or motive in Groq.
+
+N.D. Cal. 5:25-cv-00951 · ECF 482 pp. 17–19, 40–41 · exhibits 419-5 and 417-21 at 109:4–13
+
+[HPE ruling · ECF 482](https://law.justia.com/cases/federal/district-courts/california/candce/5%3A2025cv00951/443490/482/)
+
+### DOJ-C037 · The official who redirected lawyers was already on a merger case
+
+August 5 – December 9, 2026 · documented
+
+A Senate question alleged Woodward preferred settlements to trials. Nominee David Candeub said he had no personal knowledge of that claim. On December 1 Woodward headed the U.S. counsel list in the General Technologies competitive impact statement. John Briggs signed it. On December 7 Woodward reportedly ordered rolling immigration assignments, up to five active cases per civil Antitrust lawyer. The February 13 leadership vacancy predates the assignments. A counsel listing does not identify individual workloads. The directive sets a ceiling, not a count of cases actually assigned.
+
+Candeub p.24 Q24 · U.S. v. General Technologies, Doc. 3 p.22 · CBS memo account · GAO 24819
+
+[Candeub written responses](https://www.judiciary.senate.gov/imo/media/doc/d0bc1877-df62-7813-7012-ca290e4c8b48/2026-08-05_QFR-Responses_Candeub_1eb96491-7eda-4bbd-8824-a8aa9c32b991.pdf) · [December 1 competitive impact statement](https://www.justice.gov/atr/media/1474871/dl) · [CBS News — DOJ’s No. 3 orders antitrust lawyers to assist with immigration detention lawsuits](https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/) · [GAO Federal Vacancies — Antitrust AAG vacancy 24819](https://www.gao.gov/fedvacancy/24819) · [Providing an Order of Succession Within the Department of Justice — December 9, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/)
+
+### DOJ-C038 · Which office would move up?
+
+December 8–9, 2026 · documented
+
+The succession order lists National Security sixth, Antitrust tenth and the Southern District of New York fifteenth. A duly appointed principal deputy may substitute in a vacant listed office other than U.S. Attorney. Acting principal deputies do not qualify merely by serving in that capacity. The President retains discretion within the law. The DOJ announcement describes M. Scott Proctor as acting principal deputy while the directory omits acting. Only the appointment record can settle that discrepancy. No activation of the order for these matters was found.
+
+Order §§1–2 · DOJ December 8 announcement and NSD leadership page
+
+[Providing an Order of Succession Within the Department of Justice — December 9, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/) · [DOJ National Security Division — current leadership](https://www.justice.gov/nsd) · [DOJ · superseding indictment and prosecution team](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) · [GAO Federal Vacancies — Antitrust AAG vacancy 24819](https://www.gao.gov/fedvacancy/24819)
+
+## Where the Groq money went
+
+### DOJ-C039 · The $20 billion headline and the $17 billion filing
+
+December 24, 2025 · documented
+
+Groq announced a nonexclusive license and the move of founder Jonathan Ross, president Sunny Madra and other staff to NVIDIA. NVIDIA reported $13 billion paid at closing plus $4 billion due within one year including imputed interest. It recorded $14.4 billion of goodwill, mainly reflecting people and future development, and $2.5 billion in technology. NVIDIA said it bought no equity, existing products or customer contracts. The reported $20 billion deal value and the $17 billion consideration use different descriptions. No verified allocation explains the $3 billion difference. Goodwill and technology are accounting allocations, not additional checks.
+
+NVIDIA FY2026 Note 2 · Groq release · March Senate letter pp. 3–6
+
+[NVIDIA FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Groq licensing announcement](https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale) · [Bloomberg Law · NVIDIA and Groq](https://news.bloomberglaw.com/antitrust/doj-probes-nvidias-license-deal-with-groq-on-antitrust-concerns) · [Senate questions on Groq](https://www.warren.senate.gov/wp-content/uploads/media/doc/letter_from_senators_warren_blumenthal_to_nvidia_on_groq_deal.pdf)
+
+### DOJ-C040 · Follow the second installment
+
+Through October 25, 2026 · documented
+
+NVIDIA’s next nine-month cash-flow statement records $2.944 billion on its Groq financing line. Its October 25 balance sheet note separately identifies approximately $1 billion still due on the license. Together with the original $13 billion, the two disclosed cash lines total $15.944 billion. The $4 billion obligation includes imputed interest and the outstanding balance is rounded. The arithmetic difference cannot be booked as missing cash.
+
+Consolidated cash flows, Groq row · accrued liabilities footnote 1 · FY2026 Note 2
+
+[NVIDIA Form 10-Q · Legal proceedings and risk factors](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) · [NVIDIA FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+
+### DOJ-C041 · An independent shareholder confirms a payout
+
+February 2026 · reported by fund
+
+Powerlaw reported about $30.2 million in cash distributions on the portion of its Groq position disposed of, approximately 1.93 times invested capital. Its report places the wider February distribution near $7.6 billion, or about $64 per share. Powerlaw is a direct source for its receipt. Its estimate for all shareholders cites outside reporting. Adding fund receipts to the aggregate would double count.
+
+Shareholder report · portfolio activity and Groq discussion, footnote 3
+
+[Powerlaw shareholder report](https://www.sec.gov/Archives/edgar/data/2052053/000121390026066274/ea0293124-01_ncsrs.htm)
+
+### DOJ-C042 · The broker, manager and investor share a parent
+
+July – December 2024 · documented
+
+The Groq Series XII offering reported $1,620,660 sold to 36 investors against a $7 million offering. Dominari Securities was the broker. The filing estimated $203,523 in commissions and $42,143 in management fees. Dominari Holdings owned the broker, Dominari Manager and Dominari IM. The manager ran operations and the investment manager made investment decisions. The figures are estimates. The $58,000 received on April 6 was the parent’s investment distribution. Its separate nine-month revenues of $16.8 million underwriting, $7.7 million carried interest and $7.5 million commissions cover multiple funds. No Series XII allocation was disclosed.
+
+Form D items 7, 12–16 and signature · Dominari Q3 Notes 1–2 and related parties
+
+[Series XII offering notice](https://www.sec.gov/Archives/edgar/data/2034371/000203437124000002/xslFormDX01/primary_doc.xml) · [Dominari Holdings Q3 Form 10-Q · Note 5](https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm)
+
+### DOJ-C043 · A fund disappears from the later list
+
+March 31 – December 2, 2026 · dated filing comparison
+
+The March Form ADV index identifies Series XII Groq, fund 805-8925729786, with approximately $1.32 million of gross assets. It names Reliant Fund Services as administrator, Chase as custodian, CBIZ CPAs as auditor and Dominari Securities as marketer. Dominari reported selling its Groq shares and receiving $58,000 in April. The December 2 adviser filing lists 20 fund IDs. Neither that ID nor Groq appears in the extracted text. The December PDF is a changing URL. The retained copy is identified by hash. A sale or wind-down could explain the omission. Reconcile final NAV, outstanding units, distribution statements and any termination filing. The earlier offering size and later asset value measure different things.
+
+March filing 2084783, fund 922372 · Q3 Note 5 · December ADV, Schedule D §7.B · CRD 334275
+
+[March ADV index · Dominari IM](https://formds.com/investment-advisers/dominari-im-llc?filing=2084783&fund=922372) · [Dominari Holdings Q3 Form 10-Q · Note 5](https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm) · [Dominari IM Form ADV](https://reports.adviserinfo.sec.gov/reports/ADV/334275/PDF/334275.pdf) · [Series XII offering notice](https://www.sec.gov/Archives/edgar/data/2034371/000203437124000002/xslFormDX01/primary_doc.xml)
+
+## What the Trump family held
+
+### DOJ-C044 · A second route through 1789 Capital
+
+November 2024 – September 2025 · documented
+
+Groq named 1789 Capital among existing backers supporting its $750 million financing at a $6.9 billion post-money valuation. A PSQ Holdings proxy dates Donald Trump Jr.’s partnership at 1789 Capital to November 2024. The round total is not 1789’s contribution. Its exact vehicle, ownership at distribution, cash allocation, and any carried interest payable to Donald Trump Jr. are unknown.
+
+Groq announcement opening paragraph · PSQ director biography · Powerlaw report
+
+[Groq financing announcement](https://www.prnewswire.com/apac/news-releases/groq-raises-750-million-as-inference-demand-surges-302559014.html) · [PSQ Holdings definitive proxy](https://www.sec.gov/Archives/edgar/data/1847064/000114036126024933/ny20070219x1_def14a.htm) · [Powerlaw shareholder report](https://www.sec.gov/Archives/edgar/data/2052053/000121390026066274/ea0293124-01_ncsrs.htm)
+
+### DOJ-C045 · The brothers held a stake before the April payment
+
+February 2025 – September 2026 · documented
+
+Dominari disclosed advisory awards to each brother of 250,000 shares at appointment and 500,000 more upon milestones. Its February proxy listed 966,138 shares each, relying on earlier filings. May exercises added 216,138 shares each, bringing each to 1,182,276. August exercises added another 216,138, bringing each to 1,398,414 (5.77% in September). The awards are components of ownership. Do not add them to the reported balances. The two filings around April support economic exposure without establishing exact April 6 holdings.
+
+Item 13, Advisory Agreements · proxy notes 8–9 · four Schedules 13G, item 4(a)
+
+[Dominari 2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/12239/000121390026036897/ea0283159-10k_domin.htm) · [Dominari proxy](https://www.sec.gov/Archives/edgar/data/12239/000121390026012981/ea0274100-02.htm) · [Trump Jr. June Schedule 13G](https://www.sec.gov/Archives/edgar/data/2016181/000121390026063164/xslSCHEDULE_13G_X02/primary_doc.xml) · [Eric Trump June Schedule 13G](https://www.sec.gov/Archives/edgar/data/12239/000121390026063163/xslSCHEDULE_13G_X02/primary_doc.xml) · [Donald J. Trump Jr. · Schedule 13G](https://www.sec.gov/Archives/edgar/data/12239/000121390026100325/xslSCHEDULE_13G_X02/primary_doc.xml) · [Eric Trump · Schedule 13G](https://www.sec.gov/Archives/edgar/data/12239/000121390026100326/xslSCHEDULE_13G_X02/primary_doc.xml)
+
+### DOJ-C046 · Test the dividend against the size of the Groq receipt
+
+May 4–29, 2026 · calculation
+
+Dominari declared $0.3106 per share on May 4 for May 15 holders, payable May 29. At 966,138 unchanged common shares that implies $300,082.46 per brother. Including 432,276 potential warrant equivalents gives $434,347.39 per brother before ownership limits. The forms provide for deferral above limits. A dividend also preceded the Groq payment. These are alternative gross scenarios. Neither is a personal receipt. The entire $58,000 equals only about 0.65% of the $8.9 million paid to all holders that quarter. No tracing identifies it as a dividend source.
+
+June 10-Q, Dividends · each warrant §3(c) · February proxy · September Note 5
+
+[Dominari June 10-Q](https://www.sec.gov/Archives/edgar/data/12239/000143774926026832/domh20260630_10q.htm) · [Dominari A warrants](https://www.sec.gov/Archives/edgar/data/12239/000121390025012362/ea023075501ex4-1_dominari.htm) · [Dominari B warrants](https://www.sec.gov/Archives/edgar/data/12239/000121390025012362/ea023075501ex4-2_dominari.htm) · [Dominari proxy](https://www.sec.gov/Archives/edgar/data/12239/000121390026012981/ea0274100-02.htm) · [Dominari Holdings Q3 Form 10-Q · Note 5](https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm)
+
+### DOJ-C047 · Cash could also have moved into Dominari
+
+May and August 2026 · calculation
+
+Each brother reported two one-for-one warrant exercises. Applying the disclosed cash terms gives 216,138 × $2.50 for Series B plus 216,138 × $2.20 for Series A, or $1,015,848.60 per holder. The cashless alternatives delivered fewer shares per warrant. The share counts fit the cash terms. A transfer record would establish the actual settlement. Buying shares is not a loss and cannot simply be netted against a dividend.
+
+September 10-Q, May 22 and August 13 inducements · schedules item 4(a)
+
+[Dominari Holdings Q3 Form 10-Q · Note 5](https://www.sec.gov/Archives/edgar/data/12239/000143774926035967/domh20260930_10q.htm) · [Trump Jr. June Schedule 13G](https://www.sec.gov/Archives/edgar/data/2016181/000121390026063164/xslSCHEDULE_13G_X02/primary_doc.xml) · [Eric Trump June Schedule 13G](https://www.sec.gov/Archives/edgar/data/12239/000121390026063163/xslSCHEDULE_13G_X02/primary_doc.xml) · [Donald J. Trump Jr. · Schedule 13G](https://www.sec.gov/Archives/edgar/data/12239/000121390026100325/xslSCHEDULE_13G_X02/primary_doc.xml) · [Eric Trump · Schedule 13G](https://www.sec.gov/Archives/edgar/data/12239/000121390026100326/xslSCHEDULE_13G_X02/primary_doc.xml)
+
+### DOJ-C048 · The president had a separate NVIDIA position
+
+July – September 2026 · documented
+
+Donald Trump’s disclosures include a July 17 NVIDIA sale of $500,001–$1 million and a September 2 purchase of $50,001–$100,000. The Washington Post counted 44 trades in January–September 2026 and estimated $6 million–$71 million held on September 23. The White House says outside managers made the trades. These are disclosure bands and a press estimate, not a November 22 position or realized gain. Do not add this portfolio to the sons’ interests.
+
+OGE 278-T rows 170 and 569 · November 24 analysis
+
+[Trump OGE 278-T · July sale](https://www.whitehouse.gov/wp-content/uploads/2026/09/President-Donald-J.-Trump-Periodic-Transaction-Report-09.08.26.pdf#page=7) · [Trump OGE 278-T · September purchase](https://extapps2.oge.gov/201/Presiden.nsf/20A6220DE9740AF085258EB400334364/%24FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf#page=19) · [Washington Post disclosure analysis](https://www.washingtonpost.com/politics/2026/11/24/see-all-trumps-nvidia-stock-trades-since-january/)
+
+## Who intervened for Huang?
+
+### DOJ-C049 · Two commitments and a policy announcement
+
+October 7 – December 8, 2025 · documented
+
+Senator Blumenthal identified a $5 million ballroom pledge on October 7 and a further $20 million on November 1. The records describe a request for anonymity. Huang said someone from the White House solicited the donation. Trump announced the H200 export decision on December 8, 37 days after the second pledge. Pledges are distinct from bank confirmations. The interval does not prove an exchange. The senator requested the solicitors, approval history and discussions of export consequences by January 4, 2027.
+
+December 7 letter pp. 1–3 and exhibits NV-PSI-000009–12 · Huang pp. 79, 242
+
+[Senate letter and pledge records](https://www.hsgac.senate.gov/wp-content/uploads/2026-12-07-Letter-from-Senator-Blumenthal-to-Jensen-Huang.pdf) · [House interview of Jensen Huang](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf) · [Wyden and Neal to Lutnick · preservation request](https://www.finance.senate.gov/wp-content/uploads/2026/11/11122026wydenneallettertolutnickonnvidia.pdf)
+
+### DOJ-C050 · A company lawyer reached the enforcement team
+
+2025 – December 2026 · testimony
+
+General counsel Tim Teter described contacting Commerce Under Secretary Jeffrey Kessler and then emailing export enforcement officials about Megaspeed. When one warned that discussing an open case would be highly unusual, Teter recalled invoking Kessler’s permission to reach out. He did not remember whether he mentioned it in the first email. An administrative pause and a continuing criminal inquiry can coexist. The original email chain, referral memo and agency activity log would show what changed after contact.
+
+House interview pp. 111–115 · preservation letter p. 2 · joint statement
+
+[House interview of Tim Teter](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/Teter-TI_Redacted.pdf) · [Wyden and Neal to Lutnick · preservation request](https://www.finance.senate.gov/wp-content/uploads/2026/11/11122026wydenneallettertolutnickonnvidia.pdf) · [DOJ and Commerce · Megaspeed investigation](https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation)
+
+### DOJ-C051 · Three different investigations
+
+December 2025 – December 2026 · documented
+
+NVIDIA disclosed a December 2025 Northern District of California grand jury subpoena about Megaspeed. The December 8 New York charges involve alleged export violations and name SDNY and National Security prosecutors. The reported Groq inquiry concerns competition and transaction structure. The subpoena seeks information and does not establish its recipient was a target. No record located identifies a Groq lawyer reassigned from any of these matters.
+
+NVIDIA risk factors · DOJ charging release, prosecution credits · Bloomberg Law
+
+[NVIDIA Form 10-Q · Legal proceedings and risk factors](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) · [DOJ · superseding indictment and prosecution team](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) · [Bloomberg Law · NVIDIA and Groq](https://news.bloomberglaw.com/antitrust/doj-probes-nvidias-license-deal-with-groq-on-antitrust-concerns)
+
+### DOJ-C052 · The 25% import duty cannot be applied to all China sales
+
+January – November 2026 · documented
+
+The proclamation imposed an import duty on covered products. NVIDIA says H200 exports under the program required a U.S. inspection step that brought them within the tariff. It reported $2.4 billion of quarterly Data Center Hopper revenue to China, a wider category. The customs value of covered entries is the relevant base. Multiplying the whole revenue category by 25% cannot establish Treasury receipts or a personal payment.
+
+Proclamation §3 · NVIDIA discussion of China H200 licensing
+
+[January proclamation §3](https://www.whitehouse.gov/presidential-actions/2026/01/adjusting-imports-of-semiconductors-semiconductor-manufacturing-equipment-and-their-derivative-products-into-the-united-states/) · [NVIDIA Form 10-Q · Legal proceedings and risk factors](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+### DOJ-C053 · Vance called Huang. Trump named Blanche.
+
+November 11–23, 2026 · testimony and filing
+
+Huang testified that Vice President JD Vance called to support his return and offered assurances for the board. Huang did not know how they were ultimately delivered. NVIDIA says senior White House staff conveyed assurances through outside counsel. The board reinstated Huang on November 22. On November 23 Trump publicly attributed the assessment of unlawful conduct to Attorney General Todd Blanche. The accounts describe different steps. Trump’s statement is not a signed DOJ clearance. No instrument promising immunity or a decision about Groq was located.
+
+Huang pp. 152–153 · November 22 risk-factor disclosure · November 25 letter quoting Trump
+
+[House interview of Jensen Huang](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/HFAC-SCC-HUANG-TI-TRANSCRIPT_Redacted.pdf_6029.pdf) · [NVIDIA Form 10-Q · Legal proceedings and risk factors](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) · [Whitehouse letter to Blanche](https://www.whitehouse.senate.gov/news/release/whitehouse-demands-blanche-provide-evidence-huangs-return-does-not-endanger-national-security/)
+
+### DOJ-C054 · The board record is already under a preservation request
+
+December 2026 · documented
+
+Teter said board minutes were where he would look for the assurances. He knew of no administration investigation that cleared Huang. Senate Banking requested preservation of formal and informal board records from October 15 onward. Senator Booker requested names, dates and any promises concerning investigation or prosecution. December 10 was the requested date to confirm preservation. December 16 was requested for Booker’s answers. Neither date establishes production or noncompliance.
+
+Teter pp. 138–141 · Scott item 5 · Booker question 2
+
+[House interview of Tim Teter](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/Teter-TI_Redacted.pdf) · [Scott to NVIDIA](https://www.banking.senate.gov/wp-content/uploads/2026/12/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf) · [Booker to NVIDIA directors](https://www.booker.senate.gov/imo/media/doc/11252026_booker_preservation_letter_to_nvidia_board_of_directors_re_jensen_huangs_reinstatementpdf.pdf)
+
+## How to test for a slowdown
+
+### DOJ-C055 · Leadership already decided which evidence waited
+
+Baseline before December 7 · documented
+
+DOJ described roughly four terabytes of new data per week, delays of several weeks, and recurring leadership meetings to decide which productions staff would load next and which would wait. DOJ’s records index lists ATR-005 for time reporting and ATR-006 for monthly reports. Its system assessment identifies case workers and hours as recorded fields. Compare reassignment dates, hours and receipt-to-searchable intervals against earlier weeks and unaffected matters. A backlog existed before the directive. Historical system descriptions do not establish public access to current case entries.
+
+FY2027 budget PDF p.18 · MIS assessment PDF p.5 · NARA schedule p.2 · DOJ index
+
+[DOJ workload narrative](https://www.justice.gov/jmd/media/1434166/dl?inline=) · [Antitrust management system assessment](https://www.justice.gov/d9/pages/attachments/2021/07/20/atrmanagementinformationsystemmispublish.pdf) · [DOJ privacy systems index](https://www.justice.gov/opcl/doj-systems-records) · [NARA schedule N1-060-05-011](https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-justice/rg-0060/n1-060-05-011_sf115.pdf)
+
+### What would change the finding?
+
+- **Staffing.** Compare weekly Groq hours, active lawyers and work reassigned with similar civil technology matters. Replaced hours and unchanged milestones would weaken the diversion theory.
+
+- **Documents.** Separate the date evidence arrived, became searchable and was first reviewed. Check priority overrides and batch size. A broader backlog with no relative delay would weaken the targeting theory.
+
+- **Decisions.** Compare pre-December recommendations with later instructions, recusals, changes of counsel and disposition. A documented decision before reassignment would rule it out as the cause of that decision.
+
+---
+
 # DOJ succession and Antitrust staffing: the actual sequence and legal mechanism
 
 **Review date: December 9, 2026, America/Denver.** This review preserves and tests the specific claim that the administration reassigned Antitrust staff immediately before a succession order, leaving Antitrust uniquely vacant and allowing the department to be captured through replacement appointments. The evidence supports a directed reassignment of Antitrust work and a meaningful change to the standing succession text. It also establishes that the Antitrust leadership vacancy began months earlier and identifies other listed offices with acting leadership. Those distinctions determine which mechanism is actually supported.
