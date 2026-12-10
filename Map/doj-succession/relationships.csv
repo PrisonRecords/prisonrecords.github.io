@@ -1,0 +1,7 @@
+id,from_entity,to_entity,type,period,claim_ids,limits
+DOJ-REL-1,Donald J. Trump,"December9,2026 DOJ succession order",issued,2026-12-09,"[""DOJ-C001""]",No motive conclusion
+DOJ-REL-2,"Stanley E. Woodward, Jr.",Antitrust lawyers’ habeas assignments,reported_directive,2026-12-07,"[""DOJ-C018"",""DOJ-C019""]",Original internal directive not obtained
+DOJ-REL-3,Todd Blanche,DOJ staffing directive,reported_directive,2026-11-24,"[""DOJ-C018""]",Reported by Bloomberg Law
+DOJ-REL-4,Duly appointed eligible principal deputy,Vacant listed office succession slot,conditional_substitution,from2026-12-09,"[""DOJ-C003"",""DOJ-C009""]",Does not itself appoint an AG or override federal law
+DOJ-REL-5,Jonathan Guynn,Civil Division,principal_deputy_and_acting_head,from2026-11-09,"[""DOJ-C021""]",Not an actual designation as AG
+DOJ-REL-6,Craig W. Trainor,Civil Rights Division,acting_head,from2026-11-10,"[""DOJ-C022""]",Separate concurrent HUD PAS office

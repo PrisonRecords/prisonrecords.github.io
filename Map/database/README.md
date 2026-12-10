@@ -35,16 +35,17 @@ Each build checks database integrity, foreign keys, endpoint references, importe
 
 
 
+
 ## This edition
 
 | Included records | Count |
 |---|---:|
-| Map items | 7,516 |
-| Typed relationships | 10,308 |
+| Map items | 7,566 |
+| Typed relationships | 10,337 |
 | Financial entries | 4,887 |
-| Source-located claims | 1,028 |
+| Source-located claims | 1,077 |
 | Evidence questions | 57 |
-| Citation occurrences | 37,632 |
-| Source-capture records | 392 |
+| Citation occurrences | 37,874 |
+| Source-capture records | 466 |
 
 [Input hashes and build checks](build-manifest.json) · [Example SQL queries](queries.sql)

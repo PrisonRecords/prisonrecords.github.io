@@ -44,6 +44,8 @@ The Camp 57 agreement requires monthly revenue accounting, itemized invoices and
 
 At Louisiana's August 30, 2018 three-strikes hearing, the auditor recommended **no funding cuts for the three cases presented**, favoring corrective work and follow-up. Follow each finding through the response, verified correction, recovered money and imposed sanction. [Hearing records and enforcement review](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Audit%20findings%20versus%20actual%20enforcement/Correction%20versus%20accountability%20-%2020261209/index.html).
 
+[DOJ succession and Antitrust staffing: December 9 chronology and sources](https://prisonrecords.github.io/Map/doj-succession/index.html)
+
 ## Follow the same questions locally
 
 | Case | Follow this part of the money trail |
@@ -57,6 +59,8 @@ At Louisiana's August 30, 2018 three-strikes hearing, the auditor recommended **
 ## Comparative studies
 
 Each study has its own records and financial chronology: [war, WTC, COVID and Iran finances](https://prisonrecords.github.io/Map/financial-history/index.html), [presidents and election candidates](https://prisonrecords.github.io/Map/presidential-elections/index.html), [COVID companies, executives and Fauci](https://prisonrecords.github.io/Map/covid-finances/index.html), [federal business deals](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/index.html), and [emergency-authority history](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html).
+
+[Oil control and contractor payments](https://prisonrecords.github.io/Map/financial-history/oil-comparison/index.html) · [Iraq diagram](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iraq-war-oil-contracts-20261209.png) · [Iran diagram](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iran-war-oil-contracts-20261209.png)
 
 ## Check and use the records
 

@@ -1,0 +1,24 @@
+id,from_entity,to_entity,type,period,claim_ids,limits
+OIL-E001,UN Security Council,DFI,authorizes_framework,2003,"[""OIL-C001"",""OIL-C002""]",
+OIL-E002,CPA / Authority,DFI disbursements,directs,2003–June2004,"[""OIL-C001""]",
+OIL-E003,Iraqi oil purchasers,Central Bank of Iraq oil-proceeds account at FRBNY,pays_sale_proceeds,2003 framework,"[""OIL-C002"",""OIL-C003""]",Account custody does not transfer title to U.S. Treasury.
+OIL-E004,Iraqi oil export proceeds,DFI,allocates95percent,2003 framework,"[""OIL-C002""]",
+OIL-E005,Iraqi oil export proceeds,UN Compensation Fund,allocates5percent,2003 framework,"[""OIL-C002""]",
+OIL-E006,DFI,Iraqi ministries and civilian administration,funds,2003–2004,"[""OIL-C001"",""OIL-C004"",""OIL-C005""]",
+OIL-E007,CPA Program Review Board,KBR Restore Iraqi Oil task orders,allocates_DFI_money,September2003–March2004,"[""OIL-C007""]",Allocation is not disbursement or profit.
+OIL-E008,Iraqi interim government,DFI,assumes_stewardship,June2004 onward,"[""OIL-C006""]",
+OIL-E009,South/Basra Oil Company,BP-CNPC-SOMO consortium,awards_TSC,2009,"[""OIL-C010""]",
+OIL-E010,Rumaila oil allocations,BP technical service remuneration,pays_fees_in_kind,Before June2022 transfer,"[""OIL-C011""]",Not ownership of the field.
+OIL-E011,BP and PetroChina,Basra Energy Company Limited,own_and_transfer_TSC_interests,June2022,"[""OIL-C011""]",
+OIL-E012,Trump administration / Treasury,Iranian oil revenue access,restricts_as_explicit_policy,August–December2026,"[""OIL-C012"",""OIL-C014""]",
+OIL-E013,U.S. forces,Iranian ports/coastline,blockades,April–June2026 and July2026 onward,"[""OIL-C013""]",
+OIL-E014,OFAC,Baranskyi-linked oil network,designates_and_blocks,December2026,"[""OIL-C015""]",Designation is not criminal conviction.
+OIL-E015,OFAC GL X,Iranian-origin oil transactions,temporarily_authorizes,"June21–July7,2026","[""OIL-C016""]",
+OIL-E016,OFAC GL X1,U.S. blocked interest-bearing accounts,requires_wind_down_payments,"July7–17,2026","[""OIL-C017""]","Observed licence requirement, not evidence of a particular account balance."
+OIL-E017,OFAC,release of blocked funds,controls_legal_permission,2026 relevant legal framework,"[""OIL-C018""]",
+OIL-E018,Blocked owner,blocked property,retains_title,while blocked,"[""OIL-C018""]",
+OIL-E019,DOJ / federal courts,seized Iranian oil sale proceeds,seeks_forfeiture,Pre2026 cases,"[""OIL-C019"",""OIL-C020""]",
+OIL-E020,Successfully forfeited funds,U.S. Victims of State Sponsored Terrorism Fund,potential_distribution,per applicable law,"[""OIL-C021""]",Potential rather than proven transfer.
+OIL-E021,PdVSA,Skipper seized cargo,supplies,December2025 cargo,"[""OIL-C022""]",
+OIL-E022,D.D.C.,Skipper forfeiture case,dismisses_for_venue,"December4,2026","[""OIL-C023""]",
+OIL-E023,Donald Trump report,Chevron securities,discloses_purchase,"September2,2026","[""OIL-C024""]",No profit or Iran contract attribution.

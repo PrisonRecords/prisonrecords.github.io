@@ -1,0 +1,459 @@
+{
+  "title": "Iraq compact comparison: source record",
+  "as_of": "2026-12-09",
+  "text_file": "iraq_2000chars.txt",
+  "character_count": 1931,
+  "count_includes": "Title, all spaces, line breaks, source URL and final newline; no metadata",
+  "count_method": "Python len(str), Unicode code points",
+  "sha256": "38084927709c74a18f8acb0bb6defd9d45de81d78c417f744f02c2c8253dfac0",
+  "required_headings": [
+    "POWER",
+    "OIL",
+    "CONTRACTS",
+    "PRIVATE INTERESTS",
+    "WHAT THE MONEY SHOWS"
+  ],
+  "section_claims": {
+    "POWER": [
+      "INT-C065",
+      "INT-C072",
+      "OIL-C001"
+    ],
+    "OIL": [
+      "OIL-C001",
+      "OIL-C002",
+      "OIL-C003",
+      "OIL-C004",
+      "OIL-C006"
+    ],
+    "CONTRACTS": [
+      "OIL-C007",
+      "OIL-C008",
+      "OIL-C009"
+    ],
+    "PRIVATE INTERESTS": [
+      "INT-C001",
+      "INT-C010",
+      "INT-C011",
+      "INT-C012",
+      "INT-C013",
+      "INT-C014",
+      "INT-C016",
+      "INT-C017",
+      "INT-C045",
+      "WAR-C106"
+    ],
+    "WHAT THE MONEY SHOWS": [
+      "WAR-C009",
+      "WAR-C010",
+      "WAR-C087",
+      "WAR-C088",
+      "WAR-C089"
+    ]
+  },
+  "claims": [
+    {
+      "section": "POWER",
+      "id": "INT-C065",
+      "claim": "The 9/11 Commission describes Rumsfeld considering Saddam Hussein on September 11, Wolfowitz advocating an attack on Iraq at Camp David, and Bush selecting Afghanistan as the immediate priority.",
+      "source_ids": [
+        "INT-S019"
+      ],
+      "locator": "Chapter 10, section 10.2, Iraq subsection, notes 58–79.",
+      "status": "commission_reconstruction",
+      "limits": "This is evidence of policy advocacy, not a financial payoff agreement. The Commission distinguishes contemporaneous documents and competing later recollections."
+    },
+    {
+      "section": "POWER",
+      "id": "INT-C072",
+      "claim": "The Iraq Inquiry concluded that diplomatic options were not exhausted in March 2003 and military action was not a last resort.",
+      "source_ids": [
+        "INT-S036"
+      ],
+      "locator": "Executive Summary, paragraph 20, printed page 6 (PDF page 10); paragraphs 338–339, printed page 47 (PDF page 51).",
+      "status": "inquiry_finding",
+      "limits": "A UK-focused official inquiry, not a judicial determination of war legality or a finding of commercial motive."
+    },
+    {
+      "section": "POWER",
+      "id": "OIL-C001",
+      "claim": "UNSCR 1483 provided for DFI held by the Central Bank of Iraq, audited through the international monitoring framework, and disbursed at the Authority’s direction in consultation with the Iraqi interim administration for specified Iraqi-benefit purposes.",
+      "source_ids": [
+        "OIL-S001"
+      ],
+      "locator": "PDF p.4, paragraphs12–14",
+      "status": "binding_UN_resolution",
+      "limits": "Control over disbursement is not U.S. ownership of Iraqi oil reserves. Stewardship transferred in June 2004."
+    },
+    {
+      "section": "OIL",
+      "id": "OIL-C001",
+      "claim": "UNSCR 1483 provided for DFI held by the Central Bank of Iraq, audited through the international monitoring framework, and disbursed at the Authority’s direction in consultation with the Iraqi interim administration for specified Iraqi-benefit purposes.",
+      "source_ids": [
+        "OIL-S001"
+      ],
+      "locator": "PDF p.4, paragraphs12–14",
+      "status": "binding_UN_resolution",
+      "limits": "Control over disbursement is not U.S. ownership of Iraqi oil reserves. Stewardship transferred in June 2004."
+    },
+    {
+      "section": "OIL",
+      "id": "OIL-C002",
+      "claim": "UNSCR 1483 required Iraqi petroleum/natural-gas export proceeds into DFI, with 5% reserved for the UN Compensation Fund; the remaining share is 95%.",
+      "source_ids": [
+        "OIL-S001"
+      ],
+      "locator": "PDF pp.5–6, paragraphs20–21",
+      "status": "binding_UN_resolution",
+      "limits": "Rule for export-sale proceeds under this framework, not total Iraqi GDP or every later-year arrangement; 95% is the complement of the specified5%."
+    },
+    {
+      "section": "OIL",
+      "id": "OIL-C003",
+      "claim": "OFAC identified the Central Bank of Iraq/Oil Proceeds Receipts Account at FRBNY as opened for CBI to receive petroleum-contract proceeds and protected against attachment and judicial process under EO13303.",
+      "source_ids": [
+        "OIL-S002"
+      ],
+      "locator": "Federal Register68 FR40334, interpretive guidance paragraph",
+      "status": "official_interpretive_guidance",
+      "limits": "FRBNY account location/custody is not proof that the U.S. Treasury owns its balance."
+    },
+    {
+      "section": "OIL",
+      "id": "OIL-C004",
+      "claim": "GAO reported nearly $21bn deposited, $17bn allocated and $14bn disbursed from May 2003 to June 2004, primarily for Iraqi ministry operations and budget support.",
+      "source_ids": [
+        "OIL-S003"
+      ],
+      "locator": "Section Iraqi Revenues and Assets Funded Iraqi Government Operations; paragraphs beginning The DFI was initially comprised",
+      "status": "GAO_report",
+      "limits": "Approximate GAO presentation. Allocations and disbursements are subsets/stages, not amounts to add to deposits. DFI mixed oil proceeds, Oil-for-Food surplus and recovered assets."
+    },
+    {
+      "section": "OIL",
+      "id": "OIL-C006",
+      "claim": "GAO reported CPA stewardship transferred in June 2004 and State estimated about $18bn in additional oil revenue deposited between the transfer and May 31, 2005.",
+      "source_ids": [
+        "OIL-S003"
+      ],
+      "locator": "Same section, The CPA turned DFI stewardship and According to State Department estimates",
+      "status": "GAO_report_of_State_estimate",
+      "limits": "Later period; Iraqi government stewardship, not continuing CPA control. Not a new appropriation from U.S. taxpayers."
+    },
+    {
+      "section": "CONTRACTS",
+      "id": "OIL-C007",
+      "claim": "SIGIR reports CPA PRB decisions allocated $1.4bn of DFI money to additional Restore Iraqi Oil task orders from September 2003 through March 2004.",
+      "source_ids": [
+        "OIL-S004"
+      ],
+      "locator": "PDF AND printed p.35, Oil subsection, final paragraph, note85",
+      "status": "SIGIR_historical_report",
+      "limits": "Allocation, not a verified cash-payment total or profit. Initial RIO was awarded to KBR; this amount overlaps later contract revenue and DFI totals."
+    },
+    {
+      "section": "CONTRACTS",
+      "id": "OIL-C008",
+      "claim": "SIGIR identifies March 2003 KBR RIO as sole-source, then fully competitive January 16, 2004 replacement awards with initial ceilings $800m for Worley/Parsons north and $1.2bn for KBR south.",
+      "source_ids": [
+        "OIL-S004"
+      ],
+      "locator": "PDF AND printed p.35, Oil subsection",
+      "status": "SIGIR_historical_report",
+      "limits": "Initial ceiling snapshots, not payments or profit; later contract modifications may increase ceilings. Do not label all Iraqi oil work no-bid."
+    },
+    {
+      "section": "CONTRACTS",
+      "id": "OIL-C009",
+      "claim": "GAO found the initial $1.9m oil-planning task outside LOGCAP’s scope without separate justification; planners expected that assigning the plan to KBR would leave it uniquely qualified initially to implement it. GAO found the later RIO sole-source award generally complied with applicable law.",
+      "source_ids": [
+        "OIL-S005"
+      ],
+      "locator": "Contracting for Iraqi Oil Infrastructure Restoration and AppendixII sole-source discussion",
+      "status": "GAO_finding",
+      "limits": "This explains an execution-contract advantage. It is not a finding that KBR caused the war or that all later billing was lawful."
+    },
+    {
+      "section": "PRIVATE INTERESTS",
+      "id": "INT-C001",
+      "claim": "Cheney served as Halliburton CEO from October 1995 until resignation and retirement on August 16, 2000; David J. Lesar succeeded him that date.",
+      "source_ids": [
+        "INT-S001"
+      ],
+      "locator": "2001 proxy: Compensation Committee Report p11; Summary Compensation Table footnote6 p17; retirement arrangements pp22-23",
+      "status": "documented_record",
+      "limits": ""
+    },
+    {
+      "section": "PRIVATE INTERESTS",
+      "id": "INT-C010",
+      "claim": "The CY2002 tax-release summary reports $162,392 of fixed Halliburton deferred compensation for 1999 CEO services.",
+      "source_ids": [
+        "INT-S005"
+      ],
+      "locator": "paragraph identifying Halliburton deferred compensation and December 1998 election",
+      "status": "office_reported",
+      "limits": "Payment during vice presidency is documented; the reported amount followed the fixed pre-existing schedule with interest, not Halliburton current profits or number of war contracts. Not an independent bank reconciliation."
+    },
+    {
+      "section": "PRIVATE INTERESTS",
+      "id": "INT-C011",
+      "claim": "The CY2003 tax-release summary reports $178,437 of fixed Halliburton deferred compensation for 1999 CEO services.",
+      "source_ids": [
+        "INT-S006"
+      ],
+      "locator": "paragraph identifying Halliburton deferred compensation and December 1998 election",
+      "status": "office_reported",
+      "limits": "Payment during vice presidency is documented; the reported amount followed the fixed pre-existing schedule with interest, not Halliburton current profits or number of war contracts. Not an independent bank reconciliation."
+    },
+    {
+      "section": "PRIVATE INTERESTS",
+      "id": "INT-C012",
+      "claim": "The CY2004 tax-release summary reports $194,852 of fixed Halliburton deferred compensation for 1999 CEO services.",
+      "source_ids": [
+        "INT-S007"
+      ],
+      "locator": "paragraph identifying Halliburton deferred compensation and December 1998 election",
+      "status": "office_reported",
+      "limits": "Payment during vice presidency is documented; the reported amount followed the fixed pre-existing schedule with interest, not Halliburton current profits or number of war contracts. Not an independent bank reconciliation."
+    },
+    {
+      "section": "PRIVATE INTERESTS",
+      "id": "INT-C013",
+      "claim": "The CY2005 tax-release summary reports $211,465 of fixed Halliburton deferred compensation for 1999 CEO services.",
+      "source_ids": [
+        "INT-S008"
+      ],
+      "locator": "paragraph identifying Halliburton deferred compensation and December 1998 election",
+      "status": "office_reported",
+      "limits": "Payment during vice presidency is documented; the reported amount followed the fixed pre-existing schedule with interest, not Halliburton current profits or number of war contracts. Not an independent bank reconciliation."
+    },
+    {
+      "section": "PRIVATE INTERESTS",
+      "id": "INT-C014",
+      "claim": "The four CY2002–2005 elective deferred-compensation figures total $747,146.",
+      "source_ids": [
+        "INT-S005",
+        "INT-S006",
+        "INT-S007",
+        "INT-S008"
+      ],
+      "locator": "sum162392+178437+194852+211465",
+      "status": "calculated_from_primary_records",
+      "limits": "Excludes Jan2 2001 payment and any separately reported senior-executive payout. Not a total of all personal income, and not a measure of war-caused gain."
+    },
+    {
+      "section": "PRIVATE INTERESTS",
+      "id": "INT-C016",
+      "claim": "The January 18 2001 agreement assigns exercise/sale decisions to an administrative agent without donor consultation and directs net proceeds, after exercise costs, taxes and transaction expenses, to specified charities.",
+      "source_ids": [
+        "INT-S030",
+        "INT-S001"
+      ],
+      "locator": "Gift Agreement pp1–4, RecitalsB-D, §§1(b),2(a-b),3; SEC2001proxy p23",
+      "status": "original_agreement_corrob_by_issuer",
+      "limits": "Title to nontransferable options remained with donors; assignment concerns economic proceeds. Executed agreement supports insulation but is not an audit of subsequent compliance or every bank transfer."
+    },
+    {
+      "section": "PRIVATE INTERESTS",
+      "id": "INT-C017",
+      "claim": "Gift Agreement §8(e) is irrevocable; only unanimous technical or clarifying amendments to carry out its purpose are permitted. §7 permits agent replacement under specified conditions.",
+      "source_ids": [
+        "INT-S030"
+      ],
+      "locator": "Gift Agreement pp5–6 §§7 and8(e)",
+      "status": "original_agreement",
+      "limits": "Do not describe this as sale of the options or as an unrestricted blind trust. Section 8(c) also says the agreement does not confer third-party legal rights on charities."
+    },
+    {
+      "section": "PRIVATE INTERESTS",
+      "id": "INT-C045",
+      "claim": "The ownership footnote explicitly discloses Carlucci’s additional indirect interest in Iron Horse Investors, L.L.C. through Carlyle-UDLP Partners, L.P. and membership in TCG Holdings, L.L.C.",
+      "source_ids": [
+        "INT-S027",
+        "INT-S043"
+      ],
+      "locator": "2001 S-1/A, page 57, footnote 3; 2003 proxy, ownership footnote 4.",
+      "status": "issuer_reported",
+      "limits": "The percentage, purchase basis, carried interest and actual distributions to Carlucci are not given. Attribution of voting control does not mean personal ownership of all fund assets."
+    },
+    {
+      "section": "PRIVATE INTERESTS",
+      "id": "WAR-C106",
+      "claim": "The KBR defendants settled LOGCAP III kickback and false-claims litigation for $13.67 million, comprising $12 million new payment plus $1.67 million previously paid contract restitution.",
+      "source_ids": [
+        "WAR-S030"
+      ],
+      "locator": "Opening paragraphs",
+      "status": "civil_settlement",
+      "limits": "Not all new cash. DOJ describes a 2021 partial summary judgment on several claims but says remaining settled claims are allegations without a determination of liability. Preserve this procedural distinction. Kellogg Brown & Root Inc. is not silently substituted with the differently named public parent KBR Inc."
+    },
+    {
+      "section": "WHAT THE MONEY SHOWS",
+      "id": "WAR-C009",
+      "claim": "Sum of four expressly reported annual Iraq-related revenue amounts: approximately $20.8 billion.",
+      "source_ids": [
+        "WAR-S001",
+        "WAR-S002",
+        "WAR-S003"
+      ],
+      "locator": "Annual Iraq-related-work paragraphs; 3.6 + 7.1 + 5.4 + 4.7 billion",
+      "status": "calculated_from_reported_annuals",
+      "limits": "Rounded annual figures. Overlaps KBR geographic Iraq revenue and related contract obligations; do not add them."
+    },
+    {
+      "section": "WHAT THE MONEY SHOWS",
+      "id": "WAR-C010",
+      "claim": "Sum of four expressly reported Iraq-related operating-income amounts: $501 million before corporate costs and taxes; approximately 2.41% of the rounded $20.8 billion revenue.",
+      "source_ids": [
+        "WAR-S001",
+        "WAR-S002",
+        "WAR-S003"
+      ],
+      "locator": "85 + 78 + 172 + 166 million",
+      "status": "calculated_from_reported_annuals",
+      "limits": "An operating-income subtotal, not net profit, executive wealth, or evidence that any official received these funds."
+    },
+    {
+      "section": "WHAT THE MONEY SHOWS",
+      "id": "WAR-C087",
+      "claim": "DOJ reports Bloom received more than $8.6 million in rigged CPA contracts in a bribery and money-laundering scheme involving CPA comptroller Robert Stein and officials.",
+      "source_ids": [
+        "WAR-S023"
+      ],
+      "locator": "DOJ February 16, 2007 release",
+      "status": "guilty_plea_and_sentence",
+      "limits": "More than $8.6m of rigged contracts, not necessarily identical to net personal gain; restitution, forfeiture and bribes overlap the scheme and must not be added as independent contract losses."
+    },
+    {
+      "section": "WHAT THE MONEY SHOWS",
+      "id": "WAR-C088",
+      "claim": "Bloom was sentenced to 46 months and ordered to forfeit $3.6 million after his guilty plea to bribery, money laundering and conspiracy.",
+      "source_ids": [
+        "WAR-S023"
+      ],
+      "locator": "Opening paragraphs",
+      "status": "criminal_sentence",
+      "limits": "Order rather than independently verified collected cash. Do not add to contract value as additional fraud loss."
+    },
+    {
+      "section": "WHAT THE MONEY SHOWS",
+      "id": "WAR-C089",
+      "claim": "DOJ reports CPA comptroller Robert Stein was sentenced to nine years on January 29, 2007 for his role in the same conspiracy, bribery, money laundering and weapons case.",
+      "source_ids": [
+        "WAR-S023"
+      ],
+      "locator": "Closing paragraphs",
+      "status": "sentenced",
+      "limits": "Named individual criminal outcome; does not impute culpability to every CPA official or contractor."
+    }
+  ],
+  "sources": [
+    {
+      "id": "INT-S019",
+      "title": "9/11 Commission Report Chapter10",
+      "url": "https://www.9-11commission.gov/report/911Report_Ch10.htm"
+    },
+    {
+      "id": "INT-S036",
+      "title": "Iraq Inquiry Executive Summary",
+      "url": "https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf"
+    },
+    {
+      "id": "OIL-S001",
+      "title": "UN Security Council Resolution 1483 (2003)",
+      "url": "https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf"
+    },
+    {
+      "id": "OIL-S002",
+      "title": "OFAC interpretive guidance: Central Bank of Iraq/Oil Proceeds Receipts Account",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2003-07-07/html/03-17059.htm"
+    },
+    {
+      "id": "OIL-S003",
+      "title": "GAO-05-876: Rebuilding Iraq, funding and reconstruction",
+      "url": "https://www.gao.gov/assets/a247272.html"
+    },
+    {
+      "id": "OIL-S004",
+      "title": "SIGIR Iraq Reconstruction: Lessons in Contracting and Procurement",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-LPS86418/pdf/GOVPUB-S-PURL-LPS86418.pdf"
+    },
+    {
+      "id": "OIL-S005",
+      "title": "GAO-04-605: Iraq fiscal 2003 contract award procedures",
+      "url": "https://www.gao.gov/assets/a242676.html"
+    },
+    {
+      "id": "INT-S001",
+      "title": "Halliburton 2001 proxy, complete SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000093066101000887/0000930661-01-000887.txt"
+    },
+    {
+      "id": "INT-S005",
+      "title": "Cheney CY2002 tax-return release",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/04/20030411-8.html"
+    },
+    {
+      "id": "INT-S006",
+      "title": "Cheney CY2003 tax-return release",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/04/20040413-5.html"
+    },
+    {
+      "id": "INT-S007",
+      "title": "Cheney CY2004 tax-return release",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2005/04/20050415-3.html"
+    },
+    {
+      "id": "INT-S008",
+      "title": "Cheney CY2005 tax-return release",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2006/04/20060414-2.html"
+    },
+    {
+      "id": "INT-S030",
+      "title": "Cheney signed Gift Trust Agreement (original scan hosted by FactCheck)",
+      "url": "https://cdn.factcheck.org/UploadedFiles/Cheney_Gift_Trust_Agreement.pdf"
+    },
+    {
+      "id": "INT-S027",
+      "title": "United Defense 2001 IPO amended registration",
+      "url": "https://www.sec.gov/Archives/edgar/data/1051719/000095010901505339/ds1a.txt"
+    },
+    {
+      "id": "INT-S043",
+      "title": "United Defense 2003 proxy",
+      "url": "https://www.sec.gov/Archives/edgar/data/1051719/000095013303001494/w85406def14a.htm"
+    },
+    {
+      "id": "WAR-S030",
+      "title": "DOJ June 14, 2022 KBR kickback and false claims resolution",
+      "url": "https://www.justice.gov/archives/opa/pr/kbr-defendants-agree-settle-kickback-and-false-claims-allegations"
+    },
+    {
+      "id": "WAR-S001",
+      "title": "Halliburton 2005 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501206000124/ed10k2005_final.htm"
+    },
+    {
+      "id": "WAR-S002",
+      "title": "Halliburton 2004 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501205000055/ed10k2004_final.htm"
+    },
+    {
+      "id": "WAR-S003",
+      "title": "Halliburton 2006 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501207000072/ed10k2006_final.htm"
+    },
+    {
+      "id": "WAR-S023",
+      "title": "DOJ February 16, 2007 Philip Bloom CPA bribery sentencing",
+      "url": "https://www.justice.gov/archive/opa/pr/2007/February/07_crm_089.html"
+    }
+  ],
+  "notes": [
+    "DFI amounts are rounded GAO values; allocations/disbursements are not added to deposits.",
+    "KBR initial sole-source award was generally legally compliant in GAO’s assessment; separate planning task exceeded LOGCAP scope.",
+    "Named2022 defendants are contextual entity identities, not a statement that all belonged to one unchanging legal company.",
+    "The abandoned long draft remains iraq_2000.md and is not the requested compact final."
+  ]
+}

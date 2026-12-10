@@ -44,6 +44,8 @@ El acuerdo de Camp 57 exige contabilidad mensual de ingresos, facturas detallada
 
 En la audiencia de Luisiana del 30 de agosto de 2018, el auditor recomendó **cero recortes de fondos para los tres casos presentados**, priorizando correcciones y seguimiento. Cada hallazgo requiere comprobar corrección, dinero recuperado y sanción. [Actas y revisión del cumplimiento](https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Audit%20findings%20versus%20actual%20enforcement/Correction%20versus%20accountability%20-%2020261209/index.html).
 
+[Sucesión del DOJ y reasignaciones en Antitrust: cronología y fuentes del 9 de diciembre de 2026](https://prisonrecords.github.io/Map/doj-succession/index.html)
+
 ## Seguir las mismas preguntas en los casos locales
 
 | Caso | Parte del recorrido que puedes seguir |
@@ -57,6 +59,8 @@ En la audiencia de Luisiana del 30 de agosto de 2018, el auditor recomendó **ce
 ## Estudios comparativos
 
 Cada estudio tiene sus documentos y cronología financiera: [finanzas de las guerras, el WTC, COVID e Irán](https://prisonrecords.github.io/Map/financial-history/index.html), [presidentes y candidatos](https://prisonrecords.github.io/Map/presidential-elections/index.html), [empresas de COVID, directivos y Fauci](https://prisonrecords.github.io/Map/covid-finances/index.html), [acuerdos empresariales federales](https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Government%20deals%20and%20financial%20interests/index.html) e [historia de los poderes de emergencia](https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html).
+
+[Control del petróleo y pagos a contratistas](https://prisonrecords.github.io/Map/financial-history/oil-comparison/index.html) · [Irak](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iraq-war-oil-contracts-20261209.png) · [Irán](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iran-war-oil-contracts-20261209.png)
 
 ## Consultar y utilizar los documentos
 

@@ -1,15 +1,15 @@
 {
   "schema": "prisonrecords.public-notebook.v1",
-  "notes": 1386,
-  "previous_browser_notes": 1374,
-  "previous_index_notes": 1386,
+  "notes": 1388,
+  "previous_browser_notes": 1386,
+  "previous_index_notes": 1388,
   "added_index_notes": [],
   "existing_paths_preserved": true,
   "all_parents_resolve": true,
   "index_hashes_reconciled": [],
-  "input_index_sha256": "bc1532a98a49d327d6de8e04fca097ece633f221659a8cbb7b8cc3c5dd034293",
-  "index_sha256": "bc1532a98a49d327d6de8e04fca097ece633f221659a8cbb7b8cc3c5dd034293",
-  "html_sha256": "6a3648f27ca2a79eda6146832f7738d11942d94c540747cde2a419b023c29b38",
+  "input_index_sha256": "d182694077cedad0232318a0cdbffe6ad72107eec18ce5a24b3e12624301d716",
+  "index_sha256": "d182694077cedad0232318a0cdbffe6ad72107eec18ce5a24b3e12624301d716",
+  "html_sha256": "bc493eb9d6f49c7d1ccd0e3944c5e9f607a85136974a6af2eceb52b16446e633",
   "public_markdown_inputs": [
     {
       "path": "Trilium/LLCs/Contracting and related parties/Ethics obligations survive entity separation/README.md",
@@ -6940,6 +6940,16 @@
       "path": "Trilium/Pipeline/War and crisis financial histories/Accounting and remaining records/README.md",
       "sha256": "0dc67288336a3bcec02c39ed81f696be613a05d889c8c687b96283689b2d6376",
       "bytes": 22194
+    },
+    {
+      "path": "Trilium/Pipeline/War and crisis financial histories/Oil control and contractor payments/README.md",
+      "sha256": "4f2a6f18d2277dc6f1db4def8d23cd8070781308c0de084030c06209e7f30e82",
+      "bytes": 20553
+    },
+    {
+      "path": "Trilium/Law/Federal oversight/DOJ succession and Antitrust staffing - 20261209/README.md",
+      "sha256": "e9f2773c23a32a7d96ba4171fdce326675260688ab4032136a1da2544783ea5c",
+      "bytes": 23168
     }
   ],
   "native_trilium": "Not modified by this public export builder"

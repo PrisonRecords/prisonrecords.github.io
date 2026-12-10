@@ -155,6 +155,8 @@ def main():
 })();
 """)
  studies=[
+  ('Oil control and contractor payments', 'Iraq oil revenues and Iran payment restrictions, with distinct contractor and personal-benefit measures.', 'Map/financial-history/oil-comparison/index.html'),
+  ('DOJ succession and Antitrust staffing', 'The December 9 order, earlier vacancies, staffing directives and appointment guardrails.', 'Map/doj-succession/index.html'),
   ("Presidents and election candidates","Dated company roles, financial disclosures, public decisions and claim-by-claim receipts.","Map/presidential-elections/index.html"),
   ("War, WTC, COVID and Iran finances","Dated contracts, insurance, corporate revenue and personal interests, with source receipts and accounting limits.","Map/financial-history/index.html"),
   ("COVID financial benefits","Company revenue, executive equity, Fauci's disclosed awards and institutional royalties.","Map/covid-finances/index.html"),

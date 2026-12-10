@@ -237,3 +237,7 @@ Receipt IDs above provide the claim, exact locator, status and limitations. Sour
 [WAR-S030]: https://www.justice.gov/archives/opa/pr/kbr-defendants-agree-settle-kickback-and-false-claims-allegations
 [WAR-S031]: https://www.sec.gov/Archives/edgar/data/16058/000162828026066827/caci-20260930.htm
 [WAR-S045]: https://www.sec.gov/Archives/edgar/data/1124198/000112419826000078/flr-20260930.htm
+
+## Oil control and DOJ oversight: December 9 additions
+
+[Oil control and contractor payments](https://prisonrecords.github.io/Map/financial-history/oil-comparison/index.html) · [Iraq diagram](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iraq-war-oil-contracts-20261209.png) · [Iran diagram](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iran-war-oil-contracts-20261209.png) · [DOJ succession and Antitrust staffing](https://prisonrecords.github.io/Map/doj-succession/index.html)

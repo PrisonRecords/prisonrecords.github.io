@@ -15630,3 +15630,217 @@ Record status: court_reported_paid
 Limit: Separate from the main-site $4.5818bn program; encompasses property and business-interruption losses.
 
 Relationship limit: The existing map retains a longer court-caption name. Compare the source opinions and registry records before treating the labels as exact legal aliases. This comparison adds no insurance money or personal-payment inference.","[{""title"":""SDNY 7 World Trade Company v. United Airlines, corrected opinion and order, document 233"",""url"":""https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2008cv03722/324304/233/0.pdf?ts=1411560164"",""locator"":""2012 corrected opinion PDF p.3; 2013 findings ¶23; claim WTC-C067""},{""title"":""World Trade Center Properties LLC v. United Airlines, 957 F. Supp. 2d 501"",""url"":""https://openjurist.org/957/fsupp2d/501/world-trade-center-properties-llc-v-united-airlines-inc-8726734"",""locator"":""2012 corrected opinion PDF p.3; 2013 findings ¶23; claim WTC-C067""}]",name_match
+oil-doj-edge-4a28175558fedd37ab4d,oil-doj-un-security-council-082eb169c0,history-development-fund-for-iraq-64dec583,authorizes framework · 2003,False,True,"OIL-C001 — UNSCR 1483 provided for DFI held by the Central Bank of Iraq, audited through the international monitoring framework, and disbursed at the Authority’s direction in consultation with the Iraqi interim administration for specified Iraqi-benefit purposes.
+Period: 2003-05-22 onward during CPA administration
+Status: binding_UN_resolution
+Limit: Control over disbursement is not U.S. ownership of Iraqi oil reserves. Stewardship transferred in June 2004.
+
+OIL-C002 — UNSCR 1483 required Iraqi petroleum/natural-gas export proceeds into DFI, with 5% reserved for the UN Compensation Fund; the remaining share is 95%.
+Period: 2003 framework
+Status: binding_UN_resolution
+Limit: Rule for export-sale proceeds under this framework, not total Iraqi GDP or every later-year arrangement; 95% is the complement of the specified5%.
+
+Relationship limit: ","[{""title"":""UN Security Council Resolution 1483 (2003)"",""url"":""https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf"",""locator"":""PDF p.4, paragraphs12–14; claim OIL-C001""},{""title"":""UN Security Council Resolution 1483 (2003)"",""url"":""https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf"",""locator"":""PDF pp.5–6, paragraphs20–21; claim OIL-C002""}]",authorization
+oil-doj-edge-85e3dd677a0d089c3461,oil-doj-cpa-authority-790cf61db3,oil-doj-dfi-disbursements-8b5eadf209,directs · 2003–June2004,False,True,"OIL-C001 — UNSCR 1483 provided for DFI held by the Central Bank of Iraq, audited through the international monitoring framework, and disbursed at the Authority’s direction in consultation with the Iraqi interim administration for specified Iraqi-benefit purposes.
+Period: 2003-05-22 onward during CPA administration
+Status: binding_UN_resolution
+Limit: Control over disbursement is not U.S. ownership of Iraqi oil reserves. Stewardship transferred in June 2004.
+
+Relationship limit: ","[{""title"":""UN Security Council Resolution 1483 (2003)"",""url"":""https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf"",""locator"":""PDF p.4, paragraphs12–14; claim OIL-C001""}]",executive_direction
+oil-doj-edge-1b1b195dc1630e5bd4b2,oil-doj-iraqi-oil-purchasers-9ede3fc206,oil-doj-central-bank-of-iraq-oil-proceeds-account--cbfadd2a5f,pays sale proceeds · 2003 framework,False,True,"OIL-C002 — UNSCR 1483 required Iraqi petroleum/natural-gas export proceeds into DFI, with 5% reserved for the UN Compensation Fund; the remaining share is 95%.
+Period: 2003 framework
+Status: binding_UN_resolution
+Limit: Rule for export-sale proceeds under this framework, not total Iraqi GDP or every later-year arrangement; 95% is the complement of the specified5%.
+
+OIL-C003 — OFAC identified the Central Bank of Iraq/Oil Proceeds Receipts Account at FRBNY as opened for CBI to receive petroleum-contract proceeds and protected against attachment and judicial process under EO13303.
+Period: 2003-06-20 guidance; published2003-07-07
+Status: official_interpretive_guidance
+Limit: FRBNY account location/custody is not proof that the U.S. Treasury owns its balance.
+
+Relationship limit: Account custody does not transfer title to U.S. Treasury.","[{""title"":""UN Security Council Resolution 1483 (2003)"",""url"":""https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf"",""locator"":""PDF pp.5–6, paragraphs20–21; claim OIL-C002""},{""title"":""OFAC interpretive guidance: Central Bank of Iraq/Oil Proceeds Receipts Account"",""url"":""https://www.govinfo.gov/content/pkg/FR-2003-07-07/html/03-17059.htm"",""locator"":""Federal Register68 FR40334, interpretive guidance paragraph; claim OIL-C003""}]",custodial_transfer
+oil-doj-edge-9c8457038c37cedca6ce,oil-doj-iraqi-oil-export-proceeds-a64dd3edf3,history-development-fund-for-iraq-64dec583,allocates95percent · 2003 framework,False,True,"OIL-C002 — UNSCR 1483 required Iraqi petroleum/natural-gas export proceeds into DFI, with 5% reserved for the UN Compensation Fund; the remaining share is 95%.
+Period: 2003 framework
+Status: binding_UN_resolution
+Limit: Rule for export-sale proceeds under this framework, not total Iraqi GDP or every later-year arrangement; 95% is the complement of the specified5%.
+
+Relationship limit: ","[{""title"":""UN Security Council Resolution 1483 (2003)"",""url"":""https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf"",""locator"":""PDF pp.5–6, paragraphs20–21; claim OIL-C002""}]",authorization
+oil-doj-edge-a19f0e45aef0262fdb9d,oil-doj-iraqi-oil-export-proceeds-a64dd3edf3,oil-doj-un-compensation-fund-2800d77d1a,allocates5percent · 2003 framework,False,True,"OIL-C002 — UNSCR 1483 required Iraqi petroleum/natural-gas export proceeds into DFI, with 5% reserved for the UN Compensation Fund; the remaining share is 95%.
+Period: 2003 framework
+Status: binding_UN_resolution
+Limit: Rule for export-sale proceeds under this framework, not total Iraqi GDP or every later-year arrangement; 95% is the complement of the specified5%.
+
+Relationship limit: ","[{""title"":""UN Security Council Resolution 1483 (2003)"",""url"":""https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf"",""locator"":""PDF pp.5–6, paragraphs20–21; claim OIL-C002""}]",authorization
+oil-doj-edge-a1d4c0f52b9abc65e6c7,history-development-fund-for-iraq-64dec583,oil-doj-iraqi-ministries-and-civilian-administrati-b09d470b1f,funds · 2003–2004,False,True,"OIL-C001 — UNSCR 1483 provided for DFI held by the Central Bank of Iraq, audited through the international monitoring framework, and disbursed at the Authority’s direction in consultation with the Iraqi interim administration for specified Iraqi-benefit purposes.
+Period: 2003-05-22 onward during CPA administration
+Status: binding_UN_resolution
+Limit: Control over disbursement is not U.S. ownership of Iraqi oil reserves. Stewardship transferred in June 2004.
+
+OIL-C004 — GAO reported nearly $21bn deposited, $17bn allocated and $14bn disbursed from May 2003 to June 2004, primarily for Iraqi ministry operations and budget support.
+Period: 2003-05 through2004-06
+Status: GAO_report
+Limit: Approximate GAO presentation. Allocations and disbursements are subsets/stages, not amounts to add to deposits. DFI mixed oil proceeds, Oil-for-Food surplus and recovered assets.
+
+OIL-C005 — GAO’s broader Iraqi-funds universe was about $23bn during May 2003–June 2004, including DFI plus vested/seized assets; about $7bn was allocated to relief/reconstruction, while most supported government operations.
+Period: 2003-05 through2004-06
+Status: GAO_report
+Limit: Overlaps DFI; do not add $23bn and $21bn. The $7bn allocation is included, not additional.
+
+Relationship limit: ","[{""title"":""UN Security Council Resolution 1483 (2003)"",""url"":""https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf"",""locator"":""PDF p.4, paragraphs12–14; claim OIL-C001""},{""title"":""GAO-05-876: Rebuilding Iraq, funding and reconstruction"",""url"":""https://www.gao.gov/assets/a247272.html"",""locator"":""Section Iraqi Revenues and Assets Funded Iraqi Government Operations; paragraphs beginning The DFI was initially comprised; claim OIL-C004""},{""title"":""GAO-05-876: Rebuilding Iraq, funding and reconstruction"",""url"":""https://www.gao.gov/assets/a247272.html"",""locator"":""Same section, paragraph beginning Iraqi funds, which totaled; claim OIL-C005""}]",budget
+oil-doj-edge-d0ea7c5d494f4e8997b8,oil-doj-cpa-program-review-board-9ab868568b,oil-doj-kbr-restore-iraqi-oil-task-orders-d0ead68351,allocates DFI money · September2003–March2004,False,True,"OIL-C007 — SIGIR reports CPA PRB decisions allocated $1.4bn of DFI money to additional Restore Iraqi Oil task orders from September 2003 through March 2004.
+Period: 2003-09 through2004-03
+Status: SIGIR_historical_report
+Limit: Allocation, not a verified cash-payment total or profit. Initial RIO was awarded to KBR; this amount overlaps later contract revenue and DFI totals.
+
+Relationship limit: Allocation is not disbursement or profit.","[{""title"":""SIGIR Iraq Reconstruction: Lessons in Contracting and Procurement"",""url"":""https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-LPS86418/pdf/GOVPUB-S-PURL-LPS86418.pdf"",""locator"":""PDF AND printed p.35, Oil subsection, final paragraph, note85; claim OIL-C007""}]",authorization
+oil-doj-edge-840bbf8f52ec3d7b1429,oil-doj-iraqi-interim-government-1bdcba25a8,history-development-fund-for-iraq-64dec583,assumes stewardship · June2004 onward,False,True,"OIL-C006 — GAO reported CPA stewardship transferred in June 2004 and State estimated about $18bn in additional oil revenue deposited between the transfer and May 31, 2005.
+Period: 2004-06-28 through2005-05-31
+Status: GAO_report_of_State_estimate
+Limit: Later period; Iraqi government stewardship, not continuing CPA control. Not a new appropriation from U.S. taxpayers.
+
+Relationship limit: ","[{""title"":""GAO-05-876: Rebuilding Iraq, funding and reconstruction"",""url"":""https://www.gao.gov/assets/a247272.html"",""locator"":""Same section, The CPA turned DFI stewardship and According to State Department estimates; claim OIL-C006""}]",management
+oil-doj-edge-de70dc9530a817b4a549,oil-doj-south-basra-oil-company-9a7c15035f,oil-doj-bp-cnpc-somo-consortium-8600597cbd,awards TSC · 2009,False,True,"OIL-C010 — The November 2009 SEC-filed announcement gives consortium shares BP38%, CNPC37%, SOMO25%; after a10% output increase the TSC provided cost recovery and a $2 fee per incremental barrel.
+Period: 2009-11-03 agreement announcement
+Status: issuer_SEC_filing
+Limit: Consortium contractual interests, not ownership of those percentages of Iraqi reserves; cost recovery and a fee are different from the total market value of produced oil.
+
+Relationship limit: ","[{""title"":""BP SEC-filed announcement: Rumaila technical service contract"",""url"":""https://www.sec.gov/Archives/edgar/data/313807/000119163809001108/bp200911036k.htm"",""locator"":""Announcement opening paragraphs and paragraph beginning Once production has been raised; claim OIL-C010""}]",contract_executed
+oil-doj-edge-7a89000e08481bfdcfe6,oil-doj-rumaila-oil-allocations-ee1fac7a08,oil-doj-bp-technical-service-remuneration-2b99a907b2,pays fees in kind · Before June2022 transfer,False,True,"OIL-C011 — BP states the field is owned by Iraq’s Basra Oil Company; BP received technical-service fees taken as oil allocations, and in June 2022 BP/PetroChina transferred TSC interests to jointly owned BECL.
+Period: 2009–2022 contractual history; issuer statement2023
+Status: issuer_statement
+Limit: Issuer account of its contractual role; fees paid in oil are commercial benefit without conveying ownership of the field. Includes BP’s distinction between contractor and operator.
+
+Relationship limit: Not ownership of the field.","[{""title"":""BP responds to BBC story: Rumaila ownership and fee arrangements"",""url"":""https://www.bp.com/press-and-publications/press-releases/bp-responds-to-bbc-story-on-rumaila-oilfield"",""locator"":""Reporting subsection and bullet list on Rumaila ownership, operator and 2022 transfer; claim OIL-C011""}]",contract_reported
+oil-doj-edge-da668563a9e3c477d2b1,oil-doj-bp-and-petrochina-df63b1ee9b,oil-doj-basra-energy-company-limited-45addeb49c,own and transfer TSC interests · June2022,False,True,"OIL-C011 — BP states the field is owned by Iraq’s Basra Oil Company; BP received technical-service fees taken as oil allocations, and in June 2022 BP/PetroChina transferred TSC interests to jointly owned BECL.
+Period: 2009–2022 contractual history; issuer statement2023
+Status: issuer_statement
+Limit: Issuer account of its contractual role; fees paid in oil are commercial benefit without conveying ownership of the field. Includes BP’s distinction between contractor and operator.
+
+Relationship limit: ","[{""title"":""BP responds to BBC story: Rumaila ownership and fee arrangements"",""url"":""https://www.bp.com/press-and-publications/press-releases/bp-responds-to-bbc-story-on-rumaila-oilfield"",""locator"":""Reporting subsection and bullet list on Rumaila ownership, operator and 2022 transfer; claim OIL-C011""}]",ownership
+oil-doj-edge-47b0965f8253bc0bbd90,oil-doj-trump-administration-treasury-46ac7ca2ad,oil-doj-iranian-oil-revenue-access-2354dbf1af,restricts as explicit policy · August–December2026,False,True,"OIL-C012 — The White House announced Operation Economic Outcast on August 24, 2026 as a campaign to sever Iran’s remaining financial and commercial lifelines, including oil purchasers, transporters and financial facilitators.
+Period: 2026-08-24
+Status: official_administration_statement
+Limit: Evidence that denying revenue is an explicit policy objective; not an audited measure of its effectiveness or evidence of a private recipient.
+
+OIL-C014 — On December 2, 2026 Treasury said Iran had not loaded oil since August 25 and had sold remaining available oil outside the blockade; it described difficulty recouping revenues through oil trustees.
+Period: 2026-12-02 assessment
+Status: administration_claim
+Limit: Not independently reconciled tanker/account data. The phrase about Iran losing control of its Treasury does not establish U.S. legal ownership of Iran’s national treasury.
+
+Relationship limit: ","[{""title"":""White House: launch of Operation Economic Outcast"",""url"":""https://www.whitehouse.gov/releases/2026/08/operation-economic-outcast-total-isolation-of-the-iranian-regime/"",""locator"":""Announcement opening and Treasury secretary statement; claim OIL-C012""},{""title"":""Treasury: 100 days of Operation Economic Outcast"",""url"":""https://www.treas.gov/news/press-releases/sb0701/"",""locator"":""The Regime’s Oil Lifelines Have Dried Up subsection; claim OIL-C014""}]",executive_direction
+oil-doj-edge-45e7becc3919f1f15f4a,oil-doj-u-s-forces-f160edfb47,oil-doj-iranian-ports-coastline-eef79981a4,blockades · April–June2026 and July2026 onward,False,True,"OIL-C013 — Lead IG reports the United States reinstated its naval blockade July 14, 2026 after an initial April 13–June 18 period; CENTCOM reported122 redirected vessels by September 24.
+Period: 2026-04-13 through2026-09-24
+Status: Lead_IG_report_of_CENTCOM
+Limit: Reported operational count; not barrels confiscated, title transfer or an oil-sale proceeds ledger.
+
+Relationship limit: ","[{""title"":""Lead Inspector General Operation Epic Fury July–September 2026"",""url"":""https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf"",""locator"":""PDF p.7 / printed p.5, U.S. blockade of Iranian ports; claim OIL-C013""}]",executive_direction
+oil-doj-edge-3bb33b0e12369c48ff3b,oil-doj-ofac-d81dc6d22f,oil-doj-baranskyi-linked-oil-network-25b65a20b1,designates and blocks · December2026,False,True,"OIL-C015 — The December 8 Treasury designation says a Baranskyi-linked facilitator network moved hundreds of millions of dollars of Iranian oil; named designated U.S.-jurisdiction property interests become blocked.
+Period: 2026-12-08
+Status: OFAC_designation_and_allegations
+Limit: Sanctions record, not a criminal conviction or payment of network revenues to the United States. “Hundreds of millions” is not converted into an invented exact amount.
+
+Relationship limit: Designation is not criminal conviction.","[{""title"":""Treasury: Operation Economic Outcast targets major oil network"",""url"":""https://www.ustreas.gov/news/press-releases/sb0706/"",""locator"":""Opening network description and Sanctions Implications; claim OIL-C015""}]",authorization
+oil-doj-edge-40d476e6a9208a2b7c85,oil-doj-ofac-gl-x-b43cd799a8,oil-doj-iranian-origin-oil-transactions-6367a14a41,"temporarily authorizes · June21–July7,2026",False,True,"OIL-C016 — Issued June 21, 2026, GL X authorized specified Iranian-origin petroleum production/sales/delivery/offloading transactions, including related U.S. imports, and allowed dollar-denominated payments owed to Iran or blocked persons; it originally ran to August 21.
+Period: 2026-06-21 until superseded2026-07-07
+Status: published_legal_instrument
+Limit: This authorization was revoked early. It did not require the U.S. blocked-account treatment later imposed by X1. Authorization is not proof of any completed shipment or payment.
+
+Relationship limit: ","[{""title"":""OFAC General Licenses X and X1, Federal Register publication"",""url"":""https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm"",""locator"":""91 FR61758–61759, General License X(a), notes1–2, and(b); claim OIL-C016""}]",authorization
+oil-doj-edge-612b4c4ac2ab32b5e876,oil-doj-ofac-gl-x1-43d462d1a4,oil-doj-u-s-blocked-interest-bearing-accounts-a5783c5f30,"requires wind down payments · July7–17,2026",False,True,"OIL-C017 — GL X1 revoked GL X on July 7, 2026 and authorized wind-down only through12:01a.m. EDT July 17; payments to blocked persons had to enter blocked, interest-bearing accounts in the United States. It did not generally authorize new purchases/loading after July 7.
+Period: 2026-07-07 through2026-07-17
+Status: published_legal_instrument
+Limit: Expired rule; not a currently open general oil licence. No recipient bank, actual balance or transaction-level payment ledger appears in this licence. Not an Iraq-style reconstruction appropriation.
+
+Relationship limit: Observed licence requirement, not evidence of a particular account balance.","[{""title"":""OFAC General Licenses X and X1, Federal Register publication"",""url"":""https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm"",""locator"":""91 FR61759, General License X1(a)–(b) and note; claim OIL-C017""}]",authorization
+oil-doj-edge-df14fa0a29f12821dbcc,oil-doj-ofac-d81dc6d22f,oil-doj-release-of-blocked-funds-b5b5e738cd,controls legal permission · 2026 relevant legal framework,False,True,"OIL-C018 — OFAC FAQ9 says blocking freezes transfers/dealings while title remains with the blocked person; exercise of ownership powers requires OFAC authorization.
+Period: Rule explained2024; applied to2026 licence context
+Status: official_regulatory_guidance
+Limit: Blocking is not forfeiture. OFAC controls legal permission for release; the custodian holds the property. This does not identify the bank for any unobserved X1 transaction.
+
+Relationship limit: ","[{""title"":""OFAC FAQ 9: blocked property and continuing title"",""url"":""https://ofac.treasury.gov/faqs/9"",""locator"":""FAQ9, first three substantive paragraphs; updated August 21, 2024; claim OIL-C018""}]",authority
+oil-doj-edge-e1a5dafea4015489073b,oil-doj-blocked-owner-78756e8ed6,oil-doj-blocked-property-46c84d7eae,retains title · while blocked,False,True,"OIL-C018 — OFAC FAQ9 says blocking freezes transfers/dealings while title remains with the blocked person; exercise of ownership powers requires OFAC authorization.
+Period: Rule explained2024; applied to2026 licence context
+Status: official_regulatory_guidance
+Limit: Blocking is not forfeiture. OFAC controls legal permission for release; the custodian holds the property. This does not identify the bank for any unobserved X1 transaction.
+
+Relationship limit: ","[{""title"":""OFAC FAQ 9: blocked property and continuing title"",""url"":""https://ofac.treasury.gov/faqs/9"",""locator"":""FAQ9, first three substantive paragraphs; updated August 21, 2024; claim OIL-C018""}]",ownership
+oil-doj-edge-80565b4597dc935efcca,oil-doj-doj-federal-courts-a0eaf75dbb,oil-doj-seized-iranian-oil-sale-proceeds-a3fba6183e,seeks forfeiture · Pre2026 cases,False,True,"OIL-C019 — DOJ’s February 2024 summary reports more than5.3 million barrels and $294 million deprived from Iranian/IRGC-linked activity across its oil and financial enforcement actions.
+Period: Actions since2019 summarized2024-02-02
+Status: DOJ_report
+Limit: Pre 2026 aggregate, not 2026 blockade proceeds, net profit, or a fund-payment total. It includes overlapping case outcomes; do not add individual sale amounts to it.
+
+OIL-C020 — DOJ reported Suez Rajan cargo sold for $74 million, with proceeds then subject to civil forfeiture; the ownership company had pleaded guilty and operating company entered a DPA.
+Period: Sale reported2024-02-02; enforcement2023
+Status: DOJ_report
+Limit: Actual sale reported; no final distribution to government/private recipients established here. Component of historical enforcement context, not extra to the $294m aggregate.
+
+Relationship limit: ","[{""title"":""DOJ Iranian oil forfeiture cases and sale-proceeds summary"",""url"":""https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil"",""locator"":""Paragraph All told, these actions and surrounding prior-case summaries; claim OIL-C019""},{""title"":""DOJ Iranian oil forfeiture cases and sale-proceeds summary"",""url"":""https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil"",""locator"":""Paragraphs beginning On September 8, 2023 and The oil was sold; claim OIL-C020""}]",litigation
+oil-doj-edge-434a16e9352963cbbb75,oil-doj-successfully-forfeited-funds-b6ce04d653,oil-doj-u-s-victims-of-state-sponsored-terrorism-f-c97ec63799,potential distribution · per applicable law,False,True,"OIL-C021 — DOJ says funds successfully forfeited with a state-sponsor connection may wholly or partly be directed to the U.S. Victims of State Sponsored Terrorism Fund.
+Period: 2024-02-02 statement of potential disposition
+Status: official_disposition_description
+Limit: Eligibility/potential routing, not evidence every seized cargo or sale dollar was finally forfeited or paid to this fund.
+
+Relationship limit: Potential rather than proven transfer.","[{""title"":""DOJ Iranian oil forfeiture cases and sale-proceeds summary"",""url"":""https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil"",""locator"":""Paragraph beginning Funds successfully forfeited; claim OIL-C021""}]",authorization
+oil-doj-edge-8ea5f125c910b035dd21,oil-doj-pdvsa-700bea2665,oil-doj-skipper-seized-cargo-792f1d0ed0,supplies · December2025 cargo,False,True,"OIL-C022 — DOJ sought forfeiture of Skipper and about1.8 million barrels seized December 10, 2025; it identified the seized cargo as supplied by Venezuela’s PdVSA while alleging prior Iran/IRGC-linked voyages.
+Period: Seizure2025-12-10; complaint2026-02-26/27
+Status: complaint_allegations_with_seizure_documented
+Limit: Do not label this entire cargo Iranian or treat a complaint as a forfeiture judgment. Ownership allegation/source and crude origin are separate from the alleged beneficiary connection.
+
+Relationship limit: ","[{""title"":""DOJ Skipper civil-forfeiture complaint announcement"",""url"":""https://www.justice.gov/usao-dc/pr/united-states-seeks-forfeiture-oil-tanker-and-18m-barrels-crude-oil-supported-iran-and"",""locator"":""DOJ opening and seizure paragraphs; court opinion pp.1–2; claim OIL-C022""},{""title"":""D.D.C. Skipper memorandum opinion, docket 26-cv-00697 Document 73"",""url"":""https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1%3A2026cv00697/289846/73/0.pdf?ts=1796467532"",""locator"":""DOJ opening and seizure paragraphs; court opinion pp.1–2; claim OIL-C022""}]",disclosure
+oil-doj-edge-29240b4801755d518f50,oil-doj-d-d-c-700c5301ee,oil-doj-skipper-forfeiture-case-e453117eaf,"dismisses for venue · December4,2026",False,True,"OIL-C023 — On December 4, 2026 D.D.C. dismissed the forfeiture action for improper venue. The opinion also notes its understanding that the government had sold the oil cargo by the July 2 hearing; the vessel-sale authorization had been stayed.
+Period: 2026-12-04 latest retrieved opinion
+Status: court_ruling
+Limit: Venue dismissal is not a merits exoneration. Sale amount, final proceeds distribution, refiling and appeal status are not established in this captured opinion.
+
+Relationship limit: ","[{""title"":""D.D.C. Skipper memorandum opinion, docket 26-cv-00697 Document 73"",""url"":""https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1%3A2026cv00697/289846/73/0.pdf?ts=1796467532"",""locator"":""PDF pp.1–3, p.3 footnote2, and p.8 conclusion; claim OIL-C023""}]",litigation
+oil-doj-edge-accbea30300506a4c57a,oil-doj-donald-trump-report-48bb61001d,oil-doj-chevron-securities-451f1d24c9,"discloses purchase · September2,2026",False,True,"OIL-C024 — Trump’s November 1, 2026 periodic transaction report lists a September 2 Chevron purchase of $1,001–$15,000, entry613.
+Period: Transaction2026-09-02; report2026-11-01
+Status: signed_public_financial_disclosure
+Limit: Issuer-only entry does not identify shares versus debt or who directed trading. A purchase is not a gain, an Iranian oil contract, or a transfer of seized proceeds. Family-specific Iranian-oil ownership/award records were not located.
+
+Relationship limit: No profit or Iran contract attribution.","[{""title"":""Donald Trump November 1, 2026 periodic transaction report"",""url"":""https://www.whitehouse.gov/wp-content/uploads/2026/11/President-Donald-J.-Trump-Periodic-Transaction-Report-11.01.26.pdf"",""locator"":""Original PDF p.21, entry613; signature/certification p.1; claim OIL-C024""}]",disclosure
+oil-doj-edge-09f90d28a7252c61416a,mechanism-trump,oil-doj-december9-2026-doj-succession-order-ead627889d,issued · 2026-12-09,False,True,"DOJ-C001 — The White House posted the order dated December 9, 2026, invoking the Constitution and FVRA. Its text establishes a conditional order for performing the Attorney General’s duties. The posted text contains no separate delayed effective date, EO number, dismissal, named appointment, or express revocation section.
+Period: as of 2026-12-09
+Status: verified_primary
+Limit: This is the White House posted text as retrieved, not a separately verified Federal Register publication.
+
+Relationship limit: No motive conclusion","[{""title"":""Providing an Order of Succession Within the Department of Justice — December 9, 2026"",""url"":""https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/"",""locator"":""date and preamble; §§1–3; web lines 151–200; claim DOJ-C001""}]",executive_direction
+oil-doj-edge-892ae1fd7f3caa8f3e23,oil-doj-stanley-e-woodward-jr-a8ff4c2c1c,oil-doj-antitrust-lawyers-habeas-assignments-2048ca8421,reported directive · 2026-12-07,False,True,"DOJ-C018 — Bloomberg Law reported a November24 Blanche staffing directive followed by Woodward’s December7 instruction assigning Antitrust lawyers up to five immigration habeas cases each, before other civil components. The underlying memoranda were not independently obtained.
+Period: 2026-11-24 to 2026-12-07
+Status: attributed_press_report
+Limit: This establishes a reported directed workload change, not physical relocation of every employee or termination of the AAG office.
+
+DOJ-C019 — CBS reported the December7 directive covered nearly all Antitrust lawyers.
+Period: 2026-12-07
+Status: attributed_press_report
+Limit: No complete personnel roster or original directive obtained; preserve nearly all, not all.
+
+Relationship limit: Original internal directive not obtained","[{""title"":""Bloomberg Law — DOJ Starts Habeas Surge by Assigning Cases to Antitrust Unit (2)"",""url"":""https://news.bloomberglaw.com/us-law-week/doj-starts-habeas-surge-by-redirecting-cases-to-antitrust-unit"",""locator"":""article paragraphs1–3; web lines232–235; claim DOJ-C018""},{""title"":""CBS News — DOJ’s No. 3 orders antitrust lawyers to assist with immigration detention lawsuits"",""url"":""https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/"",""locator"":""article first paragraph; claim DOJ-C019""}]",disclosure
+oil-doj-edge-239ed94ce70c8155a290,EX-US-ecc7ff06496d,oil-doj-doj-staffing-directive-38153ec468,reported directive · 2026-11-24,False,True,"DOJ-C018 — Bloomberg Law reported a November24 Blanche staffing directive followed by Woodward’s December7 instruction assigning Antitrust lawyers up to five immigration habeas cases each, before other civil components. The underlying memoranda were not independently obtained.
+Period: 2026-11-24 to 2026-12-07
+Status: attributed_press_report
+Limit: This establishes a reported directed workload change, not physical relocation of every employee or termination of the AAG office.
+
+Relationship limit: Reported by Bloomberg Law","[{""title"":""Bloomberg Law — DOJ Starts Habeas Surge by Assigning Cases to Antitrust Unit (2)"",""url"":""https://news.bloomberglaw.com/us-law-week/doj-starts-habeas-surge-by-redirecting-cases-to-antitrust-unit"",""locator"":""article paragraphs1–3; web lines232–235; claim DOJ-C018""}]",disclosure
+oil-doj-edge-924e573040f61fee2bb5,oil-doj-duly-appointed-eligible-principal-deputy-9056c77730,oil-doj-vacant-listed-office-succession-slot-23a3f33b80,conditional substitution · from2026-12-09,False,True,"DOJ-C003 — Section 2(a) puts a duly appointed principal deputy into the succession place of a vacant listed office, except the U.S. Attorney offices. Section 2(b) excludes someone serving only as an acting principal deputy, by virtue of that acting service; §2(c) requires FVRA eligibility. Section 2(d) preserves lawful presidential departure from the list.
+Period: as of 2026-12-09
+Status: verified_primary
+Limit: A title alone does not establish eligibility. A duly appointed principal deputy who also acts as AAG differs from an acting principal deputy.
+
+DOJ-C009 — The three routes are the vacant office’s first assistant, a current Senate-confirmed presidential appointee selected by the President, or a selected officer/employee who served in the same agency for at least 90 of the 365 days before the vacancy in a position meeting the GS15 minimum-pay condition. Section508 identifies the DAG, not every division principal deputy, as the AG’s first assistant.
+Period: as of 2026-12-09
+Status: verified_primary
+Limit: Principal deputy of Antitrust is first assistant to that division’s AAG under the regulation; that alone does not make that person first assistant to the AG. Eligibility under §3345(a)(3) is keyed to the relevant vacancy date, not the date of this order.
+
+Relationship limit: Does not itself appoint an AG or override federal law","[{""title"":""Providing an Order of Succession Within the Department of Justice — December 9, 2026"",""url"":""https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/"",""locator"":""§2(a)–(d); web lines 184–188; claim DOJ-C003""},{""title"":""28 U.S.C. § 508 — Vacancies"",""url"":""https://uscode.house.gov/us/usc/t28/s508/"",""locator"":""§3345(a)(1)–(3); §508(a); 28CFR0.137(b); OLC2018 printed pp184–186; claim DOJ-C009""},{""title"":""5 U.S.C. § 3345 — Acting officer"",""url"":""https://uscode.house.gov/us/usc/t5/s3345/"",""locator"":""§3345(a)(1)–(3); §508(a); 28CFR0.137(b); OLC2018 printed pp184–186; claim DOJ-C009""},{""title"":""OLC — Designating an Acting Attorney General"",""url"":""https://www.justice.gov/olc/file/2018-11-14-acting-ag/dl?inline="",""locator"":""§3345(a)(1)–(3); §508(a); 28CFR0.137(b); OLC2018 printed pp184–186; claim DOJ-C009""},{""title"":""28 C.F.R. § 0.137 — Designating officials to perform the functions and duties of certain offices in case of absence, disability or vacancy"",""url"":""https://www.ecfr.gov/current/title-28/chapter-I/part-0/subpart-W-2/section-0.137"",""locator"":""§3345(a)(1)–(3); §508(a); 28CFR0.137(b); OLC2018 printed pp184–186; claim DOJ-C009""}]",authorization
+oil-doj-edge-dc62ccfa697c42052c72,oil-doj-jonathan-guynn-0733af3c7e,oil-doj-civil-division-00cb2557d3,principal deputy and acting head · from2026-11-09,False,True,"DOJ-C021 — DOJ says Jonathan Guynn was appointed Civil principal deputy on November9,2026 and is acting Civil AAG, after DOJ service since April2025. This provides a concrete duly appointed-PD example relevant to §2(a) beyond Antitrust; it does not establish that he has been designated acting AG.
+Period: as of 2026-12-09
+Status: verified_primary_plus_conditional_application
+Limit: Any actual AG succession still requires earlier offices’ status, applicable statutory eligibility, the date/cause of the AG vacancy and any presidential alternative designation.
+
+Relationship limit: Not an actual designation as AG","[{""title"":""Providing an Order of Succession Within the Department of Justice — December 9, 2026"",""url"":""https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/"",""locator"":""new §2(a)–(c); Guynn biography first paragraph, web line51; claim DOJ-C021""},{""title"":""DOJ — Principal Deputy and Acting Civil AAG Jonathan Guynn"",""url"":""https://www.justice.gov/civil/staff-profile/principal-deputy-acting-assistant-attorney-general"",""locator"":""new §2(a)–(c); Guynn biography first paragraph, web line51; claim DOJ-C021""}]",service
+oil-doj-edge-e9c126ec4af316bdf4ac,oil-doj-craig-w-trainor-e4f23314ad,oil-doj-civil-rights-division-4a3fd40f0e,acting head · from2026-11-10,False,True,"DOJ-C022 — DOJ’s December9-updated biography says Craig Trainor was appointed acting Civil Rights AAG November10,2026 and also holds the Senate-confirmed HUD Assistant Secretary for Fair Housing and Equal Opportunity position, confirmed October7,2025.
+Period: as of 2026-12-09
+Status: verified_primary
+Limit: An acting DOJ title does not mean the person has never been Senate-confirmed. This fact alone is not an AG designation.
+
+Relationship limit: Separate concurrent HUD PAS office","[{""title"":""DOJ — Acting Civil Rights AAG Craig W. Trainor"",""url"":""https://www.justice.gov/crt/staff-profile/acting-assistant-attorney-general"",""locator"":""biography web lines47–50,62; claim DOJ-C022""}]",service

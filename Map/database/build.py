@@ -29,6 +29,10 @@ from urllib.parse import urldefrag
 
 SCHEMA_VERSION = "1.1"
 INPUTS = (
+    ('oil_claims', 'Map/financial-history/oil-comparison/claims.csv', 'Oil control and contractor payments claims', 'claims', False),
+    ('oil_captures', 'Map/financial-history/oil-comparison/source-captures.csv', 'Oil control and contractor payments captures', 'captures', False),
+    ('doj_claims', 'Map/doj-succession/claims.csv', 'DOJ succession and Antitrust staffing — December 9, 2026 claims', 'claims', False),
+    ('doj_captures', 'Map/doj-succession/source-captures.csv', 'DOJ succession and Antitrust staffing — December 9, 2026 captures', 'captures', False),
     ('map_nodes', 'Map/cards.csv', 'Current map cards', 'nodes', True),
     ('map_relationships', 'Map/edges.csv', 'Current map relationships', 'relationships', True),
     ('financial_ledger', 'Map/ledger.csv', 'Financial ledger', 'financial', True),

@@ -1,0 +1,403 @@
+{
+  "title": "Iran — records reviewed through December 9, 2026",
+  "as_of": "2026-12-09",
+  "deliverable": "iran_2000chars.txt",
+  "character_count_including_title_spaces_newlines_and_url": 1867,
+  "count_method": "Python len on UTF-8 decoded Unicode text; includes final newline",
+  "sha256": "5648fc80babea4e277eb5bb832d1729af1bc0772af75946084fc52e58e7eead0",
+  "matched_headings": [
+    "POWER",
+    "OIL",
+    "CONTRACTS",
+    "PRIVATE INTERESTS",
+    "WHAT THE MONEY SHOWS"
+  ],
+  "sections": [
+    {
+      "heading": "POWER",
+      "claim_ids": [
+        "IRN-C001",
+        "IRN-C005",
+        "IRN-C007"
+      ]
+    },
+    {
+      "heading": "OIL",
+      "claim_ids": [
+        "OIL-C013",
+        "OIL-C016",
+        "OIL-C017",
+        "OIL-C018"
+      ]
+    },
+    {
+      "heading": "CONTRACTS",
+      "claim_ids": [
+        "IRN-C012",
+        "IRN-C013",
+        "IRN-C014",
+        "IRN-C042"
+      ]
+    },
+    {
+      "heading": "PRIVATE INTERESTS",
+      "claim_ids": [
+        "IRN-C017",
+        "IRN-C018",
+        "IRN-C019",
+        "IRN-C020",
+        "IRN-C021"
+      ]
+    },
+    {
+      "heading": "WHAT THE MONEY SHOWS",
+      "claim_ids": [
+        "IRN-C003",
+        "IRN-C030",
+        "IRN-C031",
+        "IRN-C032",
+        "IRN-C033",
+        "IRN-C034",
+        "IRN-C035",
+        "IRN-C036",
+        "IRN-C040"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "IRN-S001",
+      "title": "Lead IG Operation Epic Fury quarterly report July–September 2026",
+      "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf",
+      "document_date": "2026-12-08"
+    },
+    {
+      "id": "IRN-S002",
+      "title": "CENTCOM: U.S. Forces Launch Operation Epic Fury",
+      "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4418396/us-forces-launch-operation-epic-fury/",
+      "document_date": "2026-02-28"
+    },
+    {
+      "id": "IRN-S004",
+      "title": "Senators letter to Hegseth on reported attempted defense ETF investment",
+      "url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/letter_from_senator_warren_dems_to_secretary_hegseth_on_defense_trading_allegations.pdf",
+      "document_date": "2026-04-02"
+    },
+    {
+      "id": "IRN-S007",
+      "title": "AGH–Powerus merger and recent milestones SEC exhibit99.1",
+      "url": "https://ir.power.us/sec-filings/all-sec-filings/content/0001493152-26-038731/ex99-1.htm",
+      "document_date": "2026-08-17"
+    },
+    {
+      "id": "IRN-S008",
+      "title": "Stephen A. Feinberg ethics agreement, January 2026 amendment and February 2025 original",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/4C184A39BDEDAF3B85258C3700320B7D/%24FILE/Feinberg%2C%20Stephen%20A.%20%20AMENDED%20finalEA.pdf",
+      "document_date": "2026-01-07"
+    },
+    {
+      "id": "IRN-S012",
+      "title": "SASC transcript Hegseth FY2027 budget hearing, April30,2026",
+      "url": "https://www.armed-services.senate.gov/imo/media/doc/04-30-2026_transcript-full.pdf",
+      "document_date": "2026-04-30"
+    },
+    {
+      "id": "IRN-S014",
+      "title": "AGH–Powerus merger announcement identifying Trump sons as investors SEC exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/2009312/000149315226009672/ex99-1.htm",
+      "document_date": "2026-03-09"
+    },
+    {
+      "id": "IRN-S015",
+      "title": "American Ventures LLC Series XVI AGH Schedule13D amendment4",
+      "url": "https://www.sec.gov/Archives/edgar/data/2009312/000121390026026514/xslSCHEDULE_13D_X01/primary_doc.xml",
+      "document_date": "2026-03-11"
+    },
+    {
+      "id": "IRN-S016",
+      "title": "Dominari Holdings Inc. PRE 14A filed October 28, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026113317/ea0309773-01.htm",
+      "document_date": "2026-10-28"
+    },
+    {
+      "id": "IRN-S017",
+      "title": "CantorEPHoldingsIV Schedule13D amendment: completed HowardLutnick divestiture",
+      "url": "https://www.sec.gov/Archives/edgar/data/2034267/000121390025096600/xslSCHEDULE_13D_X01/primary_doc.xml",
+      "document_date": "2025-10-06"
+    },
+    {
+      "id": "IRN-S021",
+      "title": "Trump Periodic Transaction Report November1,2026",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/President-Donald-J.-Trump-Periodic-Transaction-Report-11.01.26.pdf",
+      "document_date": "2026-11-01"
+    },
+    {
+      "id": "IRN-S022",
+      "title": "Congressional Record May12,2026 emergency regional arms sales determinations",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-05-12/pdf/CREC-2026-05-12.pdf",
+      "document_date": "2026-05-12"
+    },
+    {
+      "id": "IRN-S026",
+      "title": "RTX Form10-Q September30,2026: critical munitions UCAs and defense bookings",
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/rtx-20260930.htm",
+      "document_date": "2026-10-20"
+    },
+    {
+      "id": "IRN-S027",
+      "title": "RTX February4,2026 production framework agreements",
+      "url": "https://www.rtx.com/news/news-center/2026/02/04/rtxs-raytheon-partners-with-department-of-war-on-five-landmark-agreements-to-exp",
+      "document_date": "2026-02-04"
+    },
+    {
+      "id": "IRN-S028",
+      "title": "Powerus issuer announcement of TandemDefense90m ceiling",
+      "url": "https://www.globenewswire.com/news-release/2026/08/03/3337425/0/en/index.html",
+      "document_date": "2026-08-03"
+    },
+    {
+      "id": "OIL-S011",
+      "title": "OFAC General Licenses X and X1, Federal Register publication",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm",
+      "document_date": "2026-09-30"
+    },
+    {
+      "id": "OIL-S012",
+      "title": "OFAC FAQ 9: blocked property and continuing title",
+      "url": "https://ofac.treasury.gov/faqs/9",
+      "document_date": "2024-08-21"
+    },
+    {
+      "id": "OIL-S016",
+      "title": "Lead Inspector General Operation Epic Fury July–September 2026",
+      "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf",
+      "document_date": "2026-12-08"
+    }
+  ],
+  "claim_locators": [
+    {
+      "id": "IRN-C001",
+      "source_ids": [
+        "IRN-S002",
+        "IRN-S001"
+      ],
+      "locator": "CENTCOM launch release; OIG printed p4 / PDF p6",
+      "limits": "The retrieved records establish strikes and subsequent blockade, not a U.S. ground invasion or occupation of Iran. Official descriptions of military objectives are attributed to the issuing agencies."
+    },
+    {
+      "id": "IRN-C003",
+      "source_ids": [
+        "IRN-S001"
+      ],
+      "locator": "Funding, printed p8 / PDF p10",
+      "limits": "Agency estimate reported by Lead IG; not audited individual contract disbursements, contractor revenue, private gain or an appropriation. OIG explains that most collected agency data were not independently audited."
+    },
+    {
+      "id": "IRN-C005",
+      "source_ids": [
+        "IRN-S001"
+      ],
+      "locator": "Funding, printed p8 / PDF p10",
+      "limits": "This does not mean the spending had no underlying appropriations or that the President personally owned or received these funds. A budget request or NDAA authorization is not an enacted appropriation."
+    },
+    {
+      "id": "IRN-C007",
+      "source_ids": [
+        "IRN-S022"
+      ],
+      "locator": "Congressional Record May12,2026, printed S2226–S2231, emergency determination and justification",
+      "limits": "Authority to accelerate transfers is a concrete decision-control link. It does not identify personal ownership, a corrupt award or final private revenue."
+    },
+    {
+      "id": "IRN-C012",
+      "source_ids": [
+        "IRN-S027",
+        "IRN-S002"
+      ],
+      "locator": "February4 issuer announcement opening paragraphs; CENTCOM February28 release",
+      "limits": "The later contracts may benefit from increased demand, but the chronology prevents attributing the entire expansion exclusively to the ensuing Iran conflict. Frameworks are distinct from funded awards."
+    },
+    {
+      "id": "IRN-C013",
+      "source_ids": [
+        "IRN-S028",
+        "IRN-S007"
+      ],
+      "locator": "August3 announcement opening/contract paragraphs; August17 SEC exhibit Recent Powerus Milestones",
+      "limits": "Not $90 million paid or guaranteed revenue. Initial obligated funding is mentioned but not quantified. No contract identifier, signed award, task-order ledger or Iran-specific earmark obtained. August4 syndication repeats the same award."
+    },
+    {
+      "id": "IRN-C014",
+      "source_ids": [
+        "IRN-S007"
+      ],
+      "locator": "Recent Powerus Milestones, first bullet",
+      "limits": "A purchase order, not verified cash or profit. Prime and order identifier not disclosed here. No guaranteed follow-on relationship; Iran deployment and overlap with other announcements unresolved."
+    },
+    {
+      "id": "IRN-C017",
+      "source_ids": [
+        "IRN-S014"
+      ],
+      "locator": "Headline bullet and investor discussion",
+      "limits": "Does not disclose their direct Powerus share counts, economic percentages or distributions. Neither this announcement nor the retrieved records establishes President Trump’s personal ownership of this investment."
+    },
+    {
+      "id": "IRN-C018",
+      "source_ids": [
+        "IRN-S016"
+      ],
+      "locator": "Security Ownership table printed pp22–23 and footnotes9–10",
+      "limits": "A dated Dominari holding, not a 5.55% direct Powerus stake, government payment or realized gain. Includes SEC beneficial-ownership methodology; do not treat the two brothers as one holder."
+    },
+    {
+      "id": "IRN-C019",
+      "source_ids": [
+        "IRN-S016"
+      ],
+      "locator": "Security Ownership table printed pp22–23 and footnotes9–10",
+      "limits": "A dated Dominari holding, not a 5.55% direct Powerus stake, government payment or realized gain. Includes SEC beneficial-ownership methodology; do not treat the two brothers as one holder."
+    },
+    {
+      "id": "IRN-C020",
+      "source_ids": [
+        "IRN-S016"
+      ],
+      "locator": "Certain Relationships and Related Transactions, SPV Investments, printed pp24–25",
+      "limits": "90% of management companies does not mean 90% of every managed portfolio investment. Series membership percentages and carry/distribution terms for the Trump brothers remain unverified."
+    },
+    {
+      "id": "IRN-C021",
+      "source_ids": [
+        "IRN-S015"
+      ],
+      "locator": "Schedule13D amendment4 Item5(c), four sales; Item5(d) economic beneficiaries",
+      "limits": "Prices are reported with limited precision. Gross vehicle proceeds before purchase/exercise costs, fees and taxes; not profit, government revenue or a verified distribution to either Trump brother. Selling AGH shares around merger news does not establish an Iran motive."
+    },
+    {
+      "id": "IRN-C030",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp16 and 20; transaction rows481 and 619",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report. Two RTX rows remain separate; no aggregate presented."
+    },
+    {
+      "id": "IRN-C031",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp15; transaction rows459",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report."
+    },
+    {
+      "id": "IRN-C032",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp21; transaction rows636",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report."
+    },
+    {
+      "id": "IRN-C033",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp20; transaction rows603",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report."
+    },
+    {
+      "id": "IRN-C034",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp23; transaction rows698",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report."
+    },
+    {
+      "id": "IRN-C035",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp23; transaction rows717",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report."
+    },
+    {
+      "id": "IRN-C036",
+      "source_ids": [
+        "IRN-S021"
+      ],
+      "locator": "PDF/printed pp20; transaction rows613",
+      "limits": "Instrument type is not specified by these issuer-only descriptions: do not label as common stock or bonds without another matching record. No owner/account-manager column identifies who directed the trades. Transaction value is not realized gain or Iran-derived income. These are selected rows, not an exhaustive inventory of this issuer or the whole report."
+    },
+    {
+      "id": "IRN-C040",
+      "source_ids": [
+        "IRN-S001",
+        "IRN-S004",
+        "IRN-S008",
+        "IRN-S012",
+        "IRN-S014",
+        "IRN-S015",
+        "IRN-S016",
+        "IRN-S017",
+        "IRN-S021",
+        "IRN-S026"
+      ],
+      "locator": "Read together with transaction and relationship limits in IRN-C001–039",
+      "limits": "Absence of a proved endpoint is not proof no benefit occurred. Contract ledgers, account instruments, tax basis and private distributions remain unresolved; company awards are not automatically personal income."
+    },
+    {
+      "id": "IRN-C042",
+      "source_ids": [
+        "IRN-S026"
+      ],
+      "locator": "MD&A, Results of Operations, defense bookings discussion",
+      "limits": "Bookings are orders, not revenue, cash or net profit. This includes overlapping multi-year awards in IRN-C008–011, broader conflicts and international demand; do not add it to those ceilings or call the full increase Iran-generated."
+    },
+    {
+      "id": "OIL-C013",
+      "source_ids": [
+        "OIL-S016"
+      ],
+      "locator": "PDF p.7 / printed p.5, U.S. blockade of Iranian ports",
+      "limits": "Reported operational count; not barrels confiscated, title transfer or an oil-sale proceeds ledger."
+    },
+    {
+      "id": "OIL-C016",
+      "source_ids": [
+        "OIL-S011"
+      ],
+      "locator": "91 FR61758–61759, General License X(a), notes1–2, and(b)",
+      "limits": "This authorization was revoked early. It did not require the U.S. blocked-account treatment later imposed by X1. Authorization is not proof of any completed shipment or payment."
+    },
+    {
+      "id": "OIL-C017",
+      "source_ids": [
+        "OIL-S011"
+      ],
+      "locator": "91 FR61759, General License X1(a)–(b) and note",
+      "limits": "Expired rule; not a currently open general oil licence. No recipient bank, actual balance or transaction-level payment ledger appears in this licence. Not an Iraq-style reconstruction appropriation."
+    },
+    {
+      "id": "OIL-C018",
+      "source_ids": [
+        "OIL-S012"
+      ],
+      "locator": "FAQ9, first three substantive paragraphs; updated August 21, 2024",
+      "limits": "Blocking is not forfeiture. OFAC controls legal permission for release; the custodian holds the property. This does not identify the bank for any unobserved X1 transaction."
+    }
+  ],
+  "interpretive_limits": [
+    "The campaign cost is an agency estimate through September 30, not a December 9 running total.",
+    "The short summary describes licence conditions, not a verified blocked-account balance or executed transfer.",
+    "5.55% refers to each son’s disclosed Dominari ownership, not Powerus.",
+    "90% refers to the management companies, not managed fund assets.",
+    "Series XVI AGH gross sale proceeds are before basis, costs, fees and taxes; recipient distributions are not established.",
+    "Powerus is the issuer reporting the Tandem and Agile awards/orders.",
+    "Presidential issuer-only transactions do not classify shares versus debt or identify who directed trading."
+  ],
+  "supersedes": "The earlier 2000-word drafting task; iran_2000.md is an optional draft, not the requested short deliverable.",
+  "text_file": "iran_2000chars.txt",
+  "character_count": 1867
+}

@@ -1,0 +1,1262 @@
+{
+  "title": "Iraq and Iran: control of oil revenues and recipients",
+  "as_of": "2026-12-09",
+  "scope": "Iraq2003 occupation/DFI and subsequent service contracts; Iran oil enforcement context and2026 campaign through December9. Financial control, property title, authorizations, amounts and case status are separate.",
+  "claims": [
+    {
+      "id": "OIL-C001",
+      "subject": "CPA / Development Fund for Iraq",
+      "claim": "UNSCR 1483 provided for DFI held by the Central Bank of Iraq, audited through the international monitoring framework, and disbursed at the Authority’s direction in consultation with the Iraqi interim administration for specified Iraqi-benefit purposes.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-05-22 onward during CPA administration",
+      "measure": "authority_over_disbursements",
+      "status": "binding_UN_resolution",
+      "source_ids": [
+        "OIL-S001"
+      ],
+      "locator": "PDF p.4, paragraphs12–14",
+      "limits": "Control over disbursement is not U.S. ownership of Iraqi oil reserves. Stewardship transferred in June 2004.",
+      "category": "authority_over_disbursements",
+      "source_urls": [
+        "https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf"
+      ],
+      "source_id": "OIL-S001",
+      "source_url": "https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf",
+      "source_title": "UN Security Council Resolution 1483 (2003)",
+      "capture_sha256": "7fb95eb84179f35cc4f8abf73780fd3548933044bbb8ec5b9960fbbd7ed43344",
+      "document_date": "2003-05-22",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C002",
+      "subject": "Iraqi oil export proceeds",
+      "claim": "UNSCR 1483 required Iraqi petroleum/natural-gas export proceeds into DFI, with 5% reserved for the UN Compensation Fund; the remaining share is 95%.",
+      "amount": 95,
+      "currency": null,
+      "unit": "percent_to_DFI",
+      "period": "2003 framework",
+      "measure": "export_revenue_allocation",
+      "status": "binding_UN_resolution",
+      "source_ids": [
+        "OIL-S001"
+      ],
+      "locator": "PDF pp.5–6, paragraphs20–21",
+      "limits": "Rule for export-sale proceeds under this framework, not total Iraqi GDP or every later-year arrangement; 95% is the complement of the specified5%.",
+      "category": "export_revenue_allocation",
+      "source_urls": [
+        "https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf"
+      ],
+      "source_id": "OIL-S001",
+      "source_url": "https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf",
+      "source_title": "UN Security Council Resolution 1483 (2003)",
+      "capture_sha256": "7fb95eb84179f35cc4f8abf73780fd3548933044bbb8ec5b9960fbbd7ed43344",
+      "document_date": "2003-05-22",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C003",
+      "subject": "Central Bank of Iraq / Federal Reserve Bank of New York",
+      "claim": "OFAC identified the Central Bank of Iraq/Oil Proceeds Receipts Account at FRBNY as opened for CBI to receive petroleum-contract proceeds and protected against attachment and judicial process under EO13303.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-06-20 guidance; published2003-07-07",
+      "measure": "account_title_and_legal_protection",
+      "status": "official_interpretive_guidance",
+      "source_ids": [
+        "OIL-S002"
+      ],
+      "locator": "Federal Register68 FR40334, interpretive guidance paragraph",
+      "limits": "FRBNY account location/custody is not proof that the U.S. Treasury owns its balance.",
+      "category": "account_title_and_legal_protection",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/FR-2003-07-07/html/03-17059.htm"
+      ],
+      "source_id": "OIL-S002",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2003-07-07/html/03-17059.htm",
+      "source_title": "OFAC interpretive guidance: Central Bank of Iraq/Oil Proceeds Receipts Account",
+      "capture_sha256": "c6d4263a5249ff78cd2e3e75eb031e98bd5eab7caeff4c73e032fb15afd68f62",
+      "document_date": "2003-07-07",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C004",
+      "subject": "Development Fund for Iraq",
+      "claim": "GAO reported nearly $21bn deposited, $17bn allocated and $14bn disbursed from May 2003 to June 2004, primarily for Iraqi ministry operations and budget support.",
+      "amount": 21000000000,
+      "currency": "USD",
+      "unit": "approximately_dollars_deposited",
+      "period": "2003-05 through2004-06",
+      "measure": "cumulative_DFI_deposits_and_uses",
+      "status": "GAO_report",
+      "source_ids": [
+        "OIL-S003"
+      ],
+      "locator": "Section Iraqi Revenues and Assets Funded Iraqi Government Operations; paragraphs beginning The DFI was initially comprised",
+      "limits": "Approximate GAO presentation. Allocations and disbursements are subsets/stages, not amounts to add to deposits. DFI mixed oil proceeds, Oil-for-Food surplus and recovered assets.",
+      "allocated_usd_approx": 17000000000,
+      "disbursed_usd_approx": 14000000000,
+      "category": "cumulative_DFI_deposits_and_uses",
+      "source_urls": [
+        "https://www.gao.gov/assets/a247272.html"
+      ],
+      "source_id": "OIL-S003",
+      "source_url": "https://www.gao.gov/assets/a247272.html",
+      "source_title": "GAO-05-876: Rebuilding Iraq, funding and reconstruction",
+      "capture_sha256": "7198637d454d4fce51e2b2111b5c94051677e1a386a2c2c703e5132e8be3bb14",
+      "document_date": "2005-07-28",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C005",
+      "subject": "CPA-controlled Iraqi revenues and assets",
+      "claim": "GAO’s broader Iraqi-funds universe was about $23bn during May 2003–June 2004, including DFI plus vested/seized assets; about $7bn was allocated to relief/reconstruction, while most supported government operations.",
+      "amount": 23000000000,
+      "currency": "USD",
+      "unit": "approximately_dollars",
+      "period": "2003-05 through2004-06",
+      "measure": "broader_fund_universe",
+      "status": "GAO_report",
+      "source_ids": [
+        "OIL-S003"
+      ],
+      "locator": "Same section, paragraph beginning Iraqi funds, which totaled",
+      "limits": "Overlaps DFI; do not add $23bn and $21bn. The $7bn allocation is included, not additional.",
+      "relief_reconstruction_allocation_usd_approx": 7000000000,
+      "category": "broader_fund_universe",
+      "source_urls": [
+        "https://www.gao.gov/assets/a247272.html"
+      ],
+      "source_id": "OIL-S003",
+      "source_url": "https://www.gao.gov/assets/a247272.html",
+      "source_title": "GAO-05-876: Rebuilding Iraq, funding and reconstruction",
+      "capture_sha256": "7198637d454d4fce51e2b2111b5c94051677e1a386a2c2c703e5132e8be3bb14",
+      "document_date": "2005-07-28",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C006",
+      "subject": "Iraqi government / DFI after CPA transfer",
+      "claim": "GAO reported CPA stewardship transferred in June 2004 and State estimated about $18bn in additional oil revenue deposited between the transfer and May 31, 2005.",
+      "amount": 18000000000,
+      "currency": "USD",
+      "unit": "approximately_dollars",
+      "period": "2004-06-28 through2005-05-31",
+      "measure": "post_transition_oil_revenue_deposits",
+      "status": "GAO_report_of_State_estimate",
+      "source_ids": [
+        "OIL-S003"
+      ],
+      "locator": "Same section, The CPA turned DFI stewardship and According to State Department estimates",
+      "limits": "Later period; Iraqi government stewardship, not continuing CPA control. Not a new appropriation from U.S. taxpayers.",
+      "category": "post_transition_oil_revenue_deposits",
+      "source_urls": [
+        "https://www.gao.gov/assets/a247272.html"
+      ],
+      "source_id": "OIL-S003",
+      "source_url": "https://www.gao.gov/assets/a247272.html",
+      "source_title": "GAO-05-876: Rebuilding Iraq, funding and reconstruction",
+      "capture_sha256": "7198637d454d4fce51e2b2111b5c94051677e1a386a2c2c703e5132e8be3bb14",
+      "document_date": "2005-07-28",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C007",
+      "subject": "CPA Program Review Board / KBR RIO",
+      "claim": "SIGIR reports CPA PRB decisions allocated $1.4bn of DFI money to additional Restore Iraqi Oil task orders from September 2003 through March 2004.",
+      "amount": 1400000000,
+      "currency": "USD",
+      "unit": "dollars_allocated",
+      "period": "2003-09 through2004-03",
+      "measure": "DFI_allocation_to_RIO",
+      "status": "SIGIR_historical_report",
+      "source_ids": [
+        "OIL-S004"
+      ],
+      "locator": "PDF AND printed p.35, Oil subsection, final paragraph, note85",
+      "limits": "Allocation, not a verified cash-payment total or profit. Initial RIO was awarded to KBR; this amount overlaps later contract revenue and DFI totals.",
+      "category": "DFI_allocation_to_RIO",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-LPS86418/pdf/GOVPUB-S-PURL-LPS86418.pdf"
+      ],
+      "source_id": "OIL-S004",
+      "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-LPS86418/pdf/GOVPUB-S-PURL-LPS86418.pdf",
+      "source_title": "SIGIR Iraq Reconstruction: Lessons in Contracting and Procurement",
+      "capture_sha256": "63e5e09fa03757e1411808f349cb6358e292c0a31ed5577c7b4899303dc519d5",
+      "document_date": "2006-07",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C008",
+      "subject": "KBR / Worley-Parsons replacement oil contracts",
+      "claim": "SIGIR identifies March 2003 KBR RIO as sole-source, then fully competitive January 16, 2004 replacement awards with initial ceilings $800m for Worley/Parsons north and $1.2bn for KBR south.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-03 and2004-01-16",
+      "measure": "procurement_method_and_initial_ceiling",
+      "status": "SIGIR_historical_report",
+      "source_ids": [
+        "OIL-S004"
+      ],
+      "locator": "PDF AND printed p.35, Oil subsection",
+      "limits": "Initial ceiling snapshots, not payments or profit; later contract modifications may increase ceilings. Do not label all Iraqi oil work no-bid.",
+      "northern_initial_ceiling_usd": 800000000,
+      "southern_initial_ceiling_usd": 1200000000,
+      "category": "procurement_method_and_initial_ceiling",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-LPS86418/pdf/GOVPUB-S-PURL-LPS86418.pdf"
+      ],
+      "source_id": "OIL-S004",
+      "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-LPS86418/pdf/GOVPUB-S-PURL-LPS86418.pdf",
+      "source_title": "SIGIR Iraq Reconstruction: Lessons in Contracting and Procurement",
+      "capture_sha256": "63e5e09fa03757e1411808f349cb6358e292c0a31ed5577c7b4899303dc519d5",
+      "document_date": "2006-07",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C009",
+      "subject": "KBR oil contingency planning / RIO",
+      "claim": "GAO found the initial $1.9m oil-planning task outside LOGCAP’s scope without separate justification; planners expected that assigning the plan to KBR would leave it uniquely qualified initially to implement it. GAO found the later RIO sole-source award generally complied with applicable law.",
+      "amount": 1900000,
+      "currency": "USD",
+      "unit": "planning_task_order_dollars",
+      "period": "2002-11 planning through2003 award; GAO2004 review",
+      "measure": "procurement_advantage_and_legal_finding",
+      "status": "GAO_finding",
+      "source_ids": [
+        "OIL-S005"
+      ],
+      "locator": "Contracting for Iraqi Oil Infrastructure Restoration and AppendixII sole-source discussion",
+      "limits": "This explains an execution-contract advantage. It is not a finding that KBR caused the war or that all later billing was lawful.",
+      "category": "procurement_advantage_and_legal_finding",
+      "source_urls": [
+        "https://www.gao.gov/assets/a242676.html"
+      ],
+      "source_id": "OIL-S005",
+      "source_url": "https://www.gao.gov/assets/a242676.html",
+      "source_title": "GAO-04-605: Iraq fiscal 2003 contract award procedures",
+      "capture_sha256": "ab44ce5b2bca3a5a72185fe940c9e3c96264bcbfd5c46e9b3f0500e2c63e7e0f",
+      "document_date": "2004-06-01",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C010",
+      "subject": "BP / CNPC / SOMO / South Oil Company",
+      "claim": "The November 2009 SEC-filed announcement gives consortium shares BP38%, CNPC37%, SOMO25%; after a10% output increase the TSC provided cost recovery and a $2 fee per incremental barrel.",
+      "amount": 2,
+      "currency": "USD",
+      "unit": "fee_per_incremental_barrel",
+      "period": "2009-11-03 agreement announcement",
+      "measure": "technical_service_contract_terms",
+      "status": "issuer_SEC_filing",
+      "source_ids": [
+        "OIL-S006"
+      ],
+      "locator": "Announcement opening paragraphs and paragraph beginning Once production has been raised",
+      "limits": "Consortium contractual interests, not ownership of those percentages of Iraqi reserves; cost recovery and a fee are different from the total market value of produced oil.",
+      "category": "technical_service_contract_terms",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/313807/000119163809001108/bp200911036k.htm"
+      ],
+      "source_id": "OIL-S006",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/313807/000119163809001108/bp200911036k.htm",
+      "source_title": "BP SEC-filed announcement: Rumaila technical service contract",
+      "capture_sha256": "d102d55fe311b893de979091052c90904e930d61aaff38cb9762300d0621c7d9",
+      "document_date": "2009-11-03",
+      "source_class": "issuer_record"
+    },
+    {
+      "id": "OIL-C011",
+      "subject": "BP / Rumaila / Basra Energy Company Limited",
+      "claim": "BP states the field is owned by Iraq’s Basra Oil Company; BP received technical-service fees taken as oil allocations, and in June 2022 BP/PetroChina transferred TSC interests to jointly owned BECL.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2009–2022 contractual history; issuer statement2023",
+      "measure": "field_ownership_vs_service_fee",
+      "status": "issuer_statement",
+      "source_ids": [
+        "OIL-S007"
+      ],
+      "locator": "Reporting subsection and bullet list on Rumaila ownership, operator and 2022 transfer",
+      "limits": "Issuer account of its contractual role; fees paid in oil are commercial benefit without conveying ownership of the field. Includes BP’s distinction between contractor and operator.",
+      "category": "field_ownership_vs_service_fee",
+      "source_urls": [
+        "https://www.bp.com/press-and-publications/press-releases/bp-responds-to-bbc-story-on-rumaila-oilfield"
+      ],
+      "source_id": "OIL-S007",
+      "source_url": "https://www.bp.com/press-and-publications/press-releases/bp-responds-to-bbc-story-on-rumaila-oilfield",
+      "source_title": "BP responds to BBC story: Rumaila ownership and fee arrangements",
+      "capture_sha256": "59796a79a8aa0593c5a5820ab279ba7f94b69a2c6f77dcdc19e9f2eda0839299",
+      "document_date": "Issuer webpage; event chronology explicit; exact publication date not confirmed in this capture",
+      "source_class": "issuer_record"
+    },
+    {
+      "id": "OIL-C012",
+      "subject": "Donald Trump / Scott Bessent / Operation Economic Outcast",
+      "claim": "The White House announced Operation Economic Outcast on August 24, 2026 as a campaign to sever Iran’s remaining financial and commercial lifelines, including oil purchasers, transporters and financial facilitators.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-08-24",
+      "measure": "stated_policy_objective",
+      "status": "official_administration_statement",
+      "source_ids": [
+        "OIL-S008"
+      ],
+      "locator": "Announcement opening and Treasury secretary statement",
+      "limits": "Evidence that denying revenue is an explicit policy objective; not an audited measure of its effectiveness or evidence of a private recipient.",
+      "category": "stated_policy_objective",
+      "source_urls": [
+        "https://www.whitehouse.gov/releases/2026/08/operation-economic-outcast-total-isolation-of-the-iranian-regime/"
+      ],
+      "source_id": "OIL-S008",
+      "source_url": "https://www.whitehouse.gov/releases/2026/08/operation-economic-outcast-total-isolation-of-the-iranian-regime/",
+      "source_title": "White House: launch of Operation Economic Outcast",
+      "capture_sha256": "cec794d65b664bcc39cc43c7ce81138f6e2be781983f8918e85adebddf97ce7a",
+      "document_date": "2026-08-24",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C013",
+      "subject": "U.S. forces / Iranian ports and coastline",
+      "claim": "Lead IG reports the United States reinstated its naval blockade July 14, 2026 after an initial April 13–June 18 period; CENTCOM reported122 redirected vessels by September 24.",
+      "amount": 122,
+      "currency": null,
+      "unit": "vessels_redirected",
+      "period": "2026-04-13 through2026-09-24",
+      "measure": "military_restriction_of_trade",
+      "status": "Lead_IG_report_of_CENTCOM",
+      "source_ids": [
+        "OIL-S016"
+      ],
+      "locator": "PDF p.7 / printed p.5, U.S. blockade of Iranian ports",
+      "limits": "Reported operational count; not barrels confiscated, title transfer or an oil-sale proceeds ledger.",
+      "category": "military_restriction_of_trade",
+      "source_urls": [
+        "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf"
+      ],
+      "source_id": "OIL-S016",
+      "source_url": "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf",
+      "source_title": "Lead Inspector General Operation Epic Fury July–September 2026",
+      "capture_sha256": "da4f3a97924366c2d9d8361d2cbfc539c06bc65499cc39061a697297a127b068",
+      "document_date": "2026-12-08",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C014",
+      "subject": "Treasury assessment of Iran oil exports",
+      "claim": "On December 2, 2026 Treasury said Iran had not loaded oil since August 25 and had sold remaining available oil outside the blockade; it described difficulty recouping revenues through oil trustees.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-12-02 assessment",
+      "measure": "claimed_export_and_revenue_constraint",
+      "status": "administration_claim",
+      "source_ids": [
+        "OIL-S009"
+      ],
+      "locator": "The Regime’s Oil Lifelines Have Dried Up subsection",
+      "limits": "Not independently reconciled tanker/account data. The phrase about Iran losing control of its Treasury does not establish U.S. legal ownership of Iran’s national treasury.",
+      "category": "claimed_export_and_revenue_constraint",
+      "source_urls": [
+        "https://www.treas.gov/news/press-releases/sb0701/"
+      ],
+      "source_id": "OIL-S009",
+      "source_url": "https://www.treas.gov/news/press-releases/sb0701/",
+      "source_title": "Treasury: 100 days of Operation Economic Outcast",
+      "capture_sha256": "41f762c6e9ebf138193eb890c1420fa19449633c80cdb7c2a72fe1d382f8a490",
+      "document_date": "2026-12-02",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C015",
+      "subject": "Viktor Baranskyi network / OFAC",
+      "claim": "The December 8 Treasury designation says a Baranskyi-linked facilitator network moved hundreds of millions of dollars of Iranian oil; named designated U.S.-jurisdiction property interests become blocked.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-12-08",
+      "measure": "sanctions_designation_and_blocking",
+      "status": "OFAC_designation_and_allegations",
+      "source_ids": [
+        "OIL-S010"
+      ],
+      "locator": "Opening network description and Sanctions Implications",
+      "limits": "Sanctions record, not a criminal conviction or payment of network revenues to the United States. “Hundreds of millions” is not converted into an invented exact amount.",
+      "category": "sanctions_designation_and_blocking",
+      "source_urls": [
+        "https://www.ustreas.gov/news/press-releases/sb0706/"
+      ],
+      "source_id": "OIL-S010",
+      "source_url": "https://www.ustreas.gov/news/press-releases/sb0706/",
+      "source_title": "Treasury: Operation Economic Outcast targets major oil network",
+      "capture_sha256": "07735b95f813f58d1051a42f6c4ca382176c4e2cc5f01a2bebee76897a0a5f6b",
+      "document_date": "2026-12-08",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C016",
+      "subject": "Iran General License X",
+      "claim": "Issued June 21, 2026, GL X authorized specified Iranian-origin petroleum production/sales/delivery/offloading transactions, including related U.S. imports, and allowed dollar-denominated payments owed to Iran or blocked persons; it originally ran to August 21.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-06-21 until superseded2026-07-07",
+      "measure": "temporary_sanctions_authorization",
+      "status": "published_legal_instrument",
+      "source_ids": [
+        "OIL-S011"
+      ],
+      "locator": "91 FR61758–61759, General License X(a), notes1–2, and(b)",
+      "limits": "This authorization was revoked early. It did not require the U.S. blocked-account treatment later imposed by X1. Authorization is not proof of any completed shipment or payment.",
+      "category": "temporary_sanctions_authorization",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm"
+      ],
+      "source_id": "OIL-S011",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm",
+      "source_title": "OFAC General Licenses X and X1, Federal Register publication",
+      "capture_sha256": "103604d3eda07fffb4da7f2f6b5c568fff86bbac7cd08a0ab4b9367645b80add",
+      "document_date": "2026-09-30",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C017",
+      "subject": "Iran General License X1 / U.S. blocked accounts",
+      "claim": "GL X1 revoked GL X on July 7, 2026 and authorized wind-down only through12:01a.m. EDT July 17; payments to blocked persons had to enter blocked, interest-bearing accounts in the United States. It did not generally authorize new purchases/loading after July 7.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-07-07 through2026-07-17",
+      "measure": "restricted_payment_channel_and_expiry",
+      "status": "published_legal_instrument",
+      "source_ids": [
+        "OIL-S011"
+      ],
+      "locator": "91 FR61759, General License X1(a)–(b) and note",
+      "limits": "Expired rule; not a currently open general oil licence. No recipient bank, actual balance or transaction-level payment ledger appears in this licence. Not an Iraq-style reconstruction appropriation.",
+      "category": "restricted_payment_channel_and_expiry",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm"
+      ],
+      "source_id": "OIL-S011",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm",
+      "source_title": "OFAC General Licenses X and X1, Federal Register publication",
+      "capture_sha256": "103604d3eda07fffb4da7f2f6b5c568fff86bbac7cd08a0ab4b9367645b80add",
+      "document_date": "2026-09-30",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C018",
+      "subject": "Blocked property owners / U.S. custodians / OFAC",
+      "claim": "OFAC FAQ9 says blocking freezes transfers/dealings while title remains with the blocked person; exercise of ownership powers requires OFAC authorization.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "Rule explained2024; applied to2026 licence context",
+      "measure": "legal_title_vs_control",
+      "status": "official_regulatory_guidance",
+      "source_ids": [
+        "OIL-S012"
+      ],
+      "locator": "FAQ9, first three substantive paragraphs; updated August 21, 2024",
+      "limits": "Blocking is not forfeiture. OFAC controls legal permission for release; the custodian holds the property. This does not identify the bank for any unobserved X1 transaction.",
+      "category": "legal_title_vs_control",
+      "source_urls": [
+        "https://ofac.treasury.gov/faqs/9"
+      ],
+      "source_id": "OIL-S012",
+      "source_url": "https://ofac.treasury.gov/faqs/9",
+      "source_title": "OFAC FAQ 9: blocked property and continuing title",
+      "capture_sha256": "8d02b2232258c71e05f26eda03c5583a1d7580fab4c25a183445ea1b1d244c9f",
+      "document_date": "2024-08-21",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C019",
+      "subject": "DOJ Iranian oil enforcement actions before 2026",
+      "claim": "DOJ’s February 2024 summary reports more than5.3 million barrels and $294 million deprived from Iranian/IRGC-linked activity across its oil and financial enforcement actions.",
+      "amount": 294000000,
+      "currency": "USD",
+      "unit": "reported_aggregate_dollars",
+      "period": "Actions since2019 summarized2024-02-02",
+      "measure": "historical_enforcement_aggregate",
+      "status": "DOJ_report",
+      "source_ids": [
+        "OIL-S013"
+      ],
+      "locator": "Paragraph All told, these actions and surrounding prior-case summaries",
+      "limits": "Pre 2026 aggregate, not 2026 blockade proceeds, net profit, or a fund-payment total. It includes overlapping case outcomes; do not add individual sale amounts to it.",
+      "barrels_lower_bound": 5300000,
+      "category": "historical_enforcement_aggregate",
+      "source_urls": [
+        "https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil"
+      ],
+      "source_id": "OIL-S013",
+      "source_url": "https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil",
+      "source_title": "DOJ Iranian oil forfeiture cases and sale-proceeds summary",
+      "capture_sha256": "10f33c0c2df4669df7be3040864c00c29fbdfc1898ef941902968a2e409acc81",
+      "document_date": "2024-02-02",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C020",
+      "subject": "Suez Rajan oil cargo",
+      "claim": "DOJ reported Suez Rajan cargo sold for $74 million, with proceeds then subject to civil forfeiture; the ownership company had pleaded guilty and operating company entered a DPA.",
+      "amount": 74000000,
+      "currency": "USD",
+      "unit": "sale_proceeds_dollars",
+      "period": "Sale reported2024-02-02; enforcement2023",
+      "measure": "cargo_sale_proceeds_before_final_forfeiture",
+      "status": "DOJ_report",
+      "source_ids": [
+        "OIL-S013"
+      ],
+      "locator": "Paragraphs beginning On September 8, 2023 and The oil was sold",
+      "limits": "Actual sale reported; no final distribution to government/private recipients established here. Component of historical enforcement context, not extra to the $294m aggregate.",
+      "category": "cargo_sale_proceeds_before_final_forfeiture",
+      "source_urls": [
+        "https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil"
+      ],
+      "source_id": "OIL-S013",
+      "source_url": "https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil",
+      "source_title": "DOJ Iranian oil forfeiture cases and sale-proceeds summary",
+      "capture_sha256": "10f33c0c2df4669df7be3040864c00c29fbdfc1898ef941902968a2e409acc81",
+      "document_date": "2024-02-02",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C021",
+      "subject": "U.S. Victims of State Sponsored Terrorism Fund",
+      "claim": "DOJ says funds successfully forfeited with a state-sponsor connection may wholly or partly be directed to the U.S. Victims of State Sponsored Terrorism Fund.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2024-02-02 statement of potential disposition",
+      "measure": "potential_final_recipient",
+      "status": "official_disposition_description",
+      "source_ids": [
+        "OIL-S013"
+      ],
+      "locator": "Paragraph beginning Funds successfully forfeited",
+      "limits": "Eligibility/potential routing, not evidence every seized cargo or sale dollar was finally forfeited or paid to this fund.",
+      "category": "potential_final_recipient",
+      "source_urls": [
+        "https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil"
+      ],
+      "source_id": "OIL-S013",
+      "source_url": "https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil",
+      "source_title": "DOJ Iranian oil forfeiture cases and sale-proceeds summary",
+      "capture_sha256": "10f33c0c2df4669df7be3040864c00c29fbdfc1898ef941902968a2e409acc81",
+      "document_date": "2024-02-02",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C022",
+      "subject": "M/T Skipper / Windward Shipmanagement Corporation / PdVSA",
+      "claim": "DOJ sought forfeiture of Skipper and about1.8 million barrels seized December 10, 2025; it identified the seized cargo as supplied by Venezuela’s PdVSA while alleging prior Iran/IRGC-linked voyages.",
+      "amount": 1800000,
+      "currency": null,
+      "unit": "approximate_barrels",
+      "period": "Seizure2025-12-10; complaint2026-02-26/27",
+      "measure": "seizure_and_forfeiture_allegation",
+      "status": "complaint_allegations_with_seizure_documented",
+      "source_ids": [
+        "OIL-S014",
+        "OIL-S015"
+      ],
+      "locator": "DOJ opening and seizure paragraphs; court opinion pp.1–2",
+      "limits": "Do not label this entire cargo Iranian or treat a complaint as a forfeiture judgment. Ownership allegation/source and crude origin are separate from the alleged beneficiary connection.",
+      "category": "seizure_and_forfeiture_allegation",
+      "source_urls": [
+        "https://www.justice.gov/usao-dc/pr/united-states-seeks-forfeiture-oil-tanker-and-18m-barrels-crude-oil-supported-iran-and",
+        "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1%3A2026cv00697/289846/73/0.pdf?ts=1796467532"
+      ],
+      "source_id": "OIL-S014",
+      "source_url": "https://www.justice.gov/usao-dc/pr/united-states-seeks-forfeiture-oil-tanker-and-18m-barrels-crude-oil-supported-iran-and",
+      "source_title": "DOJ Skipper civil-forfeiture complaint announcement",
+      "capture_sha256": "571c96c0a5443d2d580ddcfa899240fb53be5d7e3bc5d359a9c43f9c4c5fc621",
+      "document_date": "2026-02-27",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C023",
+      "subject": "United States v. M/T Skipper,26-cv-00697",
+      "claim": "On December 4, 2026 D.D.C. dismissed the forfeiture action for improper venue. The opinion also notes its understanding that the government had sold the oil cargo by the July 2 hearing; the vessel-sale authorization had been stayed.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-12-04 latest retrieved opinion",
+      "measure": "dismissal_and_interlocutory_sale_status",
+      "status": "court_ruling",
+      "source_ids": [
+        "OIL-S015"
+      ],
+      "locator": "PDF pp.1–3, p.3 footnote2, and p.8 conclusion",
+      "limits": "Venue dismissal is not a merits exoneration. Sale amount, final proceeds distribution, refiling and appeal status are not established in this captured opinion.",
+      "category": "dismissal_and_interlocutory_sale_status",
+      "source_urls": [
+        "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1%3A2026cv00697/289846/73/0.pdf?ts=1796467532"
+      ],
+      "source_id": "OIL-S015",
+      "source_url": "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1%3A2026cv00697/289846/73/0.pdf?ts=1796467532",
+      "source_title": "D.D.C. Skipper memorandum opinion, docket 26-cv-00697 Document 73",
+      "capture_sha256": "ce838bd7ba210e66d764a0dd45217a5907d3a0587ca18c32cdc5857b37e2d7e8",
+      "document_date": "2026-12-04",
+      "source_class": "original_court_document_mirrored_by_third_party"
+    },
+    {
+      "id": "OIL-C024",
+      "subject": "Donald J. Trump / Chevron",
+      "claim": "Trump’s November 1, 2026 periodic transaction report lists a September 2 Chevron purchase of $1,001–$15,000, entry613.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "Transaction2026-09-02; report2026-11-01",
+      "measure": "reported_securities_purchase_range",
+      "status": "signed_public_financial_disclosure",
+      "source_ids": [
+        "OIL-S017"
+      ],
+      "locator": "Original PDF p.21, entry613; signature/certification p.1",
+      "limits": "Issuer-only entry does not identify shares versus debt or who directed trading. A purchase is not a gain, an Iranian oil contract, or a transfer of seized proceeds. Family-specific Iranian-oil ownership/award records were not located.",
+      "amount_range_usd": [
+        1001,
+        15000
+      ],
+      "category": "reported_securities_purchase_range",
+      "source_urls": [
+        "https://www.whitehouse.gov/wp-content/uploads/2026/11/President-Donald-J.-Trump-Periodic-Transaction-Report-11.01.26.pdf"
+      ],
+      "source_id": "OIL-S017",
+      "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/President-Donald-J.-Trump-Periodic-Transaction-Report-11.01.26.pdf",
+      "source_title": "Donald Trump November 1, 2026 periodic transaction report",
+      "capture_sha256": "ef1481eafd786f1b4fb4c01bf8ba7989c24d292a2e60260779f3825a5e7a565d",
+      "document_date": "2026-11-01",
+      "source_class": "primary_government_record"
+    }
+  ],
+  "sources": [
+    {
+      "id": "OIL-S001",
+      "title": "UN Security Council Resolution 1483 (2003)",
+      "url": "https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf",
+      "document_date": "2003-05-22",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:07.770407+00:00",
+      "sha256": "7fb95eb84179f35cc4f8abf73780fd3548933044bbb8ec5b9960fbbd7ed43344",
+      "bytes": 58414,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf",
+      "capture_status": "captured",
+      "pages": 7,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S001",
+      "source_id": "OIL-S001",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S002",
+      "title": "OFAC interpretive guidance: Central Bank of Iraq/Oil Proceeds Receipts Account",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2003-07-07/html/03-17059.htm",
+      "document_date": "2003-07-07",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:07.771780+00:00",
+      "sha256": "c6d4263a5249ff78cd2e3e75eb031e98bd5eab7caeff4c73e032fb15afd68f62",
+      "bytes": 3566,
+      "mime_type": "text/html",
+      "final_url": "https://www.govinfo.gov/content/pkg/FR-2003-07-07/html/03-17059.htm",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S002",
+      "source_id": "OIL-S002",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S003",
+      "title": "GAO-05-876: Rebuilding Iraq, funding and reconstruction",
+      "url": "https://www.gao.gov/assets/a247272.html",
+      "document_date": "2005-07-28",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:07.772285+00:00",
+      "sha256": "7198637d454d4fce51e2b2111b5c94051677e1a386a2c2c703e5132e8be3bb14",
+      "bytes": 108259,
+      "mime_type": "text/html",
+      "final_url": "https://www.gao.gov/assets/a247272.html",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S003",
+      "source_id": "OIL-S003",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S004",
+      "title": "SIGIR Iraq Reconstruction: Lessons in Contracting and Procurement",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-LPS86418/pdf/GOVPUB-S-PURL-LPS86418.pdf",
+      "document_date": "2006-07",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:07.772844+00:00",
+      "sha256": "63e5e09fa03757e1411808f349cb6358e292c0a31ed5577c7b4899303dc519d5",
+      "bytes": 1009042,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-LPS86418/pdf/GOVPUB-S-PURL-LPS86418.pdf",
+      "capture_status": "captured",
+      "pages": 140,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S004",
+      "source_id": "OIL-S004",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S005",
+      "title": "GAO-04-605: Iraq fiscal 2003 contract award procedures",
+      "url": "https://www.gao.gov/assets/a242676.html",
+      "document_date": "2004-06-01",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:07.773706+00:00",
+      "sha256": "ab44ce5b2bca3a5a72185fe940c9e3c96264bcbfd5c46e9b3f0500e2c63e7e0f",
+      "bytes": 154076,
+      "mime_type": "text/html",
+      "final_url": "https://www.gao.gov/assets/a242676.html",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S005",
+      "source_id": "OIL-S005",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S006",
+      "title": "BP SEC-filed announcement: Rumaila technical service contract",
+      "url": "https://www.sec.gov/Archives/edgar/data/313807/000119163809001108/bp200911036k.htm",
+      "document_date": "2009-11-03",
+      "source_class": "issuer_record",
+      "retrieved_at": "2026-12-10T05:32:07.774281+00:00",
+      "sha256": "d102d55fe311b893de979091052c90904e930d61aaff38cb9762300d0621c7d9",
+      "bytes": 25762,
+      "mime_type": "text/html",
+      "final_url": "https://www.sec.gov/Archives/edgar/data/313807/000119163809001108/bp200911036k.htm",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S006",
+      "source_id": "OIL-S006",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S007",
+      "title": "BP responds to BBC story: Rumaila ownership and fee arrangements",
+      "url": "https://www.bp.com/press-and-publications/press-releases/bp-responds-to-bbc-story-on-rumaila-oilfield",
+      "document_date": "Issuer webpage; event chronology explicit; exact publication date not confirmed in this capture",
+      "source_class": "issuer_record",
+      "retrieved_at": "2026-12-10T05:32:07.779812+00:00",
+      "sha256": "59796a79a8aa0593c5a5820ab279ba7f94b69a2c6f77dcdc19e9f2eda0839299",
+      "bytes": 203183,
+      "mime_type": "text/html",
+      "final_url": "https://www.bp.com/press-and-publications/press-releases/bp-responds-to-bbc-story-on-rumaila-oilfield",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S007",
+      "source_id": "OIL-S007",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S008",
+      "title": "White House: launch of Operation Economic Outcast",
+      "url": "https://www.whitehouse.gov/releases/2026/08/operation-economic-outcast-total-isolation-of-the-iranian-regime/",
+      "document_date": "2026-08-24",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:12.037869+00:00",
+      "sha256": "cec794d65b664bcc39cc43c7ce81138f6e2be781983f8918e85adebddf97ce7a",
+      "bytes": 270459,
+      "mime_type": "text/html",
+      "final_url": "https://www.whitehouse.gov/releases/2026/08/operation-economic-outcast-total-isolation-of-the-iranian-regime/",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S008",
+      "source_id": "OIL-S008",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S009",
+      "title": "Treasury: 100 days of Operation Economic Outcast",
+      "url": "https://www.treas.gov/news/press-releases/sb0701/",
+      "document_date": "2026-12-02",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:12.220436+00:00",
+      "sha256": "41f762c6e9ebf138193eb890c1420fa19449633c80cdb7c2a72fe1d382f8a490",
+      "bytes": 68376,
+      "mime_type": "text/html",
+      "final_url": "https://www.treas.gov/news/press-releases/sb0701/",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S009",
+      "source_id": "OIL-S009",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S010",
+      "title": "Treasury: Operation Economic Outcast targets major oil network",
+      "url": "https://www.ustreas.gov/news/press-releases/sb0706/",
+      "document_date": "2026-12-08",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:12.507806+00:00",
+      "sha256": "07735b95f813f58d1051a42f6c4ca382176c4e2cc5f01a2bebee76897a0a5f6b",
+      "bytes": 83238,
+      "mime_type": "text/html",
+      "final_url": "https://www.ustreas.gov/news/press-releases/sb0706/",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S010",
+      "source_id": "OIL-S010",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S011",
+      "title": "OFAC General Licenses X and X1, Federal Register publication",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm",
+      "document_date": "2026-09-30",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:12.632495+00:00",
+      "sha256": "103604d3eda07fffb4da7f2f6b5c568fff86bbac7cd08a0ab4b9367645b80add",
+      "bytes": 10073,
+      "mime_type": "text/html",
+      "final_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S011",
+      "source_id": "OIL-S011",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S012",
+      "title": "OFAC FAQ 9: blocked property and continuing title",
+      "url": "https://ofac.treasury.gov/faqs/9",
+      "document_date": "2024-08-21",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:13.253549+00:00",
+      "sha256": "8d02b2232258c71e05f26eda03c5583a1d7580fab4c25a183445ea1b1d244c9f",
+      "bytes": 40291,
+      "mime_type": "text/html",
+      "final_url": "https://ofac.treasury.gov/faqs/9",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S012",
+      "source_id": "OIL-S012",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S013",
+      "title": "DOJ Iranian oil forfeiture cases and sale-proceeds summary",
+      "url": "https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil",
+      "document_date": "2024-02-02",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:13.295876+00:00",
+      "sha256": "10f33c0c2df4669df7be3040864c00c29fbdfc1898ef941902968a2e409acc81",
+      "bytes": 112912,
+      "mime_type": "text/html",
+      "final_url": "https://www.justice.gov/usao-dc/pr/united-states-unseals-civil-forfeiture-complaint-seizure-iranian-oil",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S013",
+      "source_id": "OIL-S013",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S014",
+      "title": "DOJ Skipper civil-forfeiture complaint announcement",
+      "url": "https://www.justice.gov/usao-dc/pr/united-states-seeks-forfeiture-oil-tanker-and-18m-barrels-crude-oil-supported-iran-and",
+      "document_date": "2026-02-27",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:13.936858+00:00",
+      "sha256": "571c96c0a5443d2d580ddcfa899240fb53be5d7e3bc5d359a9c43f9c4c5fc621",
+      "bytes": 114780,
+      "mime_type": "text/html",
+      "final_url": "https://www.justice.gov/usao-dc/pr/united-states-seeks-forfeiture-oil-tanker-and-18m-barrels-crude-oil-supported-iran-and",
+      "capture_status": "captured",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S014",
+      "source_id": "OIL-S014",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S015",
+      "title": "D.D.C. Skipper memorandum opinion, docket 26-cv-00697 Document 73",
+      "url": "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1%3A2026cv00697/289846/73/0.pdf?ts=1796467532",
+      "document_date": "2026-12-04",
+      "source_class": "original_court_document_mirrored_by_third_party",
+      "retrieved_at": "2026-12-10T05:32:15.923921+00:00",
+      "sha256": "ce838bd7ba210e66d764a0dd45217a5907d3a0587ca18c32cdc5857b37e2d7e8",
+      "bytes": 297335,
+      "mime_type": "application/pdf",
+      "final_url": "https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1%3A2026cv00697/289846/73/0.pdf?ts=1796467532",
+      "capture_status": "captured",
+      "pages": 8,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S015",
+      "source_id": "OIL-S015",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S016",
+      "title": "Lead Inspector General Operation Epic Fury July–September 2026",
+      "url": "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf",
+      "document_date": "2026-12-08",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:16.605532+00:00",
+      "sha256": "da4f3a97924366c2d9d8361d2cbfc539c06bc65499cc39061a697297a127b068",
+      "bytes": 8097948,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.stateoig.gov/uploads/report/report_pdf_file/oef_q4_sep2026_final_508.pdf",
+      "capture_status": "captured",
+      "pages": 30,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S016",
+      "source_id": "OIL-S016",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S017",
+      "title": "Donald Trump November 1, 2026 periodic transaction report",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/President-Donald-J.-Trump-Periodic-Transaction-Report-11.01.26.pdf",
+      "document_date": "2026-11-01",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-10T05:32:16.713095+00:00",
+      "sha256": "ef1481eafd786f1b4fb4c01bf8ba7989c24d292a2e60260779f3825a5e7a565d",
+      "bytes": 36099206,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/President-Donald-J.-Trump-Periodic-Transaction-Report-11.01.26.pdf",
+      "capture_status": "captured",
+      "pages": 25,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S017",
+      "source_id": "OIL-S017",
+      "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "OIL-E001",
+      "from_entity": "UN Security Council",
+      "to_entity": "DFI",
+      "type": "authorizes_framework",
+      "period": "2003",
+      "claim_ids": [
+        "OIL-C001",
+        "OIL-C002"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E002",
+      "from_entity": "CPA / Authority",
+      "to_entity": "DFI disbursements",
+      "type": "directs",
+      "period": "2003–June2004",
+      "claim_ids": [
+        "OIL-C001"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E003",
+      "from_entity": "Iraqi oil purchasers",
+      "to_entity": "Central Bank of Iraq oil-proceeds account at FRBNY",
+      "type": "pays_sale_proceeds",
+      "period": "2003 framework",
+      "claim_ids": [
+        "OIL-C002",
+        "OIL-C003"
+      ],
+      "limits": "Account custody does not transfer title to U.S. Treasury."
+    },
+    {
+      "id": "OIL-E004",
+      "from_entity": "Iraqi oil export proceeds",
+      "to_entity": "DFI",
+      "type": "allocates95percent",
+      "period": "2003 framework",
+      "claim_ids": [
+        "OIL-C002"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E005",
+      "from_entity": "Iraqi oil export proceeds",
+      "to_entity": "UN Compensation Fund",
+      "type": "allocates5percent",
+      "period": "2003 framework",
+      "claim_ids": [
+        "OIL-C002"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E006",
+      "from_entity": "DFI",
+      "to_entity": "Iraqi ministries and civilian administration",
+      "type": "funds",
+      "period": "2003–2004",
+      "claim_ids": [
+        "OIL-C001",
+        "OIL-C004",
+        "OIL-C005"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E007",
+      "from_entity": "CPA Program Review Board",
+      "to_entity": "KBR Restore Iraqi Oil task orders",
+      "type": "allocates_DFI_money",
+      "period": "September2003–March2004",
+      "claim_ids": [
+        "OIL-C007"
+      ],
+      "limits": "Allocation is not disbursement or profit."
+    },
+    {
+      "id": "OIL-E008",
+      "from_entity": "Iraqi interim government",
+      "to_entity": "DFI",
+      "type": "assumes_stewardship",
+      "period": "June2004 onward",
+      "claim_ids": [
+        "OIL-C006"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E009",
+      "from_entity": "South/Basra Oil Company",
+      "to_entity": "BP-CNPC-SOMO consortium",
+      "type": "awards_TSC",
+      "period": "2009",
+      "claim_ids": [
+        "OIL-C010"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E010",
+      "from_entity": "Rumaila oil allocations",
+      "to_entity": "BP technical service remuneration",
+      "type": "pays_fees_in_kind",
+      "period": "Before June2022 transfer",
+      "claim_ids": [
+        "OIL-C011"
+      ],
+      "limits": "Not ownership of the field."
+    },
+    {
+      "id": "OIL-E011",
+      "from_entity": "BP and PetroChina",
+      "to_entity": "Basra Energy Company Limited",
+      "type": "own_and_transfer_TSC_interests",
+      "period": "June2022",
+      "claim_ids": [
+        "OIL-C011"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E012",
+      "from_entity": "Trump administration / Treasury",
+      "to_entity": "Iranian oil revenue access",
+      "type": "restricts_as_explicit_policy",
+      "period": "August–December2026",
+      "claim_ids": [
+        "OIL-C012",
+        "OIL-C014"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E013",
+      "from_entity": "U.S. forces",
+      "to_entity": "Iranian ports/coastline",
+      "type": "blockades",
+      "period": "April–June2026 and July2026 onward",
+      "claim_ids": [
+        "OIL-C013"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E014",
+      "from_entity": "OFAC",
+      "to_entity": "Baranskyi-linked oil network",
+      "type": "designates_and_blocks",
+      "period": "December2026",
+      "claim_ids": [
+        "OIL-C015"
+      ],
+      "limits": "Designation is not criminal conviction."
+    },
+    {
+      "id": "OIL-E015",
+      "from_entity": "OFAC GL X",
+      "to_entity": "Iranian-origin oil transactions",
+      "type": "temporarily_authorizes",
+      "period": "June21–July7,2026",
+      "claim_ids": [
+        "OIL-C016"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E016",
+      "from_entity": "OFAC GL X1",
+      "to_entity": "U.S. blocked interest-bearing accounts",
+      "type": "requires_wind_down_payments",
+      "period": "July7–17,2026",
+      "claim_ids": [
+        "OIL-C017"
+      ],
+      "limits": "Observed licence requirement, not evidence of a particular account balance."
+    },
+    {
+      "id": "OIL-E017",
+      "from_entity": "OFAC",
+      "to_entity": "release of blocked funds",
+      "type": "controls_legal_permission",
+      "period": "2026 relevant legal framework",
+      "claim_ids": [
+        "OIL-C018"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E018",
+      "from_entity": "Blocked owner",
+      "to_entity": "blocked property",
+      "type": "retains_title",
+      "period": "while blocked",
+      "claim_ids": [
+        "OIL-C018"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E019",
+      "from_entity": "DOJ / federal courts",
+      "to_entity": "seized Iranian oil sale proceeds",
+      "type": "seeks_forfeiture",
+      "period": "Pre2026 cases",
+      "claim_ids": [
+        "OIL-C019",
+        "OIL-C020"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E020",
+      "from_entity": "Successfully forfeited funds",
+      "to_entity": "U.S. Victims of State Sponsored Terrorism Fund",
+      "type": "potential_distribution",
+      "period": "per applicable law",
+      "claim_ids": [
+        "OIL-C021"
+      ],
+      "limits": "Potential rather than proven transfer."
+    },
+    {
+      "id": "OIL-E021",
+      "from_entity": "PdVSA",
+      "to_entity": "Skipper seized cargo",
+      "type": "supplies",
+      "period": "December2025 cargo",
+      "claim_ids": [
+        "OIL-C022"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E022",
+      "from_entity": "D.D.C.",
+      "to_entity": "Skipper forfeiture case",
+      "type": "dismisses_for_venue",
+      "period": "December4,2026",
+      "claim_ids": [
+        "OIL-C023"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E023",
+      "from_entity": "Donald Trump report",
+      "to_entity": "Chevron securities",
+      "type": "discloses_purchase",
+      "period": "September2,2026",
+      "claim_ids": [
+        "OIL-C024"
+      ],
+      "limits": "No profit or Iran contract attribution."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "OIL-G001",
+      "question": "Exact DFI-to-RIO disbursements and final recipients",
+      "first_missing_record": "DFI bank statements and CPA PRB allocations joined to KBR invoices, paid vouchers and contract modifications",
+      "importance": "Separates$1.4bn allocated from cash paid, costs and profit."
+    },
+    {
+      "id": "OIL-G002",
+      "question": "Iran GL X/X1 actual payment chain",
+      "first_missing_record": "Transaction reports, blocked-property reports, account custodians and balances, specific licences and releases",
+      "importance": "The legal rule is verified; no bank-level balances or eventual recipients identified."
+    },
+    {
+      "id": "OIL-G003",
+      "question": "Skipper proceeds after dismissal",
+      "first_missing_record": "Interlocutory sale report/closing, restricted-account ledger, final order, appeal or refiling docket",
+      "importance": "Seized oil had been sold, but total proceeds and ultimate entitlement remain unresolved."
+    },
+    {
+      "id": "OIL-G004",
+      "question": "Trump/family Iranian oil financial benefit",
+      "first_missing_record": "Precisely identified energy ownership, cost basis, paid Iran-linked award or distribution, decision/recusal record",
+      "importance": "Chevron range disclosure is real; it does not establish an Iran oil payoff. Broad family energy/AI interests are not substituted for this bridge."
+    },
+    {
+      "id": "OIL-G005",
+      "question": "Independent current Iran export and cash-receipt totals",
+      "first_missing_record": "Cargo-level customs/tracking and bank settlement data matched to Treasury assertions",
+      "importance": "December Treasury success claims are attributed, not an independently audited trade total."
+    },
+    {
+      "id": "OIL-G006",
+      "question": "Historical Qatar and other foreign restricted Iranian accounts in2026",
+      "first_missing_record": "Current account agreements, custodians, balances and release/hold orders",
+      "importance": "Do not relabel the2026 U.S. blocked-account licence as an established nationwide escrow fund or merge older foreign accounts into it."
+    }
+  ],
+  "accounting_rules": [
+    "Deposits, allocations, disbursements and profits are distinct stages; do not add them.",
+    "DFI totals include oil and non-oil sources; broader Iraqi-funds totals overlap DFI.",
+    "Iran2024 enforcement aggregate predates2026 war; individual cargo sale amounts overlap it.",
+    "Blocked accounts retain owner title; forfeiture requires a separate legal process.",
+    "No inferred personal gain from an office, purchase, family relationship or company contract ceiling."
+  ]
+}

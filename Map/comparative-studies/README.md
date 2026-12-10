@@ -2,6 +2,18 @@
 
 [Start with the detention investigation](https://prisonrecords.github.io/)
 
+## Oil control and contractor payments
+
+Iraq oil revenues and Iran payment restrictions, with distinct contractor and personal-benefit measures.
+
+[Open the study](https://prisonrecords.github.io/Map/financial-history/oil-comparison/index.html).
+
+## DOJ succession and Antitrust staffing
+
+The December 9 order, earlier vacancies, staffing directives and appointment guardrails.
+
+[Open the study](https://prisonrecords.github.io/Map/doj-succession/index.html).
+
 ## Presidents and election candidates
 
 Dated company roles, financial disclosures, public decisions and claim-by-claim receipts.

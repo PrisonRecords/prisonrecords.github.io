@@ -6,7 +6,7 @@ Start with one parish or one named relationship. Open its citation, check the da
 
 | Open | What you can check |
 | --- | --- |
-[Connections map](map.html) | 7,516 records, 10,308 relationships and 653 saved views. See [government scope and coverage](government-data/index.html). |
+[Connections map](map.html) | 7,566 records, 10,337 relationships and 655 saved views. See [government scope and coverage](government-data/index.html). |
 [Relationship review](relationships.html) · [CSV worksheet](relationship-review.csv) | Every connection has a stable ID, endpoint names, citation count, and space for a decision, note and date. |
 [Citation worksheet](citation-review.csv) | One row per citation occurrence, with the record or relationship ID. A source may appear on several items. |
 [Records and payments](records-search.html) · [Ledger CSV](ledger.csv) | 4,887 individually identified financial entries from Florida, Alabama, Georgia, Texas and Arkansas. See the parish case files for Louisiana financial evidence. The [Florida welfare subset](florida.csv) repeats 1,036 of those rows. |
@@ -26,7 +26,7 @@ In a downloaded checkout, open `map.html` or `relationships.html` in your browse
 2. Open each citation and compare the names, date, role, and page or row. Record what the document actually establishes. A company filing can establish a management role. A payment requires its own transaction evidence.
 3. In a working copy of the CSV, enter your decision, note and date. Keep the stable ID if you add a page reference or correction. Existing check, invoice and voucher entries retain their original basis.
 
-Of the 10,308 relationships, 9,728 carry at least one citation. Citations identify evidence to inspect; existing review decisions remain in the downloadable worksheet.
+Of the 10,337 relationships, 9,757 carry at least one citation. Citations identify evidence to inspect; existing review decisions remain in the downloadable worksheet.
 
 ## Follow the ICE money
 
@@ -134,3 +134,7 @@ The December 9 amendment traces nine companies, personal awards, government supp
 The sourced comparison follows contracts, ownership and personal benefits through Iraq/Afghanistan, World Trade Center recovery, COVID procurement and the Iran conflict. It labels the date and status of each connection and retains the evidence that cuts against a financial-motive allegation.
 
 [Read the comparative financial history](https://prisonrecords.github.io/Map/financial-history/index.html) · [Search the receipts](https://prisonrecords.github.io/Map/financial-history/receipts.html) · [Plaintext additions](https://prisonrecords.github.io/Map/financial-history/amendment.txt)
+
+## Oil control and DOJ oversight: December 9 additions
+
+[Oil control and contractor payments](https://prisonrecords.github.io/Map/financial-history/oil-comparison/index.html) · [Iraq diagram](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iraq-war-oil-contracts-20261209.png) · [Iran diagram](https://prisonrecords.github.io/Map/financial-history/oil-comparison/iran-war-oil-contracts-20261209.png) · [DOJ succession and Antitrust staffing](https://prisonrecords.github.io/Map/doj-succession/index.html)
