@@ -1,5 +1,7 @@
 # Political events and financial interests
 
+[Cases 69–86: policy finance and public accountability](https://prisonrecords.github.io/Map/political-events/policy-finance/index.html) — 18 additional copyable summaries and records.
+
 [Cases 61–68: health emergencies and preparedness](https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html) — 8 additional copyable summaries and records.
 
 [Cases 42–60: enforcement and financial accountability](https://prisonrecords.github.io/Map/political-events/enforcement/index.html) — 19 additional copyable summaries and records.

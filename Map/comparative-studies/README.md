@@ -20,6 +20,12 @@
 
 [Open the study](https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html).
 
+## Policy finance and public accountability
+
+18 additional cases (69–86), with copyable summaries, source receipts, quantified measures and unresolved records.
+
+[Open the study](https://prisonrecords.github.io/Map/political-events/policy-finance/index.html).
+
 ## Oil control and contractor payments
 
 Iraq oil revenues and Iran payment restrictions, with distinct contractor and personal-benefit measures.
