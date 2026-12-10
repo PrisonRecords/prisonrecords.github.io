@@ -1,0 +1,189 @@
+
+
+42. Jack Abramoff: lobbying fees and public corruption
+
+Michael Scanlon owned Capital Campaign Strategies LLC (CCS). Lobbyist Jack Abramoff directed tribal gaming clients to CCS for public-relations services. Both admitted concealing their financial arrangement from clients. DOJ's 2011 sentencing account reports about $39.5M in net profits for CCS and about $20M paid to Abramoff within that amount. The clients included tribes in Louisiana, Mississippi, Texas and Michigan.
+
+The connection to public authority is explicit: former Representative Robert Ney received benefits and agreed to official acts benefiting the lobbyists and their clients. Ney pleaded guilty in 2006 and was sentenced to 30 months. Former Interior Deputy Secretary J. Steven Griles pleaded guilty to obstructing the Senate investigation, a distinct offense.
+
+DOJ's 2008 sentencing account reports more than $23M in Abramoff's illicit receipts across his schemes, and $23,134,695 in ordered restitution. This supersedes treating the earlier approximate $25M plea figure as an exact final amount. Scanlon was ordered to pay $20,191,537 in restitution in 2011. Restitution obligations may overlap and are not proof of collections.
+
+---
+
+43. Enron and the Western electricity crisis
+
+The 2000–2001 Western power crisis combined shortages, inadequate infrastructure and flawed market rules. FERC found that market manipulation by Enron and other firms aggravated the harm. The agency reports $6.3B in monetary settlements across its crisis investigations, not a single Enron profit figure.
+
+California's attorney general announced a proposed $1.52B multistate Enron settlement in July 2005. The announced terms included $875M in unsecured bankruptcy claims, $47.5M in cash and a $600M subordinated penalty. Because Enron was insolvent, the face value was not the expected amount collected. The proposal required FERC and bankruptcy-court approval.
+
+Enron's corporate-accounting case is separate from the electricity market case. The SEC pursued CFO Andrew Fastow over conflicts and related-party accounting. Its 2004 settlement called for more than $23M in disgorgement, without admitting or denying the civil allegations; Fastow also entered a related criminal guilty plea. The evidence shows both deficient market design and insider financial conflicts, not a payment to a president. The SEC's 2002 complaint identifies LJM Cayman, L.P. and LJM2 Co-Investment, L.P. and describes a conflict waiver by Enron's board.
+
+---
+
+44. PPP and EIDL: emergency lending and fraud controls
+
+SBA distributed about $1.2T through PPP and COVID EIDL during the pandemic. The programs had distinct loan and forgiveness rules. In June 2023, SBA's inspector general estimated over $200B in potentially fraudulent funding (at least 17% of the disbursed total), and reported nearly $30B seized or returned through joint recovery efforts. A risk estimate is not an adjudicated loss or a finding against every borrower.
+
+GAO's April 2025 review found at least 3,096 defendants publicly charged across pandemic-relief programs through December 2024, and reported more than 650 civil settlements and judgments totaling over $500M. These figures span more programs than PPP and EIDL and cannot simply be added to the SBA estimate.
+
+The Louisiana comparison has a concrete docket lead. DOJ reported that Mya Carter and nine co-defendants were indicted May 7, 2026; twelve funded loans allegedly produced about $260,000 in losses, and further applications sought over $1M. The latter is attempted funding, not paid money. The cited announcement establishes charges, not convictions, and does not identify a connection to the detention contractors or state officials.
+
+---
+
+45. Opioid industry: Purdue, consulting and enforcement
+
+Purdue Pharma L.P. pleaded guilty in November 2020 to fraud and anti-kickback conspiracies involving prescription opioids. The court accepted the plea and sentenced Purdue on April 28, 2026. Its $3.544B criminal fine is to be assessed in bankruptcy; the $2B forfeiture permits up to $1.775B in conditional credits for public-benefit value. These are not equivalent to cash collected. DOJ's 2020 civil agreement separately included a $2.8B bankruptcy claim and $225M Sackler-family civil settlement.
+
+The consulting connection is specific. In December 2024 McKinsey & Company Inc. agreed to a $650M criminal-and-civil resolution regarding its Purdue work. DOJ describes more than $93M in fees paid by Purdue over 2004–2019, forming the forfeiture component. The resolution included allegations concerning McKinsey's concurrent FDA work and undisclosed conflicts. Those civil allegations must remain separate from the admitted corporate conduct and individual cases.
+
+The central issue is financial incentives conflicting with public-health regulation and patient safety. These records document corporate fees, admitted violations and penalties; the value of the bankruptcy estate and actual distributions to affected communities are different measures. They do not prove personal payments to FDA officials or a president.
+
+---
+
+46. LIBOR and foreign-exchange benchmark manipulation
+
+Benchmark exchange and interest rates affect prices throughout global finance. DOJ announced parent-level guilty pleas in May 2015 by Citicorp, JPMorgan Chase & Co., Barclays PLC and Royal Bank of Scotland plc for collusion in the FX market. The agreed criminal fines were $925M, $550M, $650M and $395M respectively: $2.52B combined.
+
+UBS AG separately agreed to a $203M criminal penalty and a guilty plea involving LIBOR and other benchmark rates after DOJ found its prior non-prosecution agreement had been breached. Barclays also agreed to an additional $60M criminal penalty concerning its earlier agreement. BNP Paribas USA Inc. later pleaded guilty in a separate currency-market conspiracy and agreed to a $90M fine in 2018.
+
+This is evidence of firms manipulating markets for financial advantage, not of every transaction being corrupt. Fines are penalties, not a calculation of trading profit, customer damages or government payments. Reconcile the civil and regulatory settlements by institution and event before adding totals. No named public official's financial receipt is established here.
+
+---
+
+47. Goldman Sachs and 1MDB sovereign funds
+
+1Malaysia Development Berhad was a Malaysian state-owned investment fund. Goldman Sachs underwrote roughly $6.5B in three bond transactions in 2012–2013. DOJ's 2020 resolution records admissions by The Goldman Sachs Group Inc. and Goldman Sachs (Malaysia) Sdn. Bhd. involving bribery of Malaysian and Abu Dhabi officials. The parent entered a deferred prosecution agreement; the Malaysian subsidiary pleaded guilty.
+
+DOJ's 2023 trial-based sentencing account reports about $600M in Goldman fees and revenues from the fund, more than $35M received by former managing director Roger Ng for his role, and more than $2.7B misappropriated by the conspirators. Ng was sentenced to ten years. Bond principal, corporate fees, diverted assets and personal receipts are separate and overlap.
+
+The 2020 coordinated resolution exceeded $2.9B across jurisdictions. It is a penalty/settlement figure, not a new transfer from the sovereign fund. The case supplies a documented public-asset-to-private-financial-benefit chain and actual bribery evidence. It does not establish that American elected officials shared the proceeds or that every Goldman government transaction was connected.
+
+---
+
+48. Duke Cunningham: defense-contract bribery
+
+Representative Randall 'Duke' Cunningham admitted accepting bribes and using his position to influence spending and contract decisions. DOJ's 2008 account names defense contractor Brent Wilkes, sentenced in 2008, and Mitchell Wade, who pleaded guilty and admitted more than $1M in improper payments to Cunningham as well as other corruption offenses. These are established official-act and financial links, rather than conclusions drawn from donations alone.
+
+Cunningham was sentenced in March 2006 to 100 months in prison; the judgment included $1,804,031.50 restitution and $1,851,508 forfeiture. The $2.4M minimum in admitted bribes is a different measure from those obligations. The restitution and forfeiture amounts must be reconciled with collections and possible overlap.
+
+President Trump granted Cunningham clemency in January 2021, expressly preserving the restitution and forfeiture obligations and requiring any unpaid balances to remain payable. This is a later exercise of executive authority; the grant did not establish a new defense contract or erase the historical plea. The evidence supports mapping contractor payments, specific official decisions, criminal accountability and subsequent clemency as separate dated events.
+
+---
+
+49. Mortgage-backed securities misconduct and settlements
+
+Mortgage-backed securities enforcement is distinct from the 2008 rescue programs. DOJ's November 2013 settlement with JPMorgan covered misleading representations connected to securities issued by JPMorgan, Bear Stearns and Washington Mutual before 2009. The $13B federal/state civil resolution included an acknowledgment of serious misrepresentations.
+
+Bank of America Corporation agreed to a $16.65B global resolution in August 2014 covering its own conduct and subsidiaries including Countrywide Financial Corporation and Merrill Lynch. It included a $5B civil penalty and $7B in consumer relief. Those components belong inside the total, not on top of it. DOJ also records a $7B Citigroup RMBS civil settlement.
+
+These cases show that commercial gains and public financial support can coexist with later accountability. The three announced amounts total $36.65B, but encompass penalties, claims and consumer relief rather than one cash recovery account. The settlements are not a measurement of the entire crisis loss or proof that officials personally received any of the money.
+
+---
+
+50. Medicare Advantage: public payments and private plans
+
+CMS pays private Medicare Advantage plans to cover beneficiaries, with risk adjustments reflecting expected health costs. MedPAC projects $615B in 2026 payments and $76B (14%) more than its estimate for comparable traditional Medicare beneficiaries. This is a modeled payment difference, not insurer profit; it includes effects of favorable selection and coding, and finances some supplemental benefits.
+
+Enforcement gives named, narrower examples. DOJ announced $117.7M in a civil resolution with Aetna Inc. in March 2026 and $556M with Kaiser Permanente affiliates in January, concerning allegations involving inaccurate or invalid diagnoses. The Villages Health System LLC agreed to a $541.5M settlement in August 2026 after self-disclosing related allegations. These are civil settlements, not findings that every claim or plan was fraudulent.
+
+The financial issue is whether public payment formulas and oversight sufficiently reflect the actual cost of care. The projected aggregate payment difference must not be added to settlements or treated as illegal profit. A recipient-level audit needs plan payments, medical costs, valid risk scores, rebates and repayments, along with dated ownership and conflict records.
+
+---
+
+51. Federal property, leasing and construction contracts
+
+Federal tenants generate rents and construction demand through public and private property arrangements. GAO's September 2026 report identifies about 1,500 GSA-owned properties and 7,300 leased locations. Federal property has been on GAO's high-risk list since 2003; estimated deferred repair needs across agencies rose from $170B to $370B from FY2017 to FY2024. The backlog is not a measure of stolen cash.
+
+There is a named corruption case within the property system. Former GSA contracting representative Lennie Lamont Miller pleaded guilty in January 2026 to conspiracies involving construction work directed to businesses owned by Christopher Brackins and James Tillman. DOJ's plea announcement describes more than $100,000 in cash and other benefits to Miller. He was sentenced to three years in September 2026. The construction firms are anonymized in the cited releases; their legal names cannot be inferred.
+
+This case joins oversight weaknesses in the property portfolio to an independently established contract-bribery example without implying that the entire lease market was corrupt. Property title, actual rents, subcontracts and corporate ownership are separate records. The proof needed for a particular private landlord is its signed lease and its dated beneficial owners, not a geographic or mailing-address match.
+
+---
+
+52. Congressional securities trading and disclosure
+
+The 2012 STOCK Act prohibits congressional use of nonpublic information from official positions for personal benefit. House ethics guidance requires reporting covered securities transactions above $1,000 by the earlier of 30 days after learning of the trade or 45 days after the trade. Disclosure does not itself determine whether a trade was improper.
+
+A proved insider-trading case involves Representative Christopher Collins, who was also an Innate Immunotherapeutics Ltd. board member. The information at issue came from his corporate board role, not a demonstrated congressional briefing. He pleaded guilty; DOJ reported a 26-month sentence and $200,000 fine in January 2020. SEC said Cameron Collins and Stephen Zarsky avoided more than $700,000 in combined losses and agreed to proposed disgorgement with interest of $634,299 and $159,880 respectively.
+
+President Trump subsequently pardoned Christopher Collins in December 2020. The historical conviction and separate civil proceedings remain distinct from clemency. For an official-interest audit, transaction dates, disclosed ranges, the relevant source of information and actual economic results matter more than timing alone. No inference of guilt follows from a politician holding a stock.
+
+---
+
+53. Offshore ownership: Panama Papers enforcement
+
+The Panama Papers exposed an international network of offshore service providers. Offshore companies, trusts and foundations can have lawful uses; their legal form or appearance in a leak does not establish criminal conduct. U.S. criminal cases offer more definite evidence for particular participants.
+
+Former U.S. taxpayer Harald Joachim von der Goltz and accountant Richard Gaffey pleaded guilty to offenses involving concealed offshore ownership and tax reporting, connected to Mossack Fonseca & Co. Von der Goltz was sentenced to 48 months in September 2020 and ordered to pay $5,373,609 forfeiture, $3,448,848 restitution and a $30,000 fine. Gaffey was sentenced to 39 months and ordered to pay the same stated forfeiture amount, $3,459,315 restitution and a $25,000 fine.
+
+The repeated forfeiture figure must not automatically be counted twice, and the legal orders do not establish full recovery. These proceedings show the importance of identifying beneficial ownership and actual financial reporting. A name in a separate leak or political relationship needs its own corroboration; this sample does not establish a comprehensive official offshore-asset roster.
+
+---
+
+54. The revolving door: Boeing and defense acquisition
+
+GAO found that 14 major contractors it examined employed 1,718 recent former Defense senior or acquisition officials in 2019. This count establishes a substantial labor-market connection, not a count of ethics violations. Post-government employment restrictions and ethics opinions define the relevant legal boundaries.
+
+A specific prohibited conflict is documented in DOJ's Boeing case. Darleen Druyun was a senior Air Force acquisition official before retiring in 2002. Boeing employed members of her family and offered her an executive role while she had responsibility for Boeing contracts. Druyun and Boeing CFO Michael Sears pleaded guilty to conflict-of-interest offenses; Druyun admitted the employment favors influenced contracting decisions.
+
+DOJ finalized a $615M Boeing resolution in June 2006 covering the Druyun matter and separate launch-contract allegations. That combined amount is not a calculation of Druyun's compensation or the value of one award. A large proposed procurement she handled was canceled. This establishes a concrete exchange between career opportunity and official decision-making, distinct from lawful subsequent employment.
+
+---
+
+55. Federal crop insurance: public risk and insurer earnings
+
+The Federal Crop Insurance Corporation and USDA's Risk Management Agency work with approved private insurers under reinsurance agreements. Farmers obtain coverage against agricultural losses; government subsidies help finance premiums, administration and risk-sharing. Private insurers can earn underwriting gains or incur losses.
+
+GAO reports a total federal crop-insurance cost of $17.3B in 2022, including about $3.7B in compensation to insurance companies: $2.2B in administrative/operating subsidies and $1.5B in underwriting gains. Between 2011 and 2022 the companies averaged a 16.8% return on retained premiums, versus GAO's 10.2% market-based benchmark. That comparison concerns underwriting returns, not whole-company net profit.
+
+Chubb's 2025 report identifies its U.S. crop business through Rain and Hail and its participation in the federal reinsurance program. The record establishes commercial participation, not that Chubb received the entire industry compensation. The accountability question is whether the program can provide comparable protection at lower public cost, after accounting for actual underwriting risk, expenses and benefits to growers.
+
+---
+
+56. Intelligence contractors and public financial visibility
+
+Congress appropriated $73.3B for the National Intelligence Program in FY2025, including supplements. ODNI disclosed the aggregate while withholding classified budget details. Its FY2027 request was $81.9B, a request rather than an enacted appropriation. Neither number identifies contractor payments or the separate military intelligence budget.
+
+Public financial statements supply recipient evidence within broader government contracting. Booz Allen Hamilton Holding Corporation reported about 98% of FY2024–2026 revenue from U.S. government contracts, including prime and subcontract work. This is all government business, not solely intelligence revenue.
+
+DOJ's 2023 $377,453,150 civil resolution with Booz Allen concerned allegations that unrelated commercial and international costs were billed to government contracts during roughly 2011–2021. It is a government-wide contracting case, not a finding limited to classified contracts. The agreement settled allegations rather than establishing criminal guilt. The useful comparison is the relationship between concentrated public demand, cost accountability and restricted access to transaction records.
+
+---
+
+57. Telecommunications surveillance and public reimbursement
+
+Federal law creates a commercial reimbursement channel for authorized communications-assistance services. The 2024 codification of 50 USC 1881a includes compensation to covered providers. This is a dated legal reference, not a claim about the current December 2026 authorization status or a description of surveillance techniques.
+
+In April 2015 Sprint Communications Inc. agreed to pay $15.5M to resolve False Claims Act allegations concerning costs charged to federal law-enforcement agencies for court-authorized assistance during 2007–2010. Sprint did not admit wrongdoing. The case identifies a specific accountability issue over whether expenses were reimbursable, separate from intelligence collection and its legality.
+
+A broader telecom procurement case involved Verizon Communications Inc. and MCI Communications Services Inc. (doing business as Verizon Business Services). DOJ reports Verizon paid $93,525,410.96 in 2011 to settle GSA government-wide voice and data contract billing allegations. It was not an intelligence-only contract. Separate statutory compensation, ordinary telecom procurement, oversight and remedies rather than assigning either payment to an undisclosed surveillance budget.
+
+---
+
+58. Defense financial audits: accountability and remediation
+
+DoD received a department-wide disclaimer of opinion for FY2025, its eighth year of full-scope audits. This means the auditor lacked adequate evidence to express an opinion, not that the reported asset value vanished. GAO describes 26 material weaknesses, down from 28 in FY2024, and 11 of 28 reporting entities with disclaimers. Those entities represented at least 43% of reported assets and 64% of budgetary resources.
+
+Progress is uneven. Eleven reporting entities sustained clean opinions in FY2024 and FY2025, including the Marine Corps. GAO reports that FY2024 components with clean opinions accounted for $1.8T in reported assets, mostly attributable to the Military Retirement Fund. Congress requires a clean DoD-wide opinion by the end of 2028.
+
+The broader federal FY2025 audit also lacked an overall opinion, with DoD problems among several causes. These records establish long-running accounting and internal-control deficiencies. They do not establish an amount of missing money equal to total assets or prove specific contractor fraud. To tie an audit problem to a private recipient, match the questioned transaction, contract, legal owner, invoice and recovery.
+
+---
+
+59. Foreign assistance: Pakistan reimbursements and Haiti reconstruction
+
+After 2001, U.S. Coalition Support Funds reimbursed partner governments for support costs. By May 2008 Pakistan had received about $5.56B, 81% of the $6.88B total. GAO found more than $2B of Pakistan claims paid without detail sufficient for an independent recalculation. This is deficient documentation, not a finding of $2B stolen. Reimbursements entered Pakistan's treasury and became sovereign funds.
+
+Civilian reconstruction follows a different channel. GAO reported that USAID allocated nearly $2.3B for Haiti reconstruction and development from FY2010–2020, with 95% obligated and 89% disbursed by September 2020. U.S.-based organizations implemented 269 of 440 activities; that is a count of projects, not their share of cash or profit.
+
+Earlier GAO review identified $170.6M allocated for power and port facilities supporting Haiti's Caracol Industrial Park and noted delays and sustainability concerns. These allocations sit within the broader assistance history. The comparison shows why recipient-government transfers, contractor implementation, delivered services and recoveries require different records. The cited audits do not identify personal gains for U.S. officials.
+
+---
+
+60. Multinational tax disputes and government revenue
+
+Multinational groups may report profits across several jurisdictions. The relevant distinction is lawful tax planning versus a disputed or adjudicated tax advantage; corporate subsidiaries alone do not show evasion. The financial records must distinguish proposed adjustments, tax actually owed, interest and cash paid.
+
+Microsoft's FY2026 annual report says the IRS issued proposed adjustments on September 26, 2023 for tax years 2004–2013, primarily involving intercompany transfer pricing, seeking $28.9B plus penalties and interest. Microsoft disagrees and is contesting the proposals. The same filing reports $21.188B of total income taxes paid net of refunds in FY2026. Those actual payments are distinct from the disputed historical assessment.
+
+A separate adjudicated case concerns Apple Sales International and Apple Operations Europe. On September 10, 2024 the EU Court of Justice confirmed the European Commission decision requiring Ireland to recover unlawful state aid, estimated at €13B, relating to 1991–2014 tax rulings. This is a final EU state-aid judgment, not a U.S. criminal tax conviction. Keep the euro amount separate from Microsoft’s contested dollar assessment.

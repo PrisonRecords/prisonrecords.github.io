@@ -28,3 +28,7 @@ In 2008 the New York Fed consulted General Electric and other companies while de
 The recurring advantage is access. Some firms had a chance to shape proposals before the terms were final. GAO found no evidence that regional boards directly approved individual borrowers.
 
 The linked report includes the September 2008 Geithner waiver, the three Maiden Lane LLCs, the Corporate Credit Facilities LLC contracts and the audited 2025 Reserve Bank accounts.
+
+## Enforcement and financial accountability — December 10, 2026
+
+[Cases 42–60: copyable summaries and supporting records](https://prisonrecords.github.io/Map/political-events/enforcement/index.html). 19 additional cases; earlier cases and the Federal Reserve supplement remain available.

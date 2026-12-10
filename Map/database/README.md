@@ -10,7 +10,7 @@ Open the database in a SQLite client. Start with `claims_with_receipts` to read 
 |---|---|
 | `nodes`, `relationships` | The current map, original IDs and relationship types |
 | `financial_entries` | The ledger's dated entries, account names and original accounting bases |
-| `claims_with_receipts` | The presidential-election, COVID and supplemental war/WTC/Iran financial claims with source links and locators |
+| `claims_with_receipts` | The presidential-election, COVID, political-event, enforcement and supplemental war/WTC/Iran financial claims with source links and locators |
 | `evidence_questions` | Observed evidence, requested records, custodians and reopening routes |
 | `documents`, `citations`, `source_captures` | Document identities, claim-specific page references and available capture hashes |
 | `dataset_counts`, `raw_rows` | Input filenames, current counts and every original imported CSV row |
@@ -44,9 +44,9 @@ Each build checks database integrity, foreign keys, endpoint references, importe
 | Map items | 7,764 |
 | Typed relationships | 10,439 |
 | Financial entries | 4,887 |
-| Source-located claims | 1,338 |
+| Source-located claims | 1,456 |
 | Evidence questions | 57 |
-| Citation occurrences | 38,928 |
+| Citation occurrences | 39,093 |
 | Source-capture records | 628 |
 
 [Input hashes and build checks](build-manifest.json) · [Example SQL queries](queries.sql)

@@ -1,0 +1,60 @@
+case_id,related_case,url,relationship
+EVT42,EVT02,https://prisonrecords.github.io/Map/political-events/index.html#EVT02,thematic comparison; no common actor or coordinated conduct inferred
+EVT42,EVT10,https://prisonrecords.github.io/Map/political-events/index.html#EVT10,thematic comparison; no common actor or coordinated conduct inferred
+EVT42,EVT39,https://prisonrecords.github.io/Map/political-events/index.html#EVT39,thematic comparison; no common actor or coordinated conduct inferred
+EVT43,EVT09,https://prisonrecords.github.io/Map/political-events/index.html#EVT09,thematic comparison; no common actor or coordinated conduct inferred
+EVT43,EVT16,https://prisonrecords.github.io/Map/political-events/index.html#EVT16,thematic comparison; no common actor or coordinated conduct inferred
+EVT44,EVT18,https://prisonrecords.github.io/Map/political-events/index.html#EVT18,thematic comparison; no common actor or coordinated conduct inferred
+EVT44,EVT32,https://prisonrecords.github.io/Map/political-events/index.html#EVT32,thematic comparison; no common actor or coordinated conduct inferred
+EVT44,COVID financial benefits,https://prisonrecords.github.io/Map/covid-finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT45,EVT14,https://prisonrecords.github.io/Map/political-events/index.html#EVT14,thematic comparison; no common actor or coordinated conduct inferred
+EVT45,COVID financial benefits,https://prisonrecords.github.io/Map/covid-finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT46,EVT10,https://prisonrecords.github.io/Map/political-events/index.html#EVT10,thematic comparison; no common actor or coordinated conduct inferred
+EVT46,EVT16,https://prisonrecords.github.io/Map/political-events/index.html#EVT16,thematic comparison; no common actor or coordinated conduct inferred
+EVT46,EVT31,https://prisonrecords.github.io/Map/political-events/index.html#EVT31,thematic comparison; no common actor or coordinated conduct inferred
+EVT47,EVT16,https://prisonrecords.github.io/Map/political-events/index.html#EVT16,thematic comparison; no common actor or coordinated conduct inferred
+EVT47,EVT33,https://prisonrecords.github.io/Map/political-events/index.html#EVT33,thematic comparison; no common actor or coordinated conduct inferred
+EVT47,EVT36,https://prisonrecords.github.io/Map/political-events/index.html#EVT36,thematic comparison; no common actor or coordinated conduct inferred
+EVT48,EVT02,https://prisonrecords.github.io/Map/political-events/index.html#EVT02,thematic comparison; no common actor or coordinated conduct inferred
+EVT48,EVT11,https://prisonrecords.github.io/Map/political-events/index.html#EVT11,thematic comparison; no common actor or coordinated conduct inferred
+EVT48,EVT39,https://prisonrecords.github.io/Map/political-events/index.html#EVT39,thematic comparison; no common actor or coordinated conduct inferred
+EVT49,EVT10,https://prisonrecords.github.io/Map/political-events/index.html#EVT10,thematic comparison; no common actor or coordinated conduct inferred
+EVT49,EVT16,https://prisonrecords.github.io/Map/political-events/index.html#EVT16,thematic comparison; no common actor or coordinated conduct inferred
+EVT49,EVT21,https://prisonrecords.github.io/Map/political-events/index.html#EVT21,thematic comparison; no common actor or coordinated conduct inferred
+EVT50,EVT14,https://prisonrecords.github.io/Map/political-events/index.html#EVT14,thematic comparison; no common actor or coordinated conduct inferred
+EVT50,EVT19,https://prisonrecords.github.io/Map/political-events/index.html#EVT19,thematic comparison; no common actor or coordinated conduct inferred
+EVT50,EVT30,https://prisonrecords.github.io/Map/political-events/index.html#EVT30,thematic comparison; no common actor or coordinated conduct inferred
+EVT51,WTC finances,https://prisonrecords.github.io/Map/financial-history/topics/wtc_finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT51,Montana financing,https://prisonrecords.github.io/Map/comparative-studies/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT51,EVT28,https://prisonrecords.github.io/Map/political-events/index.html#EVT28,thematic comparison; no common actor or coordinated conduct inferred
+EVT52,EVT10,https://prisonrecords.github.io/Map/political-events/index.html#EVT10,thematic comparison; no common actor or coordinated conduct inferred
+EVT52,EVT37,https://prisonrecords.github.io/Map/political-events/index.html#EVT37,thematic comparison; no common actor or coordinated conduct inferred
+EVT52,Iran financial interests,https://prisonrecords.github.io/Map/financial-history/topics/iran_finances/index.html,thematic comparison; no common actor or coordinated conduct inferred
+EVT53,EVT10,https://prisonrecords.github.io/Map/political-events/index.html#EVT10,thematic comparison; no common actor or coordinated conduct inferred
+EVT53,EVT38,https://prisonrecords.github.io/Map/political-events/index.html#EVT38,thematic comparison; no common actor or coordinated conduct inferred
+EVT53,EVT60,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT60,thematic comparison; no common actor or coordinated conduct inferred
+EVT54,EVT10,https://prisonrecords.github.io/Map/political-events/index.html#EVT10,thematic comparison; no common actor or coordinated conduct inferred
+EVT54,EVT11,https://prisonrecords.github.io/Map/political-events/index.html#EVT11,thematic comparison; no common actor or coordinated conduct inferred
+EVT54,EVT02,https://prisonrecords.github.io/Map/political-events/index.html#EVT02,thematic comparison; no common actor or coordinated conduct inferred
+EVT54,EVT48,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT48,thematic comparison; no common actor or coordinated conduct inferred
+EVT55,EVT25,https://prisonrecords.github.io/Map/political-events/index.html#EVT25,thematic comparison; no common actor or coordinated conduct inferred
+EVT55,EVT19,https://prisonrecords.github.io/Map/political-events/index.html#EVT19,thematic comparison; no common actor or coordinated conduct inferred
+EVT55,EVT50,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT50,thematic comparison; no common actor or coordinated conduct inferred
+EVT56,EVT13,https://prisonrecords.github.io/Map/political-events/index.html#EVT13,thematic comparison; no common actor or coordinated conduct inferred
+EVT56,EVT16,https://prisonrecords.github.io/Map/political-events/index.html#EVT16,thematic comparison; no common actor or coordinated conduct inferred
+EVT56,EVT58,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT58,thematic comparison; no common actor or coordinated conduct inferred
+EVT57,EVT09,https://prisonrecords.github.io/Map/political-events/index.html#EVT09,thematic comparison; no common actor or coordinated conduct inferred
+EVT57,EVT13,https://prisonrecords.github.io/Map/political-events/index.html#EVT13,thematic comparison; no common actor or coordinated conduct inferred
+EVT57,EVT56,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT56,thematic comparison; no common actor or coordinated conduct inferred
+EVT58,EVT02,https://prisonrecords.github.io/Map/political-events/index.html#EVT02,thematic comparison; no common actor or coordinated conduct inferred
+EVT58,EVT15,https://prisonrecords.github.io/Map/political-events/index.html#EVT15,thematic comparison; no common actor or coordinated conduct inferred
+EVT58,EVT16,https://prisonrecords.github.io/Map/political-events/index.html#EVT16,thematic comparison; no common actor or coordinated conduct inferred
+EVT58,EVT56,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT56,thematic comparison; no common actor or coordinated conduct inferred
+EVT59,EVT04,https://prisonrecords.github.io/Map/political-events/index.html#EVT04,thematic comparison; no common actor or coordinated conduct inferred
+EVT59,EVT33,https://prisonrecords.github.io/Map/political-events/index.html#EVT33,thematic comparison; no common actor or coordinated conduct inferred
+EVT59,EVT34,https://prisonrecords.github.io/Map/political-events/index.html#EVT34,thematic comparison; no common actor or coordinated conduct inferred
+EVT59,EVT35,https://prisonrecords.github.io/Map/political-events/index.html#EVT35,thematic comparison; no common actor or coordinated conduct inferred
+EVT60,EVT01,https://prisonrecords.github.io/Map/political-events/index.html#EVT01,thematic comparison; no common actor or coordinated conduct inferred
+EVT60,EVT23,https://prisonrecords.github.io/Map/political-events/index.html#EVT23,thematic comparison; no common actor or coordinated conduct inferred
+EVT60,EVT24,https://prisonrecords.github.io/Map/political-events/index.html#EVT24,thematic comparison; no common actor or coordinated conduct inferred
+EVT60,EVT53,https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT53,thematic comparison; no common actor or coordinated conduct inferred

@@ -1,15 +1,15 @@
 {
   "schema": "prisonrecords.public-notebook.v1",
-  "notes": 1393,
+  "notes": 1397,
   "previous_browser_notes": 1393,
-  "previous_index_notes": 1393,
+  "previous_index_notes": 1397,
   "added_index_notes": [],
   "existing_paths_preserved": true,
   "all_parents_resolve": true,
   "index_hashes_reconciled": [],
-  "input_index_sha256": "b1c7e5c03feca266ba8ec9a0244a002c2ce4276f6dafbfc1d444f5b066be5af6",
-  "index_sha256": "b1c7e5c03feca266ba8ec9a0244a002c2ce4276f6dafbfc1d444f5b066be5af6",
-  "html_sha256": "ecaf583e1f9ee8f29b3c9d03f46680a9c15698c56cd437921bc8c7336ad0b36b",
+  "input_index_sha256": "1b258092ac10c4e5b0f83040e0ec57d5e012562cb3701da389c75384e3fa8b63",
+  "index_sha256": "1b258092ac10c4e5b0f83040e0ec57d5e012562cb3701da389c75384e3fa8b63",
+  "html_sha256": "06fa6107add7e959340f237a9801b4603c4fea5764af944a74585086e412223c",
   "public_markdown_inputs": [
     {
       "path": "Trilium/LLCs/Contracting and related parties/Ethics obligations survive entity separation/README.md",
@@ -6953,8 +6953,8 @@
     },
     {
       "path": "Trilium/Pipeline/Political events and financial interests/README.md",
-      "sha256": "0d20b58d74d4b8b21df17db788584695a2e286cac10a420446f0746812284d21",
-      "bytes": 3475
+      "sha256": "f72bf299f81576c360d0a6b3ade32d90b12f31cea4dd514bae43a7b76f33d936",
+      "bytes": 3768
     },
     {
       "path": "Trilium/Pipeline/Political events and financial interests/Reagan-Clinton/README.md",
@@ -6975,6 +6975,26 @@
       "path": "Trilium/Pipeline/Political events and financial interests/War aid, oil control and political power/README.md",
       "sha256": "0615f3d8fbac77d79220074ff01db5e40c59abfe6192a7c3d7e601af5b3bc4e3",
       "bytes": 18948
+    },
+    {
+      "path": "Trilium/Pipeline/Political events and financial interests/Enforcement and financial accountability/README.md",
+      "sha256": "3655a633b3aa45edc894640bb9a9aa965039827d850c7023e1e021a6995ed6f4",
+      "bytes": 1641
+    },
+    {
+      "path": "Trilium/Pipeline/Political events and financial interests/Enforcement and financial accountability/Political influence/README.md",
+      "sha256": "6005b6f89104faa2a5a89d5f9984e750747806673ef96ea7b0e1a200442b4045",
+      "bytes": 9078
+    },
+    {
+      "path": "Trilium/Pipeline/Political events and financial interests/Enforcement and financial accountability/Markets and banking/README.md",
+      "sha256": "12849134f999c2ab97c02b65e7b869704fb5bf328b405530d0c8d9f0b03e3640",
+      "bytes": 13257
+    },
+    {
+      "path": "Trilium/Pipeline/Political events and financial interests/Enforcement and financial accountability/Public programs/README.md",
+      "sha256": "292cd9ce1e52bf94a3d918dc01f6f9aea766825d7cba85ef7976bcbff064094f",
+      "bytes": 20484
     }
   ],
   "native_trilium": "Not modified by this public export builder"

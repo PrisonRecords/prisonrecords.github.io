@@ -8,6 +8,12 @@
 
 [Open the study](https://prisonrecords.github.io/Map/political-events/index.html).
 
+## Enforcement and financial accountability
+
+19 additional cases (42–60), with copyable summaries, source receipts, quantified measures and unresolved records.
+
+[Open the study](https://prisonrecords.github.io/Map/political-events/enforcement/index.html).
+
 ## Oil control and contractor payments
 
 Iraq oil revenues and Iran payment restrictions, with distinct contractor and personal-benefit measures.
