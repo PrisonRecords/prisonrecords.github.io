@@ -1,6 +1,46 @@
 # Federal focal case — CoreCivic awards and subsequent distributions
 
-**Scope:** Lead-up, procurement decisions, task-order spending, service delivery, property sales, and subsequent corporate use of proceeds. The related GEO North Lake award is a comparator, not CoreCivic revenue. Reviewed December 7, 2026.
+[← Emergency procurement investigation](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/index.html) · [Español](#resumen-en-español)
+
+**Scope:** Lead-up, procurement decisions, task-order spending, service delivery, property sales, and subsequent corporate use of proceeds. The related GEO North Lake award is a comparator, not CoreCivic revenue. Also: both companies' gifts to Trump's inauguration. Reviewed December 8, 2026.
+
+## The full circle: Trump, the emergency, CoreCivic and GEO
+
+[![Full circle: (1) Jan. 20, 2025, Trump declares a national emergency at the border. (2) Hand-picked: in March and April 2025, citing urgency, ICE asks just one company for each of 3 detention contracts, 2 for CoreCivic and 1 for GEO. (3) $214 million paid so far on those contracts: $121 million to CoreCivic, $93 million to GEO; $410 million committed. (4) $6.6 million to Trump: $1 million to his inauguration from CoreCivic and GEO in Dec. 2024, and $5.6 million from GEO companies to MAGA Inc. since Oct. 2025. Trump bought stock in both companies on Jan. 30, 2025.](https://prisonrecords.github.io/Map/Site/assets/home/prisonrecords-trump-full-circle-20261208.jpg)](https://prisonrecords.github.io/Map/Site/assets/home/prisonrecords-trump-full-circle-20261208.jpg)
+
+1. **The emergency.** On January 20, 2025, Trump declared a national emergency at the southern border ([Proclamation 10886](https://www.federalregister.gov/documents/2025/01/29/2025-01948/declaring-a-national-emergency-at-the-southern-border-of-the-united-states)).
+2. **Hand-picked.** One ICE urgency justification, [JA-20-0057](https://sam.gov/opp/f9ed1ff98e9e47f091ae5aaa75ff6ac2/view), covers three detention contracts. The federal contract record lists each one as **not competed**, under the **"urgency" exception** (FAR 6.302-2), with the solicitation sent to **only one source** and one offer received. In other words, ICE asked just one company for each contract: two went to CoreCivic and one to GEO.
+3. **Paid.** USAspending records **$214,211,085.19** paid so far on the three contracts: $121,120,247.03 to CoreCivic and $93,090,838.16 to GEO.
+4. **Money to Trump.** CoreCivic and GEO each gave **$500,000** to Trump's inauguration in December 2024. GEO companies later gave **$5,628,000** to MAGA Inc., the pro-Trump super PAC.
+
+| Contract | Company and facility | Signed | Committed, all orders | Paid so far |
+|---|---|---|---:|---:|
+| [70CDCR25D00000008](https://www.usaspending.gov/award/CONT_IDV_70CDCR25D00000008_7012) | CoreCivic, Midwest, Leavenworth, Kansas | Mar. 7, 2025 | $113,305,163.62 | $52,356,676.33 |
+| [70CDCR25D00000009](https://www.usaspending.gov/award/CONT_IDV_70CDCR25D00000009_7012) | GEO Group, North Lake, Baldwin, Michigan | Mar. 18, 2025 | $122,035,792.31 | $93,090,838.16 |
+| [70CDCR25D00000010](https://www.usaspending.gov/award/CONT_IDV_70CDCR25D00000010_7012) | CoreCivic, California City, California | Apr. 1, 2025 | $174,310,913.62 | $68,763,570.70 |
+| | **Total** | | **$409,651,869.55** | **$214,211,085.19** |
+
+"Committed" adds every order under each contract. That includes three August 2026 orders with no payments yet, and one U.S. Marshals Service order ($8,702,978.66) under the California City contract. "Paid" is USAspending's outlays, read December 8, 2026. These totals are a little higher than the six selected orders in the table further down, which leave those orders out.
+
+| Date | From | To | Amount | Records |
+|---|---|---|---:|---|
+| Dec. 2024* | GEO | Trump inaugural committee | $500,000 | [Lobbying report (LD-203)](https://lda.gov/filings/public/contribution/44b9c2f1-ed7b-46c7-b27a-c34609f7ca38/print/) · [FEC report](https://docquery.fec.gov/cgi-bin/forms/C00894162/1910509/) |
+| Dec. 19, 2024 | CoreCivic, Inc. | Trump inaugural committee | $500,000 | [Lobbying report (LD-203), item 12](https://lda.gov/filings/public/contribution/5a0d4a72-8d3c-4dd0-acc0-33db21fe6866/print/) · [FEC report](https://docquery.fec.gov/cgi-bin/forms/C00894162/1910509/) |
+| Oct. 2025 – 2026 | Two GEO subsidiaries | MAGA Inc. | $5,628,000 | [GEO evidence page](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/index.html) |
+| | | **Total** | **$6,628,000** | |
+
+\* GEO's lobbying report lists The GEO Group, Inc. on December 4, 2024. The inaugural committee's FEC report lists the GEO Group PAC on December 11. The committee's full name is Trump Vance Inaugural Committee, Inc. The two GEO subsidiaries are GEO Reentry Services LLC and GEO International Holdings, LLC.
+
+Trump's financial disclosure also records his purchases of CoreCivic and GEO stock on January 30, 2025, ten days after the emergency ([p. 465](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=465) · [p. 422](https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf#page=422)).
+
+**What this does not show:**
+
+- That Trump picked the companies. ICE named them in its justification, citing his emergency.
+- A deal. The inauguration gifts came in December 2024, before the emergency and before the contracts. No record ties any gift to any contract.
+- That the awards broke the rules. The urgency exception is a legal route. Whether ICE's justification met it is the open question; the signed justification, market research and price analysis are the records still needed.
+- Other CoreCivic money to Trump. CoreCivic's 2024–2026 lobbying contribution reports and FEC data for 2025–26 show no gifts to MAGA Inc. or other Trump committees.
+
+The contract and order records are saved in [records/](https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/records/trump-circle-contracts-and-contributions.csv).
 
 ## Documentary chronology
 
@@ -44,6 +84,16 @@ GAO-27-108665 Table 3 estimates $5,020,527 per month for unused fixed beds at Ca
 4. Financial disclosures and lawful public securities records: exact dates, holdings at awards, sales and repurchase, authority over trades, and any conflicts review. No assumption that the 30 combined trades represent holdings, profit or a payment from a contract.
 
 **Finding:** A documented chain links emergency procurement to selected CoreCivic outlays, purchases of the same properties, and corporate deployment of asset-sale proceeds. The chronology supports examination of conflicts of interest and procurement compliance. It does not establish coordinated criminal intent or an illicit distribution to a public official.
+
+## Resumen en español
+
+[![Círculo completo: (1) 20 ene 2025, Trump declara una emergencia nacional en la frontera. (2) Elegidas a dedo: en marzo y abril de 2025, alegando urgencia, ICE pide oferta a una sola empresa en cada uno de 3 contratos de detención, 2 a CoreCivic y 1 a GEO. (3) $214 millones pagados hasta ahora por esos contratos: $121 millones a CoreCivic y $93 millones a GEO; $410 millones comprometidos. (4) $6.6 millones a Trump: $1 millón a su investidura de CoreCivic y GEO en dic 2024, y $5.6 millones de filiales de GEO a MAGA Inc. desde oct 2025. Trump compró acciones de ambas empresas el 30 ene 2025.](https://prisonrecords.github.io/Map/Site/assets/home/prisonrecords-trump-full-circle-20261208-es.jpg)](https://prisonrecords.github.io/Map/Site/assets/home/prisonrecords-trump-full-circle-20261208-es.jpg)
+
+- **Emergencia:** el 20 de enero de 2025, Trump declaró una emergencia nacional en la frontera sur.
+- **Elegidas a dedo:** una sola justificación de urgencia de ICE (JA-20-0057) cubre tres contratos de detención. Los registros federales dicen que ninguno tuvo competencia y que ICE pidió oferta a una sola empresa en cada uno: dos a CoreCivic (Midwest, Kansas, y California City, California) y uno a GEO (North Lake, Michigan).
+- **Pagos:** USAspending registra 214.211.085,19 dólares pagados hasta ahora: 121.120.247,03 a CoreCivic y 93.090.838,16 a GEO. Los compromisos suman 409.651.869,55 dólares.
+- **Dinero a Trump:** CoreCivic y GEO dieron 500.000 dólares cada una a la investidura de Trump en diciembre de 2024. Filiales de GEO dieron después 5.628.000 dólares a MAGA Inc. Trump compró acciones de ambas empresas el 30 de enero de 2025.
+- **Límites:** ningún documento muestra que Trump eligiera a las empresas; las nombró ICE, citando su emergencia. Las donaciones a la investidura fueron anteriores a la emergencia y a los contratos, y ningún documento las vincula con un contrato.
 
 ## Detention property sales and shareholder capital returns
 

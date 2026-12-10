@@ -6,7 +6,7 @@ Follow the record to the recipient it identifies. Louisiana’s Legislative Audi
 
 ## Sheriff disclosure records
 
-The Louisiana Board of Ethics register below contains 22 personal financial disclosure filings across 20 parishes. Each row identifies the filer, office, year, filing date, filing ID and source PDF. The map table contains 13 business interests attributed by filers to themselves individually or jointly. The reported percentage for a joint entry belongs to the combined interest. [Disclosure register](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Sheriff%20disclosure%20register.csv). [Disclosed business relationships](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Players/Sheriff%20disclosure%20relationships.csv).
+The Louisiana Board of Ethics register below contains 22 personal financial disclosure filings across 21 parishes. Each row identifies the filer, office, year, filing date, filing ID and source PDF. The map table contains 13 business interests attributed by filers to themselves individually or jointly. The reported percentage for a joint entry belongs to the combined interest. [Disclosure register](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Parishes/Sheriff%20disclosure%20register.csv). [Disclosed business relationships](https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Players/Sheriff%20disclosure%20relationships.csv).
 
 [Matching evidence folder](../../Players/README.md)
 

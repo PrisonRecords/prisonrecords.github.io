@@ -1,3 +1,7 @@
+# Archived evidence library — December 3, 2026
+
+For the current structured investigation, use the [SQLite database](../database/index.html), [current source register](../Source%20registers/map-source-links.csv) and [coverage page](../government-data/index.html). This folder preserves the earlier edition.
+
 # Public evidence library / Biblioteca pública de evidencia
 
 **[Current evidence ZIP](https://github.com/PrisonRecords/prisonrecords.github.io/releases/download/map-v2/PrisonRecords-Evidence-v2.zip) · [Five new investigations](../../Pipeline/INVESTIGATION.md) · [Search all records](https://prisonrecords.github.io/Map/records-search.html)**

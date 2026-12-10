@@ -1,19 +1,11 @@
 (() => {
-  const sections = new Set(['#accounts', '#maps', '#evidence', '#episodes']);
-  function route() {
-    const hash = window.location.hash;
-    if (/^#(?:part-\d\d|player-\d\d|governor-film|governor-records)$/.test(hash)) {
-      window.location.replace(document.body.dataset.seriesGuide + hash);
-      return;
-    }
-    if (/^#(?:record=|set=|q=)/.test(hash) || ['#records', '#notes', '#sources', '#data'].includes(hash)) {
-      window.location.replace('records-search.html' + hash);
-      return;
-    }
-    for (const link of document.querySelectorAll('.language a')) {
-      link.hash = sections.has(hash) ? hash : '';
-    }
-  }
-  route();
-  window.addEventListener('hashchange', route);
+  const sections=new Set(['#federal','#louisiana','#accounts','#oversight','#parish-files','#studies','#maps','#evidence','#episodes']);
+  function route(){
+    const h=location.hash;
+    if(/^#(?:part-\d\d|player-\d\d|governor-film|governor-records)$/.test(h)){location.replace(document.body.dataset.seriesGuide||'/Videos/watch.html');return;}
+    if(/^#(?:record=|set=|q=)/.test(h)||['#records','#notes','#sources','#data'].includes(h)){location.replace((document.body.dataset.recordsSearch||'/Map/records-search.html')+h);return;}
+    document.querySelectorAll('.language a').forEach(a=>a.hash=sections.has(h)?h:'');
+    const aliases={'#evidence-summary':'#federal','#story-step-1':'#federal','#story-step-2':'#louisiana','#story-step-3':'#parish-files','#story-step-4':'#accounts','#story-step-5':'#oversight','#story-step-6':'#evidence','#maps':'#evidence'};
+    if(aliases[h]){history.replaceState(null,'',aliases[h]);document.querySelector(aliases[h])?.scrollIntoView();}
+  } route();addEventListener('hashchange',route);
 })();

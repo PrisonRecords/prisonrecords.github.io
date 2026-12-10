@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download and query the evidence · PrisonRecords</title><meta name="description" content="Follow emergency authority, detention contracts, public payments and private financial interests through the source records."><link rel="canonical" href="https://prisonrecords.github.io/Map/database/index.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PrisonRecords"><meta property="og:title" content="Download and query the evidence"><meta property="og:description" content="Follow emergency authority, detention contracts, public payments and private financial interests through the source records."><meta property="og:url" content="https://prisonrecords.github.io/Map/database/index.html"><meta property="og:image" content="https://prisonrecords.github.io/Map/Site/assets/home/prisonrecords-reading-guide-20261209-en.jpg"><meta property="og:image:secure_url" content="https://prisonrecords.github.io/Map/Site/assets/home/prisonrecords-reading-guide-20261209-en.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Follow emergency authority, detention contracts, public payments and private financial interests through the source records.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Download and query the evidence"><meta name="twitter:description" content="Follow emergency authority, detention contracts, public payments and private financial interests through the source records."><meta name="twitter:image" content="https://prisonrecords.github.io/Map/Site/assets/home/prisonrecords-reading-guide-20261209-en.jpg">
+
+<link rel="stylesheet" href="https://prisonrecords.github.io/Map/Site/assets/home/reader.css"><link rel="icon" href="https://prisonrecords.github.io/Map/mark.png"><script defer src="https://prisonrecords.github.io/Map/Site/assets/home/home-links.js"></script>
+</head><body data-series-guide="https://prisonrecords.github.io/Videos/watch.html" data-records-search="https://prisonrecords.github.io/Map/records-search.html"><a class="skip" href="#main">Skip to content</a><header><div class="top">
+<a class="brand" href="https://prisonrecords.github.io/">PRISON RECORDS</a><nav class="primary-nav" aria-label="Sections">
+<a href="https://prisonrecords.github.io/#federal">Federal</a><a href="https://prisonrecords.github.io/#louisiana">Louisiana</a><a href="https://prisonrecords.github.io/Map/comparative-studies/index.html">Studies</a><a href="https://prisonrecords.github.io/Map/map.html">Map</a><a href="https://prisonrecords.github.io/Trilium/index.html">Notebook</a></nav>
+<nav class="language" aria-label="Language"><a lang="en" hreflang="en" href="https://prisonrecords.github.io/" aria-current='page'>English</a><a lang="es" hreflang="es" href="https://prisonrecords.github.io/Map/Site/es.html" >Español</a></nav></div></header><main id="main" class="shell"><section class="subpage"><h1>Search the evidence in one file</h1>
+<p><a href="prison-records.sqlite">Download prison-records.sqlite</a> · <a href="build-manifest.json">Build manifest</a> · <a href="queries.sql">Example queries</a> · <a href="https://prisonrecords.github.io/">Return to the investigation</a></p>
+<p>Open the database in a SQLite client. Start with <code>claims_with_receipts</code> to read claims beside their documents, <code>cited_relationships</code> to follow named connections, or <code>questions_by_custodian</code> to find the next record required.</p>
+<h2>What is inside</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Table or view</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nodes</code>, <code>relationships</code></td>
+<td>The current map, original IDs and relationship types</td>
+</tr>
+<tr>
+<td><code>financial_entries</code></td>
+<td>The ledger's dated entries, account names and original accounting bases</td>
+</tr>
+<tr>
+<td><code>claims_with_receipts</code></td>
+<td>The presidential-election and COVID financial claims with source links and locators</td>
+</tr>
+<tr>
+<td><code>evidence_questions</code></td>
+<td>Observed evidence, requested records, custodians and reopening routes</td>
+</tr>
+<tr>
+<td><code>documents</code>, <code>citations</code>, <code>source_captures</code></td>
+<td>Document identities, claim-specific page references and available capture hashes</td>
+</tr>
+<tr>
+<td><code>dataset_counts</code>, <code>raw_rows</code></td>
+<td>Input filenames, current counts and every original imported CSV row</td>
+</tr>
+</tbody>
+</table></div>
+<p>The build manifest names every included table and records its file hash. Original PDFs remain linked from their citations. The preserved December 3 evidence-library edition is outside this current index.</p>
+<h2>Rebuild</h2>
+<p>Python 3.10 or newer; no additional packages:</p>
+<pre><code class="language-sh">python Map/database/build.py --repo . --output Map/database/prison-records.sqlite --source-index &quot;Map/Source registers/map-source-links.csv&quot; --require-all
+</code></pre>
+<p>The builder reads the explicitly listed public CSVs, retains original IDs and rows, and writes a fresh database and manifest. The optional <code>--source-index</code> argument refreshes the map's source-register export from current citations. Without it, the input checkout is read only.</p>
+<p>Publication builds use <code>--require-all</code> so an omitted research register stops the build. For a staged copy without <code>.git</code>, also pass <code>--source-commit</code> and <code>--source-tree</code> with the complete commit and tree hashes of the source revision. The manifest records that snapshot identity alongside the hash of every imported file.</p>
+<p>Each build checks database integrity, foreign keys, endpoint references, imported counts, exact row roundtrips and an independent reopen. It also checks that the inputs did not change during the build.</p>
+<h2>This edition</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Included records</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Map items</td>
+<td style="text-align: right;">7,292</td>
+</tr>
+<tr>
+<td>Typed relationships</td>
+<td style="text-align: right;">10,095</td>
+</tr>
+<tr>
+<td>Financial entries</td>
+<td style="text-align: right;">4,887</td>
+</tr>
+<tr>
+<td>Source-located claims</td>
+<td style="text-align: right;">636</td>
+</tr>
+<tr>
+<td>Evidence questions</td>
+<td style="text-align: right;">57</td>
+</tr>
+<tr>
+<td>Citation occurrences</td>
+<td style="text-align: right;">36,230</td>
+</tr>
+<tr>
+<td>Source-capture records</td>
+<td style="text-align: right;">235</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="build-manifest.json">Input hashes and build checks</a> · <a href="queries.sql">Example SQL queries</a></p></section></main>
+<footer><div class="shell"><nav><a href="https://prisonrecords.github.io/">Start here</a><a href="https://prisonrecords.github.io/Map/database/index.html">SQLite</a><a href="https://prisonrecords.github.io/Trilium/index.html">Notebook</a><a href="https://github.com/PrisonRecords/prisonrecords.github.io">GitHub</a><a href="https://github.com/PrisonRecords/prisonrecords.github.io/blob/main/Map/Publication%20records/Reader%20maintenance.md">Publication notes</a></nav><p>PrisonRecords · Reading edition · December 9, 2026</p></div></footer></body></html>

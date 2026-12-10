@@ -1,5 +1,7 @@
 # Map
 
+[Start with the two detention cases](https://prisonrecords.github.io/) or [browse the comparative studies](comparative-studies/index.html).
+
 Start with one parish or one named relationship. Open its citation, check the date and page, then record your decision in a copy of the review sheet.
 
 | Open | What you can check |
@@ -8,11 +10,15 @@ Start with one parish or one named relationship. Open its citation, check the da
 [Relationship review](relationships.html) · [CSV worksheet](relationship-review.csv) | Every connection has a stable ID, endpoint names, citation count, and space for a decision, note and date. |
 [Citation worksheet](citation-review.csv) | One row per citation occurrence, with the record or relationship ID. A source may appear on several items. |
 [Records and payments](records-search.html) · [Ledger CSV](ledger.csv) | 4,887 individually identified financial entries from Florida, Alabama, Georgia, Texas and Arkansas. See the parish case files for Louisiana financial evidence. The [Florida welfare subset](florida.csv) repeats 1,036 of those rows. |
-[Evidence questions](records/mechanisms/register.csv) | 44 evidence questions and findings with the evidence already observed, the outstanding record, and the condition for reopening. |
-[Parish case files](../Parishes/README.md) · [Map lookups](parish-lookups.csv) | Open each parish’s evidence file and search the graph by its name. The [statewide scope table](../Parishes/Statewide%20scope.csv) lists all 64 parishes. The [coverage table](../Parishes/Parish%20review%20coverage.csv) identifies the 20 in this review. |
+[Evidence questions](records/mechanisms/register.csv) | 57 evidence questions and findings with the evidence already observed, the outstanding record, and the condition for reopening. |
+[Parish case files](../Parishes/README.md) · [Map lookups](parish-lookups.csv) | Open each parish’s evidence file and search the graph by its name. The [statewide scope table](../Parishes/Statewide%20scope.csv) lists all 64 parishes. The [coverage table](../Parishes/Parish%20review%20coverage.csv) identifies the 21 in this review. |
 [Videos](../Videos/README.md) | The three published episodes in English and Spanish. |
 
 In a downloaded checkout, open `map.html` or `relationships.html` in your browser. GitHub displays the Markdown and CSV review files directly. For the published site, use the [public map](https://prisonrecords.github.io/Map/map.html).
+
+## Download a single searchable evidence file
+
+[SQLite database and query guide](database/index.html) · [Download prison-records.sqlite](database/prison-records.sqlite). The current graph, ledger, claim receipts, questions and source citations share stable IDs and input hashes. [Current counts](publication-counts.json).
 
 ## How to check an item
 
@@ -20,7 +26,7 @@ In a downloaded checkout, open `map.html` or `relationships.html` in your browse
 2. Open each citation and compare the names, date, role, and page or row. Record what the document actually establishes. A company filing can establish a management role. A payment requires its own transaction evidence.
 3. In a working copy of the CSV, enter your decision, note and date. Keep the stable ID if you add a page reference or correction. Existing check, invoice and voucher entries retain their original basis.
 
-Of the 10,006 relationships, 9,426 carry at least one citation. Citations identify evidence to inspect; existing review decisions remain in the downloadable worksheet.
+Of the 10,095 relationships, 9,515 carry at least one citation. Citations identify evidence to inspect; existing review decisions remain in the downloadable worksheet.
 
 ## Follow the ICE money
 

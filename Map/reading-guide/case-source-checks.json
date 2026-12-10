@@ -1,0 +1,52 @@
+{
+  "federal_contracts": [
+    {
+      "kind": "urgency contract",
+      "date": "2025-03-07",
+      "from": "ICE",
+      "to": "CoreCivic (Midwest, Leavenworth, Kansas)",
+      "record_id": "70CDCR25D00000008",
+      "committed_usd": "113305163.62",
+      "paid_usd": "52356676.33",
+      "amount_usd": "",
+      "source_url": "https://www.usaspending.gov/award/CONT_IDV_70CDCR25D00000008_7012",
+      "note": "Not competed; urgency (FAR 6.302-2); solicitation: only one source; 1 offer. Committed and paid add all child orders as of 2026-12-08."
+    },
+    {
+      "kind": "urgency contract",
+      "date": "2025-03-18",
+      "from": "ICE",
+      "to": "GEO Group (North Lake, Baldwin, Michigan)",
+      "record_id": "70CDCR25D00000009",
+      "committed_usd": "122035792.31",
+      "paid_usd": "93090838.16",
+      "amount_usd": "",
+      "source_url": "https://www.usaspending.gov/award/CONT_IDV_70CDCR25D00000009_7012",
+      "note": "Not competed; urgency (FAR 6.302-2); solicitation: only one source; 1 offer. Committed and paid add all child orders as of 2026-12-08."
+    },
+    {
+      "kind": "urgency contract",
+      "date": "2025-04-01",
+      "from": "ICE",
+      "to": "CoreCivic (California City, California)",
+      "record_id": "70CDCR25D00000010",
+      "committed_usd": "174310913.62",
+      "paid_usd": "68763570.70",
+      "amount_usd": "",
+      "source_url": "https://www.usaspending.gov/award/CONT_IDV_70CDCR25D00000010_7012",
+      "note": "Not competed; urgency (FAR 6.302-2); solicitation: only one source; 1 offer. Committed and paid add all child orders as of 2026-12-08."
+    }
+  ],
+  "louisiana_payment_rows": 10,
+  "louisiana_total": "15428097.47",
+  "inputs": [
+    {
+      "path": "Pipeline/ICE and federal funding/Emergency procurement and detention spending/01 - Federal CoreCivic awards and subsequent distributions/records/trump-circle-contracts-and-contributions.csv",
+      "sha256": "9424f064eb2203dadecb53ac9eb7ffd09ec0847a971f4fbd3d56e3a7f253f7ff"
+    },
+    {
+      "path": "Parishes/West Feliciana Parish/Louisiana ICE Processing Center - Camp57/Finances/Camp57 payment document register.csv",
+      "sha256": "104847fbf98d7fbacabc9536798f6ff016de928efd7d16d865c6fb9cb088515c"
+    }
+  ]
+}
