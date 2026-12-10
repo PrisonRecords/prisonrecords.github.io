@@ -29,6 +29,7 @@ from urllib.parse import urldefrag
 
 SCHEMA_VERSION = "1.1"
 INPUTS = (
+    ('money_trails', 'Map/money-trails/claims.csv', 'Money trails across war, detention and changes of government', 'claims', True),
     ('recurring_finance_claims', 'Map/political-events/recurring-finance/claims.csv', 'Recurring finance and public accountability claims', 'claims', True),
     ('policy_finance_claims', 'Map/political-events/policy-finance/claims.csv', 'Policy finance and public accountability claims', 'claims', True),
     ('health_emergency_claims', 'Map/political-events/health-emergencies/claims.csv', 'Health emergencies and preparedness claims', 'claims', True),
@@ -456,7 +457,7 @@ def build(repo, output, manifest_path, source_index_path=None, *, source_commit=
                     "git_tree": source_tree if source_tree is not None else git_value(repo, "rev-parse", "HEAD^{tree}"),
                     "git_identity_source": "supplied_snapshot_identity" if source_commit is not None or source_tree is not None else "checkout_detection",
                     "input_requirement": "all_listed_inputs" if require_all else "required_inputs_only",
-                    "scope": "Current map, ledger, question register and listed election/COVID and supplemental war/WTC/Iran receipt registers",
+                    "scope": "Current map, ledger, question register and listed election/COVID and supplemental war/WTC/Iran receipt registers and cross-case money trails",
                     "identity_rule": "Original dataset IDs retained; no name-based entity merging",
                     "money_rule": "Original ledger basis retained; no combined spending or profit total"}
         for key, value in metadata.items():
