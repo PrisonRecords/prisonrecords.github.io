@@ -304,6 +304,46 @@
     "family": [
       "Federal findings · ¶¶19–22",
       "https://cases.justia.com/federal/district-courts/ohio/ohsdce/1%3A2009cv00913/135158/165/0.pdf#page=9"
+    ],
+    "fbi84": [
+      "FBI · April 27, 1984 · PDF pp. 31–32",
+      "https://s3.documentcloud.org/documents/20706814/larry-flynt-fbi-file-2021.pdf#page=31"
+    ],
+    "vice21": [
+      "VICE · account of FBI file",
+      "https://www.vice.com/en/article/larry-flynt-fbi-file-hustler/"
+    ],
+    "isaac": [
+      "Associated Press · check dispute",
+      "https://www.latimes.com/archives/la-xpm-1988-10-28-me-232-story.html"
+    ],
+    "ga": [
+      "AP · Georgia case account, p. 5",
+      "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/e00afc1f-0465-4435-9684-a097e86df7e2/content#page=5"
+    ],
+    "trial28": [
+      "Appeals ruling · pp. 353–54 and n. 28",
+      "https://law.justia.com/cases/california/court-of-appeal/4th/58/298.html"
+    ],
+    "civil": [
+      "Rider v. Superior Court",
+      "https://caselaw.findlaw.com/court/ca-court-of-appeal/1761211.html"
+    ],
+    "award89": [
+      "UPI · November 21, 1989 · archived clipping",
+      "https://falserapetimeline.org/false-rape-2794.pdf"
+    ],
+    "correct": [
+      "Los Angeles Times · correction on payments",
+      "https://www.latimes.com/archives/la-xpm-1989-06-22-me-3099-story.html"
+    ],
+    "ohair": [
+      "The Voice · March 23, 1984, p. 7",
+      "https://repository.stu.edu/ulma/va/3005/1984/03-23-1984.pdf#page=7"
+    ],
+    "appoint": [
+      "UPI · April 10, 1984",
+      "https://www.upi.com/Archives/1984/04/10/The-wife-of-Hustler-magazine-publisher-Larry-Flynt-tried/1038450421200/"
     ]
   },
   "records": [
@@ -743,6 +783,72 @@
         "ray",
         "court84",
         "family"
+      ]
+    },
+    {
+      "date": "1983-12-16 / 1984-04-27",
+      "title": "The death certificate and the autopsy were separate records",
+      "text": "In volume 2, issue 2, Larry Flynt wrote that he visited Mitchell WerBell at UCLA the day before he died. The FBI’s April 27 memo reports that his doctor attributed heart failure to chronic lung disease. The death was not referred to the county coroner. UCLA performed an autopsy but required a subpoena or next-of-kin authorization for access. A later article says the FBI reviewed it. This memo documents the access condition and leaves follow-up to the originating office. A subsequent release or review remains unverified.",
+      "titulo": "El certificado de defunción y la autopsia eran documentos distintos",
+      "es": "En el segundo número del volumen 2 Flynt escribió que visitó a WerBell en UCLA la víspera de su muerte. Según el memorando del FBI, su médico atribuyó el fallo cardíaco a una enfermedad pulmonar crónica. No hubo remisión al forense del condado. UCLA realizó una autopsia y exigió una orden de presentación o autorización familiar para consultarla. Un artículo posterior dice que el FBI la revisó. Falta verificar si se obtuvo después.",
+      "sources": [
+        "run",
+        "fbi84",
+        "vice21"
+      ]
+    },
+    {
+      "date": "1983-11 / 1984-02",
+      "title": "The disputed million-dollar check",
+      "text": "Investigators and Flynt’s attorney gave conflicting accounts of a check payable to WerBell. Attorney Alan Isaacman called it a party joke. According to Isaacman, WerBell’s sons tried to collect in February 1984, found payment stopped and lost a Georgia lawsuit. The original check and court file could test the competing accounts. No completed payment or transfer of the business to William Rider has been established.",
+      "titulo": "El cheque de un millón de dólares",
+      "es": "Los investigadores y el abogado de Flynt discreparon sobre el propósito del cheque a WerBell. Alan Isaacman lo calificó de broma y declaró que los hijos intentaron cobrar en febrero de 1984 y perdieron un litigio en Georgia. Faltan el cheque y el expediente judicial. No se ha verificado un pago efectivo ni el traspaso del negocio a William Rider.",
+      "sources": [
+        "isaac",
+        "ga",
+        "pw"
+      ]
+    },
+    {
+      "date": "1983 / 1989",
+      "title": "One security chief appears in three disputes",
+      "text": "The Rebel identified Bill Rider as security chief in volume 2, issue 1. William and Marsha Rider lost their jobs in December 1983. Their civil case alleged that William refused to give false testimony. UPI linked the dispute to the DeLorean recordings discussed in the launch editorial and reported an $8.6 million verdict. Collection remains unverified. Rider later helped police in the Radin case and faced a disputed accusation concerning WerBell.",
+      "titulo": "Un jefe de seguridad aparece en tres disputas",
+      "es": "The Rebel identificó a Bill Rider como jefe de seguridad. William y Marsha Rider perdieron sus puestos en diciembre de 1983. Alegaron que William se había negado a declarar en falso. UPI relacionó el litigio con las grabaciones de DeLorean y publicó un veredicto de US$8,6 millones. Falta verificar el cobro. Rider colaboró en el caso Radin y fue objeto de una acusación disputada sobre WerBell.",
+      "sources": [
+        "run",
+        "flynt",
+        "civil",
+        "award89",
+        "verdict",
+        "pw"
+      ]
+    },
+    {
+      "date": "1989 / 1997",
+      "title": "What the Radin jury heard and what the court restricted",
+      "text": "The appellate court records more than $80,000 in payments to Rider by the time he testified. A newspaper correction distinguishes relocation assistance and monthly witness protection. The defense separately cited an alleged statement by WerBell and an alleged admission to Alex Marti. Search the opinion for “Worbel” and footnote 28. The court upheld limits on questioning because the defense had supplied insufficient support. That ruling concerned witness credibility and did not determine how WerBell died.",
+      "titulo": "El alcance de la prueba en el juicio Radin",
+      "es": "El tribunal registra más de US$80.000 pagados a Rider hasta su declaración. Una rectificación periodística distingue la reubicación de la protección mensual. La defensa citó una supuesta declaración de WerBell y una presunta admisión ante Alex Marti. La nota 28 usa la grafía “Worbel”. El tribunal confirmó límites al interrogatorio por falta de fundamento. La decisión sobre credibilidad no determinó la causa de muerte.",
+      "sources": [
+        "trial28",
+        "correct",
+        "pw"
+      ]
+    },
+    {
+      "date": "1984-01 / 03",
+      "title": "Cover dates cannot date the shutdown order",
+      "text": "The February 13 issue prints a January 13 letter. The final February 27 issue still offers three-year subscriptions and carries an editorial written at Springfield, where Flynt was held until January 27. Madalyn Murray O’Hair said Flynt granted her power of attorney on February 23. A federal court confirmed an attempted asset transfer. Jimmy became temporary conservator March 12. The dates establish a control dispute. They do not show when Jimmy stopped production or whether the January 30 Radin article influenced that decision.",
+      "titulo": "La fecha de portada no fija la orden de cierre",
+      "es": "La edición del 13 de febrero publica una carta del 13 de enero. La última aún ofrece suscripciones por tres años e incluye un editorial desde Springfield, donde Flynt estuvo hasta el 27 de enero. Madalyn Murray O’Hair afirmó que Flynt le otorgó poder el 23 de febrero. Un tribunal confirmó un intento de transferencia. Jimmy fue nombrado administrador provisional el 12 de marzo. Falta fechar la orden de cierre y establecer si influyó el reportaje sobre Radin.",
+      "sources": [
+        "run",
+        "court84",
+        "ohair",
+        "family",
+        "appoint",
+        "ray"
       ]
     }
   ],

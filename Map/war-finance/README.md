@@ -1,6 +1,6 @@
 # Iraq and Iran. Who controlled the oil money?
 
-[Latest evidence](#the-rebel-and-the-radin-case) · [Seven US reserve awards](reserve-awards.json)
+[Latest evidence](#the-check-and-the-fight-for-control) · [Seven US reserve awards](reserve-awards.json)
 
 [38 vendor payments](vendor-payments.json) · [English](https://prisonrecords.github.io/Map/war-finance/) · [Español](https://prisonrecords.github.io/Map/war-finance/es.html) · [Source index](records.json)
 
@@ -255,3 +255,35 @@ Security consultant Mitchell WerBell III died during the magazine’s run. Warre
 Contributing editor Don Ray recalled Jimmy Flynt seeking spending cuts, Larry resisting and Jimmy ordering closure once Larry lost telephone access in federal custody. Court records confirm Larry was held at Springfield until January 27. The last archived issue bears a February 27 date. Jimmy’s formal conservatorship followed in March. The phone incident and office order rest on Ray’s recollection. No cited record ties the order to the Radin story.
 
 [Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [Don Ray · 1997 recollection](https://donraystories.wordpress.com/2012/02/11/flynt-in-flashback-sf-bay-guardian-jan-15-1997/) · [Ninth Circuit · United States v. Flynt](https://law.justia.com/cases/federal/appellate-courts/F2/756/1352/162027/) · [Federal findings · ¶¶19–22](https://cases.justia.com/federal/district-courts/ohio/ohsdce/1%3A2009cv00913/135158/165/0.pdf#page=9)
+
+## The check and the fight for control
+
+### The death certificate and the autopsy were separate records
+
+In volume 2, issue 2, Larry Flynt wrote that he visited Mitchell WerBell at UCLA the day before he died. The FBI’s April 27 memo reports that his doctor attributed heart failure to chronic lung disease. The death was not referred to the county coroner. UCLA performed an autopsy but required a subpoena or next-of-kin authorization for access. A later article says the FBI reviewed it. This memo documents the access condition and leaves follow-up to the originating office. A subsequent release or review remains unverified.
+
+[Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [FBI · April 27, 1984 · PDF pp. 31–32](https://s3.documentcloud.org/documents/20706814/larry-flynt-fbi-file-2021.pdf#page=31) · [VICE · account of FBI file](https://www.vice.com/en/article/larry-flynt-fbi-file-hustler/)
+
+### The disputed million-dollar check
+
+Investigators and Flynt’s attorney gave conflicting accounts of a check payable to WerBell. Attorney Alan Isaacman called it a party joke. According to Isaacman, WerBell’s sons tried to collect in February 1984, found payment stopped and lost a Georgia lawsuit. The original check and court file could test the competing accounts. No completed payment or transfer of the business to William Rider has been established.
+
+[Associated Press · check dispute](https://www.latimes.com/archives/la-xpm-1988-10-28-me-232-story.html) · [AP · Georgia case account, p. 5](https://newspapers.swco.ttu.edu/server/api/core/bitstreams/e00afc1f-0465-4435-9684-a097e86df7e2/content#page=5) · [Los Angeles Times · June 30, 1989](https://www.latimes.com/archives/la-xpm-1989-06-30-me-2932-story.html)
+
+### One security chief appears in three disputes
+
+The Rebel identified Bill Rider as security chief in volume 2, issue 1. William and Marsha Rider lost their jobs in December 1983. Their civil case alleged that William refused to give false testimony. UPI linked the dispute to the DeLorean recordings discussed in the launch editorial and reported an $8.6 million verdict. Collection remains unverified. Rider later helped police in the Radin case and faced a disputed accusation concerning WerBell.
+
+[Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [The Rebel · launch editorial and masthead](https://ratical.org/ratville/JFK/Rebel_11-22-83.pdf#page=2) · [Rider v. Superior Court](https://caselaw.findlaw.com/court/ca-court-of-appeal/1761211.html) · [UPI · November 21, 1989 · archived clipping](https://falserapetimeline.org/false-rape-2794.pdf) · [People v. Greenberger · facts and testimony](https://caselaw.findlaw.com/court/ca-court-of-appeal/1122061.html) · [Los Angeles Times · June 30, 1989](https://www.latimes.com/archives/la-xpm-1989-06-30-me-2932-story.html)
+
+### What the Radin jury heard and what the court restricted
+
+The appellate court records more than $80,000 in payments to Rider by the time he testified. A newspaper correction distinguishes relocation assistance and monthly witness protection. The defense separately cited an alleged statement by WerBell and an alleged admission to Alex Marti. Search the opinion for “Worbel” and footnote 28. The court upheld limits on questioning because the defense had supplied insufficient support. That ruling concerned witness credibility and did not determine how WerBell died.
+
+[Appeals ruling · pp. 353–54 and n. 28](https://law.justia.com/cases/california/court-of-appeal/4th/58/298.html) · [Los Angeles Times · correction on payments](https://www.latimes.com/archives/la-xpm-1989-06-22-me-3099-story.html) · [Los Angeles Times · June 30, 1989](https://www.latimes.com/archives/la-xpm-1989-06-30-me-2932-story.html)
+
+### Cover dates cannot date the shutdown order
+
+The February 13 issue prints a January 13 letter. The final February 27 issue still offers three-year subscriptions and carries an editorial written at Springfield, where Flynt was held until January 27. Madalyn Murray O’Hair said Flynt granted her power of attorney on February 23. A federal court confirmed an attempted asset transfer. Jimmy became temporary conservator March 12. The dates establish a control dispute. They do not show when Jimmy stopped production or whether the January 30 Radin article influenced that decision.
+
+[Eight issues and introduction](https://archive.org/details/rebel-magazine-vol-2-no-1-1984-01-23) · [Ninth Circuit · United States v. Flynt](https://law.justia.com/cases/federal/appellate-courts/F2/756/1352/162027/) · [The Voice · March 23, 1984, p. 7](https://repository.stu.edu/ulma/va/3005/1984/03-23-1984.pdf#page=7) · [Federal findings · ¶¶19–22](https://cases.justia.com/federal/district-courts/ohio/ohsdce/1%3A2009cv00913/135158/165/0.pdf#page=9) · [UPI · April 10, 1984](https://www.upi.com/Archives/1984/04/10/The-wife-of-Hustler-magazine-publisher-Larry-Flynt-tried/1038450421200/) · [Don Ray · 1997 recollection](https://donraystories.wordpress.com/2012/02/11/flynt-in-flashback-sf-bay-guardian-jan-15-1997/)
