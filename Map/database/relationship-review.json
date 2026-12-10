@@ -1,0 +1,5813 @@
+{
+  "snapshot": "282791c746776db3d76276ffcd75e154f397cbbf",
+  "database_sha256": "657edddbd6edd316fd63bd1f752e400e1f24a8fda6849b7587df8daa0fbf2c11",
+  "scope": "Rows with an empty relationship source list. This index classifies record types. Endpoint references remain candidates until a source supports the particular relationship. No source was inferred or attached.",
+  "groups": {
+    "authority": 272,
+    "comparison or gap": 29,
+    "navigation": 121,
+    "substantive review": 158
+  },
+  "rows": [
+    {
+      "id": "DISC26-E-CONTRACT",
+      "kind": "authority",
+      "from_id": "DISC26-COVERAGE",
+      "to_id": "DISC26-CONTRACT",
+      "label": "Review stage",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "DISC26-E-OVERSIGHT",
+      "kind": "authority",
+      "from_id": "DISC26-COVERAGE",
+      "to_id": "DISC26-OVERSIGHT",
+      "label": "Review stage",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "DISC26-E-RECEIVER",
+      "kind": "gap",
+      "from_id": "DISC26-COVERAGE",
+      "to_id": "DISC26-RECEIVER",
+      "label": "Review stage",
+      "endpoint_records_with_sources": 1,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "DISC26-E-ROOT",
+      "kind": "authority",
+      "from_id": "GOV-20261206",
+      "to_id": "DISC26-COVERAGE",
+      "label": "Disclosure review coverage",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-091a5bc28f34-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-091a5bc28f34",
+      "to_id": "GOV-J-JR-04d93f4a28e7",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-091a5bc28f34-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-091a5bc28f34",
+      "to_id": "GOV-J-JR-ecf60c69c554",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-091a5bc28f34-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-091a5bc28f34",
+      "to_id": "GOV-J-JR-ca1f72e16430",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-096fedcdb664-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-096fedcdb664",
+      "to_id": "GOV-J-JR-1e49824175e5",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-096fedcdb664-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-096fedcdb664",
+      "to_id": "GOV-J-JR-258551a0d814",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-1289a1c71b7e-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-1289a1c71b7e",
+      "to_id": "GOV-J-JR-1e49824175e5",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-1289a1c71b7e-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-1289a1c71b7e",
+      "to_id": "GOV-J-JR-258551a0d814",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-1670f0147906-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-1670f0147906",
+      "to_id": "GOV-J-JR-826c06ff2c9f",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-1670f0147906-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-1670f0147906",
+      "to_id": "GOV-J-JR-6dec7c211ed6",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-1670f0147906-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-1670f0147906",
+      "to_id": "GOV-J-JR-a87982d6ac74",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-18d21e8db083-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-18d21e8db083",
+      "to_id": "GOV-J-JR-8cfe2e899fc8",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-18d21e8db083-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-18d21e8db083",
+      "to_id": "GOV-J-JR-238629fda97a",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-215f0886b1ed-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-215f0886b1ed",
+      "to_id": "GOV-J-JR-47007257e444",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-215f0886b1ed-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-215f0886b1ed",
+      "to_id": "GOV-J-JR-28da8cdb59d2",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-215f0886b1ed-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-215f0886b1ed",
+      "to_id": "GOV-J-JR-ce7d453de3a3",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-22b99db15e3d-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-22b99db15e3d",
+      "to_id": "GOV-J-JR-31a5b16b7b73",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-22b99db15e3d-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-22b99db15e3d",
+      "to_id": "GOV-J-JR-e584331e2edf",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-22b99db15e3d-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-22b99db15e3d",
+      "to_id": "GOV-J-JR-ad5bc1e8ab49",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2a214699ad18-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2a214699ad18",
+      "to_id": "GOV-J-JR-ec8b195e47a4",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-cd02cf73ecb4",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-20ce47f32bc3",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-10",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-cd4410497657",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-11",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-faa8d9225595",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-12",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-4a6c756b08e9",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-13",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-602e6221de07",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-14",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-c6828fd5fac3",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-15",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-8355ba14ac04",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-16",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-48f500201cf4",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-17",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-ae562d7bcdfa",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-70694f6b71e3",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-3",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-adbea781d519",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-4",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-b9568dc5ce9a",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-5",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-06ebf5ab7e71",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-6",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-95d1454ffe1e",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-7",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-4d2c6e4d90d1",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-8",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-46700cb869fd",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-2ae658add5fb-9",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-2ae658add5fb",
+      "to_id": "GOV-J-JR-f1642d9815e0",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-55daa490799b",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-ffa50024e7a4",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-10",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-133a546bb4d9",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-11",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-799cd72db9ee",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-12",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-e020802fadf0",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-13",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-b6a16ab3262a",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-50fd1269bebe",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-3",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-36f71b74eaee",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-4",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-393ab232df38",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-5",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-1610cda121b0",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-6",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-f03d28f671a4",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-7",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-0d7cff19ee84",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-8",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-5db97e0ed150",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-315d3e97d081-9",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-315d3e97d081",
+      "to_id": "GOV-J-JR-30582780a8a7",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-3a9bd6bc5a29-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-3a9bd6bc5a29",
+      "to_id": "GOV-J-JR-95fde6957d2f",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-3a9bd6bc5a29-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-3a9bd6bc5a29",
+      "to_id": "GOV-J-JR-bb47da46996e",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-827b85ee9d77",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-60e453d2f107",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-10",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-9d127dfc009c",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-11",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-2af145d3621f",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-12",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-edd68d58ceaa",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-13",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-a1675d125c98",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-14",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-6a5db3f3c632",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-15",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-72bbb8cde3e4",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-16",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-b0a47e1cd99e",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-17",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-cc4709ded145",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-18",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-8a9bc653cadb",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-19",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-e5a1e076d2be",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-1f577f8cff1f",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-20",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-781becca01c2",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-21",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-5bdfbc4c7f22",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-22",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-a0e0a23612a5",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-23",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-24bcd3f6cdcf",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-24",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-874be9123b53",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-25",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-d839e22ea65c",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-26",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-1f10cc90f7c0",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-27",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-1fe8e3bf4706",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-3",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-2be1a1c81102",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-4",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-ede926412c76",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-5",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-16c281a06113",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-6",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-55d94af3a56a",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-7",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-6caf43bfb9c7",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-8",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-cc63efd626a7",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-496644a5ae0f-9",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-496644a5ae0f",
+      "to_id": "GOV-J-JR-d1fc3af7facc",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-502ae197407d-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-502ae197407d",
+      "to_id": "GOV-J-JR-04d93f4a28e7",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-502ae197407d-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-502ae197407d",
+      "to_id": "GOV-J-JR-ecf60c69c554",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-502ae197407d-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-502ae197407d",
+      "to_id": "GOV-J-JR-ca1f72e16430",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-7c84d35b3d86",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-c0e1f2fdac6c",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-10",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-a3c7907cd145",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-e357461a3f39",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-3",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-8c6fdae6c610",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-4",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-c5503a806bd6",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-5",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-e0f203a164f0",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-6",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-3c58e4b396e6",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-7",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-4668a0427be8",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-8",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-2bbae502ed99",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5314cc5ec1a0-9",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5314cc5ec1a0",
+      "to_id": "GOV-J-JR-bf5219e0ea69",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5ba3ffd02011-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5ba3ffd02011",
+      "to_id": "GOV-J-JR-fa2dd49e1afc",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5ba3ffd02011-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5ba3ffd02011",
+      "to_id": "GOV-J-JR-f290690db9fc",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5ba3ffd02011-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5ba3ffd02011",
+      "to_id": "GOV-J-JR-da1e83559ba8",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5ba3ffd02011-3",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5ba3ffd02011",
+      "to_id": "GOV-J-JR-4639c3003d6c",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5ba3ffd02011-4",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5ba3ffd02011",
+      "to_id": "GOV-J-JR-880487069ff1",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5bd2fc7666e7-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5bd2fc7666e7",
+      "to_id": "GOV-J-JR-eefc88cf6662",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5bd2fc7666e7-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5bd2fc7666e7",
+      "to_id": "GOV-J-JR-90e29016ad8c",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5bd2fc7666e7-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5bd2fc7666e7",
+      "to_id": "GOV-J-JR-2326d933229c",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-5bd2fc7666e7-3",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-5bd2fc7666e7",
+      "to_id": "GOV-J-JR-650d6effa49f",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-6ca289be5a85-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-6ca289be5a85",
+      "to_id": "GOV-J-JR-dc8194ee9b63",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-6ca289be5a85-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-6ca289be5a85",
+      "to_id": "GOV-J-JR-b8b2ae742b84",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-6ca289be5a85-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-6ca289be5a85",
+      "to_id": "GOV-J-JR-1d032bf668e1",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-6ca289be5a85-3",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-6ca289be5a85",
+      "to_id": "GOV-J-JR-79f767290cbb",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-6ca289be5a85-4",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-6ca289be5a85",
+      "to_id": "GOV-J-JR-1b46e18fdbed",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-6ca289be5a85-5",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-6ca289be5a85",
+      "to_id": "GOV-J-JR-133de5f3fc9a",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-6ca289be5a85-6",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-6ca289be5a85",
+      "to_id": "GOV-J-JR-26d8708fc0ac",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-6ca289be5a85-7",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-6ca289be5a85",
+      "to_id": "GOV-J-JR-13bc1ef8bca8",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-6ca289be5a85-8",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-6ca289be5a85",
+      "to_id": "GOV-J-JR-66706adae021",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-6ca289be5a85-9",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-6ca289be5a85",
+      "to_id": "GOV-J-JR-0deed5d6b813",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-8d54efb91fed-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-8d54efb91fed",
+      "to_id": "GOV-J-JR-31a5b16b7b73",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-8d54efb91fed-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-8d54efb91fed",
+      "to_id": "GOV-J-JR-e584331e2edf",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-8d54efb91fed-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-8d54efb91fed",
+      "to_id": "GOV-J-JR-ad5bc1e8ab49",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-8d54efb91fed-3",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-8d54efb91fed",
+      "to_id": "GOV-J-JR-acebbd234518",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-4a8e55749067",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-4deba5901474",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-10",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-f669393a26fe",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-11",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-d30c3967bec8",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-12",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-4163b7d68cad",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-13",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-17a7f51e61e5",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-14",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-a718aaddb1f4",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-d1c3e98412ae",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-3",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-9cf6b69fc521",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-4",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-68df8bca9a3e",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-5",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-18c94399bff3",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-6",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-72dbefe4cba5",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-7",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-d9430a9d4361",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-8",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-04ba7019f1ed",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-aa251d04cee9-9",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-aa251d04cee9",
+      "to_id": "GOV-J-JR-10afce393cf3",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-d8077eeaf8be-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-d8077eeaf8be",
+      "to_id": "GOV-J-JR-6d5bf0687b91",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-dad59694baa0-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-dad59694baa0",
+      "to_id": "GOV-J-JR-d54026ca3150",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-dad59694baa0-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-dad59694baa0",
+      "to_id": "GOV-J-JR-e59004be54b8",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-dad59694baa0-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-dad59694baa0",
+      "to_id": "GOV-J-JR-ad2e871d085b",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-f15e51a39f3b-0",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-f15e51a39f3b",
+      "to_id": "GOV-J-JR-eefc88cf6662",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-f15e51a39f3b-1",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-f15e51a39f3b",
+      "to_id": "GOV-J-JR-ea2015b83a26",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-f15e51a39f3b-2",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-f15e51a39f3b",
+      "to_id": "GOV-J-JR-90e29016ad8c",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-f15e51a39f3b-3",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-f15e51a39f3b",
+      "to_id": "GOV-J-JR-2326d933229c",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JP-f15e51a39f3b-4",
+      "kind": "authority",
+      "from_id": "GOV-JPAR-f15e51a39f3b",
+      "to_id": "GOV-J-JR-650d6effa49f",
+      "label": "Court jurisdiction roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-091a5bc28f34",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-091a5bc28f34",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-096fedcdb664",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-096fedcdb664",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-1289a1c71b7e",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-1289a1c71b7e",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-1670f0147906",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-1670f0147906",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-18d21e8db083",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-18d21e8db083",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-215f0886b1ed",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-215f0886b1ed",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-22b99db15e3d",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-22b99db15e3d",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-2a214699ad18",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-2a214699ad18",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-2ae658add5fb",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-2ae658add5fb",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-315d3e97d081",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-315d3e97d081",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-3a9bd6bc5a29",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-3a9bd6bc5a29",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-496644a5ae0f",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-496644a5ae0f",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-502ae197407d",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-502ae197407d",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-5314cc5ec1a0",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-5314cc5ec1a0",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-5ba3ffd02011",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-5ba3ffd02011",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-5bd2fc7666e7",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-5bd2fc7666e7",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-6ca289be5a85",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-6ca289be5a85",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-8d54efb91fed",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-8d54efb91fed",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-aa251d04cee9",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-aa251d04cee9",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-d8077eeaf8be",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-d8077eeaf8be",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-dad59694baa0",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-dad59694baa0",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-JPAR-f15e51a39f3b",
+      "kind": "authority",
+      "from_id": "GOV-JUDICIAL",
+      "to_id": "GOV-JPAR-f15e51a39f3b",
+      "label": "Parish branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-AK",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-AK",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-AL",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-AL",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-AR",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-AR",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-AS",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-AS",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-AZ",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-AZ",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-CA",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-CA",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-CO",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-CO",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-CT",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-CT",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-DC",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-DC",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-DE",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-DE",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-FL",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-FL",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-GA",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-GA",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-GU",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-GU",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-HI",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-HI",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-IA",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-IA",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-ID",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-ID",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-IL",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-IL",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-IN",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-IN",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-KS",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-KS",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-KY",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-KY",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-LA",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-LA",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-MA",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-MA",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-MD",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-MD",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-ME",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-ME",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-MI",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-MI",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-MN",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-MN",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-MO",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-MO",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-MP",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-MP",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-MS",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-MS",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-MT",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-MT",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-NC",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-NC",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-ND",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-ND",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-NE",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-NE",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-NH",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-NH",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-NJ",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-NJ",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-NM",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-NM",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-NV",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-NV",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-NY",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-NY",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-OH",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-OH",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-OK",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-OK",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-OR",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-OR",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-PA",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-PA",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-PR",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-PR",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-RI",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-RI",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-SC",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-SC",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-SD",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-SD",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-TN",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-TN",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-TX",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-TX",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-UT",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-UT",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-VA",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-VA",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-VI",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-VI",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-VT",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-VT",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-WA",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-WA",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-WI",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-WI",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-WV",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-WV",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-fed-WY",
+      "kind": "authority",
+      "from_id": "GOV-CONGRESS",
+      "to_id": "GOV-FED-WY",
+      "label": "Delegation scope",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-judicial",
+      "kind": "authority",
+      "from_id": "GOV-20261206",
+      "to_id": "GOV-JUDICIAL",
+      "label": "Parish judicial cross-reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-root",
+      "kind": "authority",
+      "from_id": "public-card-0001",
+      "to_id": "GOV-20261206",
+      "label": "Government review extension",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-state-AL",
+      "kind": "authority",
+      "from_id": "GOV-STATES",
+      "to_id": "GOV-ST-AL",
+      "label": "State scope",
+      "endpoint_records_with_sources": 0,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-state-AR",
+      "kind": "authority",
+      "from_id": "GOV-STATES",
+      "to_id": "GOV-ST-AR",
+      "label": "State scope",
+      "endpoint_records_with_sources": 0,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-state-AZ",
+      "kind": "authority",
+      "from_id": "GOV-STATES",
+      "to_id": "GOV-ST-AZ",
+      "label": "State scope",
+      "endpoint_records_with_sources": 0,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-state-FL",
+      "kind": "authority",
+      "from_id": "GOV-STATES",
+      "to_id": "GOV-ST-FL",
+      "label": "State scope",
+      "endpoint_records_with_sources": 0,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-state-GA",
+      "kind": "authority",
+      "from_id": "GOV-STATES",
+      "to_id": "GOV-ST-GA",
+      "label": "State scope",
+      "endpoint_records_with_sources": 0,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-state-LA",
+      "kind": "authority",
+      "from_id": "GOV-STATES",
+      "to_id": "GOV-ST-LA",
+      "label": "State scope",
+      "endpoint_records_with_sources": 0,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-state-TN",
+      "kind": "authority",
+      "from_id": "GOV-STATES",
+      "to_id": "GOV-ST-TN",
+      "label": "State scope",
+      "endpoint_records_with_sources": 0,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-state-TX",
+      "kind": "authority",
+      "from_id": "GOV-STATES",
+      "to_id": "GOV-ST-TX",
+      "label": "State scope",
+      "endpoint_records_with_sources": 0,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-ALH",
+      "kind": "authority",
+      "from_id": "GOV-ST-AL",
+      "to_id": "GOV-ST-AL-H",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-ALS",
+      "kind": "authority",
+      "from_id": "GOV-ST-AL",
+      "to_id": "GOV-ST-AL-S",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-ARH",
+      "kind": "authority",
+      "from_id": "GOV-ST-AR",
+      "to_id": "GOV-ST-AR-H",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-ARS",
+      "kind": "authority",
+      "from_id": "GOV-ST-AR",
+      "to_id": "GOV-ST-AR-S",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-AZH",
+      "kind": "authority",
+      "from_id": "GOV-ST-AZ",
+      "to_id": "GOV-ST-AZ-H",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-AZS",
+      "kind": "authority",
+      "from_id": "GOV-ST-AZ",
+      "to_id": "GOV-ST-AZ-S",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-FLH",
+      "kind": "authority",
+      "from_id": "GOV-ST-FL",
+      "to_id": "GOV-ST-FL-H",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-FLS",
+      "kind": "authority",
+      "from_id": "GOV-ST-FL",
+      "to_id": "GOV-ST-FL-S",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-GAH",
+      "kind": "authority",
+      "from_id": "GOV-ST-GA",
+      "to_id": "GOV-ST-GA-H",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-GAS",
+      "kind": "authority",
+      "from_id": "GOV-ST-GA",
+      "to_id": "GOV-ST-GA-S",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-LAH",
+      "kind": "authority",
+      "from_id": "GOV-ST-LA",
+      "to_id": "GOV-ST-LA-H",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-LAS",
+      "kind": "authority",
+      "from_id": "GOV-ST-LA",
+      "to_id": "GOV-ST-LA-S",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-TNH",
+      "kind": "authority",
+      "from_id": "GOV-ST-TN",
+      "to_id": "GOV-ST-TN-H",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-TNS",
+      "kind": "authority",
+      "from_id": "GOV-ST-TN",
+      "to_id": "GOV-ST-TN-S",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-TXH",
+      "kind": "authority",
+      "from_id": "GOV-ST-TX",
+      "to_id": "GOV-ST-TX-H",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statech-TXS",
+      "kind": "authority",
+      "from_id": "GOV-ST-TX",
+      "to_id": "GOV-ST-TX-S",
+      "label": "Chamber",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statefed-AL",
+      "kind": "authority",
+      "from_id": "GOV-ST-AL",
+      "to_id": "GOV-FED-AL",
+      "label": "Federal delegation",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statefed-AR",
+      "kind": "authority",
+      "from_id": "GOV-ST-AR",
+      "to_id": "GOV-FED-AR",
+      "label": "Federal delegation",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statefed-AZ",
+      "kind": "authority",
+      "from_id": "GOV-ST-AZ",
+      "to_id": "GOV-FED-AZ",
+      "label": "Federal delegation",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statefed-FL",
+      "kind": "authority",
+      "from_id": "GOV-ST-FL",
+      "to_id": "GOV-FED-FL",
+      "label": "Federal delegation",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statefed-GA",
+      "kind": "authority",
+      "from_id": "GOV-ST-GA",
+      "to_id": "GOV-FED-GA",
+      "label": "Federal delegation",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statefed-LA",
+      "kind": "authority",
+      "from_id": "GOV-ST-LA",
+      "to_id": "GOV-FED-LA",
+      "label": "Federal delegation",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statefed-TN",
+      "kind": "authority",
+      "from_id": "GOV-ST-TN",
+      "to_id": "GOV-FED-TN",
+      "label": "Federal delegation",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-statefed-TX",
+      "kind": "authority",
+      "from_id": "GOV-ST-TX",
+      "to_id": "GOV-FED-TX",
+      "label": "Federal delegation",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-top-0",
+      "kind": "authority",
+      "from_id": "GOV-20261206",
+      "to_id": "GOV-STATES",
+      "label": "Review branch",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-top-1",
+      "kind": "authority",
+      "from_id": "GOV-20261206",
+      "to_id": "GOV-CONGRESS",
+      "label": "Review branch",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-top-2",
+      "kind": "authority",
+      "from_id": "GOV-20261206",
+      "to_id": "GOV-EXEC",
+      "label": "Review branch",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "GOV-E-top-3",
+      "kind": "authority",
+      "from_id": "GOV-20261206",
+      "to_id": "GOV-PAC",
+      "label": "Review branch",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-accounts-0",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-accounts",
+      "to_id": "public-card-0012",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-accounts-1",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-accounts",
+      "to_id": "ev3-claim-cat-05",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-accounts-2",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-accounts",
+      "to_id": "ev3-gap-cat-comm-24",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-accounts-3",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-accounts",
+      "to_id": "ev3-gap-cat-2023-recip",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-accounts-4",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-accounts",
+      "to_id": "ev3-obs-av-commissary_transfer",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-accounts-5",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-accounts",
+      "to_id": "ev3-claim-uni-01",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-0",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "public-card-0033",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-1",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "public-card-0043",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-10",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "mechanism-llc-control",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-11",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "mechanism-llc-fees",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-12",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "mechanism-trump-companies",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-2",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "public-card-0045",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-3",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "public-card-0044",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-4",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "public-card-0048",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-5",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "public-card-0046",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-6",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "public-card-0047",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-7",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "r-cat",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-8",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "public-card-0049",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-companies-9",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "public-card-0050",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-0",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "public-card-0028",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-1",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "ev3-claim-us-01",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-10",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "mechanism-ledd-report",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-11",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "mechanism-trump",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-12",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "mechanism-trump-trades",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-13",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "mechanism-corecivic-dhs",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-14",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "mechanism-cat-igsa",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-15",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "mechanism-cat-peers",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-2",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "ev3-claim-us-02",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-3",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "ev3-claim-us-03",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-4",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "public-card-0012",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-5",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "ev3-ledd",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-6",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "public-card-0050",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-7",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "public-card-0049",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-8",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "mechanism-ice-payment",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-funding-9",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "mechanism-ice-timing",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-0",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "public-card-0157",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-1",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "public-card-0042",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-10",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "mechanism-interstate",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-2",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "public-card-0029",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-3",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "mc-GA",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-4",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "mc-AZ",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-5",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "mc-TX",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-6",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "mc-AR",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-7",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "mc-AL",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-8",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "atlas-TN-state",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-interstate-9",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-interstate",
+      "to_id": "atlas-FL-state",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-law-0",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "public-card-0060",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-law-1",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "gov26-rule-consulting",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-law-2",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "gov26-rule-inspector",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-law-3",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "gov26-rule-sole",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-law-4",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "gov26-rule-records-liability",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-law-5",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "public-card-0065",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-law-6",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "public-card-0064",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-law-7",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "mechanism-law-act5",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-law-8",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "mechanism-law-awards",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-law-9",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "mechanism-law-oversight",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-prisons-0",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-prisons",
+      "to_id": "public-card-0012",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-prisons-1",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-prisons",
+      "to_id": "r-cat",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-prisons-2",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-prisons",
+      "to_id": "mechanism-cat-identity",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-prisons-3",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-prisons",
+      "to_id": "mechanism-cat-private",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-prisons-4",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-prisons",
+      "to_id": "ev3-gap-cat-bed-margin",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-sequence-0",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-prisons",
+      "to_id": "mechanism-chapter-accounts",
+      "label": "related investigation chapter",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-sequence-1",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-accounts",
+      "to_id": "mechanism-chapter-companies",
+      "label": "related investigation chapter",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-sequence-2",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-companies",
+      "to_id": "mechanism-chapter-law",
+      "label": "related investigation chapter",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-sequence-3",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-law",
+      "to_id": "mechanism-chapter-funding",
+      "label": "related investigation chapter",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-chapter-sequence-4",
+      "kind": "navigation",
+      "from_id": "mechanism-chapter-funding",
+      "to_id": "mechanism-chapter-interstate",
+      "label": "related investigation chapter",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-master-0",
+      "kind": "navigation",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-chapter-prisons",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-master-1",
+      "kind": "navigation",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-chapter-accounts",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-master-2",
+      "kind": "navigation",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-chapter-companies",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-master-3",
+      "kind": "navigation",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-chapter-law",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-master-4",
+      "kind": "navigation",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-chapter-funding",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-master-5",
+      "kind": "navigation",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-chapter-interstate",
+      "label": "chapter reference",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-0",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-trump",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-1",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-corecivic-dhs",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-10",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "r-cat",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-11",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0033",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-12",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0042",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-13",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0043",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-14",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0045",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-15",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0048",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-16",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0046",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-17",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0049",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-18",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0050",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-19",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "ev3-ledd",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-2",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-cat-igsa",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-20",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-ice-payment",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-3",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "mechanism-cat-peers",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-4",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0028",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-5",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "ev3-claim-us-01",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-6",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "ev3-claim-us-02",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-7",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0029",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-8",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0060",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "mechanism-overview-9",
+      "kind": "entity_structure",
+      "from_id": "mechanism-master",
+      "to_id": "public-card-0012",
+      "label": "reference / separate entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0001",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0002",
+      "label": "core thesis & 22 claims",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0002",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0003",
+      "label": "evidence key & Props A–E",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0003",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0158",
+      "label": "5 mechanisms (M1–M5)",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0004",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0004",
+      "label": "non-additive ledgers",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0005",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0136",
+      "label": "six reform demands",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0006",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0159",
+      "label": "12 corrections & retractions",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0007",
+      "kind": "gap",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0160",
+      "label": "H1–H19 open records",
+      "endpoint_records_with_sources": 0,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0008",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0137",
+      "label": "state ledgers & 64 audits",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0009",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0143",
+      "label": "corporate architecture",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0010",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0145",
+      "label": "federal & state lawsuits",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0011",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0146",
+      "label": "parish case studies",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0012",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0150",
+      "label": "Union & campaign deep dive",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0013",
+      "kind": "navigation",
+      "from_id": "public-card-0001",
+      "to_id": "public-card-0157",
+      "label": "interstate benchmarks",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0014",
+      "kind": "navigation",
+      "from_id": "public-card-0002",
+      "to_id": "public-card-0114",
+      "label": "historical & demographic context",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0015",
+      "kind": "legislative",
+      "from_id": "public-card-0114",
+      "to_id": "public-card-0122",
+      "label": "13th Amend. / Art. I §3",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0016",
+      "kind": "navigation",
+      "from_id": "public-card-0002",
+      "to_id": "public-card-0121",
+      "label": "occupancy incentive",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0017",
+      "kind": "navigation",
+      "from_id": "public-card-0129",
+      "to_id": "public-card-0121",
+      "label": "2012 Times-Picayune quote",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0018",
+      "kind": "comparison",
+      "from_id": "public-card-0121",
+      "to_id": "public-card-0049",
+      "label": "compensated man-days parallel",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0019",
+      "kind": "navigation",
+      "from_id": "public-card-0136",
+      "to_id": "public-card-0122",
+      "label": "constitutional reform demand",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0020",
+      "kind": "gap",
+      "from_id": "public-card-0158",
+      "to_id": "public-card-0160",
+      "label": "decisive tests H1–H19",
+      "endpoint_records_with_sources": 0,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0021",
+      "kind": "navigation",
+      "from_id": "public-card-0137",
+      "to_id": "public-card-0029",
+      "label": "statewide fiscal system",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0022",
+      "kind": "navigation",
+      "from_id": "public-card-0029",
+      "to_id": "public-card-0027",
+      "label": "corrections ledger & housing",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0024",
+      "kind": "authority",
+      "from_id": "public-card-0029",
+      "to_id": "public-card-0161",
+      "label": "Governor (2016–2024)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0025",
+      "kind": "authority",
+      "from_id": "public-card-0060",
+      "to_id": "public-card-0127",
+      "label": "appoints at-large members",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0026",
+      "kind": "authority",
+      "from_id": "public-card-0029",
+      "to_id": "public-card-0109",
+      "label": "independent state auditor",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0027",
+      "kind": "legislative",
+      "from_id": "public-card-0029",
+      "to_id": "public-card-0115",
+      "label": "1994–2026 rate & policy shifts",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0028",
+      "kind": "legislative",
+      "from_id": "public-card-0161",
+      "to_id": "public-card-0115",
+      "label": "2017 JRI + 2019 Act 245",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0029",
+      "kind": "legislative",
+      "from_id": "public-card-0115",
+      "to_id": "public-card-0162",
+      "label": "2008 Act 106 & R.S. 15:711",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0030",
+      "kind": "legislative",
+      "from_id": "public-card-0112",
+      "to_id": "public-card-0162",
+      "label": "signed 2008 workforce act",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0031",
+      "kind": "legislative",
+      "from_id": "public-card-0115",
+      "to_id": "public-card-0071",
+      "label": "2024 good-time limits (≥$5M)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0032",
+      "kind": "legislative",
+      "from_id": "public-card-0060",
+      "to_id": "public-card-0071",
+      "label": "signed 2024 crime session",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0033",
+      "kind": "legislative",
+      "from_id": "public-card-0060",
+      "to_id": "public-card-0163",
+      "label": "signed Ethics Board expansion",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0034",
+      "kind": "legislative",
+      "from_id": "public-card-0115",
+      "to_id": "public-card-0124",
+      "label": "May 29, 2026 rate hike ($29.39)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0035",
+      "kind": "legislative",
+      "from_id": "public-card-0060",
+      "to_id": "public-card-0124",
+      "label": "signed Act 530 (+$17.31M)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0036",
+      "kind": "operating_statistic",
+      "from_id": "public-card-0115",
+      "to_id": "public-card-0123",
+      "label": "post-2017 population decline",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0038",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0027",
+      "to_id": "public-card-0076",
+      "label": "$321.38M LLC postings (FY20–26)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0039",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0076",
+      "to_id": "public-card-0077",
+      "label": "$111.90M subset (9 institutions)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0040",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0076",
+      "to_id": "public-card-0078",
+      "label": "$209.48M subset (5 agencies)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0041",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0027",
+      "to_id": "public-card-0079",
+      "label": "$1.18B local adult-housing",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0042",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0079",
+      "to_id": "public-card-0080",
+      "label": "$992.03M (63 parish recipients)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0043",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0079",
+      "to_id": "public-card-0081",
+      "label": "$188.63M housing remainder",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0044",
+      "kind": "comparison",
+      "from_id": "public-card-0004",
+      "to_id": "public-card-0076",
+      "label": "overlapping scope — do not add",
+      "endpoint_records_with_sources": 1,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0045",
+      "kind": "comparison",
+      "from_id": "public-card-0004",
+      "to_id": "public-card-0079",
+      "label": "upstream scope — do not add",
+      "endpoint_records_with_sources": 1,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0046",
+      "kind": "navigation",
+      "from_id": "public-card-0080",
+      "to_id": "public-card-0138",
+      "label": "FY2025 parish sheriff PDFs",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0047",
+      "kind": "navigation",
+      "from_id": "public-card-0109",
+      "to_id": "public-card-0138",
+      "label": "audited LLA reports",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0048",
+      "kind": "navigation",
+      "from_id": "public-card-0080",
+      "to_id": "public-card-0139",
+      "label": "FY2025 parish sheriff PDFs",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0049",
+      "kind": "navigation",
+      "from_id": "public-card-0109",
+      "to_id": "public-card-0139",
+      "label": "audited LLA reports",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0050",
+      "kind": "navigation",
+      "from_id": "public-card-0080",
+      "to_id": "public-card-0140",
+      "label": "FY2025 parish sheriff PDFs",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0051",
+      "kind": "navigation",
+      "from_id": "public-card-0109",
+      "to_id": "public-card-0140",
+      "label": "audited LLA reports",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0052",
+      "kind": "navigation",
+      "from_id": "public-card-0080",
+      "to_id": "public-card-0141",
+      "label": "FY2025 parish sheriff PDFs",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0053",
+      "kind": "navigation",
+      "from_id": "public-card-0109",
+      "to_id": "public-card-0141",
+      "label": "audited LLA reports",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0054",
+      "kind": "navigation",
+      "from_id": "public-card-0080",
+      "to_id": "public-card-0142",
+      "label": "FY2025 parish sheriff PDFs",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0055",
+      "kind": "navigation",
+      "from_id": "public-card-0109",
+      "to_id": "public-card-0142",
+      "label": "audited LLA reports",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0056",
+      "kind": "navigation",
+      "from_id": "public-card-0143",
+      "to_id": "public-card-0033",
+      "label": "central management hub",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0057",
+      "kind": "ownership",
+      "from_id": "public-card-0143",
+      "to_id": "public-card-0005",
+      "label": "documented membership",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0061",
+      "kind": "entity_structure",
+      "from_id": "public-card-0144",
+      "to_id": "public-card-0045",
+      "label": "named family interest",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0062",
+      "kind": "management",
+      "from_id": "public-card-0056",
+      "to_id": "public-card-0116",
+      "label": "managing partner + LCLE",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0063",
+      "kind": "management",
+      "from_id": "public-card-0056",
+      "to_id": "public-card-0043",
+      "label": "reported McConnell leadership",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0065",
+      "kind": "authority",
+      "from_id": "public-card-0116",
+      "to_id": "public-card-0127",
+      "label": "June 2025 governor appointee",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0069",
+      "kind": "navigation",
+      "from_id": "public-card-0042",
+      "to_id": "public-card-0008",
+      "label": "791 labels; no census",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0070",
+      "kind": "entity_structure",
+      "from_id": "public-card-0033",
+      "to_id": "public-card-0034",
+      "label": "Winn operating affiliate",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0071",
+      "kind": "litigation",
+      "from_id": "public-card-0033",
+      "to_id": "public-card-0035",
+      "label": "integrated enterprise (Moore)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0072",
+      "kind": "litigation",
+      "from_id": "public-card-0033",
+      "to_id": "public-card-0036",
+      "label": "co-defendant (Gilbert)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0073",
+      "kind": "gap",
+      "from_id": "public-card-0033",
+      "to_id": "public-card-0037",
+      "label": "alleged affiliate (C-96652)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0074",
+      "kind": "entity_structure",
+      "from_id": "public-card-0033",
+      "to_id": "public-card-0038",
+      "label": "reported Aug 2025 affiliate",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0075",
+      "kind": "gap",
+      "from_id": "public-card-0038",
+      "to_id": "public-card-0086",
+      "label": "$949K/mo reported agreement",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0076",
+      "kind": "gap",
+      "from_id": "public-card-0038",
+      "to_id": "public-card-0028",
+      "label": "reported federal detention",
+      "endpoint_records_with_sources": 1,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0077",
+      "kind": "entity_structure",
+      "from_id": "public-card-0033",
+      "to_id": "public-card-0039",
+      "label": "Texas operating entity",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0078",
+      "kind": "entity_structure",
+      "from_id": "public-card-0039",
+      "to_id": "public-card-0040",
+      "label": "dba LaSalle Southwest",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0081",
+      "kind": "entity_structure",
+      "from_id": "public-card-0046",
+      "to_id": "public-card-0048",
+      "label": "sister company",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0083",
+      "kind": "litigation",
+      "from_id": "public-card-0145",
+      "to_id": "public-card-0062",
+      "label": "jury verdict + testimony PDFs",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0084",
+      "kind": "litigation",
+      "from_id": "public-card-0145",
+      "to_id": "public-card-0065",
+      "label": "membership order PDF",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0085",
+      "kind": "litigation",
+      "from_id": "public-card-0145",
+      "to_id": "public-card-0063",
+      "label": "entity discovery order PDF",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0086",
+      "kind": "litigation",
+      "from_id": "public-card-0145",
+      "to_id": "public-card-0064",
+      "label": "defense dismissal order PDF",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0087",
+      "kind": "litigation",
+      "from_id": "public-card-0145",
+      "to_id": "public-card-0066",
+      "label": "2026 bed-allocation suit",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0088",
+      "kind": "litigation",
+      "from_id": "public-card-0062",
+      "to_id": "public-card-0128",
+      "label": "decedent at Richwood (2015)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0089",
+      "kind": "litigation",
+      "from_id": "public-card-0062",
+      "to_id": "public-card-0085",
+      "label": "$42.75M verdict / remittitur",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0090",
+      "kind": "litigation",
+      "from_id": "public-card-0062",
+      "to_id": "public-card-0033",
+      "label": "integrated enterprise finding",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0091",
+      "kind": "litigation",
+      "from_id": "public-card-0062",
+      "to_id": "public-card-0035",
+      "label": "co-defendant facility LLC",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0092",
+      "kind": "litigation",
+      "from_id": "public-card-0062",
+      "to_id": "public-card-0056",
+      "label": "Doc. 635 trial testimony",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0097",
+      "kind": "litigation",
+      "from_id": "public-card-0063",
+      "to_id": "public-card-0033",
+      "label": "claims proceed + discovery",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0098",
+      "kind": "litigation",
+      "from_id": "public-card-0063",
+      "to_id": "public-card-0036",
+      "label": "co-defendant facility LLC",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0099",
+      "kind": "litigation",
+      "from_id": "public-card-0063",
+      "to_id": "public-card-0022",
+      "label": "Harris County co-defendant",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0102",
+      "kind": "litigation",
+      "from_id": "public-card-0066",
+      "to_id": "public-card-0110",
+      "label": "Aug 13, 2026 petition PDF",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0103",
+      "kind": "litigation",
+      "from_id": "public-card-0066",
+      "to_id": "public-card-0111",
+      "label": "Oct 14, 2026 answer PDF",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0104",
+      "kind": "litigation",
+      "from_id": "public-card-0066",
+      "to_id": "public-card-0013",
+      "label": "petitioner",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0105",
+      "kind": "litigation",
+      "from_id": "public-card-0066",
+      "to_id": "public-card-0014",
+      "label": "defendant",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0106",
+      "kind": "contract_reported",
+      "from_id": "public-card-0066",
+      "to_id": "public-card-0037",
+      "label": "Aug 2024 operator agreement",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0107",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0066",
+      "to_id": "public-card-0087",
+      "label": "102 local beds / $26.39 rate",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0108",
+      "kind": "contract_reported",
+      "from_id": "public-card-0146",
+      "to_id": "public-card-0009",
+      "label": "Winn sponsor fee by headcount",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0110",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0009",
+      "to_id": "public-card-0099",
+      "label": "$370.70M FY2019–25 series",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0112",
+      "kind": "navigation",
+      "from_id": "public-card-0146",
+      "to_id": "public-card-0012",
+      "label": "fiscal-recovery forecast & AUPs",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0114",
+      "kind": "litigation",
+      "from_id": "public-card-0146",
+      "to_id": "public-card-0013",
+      "label": "bed-reservation dispute",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0115",
+      "kind": "litigation",
+      "from_id": "public-card-0013",
+      "to_id": "public-card-0014",
+      "label": "competing C-96652 filings",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0116",
+      "kind": "litigation",
+      "from_id": "public-card-0014",
+      "to_id": "public-card-0061",
+      "label": "named sheriff defendant",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0118",
+      "kind": "audit_finding",
+      "from_id": "public-card-0014",
+      "to_id": "public-card-0101",
+      "label": "$30,450 historical audit",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0126",
+      "kind": "navigation",
+      "from_id": "public-card-0146",
+      "to_id": "public-card-0021",
+      "label": "FY2021–25 Folden reviews",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0127",
+      "kind": "service",
+      "from_id": "public-card-0021",
+      "to_id": "public-card-0052",
+      "label": "tax filings + review/compilation",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0128",
+      "kind": "comparison",
+      "from_id": "public-card-0146",
+      "to_id": "public-card-0015",
+      "label": "counter-evidence (falling subsidies)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0129",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0015",
+      "to_id": "public-card-0094",
+      "label": "$2.26M → $502K commissary",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0130",
+      "kind": "audit_finding",
+      "from_id": "public-card-0146",
+      "to_id": "public-card-0018",
+      "label": "2013 LLA labor audit",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0131",
+      "kind": "audit_finding",
+      "from_id": "public-card-0018",
+      "to_id": "public-card-0100",
+      "label": "$350K public-building labor",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0132",
+      "kind": "comparison",
+      "from_id": "public-card-0146",
+      "to_id": "public-card-0019",
+      "label": "counter-evidence (no payout)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0133",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0019",
+      "to_id": "public-card-0102",
+      "label": "$0 profit-sharing receipts",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0134",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0146",
+      "to_id": "public-card-0020",
+      "label": "fiduciary custodial accounts",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0135",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0020",
+      "to_id": "public-card-0098",
+      "label": "$124.53M custodial flows",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0136",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0146",
+      "to_id": "public-card-0149",
+      "label": "River Corrections receivables",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0137",
+      "kind": "service",
+      "from_id": "public-card-0146",
+      "to_id": "public-card-0135",
+      "label": "public trustee labor",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0138",
+      "kind": "navigation",
+      "from_id": "public-card-0135",
+      "to_id": "public-card-0118",
+      "label": "reporting controls & transition",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0139",
+      "kind": "authority",
+      "from_id": "public-card-0164",
+      "to_id": "public-card-0135",
+      "label": "former Sheriff (2000–2016)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0140",
+      "kind": "authority",
+      "from_id": "public-card-0164",
+      "to_id": "public-card-0118",
+      "label": "oversight role distinction",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0141",
+      "kind": "authority",
+      "from_id": "public-card-0164",
+      "to_id": "public-card-0109",
+      "label": "Louisiana Legislative Auditor (2021–)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0142",
+      "kind": "navigation",
+      "from_id": "public-card-0150",
+      "to_id": "public-card-0011",
+      "label": "UPDC audits & budgets (6 PDFs)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0143",
+      "kind": "custodial_transfer",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0091",
+      "label": "$320.9K / $85.3K / $138.5K transfers",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0145",
+      "kind": "audit_finding",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0082",
+      "label": "2016 LLA work-release audit",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0146",
+      "kind": "legislative",
+      "from_id": "public-card-0162",
+      "to_id": "public-card-0082",
+      "label": "work-release statutory frame",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0147",
+      "kind": "service",
+      "from_id": "public-card-0082",
+      "to_id": "public-card-0055",
+      "label": "TWP supplier since 2016",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0149",
+      "kind": "gap",
+      "from_id": "public-card-0092",
+      "to_id": "public-card-0113",
+      "label": "2019 food vendor lead",
+      "endpoint_records_with_sources": 1,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0150",
+      "kind": "navigation",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0151",
+      "label": "2002 & 2014–2019 audits",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0151",
+      "kind": "navigation",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0152",
+      "label": "2018–2024 commission minutes",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0152",
+      "kind": "navigation",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0153",
+      "label": "2025–2026 commission minutes",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0153",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0154",
+      "label": "2024 monthly rev/exp (12 PDFs)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0154",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0155",
+      "label": "2025 monthly rev/exp (12 PDFs)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0155",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0156",
+      "label": "2026 monthly rev/exp (9 PDFs)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0156",
+      "kind": "service",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0052",
+      "label": "payroll / TWP accounting",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0157",
+      "kind": "disclosure",
+      "from_id": "public-card-0052",
+      "to_id": "public-card-0057",
+      "label": "named CPA",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0158",
+      "kind": "audit_finding",
+      "from_id": "public-card-0052",
+      "to_id": "public-card-0108",
+      "label": "independence & scope limits",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0159",
+      "kind": "gap",
+      "from_id": "public-card-0052",
+      "to_id": "public-card-0007",
+      "label": "possible OCR artifact",
+      "endpoint_records_with_sources": 0,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0160",
+      "kind": "audit_finding",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0054",
+      "label": "2019 audit ($11,000)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0161",
+      "kind": "gap",
+      "from_id": "public-card-0011",
+      "to_id": "public-card-0053",
+      "label": "unfinished 2023 TWP AUP",
+      "endpoint_records_with_sources": 1,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0162",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0150",
+      "to_id": "public-card-0016",
+      "label": "reimbursements & filings",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0163",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0016",
+      "to_id": "public-card-0095",
+      "label": "$2.69M / $3.04M admin reimb.",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0164",
+      "kind": "contract_proposal",
+      "from_id": "public-card-0016",
+      "to_id": "public-card-0165",
+      "label": "2025-002 commissary/banking RFP",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0165",
+      "kind": "service",
+      "from_id": "public-card-0165",
+      "to_id": "public-card-0046",
+      "label": "CorrectPay / commissary channel",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0170",
+      "kind": "campaign",
+      "from_id": "public-card-0150",
+      "to_id": "public-card-0107",
+      "label": "corporate campaign screen",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0171",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0107",
+      "to_id": "public-card-0083",
+      "label": "$45.45M LLC-name subset",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0174",
+      "kind": "campaign",
+      "from_id": "public-card-0096",
+      "to_id": "public-card-0060",
+      "label": "reported recipient",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0175",
+      "kind": "entity_structure",
+      "from_id": "public-card-0096",
+      "to_id": "public-card-0056",
+      "label": "reported McConnell entities",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0176",
+      "kind": "campaign",
+      "from_id": "public-card-0046",
+      "to_id": "public-card-0059",
+      "label": "$2,500 (2018 cross-party)",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0177",
+      "kind": "campaign",
+      "from_id": "public-card-0042",
+      "to_id": "public-card-0112",
+      "label": "$10,000 reported historical",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0178",
+      "kind": "contract_reported",
+      "from_id": "public-card-0157",
+      "to_id": "public-card-0022",
+      "label": "Texas interstate outsourcing",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0179",
+      "kind": "contract_reported",
+      "from_id": "public-card-0022",
+      "to_id": "public-card-0068",
+      "label": "2023–2027 purchasing actions",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0180",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0068",
+      "to_id": "public-card-0103",
+      "label": "$16.13M → $38.45M (2.38×)",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0181",
+      "kind": "contract_reported",
+      "from_id": "public-card-0022",
+      "to_id": "public-card-0039",
+      "label": "LaSalle Southwest contract",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0182",
+      "kind": "authority",
+      "from_id": "public-card-0157",
+      "to_id": "public-card-0030",
+      "label": "Texas public takeover reversal",
+      "endpoint_records_with_sources": 0,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0183",
+      "kind": "legislative",
+      "from_id": "public-card-0030",
+      "to_id": "public-card-0024",
+      "label": "HB1410 + FY2026 budget PDFs",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0184",
+      "kind": "authority",
+      "from_id": "public-card-0024",
+      "to_id": "public-card-0069",
+      "label": "7 facilities taken public (Sep 2025)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0185",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0069",
+      "to_id": "public-card-0104",
+      "label": "$99.45M → $8.94M (−91%)",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0186",
+      "kind": "management",
+      "from_id": "public-card-0069",
+      "to_id": "public-card-0051",
+      "label": "outgoing private operator",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0187",
+      "kind": "comparison",
+      "from_id": "public-card-0157",
+      "to_id": "public-card-0031",
+      "label": "Arizona healthcare & San Luis",
+      "endpoint_records_with_sources": 0,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0188",
+      "kind": "budget",
+      "from_id": "public-card-0031",
+      "to_id": "public-card-0025",
+      "label": "JLBC FY2027 healthcare",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0189",
+      "kind": "navigation",
+      "from_id": "public-card-0025",
+      "to_id": "public-card-0070",
+      "label": "Nov 17, 2026 packet PDF",
+      "endpoint_records_with_sources": 2,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0190",
+      "kind": "budget",
+      "from_id": "public-card-0070",
+      "to_id": "public-card-0105",
+      "label": "$451.39M / $46.31M incremental",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0191",
+      "kind": "navigation",
+      "from_id": "public-card-0031",
+      "to_id": "public-card-0023",
+      "label": "Oct 29, 2025 agenda PDF",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0192",
+      "kind": "contract_reported",
+      "from_id": "public-card-0023",
+      "to_id": "public-card-0067",
+      "label": "3rd amendment / forbearance",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0193",
+      "kind": "contract_reported",
+      "from_id": "public-card-0067",
+      "to_id": "public-card-0088",
+      "label": "$40K/mo + $20/$5 per day",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0194",
+      "kind": "budget",
+      "from_id": "public-card-0157",
+      "to_id": "public-card-0032",
+      "label": "Georgia private-bed budget",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0198",
+      "kind": "navigation",
+      "from_id": "public-card-0157",
+      "to_id": "public-card-0049",
+      "label": "SEC 10-K benchmark",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0199",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0049",
+      "to_id": "public-card-0089",
+      "label": "$110.19 rev / $25.70 op income",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0200",
+      "kind": "navigation",
+      "from_id": "public-card-0157",
+      "to_id": "public-card-0050",
+      "label": "SEC 10-K benchmark",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0201",
+      "kind": "contract_reported",
+      "from_id": "public-card-0050",
+      "to_id": "public-card-0090",
+      "label": "per-diem & minimum guarantees",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0202",
+      "kind": "authority",
+      "from_id": "public-card-0157",
+      "to_id": "public-card-0028",
+      "label": "federal detention payer",
+      "endpoint_records_with_sources": 0,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0204",
+      "kind": "navigation",
+      "from_id": "public-card-0002",
+      "to_id": "public-card-0117",
+      "label": "firewalled separate lane",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0205",
+      "kind": "campaign_identity",
+      "from_id": "public-card-0117",
+      "to_id": "public-card-0130",
+      "label": "campaign treasurer",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0206",
+      "kind": "litigation",
+      "from_id": "public-card-0130",
+      "to_id": "public-card-0125",
+      "label": "Ethics docket 24-582",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0207",
+      "kind": "accounting_entry",
+      "from_id": "public-card-0117",
+      "to_id": "public-card-0131",
+      "label": "$134.4K raw rows; $0 prison",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0208",
+      "kind": "disclosure",
+      "from_id": "public-card-0117",
+      "to_id": "public-card-0132",
+      "label": "2022 PFD interest; $0 prison",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0209",
+      "kind": "comparison",
+      "from_id": "public-card-0117",
+      "to_id": "public-card-0166",
+      "label": "OSHA/H-2B counter-evidence",
+      "endpoint_records_with_sources": 0,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0210",
+      "kind": "service",
+      "from_id": "public-card-0130",
+      "to_id": "public-card-0166",
+      "label": "historical FL Prime Staffing",
+      "endpoint_records_with_sources": 0,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0211",
+      "kind": "financing",
+      "from_id": "public-card-0132",
+      "to_id": "public-card-0119",
+      "label": "$443.6K of $1.55M PPP",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0212",
+      "kind": "financing",
+      "from_id": "public-card-0166",
+      "to_id": "public-card-0119",
+      "label": "Prime/Evergreen PPP rows",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0213",
+      "kind": "disclosure",
+      "from_id": "public-card-0117",
+      "to_id": "public-card-0120",
+      "label": "disclosed self-storage venture",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0214",
+      "kind": "disclosure",
+      "from_id": "public-card-0120",
+      "to_id": "public-card-0133",
+      "label": "Montana foreign file E1181656",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0216",
+      "kind": "campaign",
+      "from_id": "public-card-0117",
+      "to_id": "public-card-0126",
+      "label": "LA-49705 campaign / rentals",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0217",
+      "kind": "disclosure",
+      "from_id": "public-card-0060",
+      "to_id": "public-card-0132",
+      "label": "2022 PFD 100% disclosed",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0218",
+      "kind": "campaign_identity",
+      "from_id": "public-card-0060",
+      "to_id": "public-card-0125",
+      "label": "campaign committee",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0219",
+      "kind": "navigation",
+      "from_id": "mc-interstate",
+      "to_id": "mc-TX",
+      "label": "records",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0221",
+      "kind": "authorization",
+      "from_id": "mc-TX",
+      "to_id": "mc-tx-votes",
+      "label": "payment votes",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0222",
+      "kind": "contract_proposal",
+      "from_id": "mc-TX",
+      "to_id": "mc-tx-authority",
+      "label": "signed bid",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0223",
+      "kind": "contract_reported",
+      "from_id": "mc-TX",
+      "to_id": "mc-tx-lease",
+      "label": "revenue terms",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0224",
+      "kind": "roster",
+      "from_id": "mc-TX",
+      "to_id": "mc-tx-ledgers",
+      "label": "accounting roster",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0225",
+      "kind": "navigation",
+      "from_id": "mc-interstate",
+      "to_id": "mc-AZ",
+      "label": "records",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0226",
+      "kind": "contract_proposal",
+      "from_id": "mc-AZ",
+      "to_id": "mc-az-offer",
+      "label": "proposed sale",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0228",
+      "kind": "registered_agent",
+      "from_id": "mc-AZ",
+      "to_id": "mc-az-role",
+      "label": "notice contact",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0229",
+      "kind": "contract_reported",
+      "from_id": "mc-AZ",
+      "to_id": "mc-az-ice",
+      "label": "federal pricing",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0230",
+      "kind": "accounting_entry",
+      "from_id": "mc-AZ",
+      "to_id": "mc-az-hvac",
+      "label": "reserve reimbursement",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0231",
+      "kind": "navigation",
+      "from_id": "mc-interstate",
+      "to_id": "mc-GA",
+      "label": "records",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0234",
+      "kind": "management",
+      "from_id": "mc-GA",
+      "to_id": "mc-ga-leadership",
+      "label": "management role",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0236",
+      "kind": "navigation",
+      "from_id": "mc-interstate",
+      "to_id": "mc-AR",
+      "label": "records",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0239",
+      "kind": "contract_reported",
+      "from_id": "mc-AR",
+      "to_id": "mc-ar-bistate",
+      "label": "Documented guarantee",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0240",
+      "kind": "contract_proposal",
+      "from_id": "mc-AR",
+      "to_id": "mc-ar-drew",
+      "label": "Endorsed a proposal",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0241",
+      "kind": "navigation",
+      "from_id": "mc-interstate",
+      "to_id": "mc-AL",
+      "label": "records",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0242",
+      "kind": "ownership",
+      "from_id": "mc-AL",
+      "to_id": "mc-al-fcc",
+      "label": "Federal ownership record",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0244",
+      "kind": "disclosure",
+      "from_id": "mc-AL",
+      "to_id": "mc-al-tariff",
+      "label": "Filed a tariff revision",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0245",
+      "kind": "navigation",
+      "from_id": "public-card-0056",
+      "to_id": "mc-interstate",
+      "label": "interstate evidence",
+      "endpoint_records_with_sources": 1,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0246",
+      "kind": "navigation",
+      "from_id": "public-card-0157",
+      "to_id": "mc-interstate",
+      "label": "company-specific records",
+      "endpoint_records_with_sources": 0,
+      "review_group": "navigation",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0247",
+      "kind": "contract_proposal",
+      "from_id": "public-card-0056",
+      "to_id": "mc-tx-authority",
+      "label": "signed bid",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0249",
+      "kind": "contract_proposal",
+      "from_id": "public-card-0056",
+      "to_id": "mc-az-role",
+      "label": "named in proposed clause",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0251",
+      "kind": "authority",
+      "from_id": "public-card-0067",
+      "to_id": "mc-az-fees",
+      "label": "approval gap resolved for forbearance",
+      "endpoint_records_with_sources": 2,
+      "review_group": "authority",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0252",
+      "kind": "contract_proposal",
+      "from_id": "public-card-0023",
+      "to_id": "mc-az-offer",
+      "label": "proposed sale",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0253",
+      "kind": "comparison",
+      "from_id": "mc-az-ice",
+      "to_id": "mc-az-fees",
+      "label": "compare receipts with cost base",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0254",
+      "kind": "contract_proposal",
+      "from_id": "mc-az-fees",
+      "to_id": "mc-az-offer",
+      "label": "later conditional terms",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0256",
+      "kind": "comparison",
+      "from_id": "mc-tx-checks",
+      "to_id": "mc-tx-votes",
+      "label": "separate payment channels",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0257",
+      "kind": "management",
+      "from_id": "mc-tx-lease",
+      "to_id": "mc-tx-checks",
+      "label": "named operator",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0260",
+      "kind": "gap",
+      "from_id": "mc-ga-wire",
+      "to_id": "mc-ga-account",
+      "label": "next transfer unverified",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0261",
+      "kind": "management",
+      "from_id": "public-card-0039",
+      "to_id": "mc-ar-bistate",
+      "label": "delegated operations",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0262",
+      "kind": "financing",
+      "from_id": "public-card-0033",
+      "to_id": "mc-ar-bistate",
+      "label": "reported guarantor",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "check direct financial record"
+    },
+    {
+      "id": "public-edge-0263",
+      "kind": "comparison",
+      "from_id": "mc-interstate",
+      "to_id": "mc-tx-ledgers",
+      "label": "compare 16 facilities",
+      "endpoint_records_with_sources": 1,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0264",
+      "kind": "entity_structure",
+      "from_id": "public-card-0048",
+      "to_id": "mc-AL",
+      "label": "affiliate records",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0267",
+      "kind": "roster",
+      "from_id": "mc-tx-ledgers",
+      "to_id": "mc-roster-Stephens",
+      "label": "named in roster",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0268",
+      "kind": "comparison",
+      "from_id": "mc-roster-Stephens",
+      "to_id": "mc-tx-checks",
+      "label": "same site · compare records",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0269",
+      "kind": "comparison",
+      "from_id": "mc-roster-Stephens",
+      "to_id": "public-card-0036",
+      "label": "same site · compare records",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0270",
+      "kind": "roster",
+      "from_id": "mc-tx-ledgers",
+      "to_id": "mc-roster-LaGrandier",
+      "label": "named in roster",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0271",
+      "kind": "comparison",
+      "from_id": "mc-roster-LaGrandier",
+      "to_id": "public-card-0009",
+      "label": "same site · compare records",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0272",
+      "kind": "roster",
+      "from_id": "mc-tx-ledgers",
+      "to_id": "mc-roster-Neal",
+      "label": "named in roster",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0273",
+      "kind": "comparison",
+      "from_id": "mc-roster-Neal",
+      "to_id": "public-card-0149",
+      "label": "same site · compare records",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0274",
+      "kind": "roster",
+      "from_id": "mc-tx-ledgers",
+      "to_id": "mc-roster-Norman",
+      "label": "named in roster",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0275",
+      "kind": "comparison",
+      "from_id": "mc-roster-Norman",
+      "to_id": "mc-ga-account",
+      "label": "same site · compare records",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0276",
+      "kind": "roster",
+      "from_id": "mc-tx-ledgers",
+      "to_id": "mc-roster-Coleman",
+      "label": "named in roster",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0277",
+      "kind": "comparison",
+      "from_id": "mc-roster-Coleman",
+      "to_id": "public-card-0010",
+      "label": "same site · compare records",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0278",
+      "kind": "roster",
+      "from_id": "mc-tx-ledgers",
+      "to_id": "mc-roster-Black",
+      "label": "named in roster",
+      "endpoint_records_with_sources": 2,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0279",
+      "kind": "comparison",
+      "from_id": "mc-roster-Black",
+      "to_id": "public-card-0035",
+      "label": "same site · compare records",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0280",
+      "kind": "comparison",
+      "from_id": "mc-roster-Black",
+      "to_id": "mc-az-fees",
+      "label": "same site · compare records",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0281",
+      "kind": "disclosure",
+      "from_id": "mc-AL",
+      "to_id": "mc-al-interests",
+      "label": "Earlier federal disclosure",
+      "endpoint_records_with_sources": 1,
+      "review_group": "substantive review",
+      "priority": "review by type"
+    },
+    {
+      "id": "public-edge-0282",
+      "kind": "comparison",
+      "from_id": "mc-al-interests",
+      "to_id": "mc-al-fcc",
+      "label": "different years and ownership levels",
+      "endpoint_records_with_sources": 2,
+      "review_group": "comparison or gap",
+      "priority": "review by type"
+    }
+  ]
+}
