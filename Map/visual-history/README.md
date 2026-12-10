@@ -1,5 +1,8 @@
 # Visual evidence gallery
 
+[Six new concise comparisons](https://prisonrecords.github.io/Map/visual-history/reader-edition/index.html) · [Español](https://prisonrecords.github.io/Map/visual-history/reader-edition/es.html) · [Concise home page](https://prisonrecords.github.io/)
+
+
 [English gallery](index.html) · [Español](es.html) · [Original graphics and method](archive.html) · [Exact panel data](story.json) · [Rendering script](render_graphics.py)
 
 21 analytical designs, each rendered in English and Spanish. Existing graphics remain at their original paths. The first two designs are refreshed from the federal/Louisiana red graphics; their political contribution labels distinguish committee receipts from personal income.

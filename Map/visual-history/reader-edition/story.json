@@ -1,0 +1,824 @@
+{
+  "cutoff": "2026-12-10",
+  "title": {
+    "en": "From private prisons to war contracts: follow the money",
+    "es": "De las prisiones privadas a los contratos de guerra: sigue el dinero"
+  },
+  "intro": {
+    "en": "**The question:** when a government makes a major decision, who gains financially? Follow the records from the law or emergency order, to the selected company, to payments, private accounts and oversight. The investigation compares more than four decades of policy, examining financial interests before and after the decisions.",
+    "es": "**La pregunta:** cuando un gobierno toma una decisión importante, ¿quién se beneficia económicamente? Sigue los registros desde la ley u orden de emergencia hasta la empresa seleccionada, pagos, cuentas privadas y supervisión. La investigación compara más de cuatro décadas de políticas e intereses anteriores y posteriores a las decisiones."
+  },
+  "sections": [
+    {
+      "id": "origins",
+      "en": {
+        "title": "1. The modern prison market",
+        "body": "The investigation starts with the growth of imprisonment under Reagan, Bush and Clinton. GAO counted **329,821 state and federal prisoners in 1980 and 1,127,132 in 1995** — up 242%. The 1984 sentencing law, 1986 drug penalties and 1994 prison grants expanded the policy framework. Separately, Wyoming's 1977 LLC law and the IRS's 1988 tax ruling helped make LLCs widely used. A larger detention market and more flexible corporate structures developed in the same era."
+      },
+      "es": {
+        "title": "1. El mercado penitenciario moderno",
+        "body": "La investigación empieza con el crecimiento del encarcelamiento durante Reagan, Bush y Clinton. GAO contó **329,821 presos estatales y federales en 1980 y 1,127,132 en 1995**: un aumento del 242%. Las reformas penales de 1984 y 1986 y las subvenciones penitenciarias de 1994 ampliaron ese marco. Por separado, la ley de LLC de Wyoming de 1977 y la resolución fiscal de 1988 favorecieron su uso. Un mercado de detención mayor y estructuras empresariales más flexibles crecieron en la misma época."
+      },
+      "images": [
+        "new:01-origin"
+      ],
+      "links": [
+        {
+          "en": "GAO population series",
+          "es": "Serie GAO",
+          "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GGD-97-15/html/GAOREPORTS-GGD-97-15.htm"
+        },
+        {
+          "en": "LLC history",
+          "es": "Historia de las LLC",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-02-05/html/99-2640.htm"
+        },
+        {
+          "en": "Sentencing and prison grants",
+          "es": "Sentencias y subvenciones",
+          "url": "https://prisonrecords.github.io/Map/political-events/index.html#EVT07"
+        }
+      ]
+    },
+    {
+      "id": "detention",
+      "en": {
+        "title": "2. Two modern transactions: Trump and Landry",
+        "body": "**Federal:** the January 2025 border emergency was followed by three urgency awards to CoreCivic and GEO. USAspending recorded **$214.21M paid** and $409.65M committed. Trump disclosed stock purchases in both companies on January 30, before the awards. Their $1M inaugural gifts and GEO affiliates' later $5.628M to MAGA Inc. are political contributions, not personal receipts.\n\n**Louisiana:** Landry's Camp J repair emergency was invoked for ICE-funded detention. ICE 47 LLC was registered August 5, 2025 and signed its $50.31M ceiling agreement 24 days later. Ten state postings total **$15.43M**. LaSalle companies listing the same office suite contributed $39,500 to Landry's campaign in 2021–25. The selection and ultimate-distribution records remain the next link."
+      },
+      "es": {
+        "title": "2. Dos transacciones actuales: Trump y Landry",
+        "body": "**Federal:** tras la emergencia fronteriza de enero de 2025 hubo tres adjudicaciones por urgencia a CoreCivic y GEO. USAspending registró **$214.21M desembolsados** y $409.65M comprometidos. Trump declaró compras de acciones en ambas empresas el 30 de enero, antes de las adjudicaciones. El $1M al comité inaugural y los $5.628M posteriores de filiales GEO a MAGA Inc. son aportaciones políticas, no pagos personales.\n\n**Luisiana:** la emergencia de reparación de Camp J fue invocada para la detención financiada por ICE. ICE 47 LLC se registró el 5 de agosto de 2025 y firmó un acuerdo con tope de $50.31M 24 días después. Diez registros suman **$15.43M**. Empresas LaSalle con la misma oficina declarada aportaron $39,500 a la campaña de Landry en 2021–25. Faltan los registros de selección y distribución final."
+      },
+      "images": [
+        "new:02-two-routes"
+      ],
+      "links": [
+        {
+          "en": "Trump federal chronology",
+          "es": "Cronología federal",
+          "url": "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/index.html"
+        },
+        {
+          "en": "Landry agreement and payments",
+          "es": "Acuerdo y pagos de Landry",
+          "url": "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/index.html"
+        },
+        {
+          "en": "GEO political ledger",
+          "es": "Aportaciones GEO",
+          "url": "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/03%20-%20GEO%20Group%20ICE%20funding%20and%20political%20contributions/index.html"
+        },
+        {
+          "en": "Individual red diagrams",
+          "es": "Gráficos rojos individuales",
+          "url": "https://prisonrecords.github.io/Map/visual-history/index.html#01-federal"
+        }
+      ]
+    },
+    {
+      "id": "companies",
+      "en": {
+        "title": "3. Follow the money beyond the prison operator",
+        "body": "**Separate accounts matter.** A facility operator, landlord, phone provider and commissary can be legally distinct businesses with overlapping owners. In Tallulah, an auditor traced $7.03M in dividends and $1.71M in salaries to three owners of related companies. In Richwood, a 2025 jury found the operator and LaSalle Management were an integrated enterprise; the trial court upheld that finding in 2026, and an appeal was filed.\n\nGuaranteed capacity also creates public costs even when beds are empty: GAO counted **9,733 unused guaranteed beds per day** on average during Oct. 2025–Apr. 2026. CoreCivic's two focal property sales yielded $971M gross while operating contracts continued."
+      },
+      "es": {
+        "title": "3. Sigue el dinero más allá de la operadora",
+        "body": "**Las cuentas separadas importan.** Una operadora, inmobiliaria, empresa telefónica y comisaría pueden ser entidades distintas con dueños comunes. En Tallulah, el auditor rastreó $7.03M en dividendos y $1.71M en salarios a tres dueños de empresas relacionadas. En Richwood, un jurado de 2025 consideró a la operadora y LaSalle Management una empresa integrada; el tribunal confirmó ese hallazgo en 2026 y se presentó apelación.\n\nLa capacidad garantizada también genera costos públicos con camas vacías: GAO contó **9,733 camas garantizadas sin ocupar por día**, en promedio de oct. 2025 a abr. 2026. Dos ventas de centros de CoreCivic generaron $971M brutos mientras continuaban contratos operativos."
+      },
+      "images": [
+        "new:03-company-books",
+        "old:03-empty-beds"
+      ],
+      "links": [
+        {
+          "en": "Tallulah audit",
+          "es": "Auditoría Tallulah",
+          "url": "https://prisonrecords.github.io/Players/Documented%20business%20roles/Tallulah%20owner%20payments/index.html"
+        },
+        {
+          "en": "Richwood verdict and company roles",
+          "es": "Veredicto Richwood y empresas",
+          "url": "https://prisonrecords.github.io/LLCs/Contracting%20and%20related%20parties/index.html"
+        },
+        {
+          "en": "Catahoula money trail",
+          "es": "Cuentas de Catahoula",
+          "url": "https://prisonrecords.github.io/Parishes/Catahoula%20Parish/ICE%20and%20Edwards/index.html"
+        },
+        {
+          "en": "GAO capacity review",
+          "es": "Informe de capacidad",
+          "url": "https://files.gao.gov/reports/GAO-27-108665/index.html"
+        },
+        {
+          "en": "Property sales",
+          "es": "Ventas inmobiliarias",
+          "url": "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/index.html"
+        }
+      ]
+    },
+    {
+      "id": "emergencies",
+      "en": {
+        "title": "4. When emergencies change procurement",
+        "body": "A declaration does not automatically eliminate competition. Specific exceptions and waivers can change the selection process. On December 3, 2026, **51 national emergency entries were active**; 24 were at least ten years old. Louisiana's 2024–26 archive contained 264 declaration-related titles, including 203 explicit renewals or extensions.\n\nICE's matched January–September urgency-contracting share rose from **0.037% in 2024 to 9.597% in 2026**, while the government-wide share stayed near 0.75%. The corresponding ICE net obligations rose from $0.98M to $670.56M. These are archive classifications, not a count of illegal awards."
+      },
+      "es": {
+        "title": "4. Cuando las emergencias cambian la contratación",
+        "body": "Una declaración no elimina automáticamente la competencia. Excepciones concretas pueden cambiar la selección. El 3 de diciembre de 2026 había **51 entradas de emergencias nacionales activas**; 24 llevaban al menos diez años. El archivo de Luisiana de 2024–26 contenía 264 títulos relacionados con declaraciones, entre ellos 203 renovaciones o prórrogas explícitas.\n\nLa proporción de obligaciones de ICE clasificadas por urgencia, en periodos enero–septiembre iguales, pasó de **0.037% en 2024 a 9.597% en 2026**; la proporción federal general siguió cerca de 0.75%. Los compromisos netos correspondientes de ICE pasaron de $0.98M a $670.56M. Son clasificaciones del archivo, no un recuento de adjudicaciones ilegales."
+      },
+      "images": [
+        "emergency-history",
+        "old:10-urgency-procurement"
+      ],
+      "links": [
+        {
+          "en": "Data, definitions and matched windows",
+          "es": "Datos, definiciones y periodos",
+          "url": "https://prisonrecords.github.io/Law/Federal%20oversight/Emergency%20authority%20statistics%20-%2020261209/index.html"
+        },
+        {
+          "en": "Urgency exception",
+          "es": "Excepción de urgencia",
+          "url": "https://www.acquisition.gov/far/6.302-2"
+        }
+      ]
+    },
+    {
+      "id": "accounts",
+      "en": {
+        "title": "5. Where disclosure and enforcement stop",
+        "body": "A public vendor ledger identifies the company paid; its internal accounts reveal suppliers, fees, loans and owner distributions. Camp 57's agreement requires monthly accounting and supporting invoices. The December 7 records return did not contain the invoices behind the $15.43M postings.\n\nConflict safeguards also need testing. Commerce Secretary Lutnick's ethics roster listed 745 positions or entities. The exact-name crosswalk found **$883,589.50 net post-appointment obligations** to matched businesses, not personal income. His divestiture and limited waiver are documented. In an established conflict case, Boeing's Druyun/Sears guilty pleas and $615M combined corporate resolution show what direct evidence of improper official influence looks like."
+      },
+      "es": {
+        "title": "5. Dónde terminan la divulgación y la supervisión",
+        "body": "Un registro público identifica a la empresa pagada; sus cuentas internas revelan proveedores, honorarios, préstamos y distribuciones. El acuerdo de Camp 57 exige contabilidad mensual y facturas de respaldo. La entrega del 7 de diciembre no incluyó las facturas de los $15.43M registrados.\n\nTambién deben examinarse las salvaguardas de conflicto. El registro ético del secretario Lutnick enumeró 745 puestos o entidades. El cruce por nombre exacto encontró **$883,589.50 en obligaciones netas posteriores al nombramiento** a empresas coincidentes, no ingresos personales. Constan su desinversión y exención limitada. En otro caso acreditado, las declaraciones de culpabilidad Druyun/Sears y el acuerdo combinado de Boeing por $615M muestran evidencia directa de influencia indebida."
+      },
+      "images": [
+        "new:04-oversight",
+        "old:06-revolving-door"
+      ],
+      "links": [
+        {
+          "en": "Camp 57 invoices and return",
+          "es": "Facturas y entrega Camp 57",
+          "url": "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/index.html"
+        },
+        {
+          "en": "Disclosure limits",
+          "es": "Límites de divulgación",
+          "url": "https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Stocks%20and%20LLCs%20-%20limits%20of%20financial%20disclosure/Reporting%20boundaries%20and%20rule%20changes%20-%2020261209/Economic-benefit%20verification%20gap/index.html"
+        },
+        {
+          "en": "Lutnick crosswalk",
+          "es": "Cruce Lutnick",
+          "url": "https://prisonrecords.github.io/Law/Federal%20executive/Secretary%20of%20Commerce%20-%20Howard%20Lutnick/Public%20disclosures/Corporate%20clusters%20and%20ethics%20records/Resignation%20and%20federal%20award%20crosswalk%20-%2020261209/index.html"
+        },
+        {
+          "en": "Audit outcomes",
+          "es": "Resultados de auditoría",
+          "url": "https://prisonrecords.github.io/LLCs/Financial%20reporting%20and%20disclosure/Audit%20findings%20versus%20actual%20enforcement/Correction%20versus%20accountability%20-%2020261209/index.html"
+        },
+        {
+          "en": "Boeing case",
+          "es": "Caso Boeing",
+          "url": "https://prisonrecords.github.io/Map/political-events/enforcement/index.html#EVT54"
+        }
+      ]
+    },
+    {
+      "id": "war",
+      "en": {
+        "title": "6. War for money? The Iraq–Iran financial chronology",
+        "body": "**After 9/11:** main-site WTC insurance payments reached $4.58B by July 2007; TSA's initial Unisys IT contract had a $1B ceiling. These were separate recovery and security-finance channels.\n\n**Iraq:** November 2001 Pentagon notes proposed control of oil proceeds by a provisional government. In November 2002 KBR received a $1.9M oil-planning assignment GAO later found outside the existing contract's scope; it helped position KBR for the initial sole-source restoration award. After the invasion, the CPA directed the Development Fund for Iraq. About $14B was disbursed during CPA stewardship, mostly for Iraqi government operations; **$1.4B was allocated to additional oil-restoration orders.** Halliburton reported $20.8B in Iraq-related revenue and $501M operating income during 2003–06. Cheney's $747,146 in 2002–05 deferred compensation followed an earlier fixed arrangement.\n\n**Iran:** the February 2025 presidential memorandum directed an effort to reduce oil exports to zero, alongside stated nuclear and security objectives, before the 2026 campaign. DoD estimated $46.6B in campaign costs through September 30. Subsequent sanctions and licensing restricted payments. In a July 27, 2026 exchange, Trump claimed Venezuela had already covered the cost of its intervention many times over and predicted the same for Iran. That claim is not an audited financial result. Oil access, public costs and private profits are the distinct financial questions."
+      },
+      "es": {
+        "title": "6. ¿Guerra por dinero? La cronología financiera Irak–Irán",
+        "body": "**Tras el 11-S:** los pagos de seguros del complejo principal del WTC llegaron a $4.58B en julio de 2007; el contrato informático inicial de TSA con Unisys tenía un tope de $1B. Eran vías distintas de reconstrucción y seguridad.\n\n**Irak:** notas del Pentágono de noviembre de 2001 proponían que un gobierno provisional controlara ingresos petroleros. En noviembre de 2002 KBR recibió $1.9M por planificación petrolera que GAO consideró fuera del contrato existente; le dio ventaja para el contrato inicial de restauración sin competencia. Tras la invasión, la CPA dirigió el Fondo de Desarrollo para Irak. Se desembolsaron unos $14B durante esa gestión, sobre todo para operaciones estatales iraquíes; **$1.4B se asignaron a órdenes adicionales de restauración petrolera.** Halliburton declaró $20.8B de ingresos de Irak y $501M de resultado operativo en 2003–06. Los $747,146 de compensación diferida de Cheney en 2002–05 seguían un acuerdo fijo previo.\n\n**Irán:** un memorando presidencial de febrero de 2025 ordenó buscar reducir las exportaciones petroleras a cero, junto con objetivos declarados de seguridad y no proliferación nuclear, antes de la campaña de 2026. Defensa estimó $46.6B de costo al 30 de septiembre. Las sanciones y licencias posteriores restringieron pagos. El 27 de julio de 2026, Trump afirmó que Venezuela había cubierto muchas veces el costo de la intervención y predijo lo mismo para Irán. No es un resultado financiero auditado. El acceso al petróleo, el costo público y las ganancias privadas son cuestiones distintas."
+      },
+      "images": [
+        "new:05-war"
+      ],
+      "links": [
+        {
+          "en": "Newest war chronology and vendor records",
+          "es": "Cronología y proveedores",
+          "url": "https://prisonrecords.github.io/Map/war-finance/index.html"
+        },
+        {
+          "en": "KBR audit",
+          "es": "Auditoría KBR",
+          "url": "https://www.gao.gov/assets/a242676.html"
+        },
+        {
+          "en": "Iraqi fund accounts",
+          "es": "Cuentas iraquíes",
+          "url": "https://www.gao.gov/assets/a247272.html"
+        },
+        {
+          "en": "War interests and corporate receipts",
+          "es": "Intereses y pagos empresariales",
+          "url": "https://prisonrecords.github.io/Map/financial-history/topics/war_interests/index.html"
+        },
+        {
+          "en": "Iran finance",
+          "es": "Finanzas de Irán",
+          "url": "https://prisonrecords.github.io/Map/financial-history/topics/iran_finances/index.html"
+        },
+        {
+          "en": "9/11 insurance and security procurement",
+          "es": "Seguros 11-S y contratos de seguridad",
+          "url": "https://prisonrecords.github.io/Map/financial-history/topics/wtc_finances/index.html"
+        },
+        {
+          "en": "Prewar Iran policy",
+          "es": "Política de Irán anterior a la guerra",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/02/national-security-presidential-memorandum-nspm-2/"
+        },
+        {
+          "en": "July 27 presidential remarks",
+          "es": "Declaraciones presidenciales del 27 de julio",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600492/html/DCPD-202600492.htm"
+        }
+      ]
+    },
+    {
+      "id": "regime-change",
+      "en": {
+        "title": "7. Gaddafi and Maduro: follow the oil accounts",
+        "body": "In 2011 Treasury authorized qualifying Libyan opposition oil trade involving Qatar Petroleum and Vitol before Gaddafi fell. In December it unblocked **more than $30B** in Libyan state assets. In 2026, after Maduro's removal, EO 14373 placed restrictions on designated Venezuelan resource proceeds held in U.S. custody. The newer custody-report research identifies 38 vendor debits totaling $133.11M; excluding three flagged returns leaves $130.42M. One payment was $18.18M to KPMG for advisory work. The account is Venezuelan sovereign property, not U.S. revenue. The Vitol selection inquiry is ongoing; the reported advance discussion was denied."
+      },
+      "es": {
+        "title": "7. Gadafi y Maduro: sigue las cuentas petroleras",
+        "body": "En 2011 el Tesoro autorizó operaciones petroleras de la oposición libia vinculadas a Qatar Petroleum y Vitol antes de caer Gadafi. En diciembre desbloqueó **más de $30B** en activos estatales libios. En 2026, tras la remoción de Maduro, EO 14373 restringió ciertos ingresos venezolanos bajo custodia estadounidense. El nuevo análisis del informe de custodia identifica 38 débitos a proveedores por $133.11M; sin tres devoluciones marcadas quedan $130.42M. Un pago fue $18.18M a KPMG por asesoría. La cuenta es propiedad soberana venezolana, no ingreso de EE. UU. Sigue abierta la consulta sobre selección de Vitol; se negó la conversación previa señalada."
+      },
+      "images": [
+        "new:06-regime-change"
+      ],
+      "links": [
+        {
+          "en": "Latest oil trader and vendor evidence",
+          "es": "Pruebas de comerciantes y proveedores",
+          "url": "https://prisonrecords.github.io/Map/war-finance/index.html"
+        },
+        {
+          "en": "Venezuela vendor reconciliation",
+          "es": "Conciliación venezolana",
+          "url": "https://prisonrecords.github.io/Map/war-finance/vendor-payments.json"
+        },
+        {
+          "en": "Libya case",
+          "es": "Caso Libia",
+          "url": "https://prisonrecords.github.io/Map/political-events/index.html#EVT22"
+        },
+        {
+          "en": "Venezuela case",
+          "es": "Caso Venezuela",
+          "url": "https://prisonrecords.github.io/Map/political-events/index.html#EVT36"
+        }
+      ]
+    },
+    {
+      "id": "programs",
+      "en": {
+        "title": "8. The mechanisms extend beyond detention and war",
+        "body": "**Finance:** TARP disbursed $443.5B and recovered $425.5B; financing expense brought the reported net cost to $31.1B. BlackRock received noncompetitive Fed management contracts. **Health:** GAO recorded $47.3B in COVID drug and treatment obligations through March 2022, 74% noncompetitive; Gilead's earlier worldwide Tamiflu royalties grew from $44.6M (2004) to $414.5M (2007). **Policy:** climate finance, fossil-fuel support, abortion-related programs, education, pensions and housing all involve different public funding or tax mechanisms.\n\nTo distinguish influence from coincidence, compare the actual prosecutions: FirstEnergy's admitted scheme involved about $60M routed through a nonprofit; ComEd admitted arranging jobs and payments for political associates. Their separate corporate penalties were $230M and $200M. These are documented exchanges, not merely financial associations."
+      },
+      "es": {
+        "title": "8. Los mecanismos van más allá de la detención y la guerra",
+        "body": "**Finanzas:** TARP desembolsó $443.5B y recuperó $425.5B; el costo de financiación elevó el costo neto a $31.1B. BlackRock recibió contratos de gestión de la Fed sin competencia. **Salud:** GAO registró $47.3B en obligaciones de fármacos y tratamientos COVID hasta marzo de 2022, 74% sin competencia; las regalías mundiales anteriores de Tamiflu de Gilead pasaron de $44.6M (2004) a $414.5M (2007). **Políticas:** clima, combustibles fósiles, programas relacionados con aborto, educación, pensiones y vivienda usan distintos mecanismos fiscales y de financiación pública.\n\nPara distinguir influencia de coincidencia, compara los casos penales: el esquema admitido de FirstEnergy incluyó unos $60M vía una entidad sin fines de lucro; ComEd admitió empleos y pagos para allegados políticos. Sus sanciones empresariales separadas fueron $230M y $200M. Son intercambios documentados, no simples asociaciones financieras."
+      },
+      "images": [
+        "old:07-proven-exchanges"
+      ],
+      "links": [
+        {
+          "en": "Federal Reserve",
+          "es": "Reserva Federal",
+          "url": "https://prisonrecords.github.io/Map/political-events/federal-reserve/index.html"
+        },
+        {
+          "en": "Pandemics",
+          "es": "Pandemias",
+          "url": "https://prisonrecords.github.io/Map/political-events/health-emergencies/index.html"
+        },
+        {
+          "en": "Climate, abortion and public programs",
+          "es": "Clima, aborto y programas públicos",
+          "url": "https://prisonrecords.github.io/Map/political-events/policy-finance/index.html"
+        },
+        {
+          "en": "Permanent financial markets",
+          "es": "Mercados financieros permanentes",
+          "url": "https://prisonrecords.github.io/Map/political-events/recurring-finance/index.html"
+        },
+        {
+          "en": "All diagrams",
+          "es": "Todos los gráficos",
+          "url": "https://prisonrecords.github.io/Map/visual-history/index.html"
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "id": "01-origin",
+      "en": {
+        "title": "From sentencing law to a larger prison market",
+        "sub": "U.S. state and federal prisoners under jurisdiction, GAO 1996 review",
+        "lanes": [
+          {
+            "name": "PRISON POPULATION",
+            "steps": [
+              {
+                "big": "329,821",
+                "small": "1980"
+              },
+              {
+                "big": "1,127,132",
+                "small": "1995 • +242%"
+              }
+            ]
+          },
+          {
+            "name": "BUSINESS STRUCTURE",
+            "steps": [
+              {
+                "big": "1977",
+                "small": "Wyoming passes first LLC law"
+              },
+              {
+                "big": "1988",
+                "small": "IRS recognizes partnership tax treatment"
+              },
+              {
+                "big": "1994",
+                "small": "Federal prison construction and sentencing grants"
+              }
+            ]
+          }
+        ],
+        "note": "Two overlapping historical developments; the figures do not establish that LLCs caused prison growth.",
+        "source": "GAO/GGD-97-15 · FTC 64 FR 5808–09 · 1994 crime law / GAO grants review"
+      },
+      "es": {
+        "title": "De las leyes penales a un mercado penitenciario mayor",
+        "sub": "Presos bajo jurisdicción estatal y federal, informe GAO de 1996",
+        "lanes": [
+          {
+            "name": "POBLACIÓN PENITENCIARIA",
+            "steps": [
+              {
+                "big": "329,821",
+                "small": "1980"
+              },
+              {
+                "big": "1,127,132",
+                "small": "1995 • +242%"
+              }
+            ]
+          },
+          {
+            "name": "ESTRUCTURA EMPRESARIAL",
+            "steps": [
+              {
+                "big": "1977",
+                "small": "Primera ley de LLC, Wyoming"
+              },
+              {
+                "big": "1988",
+                "small": "IRS reconoce trato fiscal de sociedad"
+              },
+              {
+                "big": "1994",
+                "small": "Subvenciones federales de prisiones y sentencias"
+              }
+            ]
+          }
+        ],
+        "note": "Dos procesos históricos coincidentes; las cifras no atribuyen el crecimiento a las LLC.",
+        "source": "GAO/GGD-97-15 · FTC 64 FR 5808–09 · ley penal de 1994"
+      }
+    },
+    {
+      "id": "02-two-routes",
+      "en": {
+        "title": "Trump and Landry: two paths from emergency to payment",
+        "sub": "Follow each authority and each recipient; political contributions are separate transactions.",
+        "lanes": [
+          {
+            "name": "FEDERAL · TRUMP",
+            "steps": [
+              {
+                "big": "Jan. 20, 2025",
+                "small": "Border emergency"
+              },
+              {
+                "big": "3 awards",
+                "small": "ICE cites urgency; one source each"
+              },
+              {
+                "big": "$214.21M",
+                "small": "Recorded outlays to CoreCivic / GEO"
+              }
+            ]
+          },
+          {
+            "name": "LOUISIANA · LANDRY",
+            "steps": [
+              {
+                "big": "July–Aug. 2025",
+                "small": "Camp J emergency and renewal"
+              },
+              {
+                "big": "24-day-old LLC",
+                "small": "ICE 47 agreement signed Aug. 29"
+              },
+              {
+                "big": "$15.43M",
+                "small": "Ten state payment postings"
+              }
+            ]
+          }
+        ],
+        "note": "Separate political records: $1M inaugural committee + $5.628M GEO affiliates to MAGA Inc.; $39,500 LaSalle-company gifts to Landry's campaign (2021–25). No payment to either official personally shown here.",
+        "source": "Proclamation 10886 · JML 25-084/094 · signed CEA · USAspending · Louisiana Checkbook · FEC / LA Ethics"
+      },
+      "es": {
+        "title": "Trump y Landry: dos vías de emergencia a pago",
+        "sub": "Sigue la autoridad y el destinatario; las aportaciones políticas son operaciones separadas.",
+        "lanes": [
+          {
+            "name": "FEDERAL · TRUMP",
+            "steps": [
+              {
+                "big": "20 ene 2025",
+                "small": "Emergencia fronteriza"
+              },
+              {
+                "big": "3 contratos",
+                "small": "Urgencia: un proveedor invitado por contrato"
+              },
+              {
+                "big": "$214.21M",
+                "small": "Desembolsos a CoreCivic / GEO"
+              }
+            ]
+          },
+          {
+            "name": "LUISIANA · LANDRY",
+            "steps": [
+              {
+                "big": "Jul–ago 2025",
+                "small": "Emergencia de Camp J y prórroga"
+              },
+              {
+                "big": "LLC de 24 días",
+                "small": "Acuerdo ICE 47 del 29 ago"
+              },
+              {
+                "big": "$15.43M",
+                "small": "Diez registros de pago estatal"
+              }
+            ]
+          }
+        ],
+        "note": "Registros políticos separados: $1M al comité inaugural + $5.628M de filiales GEO a MAGA Inc.; $39,500 de empresas LaSalle a la campaña de Landry (2021–25). No son pagos personales.",
+        "source": "Proclamación 10886 · JML 25-084/094 · acuerdo · USAspending · Louisiana Checkbook · FEC / ética"
+      }
+    },
+    {
+      "id": "03-company-books",
+      "en": {
+        "title": "One public payment. Several company accounts.",
+        "sub": "Tallulah shows why tracing the named contractor alone is not enough.",
+        "lanes": [
+          {
+            "name": "SAME THREE OWNERS • AUDITOR, 2001",
+            "steps": [
+              {
+                "big": "TADA",
+                "small": "Facility operator"
+              },
+              {
+                "big": "FBA",
+                "small": "Property company"
+              },
+              {
+                "big": "Frostline",
+                "small": "Telephone service"
+              }
+            ]
+          },
+          {
+            "name": "DOCUMENTED OWNER RECEIPTS • DIFFERENT PERIODS",
+            "steps": [
+              {
+                "big": "$7.03M",
+                "small": "Dividends • Aug 1996–Apr 2001"
+              },
+              {
+                "big": "$1.71M",
+                "small": "Salaries • 1995–98"
+              },
+              {
+                "big": "$8.74M",
+                "small": "Combined owner receipts"
+              }
+            ]
+          }
+        ],
+        "note": "Separate companies can share owners. The auditor traced these distributions; assigning every dollar to a particular contract requires the underlying books.",
+        "source": "Louisiana Legislative Auditor, Tallulah Correctional Center for Youth, May 16, 2001, pp. 1–3"
+      },
+      "es": {
+        "title": "Un pago público. Varias cuentas empresariales.",
+        "sub": "Tallulah muestra por qué no basta con identificar al contratista.",
+        "lanes": [
+          {
+            "name": "MISMOS TRES DUEÑOS • AUDITORÍA 2001",
+            "steps": [
+              {
+                "big": "TADA",
+                "small": "Operadora del centro"
+              },
+              {
+                "big": "FBA",
+                "small": "Empresa inmobiliaria"
+              },
+              {
+                "big": "Frostline",
+                "small": "Servicio telefónico"
+              }
+            ]
+          },
+          {
+            "name": "PAGOS A DUEÑOS • PERIODOS DISTINTOS",
+            "steps": [
+              {
+                "big": "$7.03M",
+                "small": "Dividendos • ago 1996–abr 2001"
+              },
+              {
+                "big": "$1.71M",
+                "small": "Salarios • 1995–98"
+              },
+              {
+                "big": "$8.74M",
+                "small": "Total combinado"
+              }
+            ]
+          }
+        ],
+        "note": "Varias empresas pueden compartir dueños. El auditor documentó estos ingresos; atribuir cada dólar a un contrato requiere los libros subyacentes.",
+        "source": "Auditor Legislativo de Luisiana, Tallulah, 16 mayo 2001, pp. 1–3"
+      }
+    },
+    {
+      "id": "04-oversight",
+      "en": {
+        "title": "A payment is visible. Its final distribution may not be.",
+        "sub": "What the Camp 57 records provide, and what the agreement requires.",
+        "lanes": [
+          {
+            "name": "DOCUMENTED",
+            "steps": [
+              {
+                "big": "Authority",
+                "small": "Emergency orders and signed agreement"
+              },
+              {
+                "big": "$15.43M",
+                "small": "Ten payment postings identify ICE 47"
+              }
+            ]
+          },
+          {
+            "name": "MISSING FROM DEC. 7 RETURN",
+            "steps": [
+              {
+                "big": "Invoices",
+                "small": "Itemized bills supporting those postings"
+              },
+              {
+                "big": "Final recipients",
+                "small": "Vendor accounts, costs and distributions"
+              }
+            ]
+          }
+        ],
+        "note": "An audit finding is not a recovery. Louisiana's Aug. 2018 hearing: no funding cuts recommended for the three cases presented.",
+        "source": "Camp 57 CEA · Dec. 7, 2026 records-return inventory · LAAC Aug. 30, 2018 minutes"
+      },
+      "es": {
+        "title": "El pago es visible. Su distribución final puede no serlo.",
+        "sub": "Lo que muestran los registros de Camp 57 y lo que exige el acuerdo.",
+        "lanes": [
+          {
+            "name": "DOCUMENTADO",
+            "steps": [
+              {
+                "big": "Autoridad",
+                "small": "Órdenes y acuerdo de emergencia firmados"
+              },
+              {
+                "big": "$15.43M",
+                "small": "Diez registros identifican a ICE 47"
+              }
+            ]
+          },
+          {
+            "name": "FALTANTE EN ENTREGA DEL 7 DIC",
+            "steps": [
+              {
+                "big": "Facturas",
+                "small": "Justificantes detallados de esos pagos"
+              },
+              {
+                "big": "Destino final",
+                "small": "Cuentas de proveedores, costos y distribuciones"
+              }
+            ]
+          }
+        ],
+        "note": "Un hallazgo no equivale a recuperación. Audiencia de Luisiana, agosto 2018: no se recomendó retirar fondos en los tres casos presentados.",
+        "source": "Acuerdo Camp 57 · inventario 7 dic 2026 · acta LAAC 30 ago 2018"
+      }
+    },
+    {
+      "id": "05-war",
+      "en": {
+        "title": "Iraq and Iran: oil policy before war, financial control after",
+        "sub": "Compare dated objectives, decisions and commercial consequences.",
+        "lanes": [
+          {
+            "name": "IRAQ · BUSH ADMINISTRATION",
+            "steps": [
+              {
+                "big": "Nov. 2001",
+                "small": "Planning notes propose provisional control of oil proceeds"
+              },
+              {
+                "big": "Nov. 2002",
+                "small": "$1.9M KBR planning order outside contract scope"
+              },
+              {
+                "big": "2003–04",
+                "small": "CPA controls DFI spending; $1.4B allocated to additional oil-restoration orders"
+              }
+            ]
+          },
+          {
+            "name": "IRAN · TRUMP ADMINISTRATION",
+            "steps": [
+              {
+                "big": "Feb. 2025",
+                "small": "NSPM-2 directs effort to reduce oil exports to zero"
+              },
+              {
+                "big": "2026",
+                "small": "Military campaign; $46.6B cost estimate through Sept. 30"
+              },
+              {
+                "big": "July 2026",
+                "small": "Specified wind-down payments must enter blocked U.S. accounts"
+              }
+            ]
+          }
+        ],
+        "note": "Iraq: $20.8B Halliburton Iraq revenue (2003–06), $501M operating income. On July 27, 2026, Trump claimed Venezuela had covered its intervention costs many times over and predicted the same for Iran; not an audited result.",
+        "source": "Rumsfeld Nov. 27 notes · GAO-04-605 · SIGIR · NSPM-2 · State OIG · OFAC GL X1 · company filings · DCPD-202600492"
+      },
+      "es": {
+        "title": "Irak e Irán: política petrolera antes, control financiero después",
+        "sub": "Compara objetivos, decisiones y consecuencias comerciales fechadas.",
+        "lanes": [
+          {
+            "name": "IRAK · GOBIERNO BUSH",
+            "steps": [
+              {
+                "big": "Nov. 2001",
+                "small": "Notas proponen control provisional de ingresos petroleros"
+              },
+              {
+                "big": "Nov. 2002",
+                "small": "$1.9M a KBR por planificación fuera del alcance contractual"
+              },
+              {
+                "big": "2003–04",
+                "small": "CPA dirige gasto DFI; $1.4B asignados a órdenes adicionales de restauración"
+              }
+            ]
+          },
+          {
+            "name": "IRÁN · GOBIERNO TRUMP",
+            "steps": [
+              {
+                "big": "Feb. 2025",
+                "small": "NSPM-2 busca reducir exportaciones petroleras a cero"
+              },
+              {
+                "big": "2026",
+                "small": "Campaña militar; costo estimado $46.6B hasta 30 sep"
+              },
+              {
+                "big": "Jul. 2026",
+                "small": "Ciertos pagos de cierre deben ir a cuentas bloqueadas en EE. UU."
+              }
+            ]
+          }
+        ],
+        "note": "Irak: $20.8B de ingresos de Halliburton (2003–06), $501M de resultado operativo. El 27 jul. 2026 Trump afirmó que Venezuela había cubierto muchas veces el costo de la intervención y predijo lo mismo para Irán; no es un resultado auditado.",
+        "source": "Notas Rumsfeld 27 nov · GAO-04-605 · SIGIR · NSPM-2 · State OIG · OFAC GL X1 · informes empresariales · DCPD-202600492"
+      }
+    },
+    {
+      "id": "06-regime-change",
+      "en": {
+        "title": "Libya and Venezuela: who controls the proceeds?",
+        "sub": "Political transitions changed access to sovereign money and commercial oil markets.",
+        "lanes": [
+          {
+            "name": "LIBYA · 2011",
+            "steps": [
+              {
+                "big": "April",
+                "small": "Treasury license names Qatar Petroleum and Vitol"
+              },
+              {
+                "big": "Transition",
+                "small": "Gaddafi's government falls"
+              },
+              {
+                "big": ">$30B",
+                "small": "Libyan assets unblocked in December"
+              }
+            ]
+          },
+          {
+            "name": "VENEZUELA · 2026",
+            "steps": [
+              {
+                "big": "January",
+                "small": "Maduro removed; EO 14373 protects designated proceeds"
+              },
+              {
+                "big": "Licenses",
+                "small": "OFAC permits selected oil-sector activity"
+              },
+              {
+                "big": "$130.42M",
+                "small": "Vendor debits net of three flagged returns, per archived report"
+              }
+            ]
+          }
+        ],
+        "note": "Both countries' sovereign property remains distinct from U.S. government funds. A November 2026 Senate inquiry asks about Vitol's selection; the reported advance discussion was denied.",
+        "source": "Treasury Libya license 5 / GL 11 · EO 14373 · archived custody report, figs. 23 & 25 · Hassan letter"
+      },
+      "es": {
+        "title": "Libia y Venezuela: ¿quién controla los ingresos?",
+        "sub": "Los cambios de gobierno alteraron el acceso a activos soberanos y mercados petroleros.",
+        "lanes": [
+          {
+            "name": "LIBIA · 2011",
+            "steps": [
+              {
+                "big": "Abril",
+                "small": "Licencia del Tesoro nombra Qatar Petroleum y Vitol"
+              },
+              {
+                "big": "Transición",
+                "small": "Cae el gobierno de Gadafi"
+              },
+              {
+                "big": ">$30B",
+                "small": "Activos libios desbloqueados en diciembre"
+              }
+            ]
+          },
+          {
+            "name": "VENEZUELA · 2026",
+            "steps": [
+              {
+                "big": "Enero",
+                "small": "Remoción de Maduro; EO 14373 protege ingresos designados"
+              },
+              {
+                "big": "Licencias",
+                "small": "OFAC permite ciertas actividades petroleras"
+              },
+              {
+                "big": "$130.42M",
+                "small": "Débitos a proveedores sin tres devoluciones marcadas, según informe archivado"
+              }
+            ]
+          }
+        ],
+        "note": "Los activos soberanos son distintos de los fondos de EE. UU. Una consulta del Senado de noviembre 2026 pide registros de selección de Vitol; se negó la conversación previa señalada.",
+        "source": "Tesoro Libia licencias 5 / 11 · EO 14373 · informe de custodia archivado, figs. 23 y 25 · carta Hassan"
+      }
+    }
+  ]
+}

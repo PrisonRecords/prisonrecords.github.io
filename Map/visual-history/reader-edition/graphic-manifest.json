@@ -1,0 +1,98 @@
+[
+  {
+    "id": "01-origin",
+    "lang": "en",
+    "file": "01-origin-en.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 76111
+  },
+  {
+    "id": "01-origin",
+    "lang": "es",
+    "file": "01-origin-es.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 74151
+  },
+  {
+    "id": "02-two-routes",
+    "lang": "en",
+    "file": "02-two-routes-en.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 101155
+  },
+  {
+    "id": "02-two-routes",
+    "lang": "es",
+    "file": "02-two-routes-es.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 100583
+  },
+  {
+    "id": "03-company-books",
+    "lang": "en",
+    "file": "03-company-books-en.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 85154
+  },
+  {
+    "id": "03-company-books",
+    "lang": "es",
+    "file": "03-company-books-es.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 78190
+  },
+  {
+    "id": "04-oversight",
+    "lang": "en",
+    "file": "04-oversight-en.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 78067
+  },
+  {
+    "id": "04-oversight",
+    "lang": "es",
+    "file": "04-oversight-es.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 81721
+  },
+  {
+    "id": "05-war",
+    "lang": "en",
+    "file": "05-war-en.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 118313
+  },
+  {
+    "id": "05-war",
+    "lang": "es",
+    "file": "05-war-es.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 115274
+  },
+  {
+    "id": "06-regime-change",
+    "lang": "en",
+    "file": "06-regime-change-en.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 103813
+  },
+  {
+    "id": "06-regime-change",
+    "lang": "es",
+    "file": "06-regime-change-es.png",
+    "width": 1600,
+    "height": 900,
+    "bytes": 107878
+  }
+]
