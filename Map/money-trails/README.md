@@ -6,7 +6,7 @@
 
 ## What to count
 
-Each of the 12 comparisons names its own unit. An employee, an order and a court case can overlap. The 106 political cases and 61 war companion titles in crosswalk.csv form an index. Links identify useful comparisons, without labeling every event as misconduct. The two language editions describe the same underlying records.
+Each of the 12 comparisons names its own unit. An employee, an order and a court case can overlap. The 106 political cases and 65 war companion titles in crosswalk.csv form an index. Links identify useful comparisons, without labeling every event as misconduct. The two language editions describe the same underlying records.
 
 ## Verify
 

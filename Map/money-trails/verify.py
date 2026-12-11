@@ -60,8 +60,8 @@ cases=rows('summaries.csv');refs=rows('sources.csv');links=rows('source_links.cs
 ids={c['id'] for c in cases}
 check('new unique IDs',len(ids),48)
 check('all summary bodies below 2000 characters',all(0<len(c['title']+'\n\n'+c['text'])<=1999 for c in cases),True)
-check('legacy screens',Counter(c['series'] for c in idx),Counter({'EVT':106,'W':61}))
-check('unique legacy titles by key',len(set(x['key'] for x in idx)),167)
+check('legacy screens',Counter(c['series'] for c in idx),Counter({'EVT':106,'W':65}))
+check('unique legacy titles by key',len(set(x['key'] for x in idx)),171)
 check('entries with sources',{x['id'] for x in links}==ids,True)
 check('valid joins',{x['source'] for x in links}=={x['source'] for x in refs},True)
 check('unique pairs',len(set((x['source'],x['id']) for x in links)),len(links))
@@ -69,3 +69,11 @@ check('locator set',all(x['url'].startswith('https://') for x in refs),True)
 check('group links',all(set(x['ids'].split())<=ids for x in rows('comparisons.csv')),True)
 check('review queue',set(c['id'] for c in cases if c['action'] in ['PURSUE','MONITOR'])=={x['id'] for x in rows('queue.csv')},True)
 print(len(links),'citations across',len(refs),'source identifiers')
+
+expected_war = {'W62':'L03','W63':'L03','W64':'F03','W65':'L04'}
+for k, target in expected_war.items():
+    record = next(x for x in idx if x['key'] == k)
+    check(k+' comparison', record['linked'], target)
+    for table in ('summaries.csv','claims.csv'):
+        line = next(x for x in rows(table) if x['id']==target)
+        check(k+' reverse link in '+table, line['related'].split().count(k), 1)
