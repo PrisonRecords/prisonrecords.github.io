@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1",
-  "built_at_utc": "2026-12-10T20:54:38.878248+00:00",
-  "git_commit": "bccbe1e5a47e219e58fdded41654fb19d431be57",
-  "git_tree": "566b6cefcc246db9639994e325a75fcc2354172a",
+  "built_at_utc": "2026-12-11T03:16:59.263586+00:00",
+  "git_commit": "6af0309fcc0ecdeb40852b12bbf013edacb37304",
+  "git_tree": "a1949fa339bf99bd40e32bce3446770bc161fa00",
   "git_identity_source": "supplied_snapshot_identity",
   "input_requirement": "all_listed_inputs",
   "scope": "Current map, ledger, question register and listed election/COVID and supplemental war/WTC/Iran receipt registers and cross-case money trails",
   "identity_rule": "Original dataset IDs retained; no name-based entity merging",
   "money_rule": "Original ledger basis retained; no combined spending or profit total",
   "database_filename": "prison-records.sqlite",
-  "database_sha256": "d15b4f7422f9f8d8c7cd7adac87f84c29ef481c40d51617611d5914d1c5d7534",
+  "database_sha256": "fabf720dfe87dfa8c4677daa4e93e6d7c7a377fae9bb66bebf094e64bad34f4a",
   "database_bytes": 73465856,
   "counts": {
     "datasets": 21,
@@ -51,9 +51,9 @@
         "source_title",
         "related"
       ],
-      "sha256": "b6f6435063697e2b1fa1512e8c1bf4fb0f78a6b02e562cdd0b404189b76ec976",
-      "git_blob_sha1": "c365ab672585b71342a447bae0499c252dc1fe36",
-      "bytes": 73891,
+      "sha256": "071d84fb0778908b5522506e3eac7cc8251f456bb09936924e3b0832079f703b",
+      "git_blob_sha1": "a31d2af9534a2beb7210c67a5bb914a1fe165a47",
+      "bytes": 73907,
       "row_count": 48
     },
     {
