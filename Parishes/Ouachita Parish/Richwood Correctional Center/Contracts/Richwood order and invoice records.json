@@ -1,0 +1,30 @@
+{
+  "fields": {
+    "parent_igsa": "70CDCR25DIG000024",
+    "town_uei": "R8VKAY22YH88",
+    "billing_document": "Attachment 6",
+    "funding_level": "Individual annual task order",
+    "amended_period": "2025-09-24/2030-09-23"
+  },
+  "source_pages": [
+    {
+      "title": "ICE · Richwood IGSA, pp. 1–3",
+      "url": "https://www.ice.gov/doclib/foia/detFacContracts/rfp2025_AOR_NOL_RichwoodLA.pdf#page=3"
+    },
+    {
+      "title": "P00001, p. 2",
+      "url": "https://raw.githubusercontent.com/RelevantResearch/param-reporting/main/contracts/RWCCMLA_2026-05-08%28a%29.pdf#page=2"
+    },
+    {
+      "title": "P00002, p. 2",
+      "url": "https://raw.githubusercontent.com/RelevantResearch/param-reporting/main/contracts/RWCCMLA_2026-05-08%28b%29.pdf#page=2"
+    }
+  ],
+  "checked": "2026-12-11",
+  "open_records": [
+    "funded annual task order",
+    "accepted invoice and support",
+    "federal disbursement",
+    "town receipt and operator remittance"
+  ]
+}

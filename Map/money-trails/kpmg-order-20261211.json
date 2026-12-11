@@ -1,0 +1,166 @@
+{
+  "award_id": "CONT_AWD_19AQMM26F0357_1900_GS00F275CA_4732",
+  "retrieved": "2026-12-11",
+  "award_url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_19AQMM26F0357_1900_GS00F275CA_4732/",
+  "foreign_funding": "NOT APPLICABLE",
+  "total_outlay": null,
+  "total_obligation": 14943857.0,
+  "queries": {
+    "trans": {
+      "method": "POST",
+      "url": "https://api.usaspending.gov/api/v2/transactions/",
+      "body": {
+        "award_id": "CONT_AWD_19AQMM26F0357_1900_GS00F275CA_4732",
+        "page": 1,
+        "limit": 100,
+        "sort": "action_date",
+        "order": "asc"
+      },
+      "rows": [
+        {
+          "id": "CONT_TX_1900_4732_19AQMM26F0357_0_GS00F275CA_0",
+          "type": "C",
+          "type_description": "DELIVERY ORDER",
+          "action_date": "2026-04-10",
+          "action_type": null,
+          "action_type_description": null,
+          "modification_number": "0",
+          "description": "VENEZUELA NATURAL RESOURCES REVENUE TRANSPARENCY MECHANISM",
+          "federal_action_obligation": 5000000.0,
+          "face_value_loan_guarantee": 0.0,
+          "original_loan_subsidy_cost": 0.0
+        },
+        {
+          "id": "CONT_TX_1900_4732_19AQMM26F0357_P00001_GS00F275CA_0",
+          "type": "C",
+          "type_description": "DELIVERY ORDER",
+          "action_date": "2026-05-11",
+          "action_type": "M",
+          "action_type_description": "OTHER ADMINISTRATIVE ACTION",
+          "modification_number": "P00001",
+          "description": "VENEZUELA RESOURCES TRANSPARENCY CONTRACT",
+          "federal_action_obligation": 0.0,
+          "face_value_loan_guarantee": 0.0,
+          "original_loan_subsidy_cost": 0.0
+        },
+        {
+          "id": "CONT_TX_1900_4732_19AQMM26F0357_P00002_GS00F275CA_0",
+          "type": "C",
+          "type_description": "DELIVERY ORDER",
+          "action_date": "2026-06-07",
+          "action_type": "M",
+          "action_type_description": "OTHER ADMINISTRATIVE ACTION",
+          "modification_number": "P00002",
+          "description": "VENEZUELA RESOURCES TRANSPARENCY CONTRACT",
+          "federal_action_obligation": 0.0,
+          "face_value_loan_guarantee": 0.0,
+          "original_loan_subsidy_cost": 0.0
+        },
+        {
+          "id": "CONT_TX_1900_4732_19AQMM26F0357_P00003_GS00F275CA_0",
+          "type": "C",
+          "type_description": "DELIVERY ORDER",
+          "action_date": "2026-07-09",
+          "action_type": "M",
+          "action_type_description": "OTHER ADMINISTRATIVE ACTION",
+          "modification_number": "P00003",
+          "description": "VENEZUELA RESOURCES TRANSPARENCY CONTRACT. INCREMENTAL FUNDING ONLY ACTION.",
+          "federal_action_obligation": 9943857.0,
+          "face_value_loan_guarantee": 0.0,
+          "original_loan_subsidy_cost": 0.0
+        },
+        {
+          "id": "CONT_TX_1900_4732_19AQMM26F0357_P00004_GS00F275CA_0",
+          "type": "C",
+          "type_description": "DELIVERY ORDER",
+          "action_date": "2026-09-18",
+          "action_type": "M",
+          "action_type_description": "OTHER ADMINISTRATIVE ACTION",
+          "modification_number": "P00004",
+          "description": "VENEZUELA RESOURCES TRANSPARENCY CONTRACT. ADMINISTRATIVE ACTION TO REALIGN FUNDS.",
+          "federal_action_obligation": 0.0,
+          "face_value_loan_guarantee": 0.0,
+          "original_loan_subsidy_cost": 0.0
+        }
+      ]
+    },
+    "accounts": {
+      "method": "POST",
+      "url": "https://api.usaspending.gov/api/v2/awards/accounts/",
+      "body": {
+        "award_id": "CONT_AWD_19AQMM26F0357_1900_GS00F275CA_4732",
+        "page": 1,
+        "limit": 100
+      },
+      "rows": [
+        {
+          "total_transaction_obligated_amount": 14943857.0,
+          "federal_account": "072-1037",
+          "account_title": "Economic Support Fund, Funds Appropriated to the President",
+          "funding_agency_abbreviation": "DOS",
+          "funding_agency_name": "Department of State",
+          "funding_agency_id": 315,
+          "funding_toptier_agency_id": 21,
+          "funding_agency_slug": "department-of-state"
+        }
+      ]
+    },
+    "funding": {
+      "method": "POST",
+      "url": "https://api.usaspending.gov/api/v2/awards/funding/",
+      "body": {
+        "award_id": "CONT_AWD_19AQMM26F0357_1900_GS00F275CA_4732",
+        "page": 1,
+        "limit": 100
+      },
+      "rows": [
+        {
+          "transaction_obligated_amount": 9943857.0,
+          "gross_outlay_amount": null,
+          "disaster_emergency_fund_code": "Q",
+          "federal_account": "072-1037",
+          "account_title": "Economic Support Fund, Funds Appropriated to the President",
+          "funding_agency_name": "Department of State",
+          "funding_agency_id": 315,
+          "funding_toptier_agency_id": 21,
+          "awarding_agency_name": "Department of State",
+          "awarding_agency_id": 315,
+          "awarding_toptier_agency_id": 21,
+          "object_class": "25.1",
+          "object_class_name": "Advisory and assistance services",
+          "program_activity_code": null,
+          "program_activity_name": null,
+          "reporting_fiscal_year": 2026,
+          "reporting_fiscal_quarter": 4,
+          "reporting_fiscal_month": 12,
+          "is_quarterly_submission": false,
+          "awarding_agency_slug": "department-of-state",
+          "funding_agency_slug": "department-of-state"
+        },
+        {
+          "transaction_obligated_amount": 5000000.0,
+          "gross_outlay_amount": null,
+          "disaster_emergency_fund_code": "Q",
+          "federal_account": "072-1037",
+          "account_title": "Economic Support Fund, Funds Appropriated to the President",
+          "funding_agency_name": "Department of State",
+          "funding_agency_id": 315,
+          "funding_toptier_agency_id": 21,
+          "awarding_agency_name": "Department of State",
+          "awarding_agency_id": 315,
+          "awarding_toptier_agency_id": 21,
+          "object_class": "25.1",
+          "object_class_name": "Advisory and assistance services",
+          "program_activity_code": null,
+          "program_activity_name": null,
+          "reporting_fiscal_year": 2026,
+          "reporting_fiscal_quarter": 3,
+          "reporting_fiscal_month": 7,
+          "is_quarterly_submission": false,
+          "awarding_agency_slug": "department-of-state",
+          "funding_agency_slug": "department-of-state"
+        }
+      ]
+    }
+  }
+}

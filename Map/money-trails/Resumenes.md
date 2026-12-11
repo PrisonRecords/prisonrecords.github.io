@@ -196,6 +196,10 @@ El tribunal suspendió la venta del buque y señaló que, según tenía entendid
 
 La Comisión del 11-S no encontró pruebas de que Irán o Hezbolá conocieran los planes de los atentados.
 
+Actualización del 11 de diciembre. En el escrito 26 del caso Skipper, los acreedores citaron el proceso Hoglan. Un escrito del 2 de diciembre en el caso separado del Bella 1 cita el mismo proceso de Nueva York y reclama parte del producto neto de la venta de ese buque. Justicia informó que vendió el Bella 1 a GMS por 9,1 millones de dólares. Para el Skipper, la regla federal G dispone que el producto sustituya al bien en una cuenta estadounidense que devengue intereses. Queda por verificar el cierre, depósito y reparto del Skipper.
+
+[Skipper · creditor filing, ECF 26 pp. 2–3](https://storage.courtlistener.com/recap/gov.uscourts.dcd.289846/gov.uscourts.dcd.289846.26.0.pdf#page=2) · [Bella 1 · U.S. filing, ECF 39 pp. 3–5](https://storage.courtlistener.com/recap/gov.uscourts.dcd.290660/gov.uscourts.dcd.290660.39.0.pdf#page=3) · [Bella 1 · creditor claim, ECF 50 p. 1](https://storage.courtlistener.com/recap/gov.uscourts.dcd.290660/gov.uscourts.dcd.290660.50.0.pdf#page=1) · [Supplemental Rule G(7)(b)(iv) · sale proceeds](https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-app-federalru-dup1-ruleG.htm)
+
 **Documento para verificar** — Localizar en la causa 26-cv-00697 del Distrito de Columbia o en su continuación la liquidación de la venta, la cuenta de custodia y las órdenes de distribución.
 
 [D.D.C. Skipper · amended opinion, ECF 75, pp. 2–3, 8](https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2026cv00697/289846/75/) · [DOJ · Skipper complaint, Feb 27, 2026](https://www.justice.gov/usao-dc/pr/united-states-seeks-forfeiture-oil-tanker-and-18m-barrels-crude-oil-supported-iran-and) · [9/11 Commission · §7.3, Iran](https://www.9-11commission.gov/report/911Report_Ch7.htm)
@@ -521,6 +525,10 @@ El 10 de abril de 2026 se registró un cargo de $18,175,707 a favor de KPMG LLP.
 El registro federal indica $14,943,857 comprometidos, $17,933,602.34 por el período base y las opciones ejercidas, y hasta $84,384,634.38 con todas las opciones. El cargo supera la segunda cifra en $242,104.66. Son conceptos y fechas de corte distintos. La diferencia exige conciliación y por sí sola no demuestra un sobrepago.
 
 Estado y el Tesoro autorizan los desembolsos. Citibank revisaba los pagos que tramitaba antes de que KPMG se incorporara como asesora en abril. KPMG revisó después operaciones anteriores. El cargo de $155,000 a favor de BDO del 25 de agosto corresponde a servicios de aseguramiento limitado de mayo y junio. Falta identificar al revisor del pago de abril. No hay prueba de que KPMG aprobara su propia factura.
+
+Actualización del 11 de diciembre. La cuenta federal 072-1037, Fondo de Apoyo Económico, respaldó la orden. Estado comprometió 5 millones de dólares el 10 de abril, 13.175.707 menos que el débito de custodia de ese día. El 9 de julio añadió 9.943.857 dólares. La reasignación del 18 de septiembre añadió cero. Los dos renglones de financiación dejan el desembolso bruto en blanco. La justificación de Estado atribuye a Venezuela el costo final. El registro contractual marca la financiación extranjera como «no aplicable». Un comprobante de reembolso o abono conectaría el compromiso con el débito.
+
+[USAspending · five transactions and funding accounts, with replay queries](https://prisonrecords.github.io/Map/money-trails/kpmg-order-20261211.json) · [State · sole-source justification §5](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/cbcb8d769f0e4b35874ecc9d2cbbd229/download)
 
 **Documento para verificar** — Cruzar la orden y sus modificaciones con la factura, las horas, la aprobación y cualquier registro de abstención, junto con los documentos solicitados a Citi para el 15 de diciembre.
 

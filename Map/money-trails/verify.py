@@ -77,3 +77,13 @@ for k, target in expected_war.items():
     for table in ('summaries.csv','claims.csv'):
         line = next(x for x in rows(table) if x['id']==target)
         check(k+' reverse link in '+table, line['related'].split().count(k), 1)
+
+with open('kpmg-order-20261211.json', encoding='utf8') as source:
+    import json
+    order = json.load(source)
+actions = order['queries']['trans']['rows']
+check('V04 original federal obligation', actions[0]['federal_action_obligation'], 5000000)
+check('V04 five actions total', (len(actions),sum(x['federal_action_obligation'] for x in actions)), (5,14943857))
+check('V04 original debit and obligation difference', 18175707-actions[0]['federal_action_obligation'], 13175707)
+check('V04 attributed federal account', order['queries']['accounts']['rows'][0]['federal_account'], '072-1037')
+check('V04 two funding rows leave gross outlay blank', [x['gross_outlay_amount'] for x in order['queries']['funding']['rows']], [None,None])

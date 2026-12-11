@@ -6,6 +6,38 @@ Stanley Woodward had authority over Antitrust personnel before the December 9 su
 
 
 
+## December 11 · Settlement and licensing records
+
+### DOJ-C075 · Four letters ask where the $300 million was booked
+
+Senate appropriators identify NPS Donations as the destination of the first TikTok settlement installment. They ask DOJ, Treasury, Interior and TikTok for transfer instructions, dates, account identifiers and authorization, with replies requested by December 21. The signed September 20 Woodward memo discusses settlement payments to agencies with gift authority. The letters identify parties who can supply an account posting. The date of receipt, donor code and ultimate vendor payments require the underlying ledger.
+
+December 11 letters, requests on pp. 1–2 · September 20 memo pp. 3–4 · August agreement · [Senate appropriators to DOJ](https://www.appropriations.senate.gov/imo/media/doc/letter_to_doj_re_tiktok_settlement.pdf) · [Senate appropriators to Treasury](https://www.appropriations.senate.gov/imo/media/doc/letter_to_treasury_re_tiktok_settlement.pdf) · [Senate appropriators to Interior](https://www.appropriations.senate.gov/imo/media/doc/letter_to_doi_re_tiktok_settlement.pdf) · [Senate appropriators to TikTok](https://www.appropriations.senate.gov/imo/media/doc/letter_to_tiktok_on_settlement_and_nps_donation_account.pdf) · [Woodward · September 20 settlement memorandum](https://reason.com/wp-content/uploads/2026/12/Woodward-memo-9-20-26.pdf) · [Signed TikTok agreement · payment terms](https://www.justice.gov/sites/default/files/2026-10/settlement_scan.pdf)
+
+### DOJ-C076 · September receipts reconcile to the cent
+
+Treasury shows $394,915,243.41 collected through August in NPS Donations subaccount 001. September added $345,721,287.20, bringing the year to $740,636,530.61. October and November collections were $1,115,020.01 and $2,237,093.92. Interest is reported separately in subaccount 002. Amounts are shown here as receipt magnitudes. Treasury displays these offsetting receipts with minus signs. The monthly table has no payer field. Conditional on a full $300 million September posting to 001, other September collections would be $45,721,287.20.
+
+Distributed Offsetting Receipts by Department, August p. 16, September p. 17, October p. 11 and November p. 12 · 014 X 8037, 001 · [Treasury · distributed offsetting receipts 202609](https://fiscaldata.treasury.gov/static-data/published-reports/mts/distributed-offsetting-receipts-by-department-report/DistributedOffsettingReceiptsByDept_202609.pdf) · [Treasury · distributed offsetting receipts 202608](https://fiscaldata.treasury.gov/static-data/published-reports/mts/distributed-offsetting-receipts-by-department-report/DistributedOffsettingReceiptsByDept_202608.pdf) · [Treasury · distributed offsetting receipts 202610](https://fiscaldata.treasury.gov/static-data/published-reports/mts/distributed-offsetting-receipts-by-department-report/DistributedOffsettingReceiptsByDept_202610.pdf) · [Treasury · distributed offsetting receipts 202611](https://fiscaldata.treasury.gov/static-data/published-reports/mts/distributed-offsetting-receipts-by-department-report/DistributedOffsettingReceiptsByDept_202611.pdf) · [Senate appropriators to Treasury](https://www.appropriations.senate.gov/imo/media/doc/letter_to_treasury_re_tiktok_settlement.pdf)
+
+### DOJ-C077 · OMB raised the opening balance by $323 million
+
+The second OMB apportionment for account 014-X-8037 increased the brought-forward balance from $200 million to $523 million. Anticipated recoveries of $5 million and anticipated appropriation of $192 million stayed the same. Total resources rose from $397 million to $720 million. An apportionment authorizes budget execution. The reported $323 million change and the September receipt total measure different events. A project payment requires an obligation, invoice and disbursement.
+
+OMB file 11568097, lines 1000, 1061, 1250 and 1920 · December 4 Senate letter · [OMB · October 22 NPS Donations apportionment](https://apportionment-public.max.gov/Fiscal%20Year%202027/Department%20of%20the%20Interior/JSON/FY2027_Agency%3DDOI_Bureau%3DNPS_TAFS%3D014-X-8037_Iteration%3D2_2026-10-22-19.34.json) · [Senators to Interior and OMB on NPS Donations](https://www.merkley.senate.gov/wp-content/uploads/FINAL-Letter-to-Burgum-and-Vought-on-NPS-Donation-in-September-2026.pdf) · [Treasury · distributed offsetting receipts 202609](https://fiscaldata.treasury.gov/static-data/published-reports/mts/distributed-offsetting-receipts-by-department-report/DistributedOffsettingReceiptsByDept_202609.pdf)
+
+### DOJ-C078 · The Mellanox conditions had a six-year review point
+
+China’s competition regulator published a conditional approval with two terms marked confidential. Section VI permits NVIDIA to apply for release after six years and requires compliance until the regulator grants it. In his House interview Teter recalled reporting Israeli engineering staffing, qualified his recollection, and could not identify the other confidential term. NVIDIA’s filing describes a September 2025 preliminary finding under the conditions. The text establishes a review point in 2026. A release decision, final infringement finding or penalty would require a subsequent record.
+
+SAMR April 16 decision §VI and closing paragraphs · Teter pp. 163–165 · 10-Q, China competition risk · [Chinese competition regulator · Mellanox merger conditions](https://www.samr.gov.cn/zt/qhfldzf/art/2020/art_5062ec6932d8429488e4765c83d2d6ea.html) · [House interview of Tim Teter](https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/12/Teter-TI_Redacted.pdf) · [NVIDIA Form 10-Q · Legal proceedings and risk factors](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+
+### DOJ-C079 · Huang proposed retaining title to systems for regional cloud customers
+
+In his written opening statement Huang described a proposal for Vera Rubin systems supplied to regional cloud providers. NVIDIA would retain ownership for their useful life, seek end-user disclosure, and use inspections and location verification. This identifies the specific product, customers and owner in the proposal. Final contracts, inspection results, and the number of systems covered would establish adoption and enforcement.
+
+Written opening statement to House Intelligence, p. 2 · [Huang · House Intelligence opening statement](https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf) · [Associated Press · board pressure and congressional inquiry](https://apnews.com/article/80e060ae08258803638e588ab1c1a921)
+
 ## The open inquiry and the October DOJ memo
 
 ### DOJ-C067 · The directors brought Huang back while their inquiry was open

@@ -476,6 +476,26 @@
     "bella26": [
       "D.D.C. 1:26-cv-00992 · entry 16",
       "https://dockets.justia.com/docket/district-of-columbia/dcdce/1%3A2026cv00992/290660"
+    ],
+    "bellaus": [
+      "Bella 1 · U.S. filing, ECF 39 pp. 3–5",
+      "https://storage.courtlistener.com/recap/gov.uscourts.dcd.290660/gov.uscourts.dcd.290660.39.0.pdf#page=3"
+    ],
+    "bellacred": [
+      "Bella 1 · creditor claim, ECF 50 p. 1",
+      "https://storage.courtlistener.com/recap/gov.uscourts.dcd.290660/gov.uscourts.dcd.290660.50.0.pdf#page=1"
+    ],
+    "bellaresale": [
+      "Maritime Executive · reported resale",
+      "https://maritime-executive.com/article/russian-owner-of-notorious-tanker-challenge-us-sale-as-it-reaches-scrappers"
+    ],
+    "bellabuyer": [
+      "The Business Standard · purchaser interview",
+      "https://www.tbsnews.net/bangladesh/court/russian-tanker-sanctioned-sold-us-arrested-ctg-port-over-ownership-dispute-1608466"
+    ],
+    "skipper26": [
+      "Skipper · creditor filing, ECF 26 pp. 2–3",
+      "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289846/gov.uscourts.dcd.289846.26.0.pdf#page=2"
     ]
   },
   "records": [
@@ -1214,12 +1234,17 @@
     {
       "date": "2026-12-10",
       "title": "The Bella 1 had different operating, management and ownership companies",
-      "text": "Treasury cites crew interviews identifying Moldova’s Zolos Shipping as operator. It says Singapore’s Equus Mare helped manage the ship and Russia’s Burevestmarin took ownership in December 2025. The same vessel number, 9230880, appears in the September 3 amended U.S. forfeiture docket alongside $9,940 in currency. The docket entry identifies property sought. It provides no sale price for oil or evidence connecting the vessel to the separate Hong Kong payer in record 59.",
+      "text": "Treasury cites crew interviews identifying Moldova’s Zolos Shipping as operator. It says Singapore’s Equus Mare helped manage the ship and Russia’s Burevestmarin took ownership in December 2025. The same vessel number, 9230880, appears in the September 3 amended U.S. forfeiture docket alongside $9,940 in currency. The docket entry identifies property sought. It provides no sale price for oil or evidence connecting the vessel to the separate Hong Kong payer in record 59. In a November 6 filing the U.S. reported a $9.1 million sale of Bella 1 to GMS and about $9 million subsequently spent by GMS preparing the vessel. Maritime Executive reported an October resale price of $20,763,062.25. The Business Standard identified Bangladesh’s PHP Ship Breaking and Recycling Industry as purchaser. On December 2 a creditor claimed part of the net U.S. proceeds under the same New York Hoglan judgment proceeding cited by Skipper claimants. The second sale price is gross. The court filing records a claim to the U.S. proceeds. A distribution order and bank records would identify payments to creditors.",
       "titulo": "El Bella 1 tenía distintas empresas de operación, gestión y propiedad",
-      "es": "El Tesoro cita entrevistas que identifican a Zolos Shipping de Moldavia como operador. Según el Tesoro, Equus Mare de Singapur colaboró en la gestión y Burevestmarin de Rusia adquirió la propiedad en diciembre de 2025. El mismo número 9230880 figura en la demanda de decomiso modificada el 3 de septiembre junto con 9.940 dólares. El expediente identifica bienes reclamados. No acredita una venta de crudo ni un vínculo con el pagador de Hong Kong del registro 59.",
+      "es": "El Tesoro cita entrevistas que identifican a Zolos Shipping de Moldavia como operador. Según el Tesoro, Equus Mare de Singapur colaboró en la gestión y Burevestmarin de Rusia adquirió la propiedad en diciembre de 2025. El mismo número 9230880 figura en la demanda de decomiso modificada el 3 de septiembre junto con 9.940 dólares. El expediente identifica bienes reclamados. No acredita una venta de crudo ni un vínculo con el pagador de Hong Kong del registro 59. En un escrito del 6 de noviembre, Estados Unidos informó de una venta del Bella 1 a GMS por 9,1 millones de dólares y de unos 9 millones gastados posteriormente por GMS para preparar el buque. Maritime Executive informó de una reventa en octubre por 20.763.062,25 dólares. The Business Standard identificó como comprador a PHP Ship Breaking and Recycling Industry de Bangladés. El 2 de diciembre, una acreedora reclamó parte del producto neto de la primera venta bajo el mismo proceso Hoglan de Nueva York citado por acreedores del Skipper. El precio de reventa es bruto. La orden de reparto y los registros bancarios permitirían determinar los pagos a acreedores.",
       "sources": [
         "link26",
-        "bella26"
+        "bella26",
+        "bellaus",
+        "bellacred",
+        "bellaresale",
+        "bellabuyer",
+        "skipper26"
       ]
     },
     {

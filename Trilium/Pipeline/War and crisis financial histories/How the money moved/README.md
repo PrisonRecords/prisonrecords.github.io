@@ -196,6 +196,10 @@ The court paused the vessel sale and understood the government had sold the carg
 
 A judgment, an asset claim and historical knowledge of the plot answer separate questions. The Commission reported no evidence that Iran or Hezbollah knew of planning for the 9/11 attack.
 
+December 11 update. In Skipper ECF 26, creditors cited the Hoglan judgment proceeding. A December 2 filing in the separate Bella 1 case names the same New York case and claims part of the net proceeds of that ship’s sale. DOJ reports selling Bella 1 to GMS for $9.1 million. For Skipper, federal Rule G directs that sale proceeds substitute for the property in an interest-bearing U.S. account. Skipper’s closing statement, deposit and final distribution remain unverified.
+
+[Skipper · creditor filing, ECF 26 pp. 2–3](https://storage.courtlistener.com/recap/gov.uscourts.dcd.289846/gov.uscourts.dcd.289846.26.0.pdf#page=2) · [Bella 1 · U.S. filing, ECF 39 pp. 3–5](https://storage.courtlistener.com/recap/gov.uscourts.dcd.290660/gov.uscourts.dcd.290660.39.0.pdf#page=3) · [Bella 1 · creditor claim, ECF 50 p. 1](https://storage.courtlistener.com/recap/gov.uscourts.dcd.290660/gov.uscourts.dcd.290660.50.0.pdf#page=1) · [Supplemental Rule G(7)(b)(iv) · sale proceeds](https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-app-federalru-dup1-ruleG.htm)
+
 **Record to check** — D.D.C. 1:26-cv-00697, ECF 75 nn. 2–3 and 7, DOJ and any successor docket • Locate the sale order, buyer’s closing statement, net proceeds account, competing claims and disbursement order.
 
 [D.D.C. Skipper · amended opinion, ECF 75, pp. 2–3, 8](https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2026cv00697/289846/75/) · [DOJ · Skipper complaint, Feb 27, 2026](https://www.justice.gov/usao-dc/pr/united-states-seeks-forfeiture-oil-tanker-and-18m-barrels-crude-oil-supported-iran-and) · [9/11 Commission · §7.3, Iran](https://www.9-11commission.gov/report/911Report_Ch7.htm)
@@ -547,6 +551,10 @@ The Venezuelan account lists a debit of $18,175,707 to KPMG LLP on April 10, 202
 Federal records show $14,943,857 obligated, $17,933,602.34 for the base and exercised options, and $84,384,634.38 including all options. The debit exceeds the second figure by $242,104.66. A custody debit and a federal award value can cover different periods and expenses. The difference alone cannot establish an overpayment.
 
 State and Treasury authorize releases. The report says Citi reviewed earlier payments it processed and KPMG later reviewed past transactions. BDO’s $155,000 August 25 debit concerns limited assurance for May and June. Those records leave the April invoice reviewer unidentified. They do not show that KPMG approved its own invoice.
+
+December 11 update. Federal account 072-1037, the Economic Support Fund, backed the order. State obligated $5 million on April 10, $13,175,707 below the custody debit that day. The July 9 modification added $9,943,857. The September 18 realignment added $0. Both funding rows leave gross outlay blank. State’s justification assigns the ultimate cost to Venezuela. The procurement record codes foreign funding as “NOT APPLICABLE.” A reimbursement voucher or account credit would connect the federal obligation to the custody debit.
+
+[USAspending · five transactions and funding accounts, with replay queries](https://prisonrecords.github.io/Map/money-trails/kpmg-order-20261211.json) · [State · sole-source justification §5](https://sam.gov/api/prod/opps/v3/opportunities/resources/files/cbcb8d769f0e4b35874ecc9d2cbbd229/download)
 
 **Record to check** — State, Citi and BCV • Reconcile modifications, invoice scope, hours, service dates, approvals and any recusals. The December 1 letter requests a response by December 15.
 

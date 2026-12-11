@@ -20,3 +20,10 @@ Executed agreement, amendments, contracting party, and term are separate from pa
 [Facility source search register](<../../../../../Pipeline/Reconciliation%20and%20gaps/Facility%20public%20source%20checks.csv>)
 
 <!-- /facility-source-20261207 -->
+## Which order funded Richwood?
+
+The ICE form for agreement 70CDCR25DIG000024 names the Town of Richwood as contractor, gives its entity ID as R8VKAY22YH88 and specifies the federal Invoice Processing Platform. Box 26 shows $0. Page 3 directs ICE to issue funded annual task orders and identifies attachment 6 as the detention and transportation invoice support template.
+
+Modification P00001 says ICE corrected a system error so funds could be assigned to individual orders. P00002 revises the performance period to September 24, 2025 through September 23, 2030. The individual order number, accepted invoice, Treasury disbursement and town remittance to the operator are the next records needed to identify an actual payment.
+
+[ICE · Richwood IGSA, pp. 1–3](https://www.ice.gov/doclib/foia/detFacContracts/rfp2025_AOR_NOL_RichwoodLA.pdf#page=3) · [P00001, p. 2](https://raw.githubusercontent.com/RelevantResearch/param-reporting/main/contracts/RWCCMLA_2026-05-08%28a%29.pdf#page=2) · [P00002, p. 2](https://raw.githubusercontent.com/RelevantResearch/param-reporting/main/contracts/RWCCMLA_2026-05-08%28b%29.pdf#page=2)
