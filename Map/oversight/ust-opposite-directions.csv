@@ -1,0 +1,3 @@
+date,report,schedule,payer,recipient,amount_usd,purpose,source,sha256
+2025-11-04,LA-129883,A-3,UST STAFFING,Cajun PAC II,2400.00,Refund,https://eap.ethics.la.gov/cfsearch/LA-129883.pdf#page=4,6cca5aecebc507e1dfc023a0a6c1f628a1518d8764d21018ecc082b0da1491e9
+2025-11-04,LA-129883,E-1,Cajun PAC II,UST STAFFING,4800.00,Salary Expense,https://eap.ethics.la.gov/cfsearch/LA-129883.pdf#page=8,6cca5aecebc507e1dfc023a0a6c1f628a1518d8764d21018ecc082b0da1491e9

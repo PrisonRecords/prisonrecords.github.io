@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-12",
   "scope": "Selected Louisiana financial trails. Status applies to the missing step. Each observed field identifies the last documented fact or calculation.",
   "definitions": {
     "CONFIRMED": "The cited record supports this step.",
@@ -336,29 +336,33 @@
     {
       "id": "UP-WELFARE-24",
       "scope": "Union Parish November 2024",
-      "observed": "$320,890.53 authorized transfer. reported November receipt $321,890.53 minus $1,000 recurring line exactly matches",
-      "missing": "Source debit, audited $85,338 transfer crosswalk, ultimate spending",
+      "observed": "The November receipt less $1,000 matches the $320,890.53 authorization. The separate audited $85,338 transfer reaches detention and matches debt service. See the three schedules.",
+      "missing": "Identify the exact debit for the extraordinary receipt and any lease creditor for the separate debt expense.",
       "status": "OBFUSCATED",
-      "action": "PURSUE",
-      "barrier": "The monthly operating receipt and annual welfare transfer use different categories. The matching debit is missing.",
-      "required": "Matching welfare debit, transfer journal and invoice/check register",
+      "action": "HOLD",
+      "barrier": "The operating statement includes the amount in commissary revenue. The annual audit aggregates service revenue and welfare public safety expenses.",
+      "required": "Transfer journal, service revenue detail, debt service register and bank clearing entries",
       "custodian": "Detention Commission, Police Jury accounting",
-      "route": "Compare remaining published statements and minutes. Reopen the debit side on a matching journal.",
+      "route": "Compare the November journal and creditor detail when the Police Jury publishes ledgers or supporting exhibits.",
       "title": "Union · Welfare and operations",
       "sources": [
         "https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf#page=2",
         "https://uppj.org/wp-content/uploads/2024/12/November-2024-Statement_of_Revenues_and_Expenditures.pdf#page=21",
-        "https://prisonrecords.github.io/Map/records/union-parish/index.html#funds"
+        "https://prisonrecords.github.io/Map/records/union-parish/index.html#funds",
+        "https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=69",
+        "https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=28",
+        "https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=56",
+        "https://prisonrecords.github.io/Map/oversight/#LA-U08"
       ],
-      "last_review": "2026-12-05",
+      "last_review": "2026-12-12",
       "upstream": {
         "evidence_status": "CONFIRMED",
         "acquisition_status": "COMPLETE",
         "event": "$320,890.53 authorized transfer. reported November receipt $321,890.53 minus $1,000 recurring line exactly matches"
       },
       "evidence_status": "OBFUSCATED",
-      "acquisition_status": "PURSUE",
-      "public_access": "A public counterpart or related exhibit remains to check."
+      "acquisition_status": "HOLD",
+      "public_access": "Annual schedules and the full monthly comparison are open. Reopen on publication of a journal, payment register or creditor-specific lease schedule."
     },
     {
       "id": "AV-GF",

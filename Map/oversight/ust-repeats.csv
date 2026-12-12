@@ -1,0 +1,8 @@
+signature_id,payer,date,purpose,amount_each_usd,printed_lines,printed_sum_usd,extra_vs_one_usd,report,pdf_pages,source
+UST028,"Landry, Jeff",2019-10-02,clerical expense,1298.62,3,3895.86,2597.24,LA-83114,37,https://eap.ethics.la.gov/cfsearch/LA-83114.pdf#page=37
+UST043,"Landry, Jeff",2020-02-17,payroll,447.20,3,1341.60,894.40,LA-97830,137,https://eap.ethics.la.gov/cfsearch/LA-97830.pdf#page=137
+UST049,"Landry, Jeff",2020-04-22,payroll,447.20,2,894.40,447.20,LA-97830,138,https://eap.ethics.la.gov/cfsearch/LA-97830.pdf#page=138
+UST095,"Landry, Jeff",2021-09-01,Payroll,447.20,5,2236.00,1788.80,LA-103262,181-182,https://eap.ethics.la.gov/cfsearch/LA-103262.pdf#page=181
+UST097,"Landry, Jeff",2021-10-01,Payroll,447.20,4,1788.80,1341.60,LA-103262,182,https://eap.ethics.la.gov/cfsearch/LA-103262.pdf#page=182
+UST106,Cajun PAC II,2022-01-04,salaries expense,94.40,4,377.60,283.20,LA-103079,19,https://eap.ethics.la.gov/cfsearch/LA-103079.pdf#page=19
+UST108,Cajun PAC II,2022-02-02,Salary Expense,94.40,4,377.60,283.20,LA-103079,20,https://eap.ethics.la.gov/cfsearch/LA-103079.pdf#page=20

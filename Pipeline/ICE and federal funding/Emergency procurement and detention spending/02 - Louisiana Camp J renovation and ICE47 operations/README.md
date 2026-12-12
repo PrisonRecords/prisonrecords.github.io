@@ -205,25 +205,25 @@ Rows: [records/lasalle-linked-company-contributions-statewide.csv](records/lasal
 
 From the [Ethics e-filed expenditures search](https://www.ethics.la.gov/CampaignFinanceSearch/SearchEfilingExpenditures.aspx):
 
-- **The total:** campaigns and political committees paid **UST Staffing / UST Environmental Services** (Broussard) **$1,222,312.49 in 264 payments** from 2011 to 2026, for staffing, salaries, payroll and labor.
+- **The total:** campaigns and political committees reported gross expenditures to **UST Staffing / UST Environmental Services** (Broussard) **$1,229,948.13 across 282 expense lines** from 2011 to 2026, for staffing, salaries, payroll and labor. The previous $1,222,312.49 counted 264 distinct combinations and collapsed 18 printed lines. The table below covers 2019 onward. Earlier filings add $4,618.55. [See all filings, corrections and the separate refund](https://prisonrecords.github.io/Map/oversight/#LA-L01).
 - **Who owns UST:** Landry discloses owning 100% of UST, and the Secretary of State lists him as its only member.
-- **Who paid:** mostly Landry's own campaign. Also Cajun PAC II, Make Louisiana Great Again, Louisiana Citizens for Job Creators, Protect Louisiana's Children PAC, and the Republican Party of Louisiana ($31,932.92 on Oct. 9, 2024 and $10,665.19 on Nov. 20, 2025).
+- **Who paid:** mostly Landry's own campaign. Also Cajun PAC II, Make Louisiana Great Again, Louisiana Citizens for Job Creators, Protect Louisiana's Children PAC, Wilbur Stiles and the Republican Party of Louisiana ($31,932.92 on Oct. 9, 2024 and $10,665.19 on Nov. 20, 2025).
 - **The biggest 2025 payment:** $66,714.11 "Salaries Expense" from Landry's campaign on Oct. 8, 2025, 40 days after the Camp 57 agreement. It is on report LA-132570, the same report that records LaSalle Management's $12,000.
 
-| Year | Paid to UST by political committees |
+| Year | Gross expenditure lines for UST |
 |---|---:|
-| 2019 | $78,421 |
-| 2020 | $60,167 |
-| 2021 | $44,160 |
-| 2022 | $103,194 |
-| 2023 | $560,847 |
-| 2024 | $167,320 |
-| 2025 | $197,586 |
-| 2026 | $6,000 |
+| 2019 | $81,017.99 |
+| 2020 | $61,508.19 |
+| 2021 | $47,290.23 |
+| 2022 | $103,760.43 |
+| 2023 | $560,846.93 |
+| 2024 | $167,319.61 |
+| 2025 | $197,586.20 |
+| 2026 | $6,000.00 |
 
 **What Landry reports getting from UST:** more than $200,000 in 2020, 2021, 2023 and 2024, and $25,000–$49,999 in 2022. UST is not listed for 2025. Disclosures PFD21004604, PFD22005114, PFD23010290A1, PFD24004358, PFD25005721 and PFD26005174 are at the Louisiana Board of Ethics. No federal contracts or state payments to Landry's companies were found.
 
-**What this does not show:** paying staff through a staffing company can be lawful if the work is real and fairly priced. UST's markup and its other clients are not public. No LaSalle-linked gifts were found to the PACs that paid UST, and party money cannot be traced dollar by dollar. Rows: [records/political-payments-to-landry-companies.csv](records/political-payments-to-landry-companies.csv).
+**What this does not show:** paying staff through a staffing company can be lawful if the work is real and fairly priced. UST's markup and its other clients are not public. No LaSalle-linked gifts were found to the PACs that paid UST, and party money cannot be traced dollar by dollar. Earlier grouped extract: [records/political-payments-to-landry-companies.csv](records/political-payments-to-landry-companies.csv).
 
 ## State money to companies at Suite 200 since Landry took office
 

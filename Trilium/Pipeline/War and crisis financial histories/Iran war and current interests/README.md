@@ -1,5 +1,16 @@
 # Iran conflict: government money, contractors and named private interests
 
+## December 12, 2026 · What the Senate never voted on
+
+On December 11, Senator Tammy Duckworth asked for consent to set aside pending business so she could offer a motion with her Iran amendment. Senator John Barrasso objected. Duckworth’s published proposal would have required officials to report uses of its exceptions to six committees within three days, including estimated spending. The Senate never voted on that requirement.
+
+The 85–14 vote was cloture. Senators voted 70–25 on a budget waiver and 82–14 on the package. The president signed H.R. 1520 on December 12. The general continuing-funding deadline moved to March 19, 2027, subject to earlier cutoffs. Check actual obligations and invoices separately from the extension.
+
+[Senate exchange](https://www.govinfo.gov/content/pkg/CREC-2026-12-11/pdf/CREC-2026-12-11-senate.pdf#page=5) · [Votes](https://www.govinfo.gov/content/pkg/CREC-2026-12-11/pdf/CREC-2026-12-11-senate.pdf#page=47) · [Published proposal · pp. 3–4](https://www.duckworth.senate.gov/imo/media/doc/iran_war_funding_amendment1.pdf#page=3) · [Signature](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/) · [Extension §101](https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/pdf/BILLS-119hr1520eah.pdf#page=3) · [Funding terms](https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf#page=2)
+
+---
+
+
 Research cutoff: December 9, 2026, America/Denver. This is a bounded first pass. The latest consolidated operational and cost report reviewed covers September 30; later SEC and financial-disclosure records extend into November. Claim IDs below resolve to exact sources, dates and limitations in `receipts.json`.
 
 ## What the records establish

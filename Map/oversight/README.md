@@ -2,7 +2,7 @@
 
 [Open the Louisiana evidence](https://prisonrecords.github.io/Map/oversight/) · [Download the offline edition](https://prisonrecords.github.io/Map/oversight/evidence.zip) · [Database](https://prisonrecords.github.io/Map/database/)
 
-December 12, 2026. Six comparisons. Each entry retains the period, source and unresolved payment or decision. Reported contributions, obligations, bank movements, restitution and balances count different events. Never sum the claims column. The worked tables use nominal US dollars. Each sheriff fiscal year ends June 30. The underlying records are in custody.csv, welfare.csv, supplier-checks.csv, campaign-receipts.csv, seven-dockets.csv, jackson-schedule-f.csv, grant-payees.csv and grant-remittances.csv. Use citations.csv for every source locator. Offline readers can open index.html without a server. Original external records require internet access.
+December 12, 2026. Nine comparisons. Each entry retains the period, source and unresolved payment or decision. Reported contributions, obligations, bank movements, restitution and balances count different events. Never sum the claims column. The worked tables use nominal US dollars. Sheriff fiscal years here end June 30. Union Parish Police Jury reports on a calendar year. The underlying records are in custody.csv, welfare.csv, supplier-checks.csv, campaign-receipts.csv, seven-dockets.csv, jackson-schedule-f.csv, grant-payees.csv and grant-remittances.csv. Use citations.csv for every source locator. Offline readers can open index.html without a server. Original external records require internet access.
 
 ## A rule returns to its author
 
@@ -279,3 +279,135 @@ In Caliste, the Fifth Circuit upheld a due-process challenge to a judge setting 
 Section 3 calls for model state legislation including potential civil penalties against judges and elected officials for specified conduct, including knowing excessive leniency toward repeat offenders. Section 5 calls for preferential consideration on relevant discretionary grants to participating states where lawful. The executive order directs development of a model. Trace the model, state adoption, individual sanctions and grant decisions separately.
 
 [Executive order · §§3 and 5](https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/)
+
+## Who gets paid when a prisoner goes to work?
+
+Union Parish runs a public jail. Its records name a company that helps obtain workers and an accounting firm that charges by participant. The minutes explain what the commission voted to buy. The monthly books show what it spent by category.
+
+### LA-U01 · A supplier wanted the work to itself
+
+In July 2022 John Hawkins told the commission that Louisiana Employment Opportunity had worked with Union since 2015. He said his company would withdraw if the commission contracted with ARKLA Work Force Solutions. He said it would be hard to establish which company brought in which prisoners. Commissioners tabled the decision. Hawkins said he was the sole provider in three parishes. Test that statement against each signed agreement. Counsel saw no restriction in the written contracts on using both firms.
+
+[Hawkins · p. 1](https://uppj.org/wp-content/uploads/2022/08/7-26-22-DC-Minutes.pdf#page=1) · [Second firm and vote · p. 2](https://uppj.org/wp-content/uploads/2022/08/7-26-22-DC-Minutes.pdf#page=2)
+
+### LA-U02 · A company offered to bring in prisoners. The sheriff objected to paying for them.
+
+The February minutes describe a former rate of $10 per working day. Nathan Pilgreen wanted to remove language that could pay Louisiana Employment Opportunity (LEO) for workers it had not brought in. Sheriff Dusty Gates questioned paying for eligible prisoners. The commission voted to contract with LEO, subject to legal approval. The March correction names Glenn Hutto as mover, Pilgreen as second and Gates as not voting. The corrected motion does not state a new price. The October report lists 27 active working LEO participants and 66 active work-release participants. Counts alone do not identify billable days.
+
+[Discussion · Feb 25 p. 2](https://uppj.org/wp-content/uploads/2025/03/2-25-25-UPDC-Minutes.pdf#page=2) · [Original motion · p. 3](https://uppj.org/wp-content/uploads/2025/03/2-25-25-UPDC-Minutes.pdf#page=3) · [Correction · Mar 25 p. 1](https://uppj.org/wp-content/uploads/2025/03/3-25-25-UPDC-Minutes.pdf#page=1) · [Participation · Oct 21 p. 1](https://uppj.org/wp-content/uploads/2025/10/10-21-25-UPDC-Minutes.pdf#page=1)
+
+### LA-U03 · Eighteen straight months of work-release charges
+
+The Work Release Payment line showed zero from June through December 2024. A negative $1,290 appeared in January 2025. Positive expenses resumed in May, totaling $28,330 through December and another $60,980 through October 2026. All 18 positive entries are multiples of $10 and together total $89,310. These 18 months exclude the earlier negative entry. That pattern fits the old price. It also fits other services priced in multiples of $10. To identify the recipient and rate, match the commission’s executed contract and approved workdays to Police Jury vouchers and canceled checks. The parish reports no vendor on this line.
+
+[January negative entry · p. 24](https://uppj.org/wp-content/uploads/2025/02/January-2025-Statement_of_Revenues_and_Expenditures.pdf#page=24) · [May restart · p. 28](https://uppj.org/wp-content/uploads/2025/07/May-2025-Revenue-and-Expenditure-Report.pdf#page=28) · [2025 total · p. 24](https://uppj.org/wp-content/uploads/2026/01/December-2025-Statement_of_Revenues_and_Expenditures.pdf#page=24) · [October 2026 · p. 20](https://uppj.org/wp-content/uploads/2026/11/Statement_of_Revenues_and_Expenditures-OCTOBER.pdf#page=20)
+
+### LA-U04 · Two assignments for the work-release accountant
+
+In April 2024 the commission hired Kenneth D. Folden & Co. for work-release accounting. In December 2025 the Police Jury also approved Kenneth Folden & Company to oversee financial statements and notes for the 2025 audits. In January 2026 the commission heard that work-release accounting would cost $190 per average monthly participant. Bosch and Statham got the independent audit assignment. The February 2025 minutes also identify Bosch and Statham for specific 2023 and 2024 work-release procedures after commissioners discussed an unfinished engagement. Check the scope letters and signed reports separately.
+
+[Hiring · Apr 24 p. 1](https://uppj.org/wp-content/uploads/2024/05/4-24-24-UPDC-Minutes.pdf#page=1) · [Prior work · Feb 25 p. 2](https://uppj.org/wp-content/uploads/2025/03/2-25-25-UPDC-Minutes.pdf#page=2) · [Two engagements · Dec 2 p. 3](https://uppj.org/wp-content/uploads/2025/12/12-2-25-Regular-Jury-Minutes.pdf#page=3) · [Price · Jan 20 p. 2](https://uppj.org/wp-content/uploads/2026/02/1-20-26-UPDC-Minutes.pdf#page=2) · [Auditor’s report · p. 3](https://app.lla.la.gov/PublicReports.nsf/0/66A2404A8874B8C186258E57007A4FB4/%24FILE/0000B9AE.pdf#page=3)
+
+### LA-U05 · Welfare was asked to cover a quarter of the accounting bill while operations were ahead
+
+Through July, jail operating revenue exceeded spending by $209,998.74. On August 11 commissioners unanimously authorized a monthly transfer from Inmate Welfare to operations equal to 25% of the work-release accounting invoice. At the January price that works out to $47.50 per average monthly participant. By October, operations were ahead by $277,817.55. These are cumulative statement results before encumbrances. They do not measure available cash. The old commissary revenue line showed zero for the year. The separate professional-fee line totaled $173,152.94 and combines unnamed charges. Only invoices and journal entries can identify the actual welfare reimbursement.
+
+[July balance](https://uppj.org/wp-content/uploads/2026/08/July-2026-Statement_of_Revenues_and_Expenditures.pdf#page=25) · [August vote · p. 2](https://uppj.org/wp-content/uploads/2026/08/8-11-26-UPDC-Minutes.pdf#page=2) · [January price](https://uppj.org/wp-content/uploads/2026/02/1-20-26-UPDC-Minutes.pdf#page=2) · [October revenue](https://uppj.org/wp-content/uploads/2026/11/Statement_of_Revenues_and_Expenditures-OCTOBER.pdf#page=19) · [Professional fees](https://uppj.org/wp-content/uploads/2026/11/Statement_of_Revenues_and_Expenditures-OCTOBER.pdf#page=20) · [October balance](https://uppj.org/wp-content/uploads/2026/11/Statement_of_Revenues_and_Expenditures-OCTOBER.pdf#page=21)
+
+### LA-U06 · What came before the $320,890.53 vote?
+
+In September the finance committee discussed using the General Fund to cover a shortfall. September and October each show $70,365 in liability insurance. October adds $63,328.14 in building and grounds materials and supplies. By October 31 spending exceeded revenue by $320,890.53. On November 5 commissioners chose Inmate Welfare to cover exactly that amount. The vote drew on pooled sales proceeds. Personal balances have a different purpose. The insurance entries could be installments. The statements identify neither a bonus nor the final supplier. Removing only the extraordinary receipt leaves a $360,604.24 year-end deficit on the monthly reporting basis.
+
+[General Fund discussion](https://uppj.org/wp-content/uploads/2024/09/9-3-24-Finance-Minutes.pdf#page=2) · [September lines](https://uppj.org/wp-content/uploads/2024/11/September-2024-Statement_of_Revenues_and_Expenditures.pdf#page=22) · [October lines](https://uppj.org/wp-content/uploads/2024/11/October-2024-Statement_of_Revenues_and_Expenditures.pdf#page=24) · [October result](https://uppj.org/wp-content/uploads/2024/11/October-2024-Statement_of_Revenues_and_Expenditures.pdf#page=25) · [Commission vote](https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf#page=2) · [November receipt](https://uppj.org/wp-content/uploads/2024/12/November-2024-Statement_of_Revenues_and_Expenditures.pdf#page=21) · [Finance committee](https://uppj.org/wp-content/uploads/2024/12/12-3-24-Finance-Minutes.pdf#page=3) · [December result](https://uppj.org/wp-content/uploads/2025/01/Deecember-2024-Statement_of_Revenues_and_Expenditures.pdf#page=25)
+
+### LA-U07 · The $85,338 went to the detention fund
+
+Three schedules agree. Inmate Welfare transferred out $85,338. Note 5 shows $85,338 from nonmajor funds to detention. Detention reports $85,338 coming in and the same amount in debt service. The $127,126 of capital spending also matches debt proceeds. Removing those two pairs leaves the entire $19,226 decline in detention’s fund balance. Equal figures do not identify a creditor. The audit describes vehicle and equipment leases across the parish. Match the lease schedule, payment vouchers and entries before attributing debt service to welfare. The annual transfer is a poor proxy for the separate November vote.
+
+[Welfare · p. 69](https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=69) · [Other transfers · p. 66](https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=66) · [Note 5 · p. 28](https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=28) · [Detention · p. 56](https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=56) · [Leases · p. 46](https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=46)
+
+### LA-U08 · Where the larger amount fits
+
+The jail budget groups state housing, work release and the commissary line into $3,079,891 of service charges. Those three year-end revenue lines add to $3,065,403.78. The audit reports $3,060,814 in that category, a $4,589.78 difference. Taking the extraordinary $320,890.53 out would require $316,300.75 in replacement revenue to reach the audit. The figures favor testing service revenue against welfare’s $588,607 public safety expense. They cannot identify the debit. The auditor describes welfare profits as supporting people in custody. Compare the Commission approval, appropriation and beneficiary records under R.S. 15:850.5. A vote alone cannot resolve permissibility.
+
+[Detailed revenue · p. 23](https://uppj.org/wp-content/uploads/2025/01/Deecember-2024-Statement_of_Revenues_and_Expenditures.pdf#page=23) · [Budget vs actual · p. 56](https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=56) · [Reporting basis · p. 19](https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=19) · [Welfare purpose · p. 67](https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=67) · [Welfare spending · p. 69](https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=69) · [R.S. 15:850.5](https://legis.la.gov/legis/Law.aspx?d=79406)
+
+### LA-U09 · The next year, detention sent $24,819 to Road Maintenance
+
+Welfare transferred out $138,546. The detention fund recorded that amount coming in. A separate $24,819 went from detention to Road Maintenance. The detention fund finished $2,099 ahead. Holding every other entry constant, removing the incoming transfer would put it $136,447 behind. The outgoing transfer has a known destination and no expense explanation in Note 5. The accounting does not earmark the outgoing dollars as welfare proceeds. Look for the Road Maintenance credit, project code and supporting authorization. The annual schedules use modified accrual accounting.
+
+[Welfare · p. 70](https://app.lla.la.gov/PublicReports.nsf/0/66A2404A8874B8C186258E57007A4FB4/%24FILE/0000B9AE.pdf#page=70) · [Nonmajor funds · p. 64](https://app.lla.la.gov/PublicReports.nsf/0/66A2404A8874B8C186258E57007A4FB4/%24FILE/0000B9AE.pdf#page=64) · [Transfer directions · p. 28](https://app.lla.la.gov/PublicReports.nsf/0/66A2404A8874B8C186258E57007A4FB4/%24FILE/0000B9AE.pdf#page=28) · [Detention · p. 57](https://app.lla.la.gov/PublicReports.nsf/0/66A2404A8874B8C186258E57007A4FB4/%24FILE/0000B9AE.pdf#page=57)
+
+### LA-U10 · The year-to-date total moved an extra $22,681.27
+
+October reports $346,747.13 of spending. The year-to-date total rose $369,428.40 from September. Eight expense lines account for the entire difference. Food alone accounts for $15,115.23. This calculation detects differences between successive published statements. Prior-period invoices, adjustments and reclassifications can change cumulative figures. A dated posting history can distinguish them. No extra cash payment follows from the comparison alone.
+
+[September detail](https://uppj.org/wp-content/uploads/2025/10/Statement_of_Revenues_and_Expenditures-September.pdf#page=24) · [September total](https://uppj.org/wp-content/uploads/2025/10/Statement_of_Revenues_and_Expenditures-September.pdf#page=25) · [October detail](https://uppj.org/wp-content/uploads/2025/11/October-2025-Statement_of_Revenues_and_Expenditures.pdf#page=24) · [October total](https://uppj.org/wp-content/uploads/2025/11/October-2025-Statement_of_Revenues_and_Expenditures.pdf#page=25)
+
+### LA-U11 · The same company was selected for meals and commissary
+
+In January the commission voted to replace Tiger with Correct Commissary for the store. In March it also selected Correct for full meal service, subject to legal approval. Commissioners discussed $1.51 per meal at 276 people or more and $1.75 below 250. In October the warden described both conversions as successful and reported fewer food complaints. The middle price tier and actual meal counts are absent from the motion. Test the food adjustment against meal invoices, credits and dated service logs. Compare tray portions, purchases and complaints before and after the change. The budget difference by itself cannot identify the vendor or measure hunger.
+
+[Store · Jan 14 p. 3](https://uppj.org/wp-content/uploads/2025/01/1-14-25-UPDC-Minutes.pdf#page=3) · [Meals · Mar 25 p. 1](https://uppj.org/wp-content/uploads/2025/03/3-25-25-UPDC-Minutes.pdf#page=1) · [Warden · Oct 21 p. 2](https://uppj.org/wp-content/uploads/2025/10/10-21-25-UPDC-Minutes.pdf#page=2) · [Food expense](https://uppj.org/wp-content/uploads/2025/11/October-2025-Statement_of_Revenues_and_Expenditures.pdf#page=24)
+
+## What does an empty bed pay?
+
+ICE agreed to pay for at least 677 places a day at Richwood. The town also recorded sponsorship income. One monthly calculation matches to the dollar. The full year gives a different answer.
+
+### LA-R01 · ICE guaranteed more places than the facility could use
+
+The DHS inspector general found that ICE paid over $8.5 million for unused space between July 1, 2021 and June 20, 2022. The contract guaranteed 677 beds at $95 per day and priced additional beds at $55. On April 29 the allowable capacity dropped to 660 because of plumbing ratios. The guarantee exceeded that limit by 17. The inspector general later listed the recommendation to revise the guarantee as closed on January 29, 2024. The closure entry does not specify the remedy or any recovery. These rates belong to the earlier agreement.
+
+[Inspector general · pp. 20–21](https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=20) · [Recommendation · p. 27](https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=27) · [Closure · p. 29](https://www.oig.dhs.gov/sites/default/files/assets/2024-09/OIG-24-59-Sep24.pdf#page=29)
+
+### LA-R02 · The town recorded $30,465 due from RCC ICE
+
+A local report in 2019 described a $1.50 daily payment per detainee to the town. Multiply that rate by 677 guaranteed beds and 30 days and the result exactly matches the receivable. Vera’s June 2022 midnight counts peaked at 520. Using those actual population estimates gives $19,576.50. The balance is an amount due. Its service month, rate and billing rule are unknown. The $1.50 test assumes the reported terms persisted. The same test fails over the full year. Check the town’s invoice, operator agreement and remittance advice.
+
+[Town note · p. 44](https://app.lla.la.gov/PublicReports.nsf/0/d72fff3df48e28e486258a4b007a9da5/%24file/00003072.pdf#page=44) · [Reported rate · KNOE](https://www.knoe.com/content/news/Contracts-between-private-prisons-and-ICE-mean-extra-money-for-towns-559483101.html) · [Vera · daily estimates](https://www.vera.org/ice-detention-trends/data/facilities/RWCCMLA.csv) · [Methods · p. 7](https://vera-institute.files.svdcdn.com/production/downloads/dashboard_appendix.pdf#page=7) · [Guarantee](https://www.oig.dhs.gov/sites/default/files/assets/2023-03/OIG-23-18-Mar23.pdf#page=20)
+
+### LA-R03 · The full year rules out a simple explanation
+
+Apply the same $1.50 to the larger of 677 or each day’s midnight population. The result is $374,466. The town’s unaudited budget schedule lists $458,211 in RCC ICE sponsorship, $83,745 more. It also lists $110,000 in separate RCC fees. The budget schedule uses modified accrual accounting. Adjustments, billing periods or different terms could explain the gap. A June 2024 balance of $36,948 differs from a midnight count calculation of $37,420.50. Do not assume unchanged terms in later years.
+
+[Town · pp. 53–54](https://app.lla.la.gov/PublicReports.nsf/0/d72fff3df48e28e486258a4b007a9da5/%24file/00003072.pdf#page=53) · [Daily counts](https://www.vera.org/ice-detention-trends/data/facilities/RWCCMLA.csv) · [June 2024 · p. 47](https://app.lla.la.gov/PublicReports.nsf/0/B8EAAAF098FF8EC986258C1C007616B2/%24FILE/00006AC0.pdf#page=47)
+
+### LA-R04 · LaSalle requested a rate increase on the town’s behalf
+
+ICE records the May 7 request from LaSalle Corrections on behalf of the town, citing a federal wage determination. Modification P00010 approved a retroactive payment for April 8 through August 1. P00011 says the old amount had remained in the contracting system. It corrected the rate entry and obligated $0 on that modification. The approval and the correction are separate events. The price is redacted. The funded order, invoice, town bank credit and payment to the operator would establish what changed hands. The 2025 agreement has a different ID and requires its own funded orders.
+
+[P00010 · p. 2](https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000006_P00010_RichwoodTown.pdf#page=2) · [P00011 · p. 4](https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000006_P00010_RichwoodTown.pdf#page=4) · [P00012 · p. 6](https://www.ice.gov/doclib/foia/detFacContracts/70CDCR19DIG000006_P00010_RichwoodTown.pdf#page=6) · [2025 agreement · p. 3](https://www.ice.gov/doclib/foia/detFacContracts/rfp2025_AOR_NOL_RichwoodLA.pdf#page=3)
+
+## How much did campaigns report spending with UST?
+
+These are campaign expenditures. They require their own records before any comparison to state spending or jail contracts. We matched the Louisiana filings by report, page and line and preserved every superseded row.
+
+### LA-L01 · Seven filers reported $1,229,948.13 in gross expenditures
+
+The original extract has 304 lines. The filing index marks LA-97618 as replaced by LA-97830. Removing 22 superseded lines worth $40,667.67 leaves 282 expenditure lines across 90 reports. Jeff Landry’s committee accounts for 131 lines and $987,040.03. The review covers the selected Broussard payees through February 24, 2026. Gross reported expenses do not measure net receipts, salary retained by an owner or state contracts. The superseded version remains in the download.
+
+[Filing history](https://eap.ethics.la.gov/cfsearch/ViewEFiler.aspx?FilerID=CAN991431) · [Replaced · p. 137](https://eap.ethics.la.gov/cfsearch/LA-97618.pdf#page=137) · [Replacement · p. 137](https://eap.ethics.la.gov/cfsearch/LA-97830.pdf#page=137) · [Prior raw records](https://github.com/PrisonRecords/prisonrecords.github.io/blob/4372d83e8a18dc70c434767fddf255f841d13cf8/Law/Louisiana/Disclosed%20interests/Financial%20tables/broussard_reported_campaign_rows.csv)
+
+### LA-L02 · Why the earlier table was $7,635.64 lower
+
+The earlier table collapsed repeated combinations of payer, date, amount and description. Its 264 combinations summed to $1,222,312.49. Seven groups contain 18 additional printed lines. On one page alone eight lines of $447.20 sum to the reported subtotal of $3,577.60. We checked the subtotals on all 116 pages in the sample. Retain separate lines when their printed page counts them. A matching description is insufficient to decide whether two checks covered the same payroll. Bank and payroll records would be needed to identify duplicate settlement.
+
+[Eight lines · p. 182](https://eap.ethics.la.gov/cfsearch/LA-103262.pdf#page=182) · [Preceding page](https://eap.ethics.la.gov/cfsearch/LA-103262.pdf#page=181) · [Another example](https://eap.ethics.la.gov/cfsearch/LA-83114.pdf#page=37) · [Cajun PAC II](https://eap.ethics.la.gov/cfsearch/LA-103079.pdf#page=19)
+
+### LA-L03 · UST also sent money back
+
+Cajun PAC II listed a $4,800 salary expense to UST Staffing. The same report lists a $2,400 refund from UST Staffing on the same date. The refund appears on Schedule A-3. An expenditures-only search misses it. The form does not connect that refund to a particular invoice. Keep it separate from gross expenses. Check receipts, credits and refunds for all seven filers before estimating what UST retained.
+
+[Expense · p. 8](https://eap.ethics.la.gov/cfsearch/LA-129883.pdf#page=8) · [Refund · p. 4](https://eap.ethics.la.gov/cfsearch/LA-129883.pdf#page=4)
+
+### LA-L04 · Two payroll descriptions overlap by 25 days
+
+A September 4 expense of $68,159.90 describes August 6–30. An October 3 expense of $134,344.90 describes August 1–September 17. The first date range appears unchanged through two amendments. A copied date range is plausible. In 2021 the committee also repeated a January pay period on two different dates while a second filer distinguished those months. Check payroll registers, staffing rosters, related invoices and credits. Neither the reported periods nor the amounts establish a duplicate check.
+
+[Original](https://eap.ethics.la.gov/cfsearch/LA-112834.pdf#page=624) · [First amendment](https://eap.ethics.la.gov/cfsearch/LA-115425.pdf#page=624) · [Second amendment](https://eap.ethics.la.gov/cfsearch/LA-122218.pdf#page=624) · [October line](https://eap.ethics.la.gov/cfsearch/LA-116375.pdf#page=277) · [2021 · Feb 1](https://eap.ethics.la.gov/cfsearch/LA-103262.pdf#page=180) · [2021 · Mar 1](https://eap.ethics.la.gov/cfsearch/LA-103262.pdf#page=181) · [Other filer · Jan](https://eap.ethics.la.gov/cfsearch/LA-97263.pdf#page=8) · [Other filer · Feb](https://eap.ethics.la.gov/cfsearch/LA-97817.pdf#page=6)
+
+## Source tables
+
+[campaign-receipts.csv](https://prisonrecords.github.io/Map/oversight/campaign-receipts.csv) · [citations.csv](https://prisonrecords.github.io/Map/oversight/citations.csv) · [claims.csv](https://prisonrecords.github.io/Map/oversight/claims.csv) · [custody.csv](https://prisonrecords.github.io/Map/oversight/custody.csv) · [doj-apportionments.csv](https://prisonrecords.github.io/Map/oversight/doj-apportionments.csv) · [federal-update.md](https://prisonrecords.github.io/Map/oversight/federal-update.md) · [grant-payees.csv](https://prisonrecords.github.io/Map/oversight/grant-payees.csv) · [grant-remittances.csv](https://prisonrecords.github.io/Map/oversight/grant-remittances.csv) · [jackson-schedule-f.csv](https://prisonrecords.github.io/Map/oversight/jackson-schedule-f.csv) · [richwood-days.csv](https://prisonrecords.github.io/Map/oversight/richwood-days.csv) · [seven-dockets.csv](https://prisonrecords.github.io/Map/oversight/seven-dockets.csv) · [supplier-checks.csv](https://prisonrecords.github.io/Map/oversight/supplier-checks.csv) · [union-adjustments.csv](https://prisonrecords.github.io/Map/oversight/union-adjustments.csv) · [union-audits.csv](https://prisonrecords.github.io/Map/oversight/union-audits.csv) · [union-months.csv](https://prisonrecords.github.io/Map/oversight/union-months.csv) · [ust-filings.csv](https://prisonrecords.github.io/Map/oversight/ust-filings.csv) · [ust-opposite-directions.csv](https://prisonrecords.github.io/Map/oversight/ust-opposite-directions.csv) · [ust-page-checks.csv](https://prisonrecords.github.io/Map/oversight/ust-page-checks.csv) · [ust-payers.csv](https://prisonrecords.github.io/Map/oversight/ust-payers.csv) · [ust-repeats.csv](https://prisonrecords.github.io/Map/oversight/ust-repeats.csv) · [welfare.csv](https://prisonrecords.github.io/Map/oversight/welfare.csv)
+
+For Union Parish, YTD means year to date. The adjustments file compares the October 2025 cumulative figures with September plus the October column. August 2026 was read from the scanned pages 21 to 23. For UST use included_in_gross before adding reported expenses. Each OMB schedule is a version and contains overlapping subtotals. Preserve federal accounts and spending authority separately from expenditure records.

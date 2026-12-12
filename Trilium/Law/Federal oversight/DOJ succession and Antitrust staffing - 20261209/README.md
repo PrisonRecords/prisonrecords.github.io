@@ -1,5 +1,16 @@
 # DOJ succession and Antitrust staffing: the actual sequence and legal mechanism
 
+## December 12, 2026 · DOJ received earlier access to $18,274,694
+
+On October 7, OMB approved a faster funding rate for DOJ General Legal Activities. Account 015-2027-2027-0128 shows $896,610,000 less $701,434,153 unavailable, leaving $195,175,847. At the ordinary 19.73% rate the same account would have had $176,901,153. The $18,274,694 difference measures timing.
+
+Antitrust has a separate appropriation. These schedules establish no transfer from Antitrust, spending on NVIDIA or reassignment of lawyers. Continued acceleration after the December extension requires another request. Check the next account schedule and the quarterly balances due to appropriators. Preserve each version separately.
+
+[October schedule · B3](https://apportionment-public.max.gov/Fiscal%20Year%202027/Department%20of%20Justice/JSON/FY2027_Agency%3DDOJ_Bureau%3DLEGALACT_TAFS%3D015-2027-2027-0128_Iteration%3D2_2026-10-07-17.55.json) · [Statute §122](https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf#page=5) · [Separate accounts](https://www.govinfo.gov/content/pkg/PLAW-119publ74/pdf/PLAW-119publ74.pdf#page=14) · [OMB extension procedure](https://www.whitehouse.gov/wp-content/uploads/2026/09/2026.09.28-Apportionment-of-the-Continuing-Resolutions-for-Fiscal-Year-2027-1.pdf?cb=1790612348#page=3) · [Quarterly balances §507](https://www.govinfo.gov/content/pkg/PLAW-119publ74/pdf/PLAW-119publ74.pdf#page=47) · [Compare the six schedules](https://prisonrecords.github.io/Map/oversight/doj-apportionments.csv)
+
+---
+
+
 **Review date: December 9, 2026, America/Denver.** This review preserves and tests the specific claim that the administration reassigned Antitrust staff immediately before a succession order, leaving Antitrust uniquely vacant and allowing the department to be captured through replacement appointments. The evidence supports a directed reassignment of Antitrust work and a meaningful change to the standing succession text. It also establishes that the Antitrust leadership vacancy began months earlier and identifies other listed offices with acting leadership. Those distinctions determine which mechanism is actually supported.
 
 The new order concerns **who can perform the Attorney General’s duties**. Section 2(a) places a qualified principal deputy into a vacant listed official’s place **in that AG succession list**. It does not itself appoint that person as the permanent head of Antitrust or transfer Antitrust’s cases. The separate staffing directive is where the immediate enforcement-capacity concern lies. [DOJ-C001–003, C016–025; [December 9 order](https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/), §§1–3.]
