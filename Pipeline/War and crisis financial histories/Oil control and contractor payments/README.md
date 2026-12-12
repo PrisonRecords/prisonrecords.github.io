@@ -1,5 +1,131 @@
 # Iraq and Iran: who controls the oil money?
 
+
+**December 12, 2026**
+
+In Iraq the occupation authority could direct spending from a fund fed by Iraqi oil. In Iran Washington could change which oil sales were allowed and where some payments had to go. Both U.S. administrations had put oil policy in writing before the fighting began.
+
+[Evidence ZIP](https://prisonrecords.github.io/Map/financial-history/oil-comparison/evidence.zip) · [Short brief](https://prisonrecords.github.io/Map/financial-history/oil-comparison/comparison-brief.txt) · [Fee calculations](https://prisonrecords.github.io/Map/financial-history/oil-comparison/rio-award-fees.csv) · [All findings](https://prisonrecords.github.io/Map/financial-history/oil-comparison/claims.csv)
+
+## Before the first strikes
+
+### Iraq · November 2002
+
+British official Jim Drummond recorded a U.S. proposal for a coalition-controlled trust for Iraqi oil income. The stated purpose was to benefit Iraqis. Other officials favored UN control or a quick handover. A Downing Street aide also recorded BP’s concern about losing contracts.
+
+[November minute](https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=389) · [Other proposals and BP](https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=390)
+
+### Iran · February 2025–26
+
+Trump told State and Treasury to drive Iranian oil exports to zero. On February 25, 2026, Treasury announced fresh sanctions on oil transport. The U.S. military campaign began three days later.
+
+[Presidential order](https://www.whitehouse.gov/presidential-actions/2025/02/national-security-presidential-memorandum-nspm-2/) · [Treasury action](https://home.treasury.gov/news/press-releases/sb0405) · [Start date](https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf#page=3)
+
+## What justified using force?
+
+### Iraq · Claim and review
+
+Congress authorized force in October 2002. On March 17, 2003, Bush expressed certainty Iraq still held prohibited weapons. Inspectors had found no sign of a revived nuclear program. A later U.S. commission rejected almost all the main prewar intelligence judgments about Iraq’s unconventional weapons.
+
+[Authorization](https://www.govinfo.gov/content/pkg/PLAW-107publ243/pdf/PLAW-107publ243.pdf#page=5) · [Bush](https://georgewbush-whitehouse.archives.gov/news/releases/2003/03/20030317-7.html) · [IAEA](https://www.iaea.org/sites/default/files/es2003.pdf#page=10) · [Commission](https://georgewbush-whitehouse.archives.gov/wmd/transmittal_letter.html)
+
+### Iran · Stock, intent and rebuilding
+
+Trump invoked presidential authority in a March 2 letter after the operation began. He said Iran ignored warnings against rebuilding. On March 18, Gabbard’s written account said there had been no effort to restore enrichment capability. The IAEA documented enriched material and a long gap in inspections. Those are separate questions. The missing piece is what evidence of rebuilding reached the President before February 28.
+
+[Letter](https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf#page=3) · [Trump](https://www.govinfo.gov/content/pkg/DCPD-202600141/pdf/DCPD-202600141.pdf#page=1) · [Gabbard](https://www.odni.gov/12660/pr-03-26/) · [IAEA](https://www.iranwatch.org/sites/default/files/httpswww.iaea_.orgsitesdefaultfilesgov2026-8.pdf#page=10)
+
+## Who held the power to pay?
+
+### Iraq · The occupation authority
+
+A British account of the April 30, 2003 meeting attributes a blunt point to Condoleezza Rice. Even with international monitors, the occupation authority would “write the cheques.” Resolution 1483 put that authority in charge of disbursements for specified Iraqi purposes, with consultation and oversight. Iraq took over in June 2004.
+
+[British readout](https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=418) · [UN terms](https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf#page=4) · [Implementation](https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=423) · [Handover](https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=440)
+
+### Iran · The power to permit a sale
+
+On March 20 Treasury temporarily allowed sales of qualifying Iranian oil already loaded. Six days later a reporter asked Trump about taking control of Iran’s oil. He answered, “It’s an option.” That statement came nearly a month into the campaign. In July Washington revoked a wider license and required certain payments to go to blocked U.S. accounts. The owner retained title.
+
+[March license](https://ofac.treasury.gov/media/935376/download#page=1) · [Trump exchange](https://www.govinfo.gov/content/pkg/DCPD-202600208/html/DCPD-202600208.htm) · [June and July rules](https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm) · [Ownership](https://ofac.treasury.gov/faqs/9)
+
+## Where did the money go?
+
+### Iraq · $1.2 billion disbursed
+
+The Army hired KBR to plan the oil work. GAO found the planning assignment went beyond the existing contract. The Army then awarded KBR the initial work without competition on March 8, 2003. The limited review accepted that award. International monitors later reported $1.2 billion already disbursed from Iraq’s development fund against $1.4 billion earmarked for the contract.
+
+[Planning decision](https://www.gao.gov/assets/a242676.html) · [Contract and orders](https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf#page=63) · [Fund disbursement](https://digitallibrary.un.org/record/577357/files/S_2006_394-EN.pdf#page=6)
+
+### Iran · A $200 million purchase
+
+The Jaya loaded Iranian crude on February 25 and reached India in April. Reuters reported that Indian Oil bought about two million barrels and paid roughly 95% against notice of readiness. It identified ICICI Bank as an intermediary. The seller and the final credit remain unverified. Applying July’s payment rule to this April purchase would give the wrong answer.
+
+[Vessel history](https://www.lloydslist.com/-/media/lloyds-list/daily-pdf/2026/04-april/dailypdf200426.pdf?rev=9740a229725f4a69bd71e0d6e83aba42#page=4) · [Reuters payment reporting](https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-refiners-pay-for-iran-oil-in-yuan-via-icici-bank-sources-say/articleshow/130327599.cms) · [April terms](https://ofac.treasury.gov/media/935376/download#page=1)
+
+## What happened to the bill?
+
+### Iraq · The price of delivery
+
+KBR supplied redactions to audit material sent to international monitors. A separate review found the settlement reasonable. Congress’s research service described one $871 million order with only $112 million in fuel and charges for trucks even while they sat idle. GAO found all ten orders reached final negotiation after the work ended. The government had already lost much of its bargaining power.
+
+[House testimony](https://www.govinfo.gov/content/pkg/CHRG-109hhrg23689/pdf/CHRG-109hhrg23689.pdf#page=116) · [Follow-up review](https://www.everycrsreport.com/files/20070625_RL31833_5c797661f7d9dbfe12e0c69441cc818b0a480d71.pdf#page=29) · [Negotiation timeline](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf#page=18)
+
+### Iran · The $300 billion promise
+
+The June 17 agreement called for a reconstruction plan worth at least $300 billion. It left financing details for a final deal. On restricted assets, paragraph 11 gave Iran’s central bank the choice of beneficiaries, with U.S. permissions required. The agreement expired in August. No funded reconstruction account appears in these records. The older $6 billion in Qatar is a separate balance.
+
+[Agreement ¶6](https://static.c-spanvideo.org/files/pressCenter/US-Iran-MOU.pdf#page=1) · [Beneficiaries ¶11](https://static.c-spanvideo.org/files/pressCenter/US-Iran-MOU.pdf#page=2) · [Expiry](https://www.everycrsreport.com/reports/R48887.html) · [Qatar](https://www.everycrsreport.com/reports/R43311.html)
+
+## KBR’s six orders and $43.868 million in award fees
+
+The Senate response identifies orders 5–10 as using Iraqi funds. Match those numbers to GAO’s award fees paid column. Five covered fuel imports and distribution. Order 6 covered infrastructure. The program drew on multiple funding sources, so the fee total cannot all be assigned to Iraqi money. The dollar amounts below are separate views of the same contract. Never add them to the $1.2 billion.
+
+| Order | Work | Fee paid |
+| --- | --- | ---: |
+| 5 | Fuel | $26,662,000 |
+| 6 | Repairs | $388,000 |
+| 7 | Fuel | $9,761,000 |
+| 8 | Fuel | $5,222,000 |
+| 9 | Fuel | $1,289,000 |
+| 10 | Fuel | $546,000 |
+| **5–10** | **Total** | **$43,868,000** |
+
+[Senate Q3](https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf#page=63) · [GAO table 3](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf#page=28) · [Funding mix](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf#page=21) · [All ten orders CSV](https://prisonrecords.github.io/Map/financial-history/oil-comparison/rio-award-fees.csv)
+
+GAO rounded each row to thousands. Across all ten orders the rows total $56.516 million, $1,000 above the printed total. Award fees compensate the contractor. Net profit requires a separate calculation.
+
+The record still needed on Iraq is a payment voucher identifying the account behind each fee. For Iran, it is the invoice and matching bank credit naming the seller of the Jaya cargo. Those would identify recipients beyond the current public records.
+
+### Supplement sources
+
+- [OIL-S018 · The Report of the Iraq Inquiry, vol. IX, section 10.3](https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf)
+- [OIL-S019 · Senate Armed Services, S. Hrg. 109-827 pt. 3, written answer to Ensign, Q3](https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf)
+- [OIL-S020 · UN S/2006/394, report from the international monitor of the Development Fund for Iraq](https://digitallibrary.un.org/record/577357/files/S_2006_394-EN.pdf)
+- [OIL-S021 · GAO-07-839, Defense Contract Management, RIO I](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf)
+- [OIL-S022 · House hearing on U.S. management of the Development Fund for Iraq](https://www.govinfo.gov/content/pkg/CHRG-109hhrg23689/pdf/CHRG-109hhrg23689.pdf)
+- [OIL-S023 · Congressional Research Service RL31833, Iraq reconstruction assistance](https://www.everycrsreport.com/files/20070625_RL31833_5c797661f7d9dbfe12e0c69441cc818b0a480d71.pdf)
+- [OIL-S024 · White House, National Security Presidential Memorandum 2](https://www.whitehouse.gov/presidential-actions/2025/02/national-security-presidential-memorandum-nspm-2/)
+- [OIL-S025 · Treasury, sanctions on Iranian oil transport and supply networks](https://home.treasury.gov/news/press-releases/sb0405)
+- [OIL-S026 · OFAC, Iran General License U](https://ofac.treasury.gov/media/935376/download)
+- [OIL-S027 · White House Cabinet exchange, DCPD-202600208](https://www.govinfo.gov/content/pkg/DCPD-202600208/html/DCPD-202600208.htm)
+- [OIL-S028 · Lloyd’s List Daily Briefing, tanker Jaya in India](https://www.lloydslist.com/-/media/lloyds-list/daily-pdf/2026/04-april/dailypdf200426.pdf?rev=9740a229725f4a69bd71e0d6e83aba42)
+- [OIL-S029 · Reuters via Economic Times, Indian refiners and the Jaya payment](https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-refiners-pay-for-iran-oil-in-yuan-via-icici-bank-sources-say/articleshow/130327599.cms)
+- [OIL-S030 · Islamabad memorandum of understanding, United States and Iran, public copy via C-SPAN](https://static.c-spanvideo.org/files/pressCenter/US-Iran-MOU.pdf)
+- [OIL-S031 · Congressional Research Service R48887, U.S. Conflict with Iran](https://www.everycrsreport.com/reports/R48887.html)
+- [OIL-S032 · Congressional Research Service R43311, Iran sanctions and authority to lift restrictions](https://www.everycrsreport.com/reports/R43311.html)
+- [OIL-S033 · George W. Bush, address on Iraq](https://georgewbush-whitehouse.archives.gov/news/releases/2003/03/20030317-7.html)
+- [OIL-S034 · Commission on U.S. intelligence capabilities, transmittal to the President](https://georgewbush-whitehouse.archives.gov/wmd/transmittal_letter.html)
+- [OIL-S035 · IAEA, Safeguards Statement for 2003, Iraq inspection record](https://www.iaea.org/sites/default/files/es2003.pdf)
+- [OIL-S036 · IAEA GOV/2026/8, Iranian safeguards, public copy via Iran Watch](https://www.iranwatch.org/sites/default/files/httpswww.iaea_.orgsitesdefaultfilesgov2026-8.pdf)
+- [OIL-S037 · President Trump, March 2 remarks, DCPD-202600141](https://www.govinfo.gov/content/pkg/DCPD-202600141/pdf/DCPD-202600141.pdf)
+- [OIL-S038 · ODNI, DNI Gabbard’s published Annual Threat Assessment remarks](https://www.odni.gov/12660/pr-03-26/)
+- [OIL-S039 · Public Law 107-243, Authorization for Use of Military Force Against Iraq Resolution of 2002](https://www.govinfo.gov/content/pkg/PLAW-107publ243/pdf/PLAW-107publ243.pdf)
+- [OIL-S040 · House Document 119-139, presidential notice of February 28 military action](https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf)
+
+## December 9 archive and graphics
+
+
 Research cutoff: December 9, 2026. Core result: **both campaigns made control over oil revenues a tool of state power. Iraq used occupation-era authority over a reconstruction and budget fund; Iran’s 2026 campaign uses a blockade, sanctions, reversible oil-sale permissions and restricted payment channels.** These are documented financial mechanisms. The named recipient and legal status of each payment still matter.
 
 ## The short comparison

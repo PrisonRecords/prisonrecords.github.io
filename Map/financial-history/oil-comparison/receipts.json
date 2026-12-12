@@ -1,7 +1,7 @@
 {
   "title": "Iraq and Iran: control of oil revenues and recipients",
-  "as_of": "2026-12-09",
-  "scope": "Iraq2003 occupation/DFI and subsequent service contracts; Iran oil enforcement context and2026 campaign through December9. Financial control, property title, authorizations, amounts and case status are separate.",
+  "as_of": "2026-12-12",
+  "scope": "Iraq prewar proposals, spending authority, KBR disbursements and fees. Iran sanctions, permissions, the Jaya purchase and the June agreement. December 12 supplement to the December 9 record. Dollar measures overlap.",
   "claims": [
     {
       "id": "OIL-C001",
@@ -638,6 +638,566 @@
       "capture_sha256": "ef1481eafd786f1b4fb4c01bf8ba7989c24d292a2e60260779f3825a5e7a565d",
       "document_date": "2026-11-01",
       "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C025",
+      "subject": "Coalition / Iraqi oil receipts",
+      "claim": "Jim Drummond recorded a U.S. proposal for a coalition-controlled trust holding Iraqi oil revenue for the benefit of Iraqis after talks in Washington.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2002-11-06 to 2002-11-08",
+      "measure": "prewar_proposal",
+      "status": "inquiry_citing_official_minute",
+      "source_ids": [
+        "OIL-S018"
+      ],
+      "locator": "§10.3 ¶¶52–53, 76–86, PDF pp.385–391",
+      "limits": "Other officials preferred UN control or early transfer to Iraq. This records a proposal. The division of power was still disputed.",
+      "category": "prewar_proposal",
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=389"
+      ],
+      "source_id": "OIL-S018",
+      "source_url": "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=389",
+      "source_title": "The Report of the Iraq Inquiry, vol. IX, section 10.3",
+      "capture_sha256": "f8790ee99496fcce3c3f697dc101f9de09e26ca89cd20942cdffd44a415db7ad",
+      "document_date": "2016-07-06",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C026",
+      "subject": "British government / BP",
+      "claim": "A Downing Street aide reported BP’s concern about losing business in Iraq. The UK embassy subsequently described State Department preference for a rapid return to Iraqi control.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2002-11 to 2002-12",
+      "measure": "commercial_interest",
+      "status": "inquiry_record",
+      "source_ids": [
+        "OIL-S018"
+      ],
+      "locator": "§10.3 ¶¶79–86",
+      "limits": "Commercial interest preceded the invasion. The later Rumaila contract has its own award history.",
+      "category": "commercial_interest",
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=390"
+      ],
+      "source_id": "OIL-S018",
+      "source_url": "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=390",
+      "source_title": "The Report of the Iraq Inquiry, vol. IX, section 10.3",
+      "capture_sha256": "f8790ee99496fcce3c3f697dc101f9de09e26ca89cd20942cdffd44a415db7ad",
+      "document_date": "2016-07-06",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C027",
+      "subject": "Condoleezza Rice / Coalition Provisional Authority",
+      "claim": "The British account of the April 30 discussion attributes to Rice the view that the CPA would write the checks even with international monitoring. The May resolution put disbursements under the Authority’s direction, with consultation and oversight. Bremer received implementing authority in June.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-04 to 2004-06",
+      "measure": "direction_of_spending",
+      "status": "official_readout_and_enacted_framework",
+      "source_ids": [
+        "OIL-S018",
+        "OIL-S001"
+      ],
+      "locator": "Inquiry ¶¶269, 285, 304–306, 416. Resolution 1483 ¶¶12–14, 20",
+      "limits": "The readout is a British record of the meeting. Iraqi ownership continued. Control transferred in June 2004.",
+      "category": "direction_of_spending",
+      "source_urls": [
+        "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=418",
+        "https://www.un.org/Depts/unmovic/new/documents/resolutions/s-res-1483.pdf#page=4"
+      ],
+      "source_id": "OIL-S018",
+      "source_url": "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=418",
+      "source_title": "The Report of the Iraq Inquiry, vol. IX, section 10.3",
+      "capture_sha256": "f8790ee99496fcce3c3f697dc101f9de09e26ca89cd20942cdffd44a415db7ad",
+      "document_date": "2016-07-06",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C028",
+      "subject": "KBR / Restore Iraqi Oil I",
+      "claim": "The Corps awarded KBR the sole-source contract on March 8. SIGIR identified task orders 5 through 10 as using Development Fund for Iraq money.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-03-08 and subsequent orders",
+      "measure": "contract_funding",
+      "status": "written_response_to_senate",
+      "source_ids": [
+        "OIL-S019",
+        "OIL-S018"
+      ],
+      "locator": "Senate printed p.57 Q3. Inquiry ¶¶168–175",
+      "limits": "The limited review found justification for the award. This scope does not assign the source of every payment.",
+      "category": "contract_funding",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf#page=63",
+        "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf#page=404"
+      ],
+      "source_id": "OIL-S019",
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf#page=63",
+      "source_title": "Senate Armed Services, S. Hrg. 109-827 pt. 3, written answer to Ensign, Q3",
+      "capture_sha256": "8308b0de0e23ff3ee55011081760dcf8c5a1fde7b905e4794d3639ceefd6299e",
+      "document_date": "2006-02-07",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C029",
+      "subject": "Development Fund for Iraq / KBR contract",
+      "claim": "The international monitoring board was informed that the fund had already disbursed about $1.2 billion of $1.4 billion earmarked for the KBR contract.",
+      "amount": 1200000000,
+      "currency": "USD",
+      "unit": "approximate_dollars",
+      "period": "reported 2006-06-14",
+      "measure": "reported_cumulative_disbursement",
+      "status": "monitor_report_to_UN",
+      "source_ids": [
+        "OIL-S020",
+        "OIL-S004"
+      ],
+      "locator": "S/2006/394 annex p.6, KBR review. SIGIR p.35 for allocation",
+      "limits": "A cumulative amount within the allocation in C007. The fund pooled several inflows. Recipient vouchers, net earnings and final account splits remain separate.",
+      "category": "reported_cumulative_disbursement",
+      "source_urls": [
+        "https://digitallibrary.un.org/record/577357/files/S_2006_394-EN.pdf#page=6",
+        "https://www.govinfo.gov/content/pkg/GOVPUB-S-PURL-LPS86418/pdf/GOVPUB-S-PURL-LPS86418.pdf#page=35"
+      ],
+      "source_id": "OIL-S020",
+      "source_url": "https://digitallibrary.un.org/record/577357/files/S_2006_394-EN.pdf#page=6",
+      "source_title": "UN S/2006/394, report from the international monitor of the Development Fund for Iraq",
+      "capture_sha256": "84e3cc57df54c287e3e9542f2b53a49f8fee710054579edd9bd585b8760f8000",
+      "document_date": "2006-06-14",
+      "source_class": "international_oversight_record"
+    },
+    {
+      "id": "OIL-C030",
+      "subject": "KBR / Restore Iraqi Oil I",
+      "claim": "GAO found that final negotiations on all ten orders came after work ended. Funding for order 5 rose from $24 million to $871 million as the requirements expanded.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003–2006",
+      "measure": "contract_funding_change",
+      "status": "GAO_finding",
+      "source_ids": [
+        "OIL-S021"
+      ],
+      "locator": "GAO PDF pp.18–22",
+      "limits": "Funding is a ceiling on the work at that time. Civilian shortages, expanding requirements and short funding windows affected price and timing.",
+      "category": "contract_funding_change",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf#page=21"
+      ],
+      "source_id": "OIL-S021",
+      "source_url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf#page=21",
+      "source_title": "GAO-07-839, Defense Contract Management, RIO I",
+      "capture_sha256": "93037756867d25c2123797f993140ae2199108c79f2d438b9edbaadbb57b4819",
+      "document_date": "2007-07-31",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C031",
+      "subject": "KBR / RIO I orders 5–10",
+      "claim": "Paid award fees for the six orders that drew on the Iraqi fund sum to approximately $43.868 million. Order 5 accounts for $26.662 million.",
+      "amount": 43868000,
+      "currency": "USD",
+      "unit": "rounded_to_thousands",
+      "period": "RIO I as reported 2007-07-31",
+      "measure": "order_award_fees_paid",
+      "status": "calculation_from_two_records",
+      "source_ids": [
+        "OIL-S021",
+        "OIL-S019"
+      ],
+      "locator": "GAO table 3, printed p.24. Senate Q3 printed p.57. Sum rows 5–10 in thousands of dollars.",
+      "limits": "Program funding came from multiple sources. The table does not assign each fee dollar to a bank account. Never add to C007 or C029. These fees are gross remuneration.",
+      "category": "order_award_fees_paid",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf#page=28",
+        "https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf#page=63"
+      ],
+      "source_id": "OIL-S021",
+      "source_url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf#page=28",
+      "source_title": "GAO-07-839, Defense Contract Management, RIO I",
+      "capture_sha256": "93037756867d25c2123797f993140ae2199108c79f2d438b9edbaadbb57b4819",
+      "document_date": "2007-07-31",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C032",
+      "subject": "Defense Department / KBR / international monitoring board",
+      "claim": "KBR supplied redactions for audit material sent to the monitor after concerns about protected contractor data. Defense officials described separate review arrangements involving unredacted records.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2005-06-21",
+      "measure": "audit_access",
+      "status": "congressional_testimony",
+      "source_ids": [
+        "OIL-S022"
+      ],
+      "locator": "Hearing PDF pp.116–118",
+      "limits": "Access differed across reviewers. The subsequent review is recorded in C033.",
+      "category": "audit_access",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/CHRG-109hhrg23689/pdf/CHRG-109hhrg23689.pdf#page=116"
+      ],
+      "source_id": "OIL-S022",
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-109hhrg23689/pdf/CHRG-109hhrg23689.pdf#page=116",
+      "source_title": "House hearing on U.S. management of the Development Fund for Iraq",
+      "capture_sha256": "b13540f8c48ca614e070592266cad7dc2e79d3afa1b9708f4ab44af7656f9bde",
+      "document_date": "2005-06-21",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C033",
+      "subject": "KBR / U.S. Army Corps of Engineers",
+      "claim": "The congressional account of the follow-up review supports the settlement and attributes high costs to delivery. For one $871 million order CRS put fuel at $112 million and described charges for trucks even while idle.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2006-11 to 2007-06",
+      "measure": "delivery_cost_structure",
+      "status": "CRS_summary_of_audit",
+      "source_ids": [
+        "OIL-S023",
+        "OIL-S021"
+      ],
+      "locator": "RL31833 p.CRS-26 and note 62. GAO table 2 covers a separate fee calculation.",
+      "limits": "CRS gives rounded figures. GAO’s similar $112 million fee-base exclusion across the contract is a different measure. The review did not establish theft.",
+      "category": "delivery_cost_structure",
+      "source_urls": [
+        "https://www.everycrsreport.com/files/20070625_RL31833_5c797661f7d9dbfe12e0c69441cc818b0a480d71.pdf#page=29",
+        "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf#page=16"
+      ],
+      "source_id": "OIL-S023",
+      "source_url": "https://www.everycrsreport.com/files/20070625_RL31833_5c797661f7d9dbfe12e0c69441cc818b0a480d71.pdf#page=29",
+      "source_title": "Congressional Research Service RL31833, Iraq reconstruction assistance",
+      "capture_sha256": "f37e65c99c036dbd48613b722f0f252b2b4b57c72b8289089a9000a1dca46565",
+      "document_date": "2007-06-25",
+      "source_class": "congressional_research"
+    },
+    {
+      "id": "OIL-C034",
+      "subject": "State Department / Treasury / Iranian oil exports",
+      "claim": "NSPM-2 tasked State, working with Treasury, with driving Iranian oil exports to zero. Treasury announced additional sanctions against oil transport networks three days before February 28.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2025-02-04 to 2026-02-25",
+      "measure": "prewar_oil_policy",
+      "status": "presidential_direction_and_enforcement",
+      "source_ids": [
+        "OIL-S024",
+        "OIL-S025",
+        "OIL-S040"
+      ],
+      "locator": "Memorandum §2(b)(ii), Treasury opening section, House Doc. 119-139",
+      "limits": "The economic objective preceded the 2026 campaign. These records do not establish the reason force was chosen.",
+      "category": "prewar_oil_policy",
+      "source_urls": [
+        "https://www.whitehouse.gov/presidential-actions/2025/02/national-security-presidential-memorandum-nspm-2/",
+        "https://home.treasury.gov/news/press-releases/sb0405",
+        "https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf"
+      ],
+      "source_id": "OIL-S024",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2025/02/national-security-presidential-memorandum-nspm-2/",
+      "source_title": "White House, National Security Presidential Memorandum 2",
+      "capture_sha256": "2f8bfb59e37bcccc13537dd7e44118a1343d0533870a010fbcae979d9a814f6e",
+      "document_date": "2025-02-04",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C035",
+      "subject": "OFAC / Iranian oil buyers",
+      "claim": "License U temporarily allowed certain sales and deliveries of Iranian oil already loaded by 12:01 a.m. EDT March 20. The window closed at 12:01 a.m. EDT April 19.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-03-20 to 2026-04-19",
+      "measure": "temporary_permission",
+      "status": "general_license",
+      "source_ids": [
+        "OIL-S026"
+      ],
+      "locator": "GL U ¶¶(a)–(b)",
+      "limits": "Exclusions applied. The July X1 blocked-account term cannot be applied retroactively to an April purchase.",
+      "category": "temporary_permission",
+      "source_urls": [
+        "https://ofac.treasury.gov/media/935376/download#page=1"
+      ],
+      "source_id": "OIL-S026",
+      "source_url": "https://ofac.treasury.gov/media/935376/download#page=1",
+      "source_title": "OFAC, Iran General License U",
+      "capture_sha256": "552e32efaba9cc9ffcbece7a6c5d3b19bc5b4fd79f88faf0cfcfe6b6c2aa819c",
+      "document_date": "2026-03-20",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C036",
+      "subject": "Donald Trump / Iranian oil",
+      "claim": "A reporter asked about taking control of Iranian oil. Trump called it an option and discussed Venezuela.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-03-26",
+      "measure": "stated_option",
+      "status": "official_transcript",
+      "source_ids": [
+        "OIL-S027",
+        "OIL-S040"
+      ],
+      "locator": "Cabinet exchange under Iran/U.S. Diplomatic Engagement, Oil Supply and Refining, Venezuela",
+      "limits": "The statement came after military action began. It is evidence of considering an option, not an order transferring title.",
+      "category": "stated_option",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/DCPD-202600208/html/DCPD-202600208.htm",
+        "https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf"
+      ],
+      "source_id": "OIL-S027",
+      "source_url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/html/DCPD-202600208.htm",
+      "source_title": "White House Cabinet exchange, DCPD-202600208",
+      "capture_sha256": "bc6053c5459070a4776b3f3921e5ebe47dcbe8527a4fc66d993f4c42ab8a2640",
+      "document_date": "2026-03-26",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C037",
+      "subject": "Jaya / Indian Oil Corporation",
+      "claim": "Lloyd’s List dated the loading to February 25. Reuters reported an Indian Oil purchase of about two million barrels for roughly $200 million, with Jaya reaching Paradip in April.",
+      "amount": 200000000,
+      "currency": "USD",
+      "unit": "estimated_dollars",
+      "period": "2026-02-25 to 2026-04-17",
+      "measure": "reported_purchase_value",
+      "status": "trade_press_and_wire",
+      "source_ids": [
+        "OIL-S029",
+        "OIL-S028",
+        "OIL-S026"
+      ],
+      "locator": "Reuters April 17, Jaya paragraphs. Lloyd’s List April 20 p.4",
+      "limits": "The reported April delivery fell within the license dates. A vessel match and timing cannot certify every license condition. The seller remained unidentified.",
+      "category": "reported_purchase_value",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-refiners-pay-for-iran-oil-in-yuan-via-icici-bank-sources-say/articleshow/130327599.cms",
+        "https://www.lloydslist.com/-/media/lloyds-list/daily-pdf/2026/04-april/dailypdf200426.pdf?rev=9740a229725f4a69bd71e0d6e83aba42#page=4",
+        "https://ofac.treasury.gov/media/935376/download"
+      ],
+      "source_id": "OIL-S029",
+      "source_url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-refiners-pay-for-iran-oil-in-yuan-via-icici-bank-sources-say/articleshow/130327599.cms",
+      "source_title": "Reuters via Economic Times, Indian refiners and the Jaya payment",
+      "capture_sha256": "8bbd912ead1a357065741c7736a8999311b2a3f5027982ac2085651bf2762164",
+      "document_date": "2026-04-17",
+      "source_class": "reported_transaction"
+    },
+    {
+      "id": "OIL-C038",
+      "subject": "Indian Oil Corporation / Jaya",
+      "claim": "Two Reuters sources put the payment against notice of readiness at about 95 percent of the purchase value. Reuters identified ICICI Bank as an intermediary.",
+      "amount": 95,
+      "currency": null,
+      "unit": "percent",
+      "period": "reported 2026-04-17",
+      "measure": "reported_payment_fraction",
+      "status": "wire_sources",
+      "source_ids": [
+        "OIL-S029"
+      ],
+      "locator": "Reuters paragraphs on notice of readiness and seller identity",
+      "limits": "Part of C037. No seller credit or final bank statement is in this record. The intermediary is not the beneficiary.",
+      "category": "reported_payment_fraction",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-refiners-pay-for-iran-oil-in-yuan-via-icici-bank-sources-say/articleshow/130327599.cms"
+      ],
+      "source_id": "OIL-S029",
+      "source_url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-refiners-pay-for-iran-oil-in-yuan-via-icici-bank-sources-say/articleshow/130327599.cms",
+      "source_title": "Reuters via Economic Times, Indian refiners and the Jaya payment",
+      "capture_sha256": "8bbd912ead1a357065741c7736a8999311b2a3f5027982ac2085651bf2762164",
+      "document_date": "2026-04-17",
+      "source_class": "reported_transaction"
+    },
+    {
+      "id": "OIL-C039",
+      "subject": "U.S. / Iran / regional partners",
+      "claim": "Paragraph 6 called for a reconstruction and development plan of at least $300 billion. Negotiators left the mechanism for a final deal. CRS describes collapse and expiry in August.",
+      "amount": 300000000000,
+      "currency": "USD",
+      "unit": "proposed_minimum_dollars",
+      "period": "2026-06-17 to 2026-08",
+      "measure": "proposed_plan_minimum",
+      "status": "agreement_and_followup",
+      "source_ids": [
+        "OIL-S030",
+        "OIL-S031"
+      ],
+      "locator": "MOU ¶¶3 and 6. CRS R48887 summary and discussion of the June MOU",
+      "limits": "A planning commitment, with no funded balance, executed award or deposit demonstrated here.",
+      "category": "proposed_plan_minimum",
+      "source_urls": [
+        "https://static.c-spanvideo.org/files/pressCenter/US-Iran-MOU.pdf#page=1",
+        "https://www.everycrsreport.com/reports/R48887.html"
+      ],
+      "source_id": "OIL-S030",
+      "source_url": "https://static.c-spanvideo.org/files/pressCenter/US-Iran-MOU.pdf#page=1",
+      "source_title": "Islamabad memorandum of understanding, United States and Iran, public copy via C-SPAN",
+      "capture_sha256": "713ed2b83b48ef1adc2b8813a825741db12c9d95c146f8bd82801932811f846b",
+      "document_date": "2026-06-17",
+      "source_class": "bilateral_text"
+    },
+    {
+      "id": "OIL-C040",
+      "subject": "U.S. Treasury / Central Bank of Iran",
+      "claim": "The June text paired U.S. permission for oil trade and payments with Iranian central bank designation of final beneficiaries of released assets. Washington revoked License X on July 7. X1 required payments owed to blocked persons under that license to go into blocked U.S. accounts.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-06-17 to 2026-07-17",
+      "measure": "permission_and_beneficiary",
+      "status": "agreement_and_licensing_record",
+      "source_ids": [
+        "OIL-S030",
+        "OIL-S011",
+        "OIL-S031",
+        "OIL-S012"
+      ],
+      "locator": "MOU ¶¶10–11, GL X1, OFAC FAQ 9",
+      "limits": "Frozen assets, new oil sales and reconstruction pledges are separate. A blocked balance can retain its original owner. No bank posting is implied.",
+      "category": "permission_and_beneficiary",
+      "source_urls": [
+        "https://static.c-spanvideo.org/files/pressCenter/US-Iran-MOU.pdf#page=2",
+        "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20010.htm",
+        "https://www.everycrsreport.com/reports/R48887.html",
+        "https://ofac.treasury.gov/faqs/9"
+      ],
+      "source_id": "OIL-S030",
+      "source_url": "https://static.c-spanvideo.org/files/pressCenter/US-Iran-MOU.pdf#page=2",
+      "source_title": "Islamabad memorandum of understanding, United States and Iran, public copy via C-SPAN",
+      "capture_sha256": "713ed2b83b48ef1adc2b8813a825741db12c9d95c146f8bd82801932811f846b",
+      "document_date": "2026-06-17",
+      "source_class": "bilateral_text"
+    },
+    {
+      "id": "OIL-C041",
+      "subject": "Iranian funds / Qatari banks",
+      "claim": "CRS reported that roughly $6 billion transferred to Qatar in 2023 appeared to remain in banks there.",
+      "amount": 6000000000,
+      "currency": "USD",
+      "unit": "approximate_dollars",
+      "period": "as assessed 2026-08-19",
+      "measure": "prior_restricted_assets",
+      "status": "congressional_assessment",
+      "source_ids": [
+        "OIL-S032",
+        "OIL-S030"
+      ],
+      "locator": "R43311, Iran’s Frozen Assets, notes 44–45",
+      "limits": "Bank location alone cannot establish who could authorize a particular withdrawal. This figure predates the 2026 memorandum.",
+      "category": "prior_restricted_assets",
+      "source_urls": [
+        "https://www.everycrsreport.com/reports/R43311.html",
+        "https://static.c-spanvideo.org/files/pressCenter/US-Iran-MOU.pdf"
+      ],
+      "source_id": "OIL-S032",
+      "source_url": "https://www.everycrsreport.com/reports/R43311.html",
+      "source_title": "Congressional Research Service R43311, Iran sanctions and authority to lift restrictions",
+      "capture_sha256": "64be32c80fe0607b16f1713fb86406f71c7cb502f71a3da3998647bc2aecd199",
+      "document_date": "2026-08-19",
+      "source_class": "congressional_research"
+    },
+    {
+      "id": "OIL-C042",
+      "subject": "Iraq / presidential address / intelligence review",
+      "claim": "Bush expressed certainty that Iraq still held prohibited weapons. The U.S. commission later rejected almost all the principal prewar judgments. IAEA inspections through March 17 found no credible sign of nuclear program revival.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-03-17 to 2005-03-31",
+      "measure": "threat_assessment",
+      "status": "retrospective_review",
+      "source_ids": [
+        "OIL-S033",
+        "OIL-S034",
+        "OIL-S035"
+      ],
+      "locator": "March 17 address, commission letter, IAEA 2003 summary p.10",
+      "limits": "The IAEA conclusion was nuclear-specific. Bush spoke about several weapons categories.",
+      "category": "threat_assessment",
+      "source_urls": [
+        "https://georgewbush-whitehouse.archives.gov/news/releases/2003/03/20030317-7.html",
+        "https://georgewbush-whitehouse.archives.gov/wmd/transmittal_letter.html",
+        "https://www.iaea.org/sites/default/files/es2003.pdf#page=10"
+      ],
+      "source_id": "OIL-S033",
+      "source_url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/03/20030317-7.html",
+      "source_title": "George W. Bush, address on Iraq",
+      "capture_sha256": "d560932d15968a847b1fedbc52ad46d8d569dfb72e73c94382a813251b5f665a",
+      "document_date": "2003-03-17",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C043",
+      "subject": "Iran / IAEA / presidential remarks / ODNI",
+      "claim": "IAEA reported an existing enriched stock and a prolonged verification gap. Trump said Iran had disregarded warnings against rebuilding. Gabbard’s published statement described no effort to rebuild enrichment capability after the June 2025 strikes.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2026-02-27 to 2026-03-18",
+      "measure": "threat_assessment",
+      "status": "parallel_public_records",
+      "source_ids": [
+        "OIL-S036",
+        "OIL-S037",
+        "OIL-S038"
+      ],
+      "locator": "GOV/2026/8 ¶¶49–55, released March 4. DCPD-202600141 p.1. ODNI published statement, Iran section.",
+      "limits": "Intent, retained stock and active reconstruction are distinct. These publications do not show what was in a private briefing.",
+      "category": "threat_assessment",
+      "source_urls": [
+        "https://www.iranwatch.org/sites/default/files/httpswww.iaea_.orgsitesdefaultfilesgov2026-8.pdf#page=10",
+        "https://www.govinfo.gov/content/pkg/DCPD-202600141/pdf/DCPD-202600141.pdf#page=1",
+        "https://www.odni.gov/12660/pr-03-26/"
+      ],
+      "source_id": "OIL-S036",
+      "source_url": "https://www.iranwatch.org/sites/default/files/httpswww.iaea_.orgsitesdefaultfilesgov2026-8.pdf#page=10",
+      "source_title": "IAEA GOV/2026/8, Iranian safeguards, public copy via Iran Watch",
+      "capture_sha256": "1941bae3c7db762380bd8b6b150845757b47693351e487dd4375a5876568b6d0",
+      "document_date": "2026-02-27",
+      "source_class": "international_oversight_record"
+    },
+    {
+      "id": "OIL-C044",
+      "subject": "U.S. Congress / presidents Bush and Trump",
+      "claim": "Congress passed an Iraq-specific authorization in October 2002. Trump’s March 2 notice to Congress for action on February 28 relied on his constitutional authority as President.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2002-10-16 and 2026-03-02",
+      "measure": "domestic_authority_cited",
+      "status": "statute_and_notice",
+      "source_ids": [
+        "OIL-S039",
+        "OIL-S040"
+      ],
+      "locator": "Public Law 107-243 §3 and House Document 119-139 pp.1–2",
+      "limits": "The domestic instruments differ. This comparison does not adjudicate legality under domestic or international law.",
+      "category": "domestic_authority_cited",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/PLAW-107publ243/pdf/PLAW-107publ243.pdf#page=5",
+        "https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf#page=3"
+      ],
+      "source_id": "OIL-S039",
+      "source_url": "https://www.govinfo.gov/content/pkg/PLAW-107publ243/pdf/PLAW-107publ243.pdf#page=5",
+      "source_title": "Public Law 107-243, Authorization for Use of Military Force Against Iraq Resolution of 2002",
+      "capture_sha256": "16f448c91fb711f7c89f6ceeede61c39659bc57fadb11f474cf78e43bafd2e2f",
+      "document_date": "2002-10-16",
+      "source_class": "primary_government_record"
     }
   ],
   "sources": [
@@ -951,6 +1511,443 @@
       "capture_id": "OIL-S017",
       "source_id": "OIL-S017",
       "privacy_note": "Capture metadata only; no private workspace paths or copyright news copies published."
+    },
+    {
+      "id": "OIL-S018",
+      "title": "The Report of the Iraq Inquiry, vol. IX, section 10.3",
+      "url": "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf",
+      "document_date": "2016-07-06",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:53:03.733198+00:00",
+      "sha256": "f8790ee99496fcce3c3f697dc101f9de09e26ca89cd20942cdffd44a415db7ad",
+      "bytes": 7771648,
+      "mime_type": "application/pdf",
+      "final_url": "https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf",
+      "capture_status": "captured",
+      "pages": 560,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S018",
+      "source_id": "OIL-S018",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S019",
+      "title": "Senate Armed Services, S. Hrg. 109-827 pt. 3, written answer to Ensign, Q3",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf",
+      "document_date": "2006-02-07",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:53:03.864737+00:00",
+      "sha256": "8308b0de0e23ff3ee55011081760dcf8c5a1fde7b905e4794d3639ceefd6299e",
+      "bytes": 4414376,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf",
+      "capture_status": "captured",
+      "pages": 319,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S019",
+      "source_id": "OIL-S019",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S020",
+      "title": "UN S/2006/394, report from the international monitor of the Development Fund for Iraq",
+      "url": "https://digitallibrary.un.org/record/577357/files/S_2006_394-EN.pdf",
+      "document_date": "2006-06-14",
+      "source_class": "international_oversight_record",
+      "retrieved_at": "2026-12-12T22:01:55.895361+00:00",
+      "sha256": "84e3cc57df54c287e3e9542f2b53a49f8fee710054579edd9bd585b8760f8000",
+      "bytes": 43133,
+      "mime_type": "application/pdf",
+      "final_url": "https://digitallibrary.un.org/record/577357/files/S_2006_394-EN.pdf",
+      "capture_status": "captured",
+      "pages": 7,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S020",
+      "source_id": "OIL-S020",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S021",
+      "title": "GAO-07-839, Defense Contract Management, RIO I",
+      "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf",
+      "document_date": "2007-07-31",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:53:40.692334+00:00",
+      "sha256": "93037756867d25c2123797f993140ae2199108c79f2d438b9edbaadbb57b4819",
+      "bytes": 712432,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf",
+      "capture_status": "captured",
+      "pages": 41,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S021",
+      "source_id": "OIL-S021",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S022",
+      "title": "House hearing on U.S. management of the Development Fund for Iraq",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-109hhrg23689/pdf/CHRG-109hhrg23689.pdf",
+      "document_date": "2005-06-21",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:53:08.413643+00:00",
+      "sha256": "b13540f8c48ca614e070592266cad7dc2e79d3afa1b9708f4ab44af7656f9bde",
+      "bytes": 7726445,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.govinfo.gov/content/pkg/CHRG-109hhrg23689/pdf/CHRG-109hhrg23689.pdf",
+      "capture_status": "captured",
+      "pages": 235,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S022",
+      "source_id": "OIL-S022",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S023",
+      "title": "Congressional Research Service RL31833, Iraq reconstruction assistance",
+      "url": "https://www.everycrsreport.com/files/20070625_RL31833_5c797661f7d9dbfe12e0c69441cc818b0a480d71.pdf",
+      "document_date": "2007-06-25",
+      "source_class": "congressional_research",
+      "retrieved_at": "2026-12-12T22:02:58.318432+00:00",
+      "sha256": "f37e65c99c036dbd48613b722f0f252b2b4b57c72b8289089a9000a1dca46565",
+      "bytes": 218512,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.everycrsreport.com/files/20070625_RL31833_5c797661f7d9dbfe12e0c69441cc818b0a480d71.pdf",
+      "capture_status": "captured",
+      "pages": 38,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S023",
+      "source_id": "OIL-S023",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S024",
+      "title": "White House, National Security Presidential Memorandum 2",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/02/national-security-presidential-memorandum-nspm-2/",
+      "document_date": "2025-02-04",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:55:48.048678+00:00",
+      "sha256": "2f8bfb59e37bcccc13537dd7e44118a1343d0533870a010fbcae979d9a814f6e",
+      "bytes": 299943,
+      "mime_type": "text/html",
+      "final_url": "https://www.whitehouse.gov/presidential-actions/2025/02/national-security-presidential-memorandum-nspm-2/",
+      "capture_status": "captured",
+      "pages": null,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S024",
+      "source_id": "OIL-S024",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S025",
+      "title": "Treasury, sanctions on Iranian oil transport and supply networks",
+      "url": "https://home.treasury.gov/news/press-releases/sb0405",
+      "document_date": "2026-02-25",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:55:48.048447+00:00",
+      "sha256": "9ec384a767ecbe1c9a0e919c691d3d69ad4ca6e7b5ebe14b8b96698ec816721b",
+      "bytes": 81532,
+      "mime_type": "text/html",
+      "final_url": "https://home.treasury.gov/news/press-releases/sb0405",
+      "capture_status": "captured",
+      "pages": null,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S025",
+      "source_id": "OIL-S025",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S026",
+      "title": "OFAC, Iran General License U",
+      "url": "https://ofac.treasury.gov/media/935376/download",
+      "document_date": "2026-03-20",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:55:57.518632+00:00",
+      "sha256": "552e32efaba9cc9ffcbece7a6c5d3b19bc5b4fd79f88faf0cfcfe6b6c2aa819c",
+      "bytes": 203395,
+      "mime_type": "application/pdf",
+      "final_url": "https://ofac.treasury.gov/media/935376/download",
+      "capture_status": "captured",
+      "pages": 2,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S026",
+      "source_id": "OIL-S026",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S027",
+      "title": "White House Cabinet exchange, DCPD-202600208",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/html/DCPD-202600208.htm",
+      "document_date": "2026-03-26",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:57:59.245309+00:00",
+      "sha256": "bc6053c5459070a4776b3f3921e5ebe47dcbe8527a4fc66d993f4c42ab8a2640",
+      "bytes": 148337,
+      "mime_type": "text/html",
+      "final_url": "https://www.govinfo.gov/content/pkg/DCPD-202600208/html/DCPD-202600208.htm",
+      "capture_status": "captured",
+      "pages": null,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S027",
+      "source_id": "OIL-S027",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S028",
+      "title": "Lloyd’s List Daily Briefing, tanker Jaya in India",
+      "url": "https://www.lloydslist.com/-/media/lloyds-list/daily-pdf/2026/04-april/dailypdf200426.pdf?rev=9740a229725f4a69bd71e0d6e83aba42",
+      "document_date": "2026-04-20",
+      "source_class": "maritime_reporting",
+      "retrieved_at": "2026-12-12T21:55:14.240351+00:00",
+      "sha256": "fd77de8dad4e7dd4a356a559ecb9e995400b64e5554cdad0d028fc70950c69b2",
+      "bytes": 5045397,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.lloydslist.com/-/media/lloyds-list/daily-pdf/2026/04-april/dailypdf200426.pdf?rev=9740a229725f4a69bd71e0d6e83aba42",
+      "capture_status": "captured",
+      "pages": 17,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S028",
+      "source_id": "OIL-S028",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S029",
+      "title": "Reuters via Economic Times, Indian refiners and the Jaya payment",
+      "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-refiners-pay-for-iran-oil-in-yuan-via-icici-bank-sources-say/articleshow/130327599.cms",
+      "document_date": "2026-04-17",
+      "source_class": "reported_transaction",
+      "retrieved_at": "2026-12-12T21:54:46.372902+00:00",
+      "sha256": "8bbd912ead1a357065741c7736a8999311b2a3f5027982ac2085651bf2762164",
+      "bytes": 307140,
+      "mime_type": "text/html",
+      "final_url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-refiners-pay-for-iran-oil-in-yuan-via-icici-bank-sources-say/articleshow/130327599.cms",
+      "capture_status": "captured",
+      "pages": null,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S029",
+      "source_id": "OIL-S029",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S030",
+      "title": "Islamabad memorandum of understanding, United States and Iran, public copy via C-SPAN",
+      "url": "https://static.c-spanvideo.org/files/pressCenter/US-Iran-MOU.pdf",
+      "document_date": "2026-06-17",
+      "source_class": "bilateral_text",
+      "retrieved_at": "2026-12-12T22:00:30.190604+00:00",
+      "sha256": "713ed2b83b48ef1adc2b8813a825741db12c9d95c146f8bd82801932811f846b",
+      "bytes": 76802,
+      "mime_type": "application/pdf",
+      "final_url": "https://static.c-spanvideo.org/files/pressCenter/US-Iran-MOU.pdf",
+      "capture_status": "captured",
+      "pages": 2,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S030",
+      "source_id": "OIL-S030",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S031",
+      "title": "Congressional Research Service R48887, U.S. Conflict with Iran",
+      "url": "https://www.everycrsreport.com/reports/R48887.html",
+      "document_date": "2026-09-18",
+      "source_class": "congressional_research",
+      "retrieved_at": "2026-12-12T21:57:59.518960+00:00",
+      "sha256": "fcd785b8f6c10ece9f8780df39b379f9eaa5101643718806250953d14619bb63",
+      "bytes": 94565,
+      "mime_type": "text/html",
+      "final_url": "https://www.everycrsreport.com/reports/R48887.html",
+      "capture_status": "captured",
+      "pages": null,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S031",
+      "source_id": "OIL-S031",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S032",
+      "title": "Congressional Research Service R43311, Iran sanctions and authority to lift restrictions",
+      "url": "https://www.everycrsreport.com/reports/R43311.html",
+      "document_date": "2026-08-19",
+      "source_class": "congressional_research",
+      "retrieved_at": "2026-12-12T22:01:54.897563+00:00",
+      "sha256": "64be32c80fe0607b16f1713fb86406f71c7cb502f71a3da3998647bc2aecd199",
+      "bytes": 171090,
+      "mime_type": "text/html",
+      "final_url": "https://www.everycrsreport.com/reports/R43311.html",
+      "capture_status": "captured",
+      "pages": null,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S032",
+      "source_id": "OIL-S032",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S033",
+      "title": "George W. Bush, address on Iraq",
+      "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/03/20030317-7.html",
+      "document_date": "2003-03-17",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:55:47.279758+00:00",
+      "sha256": "d560932d15968a847b1fedbc52ad46d8d569dfb72e73c94382a813251b5f665a",
+      "bytes": 30296,
+      "mime_type": "text/html",
+      "final_url": "https://georgewbush-whitehouse.archives.gov/news/releases/2003/03/20030317-7.html",
+      "capture_status": "captured",
+      "pages": null,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S033",
+      "source_id": "OIL-S033",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S034",
+      "title": "Commission on U.S. intelligence capabilities, transmittal to the President",
+      "url": "https://georgewbush-whitehouse.archives.gov/wmd/transmittal_letter.html",
+      "document_date": "2005-03-31",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:55:47.253291+00:00",
+      "sha256": "fc8979ca5692c329f653be39d34e3c0092f1d1d5130ebf1b8387495c8c691cdb",
+      "bytes": 34514,
+      "mime_type": "text/html",
+      "final_url": "https://georgewbush-whitehouse.archives.gov/wmd/transmittal_letter.html",
+      "capture_status": "captured",
+      "pages": null,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S034",
+      "source_id": "OIL-S034",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S035",
+      "title": "IAEA, Safeguards Statement for 2003, Iraq inspection record",
+      "url": "https://www.iaea.org/sites/default/files/es2003.pdf",
+      "document_date": "2003",
+      "source_class": "international_oversight_record",
+      "retrieved_at": "2026-12-12T21:55:48.013416+00:00",
+      "sha256": "aa48eb7c89dc209acea8f7b65363646148665dce6d14692166ae0c2ddc61546e",
+      "bytes": 149968,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.iaea.org/sites/default/files/es2003.pdf",
+      "capture_status": "captured",
+      "pages": 14,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S035",
+      "source_id": "OIL-S035",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S036",
+      "title": "IAEA GOV/2026/8, Iranian safeguards, public copy via Iran Watch",
+      "url": "https://www.iranwatch.org/sites/default/files/httpswww.iaea_.orgsitesdefaultfilesgov2026-8.pdf",
+      "document_date": "2026-02-27",
+      "source_class": "international_oversight_record",
+      "retrieved_at": "2026-12-12T21:55:49.628154+00:00",
+      "sha256": "1941bae3c7db762380bd8b6b150845757b47693351e487dd4375a5876568b6d0",
+      "bytes": 736937,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.iranwatch.org/sites/default/files/httpswww.iaea_.orgsitesdefaultfilesgov2026-8.pdf",
+      "capture_status": "captured",
+      "pages": 12,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S036",
+      "source_id": "OIL-S036",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S037",
+      "title": "President Trump, March 2 remarks, DCPD-202600141",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202600141/pdf/DCPD-202600141.pdf",
+      "document_date": "2026-03-02",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:55:48.654727+00:00",
+      "sha256": "476ccdb9f0f8b77cd463fa099815c7ee6a5e97670426e13d3ebb28b86b06626e",
+      "bytes": 317316,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.govinfo.gov/content/pkg/DCPD-202600141/pdf/DCPD-202600141.pdf",
+      "capture_status": "captured",
+      "pages": 7,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S037",
+      "source_id": "OIL-S037",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S038",
+      "title": "ODNI, DNI Gabbard’s published Annual Threat Assessment remarks",
+      "url": "https://www.odni.gov/12660/pr-03-26/",
+      "document_date": "2026-03-18",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:55:48.048011+00:00",
+      "sha256": "147ba5c0e646ca8f6c482ed18a27bb89e9019e4b557d55fbcbfe9b816fa9687b",
+      "bytes": 181482,
+      "mime_type": "text/html",
+      "final_url": "https://www.odni.gov/12660/pr-03-26/",
+      "capture_status": "captured",
+      "pages": null,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S038",
+      "source_id": "OIL-S038",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S039",
+      "title": "Public Law 107-243, Authorization for Use of Military Force Against Iraq Resolution of 2002",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ243/pdf/PLAW-107publ243.pdf",
+      "document_date": "2002-10-16",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T21:55:47.252113+00:00",
+      "sha256": "16f448c91fb711f7c89f6ceeede61c39659bc57fadb11f474cf78e43bafd2e2f",
+      "bytes": 129075,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.govinfo.gov/content/pkg/PLAW-107publ243/pdf/PLAW-107publ243.pdf",
+      "capture_status": "captured",
+      "pages": 6,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S039",
+      "source_id": "OIL-S039",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S040",
+      "title": "House Document 119-139, presidential notice of February 28 military action",
+      "url": "https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf",
+      "document_date": "2026-03-02",
+      "source_class": "primary_government_record",
+      "retrieved_at": "2026-12-12T22:02:56.798485+00:00",
+      "sha256": "ce70a0dda8bd94c4c1c691c5960e0db1da33acf42b228b805b3c505ee6a5d0d3",
+      "bytes": 227839,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf",
+      "capture_status": "captured",
+      "pages": 4,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S040",
+      "source_id": "OIL-S040",
+      "privacy_note": "Source link and digest only."
     }
   ],
   "relationships": [
@@ -1212,14 +2209,143 @@
         "OIL-C024"
       ],
       "limits": "No profit or Iran contract attribution."
+    },
+    {
+      "id": "OIL-E024",
+      "from_entity": "U.S. planners",
+      "to_entity": "Coalition-controlled Iraqi revenue trust",
+      "type": "proposed",
+      "period": "2002-11",
+      "claim_ids": [
+        "OIL-C025",
+        "OIL-C026"
+      ],
+      "limits": "Different proposals competed."
+    },
+    {
+      "id": "OIL-E025",
+      "from_entity": "Coalition Provisional Authority",
+      "to_entity": "DFI",
+      "type": "directed_spending",
+      "period": "2003–2004",
+      "claim_ids": [
+        "OIL-C001",
+        "OIL-C027"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E026",
+      "from_entity": "DFI",
+      "to_entity": "KBR RIO I orders 5–10",
+      "type": "reported_contract_disbursements",
+      "period": "reported 2006",
+      "claim_ids": [
+        "OIL-C007",
+        "OIL-C028",
+        "OIL-C029"
+      ],
+      "limits": "Rounded contract amount. Individual vouchers remain open."
+    },
+    {
+      "id": "OIL-E027",
+      "from_entity": "U.S. Army Corps of Engineers",
+      "to_entity": "KBR",
+      "type": "paid_award_fees_on_orders",
+      "period": "RIO I",
+      "claim_ids": [
+        "OIL-C028",
+        "OIL-C031"
+      ],
+      "limits": "Funding split for each fee is unknown."
+    },
+    {
+      "id": "OIL-E028",
+      "from_entity": "KBR",
+      "to_entity": "Audit reports given to international monitors",
+      "type": "supplied_redactions",
+      "period": "2005",
+      "claim_ids": [
+        "OIL-C032",
+        "OIL-C033"
+      ],
+      "limits": "Separate review took place."
+    },
+    {
+      "id": "OIL-E029",
+      "from_entity": "U.S. President",
+      "to_entity": "Secretary of State",
+      "type": "directed_export_pressure",
+      "period": "2025-02",
+      "claim_ids": [
+        "OIL-C034"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E030",
+      "from_entity": "OFAC",
+      "to_entity": "Previously loaded Iranian oil",
+      "type": "authorized_limited_sales",
+      "period": "2026-03 to 2026-04",
+      "claim_ids": [
+        "OIL-C035"
+      ],
+      "limits": ""
+    },
+    {
+      "id": "OIL-E031",
+      "from_entity": "Indian Oil Corporation",
+      "to_entity": "Jaya cargo",
+      "type": "reported_purchase",
+      "period": "2026-04",
+      "claim_ids": [
+        "OIL-C037",
+        "OIL-C038"
+      ],
+      "limits": "Seller not identified."
+    },
+    {
+      "id": "OIL-E032",
+      "from_entity": "ICICI Bank",
+      "to_entity": "Indian Oil Corporation",
+      "type": "reported_payment_intermediary",
+      "period": "2026-04",
+      "claim_ids": [
+        "OIL-C038"
+      ],
+      "limits": "No payment record proving final receipt."
+    },
+    {
+      "id": "OIL-E033",
+      "from_entity": "U.S. and regional partners",
+      "to_entity": "Iran reconstruction plan",
+      "type": "undertook_to_plan",
+      "period": "2026-06",
+      "claim_ids": [
+        "OIL-C039"
+      ],
+      "limits": "No funded account demonstrated."
+    },
+    {
+      "id": "OIL-E034",
+      "from_entity": "Central Bank of Iran",
+      "to_entity": "Beneficiaries of restricted funds",
+      "type": "would_designate_under_MOU",
+      "period": "2026-06",
+      "claim_ids": [
+        "OIL-C040",
+        "OIL-C041"
+      ],
+      "limits": "Authority contemplated in the agreement. No transfer presumed."
     }
   ],
   "gaps": [
     {
       "id": "OIL-G001",
-      "question": "Exact DFI-to-RIO disbursements and final recipients",
+      "question": "Which vouchers paid the six KBR orders and which account paid the fees?",
       "first_missing_record": "DFI bank statements and CPA PRB allocations joined to KBR invoices, paid vouchers and contract modifications",
-      "importance": "Separates$1.4bn allocated from cash paid, costs and profit."
+      "importance": "C029 establishes a reported $1.2 billion disbursement. C031 identifies award fees by order. The voucher crosswalk remains open."
     },
     {
       "id": "OIL-G002",
@@ -1250,6 +2376,24 @@
       "question": "Historical Qatar and other foreign restricted Iranian accounts in2026",
       "first_missing_record": "Current account agreements, custodians, balances and release/hold orders",
       "importance": "Do not relabel the2026 U.S. blocked-account licence as an established nationwide escrow fund or merge older foreign accounts into it."
+    },
+    {
+      "id": "OIL-G007",
+      "question": "Who received the Jaya purchase payment?",
+      "first_missing_record": "Indian Oil vendor invoice with matching remittance and beneficiary credit or equivalent audit exhibit",
+      "importance": "Names the seller and tests reported payment versus settlement."
+    },
+    {
+      "id": "OIL-G008",
+      "question": "Did any June plan commitment turn into an award?",
+      "first_missing_record": "Signed funding instrument, named payee and disbursement record tied to paragraph 6",
+      "importance": "Separates planning from payment and from older Iranian frozen assets."
+    },
+    {
+      "id": "OIL-G009",
+      "question": "What evidence of rebuilding was given to decision makers before February 28?",
+      "first_missing_record": "Dated pre-action assessment or briefing exhibit comparing observed rebuilding, capability and intent",
+      "importance": "The public statements do not reconstruct a private briefing."
     }
   ],
   "accounting_rules": [
