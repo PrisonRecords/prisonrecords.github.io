@@ -4,6 +4,60 @@
 
 Reagan restricted trade with Iran. Clinton’s order named Reagan’s. George W. Bush renewed Clinton’s emergency before 9/11. Trump used it in both terms. To see what each president inherited, follow the order numbers. To see who benefited, follow the payments.
 
+## From withdrawal to a new war
+
+Trump negotiated a withdrawal in his first term and opened a sustained campaign in his second. The clearest comparison comes from the two legal arguments he made about Iran.
+
+### Two wars, two different endings
+
+**2011 · 2020–21** · H-T1
+
+The U.S. mission that began with the 2003 Iraq invasion ended under Obama in December 2011. The Trump administration negotiated the February 2020 Doha agreement on Afghanistan. U.S. forces there fell to 2,500 by January 2021. Biden completed the withdrawal in August.
+
+Trump negotiated the Afghanistan exit and left troops in place. The 2011 Iraq withdrawal was followed by a separate campaign against ISIS.
+
+CRS PDF pp.4–5, Biden’s opening and discussion of the previous administration’s agreement, Obama Iraq timeline. [Congressional Research Service, Afghanistan, R45122 · PDF p. 4](https://www.everycrsreport.com/files/2021-06-11_R45122_e91925407f7b888831b6aaef1ab60bb1907ca16c.pdf#page=4) · [President Biden, end of the United States war in Afghanistan](https://www.govinfo.gov/content/pkg/DCPD-202100693/html/DCPD-202100693.htm) · [Obama White House, Iraq timeline](https://obamawhitehouse.archives.gov/iraq)
+
+### Trump invoked the Iraq law in a dispute over Iran
+
+**May 6, 2020** · H-T2
+
+Trump vetoed a congressional resolution directing him to end unauthorized U.S. hostilities against Iran. He defended the strike on Iranian general Qassem Soleimani in Iraq by invoking Bush’s 2002 Iraq authorization and his own constitutional authority. He also said the U.S. was no longer engaged in hostilities with Iran.
+
+Congress contested that interpretation. The veto preserved the President’s position and did not create an Iran authorization.
+
+Senate veto message, discussion of the two authorizations and the President’s powers. Public Law 107-243 §3. [Trump, veto message to the Senate on S.J. Res. 68](https://trumpwhitehouse.archives.gov/briefings-statements/presidential-veto-message-senate-s-j-res-68/) · [Public Law 107-243, Iraq use of force · PDF p. 5](https://www.govinfo.gov/content/pkg/PLAW-107publ243/pdf/PLAW-107publ243.pdf#page=5)
+
+### The promise survived the change of term
+
+**January 2021 · January 2025** · H-T3
+
+In his farewell address Trump took credit for starting no new wars. At his second inauguration he again defined success partly by which wars the country avoided.
+
+These are his stated standards. He had already used force and opposed Congress’s proposed limit in his first term.
+
+Farewell address on new wars. Second inaugural address on the peacemaker legacy. [Trump, farewell address](https://trumpwhitehouse.archives.gov/farewell-address/) · [Trump, second inaugural address](https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/)
+
+### The first direct strikes preceded repeal
+
+**June 21 · December 18, 2025** · H-T4
+
+Trump reported ordering U.S. strikes in Iran on June 21. He invoked constitutional authority. On December 18 he signed a law repealing both the 1991 and 2002 Iraq authorizations.
+
+The White House says continuing operations against ISIS and al-Qaeda in Iraq and Syria relied on the separate 2001 law. Repeal did not withdraw all U.S. forces.
+
+June 23 letter, Public Law 119-60 §8370, White House legal framework report pp.1–2. [House Document 119-64, Trump’s June 23 notification on Iran · PDF p. 3](https://www.govinfo.gov/content/pkg/CDOC-119hdoc64/pdf/CDOC-119hdoc64.pdf#page=3) · [Public Law 119-60, section 8370](https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm) · [White House, 2025 report on the legal framework for use of force · PDF p. 1](https://www.whitehouse.gov/wp-content/uploads/2026/02/Use-of-Military-Force-and-Related-National-Security-Operations.pdf#page=1)
+
+### Seventy-two days after the repeal
+
+**February 28 · March 2, 2026** · H-T5
+
+The broader Iran campaign began 72 days after the repeal. Trump notified Congress on March 2. His letter relied on his constitutional powers as commander in chief and chief executive. In 2020 he had asserted that power alongside the Iraq statute.
+
+The change in scale is clear. The repeal did not authorize the new campaign. The dates alone cannot show it was planned to clear the way for war.
+
+House Document 119-139 pp.1–2, White House report p.1 and 2020 veto. December 18 to February 28 is 72 elapsed days. [House Document 119-139, Iran notification · PDF p. 3](https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf#page=3) · [White House, 2025 report on the legal framework for use of force · PDF p. 1](https://www.whitehouse.gov/wp-content/uploads/2026/02/Use-of-Military-Force-and-Related-National-Security-Operations.pdf#page=1) · [Trump, veto message to the Senate on S.J. Res. 68](https://trumpwhitehouse.archives.gov/briefings-statements/presidential-veto-message-senate-s-j-res-68/)
+
 ## Which powers carried over?
 
 A declaration can survive for decades while particular powers change. Follow the dates and the text each president signed.
