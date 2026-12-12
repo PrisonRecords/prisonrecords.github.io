@@ -1,5 +1,7 @@
 # Trump business formation and detention investments
 
+[Trump’s two terms · Search 32,396 entries and compare the LLC lists](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/)
+
 Updated December 6, 2026.
 
 ## The watchdog count

@@ -1,5 +1,7 @@
 # Financial history, personal interests and public crises
 
+[Trump’s two terms · Search 32,396 entries and compare the LLC lists](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/)
+
 [Who inherited which presidential powers?](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/#emergency)
 
 [How the money moved](https://prisonrecords.github.io/Map/money-trails/index.html) · [Cómo se movió el dinero](https://prisonrecords.github.io/Map/money-trails/es.html) · [48 summaries and original sources](https://prisonrecords.github.io/Map/money-trails/index.html#files)

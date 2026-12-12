@@ -29,6 +29,8 @@ from urllib.parse import urldefrag
 
 SCHEMA_VERSION = "1.1"
 INPUTS = (
+    ('trump_activity', 'Map/financial-history/trump-disclosures/claims.csv', 'Trump reported trades and business changes', 'claims', True),
+    ('trump_activity_captures', 'Map/financial-history/trump-disclosures/source-captures.csv', 'Trump activity source register', 'captures', True),
     ('presidential_decisions', 'Map/financial-history/presidential-decisions/claims.csv', 'Presidential decisions and recipients', 'claims', True),
     ('presidential_captures', 'Map/financial-history/presidential-decisions/source-captures.csv', 'Presidential decisions source register', 'captures', True),
     ('louisiana_oversight', 'Map/oversight/claims.csv', 'Louisiana oversight, payments and remedies', 'claims', True),

@@ -1,5 +1,7 @@
 # Donald Trump — two terms, policy changes and documented business interests
 
+[Trump’s two terms · Search 32,396 entries and compare the LLC lists](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/)
+
 Historical evidence review | December 9, 2026. This chapter cross-references, rather than replaces, the existing disclosure and procurement analyses.
 
 ## First term

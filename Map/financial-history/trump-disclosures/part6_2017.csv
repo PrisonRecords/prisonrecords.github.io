@@ -1,0 +1,8 @@
+report_year,pdf_page,brokerage_line,company,income_type,income_low_usd,income_high_usd,ending_asset_value_usd,source
+2017,34,1,Apple,Capital gain,100001,1000000,"None or under 1,001",https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf#page=34
+2017,34,2,Caterpillar (Caterpiller on filing),Capital gain,15001,50000,"None or under 1,001",https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf#page=34
+2017,34,3,Microsoft,Capital gain,100001,1000000,"None or under 1,001",https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf#page=34
+2017,34,4,PepsiCo,Dividends and capital gain,15001,50000,"None or under 1,001",https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf#page=34
+2017,34,5,Eco Tek 360,No income type on row,,200,"1,001 to 15,000",https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf#page=34
+2017,35,6,Halliburton Company,Capital gain,15001,50000,"None or under 1,001",https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf#page=35
+2017,35,7,Phillips 66 common,Capital gain,5001,15000,"None or under 1,001",https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf#page=35

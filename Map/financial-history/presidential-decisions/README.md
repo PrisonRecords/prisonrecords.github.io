@@ -1,5 +1,7 @@
 # Whose policy was it first?
 
+[Trump’s two terms · Search 32,396 entries and compare the LLC lists](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/)
+
 **December 12, 2026** · [Read the comparison](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/) · [Download the evidence](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/evidence.zip) · [Brief](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/brief.txt)
 
 Reagan restricted trade with Iran. Clinton’s order named Reagan’s. George W. Bush renewed Clinton’s emergency before 9/11. Trump used it in both terms. To see what each president inherited, follow the order numbers. To see who benefited, follow the payments.

@@ -2,6 +2,8 @@
 
 ## How public money becomes private income
 
+[Trump’s two terms · Transactions, LLCs and equity proceeds](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/)
+
 [Whose policy was it first? Presidential orders, prison grants and oil payments](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/)
 
 [Louisiana oversight · Who gets a second chance?](https://prisonrecords.github.io/Map/oversight/)

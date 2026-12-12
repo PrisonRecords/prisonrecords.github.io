@@ -1,0 +1,9 @@
+group,rows,purchases,sales,common_stock_rows,annual_rows,periodic_rows
+common_stock,29762,19933,9829,29762,20730,9032
+corporate_note,306,292,14,0,0,306
+etf,307,233,74,0,134,173
+municipal_bond,1635,1548,87,0,86,1549
+mutual_fund,62,41,21,0,18,44
+preferred,235,216,19,0,10,225
+private,79,54,25,0,53,26
+treasury,10,3,7,0,1,9
