@@ -1,5 +1,7 @@
 # How the money moved · Cómo se movió el dinero
 
+[Venezuela’s 15 sectors and 38 vendor debits](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/#venezuela)
+
 [English reader](https://prisonrecords.github.io/Map/money-trails/index.html) · [Edición en español](https://prisonrecords.github.io/Map/money-trails/es.html) · [Download both editions and verification files](https://prisonrecords.github.io/Map/money-trails/evidence.zip)
 
 **10 December 2026.** Start with the four documented cases in [English](Summaries.md) or [Spanish](Resumenes.md). Follow each one to the comparison and the missing record. Use the source links below each of the 48 summaries to check the findings.

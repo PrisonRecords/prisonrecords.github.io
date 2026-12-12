@@ -1,5 +1,7 @@
 # Who gets a second chance?
 
+[Rapides Parish · Seven years of jail construction accounts](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/#sentence)
+
 [Open the Louisiana evidence](https://prisonrecords.github.io/Map/oversight/) · [Download the offline edition](https://prisonrecords.github.io/Map/oversight/evidence.zip) · [Database](https://prisonrecords.github.io/Map/database/)
 
 December 12, 2026. Nine comparisons. Each entry retains the period, source and unresolved payment or decision. Reported contributions, obligations, bank movements, restitution and balances count different events. Never sum the claims column. The worked tables use nominal US dollars. Sheriff fiscal years here end June 30. Union Parish Police Jury reports on a calendar year. The underlying records are in custody.csv, welfare.csv, supplier-checks.csv, campaign-receipts.csv, seven-dockets.csv, jackson-schedule-f.csv, grant-payees.csv and grant-remittances.csv. Use citations.csv for every source locator. Offline readers can open index.html without a server. Original external records require internet access.

@@ -1,5 +1,7 @@
 # Iraq and Iran: who controls the oil money?
 
+[The 2001 Iraq plan and the orders that followed](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/#war)
+
 
 **December 12, 2026**
 

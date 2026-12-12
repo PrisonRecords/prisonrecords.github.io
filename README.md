@@ -2,6 +2,8 @@
 
 ## How public money becomes private income
 
+[Whose policy was it first? Presidential orders, prison grants and oil payments](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/)
+
 [Louisiana oversight · Who gets a second chance?](https://prisonrecords.github.io/Map/oversight/)
 
 **How can a prison report a deficit while its owners receive millions?** The answer starts with the contracts and the company accounts. Follow the money from detention to emergency procurement, political contributions, wars and oil. The investigation asks what financial interests explain about government decisions, and tests that question against actual records.

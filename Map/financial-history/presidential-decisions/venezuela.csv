@@ -1,0 +1,25 @@
+period,measure,item,usd,source,locator
+August 2026,custody disbursement,All,870627275.15,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 3 p.11
+September 2026,custody disbursement,All,1471298309.14,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 3 p.11
+Jan–Sep 2026,components of custody releases,Mechanism A: Legacy Auctions,2087747625.12,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Section 8.2 pp.43–44
+Jan–Sep 2026,components of custody releases,Mechanism B: Electronic FX Interventions,9322000000.00,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Section 8.2 pp.43–44
+Jan–Sep 2026,components of custody releases,Banknote FX Interventions,549760000.00,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Section 8.2 pp.43–44
+Jan–Sep 2026,components of custody releases,Vendor Payments,133114048.23,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Section 8.2 pp.43–44
+Jan–Sep 2026,components of custody releases,Remaining in BCV Operational Account,15000526.20,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Section 8.2 pp.43–44
+2026-07-31,vendor debit,Greenberg Traurig LLP,2000000.00,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 25 p.46
+2026-09-03,vendor debit,Greenberg Traurig LLP,3000000.00,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 25 p.47
+Jan–Sep 2026,downstream legal-entity sectors from sample,Food & Consumer Goods,3348966737.72,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Business & Administrative Services,2218664406.16,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Agriculture,1178318003.55,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Healthcare & Pharmaceutical,531700401.05,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Technology & Professional Services,522268607.80,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Industrial / Manufacturing,381682972.67,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Home Goods & Electronics,378003002.15,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Fashion & Apparel,241954167.28,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Construction & Real Estate,219997738.22,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Automotive,160942761.70,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,"Entertainment, Recreation & Personal Services",73498233.90,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Transportation & Logistics,53177051.03,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,"Energy, Mining & Utilities",33936370.99,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Education & Training,18303556.89,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51
+Jan–Sep 2026,downstream legal-entity sectors from sample,Financial Institutions,5192851.33,https://thecatchengine.com/records/pins/state-custody-report-2026-11-12/,Figure 28 pp.50–51

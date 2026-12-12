@@ -1,0 +1,39 @@
+date,payee,sector,usd,reported_return,source,locator
+2026-03-06,Banco Central de la Republica Argentina,Financial Institutions,31718.87,unmarked,POL-custody,Figure 25
+2026-03-06,Banco Central de Reserva del Peru,Financial Institutions,69738.27,unmarked,POL-custody,Figure 25
+2026-03-06,Central Bank of Trinidad and Tobago,Financial Institutions,225000.00,unmarked,POL-custody,Figure 25
+2026-03-06,Centro de Estudios Monetarios,Financial Institutions,421587.00,unmarked,POL-custody,Figure 25
+2026-03-06,SWIFT,Technology & Professional Services,1692.05,yes,POL-custody,Figure 25
+2026-03-06,Veridos,Technology & Professional Services,2632995.84,yes,POL-custody,Figure 25
+2026-03-23,Argus Media,Business & Administrative Services,60900.00,yes,POL-custody,Figure 25
+2026-03-23,Landsteiner Scientific,Healthcare & Pharmaceutical,26140931.90,unmarked,POL-custody,Figure 25
+2026-03-23,Landsteiner Scientific,Healthcare & Pharmaceutical,176000.00,unmarked,POL-custody,Figure 25
+2026-03-23,Northpoint Drilling Systems,"Energy, Mining & Utilities",1586340.00,unmarked,POL-custody,Figure 25
+2026-03-23,Servicios Petroleros Del Sur,"Energy, Mining & Utilities",8408525.00,unmarked,POL-custody,Figure 25
+2026-04-07,Seijiro Yazawa Iwai Ind.,"Energy, Mining & Utilities",12187594.35,unmarked,POL-custody,Figure 25
+2026-04-10,KPMG LLP,Business & Administrative Services,18175707.00,unmarked,POL-custody,Figure 25
+2026-05-21,"Singularity Tech Pharma, Corp. (SINTEC)",Healthcare & Pharmaceutical,10840299.42,unmarked,POL-custody,Figure 25
+2026-06-01,Energy Solutions CA,"Energy, Mining & Utilities",4968412.72,unmarked,POL-custody,Figure 25
+2026-06-12,Pan American Health Organization (PAHO),Healthcare & Pharmaceutical,8722605.52,unmarked,POL-custody,Figure 25
+2026-07-01,Moneycorp,Business & Administrative Services,1200000.00,unmarked,POL-custody,Figure 25
+2026-07-08,Numisma,Business & Administrative Services,948500.00,unmarked,POL-custody,Figure 25
+2026-07-09,One Street Commercial Properties,Construction & Real Estate,1200000.00,unmarked,POL-custody,Figure 25
+2026-07-20,BCG Finance Systems,Technology & Professional Services,201500.00,unmarked,POL-custody,Figure 25
+2026-07-24,Numisma,Business & Administrative Services,988416.00,unmarked,POL-custody,Figure 25
+2026-07-31,Greenberg Traurig LLP,Business & Administrative Services,2000000.00,unmarked,POL-custody,Figure 25
+2026-08-07,Glencore,Industrial / Manufacturing,960000.00,unmarked,POL-custody,Figure 25
+2026-08-18,Energy Solutions CA,"Energy, Mining & Utilities",3312275.15,unmarked,POL-custody,Figure 25
+2026-08-20,Moneycorp,Business & Administrative Services,1200000.00,unmarked,POL-custody,Figure 25
+2026-08-25,BDO,Business & Administrative Services,155000.00,unmarked,POL-custody,Figure 25
+2026-09-02,Circle,Business & Administrative Services,100.00,unmarked,POL-custody,Figure 25
+2026-09-03,Greenberg Traurig LLP,Business & Administrative Services,3000000.00,unmarked,POL-custody,Figure 25
+2026-09-03,Misión Permanente de Venezuela en la ONU,Construction & Real Estate,166435.20,unmarked,POL-custody,Figure 25
+2026-09-04,Argus Media,Business & Administrative Services,1296471.84,unmarked,POL-custody,Figure 25
+2026-09-09,Center for Latin American Monetary Studies (CEMLA),Financial Institutions,843174.00,unmarked,POL-custody,Figure 25
+2026-09-09,Veridos,Technology & Professional Services,2586418.88,unmarked,POL-custody,Figure 25
+2026-09-14,Grupo de Acción Financiera del Caribe (GAFIC) / Caribbean Financial Action Task Force (CFATF),Financial Institutions,105000.00,unmarked,POL-custody,Figure 25
+2026-09-16,Numisma,Business & Administrative Services,830000.00,unmarked,POL-custody,Figure 25
+2026-09-17,XO Aviation,Transportation & Logistics,123319.95,unmarked,POL-custody,Figure 25
+2026-09-18,"Topsoe, Inc.","Energy, Mining & Utilities",5171864.30,unmarked,POL-custody,Figure 25
+2026-09-21,Allbe Enterprises,Healthcare & Pharmaceutical,11554414.89,unmarked,POL-custody,Figure 25
+2026-09-25,INEO Energy & Systems,"Energy, Mining & Utilities",621110.08,unmarked,POL-custody,Figure 25
