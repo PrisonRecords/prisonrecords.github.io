@@ -1,5 +1,7 @@
 # Audit findings versus actual enforcement
 
+[Louisiana oversight · Who gets a second chance?](https://prisonrecords.github.io/Map/oversight/) · Dec 12, 2026
+
 Reviewed December 5, 2026. Research question: when public correctional entities and their contractors have documented deficiencies, what actual correction, independent verification, financial recovery, administrative sanction, or referral follows? These outcomes must be counted separately.
 
 ## Louisiana correctional oversight: documented agency response

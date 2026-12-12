@@ -29,6 +29,7 @@ from urllib.parse import urldefrag
 
 SCHEMA_VERSION = "1.1"
 INPUTS = (
+    ('louisiana_oversight', 'Map/oversight/claims.csv', 'Louisiana oversight, payments and remedies', 'claims', True),
     ('money_trails', 'Map/money-trails/claims.csv', 'Money trails across war, detention and changes of government', 'claims', True),
     ('recurring_finance_claims', 'Map/political-events/recurring-finance/claims.csv', 'Recurring finance and public accountability claims', 'claims', True),
     ('policy_finance_claims', 'Map/political-events/policy-finance/claims.csv', 'Policy finance and public accountability claims', 'claims', True),

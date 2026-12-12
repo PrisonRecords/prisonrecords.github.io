@@ -2,6 +2,8 @@
 
 ## How public money becomes private income
 
+[Louisiana oversight · Who gets a second chance?](https://prisonrecords.github.io/Map/oversight/)
+
 **How can a prison report a deficit while its owners receive millions?** The answer starts with the contracts and the company accounts. Follow the money from detention to emergency procurement, political contributions, wars and oil. The investigation asks what financial interests explain about government decisions, and tests that question against actual records.
 
 [How the money moved](https://prisonrecords.github.io/Map/money-trails/index.html) · [106 case histories](https://prisonrecords.github.io/Map/political-events/all-cases/index.html) · [War and oil evidence](https://prisonrecords.github.io/Map/war-finance/index.html) · [Evidence map](https://prisonrecords.github.io/Map/map.html) · [Complete notebook](https://prisonrecords.github.io/Trilium/index.html) · [Graphic archive](https://prisonrecords.github.io/Map/visual-history/index.html) · [Español](https://prisonrecords.github.io/Map/Site/es.html)

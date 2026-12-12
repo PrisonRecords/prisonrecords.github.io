@@ -1,0 +1,187 @@
+# Who gets a second chance?
+
+[Open the Louisiana evidence](https://prisonrecords.github.io/Map/oversight/) · [Download the offline edition](https://prisonrecords.github.io/Map/oversight/evidence.zip) · [Database](https://prisonrecords.github.io/Map/database/)
+
+December 12, 2026. Five comparisons. Each entry retains the period, source and unresolved payment or decision. Reported contributions, obligations, bank movements, restitution and balances count different events. Never sum the claims column. The worked tables use nominal US dollars. Each sheriff fiscal year ends June 30. The underlying records are in custody.csv, welfare.csv, supplier-checks.csv, campaign-receipts.csv and seven-dockets.csv. Use citations.csv for every source locator. Offline readers can open index.html without a server. Original external records require internet access.
+
+## A rule returns to its author
+
+Rep. Steven Jackson wrote a rule and voted to extend it back to 2023. Ethics staff identified one outstanding fee the change would affect. It was his. Listen to the August count, the October challenge and the November vote.
+
+### LA-J01 · One person, two filing duties
+
+Steven Jackson filed his annual disclosure as a Caddo Parish commissioner on May 15, 2023. He later ran for the Louisiana House. The Board charged a separate $2,500 late fee for the candidate form covering that same year of finances, 2022. His annual amendment drew a second assessment. Keep the two filings separate.
+
+[Board staff · 25-533, dates](https://ethics.la.gov/publicweb/bluesheet.aspx?ItemID=35406&MeetingID=711) · [Jan 9 minutes](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20January%209%202026.pdf)
+
+### LA-J02 · Jackson wrote the same-tier rule
+
+Rep. Steven Jackson authored HB 72. Act 190 lets a filing made as an officeholder satisfy a candidate filing when both require the same disclosure. The rule took effect August 1, 2024. The candidate deadline in this case was in 2023.
+
+[HB 72 · author and history](https://www.legis.la.gov/legis/BillInfo.aspx?i=245614) · [Act 190 · legislative digest](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1386441)
+
+### LA-J03 · Twelve days after the Board deferred his case, Jackson voted
+
+On May 8, the Board deferred Jackson’s request to reconsider his fees. Four days later the Senate adopted Sen. Jackson-Andrews’ floor amendment to Rep. Turner’s HB 250. On May 20, Rep. Jackson voted with the 94–0 House majority to accept the amendments. The bill became law without the governor’s signature, effective June 2. Act 777 §2 makes Act 190 apply back to January 1, 2023. The senator who offered the amendment and the representative who authored the 2024 bill are different legislators. The roll call covers the package.
+
+[May 8 minutes · p. 2](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20May%208%202026.pdf#page=2) · [HB 250 · legislative history](https://www.legis.la.gov/legis/BillInfo.aspx?i=249919) · [Floor amendment 3419](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1470013) · [House roll call 1424](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1474898) · [Act 777 · §2](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1480687#page=2)
+
+### LA-J04 · Staff found one outstanding fee
+
+On June 5 the Board left $1,000 due on each of two $2,500 assessments. In August staff explained their search. They found two cases involving officials who ran for office and missed the candidate filing. The Board had already corrected one because the system missed an incumbent running for the same office. Jackson’s was the only outstanding candidate fee staff identified. That count describes the Board’s records search. The underlying rule covers other people who meet the filing requirements. The retroactive provision affected a much narrower group.
+
+[June minutes · p. 1](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20June%205%202026.pdf#page=1) · [August recommendation](https://ethics.la.gov/publicweb/bluesheet.aspx?ItemID=35406&MeetingID=711) · [Staff count · 1:31:02](https://www.youtube.com/watch?v=_6TvH7zQW7c&t=5462s) · [Scope · 1:35:36](https://www.youtube.com/watch?v=_6TvH7zQW7c&t=5736s)
+
+### LA-J05 · What Jackson’s lawyer told the Board
+
+Alesia Ardoin said Jackson went to the Legislature to address duplicate filings. She asked the Board to lift his remaining $1,000. When asked directly whether Jackson himself secured the retroactive change, she said she did not know the facts. Board counsel said staff had not been consulted about the amendment’s reach. The hearing identifies an advocate for applying the law to Jackson. It leaves open who asked for the Senate amendment.
+
+[Counsel’s argument · 4:01](https://www.youtube.com/watch?v=jJlhQlrqYVY&t=241s) · [Direct question · 7:35](https://www.youtube.com/watch?v=jJlhQlrqYVY&t=455s) · [Board counsel · 8:18](https://www.youtube.com/watch?v=jJlhQlrqYVY&t=498s)
+
+### LA-J06 · “You might as well have put his name on the bill.”
+
+A Board member raised the question of special legislation. Board counsel also questioned whether changing a filing duty could erase an existing penalty. Louisiana R.S. 24:171 generally preserves penalties when a law is repealed unless the repealing law expressly releases them. Act 777 §2 specifies a date and says nothing about penalties. The Board deferred the case. Whether this amendment counts as a repeal and how §171 applies were issues raised at the hearing. The discussion supplies no judicial ruling.
+
+[Penalty question · 10:40](https://www.youtube.com/watch?v=jJlhQlrqYVY&t=640s) · [R.S. 24:171](https://www.legis.la.gov/Legis/Law.aspx?d=84062) · [Act 777 · §2](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1480687#page=2) · [Board member · 14:40](https://www.youtube.com/watch?v=jJlhQlrqYVY&t=880s) · [October minutes · p. 1](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20October%202%202026.pdf#page=1)
+
+### LA-J07 · The Board rescinded the fee without objection
+
+In docket 25-533, staff recommended applying the amended law and rescinding the $2,500 candidate assessment. At 1:15:19 staff repeated the recommendation. The chair called for objections and declared the motion passed at 1:15:31. The vote removed the remaining $1,000 on that assessment. The annual amendment and campaign finance fees were separate. In October, Board counsel said the fees were on appeal and outside collections. The November vote establishes relief. Only account entries can show a payment or refund.
+
+[November agenda · GS2](https://ethics.la.gov/publicweb/bluesheet.aspx?ItemID=35764&MeetingID=731) · [Appeal · October 8:45](https://www.youtube.com/watch?v=jJlhQlrqYVY&t=525s) · [Docket · 1:14:10](https://www.youtube.com/watch?v=6pfXMvfrqX4&t=4450s) · [Motion and vote · 1:15:19](https://www.youtube.com/watch?v=6pfXMvfrqX4&t=4519s)
+
+## The sheriff and the payment company
+
+One charter connects two company names. Ownership dates determine what that connection means.
+
+### LA-A01 · A 23.75% stake returned to the record
+
+Sheriff Jason Ard previously disclosed a 23.75% interest in Global Processing Partners, a credit card processor. The original 2022 report omitted that interest. The amendment lists April 8, 2022 as his exit date and reports zero income from the exit. The amendment also identifies two Blue Line interests ending September 20, 2021. The amounts paid, consideration exchanged and actual ownership changes require the transfer instruments.
+
+[2022 amendment · pp. 2, 4](https://ethics.la.gov/PFDisclosure/PFD23005221A1/EthicsDisclosureDownload.pdf#page=2) · [Original · p. 3](https://ethics.la.gov/PFDisclosure/PFD23005221/EthicsDisclosureDownload.pdf#page=3) · [2021 disclosure · pp. 3–4](https://ethics.la.gov/PFDisclosure/PFD22006708/EthicsDisclosureDownload.pdf#page=3) · [2020 disclosure · pp. 3–4](https://ethics.la.gov/PFDisclosure/PFD21008458/EthicsDisclosureDownload.pdf#page=3)
+
+### LA-A02 · Same day, same charter
+
+Louisiana records the merger with Parish Processing Partners on April 8, exactly the reported exit date. Global Processing Partners survived. It took the name Interactive Software Solutions on December 8, 2022. Charter 44023861K continued. The transaction history dates the merger. Membership conversion, consideration and any continuing economic rights require the April filings and merger agreement. Search the charter numbers if state links expire.
+
+[Survivor · 44023861K](https://coraweb.sos.la.gov/commercialsearch/CommercialSearchDetails.aspx?CharterID=1475210_3D4FDFF753) · [Merged company · 44111878K](https://coraweb.sos.la.gov/commercialsearch/CommercialSearchDetails.aspx?CharterID=1494680_F19ADD859C) · [Amendment · Schedule K](https://ethics.la.gov/PFDisclosure/PFD23005221A1/EthicsDisclosureDownload.pdf#page=4)
+
+### LA-A03 · Six campaign reports total $9,500
+
+The filings include $2,500 for Elizabeth Murrill on September 18, 2023 and $1,000 for Jeff Landry the following day. All six receipts postdate Ard’s reported exit. These are selected campaign receipts. They establish neither a payment to an officeholder personally nor the source of the donor’s funds.
+
+[Christopher Myers · LA-112314 p. 15](https://eap.ethics.la.gov/CFSearch/LA-112314.pdf#page=15) · [Robert Webre · LA-112841 p. 67](https://eap.ethics.la.gov/CFSearch/LA-112841.pdf#page=67) · [Bridget Hanna · LA-112067 p. 37](https://eap.ethics.la.gov/CFSearch/LA-112067.pdf#page=37) · [Elizabeth Murrill · LA-114386 p. 17](https://eap.ethics.la.gov/CFSearch/LA-114386.pdf#page=17) · [Jeff Landry · LA-114274 p. 117](https://eap.ethics.la.gov/CFSearch/LA-114274.pdf#page=117) · [Edward James · LA-121595 p. 42](https://eap.ethics.la.gov/CFSearch/LA-121595.pdf#page=42)
+
+### LA-A04 · A separate donor appears in Ard’s campaign
+
+Ard’s campaign reported $500 from Nelson Salon Group. State filings list Christopher Nelson at the salon company and Chris Nelson at Interactive, with matching business addresses. The reported donor is the salon company. Keep its $500 outside Interactive’s six receipts.
+
+[Ard · LA-112922 p. 126](https://eap.ethics.la.gov/CFSearch/LA-112922.pdf#page=126) · [Salon · 42426641K](https://coraweb.sos.la.gov/commercialsearch/CommercialSearchDetails.aspx?CharterID=1216235_BE0A8A26F8) · [Interactive · 44023861K](https://coraweb.sos.la.gov/commercialsearch/CommercialSearchDetails.aspx?CharterID=1475210_3D4FDFF753)
+
+### LA-A05 · Who actually takes the deposit?
+
+Interactive describes building a Bossier sheriff website with a commissary link. The sheriff’s Pay Commissary destination is CommissaryDeposit.com. Its terms name Cashless Systems. Its facility directory lists the Bossier sheriff, Livingston Parish Jail and West Baton Rouge. Website design, processing and commission income are separate services. Provider contracts, acquiring statements and settlement credits would establish who received each fee and when.
+
+[Interactive · Bossier project](https://www.interactiveus.com/website-design) · [Sheriff · Pay Commissary](https://www.bossiersheriff.com/) · [Deposit terms](https://commissarydeposit.com/Terms) · [Facility directory](https://www.commissarydeposit.com/Facilities) · [Example fees](https://commissarydeposit.com/Fees)
+
+### LA-A06 · Three deferrals, then a 7–5 waiver
+
+Counsel disputed the business interests before the September 2023 deadline. Staff recommended denying the $2,500 waiver. The Board deferred it in August, September and October 2025. Whipple recused herself in August and voted with the November majority to waive the fee and direct a caution letter. The minutes give no explanation for the participation change. A timely written contest can matter under §1124.4(B). Establish how staff treated the letter before comparing cases.
+
+[25-373 · staff chronology](https://ethics.la.gov/publicweb/bluesheet.aspx?ItemID=34368&MeetingID=677) · [August · pp. 11–12](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20August%208%202025.pdf#page=11) · [September · p. 2](https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/MeetingMinutes/416_09%20Public%20Minutes%20September%202025.pdf#page=2) · [October · pp. 5–6](https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/MeetingMinutes/416_10%20Public%20Minutes%20October%202025.pdf#page=5) · [November · p. 1](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20November%207%202025.pdf#page=1) · [2023 law · §1124.4(B)](https://law.justia.com/codes/louisiana/2023/revised-statutes/title-42/rs-42-1124-4/)
+
+### LA-A07 · Seven days apart, opposite votes
+
+At the same meeting, the Board unanimously declined a $2,500 waiver for a 505-day-late amendment and waived Ard’s $2,500 fee at 512 days. Both concerned 2022 Tier 2 forms. Docket 25-532 was a candidate amendment. Ard’s was annual. The table separates the filing types and records only the actions seen. The pair cannot measure favoritism.
+
+[Nov 7 · p. 20](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20November%207%202025.pdf#page=20) · [Nov 7 · p. 1](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20November%207%202025.pdf#page=1) · [25-532 · filing type](https://ethics.la.gov/publicweb/bluesheet.aspx?ItemID=34408&MeetingID=677)
+
+## What disappeared behind one accounting line?
+
+West Baton Rouge reported $38,538,275 of custodial deductions over four years. The annual totals balance to the dollar. A separate investigation shows what becomes visible when auditors obtain the underlying checks.
+
+### LA-W01 · The checks and the ledger named different recipients
+
+The legislative auditor found two checks for $680 and $1,000 deposited into an employee’s personal account. Both were later labeled WBR WORK RELEASE in the accounting system. One payee changed again. The auditor also found missing deposits moved ahead in the books as deposits in transit. The report describes both family canteen deposits and employer payments. It does not allocate the discrepancy to one source.
+
+[50220026 · PDF pp. 13–14](https://app.lla.la.gov/publicreports.nsf/0/0524acdf437ac792862589560066f293/%24file/00000baa2.pdf#page=13) · [Check changes · PDF p. 14](https://app.lla.la.gov/publicreports.nsf/0/0524acdf437ac792862589560066f293/%24file/00000baa2.pdf#page=14)
+
+### LA-W02 · Why the audit still showed $3,680 due
+
+The auditor compared $6,996 of missing deposits to $925 in checks produced and $2,391 in cash returned. The two improper checks were reimbursed separately. The August 18–19 reimbursement totaled $4,071. The $3,680 is the auditor’s remainder at that time. The later account credit and deposit list would fix its final status.
+
+[Audit · PDF p. 14, footnote C](https://app.lla.la.gov/publicreports.nsf/0/0524acdf437ac792862589560066f293/%24file/00000baa2.pdf#page=14) · [FY22 referrals · PDF p. 75](https://app.lla.la.gov/publicreports.nsf/0/2439adb9e55126708625898f0057b1b5/%24file/00001290.pdf#page=75)
+
+### LA-W03 · A violation, restitution and no extra civil fine
+
+The 2023 charges already recorded $4,996.16 paid. The 2025 order found a violation and accepted that restitution, with no additional civil penalty. The employee had been terminated in September 2022. The Board dismissed the adjudication charges after adopting the consent opinion. Count one restitution amount. The Board described $3,316.16 in cash plus the two checks. The auditor described $2,391 cash and $925 in checks in the $3,316 group. The periods and descriptions differ. Neither Board record explains the remaining audit balance.
+
+[2023 charges · ¶¶9–10](https://ethics.la.gov/EthicsCharges/DocView.aspx?id=565175&dbid=0) · [2025 opinion · ¶¶3–8, §VI](https://ethics.la.gov/EthicsOpinion/DocView.aspx?id=617543&dbid=0) · [Board minutes · p. 8](https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/MeetingMinutes/416_05%20Public%20Minutes%20May%202025.pdf#page=8)
+
+### LA-W04 · All twelve account-years reconcile
+
+Three custodial columns opened at $933,057 in total. Inmate deposits added $38,518,183. The sheriff reported $38,538,275 as other reductions. The remaining balance was $912,965. The totals measure activity. Deductions can include transfers, releases and purchases. Payee and purpose require transaction-level records. Keep them separate from commissary commissions.
+
+[FY2022 · p. 51](https://app.lla.la.gov/publicreports.nsf/0/2439adb9e55126708625898f0057b1b5/%24file/00001290.pdf#page=51) · [FY2023 · p. 54](https://app.lla.la.gov/publicreports.nsf/0/7de46316669534c186258aa00055717b/%24file/000038f7.pdf#page=54) · [FY2024 · p. 53](https://app.lla.la.gov/publicreports.nsf/0/4f44b76c6047977386258c1300668048/%24file/00006a41.pdf#page=53) · [FY2025 · p. 53](https://app.lla.la.gov/PublicReports.nsf/0/E1EA721C88E1A62A86258D86004F54EF/%24FILE/0000993C.pdf#page=53)
+
+### LA-W05 · The separate welfare fund approached $1 million
+
+In FY2022 the welfare fund reported $581,680 in merchandise sales. In FY2023 it reported $235,666 in commissary commissions and $9,883 in sales. By FY2025 total revenue reached $300,424 including $258,410 in commissary commissions. The fund spent $45,625 and ended with $979,882. Gross sales and commissions measure different things. Resolve the change with supplier agreements, settlement statements, invoices and beneficiary records.
+
+[FY2022 · p. 49](https://app.lla.la.gov/publicreports.nsf/0/2439adb9e55126708625898f0057b1b5/%24file/00001290.pdf#page=49) · [FY2023 · p. 52](https://app.lla.la.gov/publicreports.nsf/0/7de46316669534c186258aa00055717b/%24file/000038f7.pdf#page=52) · [FY2024 · p. 51](https://app.lla.la.gov/publicreports.nsf/0/4f44b76c6047977386258c1300668048/%24file/00006a41.pdf#page=51) · [FY2025 · p. 51](https://app.lla.la.gov/PublicReports.nsf/0/E1EA721C88E1A62A86258D86004F54EF/%24FILE/0000993C.pdf#page=51)
+
+## Where a supplier payment went next
+
+A separate Louisiana emergency procurement case provides a way to test the use of service companies. Here the auditor had the bank records.
+
+### LA-F01 · The actual provider received $97,985
+
+The auditor traced a $97,985 document from Just Johns to a $145,280 Westside Services quote. Another quote was $180,400. The two competing files named the same last modifier. Westside deposited $145,280. Just Johns received $97,985. The $47,295 spread precedes expenses. File metadata alone cannot identify everyone involved.
+
+[Audit 50200028 · pp. 25–27](https://app.lla.state.la.us/publicreports.nsf/0/5d7c7fb73b159665862587900077bcbe/%24file/00025102.pdf#page=25) · [Provider and payments · p. 27](https://app.lla.state.la.us/publicreports.nsf/0/5d7c7fb73b159665862587900077bcbe/%24file/00025102.pdf#page=27)
+
+### LA-F02 · Four checks and two vehicle loans
+
+Westside issued checks 126–129 for $64,028 to the law firm. Its account paid off the lieutenant’s $8,658 car loan on November 19 and his brother’s $27,215 car loan the next day. The provider and law firm checks together exceeded the one deposit by $16,733. A single deposit cannot explain all outflows. This was emergency procurement, outside the prison accounts.
+
+[Bank trail · p. 27](https://app.lla.state.la.us/publicreports.nsf/0/5d7c7fb73b159665862587900077bcbe/%24file/00025102.pdf#page=27) · [Check register · p. 43](https://app.lla.state.la.us/publicreports.nsf/0/5d7c7fb73b159665862587900077bcbe/%24file/00025102.pdf#page=43) · [LLA training exhibit · slide 44](https://cms.lla.la.gov/assets/documents/Day1_S4_From-Suspicion-to-Action-SpotStop-Gov-Fraud_Handout.pdf#page=23)
+
+### LA-F03 · Thirty-four checks reached the law firm
+
+Across three suppliers, Attachment One lists $397,546.30 reaching the firm. Twenty-seven checks with law-related memos totaled $276,224.50. Seven with blank memos totaled $121,321.80. The four checks above are included. Do not add them again or classify every receipt as personal gain.
+
+[Attachment One · p. 43](https://app.lla.state.la.us/publicreports.nsf/0/5d7c7fb73b159665862587900077bcbe/%24file/00025102.pdf#page=43) · [Benefits documented · p. 13](https://app.lla.state.la.us/publicreports.nsf/0/5d7c7fb73b159665862587900077bcbe/%24file/00025102.pdf#page=13)
+
+### LA-F04 · The prosecutor challenged the sentences
+
+After convictions, the brothers received probation and restitution orders. The district attorney challenged the sentences. WAFB reported the challenge pending on September 29, 2026. Check the appellate mandate and actual collections. One frequently cited comparison, the West Baton Rouge traffic-ticket conviction, was federal and involved another employee.
+
+[Sentencing coverage](https://www.wbrz.com/news/brothers-sentenced-to-probation-after-laundering-money-through-state-fire-marshal/) · [DA challenge](https://www.wbrz.com/news/district-attorney-seeks-prison-term-after-judge-imposes-probation-in-fraud-case-involving-fire-marshal-employee/) · [Sept 29 report](https://www.wafb.com/2026/09/29/i-team-attorney-accused-forging-prosecutors-signature-property-sale/) · [Federal traffic-ticket case](https://www.justice.gov/usao-mdla/pr/former-west-baton-rouge-parish-sheriffs-employee-sentenced-10-months-federal-prison)
+
+## Who acts after the finding?
+
+A repeat finding, a formal sanction and a collected penalty answer different questions.
+
+### LA-C01 · A conviction and a recurring control failure
+
+The FY2022 annual report identifies a theft conviction and partial restitution. Separately, auditors flagged insufficient collateral on bank deposits for four consecutive years, from finding 2022-003 to 2025-001. Trace notice, cause, a public hearing, a council vote and any funding hold. The recurring collateral issue is distinct from theft. Four audit entries do not prove a loss or automatic eligibility for withholding.
+
+[FY22 · pp. 51 and 78–79](https://app.lla.la.gov/publicreports.nsf/0/4fae05703a84955d86258a600062b4a0/%24file/00003239.pdf#page=51) · [FY23 · p. 54](https://app.lla.state.la.us/PublicReports.nsf/0/7E07EF3E63CC1C5E86258B100063FDF6/%24FILE/00004640.pdf#page=54) · [FY24 · p. 49](https://app.lla.la.gov/publicreports.nsf/0/da93eb74de60550d86258c67005ddef3/%24file/0000734f.pdf#page=49) · [FY25 · p. 47](https://app.lla.state.la.us/PublicReports.nsf/0/7366A297E6DEA63186258DDB004F4C95/%24FILE/0000A52F.pdf#page=47) · [La. R.S. 24:554(B)(2)](https://legis.la.gov/legis/Law.aspx?d=84151)
+
+### LA-C02 · Open personal disclosure fees totaled $1.62 million
+
+The Board showed 1,421 open entries with $1,622,839.18 due. Removing two entries explicitly labeled as tests leaves 1,419 rows. Of those, 556 showed partial payments and 863 showed zero paid. Assessed $1,878,279.73, reported paid $257,950.55, outstanding $1,620,329.18. The live list changes and excludes closed matters. Retain separate entries for repeated names. These totals cannot measure a statewide collection rate. The auditor’s earlier comparison covered additional reporting categories.
+
+[Open balances · personal disclosure only](https://ethics.la.gov/PFDisclosure/PFDLateFees.aspx) · [Civil Service audit · p. 2](https://app.lla.state.la.us/publicreports.nsf/0/29f401cdaba4e0a686258d15005baa58/%24file/00008cc9.pdf#page=4)
+
+### LA-C03 · A financial conflict can exist without a personal payoff
+
+In Caliste, the Fifth Circuit upheld a due-process challenge to a judge setting bail while helping administer funds generated by commercial bonds. In Cain, the court addressed collection decisions by judges responsible for the fund that received fines and fees. The holdings turn on the judges’ roles and the funding arrangements. They supply a test for institutional incentives. They do not decide a different contract, fee waiver or sentencing policy.
+
+[Caliste v. Cantrell · pp. 12–14](https://www.ca5.uscourts.gov/opinions/pub/18/18-30954-CV0.pdf#page=12) · [Cain v. White · pp. 11–13](https://www.ca5.uscourts.gov/opinions/pub/18/18-30955-CV0.pdf#page=11)
+
+### LA-C04 · Financial pressure in both directions
+
+Section 3 calls for model state legislation including potential civil penalties against judges and elected officials for specified conduct, including knowing excessive leniency toward repeat offenders. Section 5 calls for preferential consideration on relevant discretionary grants to participating states where lawful. The executive order directs development of a model. Trace the model, state adoption, individual sanctions and grant decisions separately.
+
+[Executive order · §§3 and 5](https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/)
