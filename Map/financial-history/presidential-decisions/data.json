@@ -170,6 +170,33 @@
       "limits": "A continuing emergency does not preserve every original provision. Trump’s 2026 notice did not restore the old shield."
     },
     {
+      "id": "H-E7",
+      "subject": "The same oil objective in both Trump terms",
+      "claim": "The first Trump White House said on April 22, 2019 that it intended to reduce Iranian oil exports to zero. It announced the end of exceptions for purchasers. On February 4, 2025 Trump directed State to pursue that same objective with Treasury.",
+      "period": "April 2019 → February 2025",
+      "category": "emergency",
+      "status": "documented",
+      "amount": "",
+      "currency": "",
+      "unit": "",
+      "source_class": "presidential_statement",
+      "source_id": "POL-IranZero2019",
+      "source_ids": [
+        "POL-IranZero2019",
+        "POL-IranNSPM"
+      ],
+      "source_url": "https://trumpwhitehouse.archives.gov/briefings-statements/president-donald-j-trump-working-bring-irans-oil-exports-zero/",
+      "source_urls": [
+        "https://trumpwhitehouse.archives.gov/briefings-statements/president-donald-j-trump-working-bring-irans-oil-exports-zero/",
+        "https://www.whitehouse.gov/presidential-actions/2025/02/national-security-presidential-memorandum-nspm-2/"
+      ],
+      "source_title": "First Trump White House, ending Iranian oil exceptions",
+      "capture_sha256": "6c8de3cb0235db95bf8c114f2360f4cca86c7e9f813d2837cb09b921d13e7575",
+      "document_date": "2019-04-22",
+      "locator": "2019 White House fact sheet, opening section. NSPM-2 §2(b)(ii).",
+      "limits": "This establishes continuity of the economic goal. The later choice to use force still requires its own explanation."
+    },
+    {
       "id": "H-W1",
       "subject": "Removing Saddam Hussein was already U.S. policy",
       "claim": "The Iraq Liberation Act made support for efforts to remove Saddam Hussein and promote a democratic successor U.S. policy under Clinton. Congress separately authorized force against Iraq in 2002.",
@@ -913,8 +940,8 @@
     {
       "id": "H-P2",
       "subject": "A named licensee in Qatar",
-      "claim": "Dar Global announced a Doha agreement with the Trump Organization on April 30. Trump’s 2025 financial disclosure lists DT Marks Doha LLC, Dar Global Holdings for Real Estate LLC as licensee, and a $5,250,000 license fee.",
-      "period": "April 2025 · 2025 annual disclosure",
+      "claim": "Dar Global announced a Doha agreement with the Trump Organization on April 30. Trump’s annual financial disclosure signed in June 2026 lists DT Marks Doha LLC, Dar Global Holdings for Real Estate LLC as licensee, and a $5,250,000 license fee.",
+      "period": "April 2025 · June 2026 filing",
       "category": "business",
       "status": "financial_disclosure",
       "amount": "5250000",
@@ -931,17 +958,17 @@
         "https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=852",
         "https://preprod.darglobal.co.uk/press/qatari-diar-darglobal-trump-international-golf-club-villas-simaisma"
       ],
-      "source_title": "Donald Trump, 2025 annual financial disclosure released in 2026",
+      "source_title": "Donald Trump, annual financial disclosure signed June 29, 2026",
       "capture_sha256": "1cc7951c6f72fab008e921903c9a1d03d41a9910239f954e208b501d608553a3",
-      "document_date": "2025 reporting year",
-      "locator": "2025 report, PDF p.852, Schedule 1 for Part 2, page 5, line 77. Dar Global announcement dated April 30.",
+      "document_date": "2026-06-29",
+      "locator": "Report signed June 29, 2026, PDF p.852, Schedule 1 for Part 2, page 5, line 77. Dar Global announcement dated April 30.",
       "limits": "The line also describes an intercompany receivable. Count this fee once. The entry does not establish the timing of a personal cash distribution or a payment for a policy decision."
     },
     {
       "id": "H-P3",
       "subject": "The Dubai entity is distinct",
       "claim": "Line 79 lists DT Marks Dubai DG LLC, Dar Al Arkan Properties LLC as licensee and $10,361,458.68 in license fees. The two selected lines total $15,611,458.68.",
-      "period": "2025 annual disclosure",
+      "period": "June 2026 filing",
       "category": "business",
       "status": "financial_disclosure",
       "amount": "10361458.68",
@@ -956,11 +983,92 @@
       "source_urls": [
         "https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=852"
       ],
-      "source_title": "Donald Trump, 2025 annual financial disclosure released in 2026",
+      "source_title": "Donald Trump, annual financial disclosure signed June 29, 2026",
       "capture_sha256": "1cc7951c6f72fab008e921903c9a1d03d41a9910239f954e208b501d608553a3",
-      "document_date": "2025 reporting year",
-      "locator": "2025 annual disclosure, PDF p.852, lines 77 and 79.",
-      "limits": "The sum covers two selected entries before the 2026 military campaign. Neither line shows a payment from a war contract or oil custody account."
+      "document_date": "2026-06-29",
+      "locator": "Report signed June 29, 2026, PDF p.852, lines 77 and 79.",
+      "limits": "The sum covers two selected licensing entries. Neither line shows a payment from a war contract or oil custody account."
+    },
+    {
+      "id": "H-P4",
+      "subject": "The same Dubai relationship existed in the first term",
+      "claim": "DT Dubai Golf Manager LLC listed a management deal with Damac Crescent Properties LLC. Three annual filings signed during Trump’s first term reported management fees of $141,433, $314,580 and $335,168 in sequence.",
+      "period": "Disclosures signed 2018–20",
+      "category": "business",
+      "status": "documented",
+      "amount": "",
+      "currency": "",
+      "unit": "",
+      "source_class": "financial_disclosure",
+      "source_id": "POL-OGE2018",
+      "source_ids": [
+        "POL-OGE2018",
+        "POL-OGE2018b",
+        "POL-OGE2020"
+      ],
+      "source_url": "https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf#page=14",
+      "source_urls": [
+        "https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf#page=14",
+        "https://www.agri-pulse.com/ext/resources/pdfs/Trump_2018_disclosure.pdf#page=4",
+        "https://s3.amazonaws.com/storage.citizensforethics.org/wp-content/uploads/2020/07/31221516/Trump-Donald-J.-2020Annual-278-1.pdf#page=4"
+      ],
+      "source_title": "Donald Trump annual disclosure signed May 15, 2018, public copy",
+      "capture_sha256": "bdbe5a0e5eaffef151dc86f9e91517c21742ccbe6696ebdec5a637818fb1e89a",
+      "document_date": "2018-05-15",
+      "locator": "Part 2, line 020, in the annual filings signed in 2018, 2019 and 2020.",
+      "limits": "Use the reported fee column. The asset ranges relate to balances. These are entity-level receipts, and a relationship in an existing project can continue under a pledge against new deals."
+    },
+    {
+      "id": "H-P5",
+      "subject": "Same company, same counterparty, higher reported fee",
+      "claim": "The June 13, 2025 filing lists $1,078,967. The June 29, 2026 filing lists $1,254,744. DT Dubai Golf Manager LLC and Damac Crescent Properties LLC appear in both. The difference is $175,777, or 16.29%.",
+      "period": "Disclosures signed 2025–26",
+      "category": "business",
+      "status": "matched_disclosures",
+      "amount": "175777",
+      "currency": "USD",
+      "unit": "change_in_reported_management_fees",
+      "source_class": "financial_disclosure",
+      "source_id": "POL-Trump24",
+      "source_ids": [
+        "POL-Trump24",
+        "POL-TrumpD"
+      ],
+      "source_url": "https://www.whitehouse.gov/wp-content/uploads/2025/06/President-Donald-J.-Trump.pdf#page=152",
+      "source_urls": [
+        "https://www.whitehouse.gov/wp-content/uploads/2025/06/President-Donald-J.-Trump.pdf#page=152",
+        "https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=851"
+      ],
+      "source_title": "Donald Trump annual financial disclosure signed June 13, 2025",
+      "capture_sha256": "3ea14fc4a84afd9a904c21c04de3f7b8efaa2d4f1bab91d1917ed873880eaf49",
+      "document_date": "2025-06-13",
+      "locator": "Signed cover pages and Part 2 schedule, line 45 then line 51. Both covers display 2025 in the year field. Signature dates distinguish them.",
+      "limits": "Separate this management income from the licensing fees above. These five observations omit intervening years. They do not identify a gain from war or any particular government action."
+    },
+    {
+      "id": "H-P6",
+      "subject": "A filing issue recorded on the cover",
+      "claim": "The Office of Government Ethics recorded both a 45-day extension for the annual report and payment of late fees for transactions previously missing from periodic transaction reports.",
+      "period": "June 30, 2026",
+      "category": "business",
+      "status": "recorded_disclosure_issue",
+      "amount": "",
+      "currency": "",
+      "unit": "",
+      "source_class": "financial_disclosure",
+      "source_id": "POL-TrumpD",
+      "source_ids": [
+        "POL-TrumpD"
+      ],
+      "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=1",
+      "source_urls": [
+        "https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=1"
+      ],
+      "source_title": "Donald Trump, annual financial disclosure signed June 29, 2026",
+      "capture_sha256": "1cc7951c6f72fab008e921903c9a1d03d41a9910239f954e208b501d608553a3",
+      "document_date": "2026-06-29",
+      "locator": "Cover page, Comments of Reviewing Officials.",
+      "limits": "The extension and the late transaction filings are separate. The note does not identify the omitted trades or connect them to any named oil or Gulf interest."
     },
     {
       "id": "H-F1",
@@ -1466,9 +1574,9 @@
       "id": "POL-TrumpD",
       "capture_id": "POL-TrumpD",
       "source_id": "POL-TrumpD",
-      "title": "Donald Trump, 2025 annual financial disclosure released in 2026",
+      "title": "Donald Trump, annual financial disclosure signed June 29, 2026",
       "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf",
-      "document_date": "2025 reporting year",
+      "document_date": "2026-06-29",
       "retrieved_at": "2026-12-12T22:41:34.332533+00:00",
       "sha256": "1cc7951c6f72fab008e921903c9a1d03d41a9910239f954e208b501d608553a3",
       "bytes": 143546707,
@@ -2158,6 +2266,91 @@
       "source_class": "official_record",
       "pages": 71,
       "privacy_note": "Digest identifies the retained version described in capture_kind. Public links only."
+    },
+    {
+      "id": "POL-IranZero2019",
+      "capture_id": "POL-IranZero2019",
+      "source_id": "POL-IranZero2019",
+      "title": "First Trump White House, ending Iranian oil exceptions",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/president-donald-j-trump-working-bring-irans-oil-exports-zero/",
+      "document_date": "2019-04-22",
+      "retrieved_at": "2026-12-12T22:57:17.799523+00:00",
+      "sha256": "6c8de3cb0235db95bf8c114f2360f4cca86c7e9f813d2837cb09b921d13e7575",
+      "bytes": 68125,
+      "mime_type": "text/html",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "source_class": "presidential_statement",
+      "pages": null,
+      "privacy_note": "Digest identifies the retained version described in capture_kind. Public links only."
+    },
+    {
+      "id": "POL-OGE2018",
+      "capture_id": "POL-OGE2018",
+      "source_id": "POL-OGE2018",
+      "title": "Donald Trump annual disclosure signed May 15, 2018, public copy",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf",
+      "document_date": "2018-05-15",
+      "retrieved_at": "2026-12-12T22:58:07.073683+00:00",
+      "sha256": "bdbe5a0e5eaffef151dc86f9e91517c21742ccbe6696ebdec5a637818fb1e89a",
+      "bytes": 34981902,
+      "mime_type": "application/pdf",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "source_class": "financial_disclosure",
+      "pages": 92,
+      "privacy_note": "Digest identifies the retained version described in capture_kind. Public links only."
+    },
+    {
+      "id": "POL-OGE2018b",
+      "capture_id": "POL-OGE2018b",
+      "source_id": "POL-OGE2018b",
+      "title": "Donald Trump annual disclosure signed May 15, 2019, public copy",
+      "url": "https://www.agri-pulse.com/ext/resources/pdfs/Trump_2018_disclosure.pdf",
+      "document_date": "2019-05-15",
+      "retrieved_at": "2026-12-12T22:58:02.995483+00:00",
+      "sha256": "71c8dbe9bed1abc150c8d00e17f551f1a74c12b92cfb02bc1ebb7fdd41b4d2cb",
+      "bytes": 28382102,
+      "mime_type": "application/pdf",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "source_class": "financial_disclosure",
+      "pages": 88,
+      "privacy_note": "Digest identifies the retained version described in capture_kind. Public links only."
+    },
+    {
+      "id": "POL-OGE2020",
+      "capture_id": "POL-OGE2020",
+      "source_id": "POL-OGE2020",
+      "title": "Donald Trump annual disclosure signed July 31, 2020, public copy",
+      "url": "https://s3.amazonaws.com/storage.citizensforethics.org/wp-content/uploads/2020/07/31221516/Trump-Donald-J.-2020Annual-278-1.pdf",
+      "document_date": "2020-07-31",
+      "retrieved_at": "2026-12-12T22:57:55.488856+00:00",
+      "sha256": "bd416c6f2853065cb09354d4df8606da37ffd5e66b817b00ae8e056b59d903aa",
+      "bytes": 37756250,
+      "mime_type": "application/pdf",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "source_class": "financial_disclosure",
+      "pages": 78,
+      "privacy_note": "Digest identifies the retained version described in capture_kind. Public links only."
+    },
+    {
+      "id": "POL-Trump24",
+      "capture_id": "POL-Trump24",
+      "source_id": "POL-Trump24",
+      "title": "Donald Trump annual financial disclosure signed June 13, 2025",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/06/President-Donald-J.-Trump.pdf",
+      "document_date": "2025-06-13",
+      "retrieved_at": "2026-12-12T22:59:19.428052+00:00",
+      "sha256": "3ea14fc4a84afd9a904c21c04de3f7b8efaa2d4f1bab91d1917ed873880eaf49",
+      "bytes": 44458944,
+      "mime_type": "application/pdf",
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "source_class": "financial_disclosure",
+      "pages": 234,
+      "privacy_note": "Digest identifies the retained version described in capture_kind. Public links only."
     }
   ],
   "relationships": [
@@ -2364,7 +2557,7 @@
       "from_entity": "DT Marks Doha LLC",
       "relationship": "identified as licensee",
       "to_entity": "Dar Global Holdings for Real Estate LLC",
-      "period": "April 2025 · 2025 annual disclosure",
+      "period": "April 2025 · June 2026 filing",
       "claim_id": "H-P2",
       "scope": "The line also describes an intercompany receivable. Count this fee once. The entry does not establish the timing of a personal cash distribution or a payment for a policy decision."
     },
@@ -2373,9 +2566,27 @@
       "from_entity": "DT Marks Dubai DG LLC",
       "relationship": "identified as licensee",
       "to_entity": "Dar Al Arkan Properties LLC",
-      "period": "2025 annual disclosure",
+      "period": "June 2026 filing",
       "claim_id": "H-P3",
-      "scope": "The sum covers two selected entries before the 2026 military campaign. Neither line shows a payment from a war contract or oil custody account."
+      "scope": "The sum covers two selected licensing entries. Neither line shows a payment from a war contract or oil custody account."
+    },
+    {
+      "id": "REL-E7",
+      "from_entity": "Trump’s 2025 memorandum",
+      "relationship": "repeated the stated objective of",
+      "to_entity": "2019 Iran oil policy",
+      "period": "April 2019 → February 2025",
+      "claim_id": "H-E7",
+      "scope": "This establishes continuity of the economic goal. The later choice to use force still requires its own explanation."
+    },
+    {
+      "id": "REL-P4",
+      "from_entity": "DT Dubai Golf Manager LLC",
+      "relationship": "reported management agreement with",
+      "to_entity": "Damac Crescent Properties LLC",
+      "period": "Disclosures signed 2018–20",
+      "claim_id": "H-P4",
+      "scope": "Use the reported fee column. The asset ranges relate to balances. These are entity-level receipts, and a relationship in an existing project can continue under a pledge against new deals."
     }
   ]
 }

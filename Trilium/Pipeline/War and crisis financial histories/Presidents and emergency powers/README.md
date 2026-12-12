@@ -68,6 +68,16 @@ A continuing emergency does not preserve every original provision. Trump’s 202
 
 EO 13303 §1, EO 13668 §1 and notice of May 4 [George W. Bush, Executive Order 13303 · PDF p. 1](https://www.govinfo.gov/content/pkg/FR-2003-05-28/pdf/03-13412.pdf#page=1) · [Obama, Executive Order 13668](https://obamawhitehouse.archives.gov/the-press-office/2014/05/27/executive-order-ending-immunities-granted-development-fund-iraq-and-cert/) · [Trump, continuation of the Iraq emergency · PDF p. 1](https://www.govinfo.gov/content/pkg/DCPD-202600313/pdf/DCPD-202600313.pdf#page=1)
 
+### The same oil objective in both Trump terms
+
+**April 2019 → February 2025** · H-E7
+
+The first Trump White House said on April 22, 2019 that it intended to reduce Iranian oil exports to zero. It announced the end of exceptions for purchasers. On February 4, 2025 Trump directed State to pursue that same objective with Treasury.
+
+This establishes continuity of the economic goal. The later choice to use force still requires its own explanation.
+
+2019 White House fact sheet, opening section. NSPM-2 §2(b)(ii). [First Trump White House, ending Iranian oil exceptions](https://trumpwhitehouse.archives.gov/briefings-statements/president-donald-j-trump-working-bring-irans-oil-exports-zero/) · [Presidential memorandum 2 on Iran](https://www.whitehouse.gov/presidential-actions/2025/02/national-security-presidential-memorandum-nspm-2/)
+
 ## What was on paper before Iraq?
 
 The policy of removing Saddam, contingency planning and authorization to use force happened at different times.
@@ -360,23 +370,53 @@ Dillon’s January 11 press conference and Bloomberg’s January 10 review of th
 
 ### A named licensee in Qatar
 
-**April 2025 · 2025 annual disclosure** · H-P2
+**April 2025 · June 2026 filing** · H-P2
 
-Dar Global announced a Doha agreement with the Trump Organization on April 30. Trump’s 2025 financial disclosure lists DT Marks Doha LLC, Dar Global Holdings for Real Estate LLC as licensee, and a $5,250,000 license fee.
+Dar Global announced a Doha agreement with the Trump Organization on April 30. Trump’s annual financial disclosure signed in June 2026 lists DT Marks Doha LLC, Dar Global Holdings for Real Estate LLC as licensee, and a $5,250,000 license fee.
 
 The line also describes an intercompany receivable. Count this fee once. The entry does not establish the timing of a personal cash distribution or a payment for a policy decision.
 
-2025 report, PDF p.852, Schedule 1 for Part 2, page 5, line 77. Dar Global announcement dated April 30. [Donald Trump, 2025 annual financial disclosure released in 2026 · PDF p. 852](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=852) · [Dar Global announcement, Doha project](https://preprod.darglobal.co.uk/press/qatari-diar-darglobal-trump-international-golf-club-villas-simaisma)
+Report signed June 29, 2026, PDF p.852, Schedule 1 for Part 2, page 5, line 77. Dar Global announcement dated April 30. [Donald Trump, annual financial disclosure signed June 29, 2026 · PDF p. 852](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=852) · [Dar Global announcement, Doha project](https://preprod.darglobal.co.uk/press/qatari-diar-darglobal-trump-international-golf-club-villas-simaisma)
 
 ### The Dubai entity is distinct
 
-**2025 annual disclosure** · H-P3
+**June 2026 filing** · H-P3
 
 Line 79 lists DT Marks Dubai DG LLC, Dar Al Arkan Properties LLC as licensee and $10,361,458.68 in license fees. The two selected lines total $15,611,458.68.
 
-The sum covers two selected entries before the 2026 military campaign. Neither line shows a payment from a war contract or oil custody account.
+The sum covers two selected licensing entries. Neither line shows a payment from a war contract or oil custody account.
 
-2025 annual disclosure, PDF p.852, lines 77 and 79. [Donald Trump, 2025 annual financial disclosure released in 2026 · PDF p. 852](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=852)
+Report signed June 29, 2026, PDF p.852, lines 77 and 79. [Donald Trump, annual financial disclosure signed June 29, 2026 · PDF p. 852](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=852)
+
+### The same Dubai relationship existed in the first term
+
+**Disclosures signed 2018–20** · H-P4
+
+DT Dubai Golf Manager LLC listed a management deal with Damac Crescent Properties LLC. Three annual filings signed during Trump’s first term reported management fees of $141,433, $314,580 and $335,168 in sequence.
+
+Use the reported fee column. The asset ranges relate to balances. These are entity-level receipts, and a relationship in an existing project can continue under a pledge against new deals.
+
+Part 2, line 020, in the annual filings signed in 2018, 2019 and 2020. [Donald Trump annual disclosure signed May 15, 2018, public copy · PDF p. 14](https://www.courthousenews.com/wp-content/uploads/2018/05/trump-disclosure.pdf#page=14) · [Donald Trump annual disclosure signed May 15, 2019, public copy · PDF p. 4](https://www.agri-pulse.com/ext/resources/pdfs/Trump_2018_disclosure.pdf#page=4) · [Donald Trump annual disclosure signed July 31, 2020, public copy · PDF p. 4](https://s3.amazonaws.com/storage.citizensforethics.org/wp-content/uploads/2020/07/31221516/Trump-Donald-J.-2020Annual-278-1.pdf#page=4)
+
+### Same company, same counterparty, higher reported fee
+
+**Disclosures signed 2025–26** · H-P5
+
+The June 13, 2025 filing lists $1,078,967. The June 29, 2026 filing lists $1,254,744. DT Dubai Golf Manager LLC and Damac Crescent Properties LLC appear in both. The difference is $175,777, or 16.29%.
+
+Separate this management income from the licensing fees above. These five observations omit intervening years. They do not identify a gain from war or any particular government action.
+
+Signed cover pages and Part 2 schedule, line 45 then line 51. Both covers display 2025 in the year field. Signature dates distinguish them. [Donald Trump annual financial disclosure signed June 13, 2025 · PDF p. 152](https://www.whitehouse.gov/wp-content/uploads/2025/06/President-Donald-J.-Trump.pdf#page=152) · [Donald Trump, annual financial disclosure signed June 29, 2026 · PDF p. 851](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=851)
+
+### A filing issue recorded on the cover
+
+**June 30, 2026** · H-P6
+
+The Office of Government Ethics recorded both a 45-day extension for the annual report and payment of late fees for transactions previously missing from periodic transaction reports.
+
+The extension and the late transaction filings are separate. The note does not identify the omitted trades or connect them to any named oil or Gulf interest.
+
+Cover page, Comments of Reviewing Officials. [Donald Trump, annual financial disclosure signed June 29, 2026 · PDF p. 1](https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=1)
 
 ## What did the FBI honor mean?
 
@@ -416,4 +456,4 @@ ABC account and White House notice, December 10 [ABC News, Trump receives honora
 
 The source register distinguishes retained documents, a public text copy of the State Department report and indexed extracts of the Senate letter and two British parliamentary records. A hash describes the version reviewed. The public copy omits some figures. Figures from overlapping accounts, awards and individual charges cannot be added together. The dataset contains no personal bank or tax identifiers.
 
-[brief.txt](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/brief.txt) · [claims.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/claims.csv) · [citations.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/citations.csv) · [relationships.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/relationships.csv) · [source-captures.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/source-captures.csv) · [rapides.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/rapides.csv) · [louisiana-grants.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/louisiana-grants.csv) · [venezuela.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/venezuela.csv) · [vendors.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/vendors.csv) · [questions.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/questions.csv) · [data.json](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/data.json)
+[brief.txt](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/brief.txt) · [claims.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/claims.csv) · [citations.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/citations.csv) · [relationships.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/relationships.csv) · [source-captures.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/source-captures.csv) · [rapides.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/rapides.csv) · [louisiana-grants.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/louisiana-grants.csv) · [venezuela.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/venezuela.csv) · [vendors.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/vendors.csv) · [dubai.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/dubai.csv) · [questions.csv](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/questions.csv) · [data.json](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/data.json)
