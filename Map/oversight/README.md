@@ -2,7 +2,7 @@
 
 [Open the Louisiana evidence](https://prisonrecords.github.io/Map/oversight/) · [Download the offline edition](https://prisonrecords.github.io/Map/oversight/evidence.zip) · [Database](https://prisonrecords.github.io/Map/database/)
 
-December 12, 2026. Five comparisons. Each entry retains the period, source and unresolved payment or decision. Reported contributions, obligations, bank movements, restitution and balances count different events. Never sum the claims column. The worked tables use nominal US dollars. Each sheriff fiscal year ends June 30. The underlying records are in custody.csv, welfare.csv, supplier-checks.csv, campaign-receipts.csv and seven-dockets.csv. Use citations.csv for every source locator. Offline readers can open index.html without a server. Original external records require internet access.
+December 12, 2026. Six comparisons. Each entry retains the period, source and unresolved payment or decision. Reported contributions, obligations, bank movements, restitution and balances count different events. Never sum the claims column. The worked tables use nominal US dollars. Each sheriff fiscal year ends June 30. The underlying records are in custody.csv, welfare.csv, supplier-checks.csv, campaign-receipts.csv, seven-dockets.csv, jackson-schedule-f.csv, grant-payees.csv and grant-remittances.csv. Use citations.csv for every source locator. Offline readers can open index.html without a server. Original external records require internet access.
 
 ## A rule returns to its author
 
@@ -14,17 +14,65 @@ Steven Jackson filed his annual disclosure as a Caddo Parish commissioner on May
 
 [Board staff · 25-533, dates](https://ethics.la.gov/publicweb/bluesheet.aspx?ItemID=35406&MeetingID=711) · [Jan 9 minutes](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20January%209%202026.pdf)
 
+### LA-J08 · Four days between delivery and filing
+
+The Board reissued the $2,500 candidate order on February 2. Someone else signed for it on February 8. Jackson prefiled HB 72 on February 12. The payment or waiver deadline was February 28. The Board recorded a waiver request on August 29, 2025. These are delivery and filing dates. The records leave open when drafting began and when Jackson personally saw the order.
+
+[Order chronology · p. 1](https://www.ethics.la.gov/AgendaAttachments/70307/PublicAgendaAttachment.pdf#page=1) · [Board staff · 5:31](https://www.youtube.com/watch?v=gAfHojxSuAY&t=331s) · [HB 72 · prefiling](https://www.legis.la.gov/legis/BillInfo.aspx?i=245614) · [Original bill](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1343069)
+
 ### LA-J02 · Jackson wrote the same-tier rule
 
 Rep. Steven Jackson authored HB 72. Act 190 lets a filing made as an officeholder satisfy a candidate filing when both require the same disclosure. The rule took effect August 1, 2024. The candidate deadline in this case was in 2023.
 
 [HB 72 · author and history](https://www.legis.la.gov/legis/BillInfo.aspx?i=245614) · [Act 190 · legislative digest](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1386441)
 
+### LA-J09 · Jackson had already considered retroactivity
+
+Jackson told the House that his bill would eliminate duplicate paperwork. On January 9, 2026 he told the Ethics Board people had asked why he left out retroactivity. He said he wanted to avoid appearing self-serving. That day he filed the missing candidate report. On January 27 he asked the Board to reconsider. His own account establishes that he considered retroactivity before the May vote. Who asked for the later amendment is a separate question.
+
+[Jackson · House 1:03:22](https://house.louisiana.gov/VOD/house/2024/mar/0326_24_24rs_day9.mp4#t=3802,3906) · [Senate · 1:02:38](https://senate.la.gov/VOD/senate/2024/05/051624schamb2.mp4#t=3758,3836) · [Jackson · Jan 9 at 23:57](https://www.youtube.com/watch?v=gAfHojxSuAY&t=1437s) · [Board chronology · p. 2](https://www.ethics.la.gov/AgendaAttachments/70001/PublicAgendaAttachment.pdf#page=2)
+
+### LA-J10 · Same $12,900. Opposite payers.
+
+The amended annual disclosure lists $12,000 from the Caddo Parish Commission and $900 from Louisiana Housing Corporation. The candidate disclosure for the same calendar year reverses those amounts. The sum stays at $12,900. Each payer’s figure changes by $11,100. Compare Schedule F by payer. Those differences cancel. A transposition would produce this pattern. The entries alone cannot establish the actual payments, intent or a loss.
+
+[Amended annual · p. 3](https://ethics.la.gov/PFDisclosure/PFD23007337A1/EthicsDisclosureDownload.pdf#page=3) · [Candidate · p. 7](https://ethics.la.gov/PFDisclosure/PFD26000039/EthicsDisclosureDownload.pdf#page=7) · [Disclosure law · C(5)](https://www.legis.la.gov/Legis/Law.aspx?d=473277)
+
+### LA-J11 · Three years amended on the same day
+
+The original annual forms each show $20,000 for Caddo and $500 for LHC. A May 2024 filing for 2023 changes Caddo to $0. On August 21, 2024 the amendments for all three years report $12,000 for Caddo and $900 for LHC. The Board indexes the May 16 filing as amendment 1 although its cover has the original box marked. The 2021 original labels the amounts estimates. The 2022 and 2023 scans show marks after the figures. Compare the visible numbers, preserving each version.
+
+[2021 · Annual](https://ethics.la.gov/PFDisclosure/PFD22007384/EthicsDisclosureDownload.pdf#page=7) · [2021 · Amendment 1](https://ethics.la.gov/PFDisclosure/PFD22007384A1/EthicsDisclosureDownload.pdf#page=3) · [2022 · Annual](https://ethics.la.gov/PFDisclosure/PFD23007337/EthicsDisclosureDownload.pdf#page=4) · [2022 · Amendment 1](https://ethics.la.gov/PFDisclosure/PFD23007337A1/EthicsDisclosureDownload.pdf#page=3) · [2023 · Annual](https://ethics.la.gov/PFDisclosure/PFD24007748/EthicsDisclosureDownload.pdf#page=4) · [2023 · Amendment 1](https://ethics.la.gov/PFDisclosure/PFD24007748A1/EthicsDisclosureDownload.pdf#page=7) · [2023 · Amendment 2](https://ethics.la.gov/PFDisclosure/PFD24007748A2/EthicsDisclosureDownload.pdf#page=1)
+
+### LA-J12 · How much can the board payments explain?
+
+LHC reports paying Jackson $1,000 in board per diem in each of the two fiscal years spanning calendar 2022. Even assigning every dollar in both years to 2022 gives $2,000. At least $10,000 of the candidate form’s $12,000 LHC entry would need another explanation. That ceiling covers the published per diem only. Check other taxable payments, any corrections and the calendar-year statement. A separate payroll index lists Caddo pay of $22,713. Reported pay can differ from taxable income.
+
+[LHC · per diem, p. 63](https://app.lla.la.gov/publicreports.nsf/0/e008b2b5143f7dee86258a31007a5d0b/%24file/00002b91.pdf#page=63) · [Candidate · p. 7](https://ethics.la.gov/PFDisclosure/PFD26000039/EthicsDisclosureDownload.pdf#page=7) · [Income definition](https://www.legis.la.gov/Legis/Law.aspx?d=473277) · [Caddo · secondary payroll index](https://govsalaries.com/jackson-steven-p-173840394)
+
+### LA-J13 · Another business name appears
+
+The amended annual Schedule B lists a 100% interest in Alpha Omega Autos. The candidate Schedule B lists two 100% interests under Cityview Automotive and Alpha Omega. Both candidate entries use the same business address. Business names can refer to trade names or separate entities. The charter and trade-name histories must resolve that distinction. The candidate report adds information beyond the office sought.
+
+[Annual amendment · p. 2](https://ethics.la.gov/PFDisclosure/PFD23007337A1/EthicsDisclosureDownload.pdf#page=2) · [Candidate · p. 3](https://ethics.la.gov/PFDisclosure/PFD26000039/EthicsDisclosureDownload.pdf#page=3) · [Candidate · p. 9](https://ethics.la.gov/PFDisclosure/PFD26000039/EthicsDisclosureDownload.pdf#page=9)
+
 ### LA-J03 · Twelve days after the Board deferred his case, Jackson voted
 
 On May 8, the Board deferred Jackson’s request to reconsider his fees. Four days later the Senate adopted Sen. Jackson-Andrews’ floor amendment to Rep. Turner’s HB 250. On May 20, Rep. Jackson voted with the 94–0 House majority to accept the amendments. The bill became law without the governor’s signature, effective June 2. Act 777 §2 makes Act 190 apply back to January 1, 2023. The Senate heard a one-sentence explanation of retroactivity. Turner named Act 190 in the House. Neither floor exchange mentioned Jackson’s fee. The House vote covered the package. The senator who offered the amendment and the representative who voted for it are different legislators.
 
 [May 8 minutes · p. 2](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20May%208%202026.pdf#page=2) · [HB 250 · legislative history](https://www.legis.la.gov/legis/BillInfo.aspx?i=249919) · [Floor amendment 3419](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1470013) · [Senate · 1:16:37](https://senate.la.gov/VOD/senate/2026/05/0512_26_26rs.mp4#t=4597,4665) · [Senate vote 761](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1471854) · [House · 1:22:10](https://house.louisiana.gov/VOD/house/2026/may/0520_26_26rs.mp4#t=4930,4980) · [House roll call 1424](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1474898) · [Act 777 · §2](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1480687#page=2)
+
+### LA-J14 · The sponsor described an unnamed requester
+
+Sen. Katrina Jackson-Andrews told the Louisiana Illuminator a different legislator had requested the amendment. She ruled out Steven Jackson as the person who asked her and said she could not remember who did. Rep. Christopher Turner said Jackson told him during the session that his bill had been amended. Both said they had been unaware of the personal benefit at the time. Turner did not identify the requester or place his conversation with Jackson before or after the vote.
+
+[Louisiana Illuminator · July 31](https://lailluminator.com/2026/07/31/steven-jackson-ethics-fine/) · [Amendment 3419](https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1470013)
+
+### LA-J15 · What staff knew and when
+
+On June 5, staff explained that a fee under waiver or reconsideration would not be due before qualifying while the request was pending. On July 2 the administrator identified Jackson’s fee as the only one affected and said staff had received no advance inquiry about the reach of the amendment. His written analysis later reached the same count. The general filing rule covers a class. The count refers to the retroactive provision’s actual effect on fees in Board records. Jackson’s spokesperson questioned the count. Resolving the full population requires the closed cases too.
+
+[June 5 · 2:38](https://www.youtube.com/watch?v=0rShBSh9aGc&t=158s) · [July 2 · 30:24](https://www.youtube.com/watch?v=ukbjmfIg5L4&t=1824s) · [Written analysis · p. 3](https://www.ethics.la.gov/AgendaAttachments/70001/PublicAgendaAttachment.pdf#page=3) · [Spokesperson’s response](https://lailluminator.com/2026/07/31/steven-jackson-ethics-fine/)
 
 ### LA-J04 · Staff found one outstanding fee
 
@@ -49,6 +97,12 @@ A Board member raised the question of special legislation. Board counsel also qu
 In docket 25-533, staff recommended applying the amended law and rescinding the $2,500 candidate assessment. At 1:15:19 staff repeated the recommendation. The chair called for objections and declared the motion passed at 1:15:31. The vote removed the remaining $1,000 on that assessment. The annual amendment and campaign finance fees were separate. In October, Board counsel said the fees were on appeal and outside collections. The November vote establishes relief. Only account entries can show a payment or refund.
 
 [November agenda · GS2](https://ethics.la.gov/publicweb/bluesheet.aspx?ItemID=35764&MeetingID=731) · [Appeal · October 8:45](https://www.youtube.com/watch?v=jJlhQlrqYVY&t=525s) · [Docket · 1:14:10](https://www.youtube.com/watch?v=6pfXMvfrqX4&t=4450s) · [Motion and vote · 1:15:19](https://www.youtube.com/watch?v=6pfXMvfrqX4&t=4519s)
+
+### LA-J16 · One appeal covered both forms
+
+The November agenda identified appeal 2026-22326-BOE-B as covering both 2022 disclosure forms. The December 12 calendar listed that case and 2026-22325-BOE-B for telephone hearings on December 15 at 9 a.m. in Baton Rouge. The rescission covered the candidate fee. The calendar does not show which issues remain for decision or whether a hearing will proceed. Check the resulting orders before changing either balance.
+
+[Board appeal description](https://ethics.la.gov/publicweb/bluesheet.aspx?ItemID=35766&MeetingID=731) · [Live hearing calendar](https://www.adminlaw.la.gov/docket.html) · [Nov 6 vote](https://www.youtube.com/watch?v=6pfXMvfrqX4&t=4519s)
 
 ## The sheriff and the payment company
 
@@ -95,6 +149,46 @@ Counsel disputed the business interests before the September 2023 deadline. Staf
 At the same meeting, the Board unanimously declined a $2,500 waiver for a 505-day-late amendment and waived Ard’s $2,500 fee at 512 days. Both concerned 2022 Tier 2 forms. Docket 25-532 was a candidate amendment. Ard’s was annual. The table separates the filing types and records only the actions seen. The pair cannot measure favoritism.
 
 [Nov 7 · p. 20](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20November%207%202025.pdf#page=20) · [Nov 7 · p. 1](https://www.ethics.la.gov/pub/minutes/BOE%20Public%20General%20Minutes%20November%207%202025.pdf#page=1) · [25-532 · filing type](https://ethics.la.gov/publicweb/bluesheet.aspx?ItemID=34408&MeetingID=677)
+
+## Who keeps the transaction fee?
+
+Grant Parish identifies the same company on its traffic ticket portal. Follow the fee separately from the fine. Then compare the sheriff’s spending figures with the amounts other agencies recorded receiving.
+
+### LA-G01 · The ticket goes through Interactive
+
+The Grant Parish sheriff names Interactive Software Solutions LLC as the online traffic ticket provider. The sheriff posts a 3.45% card surcharge. Secure Fines describes the provider as the collection and remittance agent. It says the provider charges the fee for processing, hosting and administration and the agency receives none of it. These are present terms for tickets. Livingston ownership after April 2022, profit after processing costs and any connection to jail deposits each require separate evidence.
+
+[Sheriff · online tickets](https://www.grantso.org/payticket) · [Secure Fines · terms before acceptance](https://securefines.com/parish/Grant%20Parish%20Sheriff%27s%20Office) · [Separate deposit page](https://www.grantso.org/offenderfunds) · [Provider · fines and fees](https://www.interactiveus.com/fines-and-fees)
+
+### LA-G02 · A $200 ticket would cost $206.90
+
+At the posted rate the extra fee is $6.90. The terms say that if an agency rejects a submission, it refunds the payment but processing fees remain nonrefundable. Louisiana R.S. 13:5524(A) ties a sheriff’s credit card processing charge to the expense incurred and caps it at 5%. Check which party incurred the expense and whether this provider fee falls under that section. A 3.45% rate alone cannot resolve that. The FY2025 sheriff schedule shows dashes for third-party processing deductions. The current terms cannot establish the FY2025 contract or its rate.
+
+[Sheriff · rate](https://www.grantso.org/payticket) · [Refund provision](https://securefines.com/parish/Grant%20Parish%20Sheriff%27s%20Office) · [R.S. 13:5524(A)](https://www.legis.la.gov/legis/Law.aspx?d=763234) · [FY2025 · PDF 45](https://app.lla.la.gov/publicreports.nsf/0/8c4989f53999a1af86258d9a0068f26c/%24file/00009b21.pdf#page=45)
+
+### LA-G03 · The top line balances. The payee rows differ by $500.
+
+The sheriff opened with $159,114, collected $860,763, and reported $814,989 distributed or retained. That leaves the stated $204,888. For January through June the sheriff lists $310,280 sent to governments and nonprofits. The 14 details on the next page add to $309,780. The other six months agree at $288,462. This difference is within the sheriff’s own report. The two pages cannot identify a recipient for it. Check a corrected schedule or the supporting disbursement register. Nothing here assigns the difference to Interactive.
+
+[Summary · PDF 45](https://app.lla.la.gov/publicreports.nsf/0/8c4989f53999a1af86258d9a0068f26c/%24file/00009b21.pdf#page=45) · [Payee detail · PDF 46](https://app.lla.la.gov/publicreports.nsf/0/8c4989f53999a1af86258d9a0068f26c/%24file/00009b21.pdf#page=46)
+
+### LA-G04 · The fine category changed
+
+In FY2024 the sheriff classified $403,495 as other criminal fines. In FY2025 all $398,178 of criminal fine collections appeared under contempt. The sheriff also listed $183,588 sent to the criminal court fund as non-contempt fines. That exceeds the opening balance for all categories by $24,474. A separate non-contempt balance cannot explain that line on its own. Check the category definitions, pooled balances and coding instructions. The calculation does not establish a cash shortage.
+
+[FY2024 · PDF 46](https://app.lla.la.gov/publicreports.nsf/0/f8bbe79f16e7771386258bf7006125b3/%24file/00006792.pdf#page=46) · [FY2025 · PDF 45](https://app.lla.la.gov/publicreports.nsf/0/8c4989f53999a1af86258d9a0068f26c/%24file/00009b21.pdf#page=45) · [FY2025 · PDF 46](https://app.lla.la.gov/publicreports.nsf/0/8c4989f53999a1af86258d9a0068f26c/%24file/00009b21.pdf#page=46)
+
+### LA-G05 · The sheriff reported sending $101,900. The defender reported $81,436.
+
+The two cash schedules differ by $20,464 for the same year, sender and criminal court cost category. The gap appears in both halves. In the second half the district attorney reported $11,061 more than the sheriff recorded sending. The judicial expense fund reported $1,998 less. Keep each difference separate. The comparison excludes $700 in defender cash bonds each half. Compare check dates, bank credits and allocation codes. The defender’s accountant gave no assurance on this supplemental schedule. No payment to the ticket processor appears in these matches.
+
+[Sheriff · PDF 46](https://app.lla.la.gov/publicreports.nsf/0/8c4989f53999a1af86258d9a0068f26c/%24file/00009b21.pdf#page=46) · [Defender · PDF 17](https://app.lla.la.gov/PublicReports.nsf/0/0C50CB62747452EF86258DA2004AE1E5/%24FILE/00009BBA.pdf#page=17) · [Accountant · PDF 4](https://app.lla.la.gov/PublicReports.nsf/0/0C50CB62747452EF86258DA2004AE1E5/%24FILE/00009BBA.pdf#page=4) · [District attorney · PDF 21](https://app.lla.la.gov/PublicReports.nsf/0/B831E5CA3142B67E86258E1A005C075C/%24FILE/0000AD2D.pdf#page=21) · [Judicial expense · 2024](https://app.lla.la.gov/PublicReports.nsf/0/58D3D704720699A386258C9700625EE5/%24FILE/00007B14.pdf#page=7) · [Judicial expense · 2025](https://app.lla.la.gov/PublicReports.nsf/0/4A6A3F67FEC0940286258E0B0045D8DF/%24FILE/0000AB02.pdf#page=7)
+
+### LA-G06 · Does the unpaid balance explain the difference?
+
+The defender reported $4,851 due from the sheriff at the start of the year and $7,864 at the end, an increase of $3,013. Its broader revenue figure was $93,764 for statutory fines, forfeitures, fees and court costs. The $3,013 change alone cannot reconcile the two cash schedules. The $93,764 combines sources under modified accrual accounting. Keep it separate until the underlying payments can be matched. The defender’s prior report has conflicting period headings.
+
+[Opening receivable · PDF 14](https://app.lla.la.gov/PublicReports.nsf/0/5346E30AD180E61A86258C3500728859/%24FILE/00006DE3.pdf#page=14) · [Prior headings · PDF 18](https://app.lla.la.gov/PublicReports.nsf/0/5346E30AD180E61A86258C3500728859/%24FILE/00006DE3.pdf#page=18) · [Accounting basis · PDF 12](https://app.lla.la.gov/PublicReports.nsf/0/0C50CB62747452EF86258DA2004AE1E5/%24FILE/00009BBA.pdf#page=12) · [Closing and revenue · PDF 13](https://app.lla.la.gov/PublicReports.nsf/0/0C50CB62747452EF86258DA2004AE1E5/%24FILE/00009BBA.pdf#page=13)
 
 ## What disappeared behind one accounting line?
 
