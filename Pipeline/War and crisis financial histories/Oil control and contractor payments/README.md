@@ -97,6 +97,24 @@ GAO rounded each row to thousands. Across all ten orders the rows total $56.516 
 
 The record still needed on Iraq is a payment voucher identifying the account behind each fee. For Iran, it is the invoice and matching bank credit naming the seller of the Jaya cargo. Those would identify recipients beyond the current public records.
 
+## A cheaper bid, a waiver and a $27.2 million gap
+
+KBR initially selected Altanmia, the lowest qualifying bidder. The parties separated fuel purchases from monthly truck rentals. Deliveries could stop while rent continued. When Kuwait Establishment Company bid lower in October 2003, Kuwait Petroleum Corporation did not approve the change. The Army says Altanmia refused to supply certified cost and pricing data. Citing the risk of a fuel shortage, the Corps submitted and approved a waiver on December 19.
+
+In October 2004 Pentagon auditors compared KBR’s proposal with its supporting schedule. Neither reconciled to KBR’s job cost ledger. Transport accounted for $22,772,827 of the difference. These are proposed costs. The table cannot tell us whether anyone received the excess.
+
+| Cost | Proposed | Schedule | Difference |
+| --- | ---: | ---: | ---: |
+| Gasoline transport | $115,444,439 | $106,278,610 | $9,165,829 |
+| Kerosene transport | $27,113,913 | $13,506,915 | $13,606,998 |
+| Gasoline | $99,043,460 | $95,301,075 | $3,742,385 |
+| Kerosene | $11,206,735 | $10,512,779 | $693,956 |
+| Total | $252,808,547 | $225,599,379 | $27,209,168 |
+
+The later review accepted the settlement. To see how negotiators treated these four differences, the next record is the price negotiation memorandum for order 5 with the supporting reconciliation. The auditors say the fuel schedule included bank report numbers. Those references could connect individual deliveries to payments.
+
+[Army answers 39–42](https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf#page=74) · [Court record pp. 7–8](https://www.govinfo.gov/content/pkg/USCOURTS-txsd-4_07-cv-02684/pdf/USCOURTS-txsd-4_07-cv-02684-5.pdf#page=7) · [DCAA table p. 12](https://www.halliburtonwatch.org/news/audit_task_order_5.pdf#page=12) · [Follow-up review](https://www.everycrsreport.com/files/20070625_RL31833_5c797661f7d9dbfe12e0c69441cc818b0a480d71.pdf#page=29) · [Four rows CSV](https://prisonrecords.github.io/Map/financial-history/oil-comparison/kuwait-reconciliation.csv)
+
 ### Supplement sources
 
 - [OIL-S018 · The Report of the Iraq Inquiry, vol. IX, section 10.3](https://assets.publishing.service.gov.uk/media/5a8162f640f0b62305b8eac3/The_Report_of_the_Iraq_Inquiry_-_Volume_IX.pdf)
@@ -122,6 +140,8 @@ The record still needed on Iraq is a payment voucher identifying the account beh
 - [OIL-S038 · ODNI, DNI Gabbard’s published Annual Threat Assessment remarks](https://www.odni.gov/12660/pr-03-26/)
 - [OIL-S039 · Public Law 107-243, Authorization for Use of Military Force Against Iraq Resolution of 2002](https://www.govinfo.gov/content/pkg/PLAW-107publ243/pdf/PLAW-107publ243.pdf)
 - [OIL-S040 · House Document 119-139, presidential notice of February 28 military action](https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf)
+- [OIL-S041 · Defense Contract Audit Agency 3311-2004K17900055, RIO order 5 proposal, annotated public mirror](https://www.halliburtonwatch.org/news/audit_task_order_5.pdf)
+- [OIL-S042 · Kellogg Brown & Root International v. Altanmia Commercial Marketing, S.D. Tex. 4:07-cv-02684, document 93](https://www.govinfo.gov/content/pkg/USCOURTS-txsd-4_07-cv-02684/pdf/USCOURTS-txsd-4_07-cv-02684-5.pdf)
 
 ## December 9 archive and graphics
 

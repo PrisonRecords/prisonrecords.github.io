@@ -33,3 +33,6 @@ OIL-E031,Indian Oil Corporation,Jaya cargo,reported_purchase,2026-04,"[""OIL-C03
 OIL-E032,ICICI Bank,Indian Oil Corporation,reported_payment_intermediary,2026-04,"[""OIL-C038""]",No payment record proving final receipt.
 OIL-E033,U.S. and regional partners,Iran reconstruction plan,undertook_to_plan,2026-06,"[""OIL-C039""]",No funded account demonstrated.
 OIL-E034,Central Bank of Iran,Beneficiaries of restricted funds,would_designate_under_MOU,2026-06,"[""OIL-C040"",""OIL-C041""]",Authority contemplated in the agreement. No transfer presumed.
+OIL-E035,KBR,Altanmia Commercial Marketing Co. W.L.L.,contracted_for_fuel_transport,2003,"[""OIL-C045"",""OIL-C046"",""OIL-C047""]",S0040 monthly truck lease and separate fuel pricing.
+OIL-E036,Kuwait Establishment Company,KBR,submitted_lower_bid,2003-10,"[""OIL-C046""]",No award implied.
+OIL-E037,Kuwait Petroleum Corporation,Kuwait Establishment Company,did_not_approve_switch,2003-11,"[""OIL-C046""]",Army account.

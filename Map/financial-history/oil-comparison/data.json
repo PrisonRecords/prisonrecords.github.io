@@ -1198,6 +1198,92 @@
       "capture_sha256": "16f448c91fb711f7c89f6ceeede61c39659bc57fadb11f474cf78e43bafd2e2f",
       "document_date": "2002-10-16",
       "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C045",
+      "subject": "KBR / Altanmia Commercial Marketing Co. W.L.L.",
+      "claim": "A federal district court described how the delivery price changed to separate fuel purchases and monthly truck rentals. The monthly rate began at 7,200 Kuwaiti dinars and rose by 550. The parties signed S0040 on May 18, 2003.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-05",
+      "measure": "subcontract_terms",
+      "status": "court_record",
+      "source_ids": [
+        "OIL-S042",
+        "OIL-S019"
+      ],
+      "locator": "Court document 93 pp.6–10 and Army reply to Senate Q39",
+      "limits": "The rental included driver and operating expenses. The case concerned vehicle claims. It did not adjudicate the government audit.",
+      "category": "subcontract_terms",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/USCOURTS-txsd-4_07-cv-02684/pdf/USCOURTS-txsd-4_07-cv-02684-5.pdf#page=7",
+        "https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf#page=74"
+      ],
+      "source_id": "OIL-S042",
+      "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-txsd-4_07-cv-02684/pdf/USCOURTS-txsd-4_07-cv-02684-5.pdf#page=7",
+      "source_title": "Kellogg Brown & Root International v. Altanmia Commercial Marketing, S.D. Tex. 4:07-cv-02684, document 93",
+      "capture_sha256": "ea0d3dcef4cc8ce94556aececcc860a00f26f74b03d47c8bc2eaa0534e3954b9",
+      "document_date": "2008-12-03",
+      "source_class": "federal_court_opinion"
+    },
+    {
+      "id": "OIL-C046",
+      "subject": "Kuwait Petroleum Corporation / Altanmia / Kuwait Establishment Company",
+      "claim": "The Army reported Altanmia won the initial bids. Kuwait Establishment Company later bid lower. Kuwait Petroleum Corporation did not approve the switch. Altanmia declined to provide certified cost and pricing data. The Corps sought and received a waiver on December 19, 2003.",
+      "amount": null,
+      "currency": null,
+      "unit": null,
+      "period": "2003-05 through 2003-12",
+      "measure": "price_verification_waiver",
+      "status": "written_response_to_senate",
+      "source_ids": [
+        "OIL-S019",
+        "OIL-S041"
+      ],
+      "locator": "Senate pp.68–69, Q39–42. DCAA p.2",
+      "limits": "The Army cited an immediate shortage and risk of supply interruption. The waiver covered certified data and did not eliminate audit authority.",
+      "category": "price_verification_waiver",
+      "source_urls": [
+        "https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf#page=74",
+        "https://www.halliburtonwatch.org/news/audit_task_order_5.pdf#page=2"
+      ],
+      "source_id": "OIL-S019",
+      "source_url": "https://www.govinfo.gov/content/pkg/CHRG-109shrg30349/pdf/CHRG-109shrg30349.pdf#page=74",
+      "source_title": "Senate Armed Services, S. Hrg. 109-827 pt. 3, written answer to Ensign, Q3",
+      "capture_sha256": "8308b0de0e23ff3ee55011081760dcf8c5a1fde7b905e4794d3639ceefd6299e",
+      "document_date": "2006-02-07",
+      "source_class": "primary_government_record"
+    },
+    {
+      "id": "OIL-C047",
+      "subject": "KBR / Altanmia / Restore Iraqi Oil order 5",
+      "claim": "DCAA compared $252,808,547 proposed for Kuwaiti fuel and transport with $225,599,379 on the supporting schedule. Of the $27,209,168 gap, $22,772,827 arose from transport. Neither figure reconciled to the job cost ledger at the audit date.",
+      "amount": 27209168,
+      "currency": "USD",
+      "unit": "dollars_difference",
+      "period": "2004-10-08",
+      "measure": "proposal_schedule_difference",
+      "status": "audit_table_recalculated",
+      "source_ids": [
+        "OIL-S041",
+        "OIL-S021",
+        "OIL-S023"
+      ],
+      "locator": "DCAA p.12 Note 5c. GAO tables 1–2. CRS RL31833 p.CRS-26",
+      "limits": "This proposal discrepancy is not a demonstrated payment, loss or refund. It overlaps wider audit measures. The later review accepted the settlement. A line-by-line reconciliation remains open.",
+      "category": "proposal_schedule_difference",
+      "source_urls": [
+        "https://www.halliburtonwatch.org/news/audit_task_order_5.pdf#page=12",
+        "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-07-839/pdf/GAOREPORTS-GAO-07-839.pdf#page=16",
+        "https://www.everycrsreport.com/files/20070625_RL31833_5c797661f7d9dbfe12e0c69441cc818b0a480d71.pdf#page=29"
+      ],
+      "source_id": "OIL-S041",
+      "source_url": "https://www.halliburtonwatch.org/news/audit_task_order_5.pdf#page=12",
+      "source_title": "Defense Contract Audit Agency 3311-2004K17900055, RIO order 5 proposal, annotated public mirror",
+      "capture_sha256": "c8cc77ecc7c1e306017e201fd98d7240153abd15d6943c8b5452c7fdfbaaa8a5",
+      "document_date": "2004-10-08",
+      "source_class": "agency_audit_via_public_mirror"
     }
   ],
   "sources": [
@@ -1948,6 +2034,44 @@
       "capture_id": "OIL-S040",
       "source_id": "OIL-S040",
       "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S041",
+      "title": "Defense Contract Audit Agency 3311-2004K17900055, RIO order 5 proposal, annotated public mirror",
+      "url": "https://www.halliburtonwatch.org/news/audit_task_order_5.pdf",
+      "document_date": "2004-10-08",
+      "source_class": "agency_audit_via_public_mirror",
+      "retrieved_at": "2026-12-12T22:12:09.462164+00:00",
+      "sha256": "c8cc77ecc7c1e306017e201fd98d7240153abd15d6943c8b5452c7fdfbaaa8a5",
+      "bytes": 151252,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.halliburtonwatch.org/news/audit_task_order_5.pdf",
+      "capture_status": "captured",
+      "pages": 31,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S041",
+      "source_id": "OIL-S041",
+      "privacy_note": "Source link and digest only."
+    },
+    {
+      "id": "OIL-S042",
+      "title": "Kellogg Brown & Root International v. Altanmia Commercial Marketing, S.D. Tex. 4:07-cv-02684, document 93",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-txsd-4_07-cv-02684/pdf/USCOURTS-txsd-4_07-cv-02684-5.pdf",
+      "document_date": "2008-12-03",
+      "source_class": "federal_court_opinion",
+      "retrieved_at": "2026-12-12T22:12:24.379653+00:00",
+      "sha256": "ea0d3dcef4cc8ce94556aececcc860a00f26f74b03d47c8bc2eaa0534e3954b9",
+      "bytes": 257997,
+      "mime_type": "application/pdf",
+      "final_url": "https://www.govinfo.gov/content/pkg/USCOURTS-txsd-4_07-cv-02684/pdf/USCOURTS-txsd-4_07-cv-02684-5.pdf",
+      "capture_status": "captured",
+      "pages": 57,
+      "access_status": "captured",
+      "capture_kind": "whole_original",
+      "capture_id": "OIL-S042",
+      "source_id": "OIL-S042",
+      "privacy_note": "Source link and digest only."
     }
   ],
   "relationships": [
@@ -2338,6 +2462,41 @@
         "OIL-C041"
       ],
       "limits": "Authority contemplated in the agreement. No transfer presumed."
+    },
+    {
+      "id": "OIL-E035",
+      "from_entity": "KBR",
+      "to_entity": "Altanmia Commercial Marketing Co. W.L.L.",
+      "type": "contracted_for_fuel_transport",
+      "period": "2003",
+      "claim_ids": [
+        "OIL-C045",
+        "OIL-C046",
+        "OIL-C047"
+      ],
+      "limits": "S0040 monthly truck lease and separate fuel pricing."
+    },
+    {
+      "id": "OIL-E036",
+      "from_entity": "Kuwait Establishment Company",
+      "to_entity": "KBR",
+      "type": "submitted_lower_bid",
+      "period": "2003-10",
+      "claim_ids": [
+        "OIL-C046"
+      ],
+      "limits": "No award implied."
+    },
+    {
+      "id": "OIL-E037",
+      "from_entity": "Kuwait Petroleum Corporation",
+      "to_entity": "Kuwait Establishment Company",
+      "type": "did_not_approve_switch",
+      "period": "2003-11",
+      "claim_ids": [
+        "OIL-C046"
+      ],
+      "limits": "Army account."
     }
   ],
   "gaps": [
@@ -2394,6 +2553,12 @@
       "question": "What evidence of rebuilding was given to decision makers before February 28?",
       "first_missing_record": "Dated pre-action assessment or briefing exhibit comparing observed rebuilding, capability and intent",
       "importance": "The public statements do not reconstruct a private briefing."
+    },
+    {
+      "id": "OIL-G010",
+      "question": "How did the Army dispose of the four Altanmia differences?",
+      "first_missing_record": "Order 5 price negotiation memorandum and cost reconciliation annex keyed to DCAA 3311-2004K17900055 p.12, plus the bank references and matching vouchers",
+      "importance": "Would separate a proposal error, revised support, a negotiated concession and an actual payment."
     }
   ],
   "accounting_rules": [
