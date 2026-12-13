@@ -1,0 +1,55 @@
+# 9/11 evidence packet
+
+A standalone lane that tests one thesis, that the September 11 attacks were manufactured for profit, against primary records. It states the thesis at full strength, then grades each part of it. It sits beside the repo's other lanes and does not change the live site.
+
+## What's here
+
+| File | What it is |
+|---|---|
+| [MANUSCRIPT.md](MANUSCRIPT.md) | The narrative. Each part states the case, tests it, and says what survives. Bracketed IDs like `[911-S003]` point to sources; IDs like `(911-D04)` point to graded claims. A sentence with no bracket is inference. |
+| [claims.csv](claims.csv) | **Source of truth** for the ledger: 39 claims, each with grade, finding, evidence for and against, source IDs for each side, what would settle it, and the manuscript part. |
+| [sources.csv](sources.csv) | **Source of truth** for the evidence index: 43 sources, each with issuer, date, type, URL, locator (page or section), what it shows, when it was checked, and any funding or interest behind it. |
+| [CLAIMS.md](CLAIMS.md), [SOURCES.md](SOURCES.md) | Readable copies generated from the CSVs. Don't edit these by hand. |
+| [tools/render.py](tools/render.py) | Validates IDs and grades, then regenerates the two .md files. |
+
+## How to work on it
+
+1. Edit `sources.csv` or `claims.csv`.
+2. From the repo root run `python3 911/tools/render.py`. It fails if a claim cites a source ID that doesn't exist or uses a grade outside the list below. It also reports how many claims cite each source; a source with zero should be cited or removed.
+3. If a grade changes, update the matching part of `MANUSCRIPT.md` and its verdict.
+
+**IDs.** Sources are `911-S###`. Claims are `911-D##` (Daniel's thesis), `911-L##` (*Loose Change*), `911-A##` (AE911Truth) and `911-K##` (other leads, such as Saudi support). New IDs go at the end; never renumber.
+
+**Grades.**
+- `holds`: primary records support it.
+- `partly`: the core fact is documented, but the claim goes further than the records do.
+- `unresolved`: credible evidence exists on both sides, or the deciding test was never done.
+- `does not hold`: primary records contradict it.
+
+**Rules the packet keeps.**
+- Every factual sentence in the manuscript cites a source ID. Advocacy-funded work (AE911Truth paid for the UAF study) and secondary-only sourcing are flagged in `sources.csv`.
+- No living person is named as having committed a crime or planned the attacks without a record of a charge or finding. That includes Larry Silverstein.
+- Benefit is not proof of cause. Where someone gained, the packet says what the record shows they gained, and says separately whether any record ties that gain to a decision.
+
+## Split as of December 13, 2026
+
+39 claims: 11 holds, 9 partly, 5 unresolved, 14 does not hold.
+
+## Open items
+
+Each of these would firm up or change a grade.
+
+1. **PNAC page number.** Open the archived PDF of *Rebuilding America's Defenses* (911-S024) and record the page of the "new Pearl Harbor" sentence. The quote is currently confirmed only through a secondary summary.
+2. **Cambone notes, original.** Get the DoD FOIA release of the September 11, 2001 notes (911-S026 is the CBS report of them).
+3. **ASCE Pentagon Building Performance Report** (January 2003) itself, not the press account (911-S041).
+4. **SDNY ruling of August 28, 2025** in the Saudi case (911-S040 is the Axios report). Record what the judge found and what is still to be proved.
+5. **Harrit et al. 2009** (911-S036): read the paper itself and any independent attempt to replicate it.
+6. **Molten metal witness reports** (911-L07): source them from primary interviews or official records; the claim has no sources on its "for" side yet.
+7. **FDNY oral histories** (911-S038): code the 12,000+ pages systematically for explosion descriptions, with context, instead of quoting selections (911-D21).
+8. **NORAD and FAA referral results**: what the DoD and DOT inspectors general found after the Commission's referral (911-L05, 911-D18).
+9. **Asbestos records for the WTC lessees**: Port Authority records of any abatement orders, fines or cost estimates in 2001 (911-D10).
+10. **Franklin Square and Munson board minutes** for the July 24, 2019 resolution (911-S011 is AE911Truth's account).
+11. **AE911Truth petition**: any independent check of signers' credentials (911-A01).
+12. **Senate Tora Bora report** (911-S042): read the full report and record pages.
+13. **WTC 7 damage to neighbors** (Fiterman Hall and others): checked but not yet sourced, so left out of the claims.
+14. **BBC "hijackers alive" correction**: not included as a claim yet.
