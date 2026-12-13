@@ -166,7 +166,7 @@ const comparisons={
 };
 function otherSide(x){
  const pair=comparisons[x.issue_id];
- return pair&&!(pinned&&active!==pinned)?'<p><button type="button" class="who" data-pair="'+pair[0]+'">Compare · '+esc(pair[1])+'</button></p>':''
+ return pair&&!(pinned&&active!==pinned)?'<p><button type="button" class="who" data-pair="'+pair[0]+'">'+esc(pair[1])+'</button></p>':''
 }
 function card(x){
  const name=x.actors.map(y=>'<button class="who" data-actor="'+esc(y)+'">'+esc(y)+'</button>').join(' · ');
