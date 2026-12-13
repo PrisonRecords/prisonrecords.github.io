@@ -2,7 +2,7 @@
 
 One manuscript that tells the whole story in a single sitting: how emergencies, wars and prisons have been used to move public money to connected companies from Reagan to Trump's second term, and why the oversight built to stop it failed.
 
-**[Read the manuscript](MANUSCRIPT.md)**
+The manuscript itself is kept privately for publication. Its sources are the public research folders in this repository, cited in its footnotes by folder or card.
 
 ## How it is built
 
@@ -35,4 +35,4 @@ The notes at the end list the sources and the thinnest claims.
 
 ## Contributing
 
-The working copy is a Claude Doc; this Markdown file is a snapshot of it. Edits made here are welcome. Say in the commit message what changed and which source supports it, and keep the Repo/Outside source labels accurate.
+The working copy is a Claude Doc, with a private snapshot for publication. Corrections to the evidence go in the research folders here: say in the commit message what changed and which source supports it.
