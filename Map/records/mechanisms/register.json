@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "coverage": "Existing financial visibility questions and seven additions with cited parish and contract findings. Each item identifies the scope of the conclusion and the next record needed.",
+  "date": "2026-12-13",
+  "coverage": "Existing financial visibility questions and seven additions with cited parish and contract findings. Each item identifies the scope of the conclusion and the next record needed. December 13 review: the 40 open questions were checked against the repository through December 13; see review-20261213.md.",
   "definitions": {
     "CONFIRMED": "The cited record supports this step.",
     "VEILED": "The record ends at an aggregate, intermediary or restricted file.",
@@ -20,7 +20,7 @@
     {
       "id": "CAT-STATE-22-27",
       "scope": "Catahoula FY22-27",
-      "observed": "196 state payment documents contain 221 agency allocations. Adult housing payments were $22,439,999.09 for FY2022–25 and $8,620,389.90 in FY2026. FY2027 is partial. 196 state payment documents contain 221 agency allocations. Adult housing payments were $22,439,999.09 for FY2022–25 and $8,620,389.90 in FY2026. FY2027 is partial.. Checkbook identifies the public recipient. Local operating-object coding requires its ledger.",
+      "observed": "196 state payment documents contain 221 agency allocations. Adult housing payments were $22,439,999.09 for FY2022–25 and $8,620,389.90 in FY2026. FY2027 is partial. 196 state payment documents contain 221 agency allocations. Adult housing payments were $22,439,999.09 for FY2022–25 and $8,620,389.90 in FY2026. FY2027 is partial.. Checkbook identifies the public recipient. Local operating-object coding requires its ledger. December 13 check: state adult housing payments rose from $3,198,428.18 in FY2022 to $7,693,655.34 in FY2025, up 140.54% against 12.28% for the same statewide program. The local ledger linking receipts to expenditures is still missing.",
       "missing": "Local vendor ledger, fund/object codes, settlement records and corresponding invoices",
       "status": "VEILED",
       "action": "HOLD",
@@ -31,9 +31,10 @@
       "title": "Catahoula · State housing receipts",
       "sources": [
         "https://prisonrecords.github.io/Map/records/union-parish/catahoula-payments.json",
-        "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2024"
+        "https://checkbook.la.gov/TransactionAjax3.cfm?ent=CATAHOULA%20PARISH%20SHERIFF%20%26&fy=2024",
+        "https://prisonrecords.github.io/Map/database/issues/#case=catahoula-housing"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "upstream": {
         "evidence_status": "CONFIRMED",
         "acquisition_status": "COMPLETE",
@@ -131,7 +132,7 @@
     {
       "id": "CAT-COMM-24",
       "scope": "Catahoula FY24",
-      "observed": "Statement H $2,677,865 disbursements Statement H gives $2,677,865 of commissary fund payouts. Governmental telephone and commissary revenue is $845,057 in Statement E. The two measures have separate fund boundaries.",
+      "observed": "Statement H $2,677,865 disbursements Statement H gives $2,677,865 of commissary fund payouts. Governmental telephone and commissary revenue is $845,057 in Statement E. The two measures have separate fund boundaries. December 13 check: FY2024 commissary disbursements exceeded additions by $980,217, and FY2025 reports a $154,484 increase in total commissary liabilities. The payee schedule is still missing.",
       "missing": "redacted settlement, disbursement listing and corresponding receipt by recipient",
       "status": "VEILED",
       "action": "HOLD",
@@ -143,9 +144,10 @@
       "sources": [
         "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=20",
         "https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=20",
-        "https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=17"
+        "https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=17",
+        "https://prisonrecords.github.io/Map/database/issues/#case=catahoula-funds"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "upstream": {
         "evidence_status": "CONFIRMED",
         "acquisition_status": "COMPLETE",
@@ -183,7 +185,7 @@
     {
       "id": "CAT-2023-RECIP",
       "scope": "Catahoula FY23",
-      "observed": "FY2023 reports show $931,060 due from the commissary and $1,011,129 due to the office. The two sides differ by $80,069. Receivable of $931,060 versus $1,011,129 due to the sheriff leaves $80,069 between the stated positions. Recognition date, unit and corrections need reconciliation.",
+      "observed": "FY2023 reports show $931,060 due from the commissary and $1,011,129 due to the office. The two sides differ by $80,069. Receivable of $931,060 versus $1,011,129 due to the sheriff leaves $80,069 between the stated positions. Recognition date, unit and corrections need reconciliation. December 13 check: the FY2023 gap is not limited to commissary. In 22 same-date tests, all five custodial funds disagree in FY2023 and the other 17 comparisons match. FY2024 also opens $53,929 above the FY2023 commissary close. The FY2023 trial balance and opening entries remain the records that would settle it.",
       "missing": "interfund reconciliation and postings on both ledgers",
       "status": "OBFUSCATED",
       "action": "HOLD",
@@ -196,9 +198,13 @@
         "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/$FILE/00003331.pdf#page=19",
         "https://prisonrecords.github.io/Map/records/union-parish/index.html#edwards",
         "https://app.lla.state.la.us/publicreports.nsf/0/9fb38fdb8d278c8086258a6d00711442/%24file/00003331.pdf#page=15",
-        "https://app.lla.state.la.us/publicreports.nsf/0/9fb38fdb8d278c8086258a6d00711442/%24file/00003331.pdf#page=19"
+        "https://app.lla.state.la.us/publicreports.nsf/0/9fb38fdb8d278c8086258a6d00711442/%24file/00003331.pdf#page=19",
+        "https://prisonrecords.github.io/Map/database/issues/#case=catahoula-control",
+        "https://prisonrecords.github.io/Map/database/issues/#case=catahoula-carry",
+        "https://prisonrecords.github.io/Map/database/issues/#case=catahoula-open",
+        "https://prisonrecords.github.io/Map/database/issues/catahoula-control.csv"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "upstream": {
         "evidence_status": "CONFIRMED",
         "acquisition_status": "COMPLETE",
@@ -235,7 +241,7 @@
     {
       "id": "CAT-CASH-24-25",
       "scope": "Catahoula FY24-25",
-      "observed": "The sheriff’s office owed the commissary $89,945 at year-end. The FY2025 follow-up marked the cash finding resolved. The FY2024 finding compares $129,101 of liabilities with $39,156 set aside, a difference of $89,945. The following report marks the earlier finding resolved. A later finding status cannot identify payees of the separate commissary disbursements.",
+      "observed": "The sheriff’s office owed the commissary $89,945 at year-end. The FY2025 follow-up marked the cash finding resolved. The FY2024 finding compares $129,101 of liabilities with $39,156 set aside, a difference of $89,945. The following report marks the earlier finding resolved. A later finding status cannot identify payees of the separate commissary disbursements. December 13 check: by June 30, 2025 the shortage is gone on both balance sheets. The commissary reported $86,544 held for others and $197,041 owed to the sheriff, and the sheriff reported the matching receivable. The entry that cleared the $89,945 is still not identified.",
       "missing": "restricted cash reconciliation to the custodial ledger",
       "status": "VEILED",
       "action": "HOLD",
@@ -248,9 +254,10 @@
         "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=63",
         "https://prisonrecords.github.io/Map/records/union-parish/index.html#edwards",
         "https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=63",
-        "https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/%24file/0000a008.pdf#page=67"
+        "https://app.lla.state.la.us/publicreports.nsf/0/1394039dbf864ef486258db7006ec466/%24file/0000a008.pdf#page=67",
+        "https://prisonrecords.github.io/Map/database/issues/#case=catahoula-cash"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "upstream": {
         "evidence_status": "CONFIRMED",
         "acquisition_status": "COMPLETE",
@@ -288,7 +295,7 @@
     {
       "id": "CAT-BED-MARGIN",
       "scope": "Catahoula FY22-25",
-      "observed": "FY2022–25 selected revenues totaled $37,341,431. Selected expenses including capital and debt totaled $37,345,777. The $4,346 difference depends on the categories included.",
+      "observed": "FY2022–25 selected revenues totaled $37,341,431. Selected expenses including capital and debt totaled $37,345,777. The $4,346 difference depends on the categories included. December 13 check: holding FY2025 units fixed, the rate change from $26.39 to $29.39 models $874,610.31 of the $926,734.56 FY2026 housing increase. Paid bed days by sending agency are still missing, so no margin can be calculated.",
       "missing": "Actual net cost per occupied, billed bed-day and necessary vs discretionary margin",
       "status": "OBFUSCATED",
       "action": "PURSUE",
@@ -301,9 +308,10 @@
         "https://app.lla.state.la.us/PublicReports.nsf/0/DAB9B4A0FEF8DFE986258949007F2B7C/$FILE/00000A30.pdf#page=16",
         "https://app.lla.state.la.us/PublicReports.nsf/0/9FB38FDB8D278C8086258A6D00711442/$FILE/00003331.pdf#page=16",
         "https://app.lla.la.gov/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/$file/0000684f.pdf#page=16",
-        "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250032APPP-DS3RNS#page=16"
+        "https://lla.la.gov/go.nsf/get?OpenAgent&arlkey=72250032APPP-DS3RNS#page=16",
+        "https://prisonrecords.github.io/Map/database/issues/#case=catahoula-housing"
       ],
-      "last_review": "2026-12-05",
+      "last_review": "2026-12-13",
       "upstream": {
         "evidence_status": "CONFIRMED",
         "acquisition_status": "COMPLETE",
@@ -628,14 +636,14 @@
     {
       "id": "UP-WELFARE-24",
       "scope": "Union Parish November 2024",
-      "observed": "$320,890.53 authorized transfer. reported November receipt $321,890.53 minus $1,000 recurring line exactly matches November 5 Finance minutes authorize $320,890.53 from welfare for operations. The November commissary receipt was $321,890.53, exactly $1,000 more. FY2024’s annual audited welfare transfer out was $85,338. Subtracting it from the authorization gives $235,552.53. The two figures measure authorization and annual booked transfer. FY2025’s separate $138,546 transfer out does not identify the disposition of that difference. The FY2025 roll-forward is $201,084 opening balance plus $426,006 in revenues less $260,272 in expenses and $138,546 in transfers, leaving $228,272. UPDC itself unanimously voted for the transfer on November 5. It reported $563,364.85 of welfare cash from institutional service profits and a $175,550 operating fund balance.",
-      "missing": "November transfer journal, both fund postings, bank clearing and annual audit reclassification",
+      "observed": "$320,890.53 authorized transfer. reported November receipt $321,890.53 minus $1,000 recurring line exactly matches November 5 Finance minutes authorize $320,890.53 from welfare for operations. The November commissary receipt was $321,890.53, exactly $1,000 more. FY2024’s annual audited welfare transfer out was $85,338. Subtracting it from the authorization gives $235,552.53. The two figures measure authorization and annual booked transfer. FY2025’s separate $138,546 transfer out does not identify the disposition of that difference. The FY2025 roll-forward is $201,084 opening balance plus $426,006 in revenues less $260,272 in expenses and $138,546 in transfers, leaving $228,272. UPDC itself unanimously voted for the transfer on November 5. It reported $563,364.85 of welfare cash from institutional service profits and a $175,550 operating fund balance. December 13 check: three audited schedules agree that the $85,338 FY2024 transfer left Inmate Welfare and entered the detention fund, where the same amount appears as debt service. No lease creditor is named, and the November $320,890.53 vote still has no matching debit. The source table moved this question to HOLD on December 12; this entry now matches it.",
+      "missing": "Identify the exact debit for the extraordinary receipt and any lease creditor for the separate debt expense.",
       "status": "OBFUSCATED",
-      "action": "PURSUE",
-      "barrier": "The monthly operating receipt and annual welfare transfer use different categories. The matching debit is missing.",
-      "required": "November transfer journal, both fund postings, bank clearing and annual audit reclassification",
+      "action": "HOLD",
+      "barrier": "The operating statement includes the amount in commissary revenue. The annual audit aggregates service revenue and welfare public safety expenses.",
+      "required": "Transfer journal, service revenue detail, debt service register and bank clearing entries",
       "custodian": "Union Parish Police Jury and UPDC finance offices",
-      "route": "Compare remaining published statements and minutes. Reopen the debit side on a matching journal.",
+      "route": "Compare the November journal and creditor detail when the Police Jury publishes ledgers or supporting exhibits.",
       "title": "Union · Welfare and operations",
       "sources": [
         "https://uppj.org/wp-content/uploads/2024/11/11-5-24-UPDC-Minutes.pdf#page=2",
@@ -644,17 +652,23 @@
         "https://uppj.org/wp-content/uploads/2024/11/11-5-24-Finance-Minutes.pdf#page=2",
         "https://uppj.org/wp-content/uploads/2024/12/12-3-24-Finance-Minutes.pdf#page=3",
         "https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/$file/00008a8e.pdf#page=69",
-        "https://app.lla.state.la.us/publicreports.nsf/0/66a2404a8874b8c186258e57007a4fb4/%24file/0000b9ae.pdf#page=70"
+        "https://app.lla.state.la.us/publicreports.nsf/0/66a2404a8874b8c186258e57007a4fb4/%24file/0000b9ae.pdf#page=70",
+        "https://prisonrecords.github.io/Map/oversight/#LA-U07",
+        "https://prisonrecords.github.io/Map/oversight/#LA-U08",
+        "https://prisonrecords.github.io/Map/database/issues/#case=union-welfare",
+        "https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=69",
+        "https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=28",
+        "https://app.lla.la.gov/publicreports.nsf/0/d6d87e7c36153a2086258cf9006aa28f/%24file/00008a8e.pdf#page=56"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "upstream": {
         "evidence_status": "CONFIRMED",
         "acquisition_status": "COMPLETE",
         "event": "$320,890.53 authorized transfer. reported November receipt $321,890.53 minus $1,000 recurring line exactly matches"
       },
       "evidence_status": "OBFUSCATED",
-      "acquisition_status": "PURSUE",
-      "public_access": "A public counterpart or related exhibit remains to check.",
+      "acquisition_status": "HOLD",
+      "public_access": "Annual schedules and the full monthly comparison are open. Reopen on publication of a journal, payment register or creditor-specific lease schedule.",
       "origin": "records/union-parish/financial-visibility.json",
       "map_id": "ev3-gap-up-welfare-24",
       "chapter": "accounts",
@@ -791,7 +805,7 @@
     {
       "id": "RICHWOOD-LLC",
       "scope": "Richwood provider network 2014/2019-26",
-      "observed": "Inspection reports identify service providers. Filings document ownership relationships. Both federal inspections name LaSalle as operator, Performance Food for meals, Correct Med for medical care and Correct Commissary for commissary. The 2024 report lists LaSalle as owner and operator. The 2026 form names “Monroe County” in the ownership field. The deed and management agreement would resolve the conflict. Provider roles alone give no commission, profit or owner distribution.",
+      "observed": "Inspection reports identify service providers. Filings document ownership relationships. Both federal inspections name LaSalle as operator, Performance Food for meals, Correct Med for medical care and Correct Commissary for commissary. The 2024 report lists LaSalle as owner and operator. The 2026 form names “Monroe County” in the ownership field. The deed and management agreement would resolve the conflict. Provider roles alone give no commission, profit or owner distribution. December 13 check: ICE’s 2025 Richwood agreement (70CDCR25DIG000024, amended through September 23, 2030) is funded by individual annual task orders. The funded order, accepted invoice, federal disbursement and town-to-operator remittance are still open. A plan audit places Correct Commissary and Correct Med in the same 19-employer common-control group as LaSalle operators. Neither record supplies the deed or the management agreement.",
       "missing": "recorded deed, executed management contract, supplier invoices and remittances",
       "status": "VEILED",
       "action": "HOLD",
@@ -804,9 +818,11 @@
         "https://prisonrecords.github.io/Map/records/union-parish/index.html#richwood",
         "https://prisonrecords.github.io/Map/records/union-parish/ownership.json",
         "https://www.ice.gov/doclib/foia/odo-compliance-inspections/richwoodCorrCntr_MonroeLA_Nov5-7_2024.pdf#page=5",
-        "https://www.ice.gov/doclib/foia/odo-compliance-inspections/RichwoodCorrCntr_MonroeLA_Sep1-3_2026.pdf#page=3"
+        "https://www.ice.gov/doclib/foia/odo-compliance-inspections/RichwoodCorrCntr_MonroeLA_Sep1-3_2026.pdf#page=3",
+        "https://prisonrecords.github.io/Parishes/Ouachita%20Parish/Richwood%20Correctional%20Center/Contracts/Richwood%20order%20and%20invoice%20records.json",
+        "https://prisonrecords.github.io/Map/database/issues/#case=lasalle-family"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "upstream": {
         "evidence_status": "CONFIRMED",
         "acquisition_status": "COMPLETE",
@@ -1594,7 +1610,7 @@
     {
       "id": "ICE-UNDERUSE",
       "chapter": "funding",
-      "observed": "GAO-27-108665 (Nov 19 2026) reports 9,733 unused fixed beds on an average day Oct 2025–Apr 2026; four sampled facilities total estimated $13,032,520 per month for unused beds. Four facilities with empty beds in five-site GAO Table 3.",
+      "observed": "GAO-27-108665 (Nov 19 2026) reports 9,733 unused fixed beds on an average day Oct 2025–Apr 2026; four sampled facilities total estimated $13,032,520 per month for unused beds. Four facilities with empty beds in five-site GAO Table 3. December 13 check: one facility-level case is now documented. The DHS inspector general found ICE paid over $8.5 million for unused beds at Richwood from July 2021 to June 2022, and closed its recommendation on January 29, 2024 without stating a remedy or recovery. No rejected invoice has been found.",
       "missing": "No corresponding rejected invoice.",
       "status": "CONFIRMED",
       "action": "PURSUE",
@@ -1604,9 +1620,11 @@
       "route": "Keep sample scope, dates and estimate label.",
       "sources": [
         "https://files.gao.gov/reports/GAO-27-108665/index.html",
-        "https://prisonrecords.github.io/Law/Federal%20oversight/Government%20Accountability%20Office/gao-facility-estimates.csv"
+        "https://prisonrecords.github.io/Law/Federal%20oversight/Government%20Accountability%20Office/gao-facility-estimates.csv",
+        "https://prisonrecords.github.io/Map/oversight/#LA-R01",
+        "https://prisonrecords.github.io/Map/database/issues/#case=richwood-unused-beds"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "evidence_status": "CONFIRMED",
       "acquisition_status": "PURSUE",
       "map_id": "mechanism-ice-underuse",
@@ -1668,7 +1686,7 @@
     {
       "id": "ICE-PAYMENT",
       "chapter": "funding",
-      "observed": "2020 Catahoula audit identifies $1,919,790 historical ICE pass-through budget variance; separate state payee series FY22–FY26 is published. Field opposition and headquarters initiation documented in different audits.",
+      "observed": "2020 Catahoula audit identifies $1,919,790 historical ICE pass-through budget variance; separate state payee series FY22–FY26 is published. Field opposition and headquarters initiation documented in different audits. December 13 check: Richwood supplies one dated obligation chain. LaSalle Corrections asked ICE for a rate increase on the town’s behalf on May 7; modification P00010 approved a retroactive payment and P00011 corrected the rate entry with $0 obligated. The price is redacted, and no invoice, disbursement or town receipt is matched.",
       "missing": "Dated rejection, HQ directive, obligation and same-invoice disbursement.",
       "status": "OPEN_LEAD",
       "action": "PURSUE",
@@ -1685,9 +1703,10 @@
         "https://www.oig.dhs.gov/sites/default/files/assets/2022-09/OIG-22-75-Sep22.pdf#page=24",
         "https://www.oig.dhs.gov/sites/default/files/assets/2026-09/OIG-26-37-Sep26.pdf",
         "https://files.gao.gov/reports/GAO-27-108665/index.html",
-        "https://prisonrecords.github.io/Law/Federal%20oversight/Government%20Accountability%20Office/field-and-headquarters-evidence.csv"
+        "https://prisonrecords.github.io/Law/Federal%20oversight/Government%20Accountability%20Office/field-and-headquarters-evidence.csv",
+        "https://prisonrecords.github.io/Map/oversight/#LA-R04"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "evidence_status": "OPEN_LEAD",
       "acquisition_status": "PURSUE",
       "map_id": "mechanism-ice-payment",
@@ -2115,7 +2134,7 @@
     {
       "id": "TRUMP-TRADES",
       "chapter": "funding",
-      "observed": "CREW July 21 2026 analysis reports 29 CoreCivic/GEO brokerage trades during second term, $281,029–$990,000 in combined purchases and sales. First purchases on tenth day in office. Trump Organization attributes decisions to outside brokers. 29-row July 21 cutoff and later sale isolated in a 30-row source ledger.",
+      "observed": "CREW July 21 2026 analysis reports 29 CoreCivic/GEO brokerage trades during second term, $281,029–$990,000 in combined purchases and sales. First purchases on tenth day in office. Trump Organization attributes decisions to outside brokers. 29-row July 21 cutoff and later sale isolated in a 30-row source ledger. December 13 check: the trades are now tied to the President’s own filings, not only CREW’s analysis. Thirty rows (29 through July 21 plus a July 29 GEO sale) show 19 purchases ($194,019–$685,000) and 11 sales ($88,011–$320,000); both companies appear in January 30, 2025 purchases. Lawmakers have asked about the trades. Broker instructions, positions at decision dates and realized gains are still missing.",
       "missing": "Broker instructions and award intervention.",
       "status": "CONFIRMED",
       "action": "PURSUE",
@@ -2125,9 +2144,11 @@
       "route": "Preserve report and separately track holdings, realized gains, and any transaction-level benefit.",
       "sources": [
         "https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-has-made-29-private-prison-stock-trades-since-taking-office/",
-        "https://prisonrecords.github.io/Law/Federal%20executive/President%20-%20Donald%20Trump/Public%20disclosures/prison-stock-transaction-crosswalk.csv"
+        "https://prisonrecords.github.io/Law/Federal%20executive/President%20-%20Donald%20Trump/Public%20disclosures/prison-stock-transaction-crosswalk.csv",
+        "https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Trump%20transactions%20and%20entity%20register/index.html",
+        "https://prisonrecords.github.io/Map/database/issues/#case=detention-stock"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "evidence_status": "CONFIRMED",
       "acquisition_status": "PURSUE",
       "map_id": "mechanism-trump-trades",
@@ -2165,7 +2186,7 @@
     {
       "id": "TRUMP-COMPANIES",
       "chapter": "companies",
-      "observed": "CREW Aug 27 2026 counts at least 34 new companies formed while in office in second term; 24 more between election and inauguration. Attachment labels and reported formation count are separate cohorts.",
+      "observed": "CREW Aug 27 2026 counts at least 34 new companies formed while in office in second term; 24 more between election and inauguration. Attachment labels and reported formation count are separate cohorts. December 13 check: comparing the 2025 and 2026 principal business schedules found 17 names entering the list and no basis to treat all 34 of CREW’s formations as confirmed LLCs; CREW infers 12 of its 2026 links from names and projects. One later registration is dated: DT Marks Mobile LLC, registered in Florida as a Delaware entity on September 11, 2026. Charter instruments for the 34 are still missing.",
       "missing": "Named formation instruments and exact charter dates for the reported 34.",
       "status": "OPEN_LEAD",
       "action": "PURSUE",
@@ -2183,9 +2204,10 @@
         "https://oge.box.com/shared/static/zycb5i2ny8kssm51uzqm8ygyq2zkpkqq.pdf#page=856",
         "https://oge.box.com/shared/static/zycb5i2ny8kssm51uzqm8ygyq2zkpkqq.pdf#page=864",
         "https://oge.box.com/shared/static/zycb5i2ny8kssm51uzqm8ygyq2zkpkqq.pdf#page=865",
-        "https://prisonrecords.github.io/Law/Federal%20executive/President%20-%20Donald%20Trump/Public%20disclosures/disclosed-companies-charter-check.csv"
+        "https://prisonrecords.github.io/Law/Federal%20executive/President%20-%20Donald%20Trump/Public%20disclosures/disclosed-companies-charter-check.csv",
+        "https://prisonrecords.github.io/Law/Federal%20executive/Public%20disclosures/Trump%20transactions%20and%20entity%20register/index.html"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "evidence_status": "OPEN_LEAD",
       "acquisition_status": "PURSUE",
       "map_id": "mechanism-trump-companies",
@@ -2374,7 +2396,7 @@
     {
       "id": "CORECIVIC-DHS",
       "chapter": "funding",
-      "observed": "CoreCivic Q3 2026 earnings release reports four facility sales to DHS for approximately $2.2B gross, $1.8B aggregate gain and $1.6B net proceeds; expected continuing management under existing ICE contracts. Four SEC sale closings, distinct operating awards.",
+      "observed": "CoreCivic Q3 2026 earnings release reports four facility sales to DHS for approximately $2.2B gross, $1.8B aggregate gain and $1.6B net proceeds; expected continuing management under existing ICE contracts. Four SEC sale closings, distinct operating awards. December 13 check: CoreCivic’s SEC filings put the August 4, 2026 Appleton sale at $495.6 million and confirm $500 million paid to its repurchase dealer from part of the net sale proceeds. GEO separately reports $1.403 billion in property sales and a $500 million repurchase agreement. Facility-level cash reconciliations remain open.",
       "missing": "Facility-specific cash reconciliations for the full contract life.",
       "status": "CONFIRMED",
       "action": "PURSUE",
@@ -2385,9 +2407,10 @@
       "sources": [
         "https://ir.corecivic.com/news-releases/news-release-details/corecivic-reports-third-quarter-2026-financial-results",
         "https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm",
-        "https://prisonrecords.github.io/Players/Corporate%20entities/CoreCivic/dhs-property-sales.csv"
+        "https://prisonrecords.github.io/Players/Corporate%20entities/CoreCivic/dhs-property-sales.csv",
+        "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/01%20-%20Federal%20CoreCivic%20awards%20and%20subsequent%20distributions/Property%20sales%20and%20shareholder%20returns/index.html"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "evidence_status": "CONFIRMED",
       "acquisition_status": "PURSUE",
       "map_id": "mechanism-corecivic-dhs",
@@ -3018,7 +3041,7 @@
       "chapter": "companies",
       "scope": "Three SBA loan approvals and third-party financing records, 2021 articles, 2022 amendment and 2026 annual report",
       "checked_scope": "Three SBA loan approvals and third-party financing records, 2021 articles, 2022 amendment and 2026 annual report",
-      "observed": "SBA names financing counterparties. The Montana filings name founding members and subsequent managers.",
+      "observed": "SBA names financing counterparties. The Montana filings name founding members and subsequent managers. December 13 check: the December 8 lender comparison finds three of the four Montana SBA 504 storage records since FY2022 are Slate-associated, $7,281,000 of $7,791,000 in approvals, with no reported charge-offs. It adds context only. Member percentages, closing statements and allocations are still missing.",
       "missing": "The reviewed documents stop before the current member percentages, closing amounts and allocations.",
       "status": "VEILED",
       "action": "PURSUE",
@@ -3042,9 +3065,10 @@
         "https://biz.sosmt.gov/search/business",
         "https://prisonrecords.github.io/Law/Louisiana/Disclosed%20interests/Montana%20financing/index.html",
         "https://data.sba.gov/dataset/7a-504-foia",
-        "https://data.sba.gov/sites/default/files/uploaded_resources/7a_504_foia_data_dictionary.xlsx"
+        "https://data.sba.gov/sites/default/files/uploaded_resources/7a_504_foia_data_dictionary.xlsx",
+        "https://prisonrecords.github.io/Law/Louisiana/Disclosed%20interests/Montana%20financing/lender-comparison-20261208.json"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "origin": "Source-linked institutional register",
       "public_access": "SBA releases loan approval data. Public charter filings establish filed roles. Any company duty to disclose a private operating agreement requires separate authority."
     },
@@ -3248,7 +3272,7 @@
       "chapter": "companies",
       "scope": "Three SBA loan approvals and third-party financing records, 2021 articles, 2022 amendment and 2026 annual report Reviewed source table: Law/Louisiana/Disclosed interests/Montana financing/yellowstone-instrument-index.csv",
       "checked_scope": "Three SBA loan approvals and third-party financing records, 2021 articles, 2022 amendment and 2026 annual report Reviewed source table: Law/Louisiana/Disclosed interests/Montana financing/yellowstone-instrument-index.csv",
-      "observed": "County instruments identify grantor, creditor, date and legal description.",
+      "observed": "County instruments identify grantor, creditor, date and legal description. December 13 check: the December 8 lender comparison finds three of the four Montana SBA 504 storage records since FY2022 are Slate-associated, $7,281,000 of $7,791,000 in approvals, with no reported charge-offs. It adds context only. Member percentages, closing statements and allocations are still missing.",
       "missing": "Full deeds, principal and current beneficial ownership.",
       "status": "CONFIRMED",
       "action": "PURSUE",
@@ -3281,9 +3305,10 @@
         "https://crdocs.yellowstonecountymt.gov/recorder/eagleweb/viewDoc.jsp?node=DOC762S3752",
         "https://crdocs.yellowstonecountymt.gov/recorder/eagleweb/viewDoc.jsp?node=DOC778S287",
         "https://crdocs.yellowstonecountymt.gov/recorder/eagleweb/viewDoc.jsp?node=DOC772S6842",
-        "https://prisonrecords.github.io/Law/Louisiana/Disclosed%20interests/Montana%20financing/yellowstone-instrument-index.csv"
+        "https://prisonrecords.github.io/Law/Louisiana/Disclosed%20interests/Montana%20financing/yellowstone-instrument-index.csv",
+        "https://prisonrecords.github.io/Law/Louisiana/Disclosed%20interests/Montana%20financing/lender-comparison-20261208.json"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "origin": "December 7 sibling evidence review",
       "public_access": "SBA releases loan approval data. Public charter filings establish filed roles. Any company duty to disclose a private operating agreement requires separate authority.",
       "mechanisms": [
@@ -3346,7 +3371,7 @@
       "chapter": "funding",
       "scope": "Dec. 7, 2026 DPS&C 24-file PRR return (IGSA 70CDCR25DIG000037, July 25 Renovations IAA, Aug. 25 Operations IAA, 3 BR-19Bs, McConnell-signed CEA, blank ICE Excel template) and 10 Checkbook vouchers ($15,428,097.47)",
       "checked_scope": "Dec. 7, 2026 DPS&C 24-file PRR return (IGSA 70CDCR25DIG000037, July 25 Renovations IAA, Aug. 25 Operations IAA, 3 BR-19Bs, McConnell-signed CEA, blank ICE Excel template) and 10 Checkbook vouchers ($15,428,097.47)",
-      "observed": "Executed IAAs reveal ICE Task Order 70CDCR25FIGR00248 (0 hits on USAspending.gov), a July 25, 2025 $10M Renovations IAA under EO JML 25-084, a signed $46,277,564 FY27 BR-19B, an original $32,595,137 FY26 BR-19B, and the McConnell-signed CEA ($50.31M cap, $949k/mo base, $4.25 sack meals routed to LLC under §6.4(c), R.S. 39:366.1 accountability). DPS&C blacked out IGSA p. 4 CLIN 0001 bed rates, supplied a blank 0-dollar Excel template, and omitted all invoices and §6.7 vendor checks.",
+      "observed": "Executed IAAs reveal ICE Task Order 70CDCR25FIGR00248 (0 hits on USAspending.gov), a July 25, 2025 $10M Renovations IAA under EO JML 25-084, a signed $46,277,564 FY27 BR-19B, an original $32,595,137 FY26 BR-19B, and the McConnell-signed CEA ($50.31M cap, $949k/mo base, $4.25 sack meals routed to LLC under §6.4(c), R.S. 39:366.1 accountability). DPS&C blacked out IGSA p. 4 CLIN 0001 bed rates, supplied a blank 0-dollar Excel template, and omitted all invoices and §6.7 vendor checks. December 13 check: the December 8 review recomputed the ten postings ($11,737,362.68 FY2026 and $3,690,734.79 partial FY2027) and visually checked CEA pp. 6–7. DPS&C’s renovation ledger was requested on December 8. Invoices and billing workbooks are still missing. To verify: that visual review describes §6.4 as the state-managed revenue account remitting within 14 days of GOHSEP receipt and §6.5 as state retention of other revenue. It does not confirm that sack-meal payments flow entirely to the contractor under §6.4(c). Check the scanned page before relying on that sentence.",
       "missing": "Populated monthly Task Order 70CDCR25FIGR00248 billing workbooks, unredacted CLIN 0001 bed rates, monthly contractor invoices and attached §6.7 subcontractor/food-supplier checks behind $15,428,097.47 in Checkbook payments and $4.25 sack meals, §§6.3–6.4 Project-Revenue reports, §6.5 officer/bus reimbursements, and $10M renovation vendor payees.",
       "barrier": "DPS&C omitted all accounting/invoice records from its Dec. 7, 2026 partial return without citing an R.S. 44:32(D) exemption; Task Order 70CDCR25FIGR00248 is unreported on USAspending.gov.",
       "status": "OBFUSCATED",
@@ -3375,9 +3400,11 @@
         "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-CampJ-Operations-IAA.pdf",
         "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/GOHSEP-DPS-Transfers-BR19B.pdf",
         "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/IGSA-70CDCR25DIG000037-AttachmentB-Redacted.pdf",
-        "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPSC-PRR-Return-Inventory-20261207.csv"
+        "https://prisonrecords.github.io/Parishes/West%20Feliciana%20Parish/Louisiana%20ICE%20Processing%20Center%20-%20Camp57/Contracts/DPSC%20PRR%20Return%202026-12-07/DPSC-PRR-Return-Inventory-20261207.csv",
+        "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/records/camp57-accounting-audit-20261208.json",
+        "https://prisonrecords.github.io/Pipeline/ICE%20and%20federal%20funding/Emergency%20procurement%20and%20detention%20spending/02%20-%20Louisiana%20Camp%20J%20renovation%20and%20ICE47%20operations/records/camp57-payment-reconciliation-20261208.csv"
       ],
-      "last_review": "2026-12-07",
+      "last_review": "2026-12-13",
       "origin": "December 7, 2026 DPS&C Public Records Return"
     },
     {
