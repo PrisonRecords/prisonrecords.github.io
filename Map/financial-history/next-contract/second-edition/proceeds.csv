@@ -1,0 +1,12 @@
+﻿date,item,kind,usd_millions,precision,note,source
+2026-07-02,California City,gross sale,732.6,rounded,58,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/R11.htm
+2026-07-02,Otay Mesa,gross sale,739.2,rounded,58,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/R11.htm
+2026-08-04,Appleton,gross sale,495.6,rounded,58,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/R11.htm
+2026-08-04,Midwest,gross sale,238.4,rounded,58,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/R11.htm
+2026-Q3,All four,net proceeds,1600,approximate after taxes and transaction expenses,58,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/R11.htm
+2026-Q3,All four,gain,1770.7,accounting gain after transaction costs,58,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/R11.htm
+2026-07,Revolving credit,use of proceeds,270,balance repaid,59,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm
+2026-07,Incremental term loan,use of proceeds,100,principal repaid,59,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm
+2026-08,Accelerated share repurchase,use of proceeds,500,cash paid to dealer,59,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm
+2026-08-12,Senior notes,use of proceeds,239,approximate redemption price excluding accrued interest,59,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm
+2026-08-31,Initial term loan,use of proceeds,107.8,balance repaid,59,https://www.sec.gov/Archives/edgar/data/1070985/000119312526449151/cxw-20260930.htm

@@ -1,0 +1,13 @@
+﻿report_date,fiscal_year,scope,supported_bn,supported_entries,unsupported_or_invalid_bn,unsupported_or_invalid_entries,improper_bn,improper_entries,not_reviewed_bn,not_reviewed_entries,total_bn,total_entries,pdf_page,source
+2000-08-18,1999,Army general fund,175.4,176,290.2,192,,,4.1,12,469.7,380,11,https://media.defense.gov/2000/Aug/18/2001713967/-1/-1/1/00-179.pdf#page=11
+2000-08-18,1999,Army working capital,54.0,90,127.8,105,,,0,0,181.8,195,11,https://media.defense.gov/2000/Aug/18/2001713967/-1/-1/1/00-179.pdf#page=11
+2000-08-18,1999,Navy general fund,158.9,276,1463.2,9348,,,1781.5,4789,3403.6,14413,11,https://media.defense.gov/2000/Aug/18/2001713967/-1/-1/1/00-179.pdf#page=11
+2000-08-18,1999,Navy working capital,549.5,35,48.0,39,,,7.3,159,604.8,233,11,https://media.defense.gov/2000/Aug/18/2001713967/-1/-1/1/00-179.pdf#page=11
+2000-08-18,1999,Air Force general fund,1156.1,363,66.6,89,,,0,0,1222.7,452,11,https://media.defense.gov/2000/Aug/18/2001713967/-1/-1/1/00-179.pdf#page=11
+2000-08-18,1999,Air Force working capital,90.5,293,79.1,245,,,11.2,32,180.8,570,11,https://media.defense.gov/2000/Aug/18/2001713967/-1/-1/1/00-179.pdf#page=11
+2000-08-18,1999,Other Defense Organizations general fund,557.9,62,179.9,24,,,0.5,19,738.3,105,11,https://media.defense.gov/2000/Aug/18/2001713967/-1/-1/1/00-179.pdf#page=11
+2000-08-18,1999,Other Defense Organizations working capital,65.7,77,51.0,119,,,4.7,4,121.4,200,11,https://media.defense.gov/2000/Aug/18/2001713967/-1/-1/1/00-179.pdf#page=11
+2000-08-18,1999,Military Retirement Fund,661.7,1,0,0,,,0,0,661.7,1,11,https://media.defense.gov/2000/Aug/18/2001713967/-1/-1/1/00-179.pdf#page=11
+2001-02-28,2000,Other Defense Organizations general fund,325.6,80,228.0,377,0.4,23,61.6,758,615.6,1238,15,https://media.defense.gov/2001/Feb/28/2001714047/-1/-1/1/01-070.pdf#page=15
+2001-05-08,2000,Other Defense Organizations general fund,334.3,81,150.5,376,0.4,23,61.6,758,546.8,1238,17,https://media.defense.gov/2001/May/08/2001714087/-1/-1/1/01-116.pdf#page=17
+2001-09-19,2000,Other Defense Organizations general fund,334.3,81,150.5,376,0.4,23,61.6,758,546.8,1238,11,https://media.defense.gov/2001/Sep/19/2001715812/-1/-1/1/01-181.pdf#page=11
