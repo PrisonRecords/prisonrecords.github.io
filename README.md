@@ -4,7 +4,7 @@
 
 ## How public money becomes private income
 
-[Who Gets the Next Contract? From Reagan to Trump](Map/financial-history/next-contract/README.md) | [Read the manuscript](https://prisonrecords.github.io/Map/financial-history/next-contract/next-contract.pdf)
+[Who Gets the Next Contract? From Reagan to Trump](Map/financial-history/next-contract/README.md) | [PDF](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/Map/financial-history/next-contract/next-contract.pdf) | [Word](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/Map/financial-history/next-contract/next-contract.docx) | [Full packet](https://raw.githubusercontent.com/PrisonRecords/prisonrecords.github.io/main/Map/financial-history/next-contract/next-contract.zip)
 
 [UAE chip approvals · G42, World Liberty and the construction money](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#uae)
 
