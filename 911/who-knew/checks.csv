@@ -1,0 +1,13 @@
+notes,subject,calculation,result,unit,scope
+1 and 2,Transfers,2860 + 5000 + 5400,13260,USD,Three court exhibits inspected. The receipt dates distinguish sending from payment.
+2,Four transfers,13260 + 5000,18260,USD,Includes the September 9 transfer in the indictment. Compare the commission financing study.
+4,Pay order,2000-04-13 to 2000-05-29,46,days,Effective date to order date in plaintiffs filing. Bank posting date unresolved.
+4,Monthly pay change,24075 - 11546,12529,SAR,March to April 2000 in plaintiffs filing. Total compensation includes allowances.
+4 and 5,Monthly increase,100 * (24075 - 11546) / 11546,108.5,percent,Change relative to March. Never add separate allowance figures to the total.
+8,UAL put volume,100 * 2000 / 2075,96.4,percent,One adviser on September 6. Volume does not establish profit or knowledge.
+11,AMR newsletter groups,388 + 365,753,contracts,September 10. One group cited the newsletter. The second appeared on its subscriber list.
+11,AMR discrepancy,763 - (388 + 365),10,contracts,Printed total less sum of printed components. Any of the three numbers could be wrong.
+11,AMR series,100 * 753 / 1535,49.1,percent,Within the single options series using the printed components.
+11,AMR daily volume,100 * 753 / 2282,33.0,percent,All AMR puts that day using the same components.
+13,Principals Committee,2001-01-25 to 2001-09-04,222,days,Elapsed time to first meeting dedicated to al-Qaeda. Other work occurred earlier.
+16,Iraq contingency,2001-09-11 to 2001-09-17,6,days,Elapsed time from the attacks. The meeting did not authorize invasion.
