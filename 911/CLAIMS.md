@@ -2,7 +2,7 @@
 
 Generated from `claims.csv` by `tools/render.py`. Edit the CSV, then rerun.
 
-44 claims: 12 holds, 13 partly, 5 unresolved, 14 does not hold.
+46 claims: 12 holds, 14 partly, 5 unresolved, 15 does not hold.
 
 Grades: **holds** means primary records support it; **partly** means the core fact is real but the claim goes further than the record; **unresolved** means credible evidence exists on both sides and the deciding test has not been done; **does not hold** means the records contradict it or nothing supports it.
 
@@ -80,7 +80,7 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 
 ### 911-D08: WTC 7 fell at free-fall speed.
 
-**Grade: partly.** For 2.25 seconds, yes. NIST measured a free-fall stage over about eight stories within a 5.4 s descent of the north face.
+**Grade: partly.** For 2.25 seconds, yes: about eight stories at gravity inside a 5.4 s descent that was 40% slower than free fall overall, following 12.9 s of interior collapse.
 
 - **Raised by:** Daniel
 - **For:** NIST's own Stage 2 measurement; an independent fit to NIST's plotted points reproduces 9.81 m/s2 over that interval. (911-S007, 911-S049)
@@ -90,12 +90,12 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 
 ### 911-D09: The collapses look like controlled demolition and could not happen as officially described.
 
-**Grade: unresolved.** Two engineering accounts disagree and no neutral body has resolved them. NIST rejected demolition; the AE911Truth-funded UAF study rejected fire for WTC 7.
+**Grade: unresolved.** The numbers fit both demolition and an interior collapse that left a hollow shell; the test that would decide it (residue on the steel) was never done and the steel was removed before NIST began. No blast sound or seismic signal is recorded.
 
 - **Raised by:** Daniel; AE911Truth
-- **For:** UAF study; 2.25 s free fall; NIST did not test for explosive residue; firefighter accounts of explosions. (911-S009, 911-S007, 911-S008, 911-S038)
-- **Against:** NIST blast analysis (130-140 dB, not heard); seismic record shows impacts and collapses only; no residue or demolition hardware documented. (911-S006, 911-S007, 911-S029)
-- **What would settle it:** Independent, journal-reviewed replication of either model with full data release, or physical residue testing with chain of custody.
+- **For:** 2.25 s of free fall in WTC 7; steel removed before testing; no residue test; towers fell with minimal resistance. (911-S007, 911-S008)
+- **Against:** 12.9 s of interior collapse before the exterior moved; whole descent 40% slower than free fall; seismic record lists collapses only; no recorded 130-140 dB blast. (911-S006, 911-S007, 911-S029)
+- **What would settle it:** Tested steel or dust with a documented chain of custody; audio and seismic records analysed for blast signatures.
 - **Manuscript part:** 3
 
 ### 911-D10: Silverstein faced asbestos fines or removal costs and wanted the buildings gone.
@@ -256,6 +256,26 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 - **For:** The Army office that was hit lost nearly all its files, and the Army FY2001 audit did not happen. (911-S046, 911-S050)
 - **Against:** The IG's mailing address was 400 Army Navy Drive, Arlington, and its reviews were at DFAS Cleveland, Denver and Indianapolis. Its Sept 19, 2001 report mentions no lost working papers. The Navy entries behind most of the $2.3T lacked documents in 2000, before the attack. (911-S045, 911-S051, 911-S002)
 - **What would settle it:** Any record of audit or reconciliation documents being sent to or kept in the Army office in Wedge 1 before Sept 11, 2001.
+- **Manuscript part:** 2
+
+### 911-D26: If it failed on its own, the fall would have been slower and more lopsided.
+
+**Grade: does not hold.** The measured failure was slower and lopsided: it began on the east side, ran about 13 s inside before the exterior moved, and the visible descent took 40% longer than free fall. The level, fast part is the last 5.4 s of the shell.
+
+- **Raised by:** Daniel
+- **For:** The north face came down level and reached gravity for 2.25 s. (911-S007)
+- **Against:** East penthouse fell into the building first; 12.9 s from interior failure to exterior motion; 5.4 s against 3.9 s for free fall. (911-S007)
+- **What would settle it:** Settled as to timing; cause still open (see 911-D09).
+- **Manuscript part:** 2
+
+### 911-D27: The Twin Towers fell at free-fall speed.
+
+**Grade: partly.** The upper section met minimal resistance, by NIST's own account, but panels landed 9 to 11 s after collapse began and parts of the cores stood 15 to 25 s, so the whole collapse was not a free-fall drop.
+
+- **Raised by:** Daniel
+- **For:** NIST: the section above came down "essentially in free fall" with minimal resistance. (911-S008)
+- **Against:** Cores stood 15-25 s after initiation; exterior panels falling outside the building do not time the floors. (911-S008)
+- **What would settle it:** Frame-by-frame measurement of the roofline in the original videos.
 - **Manuscript part:** 2
 
 ## Loose Change

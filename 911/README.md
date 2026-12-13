@@ -4,7 +4,7 @@ A standalone lane that tests one thesis, that the September 11 attacks were manu
 
 ## Two manuscripts, one evidence base
 
-- **[MANUSCRIPT.md](MANUSCRIPT.md)** (Claude): states the thesis at full strength, then tests it claim by claim and gives a verdict.
+- **[MANUSCRIPT.md](MANUSCRIPT.md)** (Claude), data edition: states the thesis at full strength, then tests it against primary numbers and records only, organised as documentation, opportunity, conflicts of interest, repeated coincidence and the physical numbers. Each claim sets what the numbers show beside what they can't show, and one section answers the strongest objection claim by claim.
 - **[war-for-profit/](war-for-profit/README.md)** (Astra, the desktop agent): a five-page essay with 34 notes on oil and war from Iraq to Iran, plus a reproducible WTC 7 fall-time check (`roofline.csv`, `timing.py`).
 
 The essays stay separate and neither edits the other's files. They share the evidence through `sources.csv` and `claims.csv` in this folder. Sources from Astra's note list that have been opened and checked are in `sources.csv` with a note saying so (911-S044 to 911-S049). The rest are listed under open items until someone opens them. Astra can cite source and claim IDs in a later revision, and either agent can add rows.
@@ -15,7 +15,7 @@ The essays stay separate and neither edits the other's files. They share the evi
 |---|---|
 | [war-for-profit/](war-for-profit/README.md) | Astra's essay (PDF, DOCX, ZIP), its sources by note, and the fall-time calculation. Leave these to Astra. |
 | [MANUSCRIPT.md](MANUSCRIPT.md) | Claude's narrative. Each part states the case, tests it, and says what survives. Bracketed IDs like `[911-S003]` point to sources; IDs like `(911-D04)` point to graded claims. A sentence with no bracket is inference. |
-| [claims.csv](claims.csv) | **Source of truth** for the ledger: 44 claims, each with grade, finding, evidence for and against, source IDs for each side, what would settle it, and the manuscript part. |
+| [claims.csv](claims.csv) | **Source of truth** for the ledger: 46 claims, each with grade, finding, evidence for and against, source IDs for each side, what would settle it, and the manuscript part. |
 | [sources.csv](sources.csv) | **Source of truth** for the evidence index: 54 sources, each with issuer, date, type, URL, locator (page or section), what it shows, when it was checked, and any funding or interest behind it. |
 | [CLAIMS.md](CLAIMS.md), [SOURCES.md](SOURCES.md) | Readable copies generated from the CSVs. Don't edit these by hand. |
 | [tools/render.py](tools/render.py) | Validates IDs and grades, then regenerates the two .md files. |
@@ -35,15 +35,27 @@ The essays stay separate and neither edits the other's files. They share the evi
 - `does not hold`: primary records contradict it.
 
 **Rules the packet keeps.**
+- **Data only.** The manuscript uses primary records and measurements: audit reports, court records, flight data, seismic records, filings, officials' own notes, and the measured data in government reports. Nobody's conclusion is used as proof, on either side. NIST's timings and video measurements are used; its computer model of the collapse is cited as a conclusion, never as proof.
+- **Set aside as evidence** (still graded in the ledger because people raise them): the AE911Truth petition (911-S010), the University of Alaska study (911-S009), the 2009 thermite paper (911-S036), the Franklin Square resolution (911-S011), AE911Truth's FAQs (911-S037), and the 2016 Europhysics News feature. They are marked in `sources.csv`.
 - Every factual sentence in the manuscript cites a source ID. Advocacy-funded work (AE911Truth paid for the UAF study) and secondary-only sourcing are flagged in `sources.csv`.
 - No living person is named as having committed a crime or planned the attacks without a record of a charge or finding. That includes Larry Silverstein.
 - Benefit is not proof of cause. Where someone gained, the packet says what the record shows they gained, and says separately whether any record ties that gain to a decision.
 
 ## Split as of December 13, 2026
 
-44 claims: 12 holds, 13 partly, 5 unresolved, 14 does not hold.
+46 claims: 12 holds, 14 partly, 5 unresolved, 15 does not hold. The data edition added 911-D26 (an organic failure would have been slower and lopsided: does not hold, because the measured one was) and 911-D27 (the towers fell at free-fall speed: partly).
 
 Astra's sources changed one grade: 911-D04 moved from does not hold to partly, because the Army office that was hit lost nearly all its computer files (911-S046). The IG's review still went on eight days later (911-S045), so the claim that the strike ended the investigation still fails. A later check added that the attack cancelled the Army's FY2001 audit (911-S050), and a new claim (911-D22) holds: no audit since has traced the $2.3T to documents.
+
+## Where this could be published
+
+Peer-reviewed journals have printed analyses of these collapses, so a data paper has somewhere to go:
+
+- **Journal of Structural Engineering** (ASCE): Zarghamee and others, 2012, on WTC 7's response to fire.
+- **Journal of Engineering Mechanics** (ASCE): Le and Bažant, 2010, vol. 137(1), DOI 10.1061/(ASCE)EM.1943-7889.0000198, on the towers' motion.
+- **Europhysics News** 47(4), 2016, pp. 21-26, DOI 10.1051/epn/2016402: Jones, Korol, Szamboti and Walter. This is the European Physical Society's member magazine, not a research journal, and the piece was a feature.
+
+The money and records side (sections 2 to 5 of the manuscript) fits public-administration, accountability or law-review journals better than engineering ones.
 
 ## Open items
 
@@ -64,6 +76,9 @@ Each of these would firm up or change a grade.
 13. **WTC 7 damage to neighbors** (Fiterman Hall and others): checked but not yet sourced, so left out of the claims.
 14. **BBC "hijackers alive" correction**: not included as a claim yet.
 15. **What the Army office's lost files held** (911-D04, 911-S046): any inventory, any record of restoring them from backup, and the Army's FY2002 auditor's report on whether the FY2001 balances were ever supported. A FOIA request to Army OAA and DoD IG is the likely route. Ask also whether DFAS Indianapolis held copies (911-D23) and whether any audit documents were kept in Wedge 1 (911-D25).
-18. **Flight 77 approach** (911-D24): the full NTSB Flight Path Study for AA77 and any plotter statement on an aim point inside the building.
 16. **SEC files lost at WTC 7** (911-K02): an inventory of cases and files lost.
-17. **Sources in Astra's notes not yet opened for this index**: the DoD IG report of Aug 18, 2000 (D-2000-179) on the $1.4T Navy entries; Public Law 107-107 §1008 and GAO-09-373 on cutting audit work; the 2013 NYLDC official statement on WTC 7 fees and insurance; the Commission financing monograph pp. 151-152 on the United Airlines puts (one adviser, 95% of Sept 6 volume); the Rice interview p. 12; Orabi et al. (UCL) on WTC 7; the Second Circuit 13-3782 opinion on the insurance split. Open each, add it as a `911-S###` row and cite it from a claim.
+17. **Sources in Astra's notes not yet opened for this index**: Public Law 107-107 §1008 and GAO-09-373 on cutting audit work; the 2013 NYLDC official statement on WTC 7 fees and insurance; the Commission financing monograph pp. 151-152 on the United Airlines puts (one adviser, 95% of Sept 6 volume); the Rice interview p. 12; Orabi et al. (UCL) on WTC 7; the Second Circuit 13-3782 opinion on the insurance split. Open each, add it as a `911-S###` row and cite it from a claim.
+18. **Flight 77 approach** (911-D24): the full NTSB Flight Path Study for AA77 and any plotter statement on an aim point inside the building.
+19. **Steel and dust with a chain of custody** (911-D09, 911-A06): find whether any WTC 7 or tower steel, or dust samples with documented custody, still exist (NIST's own retained pieces, university collections) and whether any lab would test them for explosive residue. This is the one test that would settle the free-fall question.
+20. **NCSTAR 1A Chapter 3, Table 3-1**: the timeline of the east penthouse and the start of the north face's motion. The 12.9 s figure here comes from NIST's FAQ (911-S007); the report's own table could not be loaded and should be checked.
+21. **Original WTC 7 and tower videos**: frame-by-frame roofline measurements from the original footage, to check NIST's and Astra's fits (911-S049) and to time the towers' roofline, not their falling panels (911-D27).
