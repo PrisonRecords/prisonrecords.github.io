@@ -15,8 +15,8 @@ The essays stay separate and neither edits the other's files. They share the evi
 |---|---|
 | [war-for-profit/](war-for-profit/README.md) | Astra's essay (PDF, DOCX, ZIP), its sources by note, and the fall-time calculation. Leave these to Astra. |
 | [MANUSCRIPT.md](MANUSCRIPT.md) | Claude's narrative. Each part states the case, tests it, and says what survives. Bracketed IDs like `[911-S003]` point to sources; IDs like `(911-D04)` point to graded claims. A sentence with no bracket is inference. |
-| [claims.csv](claims.csv) | **Source of truth** for the ledger: 40 claims, each with grade, finding, evidence for and against, source IDs for each side, what would settle it, and the manuscript part. |
-| [sources.csv](sources.csv) | **Source of truth** for the evidence index: 49 sources, each with issuer, date, type, URL, locator (page or section), what it shows, when it was checked, and any funding or interest behind it. |
+| [claims.csv](claims.csv) | **Source of truth** for the ledger: 44 claims, each with grade, finding, evidence for and against, source IDs for each side, what would settle it, and the manuscript part. |
+| [sources.csv](sources.csv) | **Source of truth** for the evidence index: 54 sources, each with issuer, date, type, URL, locator (page or section), what it shows, when it was checked, and any funding or interest behind it. |
 | [CLAIMS.md](CLAIMS.md), [SOURCES.md](SOURCES.md) | Readable copies generated from the CSVs. Don't edit these by hand. |
 | [tools/render.py](tools/render.py) | Validates IDs and grades, then regenerates the two .md files. |
 
@@ -41,9 +41,9 @@ The essays stay separate and neither edits the other's files. They share the evi
 
 ## Split as of December 13, 2026
 
-40 claims: 11 holds, 11 partly, 5 unresolved, 13 does not hold.
+44 claims: 12 holds, 13 partly, 5 unresolved, 14 does not hold.
 
-Astra's sources changed one grade: 911-D04 moved from does not hold to partly, because the Army office that was hit lost nearly all its computer files (911-S046). The IG's review still went on eight days later (911-S045), so the claim that the strike ended the investigation still fails.
+Astra's sources changed one grade: 911-D04 moved from does not hold to partly, because the Army office that was hit lost nearly all its computer files (911-S046). The IG's review still went on eight days later (911-S045), so the claim that the strike ended the investigation still fails. A later check added that the attack cancelled the Army's FY2001 audit (911-S050), and a new claim (911-D22) holds: no audit since has traced the $2.3T to documents.
 
 ## Open items
 
@@ -63,6 +63,7 @@ Each of these would firm up or change a grade.
 12. **Senate Tora Bora report** (911-S042): read the full report and record pages.
 13. **WTC 7 damage to neighbors** (Fiterman Hall and others): checked but not yet sourced, so left out of the claims.
 14. **BBC "hijackers alive" correction**: not included as a claim yet.
-15. **What the Army office's lost files held** (911-D04, 911-S046): any inventory, or the year-end records rebuilt afterward.
+15. **What the Army office's lost files held** (911-D04, 911-S046): any inventory, any record of restoring them from backup, and the Army's FY2002 auditor's report on whether the FY2001 balances were ever supported. A FOIA request to Army OAA and DoD IG is the likely route. Ask also whether DFAS Indianapolis held copies (911-D23) and whether any audit documents were kept in Wedge 1 (911-D25).
+18. **Flight 77 approach** (911-D24): the full NTSB Flight Path Study for AA77 and any plotter statement on an aim point inside the building.
 16. **SEC files lost at WTC 7** (911-K02): an inventory of cases and files lost.
 17. **Sources in Astra's notes not yet opened for this index**: the DoD IG report of Aug 18, 2000 (D-2000-179) on the $1.4T Navy entries; Public Law 107-107 §1008 and GAO-09-373 on cutting audit work; the 2013 NYLDC official statement on WTC 7 fees and insurance; the Commission financing monograph pp. 151-152 on the United Airlines puts (one adviser, 95% of Sept 6 volume); the Rice interview p. 12; Orabi et al. (UCL) on WTC 7; the Second Circuit 13-3782 opinion on the insurance split. Open each, add it as a `911-S###` row and cite it from a claim.

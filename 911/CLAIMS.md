@@ -2,7 +2,7 @@
 
 Generated from `claims.csv` by `tools/render.py`. Edit the CSV, then rerun.
 
-40 claims: 11 holds, 11 partly, 5 unresolved, 13 does not hold.
+44 claims: 12 holds, 13 partly, 5 unresolved, 14 does not hold.
 
 Grades: **holds** means primary records support it; **partly** means the core fact is real but the claim goes further than the record; **unresolved** means credible evidence exists on both sides and the deciding test has not been done; **does not hold** means the records contradict it or nothing supports it.
 
@@ -40,12 +40,12 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 
 ### 911-D04: The strike ended an investigation into the $2.3 trillion and destroyed its evidence.
 
-**Grade: partly.** The Army office hit hardest lost nearly all its financial experts and computer files. But no record shows a live $2.3T inquiry in that office, and the IG's DoD-wide review went on: eight days later it reported $1.1T more in unsupported entries.
+**Grade: partly.** The attack did stop that year's Army audit: the Army lost so many finance staff it published no FY2001 statements, so the IG audited none. The office also lost nearly all its files, and no record found shows them restored. But the $2.3T finding was DoD-wide and the IG kept reviewing DoD books eight days later.
 
 - **Raised by:** Daniel
-- **For:** The Army office hit hardest lost 40 people, nearly all its financial experts and its computer files, weeks before year-end. (911-S003, 911-S046)
+- **For:** The Army office hit hardest lost 40 people and nearly all its financial experts and computer files. Because of those losses the Army published no FY2001 statements and the IG did not audit Army data for that year. No record found shows the files restored from backup or rebuilt. (911-S003, 911-S046, 911-S050)
 - **Against:** The $2.3T finding was DoD-wide and public since 2000. On Sept 19, 2001 the IG reported $1.1T in unsupported FY2000 entries and described the $800B FY1999 Cleveland entry. Later audits kept finding the same failure: $6.5T in unsupported Army FY2015 adjustments and eight failed audits through Dec 2025. (911-S002, 911-S044, 911-S045, 911-S004, 911-S005)
-- **What would settle it:** An inventory of the files lost in the Army office, and a record of an open inquiry assigned to it in Sept 2001.
+- **What would settle it:** An inventory of the files lost in the Army office, any record of restoring them from backup, and any inquiry into the $2.3T assigned to that office in Sept 2001.
 - **Manuscript part:** 2
 
 ### 911-D05: The timing shows they were about to be discovered.
@@ -217,6 +217,46 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 - **Against:** NIST: no blast sounds of the size needed; many sounds have other sources in a burning, collapsing building. (911-S007)
 - **What would settle it:** A systematic coding of all FDNY accounts with times and locations matched to known events.
 - **Manuscript part:** 3
+
+### 911-D22: Audits after 9/11 went on without the underlying records, so they could never test the $2.3 trillion.
+
+**Grade: holds.** Every audit found here reports entries without supporting documentation and ends without an opinion. None traced the FY1999 $2.3T entries back to support, and the Army FY2001 year was not audited at all.
+
+- **Raised by:** Daniel
+- **For:** Sept 19, 2001: $1.1T more in unsupported FY2000 entries. Army FY2001: no statements and no audit after the attack. Army ending-balance adjustments of $127.8B-$511.8B a year were unsupported in FY1996-2000. FY2015: $6.5T in unsupported Army adjustments. Eight straight failed DoD audits to Dec 2025. (911-S045, 911-S050, 911-S004, 911-S005)
+- **Against:** Unsupported entries were already the norm before the attack, so the missing records are not shown to be the result of 9/11. An audit that reports the gap is still a public record of it. (911-S002, 911-S044, 911-S050)
+- **What would settle it:** Any audit or reconciliation that traced the FY1999 $2.3T entries to documents, or a DoD statement that it never did.
+- **Manuscript part:** 2
+
+### 911-D23: In 2001 the records existed as single paper copies, so destroying that office destroyed the evidence entirely.
+
+**Grade: partly.** The loss in that office was real and nothing shows it was restored. But most of the $2.3T was Navy entries made and kept at DFAS Cleveland in Ohio, and the IG had already found their support missing in 2000. No record says what the Army office held on paper or which files were sole copies.
+
+- **Raised by:** Daniel
+- **For:** The Army office lost nearly all its financial experts and computer files. Other agencies lost single-copy paper files that day (the EEOC had to rebuild 1,500 case files; SEC items were destroyed at WTC 7). No record found shows the Army files restored. (911-S046, 911-S047, 911-S053)
+- **Against:** Of the $2.29T in unsupported FY1999 entries, $1.46T (64%) was Navy General Fund entries processed at DFAS Cleveland; the Army General Fund share ($240B) was compiled at DFAS Indianapolis. In Aug 2000 the IG said Cleveland "did not provide supporting documentation." The entries themselves survived and the IG reviewed DoD books again eight days after the attack. (911-S002, 911-S051, 911-S045)
+- **What would settle it:** An Army or DoD inventory of what the office held, on paper and on computer, and whether copies existed at DFAS Indianapolis.
+- **Manuscript part:** 2
+
+### 911-D24: The plane hit exactly where it needed to, the offices handling the money.
+
+**Grade: partly.** It did hit the Army budget office, the DIA budget office and Navy spaces. No record shows anyone chose that point. The plane arrived too high and fast, was hand-flown through a full descending circle, and struck the one wedge that was renovated and least occupied.
+
+- **Raised by:** Daniel
+- **For:** Army budget divisions lost 34 of the 40 people present; the DIA budget office lost 7; the Navy lost 42. The autopilot was off from 9:29 through a 330-to-360-degree descending turn, so someone hand-flew it into that face of the building. (911-S003, 911-S016, 911-S052)
+- **Against:** Same-day radar accounts say the jet came in too fast and high and needed the turn to lose about 7,000 feet. The hijacker-pilot was rated poor by his instructors. Wedge 1 had just been renovated and was only partly occupied, which held deaths down. No record, from the plotters or anyone else, names a target inside the building. (911-S054, 911-S017, 911-S003)
+- **What would settle it:** A plotter's statement or document naming an aim point inside the Pentagon, or a reconstruction showing the approach was flown to that wedge rather than the nearest face.
+- **Manuscript part:** 2
+
+### 911-D25: The audit had collected all its paperwork in the Pentagon, so one strike took it all out.
+
+**Grade: does not hold.** No record found shows audit papers gathered in the Pentagon. The auditors worked from offices in Arlington and reviewed the entries at DFAS centers in Cleveland, Denver and Indianapolis. The attack's one recorded effect on the audit was the loss of Army finance staff, which cancelled the Army's FY2001 audit.
+
+- **Raised by:** Daniel
+- **For:** The Army office that was hit lost nearly all its files, and the Army FY2001 audit did not happen. (911-S046, 911-S050)
+- **Against:** The IG's mailing address was 400 Army Navy Drive, Arlington, and its reviews were at DFAS Cleveland, Denver and Indianapolis. Its Sept 19, 2001 report mentions no lost working papers. The Navy entries behind most of the $2.3T lacked documents in 2000, before the attack. (911-S045, 911-S051, 911-S002)
+- **What would settle it:** Any record of audit or reconciliation documents being sent to or kept in the Army office in Wedge 1 before Sept 11, 2001.
+- **Manuscript part:** 2
 
 ## Loose Change
 
