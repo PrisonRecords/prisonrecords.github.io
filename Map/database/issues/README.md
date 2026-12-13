@@ -2,9 +2,20 @@
 
 [Open the index](https://prisonrecords.github.io/Map/database/issues/) · [Offline copy](https://prisonrecords.github.io/Map/database/issues/issues.zip) · [Public database](https://prisonrecords.github.io/Map/database/)
 
+## Powerus and the investment funds · December 13, 2026
+
+[Follow the 17 linked questions](https://prisonrecords.github.io/Map/database/issues/#outcome=powerus)
+
+- [Two filings disagree about 160,000 warrant exercises](https://prisonrecords.github.io/Map/database/issues/#case=xvi-warrants&compare=xvi-continuity). The [17 disclosed trades](series-xvi-sales.csv) imply $11,585,132.40 in gross proceeds across four reporting windows. Exercise costs, fees, absent periods and ultimate member allocations remain separate.
+- [The supplier and advisory award](https://prisonrecords.github.io/Map/database/issues/#case=powerus-supplier&compare=umac-advisory) distinguish a named person's historical compensation terms from the supplier's later business. [Compare the two investment advisers](https://prisonrecords.github.io/Map/database/issues/#case=dominari-interests&compare=av-adviser) before attributing any distribution.
+- [Each of seven federal actions](tandem-actions.csv) matches a contract entry in the December 12 Defense unlinked archive. The transaction key in the local table includes the CONT_TX_ prefix. The government extract omits that prefix. An absent link supplies no cash amount.
+- [Operating company revenue](https://prisonrecords.github.io/Map/database/issues/#case=powerus-quarter&compare=powerus-revenue) uses the same entity in both periods. [Financing bonuses](https://prisonrecords.github.io/Map/database/issues/#case=powerus-bonuses&compare=powerus-bridge) distinguish cash paid from expense recognized.
+
+The two CSV files include original source links. The sales table uses full precision at the disclosed prices. Currency bars compare values within their own table only. Every card identifies the evidence still needed.
+
 ## Current priorities
 
-[Open the 32 selected cards](https://prisonrecords.github.io/Map/database/issues/#outcome=priorities)
+[Open the 44 selected cards](https://prisonrecords.github.io/Map/database/issues/#outcome=priorities)
 
 - [Follow the three federal orders](https://prisonrecords.github.io/Map/database/issues/#case=tandem-orders&compare=powerus-bridge) from the $90 million ceiling to $83,249,705 committed. [Seven actions](tandem-actions.csv) include zero-dollar modifications. The agency left outlays blank. The Series IV loan was repaid before these orders.
 - [Separate the three American Ventures series](https://prisonrecords.github.io/Map/database/issues/#case=american-ventures&compare=dominari-roles) and [check the operating company’s revenue note](https://prisonrecords.github.io/Map/database/issues/#case=powerus-revenue). An investment manager’s owners and an investment series’ participants have different rights.
@@ -27,7 +38,7 @@ Rows in schedules.csv include different accounting bases. Read the scope and sou
 
 [Institutional responses](https://prisonrecords.github.io/Map/database/issues/#outcome=response) · [Review requests and complaints](https://prisonrecords.github.io/Map/database/issues/#outcome=scrutiny) · [Prison and financial sanctions](https://prisonrecords.github.io/Map/database/issues/#outcome=sanctions) · [Unresolved accounting](https://prisonrecords.github.io/Map/database/issues/#outcome=unresolved)
 
-All 89 cards have an outcome assessment as of December 12, 2026. Some concern only a disclosure or a business transaction. Some proceedings are still unresolved. The shortcuts show totals for selected kinds of outcomes and do not exhaust the menu. A count of cards is distinct from the number of cases or people. Two questions refer to the same Greenberg complaint, for example. Original record coverage is shown separately in the reader.
+All 101 cards have an outcome assessment as of December 13, 2026. Some concern only a disclosure or a business transaction. Some proceedings are still unresolved. The shortcuts show totals for selected kinds of outcomes and do not exhaust the menu. A count of cards is distinct from the number of cases or people. Two questions refer to the same Greenberg complaint, for example. Original record coverage is shown separately in the reader.
 
 **Outcome** tracks the decision after a finding. The first shortcut includes a conviction with an unconditional discharge, an express decision against criminal prosecution after an investigative finding, or a documented failure to discipline. Read **What happened next** for employment consequences and other measures. Agency findings apply their own standards. The criminal cases filter retains its narrower scope. A waiver, a missing sentence, an unanswered request and a case with no outcome review are separate from this shortcut.
 

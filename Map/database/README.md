@@ -29,7 +29,7 @@ Claim amounts retain an explicit `unit` in both `claims` and `claims_with_receip
 
 ## Issue filters
 
-[Current priorities](issues/#outcome=priorities) · [Air Force obligations](issues/tandem-actions.csv) · [Catahoula fund checks](issues/catahoula-control.csv)
+[Powerus and investors](issues/#outcome=powerus) · [Series XVI sales](issues/series-xvi-sales.csv) · [Current priorities](issues/#outcome=priorities) · [Air Force obligations](issues/tandem-actions.csv) · [Catahoula fund checks](issues/catahoula-control.csv)
 
 [Follow the money](issues/#outcome=follow) or query issue_schedule for dated entries, source links and limits.
 
@@ -64,9 +64,9 @@ Each build checks database integrity, foreign keys, endpoint references, importe
 | Financial entries | 4,887 |
 | Source-located claims | 2,193 |
 | Evidence questions | 57 |
-| Citation occurrences | 40,886 |
-| Reviewed issue cards | 89 |
-| Links from cards to records | 238 |
+| Citation occurrences | 40,949 |
+| Reviewed issue cards | 101 |
+| Links from cards to records | 263 |
 | Source-capture records | 920 |
 
 [Input hashes and build checks](build-manifest.json) · [Example SQL queries](queries.sql)

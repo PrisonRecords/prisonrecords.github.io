@@ -1,4 +1,41 @@
 issue_id,topic,label
+xvi-warrants,money,Money flows
+xvi-warrants,oversight,Oversight
+xvi-warrants,reporting,Disclosures and discrepancies
+xvi-sales,benefit,Private benefit
+xvi-sales,money,Money flows
+xvi-sales,reporting,Disclosures and discrepancies
+xvi-continuity,money,Money flows
+xvi-continuity,oversight,Oversight
+xvi-continuity,reporting,Disclosures and discrepancies
+tandem-linkage,money,Money flows
+tandem-linkage,oversight,Oversight
+tandem-linkage,reporting,Disclosures and discrepancies
+powerus-supplier,benefit,Private benefit
+powerus-supplier,money,Money flows
+powerus-supplier,reporting,Disclosures and discrepancies
+umac-advisory,benefit,Private benefit
+umac-advisory,conflict,Conflicts of interest
+umac-advisory,money,Money flows
+powerus-quarter,money,Money flows
+powerus-quarter,oversight,Oversight
+powerus-quarter,reporting,Disclosures and discrepancies
+powerus-bonuses,benefit,Private benefit
+powerus-bonuses,money,Money flows
+powerus-bonuses,oversight,Oversight
+av-funds,benefit,Private benefit
+av-funds,money,Money flows
+av-funds,reporting,Disclosures and discrepancies
+av-adviser,benefit,Private benefit
+av-adviser,conflict,Conflicts of interest
+av-adviser,money,Money flows
+av-adviser,oversight,Oversight
+dominari-interests,benefit,Private benefit
+dominari-interests,conflict,Conflicts of interest
+dominari-interests,money,Money flows
+placement-agents,benefit,Private benefit
+placement-agents,money,Money flows
+placement-agents,reporting,Disclosures and discrepancies
 tandem-orders,benefit,Private benefit
 tandem-orders,money,Money flows
 tandem-orders,oversight,Oversight

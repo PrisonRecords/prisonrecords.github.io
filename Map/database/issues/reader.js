@@ -29,8 +29,9 @@ function options(id,first,values){
 }
 const pairs=v=>uniq(v).sort((a,b)=>a.localeCompare(b)).map(x=>[x,x]);
 const stopped=x=>['Unconditional discharge','No discipline','Prosecution declined'].includes(x.outcome);
-const priorityIDs=new Set(["tandem-orders","american-ventures","powerus-bridge","dominari-roles","powerus-revenue","nvidia-requests","nvidia-pay","nvidia-return","doj-succession","uae-directors","aryam-proceeds","usd1-interest","energy-holdings","portfolio-scale","iran-costs","iraq-kbr-fee","iraq-oil-holds","iraq-dfi-settlement","kirkuk-order","catahoula-housing","catahoula-control","catahoula-open","catahoula-balance","sheriff-donors","catahoula-funds","catahoula-plea","catahoula-indictment","union-welfare","union-bookkeeping","richwood-unused-beds","lasalle-family","tallulah-debt"]);
+const priorityIDs=new Set(["xvi-warrants","xvi-sales","xvi-continuity","tandem-linkage","powerus-supplier","umac-advisory","powerus-quarter","powerus-bonuses","av-funds","av-adviser","dominari-interests","placement-agents","tandem-orders","american-ventures","powerus-bridge","dominari-roles","powerus-revenue","nvidia-requests","nvidia-pay","nvidia-return","doj-succession","uae-directors","aryam-proceeds","usd1-interest","energy-holdings","portfolio-scale","iran-costs","iraq-kbr-fee","iraq-oil-holds","iraq-dfi-settlement","kirkuk-order","catahoula-housing","catahoula-control","catahoula-open","catahoula-balance","sheriff-donors","catahoula-funds","catahoula-plea","catahoula-indictment","union-welfare","union-bookkeeping","richwood-unused-beds","lasalle-family","tallulah-debt"]);
 const groups={
+ powerus:['Powerus and investors','Follow Defense commitments, supplier balances and the shareholder filings. Use Compare on a card to read both sides together. The fund sales predate the orders. Separate named stock awards from distributions to unnamed members.',x=>x.group_id==='powerus-ownership'],
  priorities:['Current priorities','Start with Tandem’s funded orders, the three American Ventures series and the SEC requests. Compare the Iraq judgment with the Iran estimates, then check the Louisiana recipients and custody cases. Each record states the next document needed.',x=>priorityIDs.has(x.issue_id)],
  follow:['Follow the money','What happened after the finding? These cards connect decisions to later balances, disbursements, claims and unresolved collections. Open any table row for the original source.',x=>x.follow_up],
  stopped:['Punishment withheld','An express decision against prosecution, a documented failure to discipline or a conviction without a sentence penalty. The cards identify other consequences.',stopped],
@@ -51,7 +52,7 @@ $('legend').innerHTML=Object.values(data.topics).map(([n,t])=>'<div><dt>'+esc(n)
 $('coverage').textContent=fmt(nc)+' reviewed cards link '+fmt(data.coverage.records_on_cards)+' different database records. All claim rows, evidence questions and ledger entries remain searchable alongside map records cited on cards. Other map material stays in the full database.';
 $('nc').textContent=fmt(nc);$('nr').textContent=fmt(rows.length);
 const fields=['outcome','area','basis','actor','legal','coord'],rawFields=['ds','cover','kind'],all=[...fields,...rawFields,'sort'];
-let raw=false,active='',pinned='',filters=[],limit=45,hits=[],listMode=false,timer;
+let raw=false,active='',pinned='',filters=[],limit=50,hits=[],listMode=false,timer;
 const mobile=()=>matchMedia('(max-width:745px)').matches;
 const tagsOrder=['crime','conflict','benefit','coordination','conspiracy','money','reporting','oversight','power','harm'];
 const current=()=>raw?original:by;
@@ -69,7 +70,7 @@ function storeURL(push=false){
  const h='#'+state();if(h===location.hash)return;
  try{history[push?'pushState':'replaceState'](null,'',h)}catch(e){location.hash=h}
 }
-function resetForm(keepSearch=false){all.forEach(k=>$(k).value='');if(!keepSearch)$('q').value='';filters=[];pinned='';limit=45;active='';listMode=false}
+function resetForm(keepSearch=false){all.forEach(k=>$(k).value='');if(!keepSearch)$('q').value='';filters=[];pinned='';limit=50;active='';listMode=false}
 function restore(){
  resetForm();const p=new URLSearchParams(location.hash.slice(1));
  raw=p.get('view')==='records'||p.has('record');active=p.get(raw?'record':'case')||'';
@@ -133,12 +134,39 @@ function action(x){
 function auditTable(x){
  const s=x.schedule;
  if(!s || !s.rows)return '';
- const entries=s.rows.map(row=>'<tr>'+row.slice(0,-1).map((z,j)=>j===0?'<th scope="row">'+link(row.at(-1),z)+'</th>':'<td>'+esc(z)+'</td>').join('')+'</tr>').join('');
+ const scale=x.issue_id==='xvi-sales'||x.issue_id==='powerus-quarter';
+ const amount=row=>Number(row.at(-2).replaceAll(',',''));
+ const peak=scale?Math.max(...s.rows.map(amount)):0;
+ const bar=(row,j)=>peak>0&&j===s.cols.length-1?'<span aria-hidden="true" style="display:block;height:4px;background:#197769;margin:3px 0 0 auto;width:'+String(100*amount(row)/peak)+'%"></span>':'';
+ const entries=s.rows.map(row=>'<tr>'+row.slice(0,-1).map((z,j)=>j===0?'<th scope="row">'+link(row.at(-1),z)+'</th>':'<td>'+esc(z)+bar(row,j)+'</td>').join('')+'</tr>').join('');
  return '<section class="auditTable"><table><caption>'+esc(s.title)+'</caption><thead><tr>'+s.cols.map(c=>'<th scope="col">'+esc(c)+'</th>').join('')+'</tr></thead><tbody>'+entries+'</tbody></table><small>'+esc(s.note)+'</small></section>'
 }
 function worksheet(x){
- const a=x.issue_id==='tandem-orders'?['tandem-actions.csv','Download the seven federal actions']:['catahoula-open','catahoula-control'].includes(x.issue_id)?['catahoula-control.csv','Download all 22 fund comparisons']:null;
+ const a=['xvi-warrants','xvi-sales','xvi-continuity','american-ventures'].includes(x.issue_id)?['series-xvi-sales.csv','Download all 17 sales']:['tandem-orders','tandem-linkage'].includes(x.issue_id)?['tandem-actions.csv','Download the seven federal actions']:['catahoula-open','catahoula-control'].includes(x.issue_id)?['catahoula-control.csv','Download all 22 fund comparisons']:null;
  return a?'<p><a download href="./'+a[0]+'">'+a[1]+' (CSV)</a></p>':''
+}
+const comparisons={
+ 'xvi-warrants':['xvi-continuity','Reconcile the share counts'],
+ 'xvi-sales':['av-funds','Compare the subscription amounts'],
+ 'xvi-continuity':['xvi-warrants','Check both warrant classes'],
+ 'tandem-linkage':['tandem-orders','Compare the three obligations'],
+ 'tandem-orders':['tandem-linkage','See the unmatched financial records'],
+ 'powerus-supplier':['umac-advisory','See the supplier’s advisory award'],
+ 'umac-advisory':['powerus-supplier','Compare the supplier balances'],
+ 'powerus-revenue':['powerus-quarter','Check the quarterly figures'],
+ 'powerus-quarter':['powerus-revenue','Check nine-month revenue'],
+ 'av-adviser':['dominari-interests','Compare the two advisers'],
+ 'dominari-interests':['av-adviser','Check the fund’s adviser'],
+ 'powerus-bridge':['powerus-bonuses','Trace the financing bonus'],
+ 'powerus-bonuses':['powerus-bridge','Compare loan and repayment'],
+ 'dominari-roles':['placement-agents','See broker fees'],
+ 'placement-agents':['dominari-roles','See broker ownership'],
+ 'american-ventures':['xvi-sales','See the earlier stock sales'],
+ 'av-funds':['av-adviser','Check the fund disclosure']
+};
+function otherSide(x){
+ const pair=comparisons[x.issue_id];
+ return pair&&!(pinned&&active!==pinned)?'<p><button type="button" class="who" data-pair="'+pair[0]+'">Compare · '+esc(pair[1])+'</button></p>':''
 }
 function card(x){
  const name=x.actors.map(y=>'<button class="who" data-actor="'+esc(y)+'">'+esc(y)+'</button>').join(' · ');
@@ -146,7 +174,7 @@ function card(x){
  const blocks=[['Legal status',x.legal_status==='Criminal charge'?'Criminal charge · '+x.disposition:(x.disposition||standard(x.legal_status))],['Outcome',x.outcome==='Not assessed'?'':x.outcome],['Connection',standard(x.coordination)]].filter(z=>z[1]);
  return '<article data-key="'+x.issue_id+'"><div class="kicker">'+esc(x.area)+' &nbsp; / &nbsp; '+x.year+' &nbsp; / &nbsp; '+esc(x.basis)+'</div><h2>'+esc(x.title)+'</h2>'+
  (blocks.length?'<div class="posture">'+blocks.map(z=>'<div><b>'+z[0]+'</b>'+esc(z[1])+'</div>').join('')+'</div>':'')+
- '<p class="fact">'+esc(x.finding)+'</p><p class="by">'+name+'</p>'+
+ '<p class="fact">'+esc(x.finding)+'</p>'+otherSide(x)+'<p class="by">'+name+'</p>'+
  dl([['What happened next',x.effect]])+auditTable(x)+worksheet(x)+dl([['Decision maker or record',x.authority],['At stake',x.stake],['What this leaves open',x.qualification],['Next record',x.next_record]])+
  '<div class="tags">'+topics(x).map(topicButton).join(' · ')+'</div>'+action(x)+cite(x)+
  (related.length?'<div class="related"><strong>Read alongside</strong>'+related.map(v=>peek(v.issue_id,v.title)).join('')+'</div>':'')+
@@ -188,7 +216,7 @@ function draw(save=true,push=false){
  $('desk').hidden=!hits.length;$('empty').hidden=!!hits.length;$('export').disabled=!hits.length;
  list();show();if(save)storeURL(push)
 }
-function changed(){limit=45;listMode=mobile();active='';$('list').scrollTop=0;draw()}
+function changed(){limit=50;listMode=mobile();active='';$('list').scrollTop=0;draw()}
 function choose(id,reset=false){
  if(reset){let hold=pinned;resetForm();raw=!by.has(id);if(!raw)pinned=hold}
  active=id;listMode=false;draw(true,true);if(mobile()||$('desk').getBoundingClientRect().top<0)$('desk').scrollIntoView()
@@ -209,12 +237,13 @@ function download(){
  const csv=[Object.keys(records[0]),...records.map(x=>Object.values(x))].map(a=>a.map(cell).join(',')).join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download='PrisonRecords-'+(raw?'records':'issues')+'-'+hits.length+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
 }
-$('q').oninput=changed;all.forEach(k=>$(k).onchange=()=>{if(k==='sort'){listMode=mobile();active='';limit=45;draw()}else changed()});
+$('q').oninput=changed;all.forEach(k=>$(k).onchange=()=>{if(k==='sort'){listMode=mobile();active='';limit=50;draw()}else changed()});
 document.addEventListener('click',e=>{
  const t=e.target.closest('button');if(!t)return;let d=t.dataset,id=t.id;
  if(d.out){$('outcome').value=$('outcome').value===d.out?'':d.out;changed();return}
  if(d.tag){filters=filters.includes(d.tag)?filters.filter(k=>k!==d.tag):[...filters,d.tag];changed();return}
  if(d.select){choose(d.select);return}
+ if(d.pair&&by.has(d.pair)){pinned=active;choose(d.pair,true);return}
  if(d.go){choose(d.go,true);return}
  if(d.only||d.actor){resetForm();if(d.actor)$('actor').value=d.actor;else filters=[d.only];changed();$('q').scrollIntoView();return}
  if(d.copy||d.url){let x=current().get(d.copy||d.url);copy(d.url?shortLink(x):brief(x));return}
@@ -227,7 +256,7 @@ document.addEventListener('click',e=>{
  if(id==='cancel'){pinned='';show();storeURL(true)}
  if(id==='back'){listMode=true;show();$('desk').scrollIntoView()}
  if(id==='next'||id==='prior'){let x=hits[hits.findIndex(y=>uid(y)===active)+(id==='next'?1:-1)];if(x)choose(uid(x))}
- if(id==='begin'){limit=45;active=uid(hits[0]);list();show();$('list').scrollTop=0;storeURL()}
- if(id==='more'){limit+=45;list()}
+ if(id==='begin'){limit=50;active=uid(hits[0]);list();show();$('list').scrollTop=0;storeURL()}
+ if(id==='more'){limit+=50;list()}
 });
 window.addEventListener('popstate',restore);restore()
