@@ -71,3 +71,7 @@ FROM issue_evidence WHERE issue_id='union-welfare' ORDER BY position, ordinal;
 -- Search the open work without treating unreviewed evidence as a negative finding.
 SELECT dataset_id, count(*) AS rows_without_card
 FROM records_without_issue GROUP BY dataset_id ORDER BY rows_without_card DESC;
+
+-- Affirmative decisions at a particular stage. Read other consequences in effect.
+SELECT issue_id,title,legal_status,outcome,authority,effect,qualification FROM issue_index
+WHERE outcome IN ('Unconditional discharge','No discipline','Prosecution declined') ORDER BY outcome,year;

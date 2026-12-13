@@ -97,6 +97,8 @@ bank-approval,trump_activity:ACT-34,ACT-34,2,2,https://www.occ.gov/topics/charte
 bank-approval,trump_activity:ACT-34,ACT-34,2,3,https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf#page=14,,TRD-OCC,,additional
 bank-approval,trump_activity:ACT-34,ACT-34,2,4,https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf#page=17,,TRD-OCC,,additional
 bank-approval,trump_activity:ACT-34,ACT-34,2,5,https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.66.0.pdf#page=2,,TRD-Sun66,,additional
+bop-mortgage,issues:bop-mortgage,bop-mortgage,0,1,https://oig.justice.gov/sites/default/files/2023-12/foiaroom-23-044.pdf#page=2,"pp. 1–2, 4 and 13–14. Findings, award values, reassignment, bank records and decision against prosecution.",,,supplement
+bop-mortgage,issues:bop-mortgage,bop-mortgage,0,2,https://oig.justice.gov/sites/default/files/reports/20-092.pdf,"pp. 1–2. Official’s role, gifts, federal law violations and declined prosecution.",,,supplement
 bp-conviction,political_event_claims:MID-C060,MID-C060,1,1,https://www.justice.gov/archives/opa/pr/bp-exploration-and-production-inc-pleads-guilty-sentencedto-pay-record-4-billion-crimes,Opening and case description,MID-S024,39796fdf4baebc5cf18f0354b5e14a210c7e16d655e6a97b5e846b10d10ce665,primary
 carbon-capture,policy_finance_claims:PF-C70-01,PF-C70-01,1,1,https://www.gao.gov/products/gao-22-105111,"Investment, completion and management findings",PF-S70-01,,primary
 carbon-capture,policy_finance_claims:PF-C70-02,PF-C70-02,2,1,https://www.gao.gov/products/gao-22-105111,"Investment, completion and management findings",PF-S70-01,,primary
@@ -108,6 +110,7 @@ catahoula-funds,evidence_questions:CAT-COMM-24,CAT-COMM-24,1,1,https://app.lla.l
 catahoula-funds,evidence_questions:CAT-COMM-24,CAT-COMM-24,1,2,https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=20,,,,source
 catahoula-funds,evidence_questions:CAT-COMM-24,CAT-COMM-24,1,3,https://app.lla.state.la.us/publicreports.nsf/0/7a97d8020bafb0e986258c03004ef31b/%24file/0000684f.pdf#page=17,,,,source
 catahoula-indictment,issues:catahoula-indictment,catahoula-indictment,0,1,https://www.justice.gov/usao-wdla/pr/former-catahoula-prison-warden-assistant-warden-and-other-supervisors-indicted-abusing,,,,supplement
+catahoula-indictment,issues:catahoula-indictment,catahoula-indictment,0,2,https://www.kalb.com/2026/08/28/former-catahoula-parish-deputy-accepts-plea-deal-inmate-beatings-case/?outputType=amp,Reports an agreement by Chad Littleton on August 19. Separate from a judgment.,,,supplement
 catahoula-plea,issues:catahoula-plea,catahoula-plea,0,1,https://www.justice.gov/usao-wdla/pr/former-catahoula-prison-warden-assistant-warden-and-other-supervisors-indicted-abusing,,,,supplement
 cerebras,trump_activity:ACT-57,ACT-57,1,1,https://www.sec.gov/Archives/edgar/data/2021728/000162828024041596/cerebras-sx1.htm,Initial S-1 p.81. Amended S-1 p.F-32. September quarter 10-Q p.25.,TRD-CBpre,e98e027bd63594743bcc02494b4384f2cbeab2ae71a0119e50763b5a282e0b59,primary
 cerebras,trump_activity:ACT-57,ACT-57,1,2,https://www.sec.gov/Archives/edgar/data/2021728/000162828026033143/cerebras-sx1a2.htm,,TRD-CBdec,,additional
@@ -132,6 +135,8 @@ detention-stock,trump_activity:ACT-12,ACT-12,1,2,https://www.whitehouse.gov/wp-c
 detention-stock,trump_activity:ACT-12,ACT-12,1,3,https://open-cabinet.org/data/all-transactions.csv,,TRD-csv,,additional
 detention-stock,evidence_questions:TRUMP-TRADES,TRUMP-TRADES,2,1,https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-has-made-29-private-prison-stock-trades-since-taking-office/,,,,source
 detention-stock,evidence_questions:TRUMP-TRADES,TRUMP-TRADES,2,2,https://prisonrecords.github.io/Law/Federal%20executive/President%20-%20Donald%20Trump/Public%20disclosures/prison-stock-transaction-crosswalk.csv,,,,source
+doj-client,issues:doj-client,doj-client,0,1,https://oig.justice.gov/sites/default/files/2025-04/foiaroom-25-017.pdf#page=2,"pp. 2–4. Legal standard, ethics advice, two separate declinations and resignation.",,,supplement
+doj-client,issues:doj-client,doj-client,0,2,https://oig.justice.gov/sites/default/files/reports/23-099.pdf,"p. 1. Recusal, statements under oath and referral for further review.",,,supplement
 doj-succession,doj_claims:DOJ-C001,DOJ-C001,1,1,https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/,date and preamble; §§1–3; web lines 151–200,DOJ-S001,1920644553bed5d0804b73bb2b905efd0ee4971bb7b41504688b355948c629ab,primary
 doj-succession,doj_claims:DOJ-C002,DOJ-C002,2,1,https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/,§1(a)–(o); web lines 156–183,DOJ-S001,1920644553bed5d0804b73bb2b905efd0ee4971bb7b41504688b355948c629ab,primary
 doj-succession,doj_claims:DOJ-C003,DOJ-C003,3,1,https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/,§2(a)–(d); web lines 184–188,DOJ-S001,1920644553bed5d0804b73bb2b905efd0ee4971bb7b41504688b355948c629ab,primary
@@ -168,6 +173,8 @@ grant-costs,louisiana_oversight:LA-G06,LA-G06,2,1,https://app.lla.la.gov/PublicR
 grant-costs,louisiana_oversight:LA-G06,LA-G06,2,2,https://app.lla.la.gov/PublicReports.nsf/0/5346E30AD180E61A86258C3500728859/%24FILE/00006DE3.pdf#page=18,,,,additional
 grant-costs,louisiana_oversight:LA-G06,LA-G06,2,3,https://app.lla.la.gov/PublicReports.nsf/0/0C50CB62747452EF86258DA2004AE1E5/%24FILE/00009BBA.pdf#page=12,,,,additional
 grant-costs,louisiana_oversight:LA-G06,LA-G06,2,4,https://app.lla.la.gov/PublicReports.nsf/0/0C50CB62747452EF86258DA2004AE1E5/%24FILE/00009BBA.pdf#page=13,,,,additional
+hatch-discipline,issues:hatch-discipline,hatch-discipline,0,1,https://www.osc.gov/~assets/docs/investigation-of-political-activities-by-senior-trump-administratio-136ab295.pdf,"Executive summary, Part III and conclusion. Decision authority, non-discipline and earlier referrals.",,,supplement
+hatch-discipline,issues:hatch-discipline,hatch-discipline,0,2,https://www.osc.gov/news/2021-11-09/osc-issues-hatch-act-report-documenting-violations-by-13-senior-trump-administration-officials-including-at-the-2020-republican-national-convention/,"November 9, 2021. Limits following departure.",,,supplement
 hidalgo,financial_ledger:L0001,L0001,1,1,https://public.destinyhosted.com/hidaldocs/2024/CC/20240611_5061/95633_06-11-2024_Check_Register.pdf#page=6,Hidalgo County register · PDF p. 6 · check 00604825,,,source
 iran-oil-suez-rajan,issues:iran-oil-suez-rajan,iran-oil-suez-rajan,0,1,https://www.justice.gov/nsd/case/united-states-v-empire-navigation-inc-and-suez-rajan-limited,,,,supplement
 iran-oil-suez-rajan,issues:iran-oil-suez-rajan,iran-oil-suez-rajan,0,2,https://www.justice.gov/usdoj-media/nsd/media/1328131/dl?inline=#page=1,,,,supplement
@@ -358,6 +365,12 @@ token-income,trump_activity:ACT-17,ACT-17,3,1,https://www.whitehouse.gov/wp-cont
 token-income,trump_activity:ACT-17,ACT-17,3,2,https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=867,,TRD-TrumpD,,additional
 token-income,trump_activity:ACT-17,ACT-17,3,3,https://www.whitehouse.gov/wp-content/uploads/2025/06/President-Donald-J.-Trump.pdf#page=156,,TRD-Trump24,,additional
 token-income,trump_activity:ACT-17,ACT-17,3,4,https://www.oge.gov/Web/278eGuide.nsf/Definitions#_Received,,TRD-definitions,,additional
+trump-discharge,issues:trump-discharge,trump-discharge,0,1,https://www.nycourts.gov/reporter/3dseries/2024/2024_24328.htm,Part I. Jury verdict and date.,,,supplement
+trump-discharge,issues:trump-discharge,trump-discharge,0,2,https://www.nysenate.gov/legislation/laws/PEN/175.10,"First-degree falsification, class E felony.",,,supplement
+trump-discharge,issues:trump-discharge,trump-discharge,0,3,https://www.nysd.uscourts.gov/sites/default/files/2026-08/127140240515.pdf#page=6,Procedural history only. Transfer ruling subsequently vacated.,,,supplement
+trump-discharge,issues:trump-discharge,trump-discharge,0,4,https://abcnews.com/US/trump-sentencing-transcript-listen-trumps-entire-hush-money/story?id=117563652,Closing sentencing remarks by Justice Merchan.,,,supplement
+trump-discharge,issues:trump-discharge,trump-discharge,0,5,https://www.nysenate.gov/legislation/laws/PEN/65.20,Subsection 2. Effect of unconditional discharge.,,,supplement
+trump-discharge,issues:trump-discharge,trump-discharge,0,6,https://www.courthousenews.com/wp-content/uploads/2026/11/second-circuit-order-trump-hush-money.pdf,"26-2427, docket 58.1, pp. 1–2. Leave to seek removal.",,,supplement
 uae-approvals,trump_activity:ACT-43,ACT-43,1,1,https://www.streetinsider.com/Reuters/US%2Bclose%2Bto%2Bletting%2BUAE%2Bimport%2Bmillions%2Bof%2BNvidias%2BAI%2Bchips%2C%2Bsources%2Bsay/24798542.html,Reuters May 14 report. Embassy May 15. Foreign Ministry May 16. Partner statements May 22.,TRD-Early,95bd817d5b3be7bdf81fefee25840639f6ab1098060624be6d67bbea4d587350,primary
 uae-approvals,trump_activity:ACT-43,ACT-43,1,2,https://www.uae-embassy.org/news/uae-us-presidents-attend-unveiling-phase-1-new-5gw-ai-campus-abu-dhabi,,TRD-UAE,,additional
 uae-approvals,trump_activity:ACT-43,ACT-43,1,3,https://www.mofa.gov.ae/en/MediaHub/News/2025/5/16/16-5-2025-UAE-US,,TRD-MOFA,,additional

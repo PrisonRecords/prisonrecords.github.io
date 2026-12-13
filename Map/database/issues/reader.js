@@ -21,13 +21,15 @@ for(const r of rows){
  years.set(r.item_id,Number((r.date.match(/(?:18|19|20)\d{2}/)||[])[0])||0)
 }
 for(const x of cards){
- content.set(x.issue_id,norm([x.issue_id,x.year,x.title,x.area,x.actors.join(' '),x.basis,standard(x.legal_status),standard(x.coordination),x.disposition,x.finding,x.stake,x.qualification,x.next_record, ...x.refs.map(k=>original.get(k).id),...x.topics.map(k=>alias[k]),conspiracy(x)?'conspiracy conspiratorial':'',x.issue_id.startsWith('union')?'inmate welfare commissary':'',x.area==='UAE and World Liberty'?'united arab emirates':''].join(' ')));
+ content.set(x.issue_id,norm([x.issue_id,x.year,x.title,x.area,x.actors.join(' '),x.basis,standard(x.legal_status),standard(x.coordination),x.disposition,x.outcome,x.authority,x.effect,x.finding,x.stake,x.qualification,x.next_record, ...x.refs.map(k=>original.get(k).id),...x.topics.map(k=>alias[k]),conspiracy(x)?'conspiracy conspiratorial':'',x.issue_id.startsWith('union')?'inmate welfare commissary':'',x.area==='UAE and World Liberty'?'united arab emirates':''].join(' ')));
  years.set(x.issue_id,x.year)
 }
 function options(id,first,values){
  $(id).innerHTML='<option value="">'+esc(first)+'</option>'+values.map(v=>'<option value="'+esc(v[0])+'">'+esc(v[1])+'</option>').join('')
 }
 const pairs=v=>uniq(v).sort((a,b)=>a.localeCompare(b)).map(x=>[x,x]);
+const stopped=x=>['Unconditional discharge','No discipline','Prosecution declined'].includes(x.outcome);
+options('outcome','All outcomes',[['stopped','No prosecution, discipline or sentence penalty'],['known','All assessed outcomes'],...pairs(cards.map(x=>x.outcome))]);
 options('area','All areas',pairs(cards.map(x=>x.area)));options('basis','All evidence',pairs(cards.map(x=>x.basis)));
 options('actor','All names',pairs(cards.flatMap(x=>x.actors)));
 options('legal','All statuses',pairs(cards.map(x=>x.legal_status)).map(([v,k])=>[v,neutral[k]||k]));
@@ -36,7 +38,7 @@ options('ds','All collections',Object.entries(data.groups).sort((a,b)=>a[1].loca
 $('legend').innerHTML=Object.values(data.topics).map(([n,t])=>'<div><dt>'+esc(n)+'</dt><dd>'+esc(t)+'</dd></div>').join('');
 $('coverage').textContent=fmt(nc)+' reviewed cards link '+fmt(data.coverage.records_on_cards)+' different database records. All claim rows, evidence questions and ledger entries remain searchable alongside map records cited on cards. Other map material stays in the full database.';
 $('nc').textContent=fmt(nc);$('nr').textContent=fmt(rows.length);
-const fields=['area','basis','actor','legal','coord'],rawFields=['ds','cover','kind'],all=[...fields,...rawFields,'sort'];
+const fields=['outcome','area','basis','actor','legal','coord'],rawFields=['ds','cover','kind'],all=[...fields,...rawFields,'sort'];
 let raw=false,active='',pinned='',filters=[],limit=45,hits=[],listMode=false,timer;
 const mobile=()=>matchMedia('(max-width:745px)').matches;
 const tagsOrder=['crime','conflict','benefit','coordination','conspiracy','money','reporting','oversight','power','harm'];
@@ -76,7 +78,7 @@ function matches(){
    if(opt.ds&&opt.ds!==x.dataset)return false;
    if(opt.kind&&opt.kind!==({'financial_ledger':'financial','evidence_questions':'questions','map_relationships':'relationships','map_nodes':'nodes'}[x.dataset]||'claims'))return false;
    if(opt.cover&&(opt.cover==='linked')!==links.has(x.item_id))return false
-  }else if((opt.area&&opt.area!==x.area)||(opt.basis&&opt.basis!==x.basis)||(opt.actor&&!x.actors.includes(opt.actor))||(opt.legal&&opt.legal!==x.legal_status)||(opt.coord&&opt.coord!==x.coordination)) return false;
+  }else if((opt.outcome && !(opt.outcome==='stopped'?stopped(x):opt.outcome==='known'?x.outcome!=='Not assessed':opt.outcome===x.outcome))||(opt.area&&opt.area!==x.area)||(opt.basis&&opt.basis!==x.basis)||(opt.actor&&!x.actors.includes(opt.actor))||(opt.legal&&opt.legal!==x.legal_status)||(opt.coord&&opt.coord!==x.coordination)) return false;
   return terms.every(t=>content.get(uid(x)).includes(t))
  });
  if(!raw){
@@ -119,11 +121,11 @@ function action(x){
 function card(x){
  const name=x.actors.map(y=>'<button class="who" data-actor="'+esc(y)+'">'+esc(y)+'</button>').join(' · ');
  const related=cards.filter(t=>t.issue_id!==x.issue_id&&(t.group_id===x.group_id||t.refs.some(i=>x.refs.includes(i))));
- const blocks=[['Legal status',x.legal_status==='Criminal charge'?'Criminal charge · '+x.disposition:(x.disposition||standard(x.legal_status))],['Connection',standard(x.coordination)]].filter(z=>z[1]);
+ const blocks=[['Legal status',x.legal_status==='Criminal charge'?'Criminal charge · '+x.disposition:(x.disposition||standard(x.legal_status))],['Outcome',x.outcome==='Not assessed'?'':x.outcome],['Connection',standard(x.coordination)]].filter(z=>z[1]);
  return '<article data-key="'+x.issue_id+'"><div class="kicker">'+esc(x.area)+' &nbsp; / &nbsp; '+x.year+' &nbsp; / &nbsp; '+esc(x.basis)+'</div><h2>'+esc(x.title)+'</h2>'+
  (blocks.length?'<div class="posture">'+blocks.map(z=>'<div><b>'+z[0]+'</b>'+esc(z[1])+'</div>').join('')+'</div>':'')+
  '<p class="fact">'+esc(x.finding)+'</p><p class="by">'+name+'</p>'+
- dl([['At stake',x.stake],['What this leaves open',x.qualification],['Next record',x.next_record]])+
+ dl([['What happened next',x.effect],['Decision maker or record',x.authority],['At stake',x.stake],['What this leaves open',x.qualification],['Next record',x.next_record]])+
  '<div class="tags">'+topics(x).map(topicButton).join(' · ')+'</div>'+action(x)+cite(x)+
  (related.length?'<div class="related"><strong>Read alongside</strong>'+related.map(v=>peek(v.issue_id,v.title)).join('')+'</div>':'')+
  '<p class="outside">Reviewed '+x.reviewed_on+' · '+esc(x.issue_id)+'</p></article>'
@@ -157,6 +159,8 @@ function draw(save=true,push=false){
  $('cases').setAttribute('aria-pressed',!raw);$('records').setAttribute('aria-pressed',raw);
  hits=matches();if(!hits.some(x=>uid(x)===active))active=hits.length?uid(hits[0]):'';
  $('hits').textContent=fmt(hits.length)+' of '+fmt(raw?rows.length:nc)+(raw?' records':' cards')+(filters.length>1&&!raw?' · all selected topics':'');
+ $('outcomeNote').hidden=raw||!$('outcome').value;
+ $('outcomeNote').textContent=$('outcome').value==='stopped'?'These records explicitly document a decision against prosecution, a failure to discipline, or a conviction without prison, fine or probation. Check each card for other consequences.':$('outcome').value==='Not assessed'?'An unassessed outcome says nothing about whether anyone was punished.':'The outcome covers the named decision only. Read the card for other consequences.';
  $('desk').hidden=!hits.length;$('empty').hidden=!!hits.length;$('export').disabled=!hits.length;
  list();show();if(save)storeURL(push)
 }
@@ -171,12 +175,12 @@ async function copy(t){
  catch(e){const d=$('manual');d.querySelector('textarea').value=t;d.showModal();d.querySelector('textarea').select()}
 }
 function brief(x){
- const parts=isCase(x)?[x.title,x.disposition||standard(x.legal_status)||x.basis,x.finding,x.stake,x.qualification,'Next check — '+x.next_record]:[x.title,x.date,x.fact,x.limit,x.next_record];
+ const parts=isCase(x)?[x.title,x.disposition||standard(x.legal_status)||x.basis,x.finding,x.effect,x.stake,x.qualification,'Next check — '+x.next_record]:[x.title,x.date,x.fact,x.limit,x.next_record];
  const base=shortLink(x),u=sourceIDs(x).map(i=>sources[i].url).find(u=>u.length<285)||'';
  let v=parts.filter(Boolean).join('\n\n');return clip(v,1960-base.length-u.length)+'\n\n'+base+(u?'\n'+u:'')
 }
 function download(){
- const records=hits.map(x=>isCase(x)?{id:x.issue_id,year:x.year,area:x.area,title:x.title,topics:topics(x).join(' | '),basis:x.basis,legal_status:x.legal_status,coordination:x.coordination,disposition:x.disposition,actors:x.actors.join(' | '),finding:x.finding,stake:x.stake,qualification:x.qualification,next_record:x.next_record,records:x.refs.join(' | '),link:shortLink(x),sources:uniq(sourceIDs(x).map(i=>sources[i].url)).join(' | ')}:{id:x.item_id,title:x.title,period:x.date,status:x.source_status,detail:x.fact,scope:x.limit,next_record:x.next_record||'',cards:(links.get(x.item_id)||[]).join(' | '),link:shortLink(x),sources:x.sources.map(i=>sources[i].url).join(' | ')});
+ const records=hits.map(x=>isCase(x)?{id:x.issue_id,year:x.year,area:x.area,title:x.title,topics:topics(x).join(' | '),basis:x.basis,legal_status:x.legal_status,outcome:x.outcome,authority:x.authority,effect:x.effect,coordination:x.coordination,disposition:x.disposition,actors:x.actors.join(' | '),finding:x.finding,stake:x.stake,qualification:x.qualification,next_record:x.next_record,records:x.refs.join(' | '),link:shortLink(x),sources:uniq(sourceIDs(x).map(i=>sources[i].url)).join(' | ')}:{id:x.item_id,title:x.title,period:x.date,status:x.source_status,detail:x.fact,scope:x.limit,next_record:x.next_record||'',cards:(links.get(x.item_id)||[]).join(' | '),link:shortLink(x),sources:x.sources.map(i=>sources[i].url).join(' | ')});
  const cell=v=>{let t=String(v);if(/^\s*[=+\-@]/.test(t))t="'"+t;return '"'+t.replaceAll('"','""')+'"'};
  const csv=[Object.keys(records[0]),...records.map(x=>Object.values(x))].map(a=>a.map(cell).join(',')).join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download='PrisonRecords-'+(raw?'records':'issues')+'-'+hits.length+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)

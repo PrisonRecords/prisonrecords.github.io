@@ -84,7 +84,7 @@ def compile_index(conn):
   v['url']=BASE+'#case='+key
  assert set(original)==set(r['issue_id']for r in cards)
  counts=Counter(v['dataset']for v in records.values())
- return dict(schema='1.0',base=BASE,topics=TOPICS,groups={k:GROUPS.get(k,k.replace('_',' '))for k in counts},
+ return dict(schema='1.1',base=BASE,topics=TOPICS,groups={k:GROUPS.get(k,k.replace('_',' '))for k in counts},
   coverage=dict(cards=len(cards),records=len(records),records_on_cards=len(targets),datasets=counts),
   cards=cards,records=list(records.values()),sources=sourcepool)
 def main():

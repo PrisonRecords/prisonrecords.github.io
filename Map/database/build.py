@@ -27,7 +27,7 @@ import tempfile
 from urllib.parse import urldefrag
 
 
-SCHEMA_VERSION = "1.2"
+SCHEMA_VERSION = "1.3"
 INPUTS = (
     ('trump_activity', 'Map/financial-history/trump-disclosures/claims.csv', 'Trump reported trades and business changes', 'claims', True),
     ('trump_activity_captures', 'Map/financial-history/trump-disclosures/source-captures.csv', 'Trump activity source register', 'captures', True),
@@ -139,7 +139,8 @@ CREATE TABLE issue_cards (
  group_id TEXT NOT NULL, year INTEGER NOT NULL, area TEXT NOT NULL, basis TEXT NOT NULL,
  legal_status TEXT NOT NULL, coordination TEXT NOT NULL, title TEXT NOT NULL,
  finding TEXT NOT NULL, stake TEXT NOT NULL, qualification TEXT NOT NULL,
- next_record TEXT NOT NULL, disposition TEXT NOT NULL, reviewed_on TEXT NOT NULL
+ next_record TEXT NOT NULL, disposition TEXT NOT NULL, reviewed_on TEXT NOT NULL,
+ outcome TEXT NOT NULL, authority TEXT NOT NULL, effect TEXT NOT NULL
 );
 CREATE TABLE issue_topics (
  issue_id TEXT NOT NULL REFERENCES issue_cards(issue_id), topic TEXT NOT NULL,
@@ -376,11 +377,11 @@ def import_issue(db, item_id, row):
         check(len(seq) == len(set(seq)) and all(z.strip() for z in seq), "duplicate or blank "+name)
     check(bool(actors and tags) and set(tags) <= {"crime","conflict","benefit","coordination","money",
           "reporting","oversight","harm","power"}, "invalid classification")
-    check(row["basis"] in {"Record","Court record","Audit","Comparison","Counterevidence","Allegation",
+    check(row["basis"] in {"Record","Court record","Agency finding","Audit","Comparison","Counterevidence","Allegation",
           "Disputed account","Admission","Calculation"}, "basis")
     crim = {"Criminal charge","Guilty plea","Conviction","Mixed verdict","Plea and clemency",
             "Non-prosecution","Deferred prosecution","Acquittal","Criminal dismissal","Conviction vacated"}
-    other = {"None","Civil complaint","Civil settlement","Civil ruling","Judgment vacated","Administrative action",
+    other = {"None","Prosecution declined","Civil complaint","Civil settlement","Civil ruling","Judgment vacated","Administrative action",
              "Audit finding","Civil dismissal"}
     status = row["legal_status"]
     check(status in crim|other and (("crime" in tags)==(status in crim)), "criminal scope needs a matching procedural status")
@@ -393,9 +394,21 @@ def import_issue(db, item_id, row):
               "Conspiracy verdict":{"Mixed verdict","Conviction"}, "Civil verdict vacated":{"Judgment vacated"}}
     check(coord not in needed or status in needed[coord], "inconsistent conspiracy status")
     check(len(row["finding"])<=360 and len(row["title"])<=110, "split into shorter records")
-    db.execute("INSERT INTO issue_cards VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+    result = row["outcome"]
+    valid = {"Not assessed","Unconditional discharge","Prosecution declined","No discipline","No added civil fine","Fee relief","Fee paid","Prison sentence","Mixed outcomes","Final outcome unverified","Sentence unverified","Financial sanction","Civil settlement","Judgment vacated","Clemency with obligations"}
+    check(result in valid, "unknown outcome")
+    check(all(bool(row[k].strip())==(result!="Not assessed") for k in ("authority","effect")), "supply source or decision maker and consequence together")
+    rules = {"Unconditional discharge":{"Conviction"},"Prosecution declined":{"Prosecution declined"},
+        "No discipline":{"Administrative action"},"No added civil fine":{"Administrative action"},
+        "Fee relief":{"Administrative action"},"Prison sentence":{"Conviction","Guilty plea","Mixed verdict"},
+        "Judgment vacated":{"Judgment vacated"},"Civil settlement":{"Civil settlement"},
+        "Clemency with obligations":{"Plea and clemency"}}
+    check(result not in rules or status in rules[result], "incompatible outcome and status")
+    if result in {"Prosecution declined","Unconditional discharge","No discipline"}:
+        check(row["basis"] in {"Court record","Agency finding"}, "outcome requires an express finding")
+    db.execute("INSERT INTO issue_cards VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
       (key,item_id,row["group_id"],int(row["year"]),row["area"],row["basis"],status,coord,row["title"],
-       row["finding"],row["stake"],row["qualification"],row["next_record"],row["disposition"],row["reviewed_on"]))
+       row["finding"],row["stake"],row["qualification"],row["next_record"],row["disposition"],row["reviewed_on"],result,row["authority"],row["effect"]))
     db.executemany("INSERT INTO issue_actors VALUES(?,?)", [(key,x) for x in actors])
     db.executemany("INSERT INTO issue_topics VALUES(?,?)", [(key,x) for x in tags])
     for pos, target in enumerate(links,1):

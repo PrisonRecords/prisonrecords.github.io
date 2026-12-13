@@ -29,7 +29,7 @@ Claim amounts retain an explicit `unit` in both `claims` and `claims_with_receip
 
 ## Issue filters
 
-The issue_index view combines brief findings with their topics, actors, legal status and next evidence check. Use issue_evidence to recover original citations. The records_without_issue view lists unreviewed claim, question and ledger records. [Card guide](issues/README.md)
+The issue_index view combines brief findings with their topics, actors, legal status and next evidence check. The outcome, authority and effect fields identify the decision after a finding and any other consequences. [Review decisions against prosecution or punishment](issues/#outcome=stopped). Use issue_evidence to recover original citations. The records_without_issue view lists unreviewed claim, question and ledger records. [Card guide](issues/README.md)
 
 ## Rebuild
 
@@ -60,8 +60,8 @@ Each build checks database integrity, foreign keys, endpoint references, importe
 | Financial entries | 4,887 |
 | Source-located claims | 2,193 |
 | Evidence questions | 57 |
-| Citation occurrences | 40,696 |
-| Reviewed issue cards | 61 |
+| Citation occurrences | 40,709 |
+| Reviewed issue cards | 65 |
 | Links from cards to records | 151 |
 | Source-capture records | 920 |
 

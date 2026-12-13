@@ -1,4 +1,18 @@
 issue_id,topic,label
+bop-mortgage,benefit,Private benefit
+bop-mortgage,conflict,Conflicts of interest
+bop-mortgage,money,Money flows
+bop-mortgage,oversight,Oversight
+bop-mortgage,power,Use of authority
+bop-mortgage,reporting,Disclosures and discrepancies
+trump-discharge,crime,Criminal cases
+trump-discharge,reporting,Disclosures and discrepancies
+hatch-discipline,oversight,Oversight
+hatch-discipline,power,Use of authority
+doj-client,conflict,Conflicts of interest
+doj-client,oversight,Oversight
+doj-client,power,Use of authority
+doj-client,reporting,Disclosures and discrepancies
 uae-directors,benefit,Private benefit
 uae-directors,conflict,Conflicts of interest
 uae-directors,coordination,Coordination

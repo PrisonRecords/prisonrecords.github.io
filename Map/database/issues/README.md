@@ -2,7 +2,11 @@
 
 [Open the index](https://prisonrecords.github.io/Map/database/issues/) · [Offline copy](https://prisonrecords.github.io/Map/database/issues/issues.zip) · [Public database](https://prisonrecords.github.io/Map/database/)
 
-Start with a question. Select **Criminal cases** and **Conspiracy** together to find the intersection. Change the legal status to **Guilty plea** to exclude charges and civil outcomes. Search by name or use the person selector for an exact match. **Keep this one** holds one card while you open another. **Copy brief** keeps the limits and a source link with the finding. **Copy view** preserves filters and the comparison.
+[Show decisions against punishment](https://prisonrecords.github.io/Map/database/issues/#outcome=stopped) · [Compare two prosecution decisions](https://prisonrecords.github.io/Map/database/issues/#case=bop-mortgage&compare=doj-client)
+
+**Outcome** tracks the decision after a finding. The first shortcut includes a conviction with an unconditional discharge, an express decision against criminal prosecution after an investigative finding, or a documented failure to discipline. Read **What happened next** for employment consequences and other measures. Agency findings apply their own standards. The criminal cases filter retains its narrower scope. A waiver, a missing sentence, an unanswered request and a case with no outcome review are separate from this shortcut.
+
+Start with a question. Select **Criminal cases** and **Conspiracy** together to find the intersection. Change the legal status to **Guilty plea** to exclude charges and civil outcomes. Search by name or use the person selector for an exact match. **Compare** holds one card while you open another. **Copy brief** keeps the limits and a source link with the finding. **Copy view** preserves filters and the comparison.
 
 Try [Catahoula’s two separate cases](https://prisonrecords.github.io/Map/database/issues/#case=catahoula-indictment&compare=catahoula-plea) or [Union Parish’s welfare vote](https://prisonrecords.github.io/Map/database/issues/#case=union-welfare).
 
@@ -16,6 +20,7 @@ One card covers one event or one test of a claim. A related event may need a sep
 | Basis | The kind of evidence or reasoning behind the finding. |
 | Legal status | The action that occurred, if assessed. Read the disposition for different outcomes on different counts or for different parties. |
 | Coordination | The strongest specific connection described on the card. A shared board, an outreach attempt, a charge and a plea each have their own values. |
+| Outcome, authority and effect | Record the stage, decision maker or source, and all known consequences. Use Not assessed with empty authority and effect until reviewed. A declination requires affirmative documentation. |
 | At stake | The documented or possible benefit, harm or institutional interest. |
 | Qualification | A limit, correction, opposing account or alternative explanation. |
 | Next record | The particular document or comparison that could resolve a gap. |
