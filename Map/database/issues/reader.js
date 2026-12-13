@@ -14,7 +14,7 @@ function sourceIDs(x){return isCase(x)?uniq([...x.sources,...x.refs.flatMap(id=>
 function recordsOf(x){return x.refs.map(id=>original.get(id))}
 for(const x of cards)for(const rid of x.refs){if(!links.has(rid))links.set(rid,[]);links.get(rid).push(x.issue_id)}
 function standard(s){return s&&s!=='None'?s:''}
-function posture(x){return isCase(x)?(standard(x.legal_status)||x.basis):x.source_status}
+function posture(x){return isCase(x)?(x.outcome==='Not assessed'?standard(x.legal_status)||x.basis:x.outcome):x.source_status}
 const content=new Map(),years=new Map();
 for(const r of rows){
  content.set(r.item_id,norm([r.item_id,r.title,r.who,r.fact,r.date,r.limit,r.next_record,r.label,r.source_status,data.groups[r.dataset],...r.sources.map(i=>sources[i].locator)].join(' ')));
@@ -29,7 +29,16 @@ function options(id,first,values){
 }
 const pairs=v=>uniq(v).sort((a,b)=>a.localeCompare(b)).map(x=>[x,x]);
 const stopped=x=>['Unconditional discharge','No discipline','Prosecution declined'].includes(x.outcome);
-options('outcome','All outcomes',[['stopped','No prosecution, discipline or sentence penalty'],['known','All assessed outcomes'],...pairs(cards.map(x=>x.outcome))]);
+const groups={
+ stopped:['Punishment withheld','An express decision against prosecution, a documented failure to discipline or a conviction without a sentence penalty. The cards identify other consequences.',stopped],
+ response:['Institutional response','These cards trace what an institution did after a ruling or audit. A change in procedure, a takeover or a closed recommendation does not establish repayment or punishment.',x=>['Recommendation closed','Correction reported','Recommendations open','Contract action','No recommendations','Institutional remedy','State takeover'].includes(x.outcome)],
+ scrutiny:['Review or complaint','Includes requests, referrals, investigations and civil complaints. Two cards can concern the same proceeding. None of these steps establishes guilt.',x=>['Oversight requested','Review referred','Review initiated','Complaint filed'].includes(x.outcome)],
+ sanctions:['Prison or financial penalty','A sentence or financial sanction was imposed. Read each card to distinguish an order from actual payment or time served.',x=>['Prison sentence','Financial sanction','Financial sanction paid'].includes(x.outcome)],
+ unresolved:['Unresolved accounting','These records document an amount without resolving the counterpart, reconciliation or final recipient.',x=>x.outcome==='Accounting unresolved']
+};
+const matchOutcome=(x,k)=>Object.hasOwn(groups,k)?groups[k][2](x):k==='known'?x.outcome!=='Not assessed':k===x.outcome;
+options('outcome','All outcomes',[...Object.entries(groups).map(([k,[title]])=>[k,title]),['known','All assessed outcomes'],...pairs(cards.map(x=>x.outcome))]);
+$('shortcuts').innerHTML=Object.entries(groups).map(([k,[title]])=>'<button data-out="'+k+'">'+esc(title)+' <b>'+fmt(cards.filter(x=>matchOutcome(x,k)).length)+'</b></button>').join('');
 options('area','All areas',pairs(cards.map(x=>x.area)));options('basis','All evidence',pairs(cards.map(x=>x.basis)));
 options('actor','All names',pairs(cards.flatMap(x=>x.actors)));
 options('legal','All statuses',pairs(cards.map(x=>x.legal_status)).map(([v,k])=>[v,neutral[k]||k]));
@@ -78,7 +87,7 @@ function matches(){
    if(opt.ds&&opt.ds!==x.dataset)return false;
    if(opt.kind&&opt.kind!==({'financial_ledger':'financial','evidence_questions':'questions','map_relationships':'relationships','map_nodes':'nodes'}[x.dataset]||'claims'))return false;
    if(opt.cover&&(opt.cover==='linked')!==links.has(x.item_id))return false
-  }else if((opt.outcome && !(opt.outcome==='stopped'?stopped(x):opt.outcome==='known'?x.outcome!=='Not assessed':opt.outcome===x.outcome))||(opt.area&&opt.area!==x.area)||(opt.basis&&opt.basis!==x.basis)||(opt.actor&&!x.actors.includes(opt.actor))||(opt.legal&&opt.legal!==x.legal_status)||(opt.coord&&opt.coord!==x.coordination)) return false;
+  }else if((opt.outcome && !(matchOutcome(x,opt.outcome)))||(opt.area&&opt.area!==x.area)||(opt.basis&&opt.basis!==x.basis)||(opt.actor&&!x.actors.includes(opt.actor))||(opt.legal&&opt.legal!==x.legal_status)||(opt.coord&&opt.coord!==x.coordination)) return false;
   return terms.every(t=>content.get(uid(x)).includes(t))
  });
  if(!raw){
@@ -155,12 +164,14 @@ function show(){
  }
 }
 function draw(save=true,push=false){
+ $('shortcuts').hidden=raw;
+ document.querySelectorAll('[data-out]').forEach(b=>b.setAttribute('aria-pressed',String($('outcome').value===b.dataset.out)));
  $('rawFilters').hidden=!raw;$('cardFilters').hidden=raw;$('topicList').hidden=raw;
  $('cases').setAttribute('aria-pressed',!raw);$('records').setAttribute('aria-pressed',raw);
  hits=matches();if(!hits.some(x=>uid(x)===active))active=hits.length?uid(hits[0]):'';
  $('hits').textContent=fmt(hits.length)+' of '+fmt(raw?rows.length:nc)+(raw?' records':' cards')+(filters.length>1&&!raw?' · all selected topics':'');
  $('outcomeNote').hidden=raw||!$('outcome').value;
- $('outcomeNote').textContent=$('outcome').value==='stopped'?'These records explicitly document a decision against prosecution, a failure to discipline, or a conviction without prison, fine or probation. Check each card for other consequences.':$('outcome').value==='Not assessed'?'An unassessed outcome says nothing about whether anyone was punished.':'The outcome covers the named decision only. Read the card for other consequences.';
+ $('outcomeNote').textContent=groups[$('outcome').value]?.[1]||($('outcome').value==='Not assessed'?'An unassessed outcome says nothing about whether anyone was punished.':'The outcome covers the named decision only. Check the card for other consequences.');
  $('desk').hidden=!hits.length;$('empty').hidden=!!hits.length;$('export').disabled=!hits.length;
  list();show();if(save)storeURL(push)
 }
@@ -188,6 +199,7 @@ function download(){
 $('q').oninput=changed;all.forEach(k=>$(k).onchange=()=>{if(k==='sort'){listMode=mobile();active='';limit=45;draw()}else changed()});
 document.addEventListener('click',e=>{
  const t=e.target.closest('button');if(!t)return;let d=t.dataset,id=t.id;
+ if(d.out){$('outcome').value=$('outcome').value===d.out?'':d.out;changed();return}
  if(d.tag){filters=filters.includes(d.tag)?filters.filter(k=>k!==d.tag):[...filters,d.tag];changed();return}
  if(d.select){choose(d.select);return}
  if(d.go){choose(d.go,true);return}

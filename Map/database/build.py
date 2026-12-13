@@ -395,7 +395,7 @@ def import_issue(db, item_id, row):
     check(coord not in needed or status in needed[coord], "inconsistent conspiracy status")
     check(len(row["finding"])<=360 and len(row["title"])<=110, "split into shorter records")
     result = row["outcome"]
-    valid = {"Not assessed","Unconditional discharge","Prosecution declined","No discipline","No added civil fine","Fee relief","Fee paid","Prison sentence","Mixed outcomes","Final outcome unverified","Sentence unverified","Financial sanction","Civil settlement","Judgment vacated","Clemency with obligations"}
+    valid = ['Accounting unresolved', 'Civil settlement', 'Clemency with obligations', 'Complaint filed', 'Conditional approval', 'Contract action', 'Contract decision', 'Contract terms', 'Correction reported', 'Disclosure amended', 'Disclosure only', 'Fee paid', 'Fee relief', 'Final outcome unverified', 'Financial sanction', 'Financial sanction paid', 'Institutional remedy', 'Institutional transfer', 'Judgment vacated', 'Limited waiver', 'Mixed outcomes', 'No added civil fine', 'No discipline', 'No recommendations', 'Not assessed', 'Oversight requested', 'Ownership documented', 'Prison sentence', 'Prosecution declined', 'Recommendation closed', 'Recommendations open', 'Reconciled', 'Recusal documented', 'Regulatory authorization', 'Review initiated', 'Review referred', 'Rule adopted', 'Sentence unverified', 'Spending authorized', 'State takeover', 'Transaction documented', 'Unconditional discharge', 'Withholding upheld']
     check(result in valid, "unknown outcome")
     check(all(bool(row[k].strip())==(result!="Not assessed") for k in ("authority","effect")), "supply source or decision maker and consequence together")
     rules = {"Unconditional discharge":{"Conviction"},"Prosecution declined":{"Prosecution declined"},
@@ -403,6 +403,11 @@ def import_issue(db, item_id, row):
         "Fee relief":{"Administrative action"},"Prison sentence":{"Conviction","Guilty plea","Mixed verdict"},
         "Judgment vacated":{"Judgment vacated"},"Civil settlement":{"Civil settlement"},
         "Clemency with obligations":{"Plea and clemency"}}
+    rules.update({"Financial sanction paid":{"Guilty plea","Conviction","Mixed verdict"},
+                  "Institutional remedy":{"Civil ruling"},"Withholding upheld":{"Civil ruling"},
+                  "Complaint filed":{"Civil complaint"},"No recommendations":{"Audit finding"},
+                  "Recommendations open":{"Audit finding"},"Recommendation closed":{"Audit finding"},
+                  "Correction reported":{"Audit finding"}})
     check(result not in rules or status in rules[result], "incompatible outcome and status")
     if result in {"Prosecution declined","Unconditional discharge","No discipline"}:
         check(row["basis"] in {"Court record","Agency finding"}, "outcome requires an express finding")

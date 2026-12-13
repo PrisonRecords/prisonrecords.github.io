@@ -4,6 +4,10 @@
 
 [Show decisions against punishment](https://prisonrecords.github.io/Map/database/issues/#outcome=stopped) · [Compare two prosecution decisions](https://prisonrecords.github.io/Map/database/issues/#case=bop-mortgage&compare=doj-client)
 
+[Institutional responses](https://prisonrecords.github.io/Map/database/issues/#outcome=response) · [Review requests and complaints](https://prisonrecords.github.io/Map/database/issues/#outcome=scrutiny) · [Prison and financial sanctions](https://prisonrecords.github.io/Map/database/issues/#outcome=sanctions) · [Unresolved accounting](https://prisonrecords.github.io/Map/database/issues/#outcome=unresolved)
+
+All 65 cards have an outcome assessment as of December 12, 2026. Some concern only a disclosure or a business transaction. Some proceedings are still unresolved. The shortcuts show totals for selected kinds of outcomes and do not exhaust the menu. A count of cards is distinct from the number of cases or people. Two questions refer to the same Greenberg complaint, for example. Original record coverage is shown separately in the reader.
+
 **Outcome** tracks the decision after a finding. The first shortcut includes a conviction with an unconditional discharge, an express decision against criminal prosecution after an investigative finding, or a documented failure to discipline. Read **What happened next** for employment consequences and other measures. Agency findings apply their own standards. The criminal cases filter retains its narrower scope. A waiver, a missing sentence, an unanswered request and a case with no outcome review are separate from this shortcut.
 
 Start with a question. Select **Criminal cases** and **Conspiracy** together to find the intersection. Change the legal status to **Guilty plea** to exclude charges and civil outcomes. Search by name or use the person selector for an exact match. **Compare** holds one card while you open another. **Copy brief** keeps the limits and a source link with the finding. **Copy view** preserves filters and the comparison.

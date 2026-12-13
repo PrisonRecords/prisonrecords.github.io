@@ -60,9 +60,9 @@ Each build checks database integrity, foreign keys, endpoint references, importe
 | Financial entries | 4,887 |
 | Source-located claims | 2,193 |
 | Evidence questions | 57 |
-| Citation occurrences | 40,709 |
+| Citation occurrences | 40,738 |
 | Reviewed issue cards | 65 |
-| Links from cards to records | 151 |
+| Links from cards to records | 189 |
 | Source-capture records | 920 |
 
 [Input hashes and build checks](build-manifest.json) · [Example SQL queries](queries.sql)

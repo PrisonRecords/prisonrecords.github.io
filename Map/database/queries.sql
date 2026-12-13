@@ -75,3 +75,8 @@ FROM records_without_issue GROUP BY dataset_id ORDER BY rows_without_card DESC;
 -- Affirmative decisions at a particular stage. Read other consequences in effect.
 SELECT issue_id,title,legal_status,outcome,authority,effect,qualification FROM issue_index
 WHERE outcome IN ('Unconditional discharge','No discipline','Prosecution declined') ORDER BY outcome,year;
+
+-- An agency response can change an institution without demonstrating personal punishment or collection.
+SELECT title, outcome, authority, effect, next_record FROM issue_index
+WHERE outcome IN ('Recommendation closed','Correction reported','Recommendations open','Contract action','No recommendations','Institutional remedy','State takeover')
+ORDER BY outcome, year;
