@@ -29,6 +29,8 @@ Claim amounts retain an explicit `unit` in both `claims` and `claims_with_receip
 
 ## Issue filters
 
+[Current priorities](issues/#outcome=priorities) · [Air Force obligations](issues/tandem-actions.csv) · [Catahoula fund checks](issues/catahoula-control.csv)
+
 [Follow the money](issues/#outcome=follow) or query issue_schedule for dated entries, source links and limits.
 
 The issue_index view combines brief findings with their topics, actors, legal status and next evidence check. The outcome, authority and effect fields identify the decision after a finding and any other consequences. [Review decisions against prosecution or punishment](issues/#outcome=stopped). Use issue_evidence to recover original citations. The records_without_issue view lists unreviewed claim, question and ledger records. [Card guide](issues/README.md)
@@ -62,9 +64,9 @@ Each build checks database integrity, foreign keys, endpoint references, importe
 | Financial entries | 4,887 |
 | Source-located claims | 2,193 |
 | Evidence questions | 57 |
-| Citation occurrences | 40,811 |
-| Reviewed issue cards | 74 |
-| Links from cards to records | 191 |
+| Citation occurrences | 40,886 |
+| Reviewed issue cards | 89 |
+| Links from cards to records | 238 |
 | Source-capture records | 920 |
 
 [Input hashes and build checks](build-manifest.json) · [Example SQL queries](queries.sql)

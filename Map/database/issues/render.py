@@ -108,7 +108,7 @@ def main():
  files={'index.html':html.encode(),'catalog.json':data.encode(),'schedules.csv':table(steps),'evidence.csv':table([dict(q)for q in refs]),
  'topics.csv':table([dict(issue_id=v['issue_id'],topic=k,label=TOPICS[k][0])for v in out['cards']for k in v['topics']]),
  'actors.csv':table([dict(issue_id=v['issue_id'],actor=a)for v in out['cards']for a in v['actors']])}
- included={**files,'cards.csv':(HERE/'cards.csv').read_bytes(),'README.md':(HERE/'README.md').read_bytes()}
+ included={**{k:(HERE/k).read_bytes() for k in ('tandem-actions.csv','catahoula-control.csv')},**files,'cards.csv':(HERE/'cards.csv').read_bytes(),'README.md':(HERE/'README.md').read_bytes()}
  included['SHA256SUMS.txt']=''.join(hashed(b)+'  '+k+'\n'for k,b in sorted(included.items())).encode()
  z=io.BytesIO()
  with zipfile.ZipFile(z,'w')as f:

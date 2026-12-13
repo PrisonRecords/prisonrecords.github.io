@@ -2,6 +2,16 @@
 
 [Open the index](https://prisonrecords.github.io/Map/database/issues/) · [Offline copy](https://prisonrecords.github.io/Map/database/issues/issues.zip) · [Public database](https://prisonrecords.github.io/Map/database/)
 
+## Current priorities
+
+[Open the 32 selected cards](https://prisonrecords.github.io/Map/database/issues/#outcome=priorities)
+
+- [Follow the three federal orders](https://prisonrecords.github.io/Map/database/issues/#case=tandem-orders&compare=powerus-bridge) from the $90 million ceiling to $83,249,705 committed. [Seven actions](tandem-actions.csv) include zero-dollar modifications. The agency left outlays blank. The Series IV loan was repaid before these orders.
+- [Separate the three American Ventures series](https://prisonrecords.github.io/Map/database/issues/#case=american-ventures&compare=dominari-roles) and [check the operating company’s revenue note](https://prisonrecords.github.io/Map/database/issues/#case=powerus-revenue). An investment manager’s owners and an investment series’ participants have different rights.
+- [Check the December and January requests](https://prisonrecords.github.io/Map/database/issues/#case=nvidia-requests&compare=nvidia-pay) against the compensation decisions and subsequent replies.
+- [Compare the Iraq judgment and payment with the Iran budget disclosures](https://prisonrecords.github.io/Map/database/issues/#case=iraq-kbr-fee&compare=iran-costs). The former identifies a subcontractor and a payment. The latter requires a contract-level match.
+- [Compare all Catahoula funds](https://prisonrecords.github.io/Map/database/issues/#case=catahoula-control&compare=catahoula-open) across [22 same-date tests](catahoula-control.csv). The blank carry field means no earlier comparable column. [State housing payments and campaign donors](https://prisonrecords.github.io/Map/database/issues/#case=catahoula-housing&compare=sheriff-donors) are separate records.
+
 ## After the finding
 
 [Open the 17 follow-up cards](https://prisonrecords.github.io/Map/database/issues/#outcome=follow) · [Download the tables](https://prisonrecords.github.io/Map/database/issues/schedules.csv)
@@ -17,7 +27,7 @@ Rows in schedules.csv include different accounting bases. Read the scope and sou
 
 [Institutional responses](https://prisonrecords.github.io/Map/database/issues/#outcome=response) · [Review requests and complaints](https://prisonrecords.github.io/Map/database/issues/#outcome=scrutiny) · [Prison and financial sanctions](https://prisonrecords.github.io/Map/database/issues/#outcome=sanctions) · [Unresolved accounting](https://prisonrecords.github.io/Map/database/issues/#outcome=unresolved)
 
-All 74 cards have an outcome assessment as of December 12, 2026. Some concern only a disclosure or a business transaction. Some proceedings are still unresolved. The shortcuts show totals for selected kinds of outcomes and do not exhaust the menu. A count of cards is distinct from the number of cases or people. Two questions refer to the same Greenberg complaint, for example. Original record coverage is shown separately in the reader.
+All 89 cards have an outcome assessment as of December 12, 2026. Some concern only a disclosure or a business transaction. Some proceedings are still unresolved. The shortcuts show totals for selected kinds of outcomes and do not exhaust the menu. A count of cards is distinct from the number of cases or people. Two questions refer to the same Greenberg complaint, for example. Original record coverage is shown separately in the reader.
 
 **Outcome** tracks the decision after a finding. The first shortcut includes a conviction with an unconditional discharge, an express decision against criminal prosecution after an investigative finding, or a documented failure to discipline. Read **What happened next** for employment consequences and other measures. Agency findings apply their own standards. The criminal cases filter retains its narrower scope. A waiver, a missing sentence, an unanswered request and a case with no outcome review are separate from this shortcut.
 

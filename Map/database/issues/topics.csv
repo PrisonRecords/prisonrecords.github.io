@@ -1,4 +1,50 @@
 issue_id,topic,label
+tandem-orders,benefit,Private benefit
+tandem-orders,money,Money flows
+tandem-orders,oversight,Oversight
+powerus-bridge,benefit,Private benefit
+powerus-bridge,money,Money flows
+dominari-roles,benefit,Private benefit
+dominari-roles,conflict,Conflicts of interest
+dominari-roles,money,Money flows
+powerus-revenue,money,Money flows
+powerus-revenue,oversight,Oversight
+powerus-revenue,reporting,Disclosures and discrepancies
+american-ventures,benefit,Private benefit
+american-ventures,money,Money flows
+american-ventures,reporting,Disclosures and discrepancies
+iraq-kbr-fee,benefit,Private benefit
+iraq-kbr-fee,money,Money flows
+iraq-kbr-fee,oversight,Oversight
+iraq-kbr-fee,power,Use of authority
+iraq-oil-holds,money,Money flows
+iraq-oil-holds,oversight,Oversight
+iraq-oil-holds,reporting,Disclosures and discrepancies
+iran-costs,money,Money flows
+iran-costs,oversight,Oversight
+iran-costs,power,Use of authority
+iran-costs,reporting,Disclosures and discrepancies
+nvidia-pay,conflict,Conflicts of interest
+nvidia-pay,money,Money flows
+nvidia-pay,oversight,Oversight
+nvidia-requests,conflict,Conflicts of interest
+nvidia-requests,oversight,Oversight
+nvidia-requests,power,Use of authority
+catahoula-control,money,Money flows
+catahoula-control,oversight,Oversight
+catahoula-control,reporting,Disclosures and discrepancies
+catahoula-open,money,Money flows
+catahoula-open,oversight,Oversight
+catahoula-open,reporting,Disclosures and discrepancies
+catahoula-balance,money,Money flows
+catahoula-balance,oversight,Oversight
+catahoula-balance,reporting,Disclosures and discrepancies
+catahoula-housing,benefit,Private benefit
+catahoula-housing,money,Money flows
+catahoula-housing,oversight,Oversight
+sheriff-donors,benefit,Private benefit
+sheriff-donors,conflict,Conflicts of interest
+sheriff-donors,money,Money flows
 catahoula-mixing,money,Money flows
 catahoula-mixing,oversight,Oversight
 catahoula-mixing,reporting,Disclosures and discrepancies

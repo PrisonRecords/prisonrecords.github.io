@@ -408,7 +408,7 @@ def import_issue(db, item_id, row):
     check(len(row["finding"])<=360 and len(row["title"])<=110, "split into shorter records")
     result = row["outcome"]
     valid = ['Accounting unresolved', 'Civil settlement', 'Clemency with obligations', 'Complaint filed', 'Conditional approval', 'Contract action', 'Contract decision', 'Contract terms', 'Correction reported', 'Disclosure amended', 'Disclosure only', 'Fee paid', 'Fee relief', 'Final outcome unverified', 'Financial sanction', 'Financial sanction paid', 'Institutional remedy', 'Institutional transfer', 'Judgment vacated', 'Limited waiver', 'Mixed outcomes', 'No added civil fine', 'No discipline', 'No recommendations', 'Not assessed', 'Oversight requested', 'Ownership documented', 'Prison sentence', 'Prosecution declined', 'Recommendation closed', 'Recommendations open', 'Reconciled', 'Recusal documented', 'Regulatory authorization', 'Review initiated', 'Review referred', 'Rule adopted', 'Sentence unverified', 'Spending authorized', 'State takeover', 'Transaction documented', 'Unconditional discharge', 'Withholding upheld']
-    valid.extend(["Repeat finding","Debt repaid","Claim denied","Jurisdictional dismissal","Cost reduction","Recovery sought"])
+    valid.extend(["Civil judgment paid","Repeat finding","Debt repaid","Claim denied","Jurisdictional dismissal","Cost reduction","Recovery sought"])
     check(row.get("follow_up","0") in {"0","1"}, "follow-up marker")
     sch=json.loads(row.get("schedule","{}"))
     if sch:
@@ -429,7 +429,7 @@ def import_issue(db, item_id, row):
                   "Complaint filed":{"Civil complaint"},"No recommendations":{"Audit finding"},
                   "Recommendations open":{"Audit finding"},"Recommendation closed":{"Audit finding"},
                   "Correction reported":{"Audit finding"}})
-    rules.update({"Repeat finding":{"Audit finding"},"Claim denied":{"Civil ruling"},"Recovery sought":{"Civil ruling"},"Jurisdictional dismissal":{"Civil dismissal"}})
+    rules.update({"Civil judgment paid":{"Civil ruling"},"Repeat finding":{"Audit finding"},"Claim denied":{"Civil ruling"},"Recovery sought":{"Civil ruling"},"Jurisdictional dismissal":{"Civil dismissal"}})
     check(result not in rules or status in rules[result], "incompatible outcome and status")
     if result in {"Prosecution declined","Unconditional discharge","No discipline"}:
         check(row["basis"] in {"Court record","Agency finding"}, "outcome requires an express finding")
@@ -600,6 +600,10 @@ def build(repo, output, manifest_path, source_index_path=None, *, source_commit=
     db = None
     try:
         db = sqlite3.connect(temporary)
+        # This database is a disposable sibling of the published file until validation succeeds.
+        db.execute("PRAGMA journal_mode=MEMORY")
+        db.execute("PRAGMA cache_size=-131072")
+        db.execute("PRAGMA temp_store=MEMORY")
         db.executescript(SCHEMA)
         metadata = {"schema_version": SCHEMA_VERSION,
                     "built_at_utc": datetime.now(timezone.utc).isoformat(),

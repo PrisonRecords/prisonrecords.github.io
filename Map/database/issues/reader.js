@@ -29,12 +29,14 @@ function options(id,first,values){
 }
 const pairs=v=>uniq(v).sort((a,b)=>a.localeCompare(b)).map(x=>[x,x]);
 const stopped=x=>['Unconditional discharge','No discipline','Prosecution declined'].includes(x.outcome);
+const priorityIDs=new Set(["tandem-orders","american-ventures","powerus-bridge","dominari-roles","powerus-revenue","nvidia-requests","nvidia-pay","nvidia-return","doj-succession","uae-directors","aryam-proceeds","usd1-interest","energy-holdings","portfolio-scale","iran-costs","iraq-kbr-fee","iraq-oil-holds","iraq-dfi-settlement","kirkuk-order","catahoula-housing","catahoula-control","catahoula-open","catahoula-balance","sheriff-donors","catahoula-funds","catahoula-plea","catahoula-indictment","union-welfare","union-bookkeeping","richwood-unused-beds","lasalle-family","tallulah-debt"]);
 const groups={
+ priorities:['Current priorities','Start with Tandem’s funded orders, the three American Ventures series and the SEC requests. Compare the Iraq judgment with the Iran estimates, then check the Louisiana recipients and custody cases. Each record states the next document needed.',x=>priorityIDs.has(x.issue_id)],
  follow:['Follow the money','What happened after the finding? These cards connect decisions to later balances, disbursements, claims and unresolved collections. Open any table row for the original source.',x=>x.follow_up],
  stopped:['Punishment withheld','An express decision against prosecution, a documented failure to discipline or a conviction without a sentence penalty. The cards identify other consequences.',stopped],
  response:['Institutional response','These cards trace what an institution did after a ruling or audit. A change in procedure, a takeover or a closed recommendation does not establish repayment or punishment.',x=>['Recommendation closed','Correction reported','Recommendations open','Contract action','No recommendations','Institutional remedy','State takeover','Repeat finding'].includes(x.outcome)],
  scrutiny:['Review or complaint','Includes requests, referrals, investigations and civil complaints. Two cards can concern the same proceeding. None of these steps establishes guilt.',x=>['Oversight requested','Review referred','Review initiated','Complaint filed'].includes(x.outcome)],
- sanctions:['Prison or financial penalty','A sentence or financial sanction was imposed. Read each card to distinguish an order from actual payment or time served.',x=>['Prison sentence','Financial sanction','Financial sanction paid'].includes(x.outcome)],
+ sanctions:['Prison or financial penalty','A sentence or financial sanction was imposed. Read each card to distinguish an order from actual payment or time served.',x=>['Prison sentence','Financial sanction','Financial sanction paid','Civil judgment paid'].includes(x.outcome)],
  unresolved:['Unresolved accounting','These records document an amount without resolving the counterpart, reconciliation or final recipient.',x=>x.outcome==='Accounting unresolved']
 };
 const matchOutcome=(x,k)=>Object.hasOwn(groups,k)?groups[k][2](x):k==='known'?x.outcome!=='Not assessed':k===x.outcome;
@@ -134,6 +136,10 @@ function auditTable(x){
  const entries=s.rows.map(row=>'<tr>'+row.slice(0,-1).map((z,j)=>j===0?'<th scope="row">'+link(row.at(-1),z)+'</th>':'<td>'+esc(z)+'</td>').join('')+'</tr>').join('');
  return '<section class="auditTable"><table><caption>'+esc(s.title)+'</caption><thead><tr>'+s.cols.map(c=>'<th scope="col">'+esc(c)+'</th>').join('')+'</tr></thead><tbody>'+entries+'</tbody></table><small>'+esc(s.note)+'</small></section>'
 }
+function worksheet(x){
+ const a=x.issue_id==='tandem-orders'?['tandem-actions.csv','Download the seven federal actions']:['catahoula-open','catahoula-control'].includes(x.issue_id)?['catahoula-control.csv','Download all 22 fund comparisons']:null;
+ return a?'<p><a download href="./'+a[0]+'">'+a[1]+' (CSV)</a></p>':''
+}
 function card(x){
  const name=x.actors.map(y=>'<button class="who" data-actor="'+esc(y)+'">'+esc(y)+'</button>').join(' · ');
  const related=cards.filter(t=>t.issue_id!==x.issue_id&&(t.group_id===x.group_id||t.refs.some(i=>x.refs.includes(i))));
@@ -141,7 +147,7 @@ function card(x){
  return '<article data-key="'+x.issue_id+'"><div class="kicker">'+esc(x.area)+' &nbsp; / &nbsp; '+x.year+' &nbsp; / &nbsp; '+esc(x.basis)+'</div><h2>'+esc(x.title)+'</h2>'+
  (blocks.length?'<div class="posture">'+blocks.map(z=>'<div><b>'+z[0]+'</b>'+esc(z[1])+'</div>').join('')+'</div>':'')+
  '<p class="fact">'+esc(x.finding)+'</p><p class="by">'+name+'</p>'+
- dl([['What happened next',x.effect]])+auditTable(x)+dl([['Decision maker or record',x.authority],['At stake',x.stake],['What this leaves open',x.qualification],['Next record',x.next_record]])+
+ dl([['What happened next',x.effect]])+auditTable(x)+worksheet(x)+dl([['Decision maker or record',x.authority],['At stake',x.stake],['What this leaves open',x.qualification],['Next record',x.next_record]])+
  '<div class="tags">'+topics(x).map(topicButton).join(' · ')+'</div>'+action(x)+cite(x)+
  (related.length?'<div class="related"><strong>Read alongside</strong>'+related.map(v=>peek(v.issue_id,v.title)).join('')+'</div>':'')+
  '<p class="outside">Reviewed '+x.reviewed_on+' · '+esc(x.issue_id)+'</p></article>'
