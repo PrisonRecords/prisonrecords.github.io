@@ -2,6 +2,8 @@
 
 ## How public money becomes private income
 
+[UAE chip approvals · G42, World Liberty and the construction money](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#uae)
+
 [World Liberty · Trace the $262.5 million through two LLCs](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#equity)
 
 [Trump’s two terms · Transactions, LLCs and equity proceeds](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/)

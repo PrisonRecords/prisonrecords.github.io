@@ -1,0 +1,16 @@
+date,public_event,claim_id,all_rows,all_common_stock_rows,nvidia_purchase,nvidia_sale,microsoft_purchase,microsoft_sale,oracle_purchase,oracle_sale,cisco_purchase,cisco_sale,softbank_purchase,softbank_sale,apple_inc_purchase,apple_inc_sale
+2025-03-12,MGX announces Binance investment,ACT-39,18,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-03-18,White House meeting,ACT-42,3,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-05-01,USD1 choice announced,ACT-39,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-05-11,MGX meeting announcement,ACT-38,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-05-14,Reuters reports proposal,ACT-43,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-05-15,Campus unveiled,ACT-43,526,521,2,0,2,0,1,0,3,0,0,0,2,0
+2025-05-16,Framework summary published,ACT-43,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025-05-22,Consortium announcement,ACT-43,126,122,0,0,0,0,0,0,0,0,0,0,0,0
+2025-06-05,Preconstruction agreement,ACT-50,224,211,0,2,0,0,1,0,0,0,0,0,1,0
+2025-07-15,Reported installment due date,ACT-41,204,192,1,0,1,0,0,0,2,0,0,0,1,0
+2025-11-03,Microsoft license disclosure,ACT-44,145,125,1,0,1,0,1,0,1,0,0,0,1,0
+2025-11-19,Commerce authorizes G42,ACT-44,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+2026-05-08,Delivery announcement,ACT-45,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+2026-07-10,BIS rule takes effect,ACT-46,2,1,0,0,0,0,0,0,0,0,0,0,0,0
+2026-07-14,Rule published,ACT-46,0,0,0,0,0,0,0,0,0,0,0,0,0,0

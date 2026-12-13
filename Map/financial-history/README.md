@@ -1,5 +1,7 @@
 # Financial history, personal interests and public crises
 
+[UAE chip approvals · G42, World Liberty and the construction money](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#uae)
+
 [World Liberty · Trace the $262.5 million through two LLCs](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#equity)
 
 [Trump’s two terms · Search 32,396 entries and compare the LLC lists](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/)

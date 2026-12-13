@@ -1,0 +1,8 @@
+date,account,account_purchase_rows,apple_low,apple_high,apple_row,microsoft_low,microsoft_high,microsoft_row,nvidia_low,nvidia_high,nvidia_row,source,filer_instructions
+2025-05-06,6,226,1000001,5000000,225,1000001,5000000,226,1000001,5000000,224,https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=323,unavailable
+2025-05-15,6,167,500001,1000000,392,500001,1000000,393,500001,1000000,391,https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=329,unavailable
+2025-05-28,6,180,500001,1000000,572,500001,1000000,573,500001,1000000,574,https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=334,unavailable
+2025-06-02,6,173,250001,500000,745,250001,500000,747,250001,500000,746,https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=340,unavailable
+2025-07-01,6,241,500001,1000000,1035,1000001,5000000,1036,1000001,5000000,1037,https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=349,unavailable
+2025-07-23,6,251,1000001,5000000,1315,1000001,5000000,1316,1000001,5000000,1317,https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=358,unavailable
+2025-08-18,6,274,5000001,25000000,1625,5000001,25000000,1626,5000001,25000000,1627,https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf#page=368,unavailable

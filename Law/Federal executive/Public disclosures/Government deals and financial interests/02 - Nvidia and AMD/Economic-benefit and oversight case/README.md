@@ -1,5 +1,7 @@
 # Nvidia: economic interests and oversight
 
+[UAE chip approvals · G42, World Liberty and the construction money](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#uae)
+
 Evidence update: December 9, 2026.
 
 ## Which mechanism is established?

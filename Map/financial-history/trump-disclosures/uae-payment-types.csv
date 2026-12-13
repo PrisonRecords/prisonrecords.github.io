@@ -1,0 +1,14 @@
+item,as_of,amount,unit,source,definition
+Prepayment,2024-05,300000000,USD,https://www.sec.gov/Archives/edgar/data/2021728/000162828024041596/cerebras-sx1.htm#page=81,"G42 to Cerebras, for third-party vendors. Separate from Stargate."
+Main project table,2025,5204000000,AED,https://www.mashreq.com/-/jssmedia/campaigns-media/pb-campaigns/alec-ipo/pdf/project-soar-alec-ipo-prospectus-en.ashx#page=83,Bilateral project value. No cash date.
+Preconstruction,2025-06-05,37300000,AED,https://www.mashreq.com/-/jssmedia/campaigns-media/pb-campaigns/alec-ipo/pdf/project-soar-alec-ipo-prospectus-en.ashx#page=167,"Approximate base excluding VAT, plus additional services and early works. Credited against main price."
+Construction budget,2025-06-05,5200000000,AED,https://www.mashreq.com/-/jssmedia/campaigns-media/pb-campaigns/alec-ipo/pdf/project-soar-alec-ipo-prospectus-en.ashx#page=167,Before VAT. Same scheme as project table.
+Original count,2025-10,4000000000,shares,https://www.mashreq.com/-/jssmedia/campaigns-media/pb-campaigns/alec-ipo/pdf/project-soar-alec-ipo-prospectus-en.ashx#page=1,80 percent of five billion shares retained at offering.
+Stabilization shares,2025-11-25,81684642,shares,https://feeds.dfm.ae/documents/2025/Dec/05/2f8f935c-9691-4b83-9be3-220035b19f27/Disclouse%20ALEC%20Share%20Stablization%20period%20new.pdf#page=1,"See return provision, prospectus pp.3–4."
+Shareholder table,2025-12-31,4081684642,shares,https://ir.alec.ae/media/v2jpiqjp/alec-holdings-integrated-annual-report-2025-english.pdf#page=116,Original count plus stabilization shares.
+Cash dividend,2026-04-24,250000000,AED,https://ir.alec.ae/media/cean4oyu/alec-holdings-pjsc-cfs-q3-2026.pdf#page=22,Total for entire group. No attribution to project.
+ICD dividend scenario,2026-04-24,204084232.10,AED,https://ir.alec.ae/media/v2jpiqjp/alec-holdings-integrated-annual-report-2025-english.pdf#page=116,Conditional on unchanged record-date holdings. Shares times AED 0.05. Receipt not verified.
+Group backlog June,2026-06-30,32453000000,AED,https://ir.alec.ae/media/qbwjrlao/alec-holdings_august-2026-presentation_vf-1.pdf#page=23,Remaining work estimate across all projects.
+Group backlog September,2026-09-30,29435000000,AED,https://ir.alec.ae/media/pupbcd2c/alec-holdings_nov-2026-earnings-presentation_vf3.pdf#page=18,Remaining work estimate across all projects.
+Change in group variations year to date,2026-Q3,1189000000,AED,https://ir.alec.ae/media/pupbcd2c/alec-holdings_nov-2026-earnings-presentation_vf3.pdf#page=18,3791 minus 2602 million in first half. Individual projects unallocated.
+Change in project backlog,2026-Q3,-1050000000,AED,https://ir.alec.ae/media/pupbcd2c/alec-holdings_nov-2026-earnings-presentation_vf3.pdf#page=17,1832 minus 2882 million in first half. This is not a bank payment.

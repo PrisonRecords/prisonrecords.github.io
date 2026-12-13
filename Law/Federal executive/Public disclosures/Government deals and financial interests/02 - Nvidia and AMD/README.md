@@ -1,5 +1,7 @@
 # Nvidia and AMD: export policy and investment timing
 
+[UAE chip approvals · G42, World Liberty and the construction money](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#uae)
+
 ## Chronology and funds
 
 December 8, 2025: Trump publicly announces intended relaxation of certain semiconductor export restrictions. January 6, 2026: the transcribed disclosure shows Nvidia $500,001–$1 million and AMD $50,001–$100,000 purchases. January 13: BIS announces the revision; the final rule is published January 15. One policy action, two issuer matches.
