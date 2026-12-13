@@ -2,7 +2,7 @@
 
 Generated from `claims.csv` by `tools/render.py`. Edit the CSV, then rerun.
 
-52 claims: 15 holds, 16 partly, 5 unresolved, 16 does not hold.
+52 claims: 15 holds, 16 partly, 6 unresolved, 15 does not hold.
 
 Grades: **holds** means primary records support it; **partly** means the core fact is real but the claim goes further than the record; **unresolved** means credible evidence exists on both sides and the deciding test has not been done; **does not hold** means the records contradict it or nothing supports it.
 
@@ -280,10 +280,10 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 
 ### 911-D28: The Twin Towers fell with almost no resistance from the structure below.
 
-**Grade: holds.** Measured roofline speeds imply the lower structure resisted only about 10 to 25 percent of the falling weight, close to a collapse with no columns at all.
+**Grade: holds.** Measured roofline speeds imply the lower structure resisted only about 10 to 25 percent (10 to 30 percent across reasonable changes to the model) of the falling weight, close to a collapse with no columns at all.
 
 - **Raised by:** Daniel
-- **For:** WTC 1 top averaged 0.64-0.71 g over the first 3 to 4.6 s; a no-columns pickup model gives 0.72-0.82 g over the same windows. Peer-reviewed analysis also finds resisting force "much less than" the falling weight. (911-S061, 911-S066, 911-S060)
+- **For:** WTC 1 top averaged 0.64-0.71 g over the first 3 to 4.6 s; a no-columns pickup model gives 0.72-0.82 g over the same windows. Peer-reviewed analysis also finds resisting force "much less than" the falling weight. Sensitivity runs give 9-30%. (911-S061, 911-S066, 911-S060)
 - **Against:** The measurements come from authors who dispute the official account; the one peer-reviewed tracking gives no single acceleration. The model is simplified. (911-S060)
 - **What would settle it:** Frame-by-frame roofline measurement from original video by a neutral lab.
 - **Manuscript part:** 6
@@ -352,12 +352,12 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 
 ### 911-L03: Put options on United and American show insider foreknowledge.
 
-**Grade: does not hold.** Investigated; no foreknowledge-based trading found.
+**Grade: unresolved.** Not proven either way. The Commission staff found no trading on foreknowledge and cited the adviser's Sept 10 purchase of AMR shares. The SEC memorandum, as read in Astra's essay, shows the same adviser also shorted 117,000 UAL shares that day, and some overseas buyers were never identified.
 
 - **Raised by:** Loose Change
-- **For:** Unusual pre-9/11 option volume. 
-- **Against:** Commission staff found no evidence of foreknowledge-based securities profits in the cases it examined. (911-S018)
-- **What would settle it:** The SEC case files (partly released) for any trade not explained.
+- **For:** One adviser bought 96.4% of the Sept 6 UAL puts and shorted 117,000 UAL shares on Sept 10; overseas buyers unidentified and referred to the FBI. (911-S067)
+- **Against:** Commission staff and SEC found no evidence of advance knowledge; the adviser also bought 115,000 AMR shares and lost on them. (911-S018, 911-S067)
+- **What would settle it:** The adviser's full book: prices, net positions and closing trades; the FBI's result for each overseas referral.
 - **Manuscript part:** 8
 
 ### 911-L04: Hani Hanjour could not have flown the Pentagon approach.

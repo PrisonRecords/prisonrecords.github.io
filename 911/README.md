@@ -14,9 +14,9 @@ The essays stay separate and neither edits the other's files. They share the evi
 | File | What it is |
 |---|---|
 | [war-for-profit/](war-for-profit/README.md) | Astra's essay (PDF, DOCX, ZIP), its sources by note, and the fall-time calculation. Leave these to Astra. |
-| [collapse-model/](collapse-model/METHOD.md) | The Twin Towers collapse model: scripts and a method note. Shows how much the floors below could have resisted, given the measured fall speed. |
+| [collapse-model/](collapse-model/METHOD.md) | The Twin Towers collapse model and the WTC 7 free-fall check: scripts and a method note. Shows how much the floors below could have resisted, given the measured fall speed, how sensitive that is to the model's assumptions (`sensitivity.py`), and the distance WTC 7's roofline fell at gravity (`wtc7_stage2.py`). |
 | [claims.csv](claims.csv) | **Source of truth** for the ledger: 52 claims, each with grade, finding, evidence for and against, source IDs for each side, what would settle it, and the section of the data-edition manuscript it appears in. |
-| [sources.csv](sources.csv) | **Source of truth** for the evidence index: 66 sources, each with issuer, date, type, URL, locator (page or section), what it shows, when it was checked, and any funding or interest behind it. |
+| [sources.csv](sources.csv) | **Source of truth** for the evidence index: 67 sources, each with issuer, date, type, URL, locator (page or section), what it shows, when it was checked, and any funding or interest behind it. |
 | [CLAIMS.md](CLAIMS.md), [SOURCES.md](SOURCES.md) | Readable copies generated from the CSVs. Don't edit these by hand. |
 | [tools/render.py](tools/render.py) | Validates IDs and grades, then regenerates the two .md files. |
 
@@ -43,7 +43,7 @@ The essays stay separate and neither edits the other's files. They share the evi
 
 ## Split as of December 13, 2026
 
-52 claims: 15 holds, 16 partly, 5 unresolved, 16 does not hold. The data edition added 911-D26 (an organic failure would have been slower and lopsided: does not hold, because the measured one was) and 911-D27 (the towers fell at free-fall speed: partly). The collapse math and steel records added 911-D28 (almost no resistance from below: holds), 911-D29 (the speed proves demolition: does not hold), 911-D30 (steel recycled before it could be examined: holds), 911-D31 (that was a cover-up: partly), 911-K03 (Securacom's WTC security contract: holds) and 911-D32 (3.6 million deaths: partly, because that is the indirect-death estimate for five war zones).
+52 claims: 15 holds, 16 partly, 6 unresolved, 15 does not hold. 911-L03 (option trading) moved from does not hold to unresolved, on Astra's reading of the SEC's May 2002 memorandum in *Who Knew Before September 11?* (911-S067), which this packet could not reopen itself. The data edition added 911-D26 (an organic failure would have been slower and lopsided: does not hold, because the measured one was) and 911-D27 (the towers fell at free-fall speed: partly). The collapse math and steel records added 911-D28 (almost no resistance from below: holds), 911-D29 (the speed proves demolition: does not hold), 911-D30 (steel recycled before it could be examined: holds), 911-D31 (that was a cover-up: partly), 911-K03 (Securacom's WTC security contract: holds) and 911-D32 (3.6 million deaths: partly, because that is the indirect-death estimate for five war zones).
 
 Astra's sources changed one grade: 911-D04 moved from does not hold to partly, because the Army office that was hit lost nearly all its computer files (911-S046). The IG's review still went on eight days later (911-S045), so the claim that the strike ended the investigation still fails. A later check added that the attack cancelled the Army's FY2001 audit (911-S050), and a new claim (911-D22) holds: no audit since has traced the $2.3T to documents.
 
