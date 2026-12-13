@@ -4,7 +4,7 @@ A standalone lane that tests one thesis, that the September 11 attacks were manu
 
 ## Two manuscripts, one evidence base
 
-- **[MANUSCRIPT.md](MANUSCRIPT.md)** (Claude), data edition: states the thesis at full strength, then tests it against primary numbers and records only, organised as documentation, opportunity, conflicts of interest, repeated coincidence and the physical numbers. Each claim sets what the numbers show beside what they can't show, and one section answers the strongest objection claim by claim.
+- **Claude's data-edition manuscript** is kept privately for publication. This folder holds everything it rests on: the sources, the graded claims and the collapse model, so anyone can check its numbers.
 - **[war-for-profit/](war-for-profit/README.md)** (Astra, the desktop agent): a five-page essay with 34 notes on oil and war from Iraq to Iran, plus a reproducible WTC 7 fall-time check (`roofline.csv`, `timing.py`).
 
 The essays stay separate and neither edits the other's files. They share the evidence through `sources.csv` and `claims.csv` in this folder. Sources from Astra's note list that have been opened and checked are in `sources.csv` with a note saying so (911-S044 to 911-S049). The rest are listed under open items until someone opens them. Astra can cite source and claim IDs in a later revision, and either agent can add rows.
@@ -14,9 +14,9 @@ The essays stay separate and neither edits the other's files. They share the evi
 | File | What it is |
 |---|---|
 | [war-for-profit/](war-for-profit/README.md) | Astra's essay (PDF, DOCX, ZIP), its sources by note, and the fall-time calculation. Leave these to Astra. |
-| [MANUSCRIPT.md](MANUSCRIPT.md) | Claude's narrative. Each part states the case, tests it, and says what survives. Bracketed IDs like `[911-S003]` point to sources; IDs like `(911-D04)` point to graded claims. A sentence with no bracket is inference. |
-| [claims.csv](claims.csv) | **Source of truth** for the ledger: 46 claims, each with grade, finding, evidence for and against, source IDs for each side, what would settle it, and the manuscript part. |
-| [sources.csv](sources.csv) | **Source of truth** for the evidence index: 54 sources, each with issuer, date, type, URL, locator (page or section), what it shows, when it was checked, and any funding or interest behind it. |
+| [collapse-model/](collapse-model/METHOD.md) | The Twin Towers collapse model: scripts and a method note. Shows how much the floors below could have resisted, given the measured fall speed. |
+| [claims.csv](claims.csv) | **Source of truth** for the ledger: 52 claims, each with grade, finding, evidence for and against, source IDs for each side, what would settle it, and the section of the data-edition manuscript it appears in. |
+| [sources.csv](sources.csv) | **Source of truth** for the evidence index: 66 sources, each with issuer, date, type, URL, locator (page or section), what it shows, when it was checked, and any funding or interest behind it. |
 | [CLAIMS.md](CLAIMS.md), [SOURCES.md](SOURCES.md) | Readable copies generated from the CSVs. Don't edit these by hand. |
 | [tools/render.py](tools/render.py) | Validates IDs and grades, then regenerates the two .md files. |
 
@@ -24,7 +24,7 @@ The essays stay separate and neither edits the other's files. They share the evi
 
 1. Edit `sources.csv` or `claims.csv`.
 2. From the repo root run `python3 911/tools/render.py`. It fails if a claim cites a source ID that doesn't exist or uses a grade outside the list below. It also reports how many claims cite each source; a source with zero should be cited or removed.
-3. If a grade changes, update the matching part of `MANUSCRIPT.md` and its verdict.
+3. If a grade changes, note it in the commit message so the private manuscript can be updated to match.
 
 **IDs.** Sources are `911-S###`. Claims are `911-D##` (Daniel's thesis), `911-L##` (*Loose Change*), `911-A##` (AE911Truth) and `911-K##` (other leads, such as Saudi support). New IDs go at the end; never renumber.
 
@@ -43,7 +43,7 @@ The essays stay separate and neither edits the other's files. They share the evi
 
 ## Split as of December 13, 2026
 
-46 claims: 12 holds, 14 partly, 5 unresolved, 15 does not hold. The data edition added 911-D26 (an organic failure would have been slower and lopsided: does not hold, because the measured one was) and 911-D27 (the towers fell at free-fall speed: partly).
+52 claims: 15 holds, 16 partly, 5 unresolved, 16 does not hold. The data edition added 911-D26 (an organic failure would have been slower and lopsided: does not hold, because the measured one was) and 911-D27 (the towers fell at free-fall speed: partly). The collapse math and steel records added 911-D28 (almost no resistance from below: holds), 911-D29 (the speed proves demolition: does not hold), 911-D30 (steel recycled before it could be examined: holds), 911-D31 (that was a cover-up: partly), 911-K03 (Securacom's WTC security contract: holds) and 911-D32 (3.6 million deaths: partly, because that is the indirect-death estimate for five war zones).
 
 Astra's sources changed one grade: 911-D04 moved from does not hold to partly, because the Army office that was hit lost nearly all its computer files (911-S046). The IG's review still went on eight days later (911-S045), so the claim that the strike ended the investigation still fails. A later check added that the attack cancelled the Army's FY2001 audit (911-S050), and a new claim (911-D22) holds: no audit since has traced the $2.3T to documents.
 
@@ -55,7 +55,7 @@ Peer-reviewed journals have printed analyses of these collapses, so a data paper
 - **Journal of Engineering Mechanics** (ASCE): Le and Bažant, 2010, vol. 137(1), DOI 10.1061/(ASCE)EM.1943-7889.0000198, on the towers' motion.
 - **Europhysics News** 47(4), 2016, pp. 21-26, DOI 10.1051/epn/2016402: Jones, Korol, Szamboti and Walter. This is the European Physical Society's member magazine, not a research journal, and the piece was a feature.
 
-The money and records side (sections 2 to 5 of the manuscript) fits public-administration, accountability or law-review journals better than engineering ones.
+The money and records side of the case fits public-administration, accountability or law-review journals better than engineering ones.
 
 ## Open items
 
@@ -82,3 +82,6 @@ Each of these would firm up or change a grade.
 19. **Steel and dust with a chain of custody** (911-D09, 911-A06): find whether any WTC 7 or tower steel, or dust samples with documented custody, still exist (NIST's own retained pieces, university collections) and whether any lab would test them for explosive residue. This is the one test that would settle the free-fall question.
 20. **NCSTAR 1A Chapter 3, Table 3-1**: the timeline of the east penthouse and the start of the north face's motion. The 12.9 s figure here comes from NIST's FAQ (911-S007); the report's own table could not be loaded and should be checked.
 21. **Original WTC 7 and tower videos**: frame-by-frame roofline measurements from the original footage, to check NIST's and Astra's fits (911-S049) and to time the towers' roofline, not their falling panels (911-D27).
+22. **The city's debris decision** (911-D30, 911-D31): Department of Design and Construction and mayor's office records on the September 2001 scrap contracts, the price paid per ton, and any request from FEMA, ASCE or NIST to hold steel, with the answer.
+23. **Work in the towers before 9/11**: NIST NCSTAR 1-1H, chapter 12 (pp. 51-54), on fireproofing upgrades, elevator work and other changes on the impact floors. It could not be read in full here. Also Port Authority security contracts for 1999-2001 (911-K03).
+24. **A neutral roofline measurement** (911-D28): the measurements in the collapse model come from authors who dispute the official account. A frame-by-frame measurement by an independent lab, or NIST's own, would firm up the 10 to 25 percent figure.
