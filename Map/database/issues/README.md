@@ -2,6 +2,16 @@
 
 [Open the index](https://prisonrecords.github.io/Map/database/issues/) · [Offline copy](https://prisonrecords.github.io/Map/database/issues/issues.zip) · [Public database](https://prisonrecords.github.io/Map/database/)
 
+## Award decisions and recipients · December 13, 2026
+
+[Open the 13 findings](https://prisonrecords.github.io/Map/database/issues/#outcome=decisions)
+
+- [Tandem competition records](https://prisonrecords.github.io/Map/database/issues/#case=tandem-offers&compare=tandem-exclusion) · [Transaction extract](award-counts.csv). The July 20 release gives ten offers. The original federal entry and its amendments give one. The order counts are blank. The worksheet contains the federal query, keys and download digests. The authority behind the alternative-source code needs confirmation in the signed decision.
+- [Vulcan and the reported waiver](https://prisonrecords.github.io/Map/database/issues/#case=vulcan-waiver&compare=vulcan-request). A Defense credit commitment and a reported Commerce payment have distinct terms and sources. The [earlier contracts](https://prisonrecords.github.io/Map/database/issues/#case=vulcan-before) give a baseline.
+- [Who ordered $12.8 million?](https://prisonrecords.github.io/Map/database/issues/#case=logix-order) · [Prime checks](prime-checks.csv). This worksheet covers 15 contracts returned by USAspending for four named recipients, January 2023 through December 13, 2026. Each row belongs to one award, with the search result’s outlay field preserved as received. An empty or null financial field is unknown. Orders, awards and recorded outlays are different measures.
+- [Dominari’s initial purchase and subsequent exercise prices](https://prisonrecords.github.io/Map/database/issues/#case=dominari-price&compare=dominari-exercises). The price difference measures the cost of exercising the same number of rights. It does not identify a seller to the later buyback.
+- [XTEND’s adviser and federal history](https://prisonrecords.github.io/Map/database/issues/#case=xtend-adviser&compare=xtend-records). The named investors and intermediaries overlap. The older government payments have their own dates. The [stock split](https://prisonrecords.github.io/Map/database/issues/#case=xtend-split) reconciles two representations of the same financing.
+
 ## Powerus and the investment funds · December 13, 2026
 
 [Follow the 17 linked questions](https://prisonrecords.github.io/Map/database/issues/#outcome=powerus)
@@ -15,7 +25,7 @@ The two CSV files include original source links. The sales table uses full preci
 
 ## Current priorities
 
-[Open the 44 selected cards](https://prisonrecords.github.io/Map/database/issues/#outcome=priorities)
+[Open the 57 selected cards](https://prisonrecords.github.io/Map/database/issues/#outcome=priorities)
 
 - [Follow the three federal orders](https://prisonrecords.github.io/Map/database/issues/#case=tandem-orders&compare=powerus-bridge) from the $90 million ceiling to $83,249,705 committed. [Seven actions](tandem-actions.csv) include zero-dollar modifications. The agency left outlays blank. The Series IV loan was repaid before these orders.
 - [Separate the three American Ventures series](https://prisonrecords.github.io/Map/database/issues/#case=american-ventures&compare=dominari-roles) and [check the operating company’s revenue note](https://prisonrecords.github.io/Map/database/issues/#case=powerus-revenue). An investment manager’s owners and an investment series’ participants have different rights.
@@ -38,7 +48,7 @@ Rows in schedules.csv include different accounting bases. Read the scope and sou
 
 [Institutional responses](https://prisonrecords.github.io/Map/database/issues/#outcome=response) · [Review requests and complaints](https://prisonrecords.github.io/Map/database/issues/#outcome=scrutiny) · [Prison and financial sanctions](https://prisonrecords.github.io/Map/database/issues/#outcome=sanctions) · [Unresolved accounting](https://prisonrecords.github.io/Map/database/issues/#outcome=unresolved)
 
-All 101 cards have an outcome assessment as of December 13, 2026. Some concern only a disclosure or a business transaction. Some proceedings are still unresolved. The shortcuts show totals for selected kinds of outcomes and do not exhaust the menu. A count of cards is distinct from the number of cases or people. Two questions refer to the same Greenberg complaint, for example. Original record coverage is shown separately in the reader.
+All 114 cards have an outcome assessment as of December 13, 2026. Some concern only a disclosure or a business transaction. Some proceedings are still unresolved. The shortcuts show totals for selected kinds of outcomes and do not exhaust the menu. A count of cards is distinct from the number of cases or people. Two questions refer to the same Greenberg complaint, for example. Original record coverage is shown separately in the reader.
 
 **Outcome** tracks the decision after a finding. The first shortcut includes a conviction with an unconditional discharge, an express decision against criminal prosecution after an investigative finding, or a documented failure to discipline. Read **What happened next** for employment consequences and other measures. Agency findings apply their own standards. The criminal cases filter retains its narrower scope. A waiver, a missing sentence, an unanswered request and a case with no outcome review are separate from this shortcut.
 

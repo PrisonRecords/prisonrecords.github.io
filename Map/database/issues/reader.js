@@ -29,8 +29,10 @@ function options(id,first,values){
 }
 const pairs=v=>uniq(v).sort((a,b)=>a.localeCompare(b)).map(x=>[x,x]);
 const stopped=x=>['Unconditional discharge','No discipline','Prosecution declined'].includes(x.outcome);
-const priorityIDs=new Set(["xvi-warrants","xvi-sales","xvi-continuity","tandem-linkage","powerus-supplier","umac-advisory","powerus-quarter","powerus-bonuses","av-funds","av-adviser","dominari-interests","placement-agents","tandem-orders","american-ventures","powerus-bridge","dominari-roles","powerus-revenue","nvidia-requests","nvidia-pay","nvidia-return","doj-succession","uae-directors","aryam-proceeds","usd1-interest","energy-holdings","portfolio-scale","iran-costs","iraq-kbr-fee","iraq-oil-holds","iraq-dfi-settlement","kirkuk-order","catahoula-housing","catahoula-control","catahoula-open","catahoula-balance","sheriff-donors","catahoula-funds","catahoula-plea","catahoula-indictment","union-welfare","union-bookkeeping","richwood-unused-beds","lasalle-family","tallulah-debt"]);
+const awardIDs=new Set(["tandem-offers","tandem-exclusion","tandem-inquiry","logix-order","vulcan-request","vulcan-waiver","vulcan-before","dominari-price","dominari-exercises","dominari-buyback","xtend-adviser","xtend-records","xtend-split"]);
+const priorityIDs=new Set([...awardIDs,"xvi-warrants","xvi-sales","xvi-continuity","tandem-linkage","powerus-supplier","umac-advisory","powerus-quarter","powerus-bonuses","av-funds","av-adviser","dominari-interests","placement-agents","tandem-orders","american-ventures","powerus-bridge","dominari-roles","powerus-revenue","nvidia-requests","nvidia-pay","nvidia-return","doj-succession","uae-directors","aryam-proceeds","usd1-interest","energy-holdings","portfolio-scale","iran-costs","iraq-kbr-fee","iraq-oil-holds","iraq-dfi-settlement","kirkuk-order","catahoula-housing","catahoula-control","catahoula-open","catahoula-balance","sheriff-donors","catahoula-funds","catahoula-plea","catahoula-indictment","union-welfare","union-bookkeeping","richwood-unused-beds","lasalle-family","tallulah-debt"]);
 const groups={
+ decisions:['Award decisions','Compare the Air Force offer counts, identify the buyer on a disputed purchase order and distinguish the Vulcan loan from the reported Commerce payment. The shareholder records track securities and fees separately.',x=>awardIDs.has(x.issue_id)],
  powerus:['Powerus and investors','Follow Defense commitments, supplier balances and the shareholder filings. Use Compare on a card to read both sides together. The fund sales predate the orders. Separate named stock awards from distributions to unnamed members.',x=>x.group_id==='powerus-ownership'],
  priorities:['Current priorities','Start with Tandem’s funded orders, the three American Ventures series and the SEC requests. Compare the Iraq judgment with the Iran estimates, then check the Louisiana recipients and custody cases. Each record states the next document needed.',x=>priorityIDs.has(x.issue_id)],
  follow:['Follow the money','What happened after the finding? These cards connect decisions to later balances, disbursements, claims and unresolved collections. Open any table row for the original source.',x=>x.follow_up],
@@ -52,7 +54,7 @@ $('legend').innerHTML=Object.values(data.topics).map(([n,t])=>'<div><dt>'+esc(n)
 $('coverage').textContent=fmt(nc)+' reviewed cards link '+fmt(data.coverage.records_on_cards)+' different database records. All claim rows, evidence questions and ledger entries remain searchable alongside map records cited on cards. Other map material stays in the full database.';
 $('nc').textContent=fmt(nc);$('nr').textContent=fmt(rows.length);
 const fields=['outcome','area','basis','actor','legal','coord'],rawFields=['ds','cover','kind'],all=[...fields,...rawFields,'sort'];
-let raw=false,active='',pinned='',filters=[],limit=50,hits=[],listMode=false,timer;
+let raw=false,active='',pinned='',filters=[],limit=65,hits=[],listMode=false,timer;
 const mobile=()=>matchMedia('(max-width:745px)').matches;
 const tagsOrder=['crime','conflict','benefit','coordination','conspiracy','money','reporting','oversight','power','harm'];
 const current=()=>raw?original:by;
@@ -70,7 +72,7 @@ function storeURL(push=false){
  const h='#'+state();if(h===location.hash)return;
  try{history[push?'pushState':'replaceState'](null,'',h)}catch(e){location.hash=h}
 }
-function resetForm(keepSearch=false){all.forEach(k=>$(k).value='');if(!keepSearch)$('q').value='';filters=[];pinned='';limit=50;active='';listMode=false}
+function resetForm(keepSearch=false){all.forEach(k=>$(k).value='');if(!keepSearch)$('q').value='';filters=[];pinned='';limit=65;active='';listMode=false}
 function restore(){
  resetForm();const p=new URLSearchParams(location.hash.slice(1));
  raw=p.get('view')==='records'||p.has('record');active=p.get(raw?'record':'case')||'';
@@ -134,7 +136,7 @@ function action(x){
 function auditTable(x){
  const s=x.schedule;
  if(!s || !s.rows)return '';
- const scale=x.issue_id==='xvi-sales'||x.issue_id==='powerus-quarter';
+ const scale=['xvi-sales','powerus-quarter','dominari-price'].includes(x.issue_id);
  const amount=row=>Number(row.at(-2).replaceAll(',',''));
  const peak=scale?Math.max(...s.rows.map(amount)):0;
  const bar=(row,j)=>peak>0&&j===s.cols.length-1?'<span aria-hidden="true" style="display:block;height:4px;background:#197769;margin:3px 0 0 auto;width:'+String(100*amount(row)/peak)+'%"></span>':'';
@@ -142,10 +144,23 @@ function auditTable(x){
  return '<section class="auditTable"><table><caption>'+esc(s.title)+'</caption><thead><tr>'+s.cols.map(c=>'<th scope="col">'+esc(c)+'</th>').join('')+'</tr></thead><tbody>'+entries+'</tbody></table><small>'+esc(s.note)+'</small></section>'
 }
 function worksheet(x){
- const a=['xvi-warrants','xvi-sales','xvi-continuity','american-ventures'].includes(x.issue_id)?['series-xvi-sales.csv','Download all 17 sales']:['tandem-orders','tandem-linkage'].includes(x.issue_id)?['tandem-actions.csv','Download the seven federal actions']:['catahoula-open','catahoula-control'].includes(x.issue_id)?['catahoula-control.csv','Download all 22 fund comparisons']:null;
+ const a=x.group_id==='tandem-selection'?['award-counts.csv','Download seven offer-count records']:['logix-order','vulcan-before','vulcan-request','vulcan-waiver'].includes(x.issue_id)?['prime-checks.csv','Download the 15 prime contract records']:['xvi-warrants','xvi-sales','xvi-continuity','american-ventures'].includes(x.issue_id)?['series-xvi-sales.csv','Download all 17 sales']:['tandem-orders','tandem-linkage'].includes(x.issue_id)?['tandem-actions.csv','Download the seven federal actions']:['catahoula-open','catahoula-control'].includes(x.issue_id)?['catahoula-control.csv','Download all 22 fund comparisons']:null;
  return a?'<p><a download href="./'+a[0]+'">'+a[1]+' (CSV)</a></p>':''
 }
 const comparisons={
+ 'tandem-offers':['tandem-exclusion','See the document that should name the excluded source'],
+ 'tandem-exclusion':['tandem-offers','Compare the reported offer counts'],
+ 'tandem-inquiry':['tandem-offers','Check the award chronology'],
+ 'logix-order':['powerus-supplier','Compare the two private orders'],
+ 'vulcan-request':['vulcan-waiver','Compare Defense and Commerce decisions'],
+ 'vulcan-waiver':['vulcan-request','Compare the reported loan referral'],
+ 'vulcan-before':['vulcan-request','Compare the investment timeline'],
+ 'dominari-price':['dominari-exercises','Compare the later warrant prices'],
+ 'dominari-exercises':['dominari-price','Check the initial purchase amounts'],
+ 'dominari-buyback':['dominari-exercises','Check the last holder counts'],
+ 'xtend-adviser':['av-funds','Compare American Ventures series'],
+ 'xtend-records':['xtend-adviser','See the later investor disclosures'],
+ 'xtend-split':['xtend-adviser','Separate fees from the placement'],
  'xvi-warrants':['xvi-continuity','Reconcile the share counts'],
  'xvi-sales':['av-funds','Compare the subscription amounts'],
  'xvi-continuity':['xvi-warrants','Check both warrant classes'],
@@ -216,7 +231,7 @@ function draw(save=true,push=false){
  $('desk').hidden=!hits.length;$('empty').hidden=!!hits.length;$('export').disabled=!hits.length;
  list();show();if(save)storeURL(push)
 }
-function changed(){limit=50;listMode=mobile();active='';$('list').scrollTop=0;draw()}
+function changed(){limit=65;listMode=mobile();active='';$('list').scrollTop=0;draw()}
 function choose(id,reset=false){
  if(reset){let hold=pinned;resetForm();raw=!by.has(id);if(!raw)pinned=hold}
  active=id;listMode=false;draw(true,true);if(mobile()||$('desk').getBoundingClientRect().top<0)$('desk').scrollIntoView()
@@ -237,7 +252,7 @@ function download(){
  const csv=[Object.keys(records[0]),...records.map(x=>Object.values(x))].map(a=>a.map(cell).join(',')).join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download='PrisonRecords-'+(raw?'records':'issues')+'-'+hits.length+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
 }
-$('q').oninput=changed;all.forEach(k=>$(k).onchange=()=>{if(k==='sort'){listMode=mobile();active='';limit=50;draw()}else changed()});
+$('q').oninput=changed;all.forEach(k=>$(k).onchange=()=>{if(k==='sort'){listMode=mobile();active='';limit=65;draw()}else changed()});
 document.addEventListener('click',e=>{
  const t=e.target.closest('button');if(!t)return;let d=t.dataset,id=t.id;
  if(d.out){$('outcome').value=$('outcome').value===d.out?'':d.out;changed();return}
@@ -256,7 +271,7 @@ document.addEventListener('click',e=>{
  if(id==='cancel'){pinned='';show();storeURL(true)}
  if(id==='back'){listMode=true;show();$('desk').scrollIntoView()}
  if(id==='next'||id==='prior'){let x=hits[hits.findIndex(y=>uid(y)===active)+(id==='next'?1:-1)];if(x)choose(uid(x))}
- if(id==='begin'){limit=50;active=uid(hits[0]);list();show();$('list').scrollTop=0;storeURL()}
- if(id==='more'){limit+=50;list()}
+ if(id==='begin'){limit=65;active=uid(hits[0]);list();show();$('list').scrollTop=0;storeURL()}
+ if(id==='more'){limit+=65;list()}
 });
 window.addEventListener('popstate',restore);restore()

@@ -1,4 +1,43 @@
 issue_id,topic,label
+tandem-offers,money,Money flows
+tandem-offers,oversight,Oversight
+tandem-offers,reporting,Disclosures and discrepancies
+tandem-exclusion,oversight,Oversight
+tandem-exclusion,power,Use of authority
+tandem-exclusion,reporting,Disclosures and discrepancies
+tandem-inquiry,conflict,Conflicts of interest
+tandem-inquiry,oversight,Oversight
+tandem-inquiry,power,Use of authority
+logix-order,money,Money flows
+logix-order,oversight,Oversight
+logix-order,reporting,Disclosures and discrepancies
+vulcan-request,conflict,Conflicts of interest
+vulcan-request,money,Money flows
+vulcan-request,oversight,Oversight
+vulcan-request,power,Use of authority
+vulcan-waiver,benefit,Private benefit
+vulcan-waiver,money,Money flows
+vulcan-waiver,oversight,Oversight
+vulcan-waiver,power,Use of authority
+vulcan-before,money,Money flows
+vulcan-before,reporting,Disclosures and discrepancies
+dominari-price,conflict,Conflicts of interest
+dominari-price,money,Money flows
+dominari-price,reporting,Disclosures and discrepancies
+dominari-exercises,benefit,Private benefit
+dominari-exercises,money,Money flows
+dominari-exercises,reporting,Disclosures and discrepancies
+dominari-buyback,benefit,Private benefit
+dominari-buyback,money,Money flows
+dominari-buyback,reporting,Disclosures and discrepancies
+xtend-adviser,benefit,Private benefit
+xtend-adviser,conflict,Conflicts of interest
+xtend-adviser,money,Money flows
+xtend-adviser,oversight,Oversight
+xtend-records,money,Money flows
+xtend-records,reporting,Disclosures and discrepancies
+xtend-split,money,Money flows
+xtend-split,reporting,Disclosures and discrepancies
 xvi-warrants,money,Money flows
 xvi-warrants,oversight,Oversight
 xvi-warrants,reporting,Disclosures and discrepancies

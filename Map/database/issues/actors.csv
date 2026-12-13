@@ -1,4 +1,66 @@
 issue_id,actor
+tandem-offers,Air Force Life Cycle Management Center
+tandem-offers,Powerus Corporation
+tandem-offers,Tandem Defense LLC
+tandem-offers,U.S. Air Force
+tandem-exclusion,Air Force Life Cycle Management Center
+tandem-exclusion,Powerus Corporation
+tandem-exclusion,Tandem Defense LLC
+tandem-exclusion,U.S. Air Force
+tandem-inquiry,Air Force Life Cycle Management Center
+tandem-inquiry,Donald Trump Jr.
+tandem-inquiry,Elizabeth Warren
+tandem-inquiry,Eric Trump
+tandem-inquiry,Powerus Corporation
+tandem-inquiry,Richard Blumenthal
+tandem-inquiry,Robert Garcia
+tandem-inquiry,Tandem Defense LLC
+tandem-inquiry,U.S. Air Force
+logix-order,Department of Defense
+logix-order,Donald Trump Jr.
+logix-order,Elizabeth Warren
+logix-order,Strategic Logix
+logix-order,Unusual Machines
+vulcan-request,1789 Capital
+vulcan-request,Donald Trump Jr.
+vulcan-request,Office of Strategic Capital
+vulcan-request,Peter Navarro
+vulcan-request,ReElement Technologies
+vulcan-request,Vulcan Elements
+vulcan-waiver,1789 Capital
+vulcan-waiver,CHIPS Program Office
+vulcan-waiver,Department of Commerce
+vulcan-waiver,Donald Trump Jr.
+vulcan-waiver,Vulcan Elements
+vulcan-before,1789 Capital
+vulcan-before,Donald Trump Jr.
+vulcan-before,Vulcan Elements
+dominari-price,Anthony Hayes
+dominari-price,Dominari Holdings
+dominari-price,Donald Trump Jr.
+dominari-price,Eric Trump
+dominari-price,Kyle Wool
+dominari-exercises,Dominari Holdings
+dominari-exercises,Donald Trump Jr.
+dominari-exercises,Eric Trump
+dominari-buyback,Dominari Holdings
+dominari-buyback,Donald Trump Jr.
+dominari-buyback,Eric Trump
+xtend-adviser,American Ventures LLC
+xtend-adviser,Dominari Securities LLC
+xtend-adviser,Eric Trump
+xtend-adviser,JFB Construction Holdings
+xtend-adviser,Unusual Machines
+xtend-adviser,XTEND
+xtend-adviser,XTEND Reality Inc.
+xtend-records,Atlantic Diving Supply
+xtend-records,Federal Bureau of Investigation
+xtend-records,JFB Construction Holdings
+xtend-records,XTEND
+xtend-records,XTEND Reality Inc.
+xtend-split,JFB Construction Holdings
+xtend-split,XTEND
+xtend-split,XTEND Reality Inc.
 xvi-warrants,American Ventures LLC
 xvi-warrants,Aureus Greenway Holdings
 xvi-warrants,Powerus Corporation
