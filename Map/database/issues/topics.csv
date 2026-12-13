@@ -1,4 +1,48 @@
 issue_id,topic,label
+catahoula-mixing,money,Money flows
+catahoula-mixing,oversight,Oversight
+catahoula-mixing,reporting,Disclosures and discrepancies
+catahoula-carry,money,Money flows
+catahoula-carry,oversight,Oversight
+catahoula-carry,reporting,Disclosures and discrepancies
+catahoula-cash,money,Money flows
+catahoula-cash,oversight,Oversight
+catahoula-cash,reporting,Disclosures and discrepancies
+catahoula-funds,money,Money flows
+catahoula-funds,reporting,Disclosures and discrepancies
+catahoula-repeat,money,Money flows
+catahoula-repeat,oversight,Oversight
+catahoula-repeat,power,Use of authority
+richwood-unused-beds,money,Money flows
+richwood-unused-beds,oversight,Oversight
+orleans-bail,conflict,Conflicts of interest
+orleans-bail,money,Money flows
+orleans-bail,power,Use of authority
+tallulah-owners,benefit,Private benefit
+tallulah-owners,money,Money flows
+tallulah-debt,money,Money flows
+tallulah-debt,oversight,Oversight
+tallulah-debt,reporting,Disclosures and discrepancies
+tallulah-claim,money,Money flows
+tallulah-claim,oversight,Oversight
+kirkuk-projects,coordination,Coordination
+kirkuk-projects,money,Money flows
+kirkuk-projects,oversight,Oversight
+kirkuk-order,money,Money flows
+kirkuk-order,oversight,Oversight
+kirkuk-odell,money,Money flows
+kirkuk-odell,oversight,Oversight
+iraq-oil-controls,money,Money flows
+iraq-oil-controls,oversight,Oversight
+iraq-oil-controls,power,Use of authority
+iraq-oil-controls,reporting,Disclosures and discrepancies
+iraq-dfi-settlement,money,Money flows
+iraq-dfi-settlement,oversight,Oversight
+carbon-capture,money,Money flows
+carbon-capture,oversight,Oversight
+carbon-capture,power,Use of authority
+summit-claim,money,Money flows
+summit-claim,oversight,Oversight
 bop-mortgage,benefit,Private benefit
 bop-mortgage,conflict,Conflicts of interest
 bop-mortgage,money,Money flows
@@ -54,9 +98,6 @@ iraq-contract-ring,money,Money flows
 scope-audit,conflict,Conflicts of interest
 scope-audit,oversight,Oversight
 scope-audit,power,Use of authority
-orleans-bail,conflict,Conflicts of interest
-orleans-bail,money,Money flows
-orleans-bail,power,Use of authority
 abu-ghraib-vacatur,coordination,Coordination
 abu-ghraib-vacatur,harm,Harm in custody and beyond
 abu-ghraib-vacatur,oversight,Oversight
@@ -119,13 +160,6 @@ union-supplier,benefit,Private benefit
 union-supplier,conflict,Conflicts of interest
 union-supplier,coordination,Coordination
 union-supplier,money,Money flows
-catahoula-funds,money,Money flows
-catahoula-funds,reporting,Disclosures and discrepancies
-catahoula-cash,money,Money flows
-catahoula-cash,oversight,Oversight
-catahoula-cash,reporting,Disclosures and discrepancies
-tallulah-owners,benefit,Private benefit
-tallulah-owners,money,Money flows
 jackson-fees,benefit,Private benefit
 jackson-fees,coordination,Coordination
 jackson-fees,money,Money flows
@@ -151,14 +185,8 @@ rumsfeld-gilead,conflict,Conflicts of interest
 rumsfeld-gilead,oversight,Oversight
 kerry-recusal,conflict,Conflicts of interest
 kerry-recusal,oversight,Oversight
-carbon-capture,money,Money flows
-carbon-capture,oversight,Oversight
-carbon-capture,power,Use of authority
 nih-disclosure,oversight,Oversight
 nih-disclosure,reporting,Disclosures and discrepancies
-kirkuk-projects,coordination,Coordination
-kirkuk-projects,money,Money flows
-kirkuk-projects,oversight,Oversight
 bp-conviction,crime,Criminal cases
 bp-conviction,harm,Harm in custody and beyond
 bp-conviction,oversight,Oversight
@@ -173,8 +201,6 @@ slidell-sheriff,coordination,Coordination
 slidell-sheriff,crime,Criminal cases
 slidell-sheriff,money,Money flows
 slidell-sheriff,power,Use of authority
-richwood-unused-beds,money,Money flows
-richwood-unused-beds,oversight,Oversight
 west-baton-rouge-restitution,benefit,Private benefit
 west-baton-rouge-restitution,money,Money flows
 west-baton-rouge-restitution,oversight,Oversight
@@ -204,10 +230,6 @@ kbr-subcontract-resolution,oversight,Oversight
 iraq-police-subcontract,money,Money flows
 iraq-police-subcontract,oversight,Oversight
 iraq-police-subcontract,reporting,Disclosures and discrepancies
-iraq-oil-controls,money,Money flows
-iraq-oil-controls,oversight,Oversight
-iraq-oil-controls,power,Use of authority
-iraq-oil-controls,reporting,Disclosures and discrepancies
 iraq-engility-settlement,harm,Harm in custody and beyond
 iraq-engility-settlement,money,Money flows
 iraq-engility-settlement,power,Use of authority

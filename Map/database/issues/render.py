@@ -77,6 +77,10 @@ def compile_index(conn):
   if not v['sources']:raise ValueError('Source missing for '+k)
  for v in cards:
   key=v['issue_id'];orig=original[key]
+  v['follow_up']=orig.get('follow_up')=='1'
+  v['schedule']=json.loads(orig.get('schedule','{}'))
+  if v['schedule']:
+   assert all(x[-1] in [q["url"] for q in json.loads(orig['extra_sources'])] for x in v['schedule']['rows'])
   v['topics']=tags[key];v['actors']=actors[key];v['refs']=connections[key];v['sources']=refs[v['item_id']]
   assert sorted(json.loads(orig['topics']))==sorted(v['topics']) and set(tags[key])<=TOPICS.keys()
   assert v['refs']==json.loads(orig['record_ids'])
@@ -96,11 +100,12 @@ def main():
   expected=c.execute("SELECT sha256 FROM datasets WHERE dataset_id='issues'").fetchone()
   if not expected or expected[0]!=hashed((HERE/'cards.csv').read_bytes()):raise SystemExit('Rebuild the database with the current cards.csv before rendering.')
   out=compile_index(c)
+  steps=[dict(x) for x in c.execute('SELECT * FROM issue_schedule ORDER BY issue_id,position')]
   refs=list(c.execute('SELECT issue_id,record_id,original_id,position,ordinal,exact_url,locator,source_alias,capture_sha256,source_role FROM issue_evidence ORDER BY issue_id,position,ordinal'))
  data=compact(out);html=(HERE/'reader.template').read_text('utf8')
  assert html.count('/*PAYLOAD*/')==1
  html=html.replace('/*READER*/',(HERE/'reader.js').read_text('utf8')).replace('/*PAYLOAD*/',data.replace('<',r'\u003c').replace('\u2028',r'\u2028').replace('\u2029',r'\u2029'))
- files={'index.html':html.encode(),'catalog.json':data.encode(),'evidence.csv':table([dict(q)for q in refs]),
+ files={'index.html':html.encode(),'catalog.json':data.encode(),'schedules.csv':table(steps),'evidence.csv':table([dict(q)for q in refs]),
  'topics.csv':table([dict(issue_id=v['issue_id'],topic=k,label=TOPICS[k][0])for v in out['cards']for k in v['topics']]),
  'actors.csv':table([dict(issue_id=v['issue_id'],actor=a)for v in out['cards']for a in v['actors']])}
  included={**files,'cards.csv':(HERE/'cards.csv').read_bytes(),'README.md':(HERE/'README.md').read_bytes()}

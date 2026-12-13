@@ -1,4 +1,50 @@
 issue_id,actor
+catahoula-mixing,Catahoula Parish Correctional Center
+catahoula-mixing,Catahoula Parish Sheriff
+catahoula-carry,Catahoula Parish Correctional Center
+catahoula-carry,Catahoula Parish Sheriff
+catahoula-cash,Catahoula Parish Correctional Center
+catahoula-cash,Catahoula Parish Sheriff
+catahoula-funds,Catahoula Parish Correctional Center
+catahoula-funds,Catahoula Parish Sheriff
+catahoula-repeat,Catahoula Parish Sheriff
+catahoula-repeat,Ducks Unlimited
+richwood-unused-beds,DHS Office of Inspector General
+richwood-unused-beds,Richwood Correctional Center
+richwood-unused-beds,US Immigration and Customs Enforcement
+orleans-bail,Fifth Circuit
+orleans-bail,Harry Cantrell
+orleans-bail,Orleans Parish Criminal District Court
+tallulah-owners,Correctional operators
+tallulah-owners,Tallulah
+tallulah-debt,Louisiana Correctional Facilities Corporation
+tallulah-debt,Steve Hoyle Rehabilitation Center
+tallulah-debt,Swanson Correctional Center for Youth
+tallulah-debt,Tallulah
+tallulah-claim,City of Tallulah
+tallulah-claim,Correctional Services Corporation
+tallulah-claim,Trans-American Development Associates
+kirkuk-projects,Kirkuk
+kirkuk-projects,Parsons
+kirkuk-order,Kirkuk
+kirkuk-order,Parsons
+kirkuk-order,U.S. Army Corps of Engineers
+kirkuk-odell,Odell International
+kirkuk-odell,Parsons Global Services
+kirkuk-odell,U.S. Army Corps of Engineers
+iraq-oil-controls,Coalition Provisional Authority
+iraq-oil-controls,Development Fund for Iraq
+iraq-oil-controls,Special Inspector General for Iraq Reconstruction
+iraq-oil-controls,Stuart Bowen
+iraq-dfi-settlement,Development Fund for Iraq
+iraq-dfi-settlement,International Advisory and Monitoring Board
+iraq-dfi-settlement,KBR
+carbon-capture,Department of Energy
+carbon-capture,Government Accountability Office
+summit-claim,CCM TCEP
+summit-claim,Summit Power Group
+summit-claim,Summit Texas Clean Energy
+summit-claim,U.S. Department of Energy
 bop-mortgage,DOJ Office of the Inspector General
 bop-mortgage,Federal Bureau of Prisons
 bop-mortgage,U.S. Attorney’s Office
@@ -61,9 +107,6 @@ scope-audit,David Sacks
 scope-audit,G42
 scope-audit,State Department Inspector General
 scope-audit,Steve Witkoff
-orleans-bail,Fifth Circuit
-orleans-bail,Harry Cantrell
-orleans-bail,Orleans Parish Criminal District Court
 abu-ghraib-vacatur,Al Shimari
 abu-ghraib-vacatur,CACI Premier Technology
 abu-ghraib-vacatur,US Court of Appeals for the Fourth Circuit
@@ -138,12 +181,6 @@ union-bookkeeping,Kenneth Folden
 union-bookkeeping,Union Parish Detention Center Commission
 union-supplier,Correct Commissary
 union-supplier,Union Parish Detention Center Commission
-catahoula-funds,Catahoula Parish Correctional Center
-catahoula-funds,Catahoula Parish Sheriff
-catahoula-cash,Catahoula Parish Correctional Center
-catahoula-cash,Catahoula Parish Sheriff
-tallulah-owners,Correctional operators
-tallulah-owners,Tallulah
 jackson-fees,ICE
 jackson-fees,Jackson Correctional Center LLC
 st-tammany-store,St. Tammany Parish Sheriff’s Office
@@ -171,21 +208,14 @@ rumsfeld-gilead,Roche
 kerry-recusal,Climate Finance Partners
 kerry-recusal,John Kerry
 kerry-recusal,US Department of State
-carbon-capture,Department of Energy
-carbon-capture,Government Accountability Office
 nih-disclosure,Health and Human Services
 nih-disclosure,National Institutes of Health
-kirkuk-projects,Kirkuk
-kirkuk-projects,Parsons
 bp-conviction,BP Exploration and Production
 cunningham,Duke Cunningham
 cunningham,US House of Representatives
 slidell-sheriff,Jack Strain
 slidell-sheriff,St. Tammany Parish Sheriff’s Office
 slidell-sheriff,St. Tammany Workforce Solutions LLC
-richwood-unused-beds,DHS Office of Inspector General
-richwood-unused-beds,Richwood Correctional Center
-richwood-unused-beds,US Immigration and Customs Enforcement
 west-baton-rouge-restitution,Louisiana Board of Ethics
 west-baton-rouge-restitution,West Baton Rouge Parish Sheriff’s Office
 madigan-utility-payments,Commonwealth Edison
@@ -208,10 +238,6 @@ kbr-subcontract-resolution,La Nouvelle
 kbr-subcontract-resolution,US Army
 iraq-police-subcontract,DynCorp International LLC
 iraq-police-subcontract,US Department of State
-iraq-oil-controls,Coalition Provisional Authority
-iraq-oil-controls,Development Fund for Iraq
-iraq-oil-controls,Special Inspector General for Iraq Reconstruction
-iraq-oil-controls,Stuart Bowen
 iraq-engility-settlement,Al-Quraishi
 iraq-engility-settlement,Engility Corporation
 iraq-engility-settlement,Engility Holdings

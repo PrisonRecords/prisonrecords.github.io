@@ -29,6 +29,15 @@ footer{margin:1.4rem 0 3rem;color:var(--fade);font-size:.91rem}footer p{max-widt
 #shortcuts [aria-pressed=true],#shortcuts button:hover{border-color:#ae5124;color:#142e3c}
 #outcomeNote{margin:.45rem 0;font-size:.88rem;max-width:95ch}
 @media(max-width:745px){#shortcuts:not([hidden]){gap:3px 12px}#shortcuts button{font-size:.78rem}}
+.auditTable{margin:0 0 1.1rem;border-left:3px solid #156862;padding:0 .65rem .65rem;background:#f1f6f4;min-width:0}
+.auditTable table{width:100%;font-size:.87rem;line-height:1.35;font-variant-numeric:tabular-nums;border-collapse:collapse;color:#142e3c}
+.auditTable caption{text-align:left;font-weight:bold;color:#113a44;padding:.75rem 0 .5rem}
+.auditTable td,.auditTable th{text-align:right;border-bottom:1px solid #c7d8d3;padding:.34rem .22rem;overflow-wrap:normal}
+.auditTable th:first-child{text-align:left;overflow-wrap:anywhere}
+.auditTable thead th{color:#456060;font-size:.79rem}
+.auditTable a{color:#0b5956;text-decoration:underline;text-underline-offset:2px}
+.auditTable tr:hover{background:#e2edea}.auditTable small{display:block;font-size:.8rem;line-height:1.45;color:#365058;padding:.63rem .1rem 0}
+@media(max-width:1080px){.auditTable{padding:0 .3rem .45rem}.auditTable table{font-size:.78rem}.auditTable th,.auditTable td{padding:.33rem .1rem}}
 </style></head>
 <body>
 <header><div class="wrap"><a class="brand" href="https://prisonrecords.github.io/">Prison<em>Records</em></a><nav><a href="https://prisonrecords.github.io/Map/">Map</a><a href="https://prisonrecords.github.io/Map/database/">Database</a><a href="https://prisonrecords.github.io/Map/database/issues/issues.zip">Offline ZIP ↓</a></nav></div></header>
@@ -48,7 +57,7 @@ footer{margin:1.4rem 0 3rem;color:var(--fade);font-size:.91rem}footer p{max-widt
 <p>The criminal filter includes formal charges and resolutions. Use legal status to distinguish them. The conspiracy filter is limited to records expressly addressing a conspiracy, including a vacated civil verdict. Shared ownership or a meeting by itself is excluded.</p>
 <p>Use multiple topics to require all of them. Each card’s year identifies a focal event or disposition. Source records sort by the first year in their original period or review date. Missing years sort last. The source tab retains original text and labels even if no card has been written.</p>
 <p>Outcome shortcuts show totals across the index. Select one to combine it with your other filters. Cards count specific questions or decisions. Several can apply to one case.</p><p>The Outcome filter separates an express decision against prosecution, a judge’s unconditional discharge and a failure to discipline. Fee relief, vacated judgments, civil settlements and unverified results remain separate. A missing sentence in the record cannot establish that someone escaped punishment.</p>
-<dl id="legend"></dl><p id="coverage"></p>
+<p>Follow the money opens the outcomes with further financial checks. Click the first cell in a table row for its source. The offline ZIP includes schedules.csv for the underlying comparisons.</p><dl id="legend"></dl><p id="coverage"></p>
 <p>Counts refer to rows or cards, not distinct people or offenses. Amounts may overlap. The index never adds unlike entries. Copies and downloads run in this browser. The evidence links open the publisher’s material.</p>
 </details>
 <p class="flex"><a href="https://prisonrecords.github.io/Map/database/issues/cards.csv">All cards</a><a href="https://prisonrecords.github.io/Map/database/issues/evidence.csv">Evidence links</a><a href="https://prisonrecords.github.io/Map/database/issues/catalog.json">JSON</a><a href="https://prisonrecords.github.io/Map/database/prison-records.sqlite">SQLite</a><a href="https://prisonrecords.github.io/Map/database/issues/README.md">Data guide</a></p>

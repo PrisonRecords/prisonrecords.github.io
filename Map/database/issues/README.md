@@ -2,11 +2,22 @@
 
 [Open the index](https://prisonrecords.github.io/Map/database/issues/) · [Offline copy](https://prisonrecords.github.io/Map/database/issues/issues.zip) · [Public database](https://prisonrecords.github.io/Map/database/)
 
+## After the finding
+
+[Open the 17 follow-up cards](https://prisonrecords.github.io/Map/database/issues/#outcome=follow) · [Download the tables](https://prisonrecords.github.io/Map/database/issues/schedules.csv)
+
+- [Catahoula](https://prisonrecords.github.io/Map/database/issues/#case=catahoula-carry&compare=catahoula-cash) has two separate issues. The closing and opening balances differ by $53,929. The next year the direction of the amount due between funds reversed. Each year-end statement is linked.
+- [Richwood](https://prisonrecords.github.io/Map/database/issues/#case=richwood-unused-beds) compares daily counts with the published 677 benchmark. Count dates where each raw count column falls below 677, excluding January 29, 2024. Never multiply by a historical rate without verifying the applicable order.
+- [Tallulah](https://prisonrecords.github.io/Map/database/issues/#case=tallulah-debt) follows 13 years of state debt payments. [Orleans](https://prisonrecords.github.io/Map/database/issues/#case=orleans-bail) compares five court reports with the city council resolution.
+- [Kirkuk](https://prisonrecords.github.io/Map/database/issues/#case=kirkuk-order&compare=kirkuk-projects) distinguishes payments, fee changes and follow-on work. [Iraqi oil](https://prisonrecords.github.io/Map/database/issues/#case=iraq-dfi-settlement) separates contract adjustments from refunds. [Summit](https://prisonrecords.github.io/Map/database/issues/#case=summit-claim) separates a lawsuit from money recovered.
+
+Rows in schedules.csv include different accounting bases. Read the scope and source for each series. In cards.csv, follow_up marks this review and schedule contains the table or an empty object. Table rows end with an HTTPS URL from the same card's extra_sources list. The build checks this link. The database exposes the same rows in issue_schedule.
+
 [Show decisions against punishment](https://prisonrecords.github.io/Map/database/issues/#outcome=stopped) · [Compare two prosecution decisions](https://prisonrecords.github.io/Map/database/issues/#case=bop-mortgage&compare=doj-client)
 
 [Institutional responses](https://prisonrecords.github.io/Map/database/issues/#outcome=response) · [Review requests and complaints](https://prisonrecords.github.io/Map/database/issues/#outcome=scrutiny) · [Prison and financial sanctions](https://prisonrecords.github.io/Map/database/issues/#outcome=sanctions) · [Unresolved accounting](https://prisonrecords.github.io/Map/database/issues/#outcome=unresolved)
 
-All 65 cards have an outcome assessment as of December 12, 2026. Some concern only a disclosure or a business transaction. Some proceedings are still unresolved. The shortcuts show totals for selected kinds of outcomes and do not exhaust the menu. A count of cards is distinct from the number of cases or people. Two questions refer to the same Greenberg complaint, for example. Original record coverage is shown separately in the reader.
+All 74 cards have an outcome assessment as of December 12, 2026. Some concern only a disclosure or a business transaction. Some proceedings are still unresolved. The shortcuts show totals for selected kinds of outcomes and do not exhaust the menu. A count of cards is distinct from the number of cases or people. Two questions refer to the same Greenberg complaint, for example. Original record coverage is shown separately in the reader.
 
 **Outcome** tracks the decision after a finding. The first shortcut includes a conviction with an unconditional discharge, an express decision against criminal prosecution after an investigative finding, or a documented failure to discipline. Read **What happened next** for employment consequences and other measures. Agency findings apply their own standards. The criminal cases filter retains its narrower scope. A waiver, a missing sentence, an unanswered request and a case with no outcome review are separate from this shortcut.
 

@@ -80,3 +80,6 @@ WHERE outcome IN ('Unconditional discharge','No discipline','Prosecution decline
 SELECT title, outcome, authority, effect, next_record FROM issue_index
 WHERE outcome IN ('Recommendation closed','Correction reported','Recommendations open','Contract action','No recommendations','Institutional remedy','State takeover')
 ORDER BY outcome, year;
+
+-- Preserve the period, source and accounting unit. Stages can overlap.
+SELECT * FROM issue_schedule ORDER BY issue_id,position;

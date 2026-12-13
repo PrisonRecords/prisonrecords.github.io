@@ -27,7 +27,7 @@ import tempfile
 from urllib.parse import urldefrag
 
 
-SCHEMA_VERSION = "1.3"
+SCHEMA_VERSION = "1.4"
 INPUTS = (
     ('trump_activity', 'Map/financial-history/trump-disclosures/claims.csv', 'Trump reported trades and business changes', 'claims', True),
     ('trump_activity_captures', 'Map/financial-history/trump-disclosures/source-captures.csv', 'Trump activity source register', 'captures', True),
@@ -159,6 +159,18 @@ CREATE INDEX issue_topic ON issue_topics(topic);
 CREATE INDEX issue_actor ON issue_actors(actor);
 CREATE INDEX issue_record ON issue_links(record_id);
 CREATE INDEX issue_group ON issue_cards(group_id);
+CREATE VIEW issue_schedule AS
+ SELECT r.original_id AS issue_id, j.key+1 AS position,
+ json_extract(json_extract(r.row_json,'$.schedule'),'$.title') AS schedule_title,
+ json_extract(j.value,'$[0]') AS entry,
+ json_extract(json_extract(r.row_json,'$.schedule'),'$.cols[1]') AS measure,
+ json_extract(j.value,'$[1]') AS value,
+ json_extract(json_extract(r.row_json,'$.schedule'),'$.cols[2]') AS second_measure,
+ CASE WHEN json_array_length(j.value)=4 THEN json_extract(j.value,'$[2]') END AS second_value,
+ json_extract(j.value,'$[#-1]') AS source_url,
+ json_extract(json_extract(r.row_json,'$.schedule'),'$.note') AS scope
+ FROM raw_rows r, json_each(json_extract(r.row_json,'$.schedule'),'$.rows') j
+ WHERE r.dataset_id='issues';
 CREATE VIEW issue_index AS
  SELECT a.*,
  (SELECT group_concat(topic,' | ') FROM issue_topics t WHERE t.issue_id=a.issue_id) AS topics,
@@ -396,6 +408,15 @@ def import_issue(db, item_id, row):
     check(len(row["finding"])<=360 and len(row["title"])<=110, "split into shorter records")
     result = row["outcome"]
     valid = ['Accounting unresolved', 'Civil settlement', 'Clemency with obligations', 'Complaint filed', 'Conditional approval', 'Contract action', 'Contract decision', 'Contract terms', 'Correction reported', 'Disclosure amended', 'Disclosure only', 'Fee paid', 'Fee relief', 'Final outcome unverified', 'Financial sanction', 'Financial sanction paid', 'Institutional remedy', 'Institutional transfer', 'Judgment vacated', 'Limited waiver', 'Mixed outcomes', 'No added civil fine', 'No discipline', 'No recommendations', 'Not assessed', 'Oversight requested', 'Ownership documented', 'Prison sentence', 'Prosecution declined', 'Recommendation closed', 'Recommendations open', 'Reconciled', 'Recusal documented', 'Regulatory authorization', 'Review initiated', 'Review referred', 'Rule adopted', 'Sentence unverified', 'Spending authorized', 'State takeover', 'Transaction documented', 'Unconditional discharge', 'Withholding upheld']
+    valid.extend(["Repeat finding","Debt repaid","Claim denied","Jurisdictional dismissal","Cost reduction","Recovery sought"])
+    check(row.get("follow_up","0") in {"0","1"}, "follow-up marker")
+    sch=json.loads(row.get("schedule","{}"))
+    if sch:
+        check(bool(sch.get("title") and sch.get("note") and sch.get("rows")),"incomplete evidence table")
+        check(len(sch["cols"]) in (2,3),"two or three columns")
+        urls={e["url"] for e in extra}
+        for step in sch["rows"]:
+            check(len(step)==len(sch["cols"])+1 and step[-1] in urls and all(isinstance(v,str) and v for v in step),"uncited schedule row")
     check(result in valid, "unknown outcome")
     check(all(bool(row[k].strip())==(result!="Not assessed") for k in ("authority","effect")), "supply source or decision maker and consequence together")
     rules = {"Unconditional discharge":{"Conviction"},"Prosecution declined":{"Prosecution declined"},
@@ -408,6 +429,7 @@ def import_issue(db, item_id, row):
                   "Complaint filed":{"Civil complaint"},"No recommendations":{"Audit finding"},
                   "Recommendations open":{"Audit finding"},"Recommendation closed":{"Audit finding"},
                   "Correction reported":{"Audit finding"}})
+    rules.update({"Repeat finding":{"Audit finding"},"Claim denied":{"Civil ruling"},"Recovery sought":{"Civil ruling"},"Jurisdictional dismissal":{"Civil dismissal"}})
     check(result not in rules or status in rules[result], "incompatible outcome and status")
     if result in {"Prosecution declined","Unconditional discharge","No discipline"}:
         check(row["basis"] in {"Court record","Agency finding"}, "outcome requires an express finding")

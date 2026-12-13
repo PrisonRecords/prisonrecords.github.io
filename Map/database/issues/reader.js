@@ -21,7 +21,7 @@ for(const r of rows){
  years.set(r.item_id,Number((r.date.match(/(?:18|19|20)\d{2}/)||[])[0])||0)
 }
 for(const x of cards){
- content.set(x.issue_id,norm([x.issue_id,x.year,x.title,x.area,x.actors.join(' '),x.basis,standard(x.legal_status),standard(x.coordination),x.disposition,x.outcome,x.authority,x.effect,x.finding,x.stake,x.qualification,x.next_record, ...x.refs.map(k=>original.get(k).id),...x.topics.map(k=>alias[k]),conspiracy(x)?'conspiracy conspiratorial':'',x.issue_id.startsWith('union')?'inmate welfare commissary':'',x.area==='UAE and World Liberty'?'united arab emirates':''].join(' ')));
+ content.set(x.issue_id,norm([x.issue_id,x.year,x.title,x.area,x.actors.join(' '),x.basis,standard(x.legal_status),standard(x.coordination),...((x.schedule?.rows||[]).flatMap(row=>row.slice(0,-1))),x.disposition,x.outcome,x.authority,x.effect,x.finding,x.stake,x.qualification,x.next_record, ...x.refs.map(k=>original.get(k).id),...x.topics.map(k=>alias[k]),conspiracy(x)?'conspiracy conspiratorial':'',x.issue_id.startsWith('union')?'inmate welfare commissary':'',x.area==='UAE and World Liberty'?'united arab emirates':''].join(' ')));
  years.set(x.issue_id,x.year)
 }
 function options(id,first,values){
@@ -30,8 +30,9 @@ function options(id,first,values){
 const pairs=v=>uniq(v).sort((a,b)=>a.localeCompare(b)).map(x=>[x,x]);
 const stopped=x=>['Unconditional discharge','No discipline','Prosecution declined'].includes(x.outcome);
 const groups={
+ follow:['Follow the money','What happened after the finding? These cards connect decisions to later balances, disbursements, claims and unresolved collections. Open any table row for the original source.',x=>x.follow_up],
  stopped:['Punishment withheld','An express decision against prosecution, a documented failure to discipline or a conviction without a sentence penalty. The cards identify other consequences.',stopped],
- response:['Institutional response','These cards trace what an institution did after a ruling or audit. A change in procedure, a takeover or a closed recommendation does not establish repayment or punishment.',x=>['Recommendation closed','Correction reported','Recommendations open','Contract action','No recommendations','Institutional remedy','State takeover'].includes(x.outcome)],
+ response:['Institutional response','These cards trace what an institution did after a ruling or audit. A change in procedure, a takeover or a closed recommendation does not establish repayment or punishment.',x=>['Recommendation closed','Correction reported','Recommendations open','Contract action','No recommendations','Institutional remedy','State takeover','Repeat finding'].includes(x.outcome)],
  scrutiny:['Review or complaint','Includes requests, referrals, investigations and civil complaints. Two cards can concern the same proceeding. None of these steps establishes guilt.',x=>['Oversight requested','Review referred','Review initiated','Complaint filed'].includes(x.outcome)],
  sanctions:['Prison or financial penalty','A sentence or financial sanction was imposed. Read each card to distinguish an order from actual payment or time served.',x=>['Prison sentence','Financial sanction','Financial sanction paid'].includes(x.outcome)],
  unresolved:['Unresolved accounting','These records document an amount without resolving the counterpart, reconciliation or final recipient.',x=>x.outcome==='Accounting unresolved']
@@ -127,6 +128,12 @@ const dl=(entries)=>'<dl>'+entries.filter(e=>e[1]).map(([a,b])=>'<div><dt>'+esc(
 function action(x){
  const id=esc(uid(x));return '<div class="actions"><button class="main" data-copy="'+id+'">Copy brief</button><button data-url="'+id+'">Copy link</button>'+(isCase(x)?'<button data-compare="'+id+'">'+(pinned===uid(x)?'Unpin':pinned?'Keep this one':'Compare')+'</button>':'')+'</div>'
 }
+function auditTable(x){
+ const s=x.schedule;
+ if(!s || !s.rows)return '';
+ const entries=s.rows.map(row=>'<tr>'+row.slice(0,-1).map((z,j)=>j===0?'<th scope="row">'+link(row.at(-1),z)+'</th>':'<td>'+esc(z)+'</td>').join('')+'</tr>').join('');
+ return '<section class="auditTable"><table><caption>'+esc(s.title)+'</caption><thead><tr>'+s.cols.map(c=>'<th scope="col">'+esc(c)+'</th>').join('')+'</tr></thead><tbody>'+entries+'</tbody></table><small>'+esc(s.note)+'</small></section>'
+}
 function card(x){
  const name=x.actors.map(y=>'<button class="who" data-actor="'+esc(y)+'">'+esc(y)+'</button>').join(' · ');
  const related=cards.filter(t=>t.issue_id!==x.issue_id&&(t.group_id===x.group_id||t.refs.some(i=>x.refs.includes(i))));
@@ -134,7 +141,7 @@ function card(x){
  return '<article data-key="'+x.issue_id+'"><div class="kicker">'+esc(x.area)+' &nbsp; / &nbsp; '+x.year+' &nbsp; / &nbsp; '+esc(x.basis)+'</div><h2>'+esc(x.title)+'</h2>'+
  (blocks.length?'<div class="posture">'+blocks.map(z=>'<div><b>'+z[0]+'</b>'+esc(z[1])+'</div>').join('')+'</div>':'')+
  '<p class="fact">'+esc(x.finding)+'</p><p class="by">'+name+'</p>'+
- dl([['What happened next',x.effect],['Decision maker or record',x.authority],['At stake',x.stake],['What this leaves open',x.qualification],['Next record',x.next_record]])+
+ dl([['What happened next',x.effect]])+auditTable(x)+dl([['Decision maker or record',x.authority],['At stake',x.stake],['What this leaves open',x.qualification],['Next record',x.next_record]])+
  '<div class="tags">'+topics(x).map(topicButton).join(' · ')+'</div>'+action(x)+cite(x)+
  (related.length?'<div class="related"><strong>Read alongside</strong>'+related.map(v=>peek(v.issue_id,v.title)).join('')+'</div>':'')+
  '<p class="outside">Reviewed '+x.reviewed_on+' · '+esc(x.issue_id)+'</p></article>'
