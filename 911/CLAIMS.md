@@ -2,7 +2,7 @@
 
 Generated from `claims.csv` by `tools/render.py`. Edit the CSV, then rerun.
 
-39 claims: 11 holds, 9 partly, 5 unresolved, 14 does not hold.
+40 claims: 11 holds, 11 partly, 5 unresolved, 13 does not hold.
 
 Grades: **holds** means primary records support it; **partly** means the core fact is real but the claim goes further than the record; **unresolved** means credible evidence exists on both sides and the deciding test has not been done; **does not hold** means the records contradict it or nothing supports it.
 
@@ -40,21 +40,21 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 
 ### 911-D04: The strike ended an investigation into the $2.3 trillion and destroyed its evidence.
 
-**Grade: does not hold.** No record shows a live investigation housed in the impact zone or records lost from one. The problem stayed on the books and in public audits afterward.
+**Grade: partly.** The Army office hit hardest lost nearly all its financial experts and computer files. But no record shows a live $2.3T inquiry in that office, and the IG's DoD-wide review went on: eight days later it reported $1.1T more in unsupported entries.
 
 - **Raised by:** Daniel
-- **For:** The budget analysts who died worked with Army money; their files and memory were lost. (911-S003)
-- **Against:** The IG's $2.3T finding was DoD-wide and public since Feb 2000. Later audits kept finding the same kind of failure: $6.5T in unsupported Army adjustments for FY2015 and eight straight failed DoD audits through Dec 2025. (911-S002, 911-S004, 911-S005)
-- **What would settle it:** Records of an open inquiry assigned to RSW in Sept 2001, and of what files were lost.
+- **For:** The Army office hit hardest lost 40 people, nearly all its financial experts and its computer files, weeks before year-end. (911-S003, 911-S046)
+- **Against:** The $2.3T finding was DoD-wide and public since 2000. On Sept 19, 2001 the IG reported $1.1T in unsupported FY2000 entries and described the $800B FY1999 Cleveland entry. Later audits kept finding the same failure: $6.5T in unsupported Army FY2015 adjustments and eight failed audits through Dec 2025. (911-S002, 911-S044, 911-S045, 911-S004, 911-S005)
+- **What would settle it:** An inventory of the files lost in the Army office, and a record of an open inquiry assigned to it in Sept 2001.
 - **Manuscript part:** 2
 
 ### 911-D05: The timing shows they were about to be discovered.
 
-**Grade: does not hold.** The $2.3T number had been in a public IG report for 19 months, so Sept 10 was not a moment of new exposure.
+**Grade: does not hold.** The $2.3T number had been public for over a year, in an IG report and a congressional hearing, so Sept 10 was not a moment of new exposure.
 
 - **Raised by:** Daniel
 - **For:** Rumsfeld raised it the day before. (911-S001)
-- **Against:** DoD IG report D-2000-091 is dated Feb 25, 2000. (911-S002)
+- **Against:** DoD IG report D-2000-091 is dated Feb 25, 2000, and Congress heard the figure at a public hearing on May 9, 2000. (911-S002, 911-S044)
 - **What would settle it:** A record of a new disclosure or probe scheduled after Sept 10, 2001.
 - **Manuscript part:** 2
 
@@ -83,7 +83,7 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 **Grade: partly.** For 2.25 seconds, yes. NIST measured a free-fall stage over about eight stories within a 5.4 s descent of the north face.
 
 - **Raised by:** Daniel
-- **For:** NIST's own Stage 2 measurement. (911-S007)
+- **For:** NIST's own Stage 2 measurement; an independent fit to NIST's plotted points reproduces 9.81 m/s2 over that interval. (911-S007, 911-S049)
 - **Against:** The whole measured descent was about 40% slower than free fall; NIST says its model explains the free-fall stage. (911-S007)
 - **What would settle it:** Settled as measurement; meaning disputed (see A02).
 - **Manuscript part:** 3
@@ -103,8 +103,8 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 **Grade: does not hold.** No record of asbestos fines or orders against Silverstein was found. The towers' spray asbestos was limited to the North Tower's lower floors and some shafts.
 
 - **Raised by:** Daniel
-- **For:** Asbestos fireproofing was in the North Tower up to floor 36-38. (911-S032)
-- **Against:** The leases bound the lessees to keep paying rent and to rebuild even if insurance fell short. WTC 7 dates from the 1980s; no asbestos problem was found for it in these sources. (911-S032, 911-S033)
+- **For:** Asbestos fireproofing was in the North Tower up to floors 36-38, and the Port Authority had a pre-2001 plan to remove WTC asbestos over seven years, partly because it cost rental revenue. (911-S032, 911-S048)
+- **Against:** That plan and its costs were the Port Authority's, with no figure in the record. The leases bound the lessees to keep paying rent and to rebuild even if insurance fell short. WTC 7 dates from the 1980s; no asbestos problem was found for it in these sources. (911-S032, 911-S033, 911-S048)
 - **What would settle it:** Port Authority or city records of asbestos orders, fines or cost estimates tied to the 2001 lessees.
 - **Manuscript part:** 4
 
@@ -203,7 +203,7 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 **Grade: holds.** Audits have failed every year they were attempted, with trillions in unsupported entries.
 
 - **Raised by:** Daniel
-- **For:** $2.3T unsupported entries (FY1999); $6.5T Army FY2015; eight failed audits to Dec 2025. (911-S002, 911-S004, 911-S005)
+- **For:** $2.3T unsupported entries (FY1999); $1.1T more (FY2000); $6.5T Army FY2015; eight failed audits to Dec 2025. (911-S002, 911-S045, 911-S004, 911-S005)
 - **Against:** DoD says it is improving and targets 2028. (911-S005)
 - **What would settle it:** Settled as to audit results.
 - **Manuscript part:** 2
@@ -403,3 +403,13 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 - **Against:** Commission found no evidence Thumairy assisted the hijackers; House committee called the 28 pages unverified leads; Saudi Arabia denies it. (911-S019, 911-S039)
 - **What would settle it:** The outcome of the SDNY case.
 - **Manuscript part:** 6
+
+### 911-K02: WTC 7's collapse destroyed SEC investigation files.
+
+**Grade: partly.** SEC items were destroyed with its WTC 7 offices. Copies of key documents were recovered from headquarters, and the one case on record here went ahead.
+
+- **Raised by:** Widely repeated in 9/11 truth material
+- **For:** An SEC judge's 2007 decision says items were destroyed with the Commission's WTC 7 offices. (911-S047)
+- **Against:** The same decision says a deficiency letter and two examination reports were retrieved from the headquarters database and used in the case. (911-S047)
+- **What would settle it:** An SEC inventory of cases and files lost at WTC 7, and whether any case closed because of the loss.
+- **Manuscript part:** 3

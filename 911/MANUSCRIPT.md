@@ -2,7 +2,7 @@
 
 *A standalone evidence packet of the PrisonRecords legal lane. Draft of December 13, 2026.*
 
-**How to read this.** Every factual sentence ends with a bracketed source ID from [`sources.csv`](sources.csv) (readable copy: [SOURCES.md](SOURCES.md)), for example [911-S003]. Each disputed point carries a ledger ID from [`claims.csv`](claims.csv) (readable copy: [CLAIMS.md](CLAIMS.md)), for example (911-D04), where the evidence on both sides is laid out and graded. Sentences without a bracket are inference, and they are written to read as inference. This packet names no living person as having committed a crime or planned the attacks, because no record here shows a charge or finding to that effect.
+**How to read this.** Every factual sentence ends with a bracketed source ID from [`sources.csv`](sources.csv) (readable copy: [SOURCES.md](SOURCES.md)), for example [911-S003]. Each disputed point carries a ledger ID from [`claims.csv`](claims.csv) (readable copy: [CLAIMS.md](CLAIMS.md)), for example (911-D04), where the evidence on both sides is laid out and graded. A companion manuscript by Astra, the repo's desktop agent, follows the money from Iraq to Iran and checks the WTC 7 fall time: [War for Profit](war-for-profit/README.md). The two essays share this folder's sources index and claims ledger and are written separately. Sentences without a bracket are inference, and they are written to read as inference. This packet names no living person as having committed a crime or planned the attacks, because no record here shows a charge or finding to that effect.
 
 ---
 
@@ -44,11 +44,13 @@ Read with no benefit of the doubt, the sequence is: a public admission of untrac
 
 Three records change the picture.
 
-**The number was already public.** The $2.3 trillion came from the Defense Department Inspector General's audit of the FY1999 financial statements, dated February 25, 2000. That is nineteen months before Rumsfeld's speech [911-S002]. Rumsfeld was repeating a published finding, not revealing a new one, so September 10 was not a moment when anyone was "about to be discovered" (911-D05).
+**The number was already public.** The $2.3 trillion came from the Defense Department Inspector General's audit of the FY1999 financial statements, dated February 25, 2000, nineteen months before Rumsfeld's speech [911-S002]. Congress heard the same figure at a public hearing on May 9, 2000 [911-S044]. Rumsfeld was repeating a published finding, not revealing a new one, so September 10 was not a moment when anyone was "about to be discovered" (911-D05).
 
 **It was accounting entries, not missing cash.** The Inspector General found that $2.3 trillion of accounting entries "were not supported by adequate audit trails or sufficient evidence to determine their validity" [911-S002]. The entries had been made to force data to agree with other sources, correct errors and add data, and the report handles cash separately [911-S002]. That is a failure of record-keeping so large that nobody can prove where the underlying money went. It is not proof the money was stolen (911-D02).
 
-**The problem did not die with the people in Wedge 1.** No record found here shows an investigation of the $2.3 trillion assigned to the offices that were hit, or records of such an investigation lost in the fire (911-D04). The same kind of failure kept appearing in public audits afterward. In 2016 the Inspector General found $6.5 trillion in year-end adjustments to Army accounts for FY2015 that were not adequately supported [911-S004]. On December 19, 2025 the Pentagon failed its eighth straight full audit, with 26 material weaknesses [911-S005] (911-D20). If the attack had been meant to bury the accounting problem, it failed, because the problem stayed on the public record.
+**The people and the files.** The Army's own history says the office hit hardest lost 40 people, "nearly all of its financial experts and computer files," weeks before the end of the fiscal year, and still finished its year-end work on time [911-S046]. That is a real loss of records. No record found here shows what those files held, or that an investigation of the $2.3 trillion was assigned to that office (911-D04).
+
+**The audit did not stop.** Eight days after the attack, the Inspector General reported another $1.1 trillion in unsupported or improper department-level entries for FY2000, and described a single $800 billion entry from the FY1999 books [911-S045]. The same kind of failure kept appearing in public audits after that. In 2016 the Inspector General found $6.5 trillion in year-end adjustments to Army accounts for FY2015 that were not adequately supported [911-S004]. On December 19, 2025 the Pentagon failed its eighth straight full audit, with 26 material weaknesses [911-S005] (911-D20). If the attack had been meant to bury the accounting problem, it failed, because the problem stayed on the public record.
 
 **Where the plane hit.** Flight 77 made a 330-degree descending turn before impact [911-S016]. Wedge 1, the section hit, had just been renovated and was five days from official completion; about 3,800 of its intended 4,500 to 5,000 occupants had moved in [911-S003]. Nothing in the record shows the impact point was chosen for the offices behind it (911-D06).
 
@@ -56,7 +58,7 @@ Three records change the picture.
 
 ### What survives
 
-The Army budget staff did die in disproportionate numbers, and the Pentagon's books were, and still are, unauditable on a scale of trillions [911-S003; 911-S002; 911-S005]. The fair reading is that the Pentagon's financial oversight was already broken and stayed broken after 9/11, with no one held to account. That is a damning finding in its own right. It does not need the attack to explain it, and the attack did not end it.
+The Army budget staff did die in disproportionate numbers, and their office lost most of its computer files [911-S003; 911-S046]. The Pentagon's books were, and still are, unauditable on a scale of trillions [911-S002; 911-S005]. What those lost files held is the open question worth chasing. The fair reading is that the Pentagon's financial oversight was already broken and stayed broken after 9/11, with no one held to account. That is a damning finding in its own right. It does not need the attack to explain it, and the attack did not end it.
 
 ---
 
@@ -70,7 +72,9 @@ About 3,000 architects and engineers had signed AE911Truth's petition for a new 
 
 ### Testing it
 
-**Free fall is real but partial.** NIST's measurement shows free fall for 2.25 seconds inside a descent that took 5.4 seconds overall, about 40 percent longer than free fall [911-S007]. NIST says its model of an interior collapse that began at a single critical column after fire-driven thermal expansion accounts for that stage [911-S006; 911-S007]. AE911Truth's study says the opposite [911-S009]. The free-fall interval is a fact both sides accept; what it means is the dispute (911-D09).
+**Free fall is real but partial.** NIST's measurement shows free fall for 2.25 seconds inside a descent that took 5.4 seconds overall, about 40 percent longer than free fall [911-S007]. NIST says its model of an interior collapse that began at a single critical column after fire-driven thermal expansion accounts for that stage [911-S006; 911-S007]. AE911Truth's study says the opposite [911-S009]. An independent straight-line fit to NIST's own plotted points for that interval gives 9.81 meters per second squared, which is gravity [911-S049]. The free-fall interval is a fact both sides accept; what it means is the dispute (911-D09).
+
+**What was inside.** WTC 7 housed offices of the Securities and Exchange Commission, and an SEC judge later recorded that items were destroyed with them [911-S047]. The same decision shows that the key documents in that case were recovered from headquarters and the case went ahead [911-S047]. Files were lost; no record here shows a case that ended because of it (911-K02).
 
 **The sound problem.** NIST calculated that the smallest explosive charge able to cut the critical column would have been heard at 130 to 140 decibels at least half a mile away, and no such sound was recorded [911-S007]. The seismic record from Columbia's Lamont-Doherty observatory lists two impacts and three collapses and nothing else; WTC 7's signal came at 5:20:33 pm [911-S029] (911-L06).
 
@@ -94,7 +98,7 @@ In July 2001, weeks before the attacks, companies led by Larry Silverstein close
 
 ### Testing it
 
-**Asbestos.** The asbestos-containing spray went on the North Tower only up to the 36th floor and parts of the 37th and 38th; an asbestos-free product was used above that and throughout the South Tower, and an asbestos "hard coat" lined some shafts and mechanical-floor ceilings [911-S032]. This packet found no record of fines, orders or cost estimates for asbestos removal charged to Silverstein's companies (911-D10). That gap is worth a records request to the Port Authority, but as things stand the asbestos motive has no document behind it.
+**Asbestos.** The asbestos-containing spray went on the North Tower only up to the 36th floor and parts of the 37th and 38th; an asbestos-free product was used above that and throughout the South Tower, and an asbestos "hard coat" lined some shafts and mechanical-floor ceilings [911-S032]. Asbestos was a real business problem at the complex: a May 2001 court opinion records that the Port Authority had been removing it since the 1980s and planned to remove more over seven years, partly because it cost rental income [911-S048]. That plan and its cost belonged to the Port Authority, and the opinion gives no dollar figure [911-S048]. This packet found no record of fines, orders or cost estimates for asbestos removal charged to Silverstein's companies (911-D10). That gap is worth a records request to the Port Authority, but as things stand the asbestos motive has no document behind it.
 
 **The leases cut the other way.** The towers' leases required the lessees to keep paying rent after a disaster and to rebuild at their own expense even if insurance fell short; insurance, including terrorism coverage, was required by the lease and by the lender [911-S033]. The repo's audit of these payments states that they do not establish that any beneficiary caused or had advance knowledge of the attacks [911-S033]. Benefits are documented, but so are heavy obligations, and no record gives a personal profit figure (911-D11).
 
@@ -154,11 +158,11 @@ No document, witness, court finding or money trail in this record links a U.S. o
 
 **Weakest points of the thesis.**
 
-1. **The Pentagon strike as a cover-up.** The $2.3 trillion was a public 2000 audit finding about accounting entries, and the same failures kept appearing in public audits after the attack [911-S002; 911-S004; 911-S005].
+1. **The Pentagon strike as a cover-up.** The $2.3 trillion was a public 2000 audit finding about accounting entries, and the Inspector General was reporting more unsupported entries eight days after the attack [911-S002; 911-S044; 911-S045]. The office that was hit did lose its files [911-S046], but nothing shows they held the evidence.
 2. **The asbestos motive.** No record shows asbestos fines or orders against Silverstein's companies, and the leases bound them to rebuild and keep paying rent [911-S032; 911-S033].
 3. **Officials manufactured the attack.** Nothing in the record links an official to the plot, while the money trail and the attacker's own statement point to al-Qaeda [911-S018; 911-S028].
 
-**The version that survives hostile scrutiny.** Officials were warned and did not act. When the attack came, some of them reached for a war with Iraq within hours, and that war and the occupations that followed delivered trillions in spending to contractors and to companies tied to people in power. The Pentagon's own books were unauditable before, during and after, and no oversight body forced an accounting. The collapse of WTC 7 was closed by an official investigation that did not test for explosives, and the one attempt to put that question to a grand jury was turned away on standing. That is a story of an attack exploited by people who already wanted what it gave them, under oversight that had stopped working. The record supports that story. It does not, as it stands, support the claim that the attack itself was manufactured.
+**The version that survives hostile scrutiny.** Officials were warned and did not act. When the attack came, some of them reached for a war with Iraq within hours, and the wars that followed brought about $2 trillion in war funding and tens of billions in revenue to contractors, including the company the Vice President had run [911-S035; 911-S034]. The Pentagon's own books were unauditable before, during and after, and no oversight body forced an accounting. The collapse of WTC 7 was closed by an official investigation that did not test for explosives, and the one attempt to put that question to a grand jury was turned away on standing. That is a story of an attack exploited by people who already wanted what it gave them, under oversight that had stopped working. The record supports that story. It does not, as it stands, support the claim that the attack itself was manufactured.
 
 ---
 
