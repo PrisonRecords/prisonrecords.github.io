@@ -1,0 +1,14 @@
+test,calculation,result,unit,status,claim_ids
+Combined schedule,196875000 + 65625000,262500000,USD,reported lines,ACT-16 ACT-17
+Prior stake retained,38.25 / 75 x 100,51,percent,observed ratio,ACT-21
+Voting and economic rights may differ,69 + 1,70,percent ownership traced,derived,ACT-22
+Complaint subtraction,262500000 minus about 187000000,75500000,approx USD,"alleged, requires same scope",ACT-25
+Proportional case,500000000 x 75% x 70%,262500000,USD,conditional model,ACT-26
+First half under that model,250000000 x 75%,187500000,USD,conditional family level,ACT-26
+Ending stake through trust,38.25% x 70%,26.775,percent ownership of each holding company,conditional indirect ownership,ACT-22
+Issuer and disclosed token counts,15750000000 / 22500000000 x 100,70,percent,separate instruments,ACT-27
+Reported token proceeds,sum 124.3–124.12 excluding 124.5a and 124.6a,526810321,USD,reported lines,ACT-29
+Witkoff Holdings aggregate,68875000 + 38063819,106938819,USD,multiple underlying businesses,ACT-30
+Rounding check,3313527000 minus 3313526817,183,USD,rounding distance,ACT-32
+Before other costs,66730000 minus 63993000,2737000,USD,different accounting lines,ACT-36
+Expense less payable increase,63993000 minus 8171000,55822000,USD,conditional accrual reconciliation,ACT-36

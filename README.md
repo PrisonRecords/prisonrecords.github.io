@@ -2,6 +2,8 @@
 
 ## How public money becomes private income
 
+[World Liberty · Trace the $262.5 million through two LLCs](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#equity)
+
 [Trump’s two terms · Transactions, LLCs and equity proceeds](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/)
 
 [Whose policy was it first? Presidential orders, prison grants and oil payments](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/)

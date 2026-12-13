@@ -1,5 +1,7 @@
 # Whose policy was it first?
 
+[World Liberty · Trace the $262.5 million through two LLCs](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#equity)
+
 [Trump’s two terms · Search 32,396 entries and compare the LLC lists](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/)
 
 **December 12, 2026** · [Read the comparison](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/) · [Download the evidence](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/evidence.zip) · [Brief](https://prisonrecords.github.io/Map/financial-history/presidential-decisions/brief.txt)

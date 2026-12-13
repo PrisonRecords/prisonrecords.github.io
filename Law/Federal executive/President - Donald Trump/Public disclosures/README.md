@@ -1,5 +1,7 @@
 # Public disclosures
 
+[World Liberty · Trace the $262.5 million through two LLCs](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#equity)
+
 [Trump’s two terms · Search 32,396 entries and compare the LLC lists](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/)
 
 Public annual and transaction reports, watchdog formation count and documented securities trades are reviewed separately. The existing company register contains original filing locators, reported 2026 formations and bounded award-search results. Do not add the selected named entities to the watchdog formation count.
