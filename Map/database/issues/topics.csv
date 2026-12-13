@@ -1,0 +1,199 @@
+issue_id,topic,label
+uae-directors,benefit,Private benefit
+uae-directors,conflict,Conflicts of interest
+uae-directors,coordination,Coordination
+slidell-deputies,benefit,Private benefit
+slidell-deputies,coordination,Coordination
+slidell-deputies,crime,Criminal cases
+slidell-deputies,money,Money flows
+union-welfare,money,Money flows
+union-welfare,power,Use of authority
+union-welfare,reporting,Disclosures and discrepancies
+jackson-filing-relief,benefit,Private benefit
+jackson-filing-relief,conflict,Conflicts of interest
+jackson-filing-relief,power,Use of authority
+jackson-filing-relief,reporting,Disclosures and discrepancies
+catahoula-indictment,coordination,Coordination
+catahoula-indictment,crime,Criminal cases
+catahoula-indictment,harm,Harm in custody and beyond
+catahoula-indictment,power,Use of authority
+catahoula-indictment,reporting,Disclosures and discrepancies
+catahoula-plea,crime,Criminal cases
+catahoula-plea,harm,Harm in custody and beyond
+catahoula-plea,power,Use of authority
+catahoula-plea,reporting,Disclosures and discrepancies
+aryam-proceeds,benefit,Private benefit
+aryam-proceeds,conflict,Conflicts of interest
+aryam-proceeds,coordination,Coordination
+aryam-proceeds,money,Money flows
+lasalle-family,benefit,Private benefit
+lasalle-family,conflict,Conflicts of interest
+lasalle-family,coordination,Coordination
+account-six,benefit,Private benefit
+account-six,conflict,Conflicts of interest
+account-six,reporting,Disclosures and discrepancies
+iraq-contract-ring,benefit,Private benefit
+iraq-contract-ring,conflict,Conflicts of interest
+iraq-contract-ring,coordination,Coordination
+iraq-contract-ring,crime,Criminal cases
+iraq-contract-ring,money,Money flows
+scope-audit,conflict,Conflicts of interest
+scope-audit,oversight,Oversight
+scope-audit,power,Use of authority
+orleans-bail,conflict,Conflicts of interest
+orleans-bail,money,Money flows
+orleans-bail,power,Use of authority
+abu-ghraib-vacatur,coordination,Coordination
+abu-ghraib-vacatur,harm,Harm in custody and beyond
+abu-ghraib-vacatur,oversight,Oversight
+abu-ghraib-vacatur,power,Use of authority
+sacks-waivers,benefit,Private benefit
+sacks-waivers,conflict,Conflicts of interest
+sacks-waivers,coordination,Coordination
+sacks-waivers,power,Use of authority
+uae-approvals,benefit,Private benefit
+uae-approvals,coordination,Coordination
+uae-approvals,oversight,Oversight
+uae-approvals,power,Use of authority
+witkoff-contact,conflict,Conflicts of interest
+witkoff-contact,coordination,Coordination
+witkoff-contact,power,Use of authority
+witkoff-revision,conflict,Conflicts of interest
+witkoff-revision,oversight,Oversight
+witkoff-revision,reporting,Disclosures and discrepancies
+usd1-interest,benefit,Private benefit
+usd1-interest,conflict,Conflicts of interest
+usd1-interest,coordination,Coordination
+usd1-interest,money,Money flows
+token-income,benefit,Private benefit
+token-income,coordination,Coordination
+token-income,money,Money flows
+token-income,reporting,Disclosures and discrepancies
+witkoff-income,benefit,Private benefit
+witkoff-income,money,Money flows
+witkoff-income,reporting,Disclosures and discrepancies
+bank-approval,benefit,Private benefit
+bank-approval,conflict,Conflicts of interest
+bank-approval,power,Use of authority
+portfolio-scale,benefit,Private benefit
+portfolio-scale,reporting,Disclosures and discrepancies
+late-reports,oversight,Oversight
+late-reports,reporting,Disclosures and discrepancies
+company-growth,benefit,Private benefit
+company-growth,reporting,Disclosures and discrepancies
+detention-stock,benefit,Private benefit
+detention-stock,conflict,Conflicts of interest
+detention-stock,money,Money flows
+energy-holdings,benefit,Private benefit
+energy-holdings,conflict,Conflicts of interest
+stargate-award,benefit,Private benefit
+stargate-award,coordination,Coordination
+stargate-award,money,Money flows
+stargate-award,reporting,Disclosures and discrepancies
+stargate-dates,money,Money flows
+stargate-dates,reporting,Disclosures and discrepancies
+dubai-shares,benefit,Private benefit
+dubai-shares,money,Money flows
+dubai-shares,reporting,Disclosures and discrepancies
+cerebras,benefit,Private benefit
+cerebras,coordination,Coordination
+cerebras,money,Money flows
+union-bookkeeping,benefit,Private benefit
+union-bookkeeping,money,Money flows
+union-bookkeeping,power,Use of authority
+union-supplier,benefit,Private benefit
+union-supplier,conflict,Conflicts of interest
+union-supplier,coordination,Coordination
+union-supplier,money,Money flows
+catahoula-funds,money,Money flows
+catahoula-funds,reporting,Disclosures and discrepancies
+catahoula-cash,money,Money flows
+catahoula-cash,oversight,Oversight
+catahoula-cash,reporting,Disclosures and discrepancies
+tallulah-owners,benefit,Private benefit
+tallulah-owners,money,Money flows
+jackson-fees,benefit,Private benefit
+jackson-fees,coordination,Coordination
+jackson-fees,money,Money flows
+st-tammany-store,money,Money flows
+st-tammany-store,power,Use of authority
+ard-waiver,benefit,Private benefit
+ard-waiver,conflict,Conflicts of interest
+ard-waiver,oversight,Oversight
+ard-waiver,reporting,Disclosures and discrepancies
+grant-costs,money,Money flows
+grant-costs,reporting,Disclosures and discrepancies
+doj-succession,oversight,Oversight
+doj-succession,power,Use of authority
+nvidia-return,coordination,Coordination
+nvidia-return,oversight,Oversight
+nvidia-return,power,Use of authority
+dominari,benefit,Private benefit
+dominari,conflict,Conflicts of interest
+dominari,money,Money flows
+hidalgo,money,Money flows
+rumsfeld-gilead,benefit,Private benefit
+rumsfeld-gilead,conflict,Conflicts of interest
+rumsfeld-gilead,oversight,Oversight
+kerry-recusal,conflict,Conflicts of interest
+kerry-recusal,oversight,Oversight
+carbon-capture,money,Money flows
+carbon-capture,oversight,Oversight
+carbon-capture,power,Use of authority
+nih-disclosure,oversight,Oversight
+nih-disclosure,reporting,Disclosures and discrepancies
+kirkuk-projects,coordination,Coordination
+kirkuk-projects,money,Money flows
+kirkuk-projects,oversight,Oversight
+bp-conviction,crime,Criminal cases
+bp-conviction,harm,Harm in custody and beyond
+bp-conviction,oversight,Oversight
+cunningham,benefit,Private benefit
+cunningham,conflict,Conflicts of interest
+cunningham,coordination,Coordination
+cunningham,crime,Criminal cases
+cunningham,money,Money flows
+cunningham,power,Use of authority
+slidell-sheriff,benefit,Private benefit
+slidell-sheriff,coordination,Coordination
+slidell-sheriff,crime,Criminal cases
+slidell-sheriff,money,Money flows
+slidell-sheriff,power,Use of authority
+richwood-unused-beds,money,Money flows
+richwood-unused-beds,oversight,Oversight
+west-baton-rouge-restitution,benefit,Private benefit
+west-baton-rouge-restitution,money,Money flows
+west-baton-rouge-restitution,oversight,Oversight
+west-baton-rouge-restitution,reporting,Disclosures and discrepancies
+madigan-utility-payments,benefit,Private benefit
+madigan-utility-payments,coordination,Coordination
+madigan-utility-payments,crime,Criminal cases
+madigan-utility-payments,money,Money flows
+madigan-utility-payments,power,Use of authority
+afghan-food-markup,benefit,Private benefit
+afghan-food-markup,coordination,Coordination
+afghan-food-markup,crime,Criminal cases
+afghan-food-markup,money,Money flows
+afghan-food-markup,reporting,Disclosures and discrepancies
+iran-oil-suez-rajan,coordination,Coordination
+iran-oil-suez-rajan,crime,Criminal cases
+iran-oil-suez-rajan,money,Money flows
+unitrans-obstruction,coordination,Coordination
+unitrans-obstruction,crime,Criminal cases
+unitrans-obstruction,money,Money flows
+unitrans-obstruction,oversight,Oversight
+unitrans-obstruction,reporting,Disclosures and discrepancies
+kbr-subcontract-resolution,conflict,Conflicts of interest
+kbr-subcontract-resolution,coordination,Coordination
+kbr-subcontract-resolution,money,Money flows
+kbr-subcontract-resolution,oversight,Oversight
+iraq-police-subcontract,money,Money flows
+iraq-police-subcontract,oversight,Oversight
+iraq-police-subcontract,reporting,Disclosures and discrepancies
+iraq-oil-controls,money,Money flows
+iraq-oil-controls,oversight,Oversight
+iraq-oil-controls,power,Use of authority
+iraq-oil-controls,reporting,Disclosures and discrepancies
+iraq-engility-settlement,harm,Harm in custody and beyond
+iraq-engility-settlement,money,Money flows
+iraq-engility-settlement,power,Use of authority

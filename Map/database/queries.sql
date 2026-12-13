@@ -53,3 +53,21 @@ WHERE i.original_id='FAUCI-001';
 SELECT state, period, basis, currency, record_count
 FROM payments_by_basis
 ORDER BY state, period, basis;
+
+-- Issue filters describe the matter. Read the finding and posture before naming a person.
+SELECT a.issue_id, a.title, a.legal_status, a.coordination, a.finding, a.qualification
+FROM issue_cards a JOIN issue_topics t USING(issue_id)
+WHERE t.topic='crime' ORDER BY a.year DESC, a.title;
+
+-- A joint search by actor and topic. Use the original spelling from issue_actors.
+SELECT DISTINCT c.issue_id, c.title, c.stake, c.next_record
+FROM issue_cards c JOIN issue_actors a USING(issue_id) JOIN issue_topics t USING(issue_id)
+WHERE a.actor='G42' AND t.topic='conflict';
+
+-- The cited record, page link and original source locator behind each conclusion.
+SELECT record_id, exact_url, locator, source_alias, capture_sha256
+FROM issue_evidence WHERE issue_id='union-welfare' ORDER BY position, ordinal;
+
+-- Search the open work without treating unreviewed evidence as a negative finding.
+SELECT dataset_id, count(*) AS rows_without_card
+FROM records_without_issue GROUP BY dataset_id ORDER BY rows_without_card DESC;

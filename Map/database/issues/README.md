@@ -1,0 +1,55 @@
+# Issue index
+
+[Open the index](https://prisonrecords.github.io/Map/database/issues/) · [Offline copy](https://prisonrecords.github.io/Map/database/issues/issues.zip) · [Public database](https://prisonrecords.github.io/Map/database/)
+
+Start with a question. Select **Criminal cases** and **Conspiracy** together to find the intersection. Change the legal status to **Guilty plea** to exclude charges and civil outcomes. Search by name or use the person selector for an exact match. **Keep this one** holds one card while you open another. **Copy brief** keeps the limits and a source link with the finding. **Copy view** preserves filters and the comparison.
+
+Try [Catahoula’s two separate cases](https://prisonrecords.github.io/Map/database/issues/#case=catahoula-indictment&compare=catahoula-plea) or [Union Parish’s welfare vote](https://prisonrecords.github.io/Map/database/issues/#case=union-welfare).
+
+## What a card means
+
+One card covers one event or one test of a claim. A related event may need a separate card. The actor list is a lookup aid. It can include beneficiaries, witnesses, auditors or agencies. No label assigns a legal conclusion to every name on a card.
+
+| Field | How to interpret it |
+|---|---|
+| Topic | The question under review. Multiple topics may apply. |
+| Basis | The kind of evidence or reasoning behind the finding. |
+| Legal status | The action that occurred, if assessed. Read the disposition for different outcomes on different counts or for different parties. |
+| Coordination | The strongest specific connection described on the card. A shared board, an outreach attempt, a charge and a plea each have their own values. |
+| At stake | The documented or possible benefit, harm or institutional interest. |
+| Qualification | A limit, correction, opposing account or alternative explanation. |
+| Next record | The particular document or comparison that could resolve a gap. |
+| Year | Year of the focal event or outcome. Original reporting periods remain on the underlying records. |
+| Review date | Last editorial review of the card. A court docket or institutional action may change later. |
+
+The **Conspiracy** shortcut selects explicit conspiracy charges, pleas, verdicts and a vacated civil verdict. Broader organizational links remain separately searchable under **Coordination**. **Private benefit** covers incentives, interests and documented payments. To evaluate self-serving conduct, identify both the official decision and the personal benefit and check their dates. Matching interests alone cannot establish motive.
+
+Use **Source records** for all claims, the mechanism register’s evidence questions, the payment ledger and the map relationships cited here. Choose **No card yet** for material that still needs an editorial review. An unclassified record has no implied outcome. The complete relationship graph remains in the SQLite database.
+
+## Files and stable references
+
+| File | Contents |
+|---|---|
+| [cards.csv](cards.csv) | Maintained card text and reviewed references. Array fields use JSON. |
+| [topics.csv](topics.csv) and [actors.csv](actors.csv) | One row per card and topic or name. |
+| [evidence.csv](evidence.csv) | One row per citation occurrence. Original record keys, URLs, locators and available source hashes are retained. |
+| [catalog.json](catalog.json) | Cards, records and a source array. The sources on each row are zero-based positions in that array. Card references use full database item IDs. |
+| [index.html](index.html) | Self-contained reader. Open locally without installing software. Links to original publishers need internet access. |
+
+Use the card ID as its permanent identifier. Use group_id for related events. Do not total cards, sources, shared references or overlapping financial measures as distinct incidents or payments. A source hash is supplied only where the underlying record has one. A link alone does not verify the contents of an external page.
+
+## Add or revise a card
+
+1. Start with the original source. Search both views and reuse existing identifiers. Keep the prior event if a later order changes its legal effect. Update its current status and link the subsequent record.
+2. Add a line to cards.csv using a unique, permanent, lower-case slug. Choose an existing topic and posture appropriate to the record. Keep the finding to 360 characters and the title to 110. Put contrary evidence on the same card. Use separate cards for different defendants or proceedings when their outcomes differ.
+3. Use database item identifiers in record_ids, for example ["trump_activity:ACT-38"]. When a primary source has no indexed record, preserve it in extra_sources as a JSON list of objects with title and HTTPS url fields. Add locator when available. Do not infer a connection from a matching surname or an allegation from a keyword.
+4. Run the following from the repository root with Python 3.10 or later.
+
+```sh
+python Map/database/build.py --repo . --output Map/database/prison-records.sqlite --require-all
+python Map/database/issues/render.py
+```
+
+The database build checks record links, topic and legal combinations, original rows, integrity and foreign keys. The reader checks the source CSV against the database. Each rebuild includes all claim, question and financial rows, including new rows without cards. The complete topic list lives in render.py. The database builder defines accepted legal and coordination values.
+
+SQL users can start with the issue_index, issue_evidence and records_without_issue views. The issue_topics and issue_actors tables support precise intersections without keyword guesses. Example queries are included in the [database guide](https://prisonrecords.github.io/Map/database/queries.sql).

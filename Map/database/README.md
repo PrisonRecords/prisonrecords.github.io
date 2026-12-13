@@ -1,5 +1,7 @@
 # Search the evidence in one file
 
+[Issue index · Search conflicts, criminal cases and money flows](https://prisonrecords.github.io/Map/database/issues/)
+
 [Louisiana oversight · Who gets a second chance?](https://prisonrecords.github.io/Map/oversight/) · Filter by dataset_id = louisiana_oversight.
 
 [Review the 580 relationships without direct citations](relationship-review.json) · 121 are navigation links, 29 are comparisons or recorded gaps, 272 describe authority and 158 cover other subjects. In 532 cases a related node has a source. The review keeps those sources separate until the link itself can be verified.
@@ -25,12 +27,17 @@ The build manifest names every included table and records its file hash. Origina
 
 Claim amounts retain an explicit `unit` in both `claims` and `claims_with_receipts`. Supplied shares and percentages remain shares and percentages. For older rows without a unit, `financial_amount_usd` identifies USD; otherwise an explicit currency supplies the unit. Unknown units stay blank. Original imported rows remain available in `raw_rows`.
 
+## Issue filters
+
+The issue_index view combines brief findings with their topics, actors, legal status and next evidence check. Use issue_evidence to recover original citations. The records_without_issue view lists unreviewed claim, question and ledger records. [Card guide](issues/README.md)
+
 ## Rebuild
 
 Python 3.10 or newer; no additional packages:
 
 ```sh
 python Map/database/build.py --repo . --output Map/database/prison-records.sqlite --source-index "Map/Source registers/map-source-links.csv" --require-all
+python Map/database/issues/render.py
 ```
 
 The builder reads the explicitly listed public CSVs, retains original IDs and rows, and writes a fresh database and manifest. The optional `--source-index` argument refreshes the map's source-register export from current citations. Without it, the input checkout is read only.
@@ -51,9 +58,11 @@ Each build checks database integrity, foreign keys, endpoint references, importe
 | Map items | 7,764 |
 | Typed relationships | 10,439 |
 | Financial entries | 4,887 |
-| Source-located claims | 1,988 |
+| Source-located claims | 2,193 |
 | Evidence questions | 57 |
-| Citation occurrences | 39,975 |
-| Source-capture records | 692 |
+| Citation occurrences | 40,696 |
+| Reviewed issue cards | 61 |
+| Links from cards to records | 151 |
+| Source-capture records | 920 |
 
 [Input hashes and build checks](build-manifest.json) · [Example SQL queries](queries.sql)

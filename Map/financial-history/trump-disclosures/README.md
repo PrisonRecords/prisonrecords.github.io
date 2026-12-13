@@ -1,5 +1,7 @@
 # Trump’s two terms in financial disclosures
 
+[Issue index · Search conflicts, criminal cases and money flows](https://prisonrecords.github.io/Map/database/issues/)
+
 [UAE chip approvals and World Liberty](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#uae)
 
 **December 12, 2026** · [Search the filings](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/) · [Offline ZIP](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/evidence.zip)

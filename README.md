@@ -1,5 +1,7 @@
 # PrisonRecords
 
+[Issue index · Search conflicts, criminal cases and money flows](https://prisonrecords.github.io/Map/database/issues/)
+
 ## How public money becomes private income
 
 [UAE chip approvals · G42, World Liberty and the construction money](https://prisonrecords.github.io/Map/financial-history/trump-disclosures/#uae)

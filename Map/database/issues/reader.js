@@ -1,0 +1,204 @@
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const labels=Object.fromEntries(Object.entries(data.topics).map(([k,v])=>[k,v[0]]));
+labels.conspiracy='Conspiracy';
+const cards=data.cards,rows=data.records,sources=data.sources,by=new Map(cards.map(x=>[x.issue_id,x])),original=new Map(rows.map(r=>[r.item_id,r])),links=new Map();
+const fmt=x=>x.toLocaleString('en-US'),uniq=x=>[...new Set(x)],nc=cards.length;
+const neutral={None:'No case assessed'},alias={crime:'criminal crimes criminality',conflict:'conflict of interest conflicts recusal',coordination:'coordination coordinated',benefit:'self-serving self-interest private benefit beneficiaries personal gain',harm:'injury abuse harm',power:'discretion authority',reporting:'reporting discrepancies disclosures',oversight:'oversight accountability',money:'money accounts payments'};
+const isCase=x=>!!x.issue_id,uid=x=>x.issue_id||x.item_id,conspiracy=x=>/^Conspiracy |^Civil verdict vacated$/.test(x.coordination);
+const topics=x=>[...x.topics,...(conspiracy(x)?['conspiracy']:[])];
+const norm=t=>String(t||'').normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/(\d),(?=\d)/g,'$1').replace(/[’'"]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const clip=(v,n=108)=>v.length>n?v.slice(0,n).replace(/\s+\S*$/,'')+'…':v;
+function sourceIDs(x){return isCase(x)?uniq([...x.sources,...x.refs.flatMap(id=>original.get(id).sources)]):x.sources}
+function recordsOf(x){return x.refs.map(id=>original.get(id))}
+for(const x of cards)for(const rid of x.refs){if(!links.has(rid))links.set(rid,[]);links.get(rid).push(x.issue_id)}
+function standard(s){return s&&s!=='None'?s:''}
+function posture(x){return isCase(x)?(standard(x.legal_status)||x.basis):x.source_status}
+const content=new Map(),years=new Map();
+for(const r of rows){
+ content.set(r.item_id,norm([r.item_id,r.title,r.who,r.fact,r.date,r.limit,r.next_record,r.label,r.source_status,data.groups[r.dataset],...r.sources.map(i=>sources[i].locator)].join(' ')));
+ years.set(r.item_id,Number((r.date.match(/(?:18|19|20)\d{2}/)||[])[0])||0)
+}
+for(const x of cards){
+ content.set(x.issue_id,norm([x.issue_id,x.year,x.title,x.area,x.actors.join(' '),x.basis,standard(x.legal_status),standard(x.coordination),x.disposition,x.finding,x.stake,x.qualification,x.next_record, ...x.refs.map(k=>original.get(k).id),...x.topics.map(k=>alias[k]),conspiracy(x)?'conspiracy conspiratorial':'',x.issue_id.startsWith('union')?'inmate welfare commissary':'',x.area==='UAE and World Liberty'?'united arab emirates':''].join(' ')));
+ years.set(x.issue_id,x.year)
+}
+function options(id,first,values){
+ $(id).innerHTML='<option value="">'+esc(first)+'</option>'+values.map(v=>'<option value="'+esc(v[0])+'">'+esc(v[1])+'</option>').join('')
+}
+const pairs=v=>uniq(v).sort((a,b)=>a.localeCompare(b)).map(x=>[x,x]);
+options('area','All areas',pairs(cards.map(x=>x.area)));options('basis','All evidence',pairs(cards.map(x=>x.basis)));
+options('actor','All names',pairs(cards.flatMap(x=>x.actors)));
+options('legal','All statuses',pairs(cards.map(x=>x.legal_status)).map(([v,k])=>[v,neutral[k]||k]));
+options('coord','All connections',pairs(cards.map(x=>x.coordination)).map(([v,k])=>[v,k==='None'?'No link assessed':k]));
+options('ds','All collections',Object.entries(data.groups).sort((a,b)=>a[1].localeCompare(b[1])));
+$('legend').innerHTML=Object.values(data.topics).map(([n,t])=>'<div><dt>'+esc(n)+'</dt><dd>'+esc(t)+'</dd></div>').join('');
+$('coverage').textContent=fmt(nc)+' reviewed cards link '+fmt(data.coverage.records_on_cards)+' different database records. All claim rows, evidence questions and ledger entries remain searchable alongside map records cited on cards. Other map material stays in the full database.';
+$('nc').textContent=fmt(nc);$('nr').textContent=fmt(rows.length);
+const fields=['area','basis','actor','legal','coord'],rawFields=['ds','cover','kind'],all=[...fields,...rawFields,'sort'];
+let raw=false,active='',pinned='',filters=[],limit=45,hits=[],listMode=false,timer;
+const mobile=()=>matchMedia('(max-width:745px)').matches;
+const tagsOrder=['crime','conflict','benefit','coordination','conspiracy','money','reporting','oversight','power','harm'];
+const current=()=>raw?original:by;
+
+function state(){
+ const p=new URLSearchParams();if(raw)p.set('view','records');
+ if(active)p.set(raw?'record':'case',active);
+ if(pinned&&!raw)p.set('compare',pinned);
+ if(filters.length&&!raw)p.set('topics',filters.join(','));
+ if($('q').value.trim())p.set('q',$('q').value.trim());
+ for(const k of [...(raw?rawFields:fields),'sort'])if($(k).value)p.set(k,$(k).value);
+ return p.toString()
+}
+function storeURL(push=false){
+ const h='#'+state();if(h===location.hash)return;
+ try{history[push?'pushState':'replaceState'](null,'',h)}catch(e){location.hash=h}
+}
+function resetForm(keepSearch=false){all.forEach(k=>$(k).value='');if(!keepSearch)$('q').value='';filters=[];pinned='';limit=45;active='';listMode=false}
+function restore(){
+ resetForm();const p=new URLSearchParams(location.hash.slice(1));
+ raw=p.get('view')==='records'||p.has('record');active=p.get(raw?'record':'case')||'';
+ for(const k of all)if(p.has(k))$(k).value=p.get(k);
+ $('q').value=p.get('q')||'';
+ filters=uniq((p.get('topics')||'').split(',').filter(x=>tagsOrder.includes(x)));
+ pinned=by.has(p.get('compare'))&&!raw?p.get('compare'):'';
+ if(active&&!current().has(active)){active='';notice('This identifier is unavailable. Showing matching records.')}
+ listMode=!active&&mobile();draw(false);
+ if(p.has('case')||p.has('record'))requestAnimationFrame(()=>{if(mobile())$('desk').scrollIntoView()})
+}
+function matches(){
+ const terms=norm($('q').value).split(' ').filter(Boolean),opt=Object.fromEntries(all.map(k=>[k,$(k).value]));
+ const key=$('q').value.trim().toLowerCase(),exact=raw&&key&&rows.some(r=>r.id.toLowerCase()===key||r.item_id.toLowerCase()===key);
+ let set=(raw?rows:cards).filter(x=>{
+  if(raw){
+   if(exact && x.id.toLowerCase()!==key && x.item_id.toLowerCase()!==key)return false;
+   if(opt.ds&&opt.ds!==x.dataset)return false;
+   if(opt.kind&&opt.kind!==({'financial_ledger':'financial','evidence_questions':'questions','map_relationships':'relationships','map_nodes':'nodes'}[x.dataset]||'claims'))return false;
+   if(opt.cover&&(opt.cover==='linked')!==links.has(x.item_id))return false
+  }else if((opt.area&&opt.area!==x.area)||(opt.basis&&opt.basis!==x.basis)||(opt.actor&&!x.actors.includes(opt.actor))||(opt.legal&&opt.legal!==x.legal_status)||(opt.coord&&opt.coord!==x.coordination)) return false;
+  return terms.every(t=>content.get(uid(x)).includes(t))
+ });
+ if(!raw){
+  $('topicList').innerHTML=tagsOrder.map(k=>{
+   const selected=filters.includes(k),other=filters.filter(t=>t!==k);
+   const count=set.filter(x=>[...other,k].every(t=>topics(x).includes(t))).length;
+   return '<button data-tag="'+k+'" aria-pressed="'+selected+'">'+labels[k]+'<small>'+count+'</small></button>'
+  }).join('');
+  if(filters.length)set=set.filter(x=>filters.every(t=>topics(x).includes(t)))
+ }
+ if(opt.sort)set.sort((a,b)=>{
+  if(opt.sort==='status')return posture(a).localeCompare(posture(b))||a.title.localeCompare(b.title);
+  if(opt.sort==='title')return a.title.localeCompare(b.title);
+  let v=years.get(uid(a)),w=years.get(uid(b));
+  return (!v||!w)?(v? -1:w?1:0):(opt.sort==='early'?v-w:w-v)
+ });
+ return set
+}
+const link=(u,t)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">'+esc(t)+'</a>';
+const shortLink=x=>isCase(x)?x.url:data.base+'#record='+encodeURIComponent(x.item_id);
+function source(i){
+ const s=sources[i];let u;try{u=new URL(s.url)}catch(e){return ''}
+ const host=u.hostname.replace(/^www\./,''),part=u.hash.match(/page=(\d+)/),file=u.pathname.split('/').filter(Boolean).pop()||'';
+ let title=s.title&&s.title!==host?clip(s.title,123):file.replace(/[-_]/g,' ');
+ if(!title||/^https?:/.test(title))title='Open record';
+ const page=part?' · p. '+part[1]:'';
+ return '<div class="source">'+link(s.url,host+page+' · '+title)+(s.locator?'<small>'+esc(s.locator)+'</small>':'')+'</div>'
+}
+const peek=(id,t)=>'<button class="peek" data-go="'+esc(id)+'">'+esc(t)+'</button>';
+function cite(x){
+ const records=recordsOf(x);
+ return '<details><summary>Evidence and source links <small>('+sourceIDs(x).length+')</small></summary>'+x.sources.map(source).join('')+records.map(r=>
+ '<details><summary>'+esc(r.id)+' · '+esc(clip(r.title))+'</summary><p>'+esc(r.fact)+'</p>'+(r.limit?'<p>'+esc(r.limit)+'</p>':'')+r.sources.map(source).join('')+peek(r.item_id,'Show full record and related cards')+'</details>').join('')+'</details>'
+}
+const topicButton=k=>'<button data-only="'+k+'">'+esc(labels[k])+'</button>';
+const dl=(entries)=>'<dl>'+entries.filter(e=>e[1]).map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl>';
+function action(x){
+ const id=esc(uid(x));return '<div class="actions"><button class="main" data-copy="'+id+'">Copy brief</button><button data-url="'+id+'">Copy link</button>'+(isCase(x)?'<button data-compare="'+id+'">'+(pinned===uid(x)?'Unpin':pinned?'Keep this one':'Compare')+'</button>':'')+'</div>'
+}
+function card(x){
+ const name=x.actors.map(y=>'<button class="who" data-actor="'+esc(y)+'">'+esc(y)+'</button>').join(' · ');
+ const related=cards.filter(t=>t.issue_id!==x.issue_id&&(t.group_id===x.group_id||t.refs.some(i=>x.refs.includes(i))));
+ const blocks=[['Legal status',x.legal_status==='Criminal charge'?'Criminal charge · '+x.disposition:(x.disposition||standard(x.legal_status))],['Connection',standard(x.coordination)]].filter(z=>z[1]);
+ return '<article data-key="'+x.issue_id+'"><div class="kicker">'+esc(x.area)+' &nbsp; / &nbsp; '+x.year+' &nbsp; / &nbsp; '+esc(x.basis)+'</div><h2>'+esc(x.title)+'</h2>'+
+ (blocks.length?'<div class="posture">'+blocks.map(z=>'<div><b>'+z[0]+'</b>'+esc(z[1])+'</div>').join('')+'</div>':'')+
+ '<p class="fact">'+esc(x.finding)+'</p><p class="by">'+name+'</p>'+
+ dl([['At stake',x.stake],['What this leaves open',x.qualification],['Next record',x.next_record]])+
+ '<div class="tags">'+topics(x).map(topicButton).join(' · ')+'</div>'+action(x)+cite(x)+
+ (related.length?'<div class="related"><strong>Read alongside</strong>'+related.map(v=>peek(v.issue_id,v.title)).join('')+'</div>':'')+
+ '<p class="outside">Reviewed '+x.reviewed_on+' · '+esc(x.issue_id)+'</p></article>'
+}
+function record(r){
+ const rel=links.get(r.item_id)||[];
+ return '<article data-key="'+esc(r.item_id)+'"><div class="kicker">'+esc(data.groups[r.dataset])+' / '+esc(r.id)+'</div><h2>'+esc(r.title)+'</h2><p class="by">'+esc([r.date,r.who].filter(Boolean).join(' · '))+'</p><p class="fact">'+esc(r.fact)+'</p>'+
+ dl([['Source status',r.source_status],['Scope',r.limit],['Next record',r.next_record]])+action(r)+
+ '<div class="related"><strong>'+(rel.length?'Related issue cards':'No reviewed card yet')+'</strong>'+rel.map(k=>peek(k,by.get(k).title)).join('')+'</div><details open><summary>Sources</summary>'+r.sources.map(source).join('')+'</details></article>'
+}
+function list(){
+ const at=hits.findIndex(x=>uid(x)===active);
+ if(at>=limit)limit=at+30;
+ const base=Math.max(0,Math.min(at-15,limit-120));
+ $('list').innerHTML=(base>0?'<button class="more" id="begin">First matches ↑</button>':'')+hits.slice(base,limit).map(x=>'<button class="hit" data-select="'+esc(uid(x))+'" aria-current="'+(uid(x)===active)+'"><i>'+esc(isCase(x)?x.area+' · '+x.year:data.groups[x.dataset]+' · '+x.id)+'</i><b>'+esc(clip(x.title,116))+'</b><i>'+esc(clip(posture(x).replaceAll('_',' '),56))+'</i></button>').join('')+(hits.length>limit?'<button class="more" id="more">Show the next '+Math.min(45,hits.length-limit)+'</button>':'');
+}
+function show(){
+ const x=current().get(active),pos=hits.findIndex(y=>uid(y)===active),two=!!(pinned&&active!==pinned&&!raw);
+ $('desk').classList.toggle('aslist',listMode);$('preview').classList.toggle('two',two);
+ $('pending').hidden=!pinned||raw;
+ if(pinned)$('pending').innerHTML='Comparing with <b>'+esc(by.get(pinned).title)+'</b>. '+(two?'':'Choose another issue from the list. ')+'<button id="cancel">End comparison</button>';
+ if(!x){$('preview').innerHTML='';return}
+ let mob='<div id="mobile"><button id="back">← Results</button><span>'+fmt(pos+1)+' / '+fmt(hits.length)+'</span><button id="prior" '+(pos===0?'disabled':'')+'>Prev</button><button id="next" '+(pos+1>=hits.length?'disabled':'')+'>Next</button></div>';
+ $('preview').innerHTML=mob+(two?card(by.get(pinned)):'')+(raw?record(x):card(x));
+ if(!listMode&&!mobile()){
+  const k=$('list').querySelector('[aria-current=true]');if(k){let a=k.getBoundingClientRect(),b=$('list').getBoundingClientRect();if(a.top<b.top||a.bottom>b.bottom)$('list').scrollTop+=a.top-b.top}
+ }
+}
+function draw(save=true,push=false){
+ $('rawFilters').hidden=!raw;$('cardFilters').hidden=raw;$('topicList').hidden=raw;
+ $('cases').setAttribute('aria-pressed',!raw);$('records').setAttribute('aria-pressed',raw);
+ hits=matches();if(!hits.some(x=>uid(x)===active))active=hits.length?uid(hits[0]):'';
+ $('hits').textContent=fmt(hits.length)+' of '+fmt(raw?rows.length:nc)+(raw?' records':' cards')+(filters.length>1&&!raw?' · all selected topics':'');
+ $('desk').hidden=!hits.length;$('empty').hidden=!!hits.length;$('export').disabled=!hits.length;
+ list();show();if(save)storeURL(push)
+}
+function changed(){limit=45;listMode=mobile();active='';$('list').scrollTop=0;draw()}
+function choose(id,reset=false){
+ if(reset){let hold=pinned;resetForm();raw=!by.has(id);if(!raw)pinned=hold}
+ active=id;listMode=false;draw(true,true);if(mobile()||$('desk').getBoundingClientRect().top<0)$('desk').scrollIntoView()
+}
+function notice(t){clearTimeout(timer);$('announce').textContent=t;$('announce').hidden=false;timer=setTimeout(()=>$('announce').hidden=true,2550)}
+async function copy(t){
+ try{await navigator.clipboard.writeText(t);notice('Copied')}
+ catch(e){const d=$('manual');d.querySelector('textarea').value=t;d.showModal();d.querySelector('textarea').select()}
+}
+function brief(x){
+ const parts=isCase(x)?[x.title,x.disposition||standard(x.legal_status)||x.basis,x.finding,x.stake,x.qualification,'Next check — '+x.next_record]:[x.title,x.date,x.fact,x.limit,x.next_record];
+ const base=shortLink(x),u=sourceIDs(x).map(i=>sources[i].url).find(u=>u.length<285)||'';
+ let v=parts.filter(Boolean).join('\n\n');return clip(v,1960-base.length-u.length)+'\n\n'+base+(u?'\n'+u:'')
+}
+function download(){
+ const records=hits.map(x=>isCase(x)?{id:x.issue_id,year:x.year,area:x.area,title:x.title,topics:topics(x).join(' | '),basis:x.basis,legal_status:x.legal_status,coordination:x.coordination,disposition:x.disposition,actors:x.actors.join(' | '),finding:x.finding,stake:x.stake,qualification:x.qualification,next_record:x.next_record,records:x.refs.join(' | '),link:shortLink(x),sources:uniq(sourceIDs(x).map(i=>sources[i].url)).join(' | ')}:{id:x.item_id,title:x.title,period:x.date,status:x.source_status,detail:x.fact,scope:x.limit,next_record:x.next_record||'',cards:(links.get(x.item_id)||[]).join(' | '),link:shortLink(x),sources:x.sources.map(i=>sources[i].url).join(' | ')});
+ const cell=v=>{let t=String(v);if(/^\s*[=+\-@]/.test(t))t="'"+t;return '"'+t.replaceAll('"','""')+'"'};
+ const csv=[Object.keys(records[0]),...records.map(x=>Object.values(x))].map(a=>a.map(cell).join(',')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download='PrisonRecords-'+(raw?'records':'issues')+'-'+hits.length+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+$('q').oninput=changed;all.forEach(k=>$(k).onchange=()=>{if(k==='sort'){listMode=mobile();active='';limit=45;draw()}else changed()});
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;let d=t.dataset,id=t.id;
+ if(d.tag){filters=filters.includes(d.tag)?filters.filter(k=>k!==d.tag):[...filters,d.tag];changed();return}
+ if(d.select){choose(d.select);return}
+ if(d.go){choose(d.go,true);return}
+ if(d.only||d.actor){resetForm();if(d.actor)$('actor').value=d.actor;else filters=[d.only];changed();$('q').scrollIntoView();return}
+ if(d.copy||d.url){let x=current().get(d.copy||d.url);copy(d.url?shortLink(x):brief(x));return}
+ if(d.compare){pinned=pinned===d.compare?'':d.compare;listMode=!!pinned&&mobile();show();storeURL(true);$('desk').scrollIntoView();return}
+ if(id==='cases'||id==='records'){if(raw===(id==='records'))return;raw=id==='records';resetForm(true);changed();return}
+ if(id==='reset'||id==='recover'){resetForm();changed();$('q').focus();return}
+ if(id==='share')copy(data.base+'#'+state());
+ if(id==='export')download();
+ if(id==='help'){$('guide').open=true;$('guide').scrollIntoView()}
+ if(id==='cancel'){pinned='';show();storeURL(true)}
+ if(id==='back'){listMode=true;show();$('desk').scrollIntoView()}
+ if(id==='next'||id==='prior'){let x=hits[hits.findIndex(y=>uid(y)===active)+(id==='next'?1:-1)];if(x)choose(uid(x))}
+ if(id==='begin'){limit=45;active=uid(hits[0]);list();show();$('list').scrollTop=0;storeURL()}
+ if(id==='more'){limit+=45;list()}
+});
+window.addEventListener('popstate',restore);restore()

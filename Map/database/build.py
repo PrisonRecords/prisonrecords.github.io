@@ -27,7 +27,7 @@ import tempfile
 from urllib.parse import urldefrag
 
 
-SCHEMA_VERSION = "1.1"
+SCHEMA_VERSION = "1.2"
 INPUTS = (
     ('trump_activity', 'Map/financial-history/trump-disclosures/claims.csv', 'Trump reported trades and business changes', 'claims', True),
     ('trump_activity_captures', 'Map/financial-history/trump-disclosures/source-captures.csv', 'Trump activity source register', 'captures', True),
@@ -55,6 +55,7 @@ INPUTS = (
     ('covid_captures', 'Map/covid-finances/source-captures.csv', 'COVID source captures', 'captures', False),
     ('history_claims', 'Map/financial-history/database-claims.csv', 'War, WTC and Iran financial receipts', 'claims', False),
     ('history_captures', 'Map/financial-history/database-source-captures.csv', 'War, WTC and Iran source captures', 'captures', False),
+    ('issues', 'Map/database/issues/cards.csv', 'Reviewed issue cards and evidence links', 'issues', False),
 )
 SOURCE_INDEX_FIELDS = ("table", "id", "source_no", "title", "url", "locator", "local")
 
@@ -133,6 +134,46 @@ CREATE TABLE source_captures (
  range_start TEXT NOT NULL, range_end TEXT NOT NULL,
  uncompressed_sha256 TEXT NOT NULL, uncompressed_bytes_text TEXT NOT NULL
 );
+CREATE TABLE issue_cards (
+ issue_id TEXT PRIMARY KEY, item_id TEXT UNIQUE NOT NULL REFERENCES items(item_id),
+ group_id TEXT NOT NULL, year INTEGER NOT NULL, area TEXT NOT NULL, basis TEXT NOT NULL,
+ legal_status TEXT NOT NULL, coordination TEXT NOT NULL, title TEXT NOT NULL,
+ finding TEXT NOT NULL, stake TEXT NOT NULL, qualification TEXT NOT NULL,
+ next_record TEXT NOT NULL, disposition TEXT NOT NULL, reviewed_on TEXT NOT NULL
+);
+CREATE TABLE issue_topics (
+ issue_id TEXT NOT NULL REFERENCES issue_cards(issue_id), topic TEXT NOT NULL,
+ PRIMARY KEY(issue_id,topic)
+);
+CREATE TABLE issue_actors (
+ issue_id TEXT NOT NULL REFERENCES issue_cards(issue_id), actor TEXT NOT NULL,
+ PRIMARY KEY(issue_id,actor)
+);
+CREATE TABLE issue_links (
+ issue_id TEXT NOT NULL REFERENCES issue_cards(issue_id),
+ record_id TEXT NOT NULL REFERENCES items(item_id), position INTEGER NOT NULL,
+ PRIMARY KEY(issue_id,record_id), UNIQUE(issue_id,position)
+);
+CREATE INDEX issue_topic ON issue_topics(topic);
+CREATE INDEX issue_actor ON issue_actors(actor);
+CREATE INDEX issue_record ON issue_links(record_id);
+CREATE INDEX issue_group ON issue_cards(group_id);
+CREATE VIEW issue_index AS
+ SELECT a.*,
+ (SELECT group_concat(topic,' | ') FROM issue_topics t WHERE t.issue_id=a.issue_id) AS topics,
+ (SELECT group_concat(actor,' | ') FROM issue_actors p WHERE p.issue_id=a.issue_id) AS actors,
+ (SELECT count(*) FROM issue_links e WHERE a.issue_id=e.issue_id) AS record_count
+ FROM issue_cards a;
+CREATE VIEW issue_evidence AS
+ SELECT h.issue_id,h.record_id,i.dataset_id,i.original_id,i.item_kind,h.position,
+ c.citation_id,c.ordinal,c.exact_url,c.locator,c.source_role,c.source_alias,c.capture_sha256
+ FROM (SELECT issue_id,record_id,position FROM issue_links UNION ALL
+       SELECT issue_id,item_id,0 FROM issue_cards) h
+ JOIN items i ON i.item_id=h.record_id JOIN citations c ON c.item_id=h.record_id;
+CREATE VIEW records_without_issue AS
+ SELECT i.item_id,i.item_kind,i.label,i.dataset_id FROM items i
+ WHERE i.item_kind IN ('claims','questions','financial')
+ AND NOT EXISTS (SELECT 1 FROM issue_links l WHERE l.record_id=i.item_id);
 CREATE INDEX relationship_from ON relationships(from_id);
 CREATE INDEX relationship_to ON relationships(to_id);
 CREATE INDEX relationship_kind ON relationships(relationship_type);
@@ -315,6 +356,64 @@ def add_claim_citations(db, item_id, row):
                  alias=alias, capture_hash=row.get("capture_sha256", "") if is_primary else "")
 
 
+def import_issue(db, item_id, row):
+    """Issue topics are editorial classifications. Legal posture is a separate, required field."""
+    key = row["id"]
+    check = lambda v, msg: require(v, f"Issue {key}: {msg}")
+    for field in ("id", "group_id", "year", "area", "basis", "legal_status", "coordination",
+                  "title", "finding", "stake", "qualification", "next_record", "reviewed_on"):
+        check(bool(row[field].strip()), "missing "+field)
+    for field in ("id", "group_id"):
+        check(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", row[field]), "invalid "+field)
+    check(1800 <= int(row["year"]) <= 2100, "index year")
+    datetime.strptime(row["reviewed_on"], "%Y-%m-%d")
+    tags = string_list(row["topics"], key)
+    actors = string_list(row["actors"], key)
+    links = string_list(row["record_ids"], key)
+    extra = json.loads(row["extra_sources"])
+    check(isinstance(extra,list) and (links or extra), "needs at least one supporting record")
+    for name, seq in (("topics",tags), ("actors",actors), ("references",links)):
+        check(len(seq) == len(set(seq)) and all(z.strip() for z in seq), "duplicate or blank "+name)
+    check(bool(actors and tags) and set(tags) <= {"crime","conflict","benefit","coordination","money",
+          "reporting","oversight","harm","power"}, "invalid classification")
+    check(row["basis"] in {"Record","Court record","Audit","Comparison","Counterevidence","Allegation",
+          "Disputed account","Admission","Calculation"}, "basis")
+    crim = {"Criminal charge","Guilty plea","Conviction","Mixed verdict","Plea and clemency",
+            "Non-prosecution","Deferred prosecution","Acquittal","Criminal dismissal","Conviction vacated"}
+    other = {"None","Civil complaint","Civil settlement","Civil ruling","Judgment vacated","Administrative action",
+             "Audit finding","Civil dismissal"}
+    status = row["legal_status"]
+    check(status in crim|other and (("crime" in tags)==(status in crim)), "criminal scope needs a matching procedural status")
+    coord = row["coordination"]
+    check(coord in {"None","Reported role","Reported outreach","Documented contact","Documented cooperation",
+          "Shared interest","Shared control","Alleged coordination","Conspiracy charge","Conspiracy plea",
+          "Conspiracy verdict","Civil verdict vacated"}, "coordination")
+    check(("coordination" in tags)==(coord!="None"), "set both the coordination topic and the kind of link")
+    needed = {"Conspiracy charge":{"Criminal charge"}, "Conspiracy plea":{"Guilty plea","Plea and clemency"},
+              "Conspiracy verdict":{"Mixed verdict","Conviction"}, "Civil verdict vacated":{"Judgment vacated"}}
+    check(coord not in needed or status in needed[coord], "inconsistent conspiracy status")
+    check(len(row["finding"])<=360 and len(row["title"])<=110, "split into shorter records")
+    db.execute("INSERT INTO issue_cards VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+      (key,item_id,row["group_id"],int(row["year"]),row["area"],row["basis"],status,coord,row["title"],
+       row["finding"],row["stake"],row["qualification"],row["next_record"],row["disposition"],row["reviewed_on"]))
+    db.executemany("INSERT INTO issue_actors VALUES(?,?)", [(key,x) for x in actors])
+    db.executemany("INSERT INTO issue_topics VALUES(?,?)", [(key,x) for x in tags])
+    for pos, target in enumerate(links,1):
+        ok = db.execute("""SELECT 1 FROM items i WHERE i.item_id=?
+          AND i.item_kind IN ('claims','questions','financial','relationships','nodes')
+          AND EXISTS (SELECT 1 FROM citations c WHERE c.item_id=i.item_id AND c.exact_url LIKE 'https://%')""",
+          (target,)).fetchone()
+        check(ok, "unknown or uncited reference "+target)
+        db.execute("INSERT INTO issue_links VALUES(?,?,?)", (key,target,pos))
+    seen = set()
+    for n, info in enumerate(extra,1):
+        check(isinstance(info,dict) and info.get("title","").strip()
+              and re.fullmatch(r"https://[^\s]+",info.get("url","")), "invalid extra source")
+        check(info["url"] not in seen, "duplicate extra source")
+        seen.add(info["url"])
+        citation(db,item_id,n,info,role="supplement")
+
+
 def import_data(db, loaded):
     source_index = []
     for dataset in loaded:
@@ -371,6 +470,8 @@ def import_data(db, loaded):
                             row.get("currency", ""), claim_unit(row, amount_field), row.get("document_date", ""),
                             first(row, "limits", "qualification")))
                 add_claim_citations(db, item_id, row)
+            elif kind == "issues":
+                import_issue(db, item_id, row)
             elif kind == "questions":
                 db.execute("INSERT INTO evidence_questions VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                            (original_id, item_id, row["title"], row["chapter"], row["evidence_status"],
@@ -407,13 +508,17 @@ def verify(db, loaded, index_rows):
         require([json.loads(row[0]) for row in actual] == dataset["rows"],
                 f"Original row roundtrip failed: {dataset['path']}")
     tables = ("datasets", "raw_rows", "items", "nodes", "relationships", "documents", "citations",
-              "financial_entries", "claims", "evidence_questions", "source_captures")
+              "financial_entries", "claims", "evidence_questions", "source_captures",
+              "issue_cards", "issue_topics", "issue_actors", "issue_links")
     counts = {table: db.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0] for table in tables}
     expected = {"nodes": "nodes", "relationships": "relationships", "financial_entries": "financial",
-                "claims": "claims", "evidence_questions": "questions", "source_captures": "captures"}
+                "claims": "claims", "evidence_questions": "questions", "source_captures": "captures",
+                "issue_cards": "issues"}
     for table, kind in expected.items():
         require(counts[table] == sum(len(d["rows"]) for d in loaded if d["kind"] == kind),
                 f"Typed row count mismatch: {table}")
+    require(counts["issue_cards"] == db.execute("SELECT count(DISTINCT issue_id) FROM issue_evidence").fetchone()[0],
+            "Issue without evidence")
     counts["relationship_types"] = db.execute("SELECT COUNT(DISTINCT relationship_type) FROM relationships").fetchone()[0]
     counts["relationships_with_citations"] = db.execute("SELECT COUNT(*) FROM relationships r WHERE EXISTS (SELECT 1 FROM citations c WHERE c.item_id=r.item_id)").fetchone()[0]
     for key in ("map_nodes", "map_relationships", "financial_ledger"):
@@ -462,7 +567,7 @@ def build(repo, output, manifest_path, source_index_path=None, *, source_commit=
                     "git_tree": source_tree if source_tree is not None else git_value(repo, "rev-parse", "HEAD^{tree}"),
                     "git_identity_source": "supplied_snapshot_identity" if source_commit is not None or source_tree is not None else "checkout_detection",
                     "input_requirement": "all_listed_inputs" if require_all else "required_inputs_only",
-                    "scope": "Current map, ledger, question register and listed election/COVID and supplemental war/WTC/Iran receipt registers and cross-case money trails",
+                    "scope": "Current map, ledger, question register and listed election/COVID and supplemental war/WTC/Iran receipt registers and cross-case money trails, including reviewed issue cards and stable links",
                     "identity_rule": "Original dataset IDs retained; no name-based entity merging",
                     "money_rule": "Original ledger basis retained; no combined spending or profit total"}
         for key, value in metadata.items():
