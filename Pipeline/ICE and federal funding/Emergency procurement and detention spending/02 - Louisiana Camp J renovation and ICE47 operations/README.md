@@ -126,6 +126,8 @@ The executed CEA, pp. 6–7, requires monthly revenue accounting and state audit
 
 **What the renovation covered, per the State Fire Marshal's file (SFM# 26-837):** cell-door replacement and 7 ADA cells in Buildings 1 and 3 (1,234 sq ft; review released March 24, 2026), plus an entry/admin addition and the Camp J fire alarm. The review states the buildings are not indicated to be protected by sprinklers. The architect, Stout Architecture, has received $403,810.56 in state payments in all.
 
+**What the fire marshal said on Dec. 11, 2026:** the Camp 57 renovation and the Camp J fire-alarm update have both cleared plan review. After that, the owner must ask for an inspection, and the office located no inspection request for either project. No sprinkler or fire-alarm changes were submitted for the renovation. The reviewed drawings are withheld as designs with proprietary or trade-secret information (La. R.S. 44:3.2). State-owned projects pay no review fee, and the office calculates no construction-cost estimate for them.
+
 | Payee | What the register shows |
 |---|---|
 | **Cornerstone Detention Products** (Montgomery, AL; detention doors and locks) | CA paid **$11,233,610.24** in 14 payments from Dec. 2, 2025 to Dec. 4, 2026, out of the same budget category CA uses to pay ICE 47. The first, $885,000, came three days before ICE 47's first payment. LSP paid it another $241,719 (Sept. 2025–Jan. 2026). The total is more than the $10 million renovation cap, and Cornerstone also works at other prisons, so not all of it need be Camp J. |
