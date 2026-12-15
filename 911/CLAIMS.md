@@ -80,10 +80,10 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 
 ### 911-D08: WTC 7 fell at free-fall speed.
 
-**Grade: partly.** For 2.25 seconds, yes: about eight stories at gravity inside a 5.4 s descent that was 40% slower than free fall overall, following 12.9 s of interior collapse.
+**Grade: partly.** For 2.25 seconds, yes: about eight stories at gravity inside a 5.4 s descent that was 40% slower than free fall overall. The east penthouse sank into the building 6.9 s before the north face moved; NIST puts the start of the unseen floor failures about six seconds earlier still.
 
 - **Raised by:** Daniel
-- **For:** NIST's own Stage 2 measurement; an independent fit to NIST's plotted points reproduces 9.81 m/s2 over that interval. (911-S007, 911-S049)
+- **For:** NIST's own Stage 2 measurement; an independent fit to NIST's plotted points reproduces 9.81 m/s2 over that interval. (911-S007, 911-S049, 911-S068)
 - **Against:** The whole measured descent was about 40% slower than free fall; NIST says its model explains the free-fall stage. (911-S007)
 - **What would settle it:** Settled as measurement; meaning disputed (see A02).
 - **Manuscript part:** 6
@@ -94,7 +94,7 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 
 - **Raised by:** Daniel; AE911Truth
 - **For:** 2.25 s of free fall in WTC 7; steel removed before testing; no residue test; towers fell with minimal resistance. (911-S007, 911-S008)
-- **Against:** 12.9 s of interior collapse before the exterior moved; whole descent 40% slower than free fall; seismic record lists collapses only; no recorded 130-140 dB blast. (911-S006, 911-S007, 911-S029)
+- **Against:** east penthouse sank 6.9 s before the north face moved (NIST puts unseen floor failures about six seconds earlier still); whole descent 40% slower than free fall; seismic record lists collapses only; no recorded 130-140 dB blast. (911-S006, 911-S007, 911-S029, 911-S068)
 - **What would settle it:** Tested steel or dust with a documented chain of custody; audio and seismic records analysed for blast signatures.
 - **Manuscript part:** 6
 
@@ -260,11 +260,11 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 
 ### 911-D26: If it failed on its own, the fall would have been slower and more lopsided.
 
-**Grade: does not hold.** The measured failure was slower and lopsided: it began on the east side, ran about 13 s inside before the exterior moved, and the visible descent took 40% longer than free fall. The level, fast part is the last 5.4 s of the shell.
+**Grade: does not hold.** The measured failure was slower and lopsided: it began on the east side, the east penthouse sank 6.9 s before the north face moved, with unseen floor failures about six seconds earlier in NIST's model, and the visible descent took 40% longer than free fall. The level, fast part is the last 5.4 s of the shell.
 
 - **Raised by:** Daniel
 - **For:** The north face came down level and reached gravity for 2.25 s. (911-S007)
-- **Against:** East penthouse fell into the building first; 12.9 s from interior failure to exterior motion; 5.4 s against 3.9 s for free fall. (911-S007)
+- **Against:** East penthouse fell into the building first; 6.9 s observed from the penthouse's fall to the north face's first motion; NIST's 12.9 s adds modeled, unseen failures; 5.4 s against 3.9 s for free fall. (911-S007, 911-S068)
 - **What would settle it:** Settled as to timing; cause still open (see 911-D09).
 - **Manuscript part:** 6
 
@@ -454,11 +454,11 @@ Grades: **holds** means primary records support it; **partly** means the core fa
 
 ### 911-A02: A university study found fire did not bring down WTC 7.
 
-**Grade: unresolved.** The study exists and says so. It was funded by AE911Truth and went through public comment, not journal peer review.
+**Grade: unresolved.** The study exists and says so. It was funded by AE911Truth and went through public comment, not journal peer review. The one independent peer-reviewed study (Orabi, Jiang, Usmani and Torero, Fire Technology, 2022) disagrees with both: it puts the start at a fifth-floor transfer truss and calls that sequence feasible. Torero had been retained by the plaintiffs in Con Edison's suit over the building.
 
 - **Raised by:** AE911Truth
 - **For:** UAF final report, March 2020. (911-S009)
-- **Against:** NIST NCSTAR 1A reaches the opposite conclusion. (911-S006, 911-S007)
+- **Against:** NIST NCSTAR 1A reaches the opposite conclusion. Orabi et al. (2022) find a fire-driven collapse feasible from a different starting point than NIST's. (911-S006, 911-S007, 911-S069)
 - **What would settle it:** Independent replication with both models' inputs released.
 - **Manuscript part:** 10
 
